@@ -131,3 +131,6 @@ pnpm-debug.log*
 .sentryclirc
 .env*.local
 Desktop.ini
+
+# graphify output is regenerated locally (68 MB); do not track it
+graphify-out/graph.json
