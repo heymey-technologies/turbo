@@ -1,0 +1,324 @@
+# r30-ugc-net: official syllabus, one subject per paper (or per shared topic block). Built by scripts/content/build-syllabus-r30.mjs; edit the data modules, not this file.
+# Every subject is its own verifiable unit with source_url, source_title and retrieved_at. Draft until a reviewer checks it against the official document.
+# Subject names: '<Level> · Group <N> · Paper <N> <Title>' (see content/syllabus/README-r29.md). Topic ids are stable hashes of the topic code.
+exam:
+  code: ugc-net
+  official_syllabus_url: https://www.ugcnetonline.in/syllabus-new.php
+review_status: in_review
+
+subjects:
+  - code: r30-ugc-net-paper1
+    name: "UGC NET · Paper 1 General Paper on Teaching and Research Aptitude"
+    exam: ugc-net
+    level: core
+    source_url: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/00-Paper-I/Paper-I_English.pdf"
+    source_title: "UGC NET syllabus (NTA): General Paper on Teaching and Research Aptitude, Paper I, code 00"
+    retrieved_at: "2026-12-04T11:05Z"
+    sources:
+      - url: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/00-Paper-I/Paper-I_English.pdf"
+        title: "UGC NET syllabus (NTA): General Paper on Teaching and Research Aptitude, Paper I, code 00"
+        retrieved_at: "2026-12-04T11:05Z"
+    topics:
+      - id: 028def67-f908-7aa2-8b9e-f3d8b500380d
+        code: r30-ugc-net-paper1.u01-teaching-aptitude
+        name: "Unit I · Teaching Aptitude"
+        level: core
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/00-Paper-I/Paper-I_English.pdf"
+      - id: 560a8b75-bc61-71d8-8aed-eaab1c9c3f51
+        code: r30-ugc-net-paper1.u02-research-aptitude
+        name: "Unit II · Research Aptitude"
+        level: core
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/00-Paper-I/Paper-I_English.pdf"
+      - id: 6fac17c1-24b8-7ede-8b36-95cea90dcc50
+        code: r30-ugc-net-paper1.u03-comprehension
+        name: "Unit III · Comprehension"
+        level: core
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/00-Paper-I/Paper-I_English.pdf"
+      - id: 636139d1-4ce9-7945-81e5-1c42b47dadfb
+        code: r30-ugc-net-paper1.u04-communication
+        name: "Unit IV · Communication"
+        level: core
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/00-Paper-I/Paper-I_English.pdf"
+      - id: ddd467cd-f003-715e-89b4-f8778a531d74
+        code: r30-ugc-net-paper1.u05-mathematical-reasoning-and-aptitude
+        name: "Unit V · Mathematical Reasoning and Aptitude"
+        level: core
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/00-Paper-I/Paper-I_English.pdf"
+      - id: c60d2c1b-45b3-7eb3-8f6b-f791c9179438
+        code: r30-ugc-net-paper1.u06-logical-reasoning
+        name: "Unit VI · Logical Reasoning"
+        level: core
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/00-Paper-I/Paper-I_English.pdf"
+      - id: bc9e0231-4a1b-73ec-8c6c-2e5765abf001
+        code: r30-ugc-net-paper1.u07-data-interpretation
+        name: "Unit VII · Data Interpretation"
+        level: core
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/00-Paper-I/Paper-I_English.pdf"
+      - id: f5b9d16a-8f6e-7044-8ca8-eed2705c0463
+        code: r30-ugc-net-paper1.u08-information-and-communication-technology-ict
+        name: "Unit VIII · Information and Communication Technology (ICT)"
+        level: core
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/00-Paper-I/Paper-I_English.pdf"
+      - id: 6f832261-5fc7-788e-8891-b5ab0c8ad53b
+        code: r30-ugc-net-paper1.u09-people-development-and-environment
+        name: "Unit IX · People, Development and Environment"
+        level: core
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/00-Paper-I/Paper-I_English.pdf"
+      - id: 9ae04d0f-622b-7b92-829a-0b8cd31cd913
+        code: r30-ugc-net-paper1.u10-higher-education-system
+        name: "Unit X · Higher Education System"
+        level: core
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/00-Paper-I/Paper-I_English.pdf"
+
+  - code: r30-ugc-net-commerce
+    name: "UGC NET · Paper 2 Commerce"
+    exam: ugc-net
+    level: advanced
+    source_url: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/08/Commerce_English.pdf"
+    source_title: "UGC NET syllabus (NTA): Commerce, subject code 08"
+    retrieved_at: "2026-12-04T11:06Z"
+    sources:
+      - url: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/08/Commerce_English.pdf"
+        title: "UGC NET syllabus (NTA): Commerce, subject code 08"
+        retrieved_at: "2026-12-04T11:06Z"
+    topics:
+      - id: 901fc142-e83a-7d4b-8082-a494a6441afd
+        code: r30-ugc-net-commerce.u01-business-environment-and-international-business
+        name: "Unit I · Business Environment and International Business"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/08/Commerce_English.pdf"
+      - id: c349392a-9e28-796d-88fa-66eed83347c2
+        code: r30-ugc-net-commerce.u02-accounting-and-auditing
+        name: "Unit II · Accounting and Auditing"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/08/Commerce_English.pdf"
+      - id: a705c5f6-4198-7bab-85e1-c5290b951532
+        code: r30-ugc-net-commerce.u03-business-economics
+        name: "Unit III · Business Economics"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/08/Commerce_English.pdf"
+      - id: 2577aa2c-32b6-7f91-820f-62b3505da216
+        code: r30-ugc-net-commerce.u04-business-finance
+        name: "Unit IV · Business Finance"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/08/Commerce_English.pdf"
+      - id: b8e558a2-71e1-7e0f-8753-55cf15e425c6
+        code: r30-ugc-net-commerce.u05-business-statistics-and-research-methods
+        name: "Unit V · Business Statistics and Research Methods"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/08/Commerce_English.pdf"
+      - id: b5e92c2b-8287-71fd-8197-576697bc557c
+        code: r30-ugc-net-commerce.u06-business-management-and-human-resource-management
+        name: "Unit VI · Business Management and Human Resource Management"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/08/Commerce_English.pdf"
+      - id: a7bad567-c557-76fd-8640-f9e9157f133e
+        code: r30-ugc-net-commerce.u07-banking-and-financial-institutions
+        name: "Unit VII · Banking and Financial Institutions"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/08/Commerce_English.pdf"
+      - id: e088a8f9-e170-7dfe-8005-7b5a0c7b8bcb
+        code: r30-ugc-net-commerce.u08-marketing-management
+        name: "Unit VIII · Marketing Management"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/08/Commerce_English.pdf"
+      - id: ef91eaf3-5ef4-72ee-87f3-9a83c4e20508
+        code: r30-ugc-net-commerce.u09-legal-aspects-of-business
+        name: "Unit IX · Legal Aspects of Business"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/08/Commerce_English.pdf"
+      - id: becc6382-b628-7872-8963-005a839ad516
+        code: r30-ugc-net-commerce.u10-income-tax-and-corporate-tax-planning
+        name: "Unit X · Income-tax and Corporate Tax Planning"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/08/Commerce_English.pdf"
+
+  - code: r30-ugc-net-computer-science
+    name: "UGC NET · Paper 2 Computer Science and Applications"
+    exam: ugc-net
+    level: advanced
+    source_url: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/87/Computer%20Science%20and%20Applications_English%20Only.pdf"
+    source_title: "UGC NET syllabus (NTA): Computer Science and Applications, subject code 87"
+    retrieved_at: "2026-12-04T11:07Z"
+    sources:
+      - url: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/87/Computer%20Science%20and%20Applications_English%20Only.pdf"
+        title: "UGC NET syllabus (NTA): Computer Science and Applications, subject code 87"
+        retrieved_at: "2026-12-04T11:07Z"
+    topics:
+      - id: 3741a9c9-78f5-71c5-8427-04c0f279cc67
+        code: r30-ugc-net-computer-science.u01-discrete-structures-and-optimization
+        name: "Unit I · Discrete Structures and Optimization"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/87/Computer%20Science%20and%20Applications_English%20Only.pdf"
+      - id: 0d434af2-0103-7bbf-8ca5-e78348cb507c
+        code: r30-ugc-net-computer-science.u02-computer-system-architecture
+        name: "Unit II · Computer System Architecture"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/87/Computer%20Science%20and%20Applications_English%20Only.pdf"
+      - id: 1db5e6d0-3825-7ab1-89e3-19aeefe16453
+        code: r30-ugc-net-computer-science.u03-programming-languages-and-computer-graphics
+        name: "Unit III · Programming Languages and Computer Graphics"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/87/Computer%20Science%20and%20Applications_English%20Only.pdf"
+      - id: 4108cb84-6cb1-7e30-8adf-b82dd461b7bf
+        code: r30-ugc-net-computer-science.u04-database-management-systems
+        name: "Unit IV · Database Management Systems"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/87/Computer%20Science%20and%20Applications_English%20Only.pdf"
+      - id: d0c52455-f9b5-70a3-8060-51e0133c0bef
+        code: r30-ugc-net-computer-science.u05-system-software-and-operating-system
+        name: "Unit V · System Software and Operating System"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/87/Computer%20Science%20and%20Applications_English%20Only.pdf"
+      - id: a5cbdf1a-57f1-7680-80c4-8d8602bc6fab
+        code: r30-ugc-net-computer-science.u06-software-engineering
+        name: "Unit VI · Software Engineering"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/87/Computer%20Science%20and%20Applications_English%20Only.pdf"
+      - id: 163ff80d-ca7b-7732-8aee-f67463ec613d
+        code: r30-ugc-net-computer-science.u07-data-structures-and-algorithms
+        name: "Unit VII · Data Structures and Algorithms"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/87/Computer%20Science%20and%20Applications_English%20Only.pdf"
+      - id: 5bc09a9c-99e3-7998-810f-db9b6362004a
+        code: r30-ugc-net-computer-science.u08-theory-of-computation-and-compilers
+        name: "Unit VIII · Theory of Computation and Compilers"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/87/Computer%20Science%20and%20Applications_English%20Only.pdf"
+      - id: b84b2ea6-d8cb-7692-8f98-880e1b123820
+        code: r30-ugc-net-computer-science.u09-data-communication-and-computer-networks
+        name: "Unit IX · Data Communication and Computer Networks"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/87/Computer%20Science%20and%20Applications_English%20Only.pdf"
+      - id: 10a694ee-c522-7f29-8c8e-1cce2888fad7
+        code: r30-ugc-net-computer-science.u10-artificial-intelligence-ai
+        name: "Unit X · Artificial Intelligence (AI)"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/87/Computer%20Science%20and%20Applications_English%20Only.pdf"
+
+  - code: r30-ugc-net-education
+    name: "UGC NET · Paper 2 Education"
+    exam: ugc-net
+    level: advanced
+    source_url: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/09/Education_English.pdf"
+    source_title: "UGC NET syllabus (NTA): Education, subject code 09"
+    retrieved_at: "2026-12-04T11:08Z"
+    sources:
+      - url: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/09/Education_English.pdf"
+        title: "UGC NET syllabus (NTA): Education, subject code 09"
+        retrieved_at: "2026-12-04T11:08Z"
+    topics:
+      - id: 6bf7c176-cb07-7ec0-8b54-15a9bda9573a
+        code: r30-ugc-net-education.u01-educational-studies
+        name: "Unit I · Educational Studies"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/09/Education_English.pdf"
+      - id: c52b54c0-b81b-74bc-83a7-7df381ae356e
+        code: r30-ugc-net-education.u02-history-politics-and-economics-of-education
+        name: "Unit II · History, Politics and Economics of Education"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/09/Education_English.pdf"
+      - id: 3d3f109e-9acf-7e6d-8a80-26cfe4820c08
+        code: r30-ugc-net-education.u03-learner-and-learning-process
+        name: "Unit III · Learner and Learning Process"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/09/Education_English.pdf"
+      - id: 7ecab357-330d-7f7b-850b-6e0b30752e4e
+        code: r30-ugc-net-education.u04-teacher-education
+        name: "Unit IV · Teacher Education"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/09/Education_English.pdf"
+      - id: ad0336f9-4874-7b15-8c48-40198d77d3ef
+        code: r30-ugc-net-education.u05-curriculum-studies
+        name: "Unit V · Curriculum Studies"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/09/Education_English.pdf"
+      - id: 226e29cf-49ee-7e24-81b4-366ec0fc1f42
+        code: r30-ugc-net-education.u06-research-in-education
+        name: "Unit VI · Research in Education"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/09/Education_English.pdf"
+      - id: ebf7f7b8-7324-7aa6-8285-0831e7bd94ac
+        code: r30-ugc-net-education.u07-pedagogy-andragogy-and-assessment
+        name: "Unit VII · Pedagogy, Andragogy and Assessment"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/09/Education_English.pdf"
+      - id: eb6b1d5e-c06b-74c7-851e-d529a4ed6622
+        code: r30-ugc-net-education.u08-technology-in-and-for-education
+        name: "Unit VIII · Technology in and for Education"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/09/Education_English.pdf"
+      - id: 5ec6902a-e1a2-7492-8171-a19d2afa8ebf
+        code: r30-ugc-net-education.u09-educational-management-administration-and-leadership
+        name: "Unit IX · Educational Management, Administration and Leadership"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/09/Education_English.pdf"
+      - id: 6e96a4b3-abb8-73f8-8ac7-f541905461cb
+        code: r30-ugc-net-education.u10-inclusive-education
+        name: "Unit X · Inclusive Education"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/09/Education_English.pdf"
+
+  - code: r30-ugc-net-economics
+    name: "UGC NET · Paper 2 Economics"
+    exam: ugc-net
+    level: advanced
+    source_url: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/01/Economics_English.pdf"
+    source_title: "UGC NET syllabus (NTA): Economics, subject code 01"
+    retrieved_at: "2026-12-04T11:09Z"
+    sources:
+      - url: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/01/Economics_English.pdf"
+        title: "UGC NET syllabus (NTA): Economics, subject code 01"
+        retrieved_at: "2026-12-04T11:09Z"
+    topics:
+      - id: b007f426-82db-7fba-826b-28958c857ce2
+        code: r30-ugc-net-economics.u01-micro-economics
+        name: "Unit I · Micro Economics"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/01/Economics_English.pdf"
+      - id: cdb6dd09-4cff-7ed2-815e-2f8642622621
+        code: r30-ugc-net-economics.u02-macro-economics
+        name: "Unit II · Macro Economics"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/01/Economics_English.pdf"
+      - id: a7d71373-7c5d-7b7a-8668-4adb4925a62c
+        code: r30-ugc-net-economics.u03-statistics-and-econometrics
+        name: "Unit III · Statistics and Econometrics"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/01/Economics_English.pdf"
+      - id: 5dd3e5da-4a08-761b-801e-bf613a5fdf0f
+        code: r30-ugc-net-economics.u04-mathematical-economics
+        name: "Unit IV · Mathematical Economics"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/01/Economics_English.pdf"
+      - id: 483c1af4-1331-7b82-8c24-5852f88dc506
+        code: r30-ugc-net-economics.u05-international-economics
+        name: "Unit V · International Economics"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/01/Economics_English.pdf"
+      - id: 041a9d42-ae0b-770b-8f51-73aacfcc70c1
+        code: r30-ugc-net-economics.u06-public-economics
+        name: "Unit VI · Public Economics"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/01/Economics_English.pdf"
+      - id: 76cd84b1-9cb7-70cf-8d4c-519bd0dabd2b
+        code: r30-ugc-net-economics.u07-money-and-banking
+        name: "Unit VII · Money and Banking"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/01/Economics_English.pdf"
+      - id: 097fe144-7e0a-72c1-8472-cd4ce3cac744
+        code: r30-ugc-net-economics.u08-growth-and-development-economics
+        name: "Unit VIII · Growth and Development Economics"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/01/Economics_English.pdf"
+      - id: e0b392ed-77c3-7940-86b7-093678683902
+        code: r30-ugc-net-economics.u09-environmental-economics-and-demography
+        name: "Unit IX · Environmental Economics and Demography"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/01/Economics_English.pdf"
+      - id: 50169774-10a3-7c35-888e-9df8cd477401
+        code: r30-ugc-net-economics.u10-indian-economy
+        name: "Unit X · Indian Economy"
+        level: advanced
+        source: "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/01/Economics_English.pdf"
+

@@ -1,0 +1,1275 @@
+# R33 lit-check questions, batch 12. Original questions written for HeyMey. Shown as "practice set, not official".
+set: r33-batch-12
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R33 draft, in review), written from the official syllabus topic names."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-05
+  exam: cs-professional
+questions:
+  - id: 5e330000-0012-4000-8000-000000000001
+    topic_id: c4e00f9a-21c8-73c1-891f-9a2fb2d1a970
+    difficulty: 1
+    stem: "The IFSCA is the regulator for financial products and services in which kind of area?"
+    options:
+      - { id: a, text: "International Financial Services Centres in India" }
+      - { id: b, text: "Rural cooperative banks only" }
+      - { id: c, text: "Agricultural commodity markets only" }
+      - { id: d, text: "Foreign embassies in India" }
+    correct: a
+    explanation: "The International Financial Services Centres Authority is the unified regulator for financial services in the IFSCs set up in India, such as GIFT City."
+  - id: 5e330000-0012-4000-8000-000000000002
+    topic_id: c4e00f9a-21c8-73c1-891f-9a2fb2d1a970
+    difficulty: 2
+    stem: "In which year was the International Financial Services Centres Authority Act enacted?"
+    options:
+      - { id: a, text: "2013" }
+      - { id: b, text: "2019" }
+      - { id: c, text: "2016" }
+      - { id: d, text: "2022" }
+    correct: b
+    explanation: "The International Financial Services Centres Authority Act was enacted in 2019, creating the IFSCA as a unified regulator."
+  - id: 5e330000-0012-4000-8000-000000000003
+    topic_id: c4e00f9a-21c8-73c1-891f-9a2fb2d1a970
+    difficulty: 3
+    stem: "Under the IFSCA Act, 2019, an International Financial Services Centre is one set up under which law?"
+    options:
+      - { id: a, text: "Section 18 of the Special Economic Zones Act, 2005" }
+      - { id: b, text: "Section 12 of the Banking Regulation Act, 1949" }
+      - { id: c, text: "Section 3 of the Securities Contracts (Regulation) Act, 1956" }
+      - { id: d, text: "Section 7 of the Reserve Bank of India Act, 1934" }
+    correct: a
+    explanation: "The IFSCA Act defines an IFSC as a centre approved under section 18 of the Special Economic Zones Act, 2005."
+  - id: 5e330000-0012-4000-8000-000000000004
+    topic_id: 3aa08442-b54d-76c1-8993-c40c27fc7ac2
+    difficulty: 1
+    stem: "Strategic management mainly deals with an organisation's"
+    options:
+      - { id: a, text: "daily petty cash entries" }
+      - { id: b, text: "long-term direction and competitive position" }
+      - { id: c, text: "routine office stationery purchase" }
+      - { id: d, text: "employee attendance records" }
+    correct: b
+    explanation: "Strategic management is concerned with deciding and pursuing the long-term direction and scope of an organisation."
+  - id: 5e330000-0012-4000-8000-000000000005
+    topic_id: 3aa08442-b54d-76c1-8993-c40c27fc7ac2
+    difficulty: 2
+    stem: "Which is the correct sequence of the strategic management process?"
+    options:
+      - { id: a, text: "Evaluation, implementation, formulation" }
+      - { id: b, text: "Implementation, formulation, evaluation" }
+      - { id: c, text: "Formulation, implementation, evaluation and control" }
+      - { id: d, text: "Evaluation, formulation, implementation" }
+    correct: c
+    explanation: "Strategies are first formulated, then implemented, and finally evaluated and controlled against results."
+  - id: 5e330000-0012-4000-8000-000000000006
+    topic_id: 3aa08442-b54d-76c1-8993-c40c27fc7ac2
+    difficulty: 3
+    stem: "A vision statement of a company primarily describes"
+    options:
+      - { id: a, text: "its quarterly profit target" }
+      - { id: b, text: "the tax rate it pays" }
+      - { id: c, text: "the number of its employees" }
+      - { id: d, text: "what the company aspires to become in the future" }
+    correct: d
+    explanation: "A vision statement expresses the future position the organisation aspires to reach, unlike short-term numerical targets."
+  - id: 5e330000-0012-4000-8000-000000000007
+    topic_id: 8150d081-190e-7b4e-8f5e-306ba6d31bfe
+    difficulty: 1
+    stem: "In a SWOT analysis, which pair relates to the internal environment of a firm?"
+    options:
+      - { id: a, text: "Strengths and weaknesses" }
+      - { id: b, text: "Opportunities and threats" }
+      - { id: c, text: "Opportunities and strengths" }
+      - { id: d, text: "Threats and weaknesses" }
+    correct: a
+    explanation: "Strengths and weaknesses arise inside the firm, while opportunities and threats come from the external environment."
+  - id: 5e330000-0012-4000-8000-000000000008
+    topic_id: 8150d081-190e-7b4e-8f5e-306ba6d31bfe
+    difficulty: 2
+    stem: "A change in income tax law is analysed under which factor of a PESTEL analysis of the external environment?"
+    options:
+      - { id: a, text: "Social" }
+      - { id: b, text: "Political and legal" }
+      - { id: c, text: "Technological" }
+      - { id: d, text: "Environmental" }
+    correct: b
+    explanation: "Laws and government policy fall under the political and legal factors of PESTEL."
+  - id: 5e330000-0012-4000-8000-000000000010
+    topic_id: 20b42d91-a182-7faa-8374-e5527f874832
+    difficulty: 1
+    stem: "A marketing strategy of a company is an example of which type of strategy?"
+    options:
+      - { id: a, text: "Functional strategy" }
+      - { id: b, text: "Corporate strategy only" }
+      - { id: c, text: "Government policy" }
+      - { id: d, text: "Accounting standard" }
+    correct: a
+    explanation: "Marketing, finance, production and HR strategies are functional strategies that support the business-level strategy."
+  - id: 5e330000-0012-4000-8000-000000000011
+    topic_id: 20b42d91-a182-7faa-8374-e5527f874832
+    difficulty: 2
+    stem: "Which level of strategy has the widest scope, covering the choice of businesses a firm should be in?"
+    options:
+      - { id: a, text: "Functional level" }
+      - { id: b, text: "Operational level" }
+      - { id: c, text: "Corporate level" }
+      - { id: d, text: "Departmental level" }
+    correct: c
+    explanation: "Corporate-level strategy decides the overall scope of the firm and which businesses to hold, so it is the widest."
+  - id: 5e330000-0012-4000-8000-000000000012
+    topic_id: 20b42d91-a182-7faa-8374-e5527f874832
+    difficulty: 3
+    stem: "Business policy is best described as"
+    options:
+      - { id: a, text: "a one-time statutory filing" }
+      - { id: b, text: "a guide that frames decision-making in line with the objectives" }
+      - { id: c, text: "a record of past losses" }
+      - { id: d, text: "a list of retired employees" }
+    correct: b
+    explanation: "Policies are general guidelines that channel managers' decisions towards the organisation's objectives."
+  - id: 5e330000-0012-4000-8000-000000000013
+    topic_id: ade4d509-a407-7c3f-8b98-380fcd62fd85
+    difficulty: 1
+    stem: "Which tool classifies business units using market growth rate and relative market share?"
+    options:
+      - { id: a, text: "Balance sheet" }
+      - { id: b, text: "Cash flow statement" }
+      - { id: c, text: "Trial balance" }
+      - { id: d, text: "BCG matrix" }
+    correct: d
+    explanation: "The Boston Consulting Group matrix plots units on market growth rate against relative market share."
+  - id: 5e330000-0012-4000-8000-000000000014
+    topic_id: ade4d509-a407-7c3f-8b98-380fcd62fd85
+    difficulty: 2
+    stem: "In the BCG matrix, a business with high market growth but low relative market share is called a"
+    options:
+      - { id: a, text: "question mark" }
+      - { id: b, text: "cash cow" }
+      - { id: c, text: "dog" }
+      - { id: d, text: "star" }
+    correct: a
+    explanation: "Question marks operate in high-growth markets but hold a low share, so they need heavy investment to succeed."
+  - id: 5e330000-0012-4000-8000-000000000015
+    topic_id: ade4d509-a407-7c3f-8b98-380fcd62fd85
+    difficulty: 3
+    stem: "A business with high relative market share in a low-growth market is known in the BCG matrix as a"
+    options:
+      - { id: a, text: "star" }
+      - { id: b, text: "cash cow" }
+      - { id: c, text: "question mark" }
+      - { id: d, text: "dog" }
+    correct: b
+    explanation: "A cash cow earns more cash than it needs for its own growth, because the market is mature and its share is high."
+  - id: 5e330000-0012-4000-8000-000000000016
+    topic_id: cc7a6147-07b1-736b-8e67-f23fa1c172ab
+    difficulty: 1
+    stem: "Which of the following is a generic competitive strategy of Porter?"
+    options:
+      - { id: a, text: "Cost leadership" }
+      - { id: b, text: "Liquidation" }
+      - { id: c, text: "Amalgamation" }
+      - { id: d, text: "Debenture issue" }
+    correct: a
+    explanation: "Porter's generic strategies are cost leadership, differentiation and focus."
+  - id: 5e330000-0012-4000-8000-000000000017
+    topic_id: cc7a6147-07b1-736b-8e67-f23fa1c172ab
+    difficulty: 2
+    stem: "A firm that aims to be the lowest-cost producer in its industry follows"
+    options:
+      - { id: a, text: "a differentiation strategy" }
+      - { id: b, text: "a focus strategy" }
+      - { id: c, text: "a cost leadership strategy" }
+      - { id: d, text: "a retrenchment strategy" }
+    correct: c
+    explanation: "Cost leadership means achieving the lowest cost of production and selling at competitive prices."
+  - id: 5e330000-0012-4000-8000-000000000018
+    topic_id: cc7a6147-07b1-736b-8e67-f23fa1c172ab
+    difficulty: 3
+    stem: "A focus strategy is one where the firm"
+    options:
+      - { id: a, text: "sells the same product to every segment" }
+      - { id: b, text: "exits all markets" }
+      - { id: c, text: "merges with every competitor" }
+      - { id: d, text: "concentrates on a narrow market segment" }
+    correct: d
+    explanation: "Under a focus strategy, the firm serves a particular segment, either on cost or on differentiation."
+  - id: 5e330000-0012-4000-8000-000000000019
+    topic_id: d6f30975-5a15-7cfc-80b2-fa58434e4dcc
+    difficulty: 1
+    stem: "Diversification means a firm"
+    options:
+      - { id: a, text: "enters new products or new businesses" }
+      - { id: b, text: "stops all production" }
+      - { id: c, text: "reduces its share capital" }
+      - { id: d, text: "changes its auditor" }
+    correct: a
+    explanation: "Diversification is a growth strategy in which the firm adds new products or businesses beyond its existing ones."
+  - id: 5e330000-0012-4000-8000-000000000020
+    topic_id: d6f30975-5a15-7cfc-80b2-fa58434e4dcc
+    difficulty: 2
+    stem: "In Ansoff's matrix, selling new products in existing markets is called"
+    options:
+      - { id: a, text: "market penetration" }
+      - { id: b, text: "product development" }
+      - { id: c, text: "market development" }
+      - { id: d, text: "diversification" }
+    correct: b
+    explanation: "Product development means new products for existing markets; diversification means both are new."
+  - id: 5e330000-0012-4000-8000-000000000021
+    topic_id: d6f30975-5a15-7cfc-80b2-fa58434e4dcc
+    difficulty: 3
+    stem: "Related diversification refers to adding a business that"
+    options:
+      - { id: a, text: "has no link with existing businesses" }
+      - { id: b, text: "has value-chain or technology links with existing businesses" }
+      - { id: c, text: "is owned by the government" }
+      - { id: d, text: "is located only abroad" }
+    correct: b
+    explanation: "In related diversification the new business shares markets, technology or other linkages with the present ones, which can create synergy."
+  - id: 5e330000-0012-4000-8000-000000000022
+    topic_id: d1e71c82-2eae-7db6-83a2-2ddb2c8f8ce9
+    difficulty: 1
+    stem: "Which of the following is a source of long-term funds for a company?"
+    options:
+      - { id: a, text: "Equity share capital" }
+      - { id: b, text: "Outstanding wages" }
+      - { id: c, text: "Trade credit for 30 days" }
+      - { id: d, text: "Bank overdraft for a week" }
+    correct: a
+    explanation: "Equity share capital is permanent capital, so it is a long-term source of funds."
+  - id: 5e330000-0012-4000-8000-000000000023
+    topic_id: d1e71c82-2eae-7db6-83a2-2ddb2c8f8ce9
+    difficulty: 2
+    stem: "Which of these is an internal source of corporate funding?"
+    options:
+      - { id: a, text: "Public issue of shares" }
+      - { id: b, text: "Term loan from a bank" }
+      - { id: c, text: "Retained earnings" }
+      - { id: d, text: "Issue of debentures" }
+    correct: c
+    explanation: "Retained earnings are profits kept in the business, so they are generated internally."
+  - id: 5e330000-0012-4000-8000-000000000024
+    topic_id: d1e71c82-2eae-7db6-83a2-2ddb2c8f8ce9
+    difficulty: 3
+    stem: "Commercial paper is best described as"
+    options:
+      - { id: a, text: "a long-term secured bond" }
+      - { id: b, text: "a share with voting rights" }
+      - { id: c, text: "a government savings certificate" }
+      - { id: d, text: "a short-term unsecured money market instrument issued by companies" }
+    correct: d
+    explanation: "Commercial paper is an unsecured promissory note issued by companies to raise short-term funds."
+  - id: 5e330000-0012-4000-8000-000000000025
+    topic_id: 1259ca55-4098-7013-81e2-d6fd6726e438
+    difficulty: 1
+    stem: "An initial public offer (IPO) is the first time a company"
+    options:
+      - { id: a, text: "offers its shares to the public" }
+      - { id: b, text: "pays a dividend" }
+      - { id: c, text: "files its income tax return" }
+      - { id: d, text: "appoints an auditor" }
+    correct: a
+    explanation: "An IPO is the first sale of a company's shares to the public, after which it can list on a stock exchange."
+  - id: 5e330000-0012-4000-8000-000000000026
+    topic_id: 1259ca55-4098-7013-81e2-d6fd6726e438
+    difficulty: 2
+    stem: "A rights issue is an offer of new shares to"
+    options:
+      - { id: a, text: "the general public only" }
+      - { id: b, text: "existing shareholders in proportion to their holding" }
+      - { id: c, text: "foreign investors only" }
+      - { id: d, text: "debenture trustees" }
+    correct: b
+    explanation: "In a rights issue, existing shareholders get the first right to subscribe in proportion to their current holdings."
+  - id: 5e330000-0012-4000-8000-000000000027
+    topic_id: 1259ca55-4098-7013-81e2-d6fd6726e438
+    difficulty: 3
+    stem: "Book building is a process of"
+    options:
+      - { id: a, text: "valuing fixed assets" }
+      - { id: b, text: "preparing the annual report" }
+      - { id: c, text: "price discovery through bids within a price band" }
+      - { id: d, text: "winding up a company" }
+    correct: c
+    explanation: "In book building, investors bid within a stated price band and the issue price is discovered from the demand."
+  - id: 5e330000-0012-4000-8000-000000000028
+    topic_id: 130d3b4a-656b-7a0b-8963-b1b568acb6ce
+    difficulty: 1
+    stem: "A debenture is an instrument that"
+    options:
+      - { id: a, text: "gives ownership in the company" }
+      - { id: b, text: "acknowledges a debt of the company" }
+      - { id: c, text: "gives voting rights" }
+      - { id: d, text: "is issued only by banks" }
+    correct: b
+    explanation: "A debenture is a debt instrument; the holder is a creditor of the company, not an owner."
+  - id: 5e330000-0012-4000-8000-000000000029
+    topic_id: 130d3b4a-656b-7a0b-8963-b1b568acb6ce
+    difficulty: 2
+    stem: "A convertible debenture is one that"
+    options:
+      - { id: a, text: "can never be repaid" }
+      - { id: b, text: "is issued only to employees" }
+      - { id: c, text: "carries no interest at all" }
+      - { id: d, text: "can be converted into equity shares as per its terms" }
+    correct: d
+    explanation: "A convertible debenture gives the holder the option, or the obligation, to convert into shares on the stated terms."
+  - id: 5e330000-0012-4000-8000-000000000030
+    topic_id: 130d3b4a-656b-7a0b-8963-b1b568acb6ce
+    difficulty: 3
+    stem: "The role of a debenture trustee is to"
+    options:
+      - { id: a, text: "protect the interests of debenture holders" }
+      - { id: b, text: "audit the accounts of the company" }
+      - { id: c, text: "set the dividend on equity shares" }
+      - { id: d, text: "appoint the directors" }
+    correct: a
+    explanation: "A debenture trustee acts for the debenture holders and oversees that the company honours its obligations."
+  - id: 5e330000-0012-4000-8000-000000000031
+    topic_id: e1317ebb-4ea6-7096-89b7-d53c0558ba10
+    difficulty: 1
+    stem: "The World Bank has its headquarters in"
+    options:
+      - { id: a, text: "Geneva" }
+      - { id: b, text: "Washington, D.C." }
+      - { id: c, text: "Paris" }
+      - { id: d, text: "Tokyo" }
+    correct: b
+    explanation: "The World Bank Group is headquartered in Washington, D.C., United States."
+  - id: 5e330000-0012-4000-8000-000000000032
+    topic_id: e1317ebb-4ea6-7096-89b7-d53c0558ba10
+    difficulty: 2
+    stem: "The International Finance Corporation (IFC) mainly lends to and invests in"
+    options:
+      - { id: a, text: "central banks" }
+      - { id: b, text: "individual pensioners" }
+      - { id: c, text: "the private sector in developing countries" }
+      - { id: d, text: "religious trusts" }
+    correct: c
+    explanation: "IFC, a member of the World Bank Group, focuses on private-sector investment in developing countries."
+  - id: 5e330000-0012-4000-8000-000000000033
+    topic_id: e1317ebb-4ea6-7096-89b7-d53c0558ba10
+    difficulty: 3
+    stem: "The Asian Development Bank has its headquarters in"
+    options:
+      - { id: a, text: "Singapore" }
+      - { id: b, text: "Bangkok" }
+      - { id: c, text: "Beijing" }
+      - { id: d, text: "Manila" }
+    correct: d
+    explanation: "The Asian Development Bank is headquartered in Manila, Philippines."
+  - id: 5e330000-0012-4000-8000-000000000034
+    topic_id: 1c39a281-131e-7938-8b9a-3d5698060251
+    difficulty: 1
+    stem: "Foreign exchange transactions in India are regulated mainly under the"
+    options:
+      - { id: a, text: "Foreign Exchange Management Act, 1999" }
+      - { id: b, text: "Indian Contract Act, 1872" }
+      - { id: c, text: "Sale of Goods Act, 1930" }
+      - { id: d, text: "Negotiable Instruments Act, 1881" }
+    correct: a
+    explanation: "FEMA, 1999 is the law that governs foreign exchange transactions and cross-border capital flows in India."
+  - id: 5e330000-0012-4000-8000-000000000035
+    topic_id: 1c39a281-131e-7938-8b9a-3d5698060251
+    difficulty: 2
+    stem: "American Depository Receipts (ADRs) are issued for listing in the"
+    options:
+      - { id: a, text: "United Kingdom" }
+      - { id: b, text: "United States" }
+      - { id: c, text: "Japan" }
+      - { id: d, text: "Germany" }
+    correct: b
+    explanation: "ADRs are depository receipts traded in the United States against shares of a foreign company."
+  - id: 5e330000-0012-4000-8000-000000000036
+    topic_id: 1c39a281-131e-7938-8b9a-3d5698060251
+    difficulty: 3
+    stem: "Foreign Currency Convertible Bonds (FCCBs) are bonds that are"
+    options:
+      - { id: a, text: "issued in rupees and never convertible" }
+      - { id: b, text: "issued only by foreign governments" }
+      - { id: c, text: "issued in foreign currency and convertible into shares" }
+      - { id: d, text: "interest-free deposits from relatives" }
+    correct: c
+    explanation: "FCCBs are debt instruments of an Indian company denominated in foreign currency, convertible into its shares."
+  - id: 5e330000-0012-4000-8000-000000000037
+    topic_id: 961fcdd3-5cee-70c6-8d3e-9c7daf6b0a7d
+    difficulty: 1
+    stem: "The lead manager of a public issue is usually a"
+    options:
+      - { id: a, text: "merchant banker" }
+      - { id: b, text: "chartered engineer" }
+      - { id: c, text: "income tax officer" }
+      - { id: d, text: "court bailiff" }
+    correct: a
+    explanation: "A SEBI-registered merchant banker manages the issue as lead manager."
+  - id: 5e330000-0012-4000-8000-000000000038
+    topic_id: 961fcdd3-5cee-70c6-8d3e-9c7daf6b0a7d
+    difficulty: 2
+    stem: "An underwriter in a public issue agrees to"
+    options:
+      - { id: a, text: "audit the books of the issuer" }
+      - { id: b, text: "subscribe to shares not taken up by the public" }
+      - { id: c, text: "fix the face value by law" }
+      - { id: d, text: "sue defaulting investors" }
+    correct: b
+    explanation: "Underwriting is an assurance that any unsubscribed portion of the issue will be bought by the underwriter."
+  - id: 5e330000-0012-4000-8000-000000000039
+    topic_id: 961fcdd3-5cee-70c6-8d3e-9c7daf6b0a7d
+    difficulty: 3
+    stem: "The Registrar to an issue is mainly responsible for"
+    options:
+      - { id: a, text: "designing the logo of the company" }
+      - { id: b, text: "negotiating the price with the stock exchange" }
+      - { id: c, text: "handling applications, allotment and refunds" }
+      - { id: d, text: "valuing the assets of the issuer" }
+    correct: c
+    explanation: "The Registrar processes applications, finalises allotment records and arranges refunds to unsuccessful applicants."
+  - id: 5e330000-0012-4000-8000-000000000040
+    topic_id: 050ab1c7-4189-74a5-8e3f-e5198ec8ee77
+    difficulty: 1
+    stem: "Net Present Value (NPV) of a project is the present value of cash inflows"
+    options:
+      - { id: a, text: "plus the present value of cash outflows" }
+      - { id: b, text: "multiplied by the tax rate" }
+      - { id: c, text: "divided by the number of years" }
+      - { id: d, text: "minus the present value of cash outflows" }
+    correct: d
+    explanation: "NPV equals the discounted inflows less the discounted outflows, including the initial investment."
+  - id: 5e330000-0012-4000-8000-000000000041
+    topic_id: 050ab1c7-4189-74a5-8e3f-e5198ec8ee77
+    difficulty: 2
+    stem: "Under the NPV rule, a project should normally be accepted when its NPV is"
+    options:
+      - { id: a, text: "positive" }
+      - { id: b, text: "negative" }
+      - { id: c, text: "below the cost of capital" }
+      - { id: d, text: "undefined" }
+    correct: a
+    explanation: "A positive NPV means the project earns more than the required return, so it adds value."
+  - id: 5e330000-0012-4000-8000-000000000042
+    topic_id: 050ab1c7-4189-74a5-8e3f-e5198ec8ee77
+    difficulty: 3
+    stem: "The Internal Rate of Return (IRR) is the discount rate at which"
+    options:
+      - { id: a, text: "the payback period is one year" }
+      - { id: b, text: "NPV of the project is zero" }
+      - { id: c, text: "profit is maximum" }
+      - { id: d, text: "the tax liability is nil" }
+    correct: b
+    explanation: "IRR is defined as the rate that makes the present value of inflows equal to the present value of outflows, so NPV is zero."
+  - id: 5e330000-0012-4000-8000-000000000043
+    topic_id: 8a225969-4b49-7903-8798-538dfd6c6e3d
+    difficulty: 1
+    stem: "A merger is a combination in which"
+    options:
+      - { id: a, text: "a company is wound up with no assets" }
+      - { id: b, text: "two or more companies combine into one entity" }
+      - { id: c, text: "a company buys back its debentures" }
+      - { id: d, text: "a director resigns" }
+    correct: b
+    explanation: "In a merger, two or more companies unite and operate as one entity."
+  - id: 5e330000-0012-4000-8000-000000000044
+    topic_id: 8a225969-4b49-7903-8798-538dfd6c6e3d
+    difficulty: 2
+    stem: "A demerger involves"
+    options:
+      - { id: a, text: "closing all branches" }
+      - { id: b, text: "buying shares from the market" }
+      - { id: c, text: "transferring one or more undertakings of a company to another company" }
+      - { id: d, text: "issuing bonus shares" }
+    correct: c
+    explanation: "In a demerger, a company transfers part of its business to another, usually a new resulting company."
+  - id: 5e330000-0012-4000-8000-000000000045
+    topic_id: 8a225969-4b49-7903-8798-538dfd6c6e3d
+    difficulty: 3
+    stem: "A slump sale is a transfer of an undertaking"
+    options:
+      - { id: a, text: "for a lump sum consideration without values assigned to individual assets and liabilities" }
+      - { id: b, text: "for free" }
+      - { id: c, text: "only to the government" }
+      - { id: d, text: "item by item at separate prices" }
+    correct: a
+    explanation: "Section 2(42C) of the Income-tax Act treats a slump sale as a transfer of an undertaking for a lump sum without item-wise values."
+  - id: 5e330000-0012-4000-8000-000000000046
+    topic_id: 46bf0738-fe08-7bf4-85a8-27f511007095
+    difficulty: 1
+    stem: "In an acquisition, the acquirer"
+    options:
+      - { id: a, text: "loses all its assets" }
+      - { id: b, text: "gains control over the target company" }
+      - { id: c, text: "becomes an employee of the target" }
+      - { id: d, text: "must liquidate the target" }
+    correct: b
+    explanation: "An acquisition gives the acquirer control over the target company or its business."
+  - id: 5e330000-0012-4000-8000-000000000047
+    topic_id: 46bf0738-fe08-7bf4-85a8-27f511007095
+    difficulty: 2
+    stem: "A takeover that the management of the target company opposes is called"
+    options:
+      - { id: a, text: "a friendly takeover" }
+      - { id: b, text: "a voluntary winding up" }
+      - { id: c, text: "a hostile takeover" }
+      - { id: d, text: "a bonus issue" }
+    correct: c
+    explanation: "A hostile takeover proceeds against the wishes of the target's management or board."
+  - id: 5e330000-0012-4000-8000-000000000048
+    topic_id: 46bf0738-fe08-7bf4-85a8-27f511007095
+    difficulty: 3
+    stem: "Under the SEBI (SAST) Regulations, 2011, an open offer is triggered when an acquirer's voting rights in a listed company reach"
+    options:
+      - { id: a, text: "5 per cent" }
+      - { id: b, text: "10 per cent" }
+      - { id: c, text: "15 per cent" }
+      - { id: d, text: "25 per cent" }
+    correct: d
+    explanation: "The SAST Regulations require a mandatory open offer when the acquirer crosses 25 per cent of the voting rights."
+  - id: 5e330000-0012-4000-8000-000000000050
+    topic_id: 11f8ac9d-503b-7745-809b-3176725a0a11
+    difficulty: 2
+    stem: "A merger between two companies in the same line of business is called"
+    options:
+      - { id: a, text: "a conglomerate merger" }
+      - { id: b, text: "a horizontal merger" }
+      - { id: c, text: "a vertical merger" }
+      - { id: d, text: "a reverse merger of unrelated firms" }
+    correct: b
+    explanation: "Companies in the same industry that combine undergo a horizontal merger."
+  - id: 5e330000-0012-4000-8000-000000000051
+    topic_id: 11f8ac9d-503b-7745-809b-3176725a0a11
+    difficulty: 3
+    stem: "A conglomerate merger is a combination of companies that"
+    options:
+      - { id: a, text: "are competitors in the same market" }
+      - { id: b, text: "are in a supplier and buyer relationship" }
+      - { id: c, text: "operate in unrelated businesses" }
+      - { id: d, text: "are both wholly owned subsidiaries of one parent" }
+    correct: c
+    explanation: "Conglomerate mergers join firms with unrelated activities, unlike horizontal or vertical mergers."
+  - id: 5e330000-0012-4000-8000-000000000052
+    topic_id: 6f08f1e7-b4d1-757d-87d2-7f51d8c128ec
+    difficulty: 1
+    stem: "Due diligence in an M&A transaction means"
+    options:
+      - { id: a, text: "a legal, financial and commercial investigation of the target" }
+      - { id: b, text: "paying the purchase price" }
+      - { id: c, text: "publishing the annual report" }
+      - { id: d, text: "closing the target's bank accounts" }
+    correct: a
+    explanation: "Due diligence is the careful examination of the target's affairs before the deal is concluded."
+  - id: 5e330000-0012-4000-8000-000000000053
+    topic_id: 6f08f1e7-b4d1-757d-87d2-7f51d8c128ec
+    difficulty: 2
+    stem: "The share exchange ratio (swap ratio) in a merger shows"
+    options:
+      - { id: a, text: "the tax rate on the deal" }
+      - { id: b, text: "the number of directors on the new board" }
+      - { id: c, text: "the number of days to close the deal" }
+      - { id: d, text: "how many shares of the acquirer are issued for each share of the target" }
+    correct: d
+    explanation: "The swap ratio states the number of acquirer shares given in exchange for each target share."
+  - id: 5e330000-0012-4000-8000-000000000054
+    topic_id: 6f08f1e7-b4d1-757d-87d2-7f51d8c128ec
+    difficulty: 3
+    stem: "A term sheet or letter of intent in an M&A deal typically"
+    options:
+      - { id: a, text: "records the key terms the parties intend to agree before definitive agreements" }
+      - { id: b, text: "replaces the court order" }
+      - { id: c, text: "is a final tax assessment" }
+      - { id: d, text: "is the audited balance sheet" }
+    correct: a
+    explanation: "A term sheet or letter of intent sets out the main commercial terms before the detailed agreements are signed."
+  - id: 5e330000-0012-4000-8000-000000000055
+    topic_id: caa33a65-64f1-7a16-813f-99ec9639a7b2
+    difficulty: 1
+    stem: "In an amalgamation, the transferor company is the company that"
+    options:
+      - { id: a, text: "continues and acquires the other" }
+      - { id: b, text: "merges into another and ceases to exist" }
+      - { id: c, text: "audits the scheme" }
+      - { id: d, text: "gives court approval" }
+    correct: b
+    explanation: "The transferor company transfers its undertaking to the transferee and is dissolved without winding up."
+  - id: 5e330000-0012-4000-8000-000000000056
+    topic_id: caa33a65-64f1-7a16-813f-99ec9639a7b2
+    difficulty: 2
+    stem: "The document that sets out the terms of a merger for approval by shareholders, creditors and the Tribunal is the"
+    options:
+      - { id: a, text: "scheme of amalgamation" }
+      - { id: b, text: "share certificate" }
+      - { id: c, text: "debenture trust deed" }
+      - { id: d, text: "auditor's engagement letter" }
+    correct: a
+    explanation: "The scheme of amalgamation contains the terms and is placed before members, creditors and the NCLT for approval."
+  - id: 5e330000-0012-4000-8000-000000000057
+    topic_id: caa33a65-64f1-7a16-813f-99ec9639a7b2
+    difficulty: 3
+    stem: "In a scheme of merger, the 'appointed date' is"
+    options:
+      - { id: a, text: "the date of the court's final hearing" }
+      - { id: b, text: "the date the first notice is sent" }
+      - { id: c, text: "the date from which the scheme takes effect for accounting and transfer" }
+      - { id: d, text: "the date of the next annual general meeting" }
+    correct: c
+    explanation: "The appointed date is the stated date from which the transfer of the undertaking is treated as taking effect."
+  - id: 5e330000-0012-4000-8000-000000000058
+    topic_id: 84cea981-54c6-7f97-8aaa-71bae81a569f
+    difficulty: 1
+    stem: "Which Indian Accounting Standard deals with business combinations?"
+    options:
+      - { id: a, text: "Ind AS 2" }
+      - { id: b, text: "Ind AS 16" }
+      - { id: c, text: "Ind AS 103" }
+      - { id: d, text: "Ind AS 7" }
+    correct: c
+    explanation: "Ind AS 103 is the standard on Business Combinations."
+  - id: 5e330000-0012-4000-8000-000000000059
+    topic_id: 84cea981-54c6-7f97-8aaa-71bae81a569f
+    difficulty: 2
+    stem: "Ind AS 103 requires business combinations to be accounted for using the"
+    options:
+      - { id: a, text: "pooling of interests method" }
+      - { id: b, text: "cash basis" }
+      - { id: c, text: "equity method only" }
+      - { id: d, text: "acquisition method" }
+    correct: d
+    explanation: "Ind AS 103 prescribes the acquisition method, in which the acquirer recognises assets and liabilities at fair value."
+  - id: 5e330000-0012-4000-8000-000000000060
+    topic_id: 84cea981-54c6-7f97-8aaa-71bae81a569f
+    difficulty: 3
+    stem: "Goodwill arises in an acquisition when the consideration transferred is"
+    options:
+      - { id: a, text: "greater than the fair value of net identifiable assets acquired" }
+      - { id: b, text: "less than the fair value of net identifiable assets" }
+      - { id: c, text: "paid in cash only" }
+      - { id: d, text: "equal to the face value of shares" }
+    correct: a
+    explanation: "The excess of consideration over the fair value of net identifiable assets is recognised as goodwill."
+  - id: 5e330000-0012-4000-8000-000000000061
+    topic_id: a7d82b92-718c-7741-8aab-c406fd0854ca
+    difficulty: 1
+    stem: "Amalgamation is defined in which section of the Income-tax Act, 1961?"
+    options:
+      - { id: a, text: "Section 80C" }
+      - { id: b, text: "Section 2(1B)" }
+      - { id: c, text: "Section 194" }
+      - { id: d, text: "Section 139" }
+    correct: b
+    explanation: "Section 2(1B) defines amalgamation for the purposes of the Income-tax Act."
+  - id: 5e330000-0012-4000-8000-000000000062
+    topic_id: a7d82b92-718c-7741-8aab-c406fd0854ca
+    difficulty: 2
+    stem: "Demerger is defined in which section of the Income-tax Act, 1961?"
+    options:
+      - { id: a, text: "Section 2(19AA)" }
+      - { id: b, text: "Section 10(2)" }
+      - { id: c, text: "Section 44AB" }
+      - { id: d, text: "Section 115BAA" }
+    correct: a
+    explanation: "Section 2(19AA) defines demerger in relation to companies."
+  - id: 5e330000-0012-4000-8000-000000000063
+    topic_id: a7d82b92-718c-7741-8aab-c406fd0854ca
+    difficulty: 3
+    stem: "For an amalgamation to be tax neutral under section 2(1B), shareholders holding at least what portion in value of the shares of the amalgamating company must become shareholders of the amalgamated company?"
+    options:
+      - { id: a, text: "Fifty per cent" }
+      - { id: b, text: "Ninety per cent" }
+      - { id: c, text: "Seventy-five per cent" }
+      - { id: d, text: "Ten per cent" }
+    correct: c
+    explanation: "Section 2(1B) requires shareholders holding not less than three-fourths in value of the shares to become shareholders of the amalgamated company."
+  - id: 5e330000-0012-4000-8000-000000000064
+    topic_id: 5caa91a8-4fc1-7306-8fe8-89920648d3bf
+    difficulty: 1
+    stem: "Which body regulates combinations such as mergers and acquisitions that may harm competition in India?"
+    options:
+      - { id: a, text: "Competition Commission of India" }
+      - { id: b, text: "Election Commission of India" }
+      - { id: c, text: "Central Vigilance Commission" }
+      - { id: d, text: "Finance Commission" }
+    correct: a
+    explanation: "The Competition Commission of India examines combinations under the Competition Act."
+  - id: 5e330000-0012-4000-8000-000000000065
+    topic_id: 5caa91a8-4fc1-7306-8fe8-89920648d3bf
+    difficulty: 2
+    stem: "Combinations are regulated in India under the"
+    options:
+      - { id: a, text: "Competition Act, 2002" }
+      - { id: b, text: "Partnership Act, 1932" }
+      - { id: c, text: "Sale of Goods Act, 1930" }
+      - { id: d, text: "Consumer Protection Act, 2019" }
+    correct: a
+    explanation: "Sections 5 and 6 of the Competition Act, 2002 deal with combinations and their regulation."
+  - id: 5e330000-0012-4000-8000-000000000066
+    topic_id: 5caa91a8-4fc1-7306-8fe8-89920648d3bf
+    difficulty: 3
+    stem: "Which section of the Competition Act, 2002 defines 'combinations'?"
+    options:
+      - { id: a, text: "Section 3" }
+      - { id: b, text: "Section 4" }
+      - { id: c, text: "Section 5" }
+      - { id: d, text: "Section 19" }
+    correct: c
+    explanation: "Section 5 sets out the acquisitions, mergers and amalgamations that count as combinations by asset and turnover thresholds."
+  - id: 5e330000-0012-4000-8000-000000000067
+    topic_id: c382ce9b-052f-73bb-8c58-169dac34c19f
+    difficulty: 1
+    stem: "Schemes of compromise, arrangement and amalgamation are dealt with in the Companies Act, 2013 under"
+    options:
+      - { id: a, text: "Sections 1 to 5" }
+      - { id: b, text: "Sections 230 to 232" }
+      - { id: c, text: "Sections 400 to 410" }
+      - { id: d, text: "Sections 100 to 105" }
+    correct: b
+    explanation: "Sections 230 to 232 of the Companies Act, 2013 govern compromises, arrangements and amalgamations."
+  - id: 5e330000-0012-4000-8000-000000000068
+    topic_id: c382ce9b-052f-73bb-8c58-169dac34c19f
+    difficulty: 2
+    stem: "A scheme of merger under sections 230 to 232 is sanctioned by the"
+    options:
+      - { id: a, text: "Reserve Bank of India" }
+      - { id: b, text: "Registrar of Companies alone" }
+      - { id: c, text: "Supreme Court directly" }
+      - { id: d, text: "National Company Law Tribunal" }
+    correct: d
+    explanation: "The NCLT sanctions such schemes after the required meetings and notices."
+  - id: 5e330000-0012-4000-8000-000000000069
+    topic_id: c382ce9b-052f-73bb-8c58-169dac34c19f
+    difficulty: 3
+    stem: "For a scheme to be approved at a meeting of members or creditors, what majority is required?"
+    options:
+      - { id: a, text: "Simple majority in number only" }
+      - { id: b, text: "A majority in number representing three-fourths in value of those voting" }
+      - { id: c, text: "Unanimity of all members" }
+      - { id: d, text: "One-fourth in value" }
+    correct: b
+    explanation: "Section 230(6) requires a majority in number representing three-fourths in value of those present and voting."
+  - id: 5e330000-0012-4000-8000-000000000070
+    topic_id: 1785a8a2-3284-78fd-8ed7-dda591706618
+    difficulty: 1
+    stem: "Fast track mergers are provided for in which section of the Companies Act, 2013?"
+    options:
+      - { id: a, text: "Section 233" }
+      - { id: b, text: "Section 12" }
+      - { id: c, text: "Section 73" }
+      - { id: d, text: "Section 149" }
+    correct: a
+    explanation: "Section 233 provides the simplified fast track procedure for certain mergers."
+  - id: 5e330000-0012-4000-8000-000000000071
+    topic_id: 1785a8a2-3284-78fd-8ed7-dda591706618
+    difficulty: 2
+    stem: "Which of these may use the fast track merger procedure?"
+    options:
+      - { id: a, text: "Two large listed banks" }
+      - { id: b, text: "A holding company and its wholly owned subsidiary" }
+      - { id: c, text: "Any two foreign companies" }
+      - { id: d, text: "A company and its competitor of equal size" }
+    correct: b
+    explanation: "Section 233 covers mergers between two or more small companies and between a holding company and its wholly owned subsidiary."
+  - id: 5e330000-0012-4000-8000-000000000072
+    topic_id: 1785a8a2-3284-78fd-8ed7-dda591706618
+    difficulty: 3
+    stem: "Under the fast track procedure, the scheme must be approved by members holding at least what share of total shares?"
+    options:
+      - { id: a, text: "51 per cent" }
+      - { id: b, text: "60 per cent" }
+      - { id: c, text: "75 per cent" }
+      - { id: d, text: "90 per cent" }
+    correct: d
+    explanation: "Section 233 requires approval of members holding at least ninety per cent of the total number of shares."
+  - id: 5e330000-0012-4000-8000-000000000073
+    topic_id: 090a6ea3-a95f-710d-851c-c350e097ebee
+    difficulty: 1
+    stem: "Mergers between Indian and foreign companies are covered by which section of the Companies Act, 2013?"
+    options:
+      - { id: a, text: "Section 234" }
+      - { id: b, text: "Section 2" }
+      - { id: c, text: "Section 56" }
+      - { id: d, text: "Section 90" }
+    correct: a
+    explanation: "Section 234 deals with mergers and amalgamations between Indian companies and companies incorporated outside India."
+  - id: 5e330000-0012-4000-8000-000000000074
+    topic_id: 090a6ea3-a95f-710d-851c-c350e097ebee
+    difficulty: 2
+    stem: "A cross border merger under section 234 needs prior approval of the"
+    options:
+      - { id: a, text: "Election Commission" }
+      - { id: b, text: "Reserve Bank of India" }
+      - { id: c, text: "Press Council" }
+      - { id: d, text: "State Governor" }
+    correct: b
+    explanation: "Section 234 requires the prior approval of the Reserve Bank of India for such mergers."
+  - id: 5e330000-0012-4000-8000-000000000075
+    topic_id: 090a6ea3-a95f-710d-851c-c350e097ebee
+    difficulty: 3
+    stem: "An 'inbound merger' is one in which"
+    options:
+      - { id: a, text: "an Indian company merges into a foreign company" }
+      - { id: b, text: "two Indian companies merge" }
+      - { id: c, text: "a foreign company merges into an Indian company" }
+      - { id: d, text: "a company merges with its auditor" }
+    correct: c
+    explanation: "In an inbound merger the resultant company is an Indian company, as the foreign company merges into it."
+  - id: 5e330000-0012-4000-8000-000000000076
+    topic_id: 4ce5448c-b506-7c7a-8fa7-1d02d4afd022
+    difficulty: 1
+    stem: "Business valuation is the process of"
+    options:
+      - { id: a, text: "determining the economic worth of a business" }
+      - { id: b, text: "registering a trademark" }
+      - { id: c, text: "preparing a company's logo" }
+      - { id: d, text: "selecting an auditor" }
+    correct: a
+    explanation: "Valuation estimates what a business or asset is worth."
+  - id: 5e330000-0012-4000-8000-000000000077
+    topic_id: 4ce5448c-b506-7c7a-8fa7-1d02d4afd022
+    difficulty: 2
+    stem: "A 'going concern' assumption in valuation means the business"
+    options:
+      - { id: a, text: "will be closed next month" }
+      - { id: b, text: "is expected to continue operating in the foreseeable future" }
+      - { id: c, text: "has no assets" }
+      - { id: d, text: "is owned by the government" }
+    correct: b
+    explanation: "Going concern value assumes the business continues to operate rather than being liquidated."
+  - id: 5e330000-0012-4000-8000-000000000078
+    topic_id: 4ce5448c-b506-7c7a-8fa7-1d02d4afd022
+    difficulty: 3
+    stem: "Under the Companies Act, 2013, valuations required under the Act are to be done by"
+    options:
+      - { id: a, text: "any relative of a director" }
+      - { id: b, text: "the company secretary alone" }
+      - { id: c, text: "a registered valuer" }
+      - { id: d, text: "the Registrar of Companies" }
+    correct: c
+    explanation: "Section 247 requires valuation by a registered valuer appointed by the audit committee or the Board."
+  - id: 5e330000-0012-4000-8000-000000000079
+    topic_id: bdb719e2-ecac-728b-86a4-29191dbc3c21
+    difficulty: 1
+    stem: "The Discounted Cash Flow method values a business by"
+    options:
+      - { id: a, text: "counting its employees" }
+      - { id: b, text: "adding up its office rent" }
+      - { id: c, text: "using its share certificate colour" }
+      - { id: d, text: "discounting expected future cash flows to present value" }
+    correct: d
+    explanation: "DCF finds present value of the cash flows the business is expected to generate."
+  - id: 5e330000-0012-4000-8000-000000000080
+    topic_id: bdb719e2-ecac-728b-86a4-29191dbc3c21
+    difficulty: 2
+    stem: "Net asset value of a business is generally computed as"
+    options:
+      - { id: a, text: "total assets minus total liabilities" }
+      - { id: b, text: "total assets plus total liabilities" }
+      - { id: c, text: "revenue minus tax" }
+      - { id: d, text: "liabilities minus capital" }
+    correct: a
+    explanation: "The asset-based approach values equity as assets less liabilities."
+  - id: 5e330000-0012-4000-8000-000000000081
+    topic_id: bdb719e2-ecac-728b-86a4-29191dbc3c21
+    difficulty: 3
+    stem: "The price-earnings (P/E) ratio is calculated as"
+    options:
+      - { id: a, text: "earnings per share divided by market price" }
+      - { id: b, text: "market price per share divided by earnings per share" }
+      - { id: c, text: "dividend divided by face value" }
+      - { id: d, text: "net profit divided by total assets" }
+    correct: b
+    explanation: "The P/E ratio is the market price per share divided by earnings per share, and is used in relative valuation."
+  - id: 5e330000-0012-4000-8000-000000000082
+    topic_id: 94538e5d-38ad-7cc2-88a2-f7d23904e3e0
+    difficulty: 1
+    stem: "The Insolvency and Bankruptcy Code was enacted in the year"
+    options:
+      - { id: a, text: "2006" }
+      - { id: b, text: "2010" }
+      - { id: c, text: "2016" }
+      - { id: d, text: "2021" }
+    correct: c
+    explanation: "The Insolvency and Bankruptcy Code, 2016 consolidated insolvency laws in India."
+  - id: 5e330000-0012-4000-8000-000000000083
+    topic_id: 94538e5d-38ad-7cc2-88a2-f7d23904e3e0
+    difficulty: 2
+    stem: "The body that regulates insolvency professionals and agencies under the IBC is the"
+    options:
+      - { id: a, text: "Insolvency and Bankruptcy Board of India" }
+      - { id: b, text: "Securities and Exchange Board of India" }
+      - { id: c, text: "Competition Commission of India" }
+      - { id: d, text: "Registrar of Companies" }
+    correct: a
+    explanation: "IBBI is the regulator set up under the Code for insolvency professionals, agencies and information utilities."
+  - id: 5e330000-0012-4000-8000-000000000084
+    topic_id: 94538e5d-38ad-7cc2-88a2-f7d23904e3e0
+    difficulty: 3
+    stem: "The corporate insolvency resolution process is required to be completed within how many days of its commencement, excluding extensions?"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "90 days" }
+      - { id: c, text: "180 days" }
+      - { id: d, text: "365 days" }
+    correct: c
+    explanation: "Section 12 sets a 180-day period for completion, which can be extended once by up to 90 days."
+  - id: 5e330000-0012-4000-8000-000000000085
+    topic_id: 1a48a3d8-7463-7f90-849d-fbef9ff8425c
+    difficulty: 1
+    stem: "A financial creditor may apply to initiate the corporate insolvency resolution process under which section of the IBC?"
+    options:
+      - { id: a, text: "Section 7" }
+      - { id: b, text: "Section 3" }
+      - { id: c, text: "Section 100" }
+      - { id: d, text: "Section 250" }
+    correct: a
+    explanation: "Section 7 allows a financial creditor to file an application on default by the corporate debtor."
+  - id: 5e330000-0012-4000-8000-000000000086
+    topic_id: 1a48a3d8-7463-7f90-849d-fbef9ff8425c
+    difficulty: 2
+    stem: "The minimum amount of default needed to start the corporate insolvency resolution process is"
+    options:
+      - { id: a, text: "Rs 1 lakh" }
+      - { id: b, text: "Rs 10 lakh" }
+      - { id: c, text: "Rs 1 crore" }
+      - { id: d, text: "Rs 100 crore" }
+    correct: c
+    explanation: "Since 2020 the minimum default for initiating CIRP is Rs 1 crore."
+  - id: 5e330000-0012-4000-8000-000000000087
+    topic_id: 1a48a3d8-7463-7f90-849d-fbef9ff8425c
+    difficulty: 3
+    stem: "After an operational creditor delivers a demand notice under section 8, the corporate debtor has how many days to reply or pay?"
+    options:
+      - { id: a, text: "2 days" }
+      - { id: b, text: "10 days" }
+      - { id: c, text: "30 days" }
+      - { id: d, text: "60 days" }
+    correct: b
+    explanation: "Section 8 gives the corporate debtor ten days from receipt of the demand notice to bring a dispute or repay."
+  - id: 5e330000-0012-4000-8000-000000000088
+    topic_id: 319f94b5-0cd4-7240-88b7-82ebb5371fe3
+    difficulty: 1
+    stem: "An interim resolution professional is appointed to"
+    options:
+      - { id: a, text: "take over management of the corporate debtor at the start of CIRP" }
+      - { id: b, text: "serve as a judge of the Tribunal" }
+      - { id: c, text: "collect income tax" }
+      - { id: d, text: "audit the Tribunal's accounts" }
+    correct: a
+    explanation: "The IRP manages the affairs of the corporate debtor from commencement until a resolution professional is appointed."
+  - id: 5e330000-0012-4000-8000-000000000089
+    topic_id: 319f94b5-0cd4-7240-88b7-82ebb5371fe3
+    difficulty: 2
+    stem: "The committee of creditors is constituted by the"
+    options:
+      - { id: a, text: "Registrar of Companies" }
+      - { id: b, text: "interim resolution professional" }
+      - { id: c, text: "Central Government" }
+      - { id: d, text: "stock exchange" }
+    correct: b
+    explanation: "After collating claims, the IRP constitutes the committee of creditors."
+  - id: 5e330000-0012-4000-8000-000000000090
+    topic_id: 319f94b5-0cd4-7240-88b7-82ebb5371fe3
+    difficulty: 3
+    stem: "During the resolution process, the resolution professional is required to run the corporate debtor as"
+    options:
+      - { id: a, text: "a dissolved entity" }
+      - { id: b, text: "a charitable trust" }
+      - { id: c, text: "a foreign branch" }
+      - { id: d, text: "a going concern" }
+    correct: d
+    explanation: "The resolution professional must preserve and manage the corporate debtor's assets and operate it as a going concern."
+  - id: 5e330000-0012-4000-8000-000000000091
+    topic_id: a6710a68-4de1-7549-879b-fe3071c91612
+    difficulty: 1
+    stem: "A resolution plan may provide for"
+    options:
+      - { id: a, text: "restructuring or sale of the corporate debtor's business" }
+      - { id: b, text: "cancelling all creditors' claims by decree of the owner" }
+      - { id: c, text: "stopping the Tribunal" }
+      - { id: d, text: "abolishing audit" }
+    correct: a
+    explanation: "Plans can include merger, restructuring, change of management or sale of assets to revive the debtor."
+  - id: 5e330000-0012-4000-8000-000000000092
+    topic_id: a6710a68-4de1-7549-879b-fe3071c91612
+    difficulty: 2
+    stem: "If no resolution plan is approved within the time limit, the corporate debtor goes into"
+    options:
+      - { id: a, text: "a bonus issue" }
+      - { id: b, text: "liquidation" }
+      - { id: c, text: "fast track merger" }
+      - { id: d, text: "a rights issue" }
+    correct: b
+    explanation: "Failure to approve a plan in time leads the Adjudicating Authority to order liquidation."
+  - id: 5e330000-0012-4000-8000-000000000093
+    topic_id: a6710a68-4de1-7549-879b-fe3071c91612
+    difficulty: 3
+    stem: "Section 29A of the IBC deals with"
+    options:
+      - { id: a, text: "the fees of the Tribunal" }
+      - { id: b, text: "the date of the annual meeting" }
+      - { id: c, text: "persons who are not eligible to submit a resolution plan" }
+      - { id: d, text: "the audit of banks" }
+    correct: c
+    explanation: "Section 29A bars certain persons, such as wilful defaulters, from being resolution applicants."
+  - id: 5e330000-0012-4000-8000-000000000094
+    topic_id: d99e84c7-760d-7f16-8090-bd216a66db27
+    difficulty: 1
+    stem: "The committee of creditors consists of the"
+    options:
+      - { id: a, text: "operational creditors only" }
+      - { id: b, text: "employees only" }
+      - { id: c, text: "shareholders only" }
+      - { id: d, text: "financial creditors of the corporate debtor" }
+    correct: d
+    explanation: "Under section 21, the committee comprises all the financial creditors of the corporate debtor, with limited exceptions."
+  - id: 5e330000-0012-4000-8000-000000000095
+    topic_id: d99e84c7-760d-7f16-8090-bd216a66db27
+    difficulty: 2
+    stem: "A resolution plan needs approval by the committee of creditors with what share of voting?"
+    options:
+      - { id: a, text: "51 per cent" }
+      - { id: b, text: "66 per cent" }
+      - { id: c, text: "90 per cent" }
+      - { id: d, text: "100 per cent" }
+    correct: b
+    explanation: "After the 2018 amendment, section 30(4) requires a vote of 66 per cent of the voting share."
+  - id: 5e330000-0012-4000-8000-000000000096
+    topic_id: d99e84c7-760d-7f16-8090-bd216a66db27
+    difficulty: 3
+    stem: "The first meeting of the committee of creditors must be held within how many days of its constitution?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "30 days" }
+      - { id: c, text: "60 days" }
+      - { id: d, text: "90 days" }
+    correct: a
+    explanation: "Section 22 requires the first meeting within seven days of the committee's constitution."
+  - id: 5e330000-0012-4000-8000-000000000097
+    topic_id: d315fd0c-d28f-705b-87d9-2a4e1e774473
+    difficulty: 1
+    stem: "A resolution plan is submitted by a"
+    options:
+      - { id: a, text: "resolution applicant" }
+      - { id: b, text: "stock broker" }
+      - { id: c, text: "tax inspector" }
+      - { id: d, text: "court clerk" }
+    correct: a
+    explanation: "A person who submits a plan for resolving the corporate debtor is called a resolution applicant."
+  - id: 5e330000-0012-4000-8000-000000000098
+    topic_id: d315fd0c-d28f-705b-87d9-2a4e1e774473
+    difficulty: 2
+    stem: "Once the committee of creditors approves a resolution plan, it is finally approved by the"
+    options:
+      - { id: a, text: "Reserve Bank of India" }
+      - { id: b, text: "Adjudicating Authority (NCLT)" }
+      - { id: c, text: "Registrar of Companies" }
+      - { id: d, text: "Finance Ministry" }
+    correct: b
+    explanation: "Under section 31 the Adjudicating Authority approves the plan, which then binds all stakeholders."
+  - id: 5e330000-0012-4000-8000-000000000099
+    topic_id: d315fd0c-d28f-705b-87d9-2a4e1e774473
+    difficulty: 3
+    stem: "Under section 30(2), a resolution plan must provide for payment of the insolvency resolution process costs"
+    options:
+      - { id: a, text: "after all equity dividends" }
+      - { id: b, text: "only if funds remain" }
+      - { id: c, text: "in priority to the repayment of other debts" }
+      - { id: d, text: "at the end of ten years" }
+    correct: c
+    explanation: "The plan must provide for the insolvency resolution process costs to be paid in priority over other debts."
+  - id: 5e330000-0012-4000-8000-000000000100
+    topic_id: b4ab0e0a-2b9d-7bbd-8ea9-f812f45bb947
+    difficulty: 1
+    stem: "The pre-packaged insolvency resolution process under the IBC is available for"
+    options:
+      - { id: a, text: "large listed banks" }
+      - { id: b, text: "foreign governments" }
+      - { id: c, text: "micro, small and medium enterprises" }
+      - { id: d, text: "individuals only" }
+    correct: c
+    explanation: "The pre-pack process, added in 2021, applies to corporate debtors that are MSMEs."
+  - id: 5e330000-0012-4000-8000-000000000101
+    topic_id: b4ab0e0a-2b9d-7bbd-8ea9-f812f45bb947
+    difficulty: 2
+    stem: "The pre-packaged insolvency resolution process was introduced into the IBC by an amendment in"
+    options:
+      - { id: a, text: "2005" }
+      - { id: b, text: "2021" }
+      - { id: c, text: "1999" }
+      - { id: d, text: "2010" }
+    correct: b
+    explanation: "The Insolvency and Bankruptcy Code (Amendment) Act, 2021 inserted Chapter III-A on pre-packaged insolvency."
+  - id: 5e330000-0012-4000-8000-000000000102
+    topic_id: b4ab0e0a-2b9d-7bbd-8ea9-f812f45bb947
+    difficulty: 3
+    stem: "The pre-packaged insolvency resolution process must be completed within"
+    options:
+      - { id: a, text: "120 days" }
+      - { id: b, text: "30 days" }
+      - { id: c, text: "330 days" }
+      - { id: d, text: "7 days" }
+    correct: a
+    explanation: "Section 54D requires the process to be completed within 120 days of its commencement."
+  - id: 5e330000-0012-4000-8000-000000000103
+    topic_id: c3eaae8f-c2ec-75f2-8ed9-b15170a7969e
+    difficulty: 1
+    stem: "Cross border insolvency deals with insolvency cases in which"
+    options:
+      - { id: a, text: "all assets and creditors are in one village" }
+      - { id: b, text: "only a sole proprietor is involved" }
+      - { id: c, text: "no debt exists" }
+      - { id: d, text: "the debtor has assets or creditors in more than one country" }
+    correct: d
+    explanation: "Cross border insolvency arises when a debtor's assets or creditors are spread across more than one country."
+  - id: 5e330000-0012-4000-8000-000000000104
+    topic_id: c3eaae8f-c2ec-75f2-8ed9-b15170a7969e
+    difficulty: 2
+    stem: "Which sections of the IBC empower the Central Government to enter agreements with foreign countries on insolvency?"
+    options:
+      - { id: a, text: "Sections 234 and 235" }
+      - { id: b, text: "Sections 1 and 2" }
+      - { id: c, text: "Sections 100 and 101" }
+      - { id: d, text: "Sections 300 and 301" }
+    correct: a
+    explanation: "Sections 234 and 235 of the IBC deal with agreements with foreign countries and letters of request."
+  - id: 5e330000-0012-4000-8000-000000000105
+    topic_id: c3eaae8f-c2ec-75f2-8ed9-b15170a7969e
+    difficulty: 3
+    stem: "The UNCITRAL Model Law on Cross-Border Insolvency was adopted in the year"
+    options:
+      - { id: a, text: "1957" }
+      - { id: b, text: "1980" }
+      - { id: c, text: "2005" }
+      - { id: d, text: "1997" }
+    correct: d
+    explanation: "UNCITRAL adopted the Model Law on Cross-Border Insolvency in 1997."
+  - id: 5e330000-0012-4000-8000-000000000106
+    topic_id: 98197832-8283-7c05-83d6-7ca1a85ca340
+    difficulty: 1
+    stem: "A liquidator under the IBC is appointed by the"
+    options:
+      - { id: a, text: "Adjudicating Authority" }
+      - { id: b, text: "Prime Minister" }
+      - { id: c, text: "stock exchange" }
+      - { id: d, text: "local police" }
+    correct: a
+    explanation: "When liquidation is ordered, the Adjudicating Authority appoints the liquidator, usually the resolution professional."
+  - id: 5e330000-0012-4000-8000-000000000107
+    topic_id: 98197832-8283-7c05-83d6-7ca1a85ca340
+    difficulty: 2
+    stem: "Liquidation of a corporate debtor is ordered under which section of the IBC when no plan is approved in time?"
+    options:
+      - { id: a, text: "Section 7" }
+      - { id: b, text: "Section 33" }
+      - { id: c, text: "Section 8" }
+      - { id: d, text: "Section 14" }
+    correct: b
+    explanation: "Section 33 requires the Adjudicating Authority to order liquidation if no plan is approved or the plan is rejected."
+  - id: 5e330000-0012-4000-8000-000000000108
+    topic_id: 98197832-8283-7c05-83d6-7ca1a85ca340
+    difficulty: 3
+    stem: "In the liquidation waterfall under section 53, the first priority is given to"
+    options:
+      - { id: a, text: "equity shareholders" }
+      - { id: b, text: "unsecured creditors" }
+      - { id: c, text: "insolvency resolution process costs and liquidation costs" }
+      - { id: d, text: "the Government's dues" }
+    correct: c
+    explanation: "Section 53 pays insolvency resolution process costs and liquidation costs first, before other claims."
+  - id: 5e330000-0012-4000-8000-000000000109
+    topic_id: a1af44ed-ebb3-76dc-8184-3c97373ec064
+    difficulty: 1
+    stem: "Voluntary liquidation of a corporate person is provided for in which section of the IBC?"
+    options:
+      - { id: a, text: "Section 7" }
+      - { id: b, text: "Section 29A" }
+      - { id: c, text: "Section 33" }
+      - { id: d, text: "Section 59" }
+    correct: d
+    explanation: "Section 59 of the IBC sets out the procedure for voluntary liquidation."
+  - id: 5e330000-0012-4000-8000-000000000110
+    topic_id: a1af44ed-ebb3-76dc-8184-3c97373ec064
+    difficulty: 2
+    stem: "Voluntary liquidation under the IBC requires the directors to make a"
+    options:
+      - { id: a, text: "declaration of solvency" }
+      - { id: b, text: "declaration of bankruptcy" }
+      - { id: c, text: "prospectus" }
+      - { id: d, text: "demand notice" }
+    correct: a
+    explanation: "The directors must declare that the company has no debt, or can pay its debts in full from the proceeds of its assets."
+  - id: 5e330000-0012-4000-8000-000000000111
+    topic_id: a1af44ed-ebb3-76dc-8184-3c97373ec064
+    difficulty: 3
+    stem: "A voluntary liquidation can be started only by a company that"
+    options:
+      - { id: a, text: "has defaulted on its debt" }
+      - { id: b, text: "is able to pay its debts in full" }
+      - { id: c, text: "has been refused registration" }
+      - { id: d, text: "has no members" }
+    correct: b
+    explanation: "Voluntary liquidation is meant for solvent companies, which is why a declaration of solvency is needed."
+  - id: 5e330000-0012-4000-8000-000000000112
+    topic_id: d4d0578b-e82e-75f7-8a44-e50ff243feab
+    difficulty: 1
+    stem: "SARFAESI Act stands for the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act enacted in"
+    options:
+      - { id: a, text: "1982" }
+      - { id: b, text: "1993" }
+      - { id: c, text: "2002" }
+      - { id: d, text: "2013" }
+    correct: c
+    explanation: "The SARFAESI Act was passed in 2002 and lets secured lenders enforce their security without going to court first. The year 1993 is not the year of this Act."
+  - id: 5e330000-0012-4000-8000-000000000113
+    topic_id: d4d0578b-e82e-75f7-8a44-e50ff243feab
+    difficulty: 2
+    stem: "Debts Recovery Tribunals are set up under the"
+    options:
+      - { id: a, text: "Recovery of Debts Due to Banks and Financial Institutions Act, 1993" }
+      - { id: b, text: "Indian Penal Code" }
+      - { id: c, text: "Sale of Goods Act, 1930" }
+      - { id: d, text: "Right to Information Act, 2005" }
+    correct: a
+    explanation: "DRTs were established under the Recovery of Debts Due to Banks and Financial Institutions Act, 1993."
+  - id: 5e330000-0012-4000-8000-000000000114
+    topic_id: d4d0578b-e82e-75f7-8a44-e50ff243feab
+    difficulty: 3
+    stem: "Under section 13(2) of SARFAESI, a secured creditor gives the borrower a notice period of"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "15 days" }
+      - { id: c, text: "60 days" }
+      - { id: d, text: "180 days" }
+    correct: c
+    explanation: "The borrower is given 60 days to discharge liabilities before the secured creditor can enforce the security interest."
+  - id: 5e330000-0012-4000-8000-000000000115
+    topic_id: e513ab2a-7242-7657-8c8a-6572dbd609b8
+    difficulty: 1
+    stem: "Winding up of a company by the Tribunal under the Companies Act, 2013 is ordered by the"
+    options:
+      - { id: a, text: "National Company Law Tribunal" }
+      - { id: b, text: "Securities Appellate Tribunal" }
+      - { id: c, text: "Customs Tribunal" }
+      - { id: d, text: "Lok Adalat" }
+    correct: a
+    explanation: "Under the Act the NCLT is the Tribunal that orders winding up."
+  - id: 5e330000-0012-4000-8000-000000000116
+    topic_id: e513ab2a-7242-7657-8c8a-6572dbd609b8
+    difficulty: 2
+    stem: "Which section of the Companies Act, 2013 lists the circumstances in which a company may be wound up by the Tribunal?"
+    options:
+      - { id: a, text: "Section 2" }
+      - { id: b, text: "Section 271" }
+      - { id: c, text: "Section 12" }
+      - { id: d, text: "Section 149" }
+    correct: b
+    explanation: "Section 271 sets out the grounds for winding up by the Tribunal, such as inability to pay debts."
+  - id: 5e330000-0012-4000-8000-000000000117
+    topic_id: e513ab2a-7242-7657-8c8a-6572dbd609b8
+    difficulty: 3
+    stem: "A company is deemed unable to pay its debts if a creditor is owed more than what sum and a demand remains unpaid for three weeks?"
+    options:
+      - { id: a, text: "Rs 1,000" }
+      - { id: b, text: "Rs 10,000" }
+      - { id: c, text: "Rs 1 lakh" }
+      - { id: d, text: "Rs 1 crore" }
+    correct: c
+    explanation: "Section 271(2) deems a company unable to pay debts where a creditor is owed over Rs 1 lakh and a demand stays unpaid for three weeks."

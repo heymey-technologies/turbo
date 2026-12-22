@@ -1,0 +1,607 @@
+set: r25-ca-foundation-b3
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: b5051b8d-db9d-780c-8de0-e5a8162598c7
+    difficulty: 1
+    stem: "Which of the following lists the four phases of a business cycle?"
+    options:
+      - { id: a, text: "Expansion, peak, contraction, trough" }
+      - { id: b, text: "Boom, bust, tax, loan" }
+      - { id: c, text: "Supply, demand, price, profit" }
+      - { id: d, text: "Saving, lending, borrowing, spending" }
+    correct: a
+    explanation: "A business cycle moves through expansion, peak, contraction (recession) and trough."
+  - topic_id: b5051b8d-db9d-780c-8de0-e5a8162598c7
+    difficulty: 1
+    stem: "The lowest turning point of economic activity in a business cycle is called the"
+    options:
+      - { id: a, text: "Peak" }
+      - { id: b, text: "Boom" }
+      - { id: c, text: "Trough" }
+      - { id: d, text: "Recovery" }
+    correct: c
+    explanation: "The trough is the bottom, after which recovery begins."
+  - topic_id: b5051b8d-db9d-780c-8de0-e5a8162598c7
+    difficulty: 2
+    stem: "During an expansion phase, which of these generally happens?"
+    options:
+      - { id: a, text: "Output and employment fall" }
+      - { id: b, text: "Output and employment rise" }
+      - { id: c, text: "Investment stops" }
+      - { id: d, text: "GDP is constant" }
+    correct: b
+    explanation: "Expansion means rising output, income, employment and investment."
+  - topic_id: b5051b8d-db9d-780c-8de0-e5a8162598c7
+    difficulty: 2
+    stem: "A recession is best described as"
+    options:
+      - { id: a, text: "A significant decline in economic activity spread across the economy" }
+      - { id: b, text: "A rise in the price of one commodity" }
+      - { id: c, text: "A temporary stock market holiday" }
+      - { id: d, text: "A budget deficit" }
+    correct: a
+    explanation: "A recession is a broad fall in output, income and employment lasting for some time."
+  - topic_id: b5051b8d-db9d-780c-8de0-e5a8162598c7
+    difficulty: 2
+    stem: "Inflationary pressure is usually strongest during the"
+    options:
+      - { id: a, text: "Trough" }
+      - { id: b, text: "Depression" }
+      - { id: c, text: "Early contraction" }
+      - { id: d, text: "Boom near the peak" }
+    correct: d
+    explanation: "Near the peak, demand outstrips capacity, so prices tend to rise faster."
+  - topic_id: b5051b8d-db9d-780c-8de0-e5a8162598c7
+    difficulty: 2
+    stem: "Unemployment is generally highest near the"
+    options:
+      - { id: a, text: "Peak" }
+      - { id: b, text: "Trough" }
+      - { id: c, text: "Mid-expansion" }
+      - { id: d, text: "Recovery's end" }
+    correct: b
+    explanation: "At the trough, firms have cut output the most and jobs are scarcest."
+  - topic_id: b5051b8d-db9d-780c-8de0-e5a8162598c7
+    difficulty: 3
+    stem: "To fight a recession, a government following expansionary fiscal policy would"
+    options:
+      - { id: a, text: "Raise taxes and cut spending" }
+      - { id: b, text: "Increase spending or cut taxes" }
+      - { id: c, text: "Freeze all spending" }
+      - { id: d, text: "Ban imports" }
+    correct: b
+    explanation: "More spending or lower taxes raises aggregate demand and helps the economy recover."
+  - topic_id: b5051b8d-db9d-780c-8de0-e5a8162598c7
+    difficulty: 3
+    stem: "To curb inflation during a boom, a central bank would typically"
+    options:
+      - { id: a, text: "Reduce interest rates sharply" }
+      - { id: b, text: "Print more money" }
+      - { id: c, text: "Raise interest rates or reduce the money supply" }
+      - { id: d, text: "Abolish taxes" }
+    correct: c
+    explanation: "Tighter monetary policy makes credit costlier and reduces spending, cooling demand."
+  - topic_id: b5051b8d-db9d-780c-8de0-e5a8162598c7
+    difficulty: 2
+    stem: "Business cycles are best described as"
+    options:
+      - { id: a, text: "Recurrent, but not of fixed length" }
+      - { id: b, text: "Exactly 5 years long" }
+      - { id: c, text: "A one-time event" }
+      - { id: d, text: "Caused only by weather" }
+    correct: a
+    explanation: "Cycles recur, but their duration and intensity vary."
+  - topic_id: b5051b8d-db9d-780c-8de0-e5a8162598c7
+    difficulty: 2
+    stem: "The peak of a business cycle is the point where"
+    options:
+      - { id: a, text: "Activity is lowest" }
+      - { id: b, text: "Activity is highest and a downturn follows" }
+      - { id: c, text: "Prices are zero" }
+      - { id: d, text: "Unemployment is maximum" }
+    correct: b
+    explanation: "The peak is the upper turning point, after which contraction begins."
+  - topic_id: eab0247c-7c23-7e31-8dff-9132bd99d423
+    difficulty: 1
+    stem: "A business owned and run by one person, who bears all the risk, is a"
+    options:
+      - { id: a, text: "Partnership" }
+      - { id: b, text: "Company" }
+      - { id: c, text: "Sole proprietorship" }
+      - { id: d, text: "Co-operative" }
+    correct: c
+    explanation: "A sole proprietor owns, manages and bears the risk of the business with unlimited liability."
+  - topic_id: eab0247c-7c23-7e31-8dff-9132bd99d423
+    difficulty: 2
+    stem: "Which of the following is an aid to trade?"
+    options:
+      - { id: a, text: "Insurance" }
+      - { id: b, text: "Farming" }
+      - { id: c, text: "Mining" }
+      - { id: d, text: "Manufacturing" }
+    correct: a
+    explanation: "Aids to trade such as banking, insurance, transport and warehousing support commerce. Farming and mining are extractive; manufacturing is industry."
+  - topic_id: eab0247c-7c23-7e31-8dff-9132bd99d423
+    difficulty: 2
+    stem: "Agriculture and mining belong to which sector?"
+    options:
+      - { id: a, text: "Secondary" }
+      - { id: b, text: "Tertiary" }
+      - { id: c, text: "Primary" }
+      - { id: d, text: "Quaternary" }
+    correct: c
+    explanation: "The primary sector extracts natural resources. Manufacturing is secondary and services are tertiary."
+  - topic_id: eab0247c-7c23-7e31-8dff-9132bd99d423
+    difficulty: 2
+    stem: "The principle of utmost good faith (uberrimae fidei) is basic to"
+    options:
+      - { id: a, text: "Retail trade" }
+      - { id: b, text: "Contracts of insurance" }
+      - { id: c, text: "Cash sales" }
+      - { id: d, text: "Barter" }
+    correct: b
+    explanation: "In insurance, both parties must disclose all material facts honestly."
+  - topic_id: eab0247c-7c23-7e31-8dff-9132bd99d423
+    difficulty: 2
+    stem: "A crossed cheque can be paid"
+    options:
+      - { id: a, text: "In cash at the counter to anyone" }
+      - { id: b, text: "Only through a bank account" }
+      - { id: c, text: "Only to the drawer" }
+      - { id: d, text: "In kind" }
+    correct: b
+    explanation: "Crossing, with two parallel lines, instructs the bank to pay only into a bank account, adding safety."
+  - topic_id: eab0247c-7c23-7e31-8dff-9132bd99d423
+    difficulty: 3
+    stem: "In sea transport, the document that acts as a receipt and a title to goods is the"
+    options:
+      - { id: a, text: "Bill of lading" }
+      - { id: b, text: "Bill of exchange" }
+      - { id: c, text: "Trade licence" }
+      - { id: d, text: "Debit note" }
+    correct: a
+    explanation: "A bill of lading is issued by the carrier, acknowledges receipt of goods and is a document of title."
+  - topic_id: eab0247c-7c23-7e31-8dff-9132bd99d423
+    difficulty: 2
+    stem: "A co-operative society is run on the principle of"
+    options:
+      - { id: a, text: "One share, one vote" }
+      - { id: b, text: "One member, one vote" }
+      - { id: c, text: "Highest bidder decides" }
+      - { id: d, text: "Owner decides alone" }
+    correct: b
+    explanation: "Voting in co-operatives is democratic and independent of the number of shares held."
+  - topic_id: eab0247c-7c23-7e31-8dff-9132bd99d423
+    difficulty: 2
+    stem: "In a Hindu Undivided Family business, the manager is called the"
+    options:
+      - { id: a, text: "Karta" }
+      - { id: b, text: "Trustee" }
+      - { id: c, text: "Promoter" }
+      - { id: d, text: "Receiver" }
+    correct: a
+    explanation: "The eldest member who manages the family business is the Karta, with unlimited liability."
+  - topic_id: eab0247c-7c23-7e31-8dff-9132bd99d423
+    difficulty: 1
+    stem: "A wholesaler mainly acts as a link between"
+    options:
+      - { id: a, text: "Retailer and consumer" }
+      - { id: b, text: "Manufacturer and retailer" }
+      - { id: c, text: "Bank and customer" }
+      - { id: d, text: "Government and importer" }
+    correct: b
+    explanation: "Wholesalers buy in bulk from producers and sell in smaller lots to retailers."
+  - topic_id: eab0247c-7c23-7e31-8dff-9132bd99d423
+    difficulty: 2
+    stem: "The sector that includes banking, education and transport services is the"
+    options:
+      - { id: a, text: "Primary sector" }
+      - { id: b, text: "Secondary sector" }
+      - { id: c, text: "Tertiary sector" }
+      - { id: d, text: "Informal sector only" }
+    correct: c
+    explanation: "Services such as banking, education and transport form the tertiary sector."
+  - topic_id: 2ec78297-91ae-7db0-8ffe-abaaead50080
+    difficulty: 2
+    stem: "Find the next term: 2, 6, 12, 20, 30, ?"
+    options:
+      - { id: a, text: "36" }
+      - { id: b, text: "40" }
+      - { id: c, text: "44" }
+      - { id: d, text: "42" }
+    correct: d
+    explanation: "The terms are n(n + 1): 1×2, 2×3, 3×4, 4×5, 5×6, so the next is 6×7 = 42."
+  - topic_id: 2ec78297-91ae-7db0-8ffe-abaaead50080
+    difficulty: 1
+    stem: "Find the next term: 3, 6, 12, 24, ?"
+    options:
+      - { id: a, text: "36" }
+      - { id: b, text: "48" }
+      - { id: c, text: "30" }
+      - { id: d, text: "42" }
+    correct: b
+    explanation: "Each term is double the previous one, so 24 × 2 = 48."
+  - topic_id: 2ec78297-91ae-7db0-8ffe-abaaead50080
+    difficulty: 2
+    stem: "If CAT is coded as DBU (each letter moved one step forward), how is DOG coded?"
+    options:
+      - { id: a, text: "EPH" }
+      - { id: b, text: "CNF" }
+      - { id: c, text: "EOH" }
+      - { id: d, text: "DPH" }
+    correct: a
+    explanation: "Move each letter one step forward: D→E, O→P, G→H, giving EPH."
+  - topic_id: 2ec78297-91ae-7db0-8ffe-abaaead50080
+    difficulty: 3
+    stem: "A is the son of B's father's only brother. A is B's"
+    options:
+      - { id: a, text: "Brother" }
+      - { id: b, text: "Cousin" }
+      - { id: c, text: "Uncle" }
+      - { id: d, text: "Nephew" }
+    correct: b
+    explanation: "B's father's brother is B's uncle, and the uncle's son is B's cousin."
+  - topic_id: 2ec78297-91ae-7db0-8ffe-abaaead50080
+    difficulty: 2
+    stem: "A man walks 3 km east and then 4 km north. How far is he from the starting point?"
+    options:
+      - { id: a, text: "7 km" }
+      - { id: b, text: "6 km" }
+      - { id: c, text: "5 km" }
+      - { id: d, text: "1 km" }
+    correct: c
+    explanation: "The two legs are at right angles, so distance = √(3² + 4²) = 5 km."
+  - topic_id: 2ec78297-91ae-7db0-8ffe-abaaead50080
+    difficulty: 2
+    stem: "In a class of 35, Ravi ranks 10th from the top. What is his rank from the bottom?"
+    options:
+      - { id: a, text: "25th" }
+      - { id: b, text: "26th" }
+      - { id: c, text: "24th" }
+      - { id: d, text: "27th" }
+    correct: b
+    explanation: "Rank from bottom = total − rank from top + 1 = 35 − 10 + 1 = 26."
+  - topic_id: 2ec78297-91ae-7db0-8ffe-abaaead50080
+    difficulty: 2
+    stem: "Find the odd one out: 8, 27, 64, 100, 125"
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "125" }
+      - { id: c, text: "27" }
+      - { id: d, text: "100" }
+    correct: d
+    explanation: "8, 27, 64 and 125 are cubes of 2, 3, 4 and 5. 100 is not a perfect cube."
+  - topic_id: 2ec78297-91ae-7db0-8ffe-abaaead50080
+    difficulty: 2
+    stem: "12 : 144 :: 13 : ?"
+    options:
+      - { id: a, text: "156" }
+      - { id: b, text: "169" }
+      - { id: c, text: "196" }
+      - { id: d, text: "144" }
+    correct: b
+    explanation: "144 = 12², so the pattern is the square of the number: 13² = 169."
+  - topic_id: 2ec78297-91ae-7db0-8ffe-abaaead50080
+    difficulty: 3
+    stem: "Statements: All cats are animals. All animals are living beings. Conclusion: All cats are living beings. This conclusion is"
+    options:
+      - { id: a, text: "Definitely false" }
+      - { id: b, text: "Cannot be determined" }
+      - { id: c, text: "Definitely true" }
+      - { id: d, text: "True only for some cats" }
+    correct: c
+    explanation: "Cats are within animals, and animals are within living beings, so cats are within living beings."
+  - topic_id: 2ec78297-91ae-7db0-8ffe-abaaead50080
+    difficulty: 2
+    stem: "The angle between the hands of a clock at 3:00 is"
+    options:
+      - { id: a, text: "60°" }
+      - { id: b, text: "120°" }
+      - { id: c, text: "75°" }
+      - { id: d, text: "90°" }
+    correct: d
+    explanation: "Each hour mark is 30°. At 3:00 the hands are three marks apart: 3 × 30 = 90°."
+  - topic_id: 1a0cd985-5483-752d-840f-2985898394de
+    difficulty: 1
+    stem: "Simple interest on ₹5,000 at 8% per annum for 3 years is"
+    options:
+      - { id: a, text: "₹1,000" }
+      - { id: b, text: "₹1,200" }
+      - { id: c, text: "₹1,500" }
+      - { id: d, text: "₹400" }
+    correct: b
+    explanation: "SI = P × R × T/100 = 5,000 × 8 × 3/100 = ₹1,200."
+  - topic_id: 1a0cd985-5483-752d-840f-2985898394de
+    difficulty: 2
+    stem: "Compound interest on ₹10,000 at 10% per annum for 2 years (compounded annually) is"
+    options:
+      - { id: a, text: "₹2,000" }
+      - { id: b, text: "₹2,100" }
+      - { id: c, text: "₹2,200" }
+      - { id: d, text: "₹1,000" }
+    correct: b
+    explanation: "Amount = 10,000 × 1.1 × 1.1 = 12,100. CI = 12,100 − 10,000 = ₹2,100."
+  - topic_id: 1a0cd985-5483-752d-840f-2985898394de
+    difficulty: 3
+    stem: "On ₹10,000 at 10% p.a. for 2 years, the difference between compound and simple interest is"
+    options:
+      - { id: a, text: "₹10" }
+      - { id: b, text: "₹50" }
+      - { id: c, text: "₹100" }
+      - { id: d, text: "₹200" }
+    correct: c
+    explanation: "SI = 2,000 and CI = 2,100. The difference is ₹100, which equals P(R/100)²."
+  - topic_id: 1a0cd985-5483-752d-840f-2985898394de
+    difficulty: 2
+    stem: "At 10% simple interest per annum, a sum doubles itself in"
+    options:
+      - { id: a, text: "5 years" }
+      - { id: b, text: "20 years" }
+      - { id: c, text: "10 years" }
+      - { id: d, text: "15 years" }
+    correct: c
+    explanation: "Interest must equal the principal: P × 10 × T/100 = P, so T = 10 years."
+  - topic_id: 1a0cd985-5483-752d-840f-2985898394de
+    difficulty: 2
+    stem: "The present value of ₹1,100 due one year from now, at 10% per annum, is"
+    options:
+      - { id: a, text: "₹1,000" }
+      - { id: b, text: "₹990" }
+      - { id: c, text: "₹1,210" }
+      - { id: d, text: "₹1,090" }
+    correct: a
+    explanation: "Present value divides a future sum by (1 + rate) for each year. For one year at 10%, ₹1,100 ÷ 1.10 = ₹1,000. The option ₹1,210 compounds forward instead of discounting."
+  - topic_id: 1a0cd985-5483-752d-840f-2985898394de
+    difficulty: 2
+    stem: "An asset costs ₹1,00,000, has a scrap value of ₹10,000 and a life of 5 years. Straight-line depreciation per year is"
+    options:
+      - { id: a, text: "₹20,000" }
+      - { id: b, text: "₹22,000" }
+      - { id: c, text: "₹18,000" }
+      - { id: d, text: "₹16,000" }
+    correct: c
+    explanation: "Depreciation = (cost − scrap)/life = 90,000/5 = ₹18,000."
+  - topic_id: 1a0cd985-5483-752d-840f-2985898394de
+    difficulty: 2
+    stem: "A nominal rate of 12% p.a. compounded half-yearly means the rate per half-year is"
+    options:
+      - { id: a, text: "12%" }
+      - { id: b, text: "3%" }
+      - { id: c, text: "24%" }
+      - { id: d, text: "6%" }
+    correct: d
+    explanation: "Divide the annual rate by the number of periods per year: 12%/2 = 6%."
+  - topic_id: 1a0cd985-5483-752d-840f-2985898394de
+    difficulty: 2
+    stem: "A sinking fund is created mainly to"
+    options:
+      - { id: a, text: "Pay dividends" }
+      - { id: b, text: "Replace an asset or repay a debt at a future date" }
+      - { id: c, text: "Buy stock at a discount" }
+      - { id: d, text: "Reduce income tax" }
+    correct: b
+    explanation: "Regular deposits earning interest build up a sum for a known future need."
+  - topic_id: 1a0cd985-5483-752d-840f-2985898394de
+    difficulty: 3
+    stem: "The present value of a perpetuity paying ₹5,000 a year at 10% per annum is"
+    options:
+      - { id: a, text: "₹5,000" }
+      - { id: b, text: "₹50,000" }
+      - { id: c, text: "₹5,00,000" }
+      - { id: d, text: "₹25,000" }
+    correct: b
+    explanation: "PV of a perpetuity = payment/rate = 5,000/0.10 = ₹50,000."
+  - topic_id: 1a0cd985-5483-752d-840f-2985898394de
+    difficulty: 3
+    stem: "An investment grows from ₹100 to ₹121 in two years. The compound annual growth rate is"
+    options:
+      - { id: a, text: "10%" }
+      - { id: b, text: "10.5%" }
+      - { id: c, text: "21%" }
+      - { id: d, text: "11%" }
+    correct: a
+    explanation: "100 × (1 + g)² = 121, so (1 + g) = 1.1 and g = 10%."
+  - topic_id: ac281cf5-ea7b-7595-84e4-63364e1e5ba5
+    difficulty: 1
+    stem: "In a consignment, ownership of the goods remains with the"
+    options:
+      - { id: a, text: "Consignee" }
+      - { id: b, text: "Customer" }
+      - { id: c, text: "Carrier" }
+      - { id: d, text: "Consignor" }
+    correct: d
+    explanation: "A consignment is only a transfer of possession. The consignee is an agent who sells for the consignor."
+  - topic_id: ac281cf5-ea7b-7595-84e4-63364e1e5ba5
+    difficulty: 3
+    stem: "100 units costing ₹50 each are consigned, with freight of ₹500 paid by the consignor. 20 units remain unsold. The value of unsold stock is"
+    options:
+      - { id: a, text: "₹1,100" }
+      - { id: b, text: "₹1,000" }
+      - { id: c, text: "₹1,200" }
+      - { id: d, text: "₹1,500" }
+    correct: a
+    explanation: "Cost per unit including freight = 50 + 500/100 = ₹55. Stock = 20 × 55 = ₹1,100."
+  - topic_id: ac281cf5-ea7b-7595-84e4-63364e1e5ba5
+    difficulty: 3
+    stem: "100 units cost ₹9,000 in total. 10 units are lost due to normal causes. The cost per unit of the remaining units is"
+    options:
+      - { id: a, text: "₹90" }
+      - { id: b, text: "₹110" }
+      - { id: c, text: "₹100" }
+      - { id: d, text: "₹95" }
+    correct: c
+    explanation: "A normal loss is absorbed by the remaining units: 9,000/90 = ₹100 per unit."
+  - topic_id: ac281cf5-ea7b-7595-84e4-63364e1e5ba5
+    difficulty: 2
+    stem: "Del credere commission is paid to the consignee for"
+    options:
+      - { id: a, text: "Storing the goods" }
+      - { id: b, text: "Bearing the risk of bad debts" }
+      - { id: c, text: "Advertising" }
+      - { id: d, text: "Transport" }
+    correct: b
+    explanation: "A consignee who guarantees customers' payments receives this extra commission and bears bad debt losses."
+  - topic_id: ac281cf5-ea7b-7595-84e4-63364e1e5ba5
+    difficulty: 2
+    stem: "A joint venture earns a profit of ₹30,000, shared between X and Y in the ratio 2:1. X's share is"
+    options:
+      - { id: a, text: "₹10,000" }
+      - { id: b, text: "₹15,000" }
+      - { id: c, text: "₹20,000" }
+      - { id: d, text: "₹25,000" }
+    correct: c
+    explanation: "A ratio of 2:1 means X gets 2 of 3 equal parts, so X's share is ₹30,000 × 2/3 = ₹20,000. ₹10,000 would be Y's share."
+  - topic_id: ac281cf5-ea7b-7595-84e4-63364e1e5ba5
+    difficulty: 3
+    stem: "In sale on approval, the sale is recorded when the buyer"
+    options:
+      - { id: a, text: "Receives the goods" }
+      - { id: b, text: "Approves or the approval time lapses" }
+      - { id: c, text: "Orders the goods" }
+      - { id: d, text: "Is invoiced in advance" }
+    correct: b
+    explanation: "Property passes only on approval, on the buyer's acting as owner, or on lapse of the agreed time."
+  - topic_id: ac281cf5-ea7b-7595-84e4-63364e1e5ba5
+    difficulty: 2
+    stem: "Under a hire purchase agreement, ownership passes to the hirer"
+    options:
+      - { id: a, text: "On delivery of the goods" }
+      - { id: b, text: "After payment of the last instalment" }
+      - { id: c, text: "After the first instalment" }
+      - { id: d, text: "Never" }
+    correct: b
+    explanation: "The hirer has possession from the start, but ownership transfers only after the last instalment and the option is exercised."
+  - topic_id: ac281cf5-ea7b-7595-84e4-63364e1e5ba5
+    difficulty: 2
+    stem: "An item has a cash price of ₹10,000 and is bought on 4 instalments totalling ₹12,000. The interest charged is"
+    options:
+      - { id: a, text: "₹1,000" }
+      - { id: b, text: "₹2,000" }
+      - { id: c, text: "₹12,000" }
+      - { id: d, text: "₹3,000" }
+    correct: b
+    explanation: "Interest = total instalments − cash price = 12,000 − 10,000 = ₹2,000."
+  - topic_id: ac281cf5-ea7b-7595-84e4-63364e1e5ba5
+    difficulty: 1
+    stem: "The statement that a consignee sends to the consignor showing sales, expenses and commission is the"
+    options:
+      - { id: a, text: "Account sales" }
+      - { id: b, text: "Balance sheet" }
+      - { id: c, text: "Bill of lading" }
+      - { id: d, text: "Pro forma invoice" }
+    correct: a
+    explanation: "Account sales is the periodic statement of the consignee's dealings on the consignment."
+  - topic_id: ac281cf5-ea7b-7595-84e4-63364e1e5ba5
+    difficulty: 4
+    stem: "Goods costing ₹100 are sent on consignment at an invoice price of ₹120. The loading is what fraction of the invoice price?"
+    options:
+      - { id: a, text: "1/5" }
+      - { id: b, text: "1/6" }
+      - { id: c, text: "1/4" }
+      - { id: d, text: "1/10" }
+    correct: b
+    explanation: "Loading = 120 − 100 = 20. As a fraction of invoice price, 20/120 = 1/6."
+  - topic_id: 23f5f0cc-3a81-768b-81f4-231a2d756cdc
+    difficulty: 1
+    stem: "The accounting assumption that a business will continue for the foreseeable future is the"
+    options:
+      - { id: a, text: "Going concern concept" }
+      - { id: b, text: "Matching concept" }
+      - { id: c, text: "Money measurement concept" }
+      - { id: d, text: "Realisation concept" }
+    correct: a
+    explanation: "Going concern assumes the entity will not be liquidated soon, so assets are carried at cost less depreciation."
+  - topic_id: 23f5f0cc-3a81-768b-81f4-231a2d756cdc
+    difficulty: 1
+    stem: "Goods purchased on credit are recorded by debiting"
+    options:
+      - { id: a, text: "Cash Account" }
+      - { id: b, text: "Purchases Account" }
+      - { id: c, text: "Sales Account" }
+      - { id: d, text: "Creditors Account" }
+    correct: b
+    explanation: "Purchases is debited and the supplier's (creditor's) account is credited."
+  - topic_id: 23f5f0cc-3a81-768b-81f4-231a2d756cdc
+    difficulty: 2
+    stem: "If a trial balance agrees, it proves that"
+    options:
+      - { id: a, text: "All errors are absent" }
+      - { id: b, text: "Debits and credits are arithmetically equal" }
+      - { id: c, text: "No entry was omitted" }
+      - { id: d, text: "Profit is correct" }
+    correct: b
+    explanation: "It checks arithmetic equality only. Errors of omission, principle or compensating errors may remain."
+  - topic_id: 23f5f0cc-3a81-768b-81f4-231a2d756cdc
+    difficulty: 1
+    stem: "A machine costing ₹50,000 is depreciated at 10% per annum on the straight-line method. Annual depreciation is"
+    options:
+      - { id: a, text: "₹10,000" }
+      - { id: b, text: "₹500" }
+      - { id: c, text: "₹5,000" }
+      - { id: d, text: "₹2,500" }
+    correct: c
+    explanation: "10% of ₹50,000 = ₹5,000 each year on original cost."
+  - topic_id: 23f5f0cc-3a81-768b-81f4-231a2d756cdc
+    difficulty: 2
+    stem: "Under the Indian Contract Act, 1872, an agreement enforceable by law is a"
+    options:
+      - { id: a, text: "Proposal" }
+      - { id: b, text: "Promise" }
+      - { id: c, text: "Contract" }
+      - { id: d, text: "Consideration" }
+    correct: c
+    explanation: "Section 2(h) defines a contract as an agreement enforceable by law."
+  - topic_id: 23f5f0cc-3a81-768b-81f4-231a2d756cdc
+    difficulty: 1
+    stem: "15% of 400 is"
+    options:
+      - { id: a, text: "40" }
+      - { id: b, text: "45" }
+      - { id: c, text: "60" }
+      - { id: d, text: "75" }
+    correct: c
+    explanation: "10% of 400 is 40 and 5% is 20, so 15% is 60. The option 40 is only 10%."
+  - topic_id: 23f5f0cc-3a81-768b-81f4-231a2d756cdc
+    difficulty: 2
+    stem: "The shape of a typical demand curve for an ordinary good is"
+    options:
+      - { id: a, text: "Upward sloping" }
+      - { id: b, text: "Downward sloping" }
+      - { id: c, text: "Always horizontal" }
+      - { id: d, text: "Always vertical" }
+    correct: b
+    explanation: "Lower prices lead to a higher quantity demanded, so the curve slopes downward."
+  - topic_id: 23f5f0cc-3a81-768b-81f4-231a2d756cdc
+    difficulty: 1
+    stem: "The arithmetic mean of 10, 20 and 30 is"
+    options:
+      - { id: a, text: "15" }
+      - { id: b, text: "30" }
+      - { id: c, text: "25" }
+      - { id: d, text: "20" }
+    correct: d
+    explanation: "The mean is the total divided by the count: (10 + 20 + 30) ÷ 3 = 20. With evenly spaced values the mean is the middle one."
+  - topic_id: 23f5f0cc-3a81-768b-81f4-231a2d756cdc
+    difficulty: 2
+    stem: "Which of these is capital expenditure?"
+    options:
+      - { id: a, text: "Purchase of machinery" }
+      - { id: b, text: "Payment of salaries" }
+      - { id: c, text: "Repairs of machinery" }
+      - { id: d, text: "Payment of rent" }
+    correct: a
+    explanation: "Buying a fixed asset gives long-term benefit, so it is capital. The others are revenue expenses."
+  - topic_id: 23f5f0cc-3a81-768b-81f4-231a2d756cdc
+    difficulty: 3
+    stem: "Current assets are ₹5,000, closing stock ₹2,000 and current liabilities ₹1,500. The quick ratio is"
+    options:
+      - { id: a, text: "3.33" }
+      - { id: b, text: "1.33" }
+      - { id: c, text: "2" }
+      - { id: d, text: "0.5" }
+    correct: c
+    explanation: "Quick assets = 5,000 − 2,000 = 3,000. Quick ratio = 3,000/1,500 = 2."

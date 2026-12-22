@@ -1,0 +1,40 @@
+{
+  "name": "auth",
+  "summary": "Email code sign-up, email + password, passkeys, Google sign-in, sessions, refresh-token rotation, device binding, Desk TOTP.",
+  "owns": [
+    "User credential link",
+    "OtpCode",
+    "Session",
+    "RefreshToken (family)",
+    "Device",
+    "TwoFactor",
+    "PasswordCredential",
+    "Passkey",
+    "PasskeyChallenge",
+    "OtpAbuseBlock",
+    "OtpAbuseEvent"
+  ],
+  "responsibilities": [
+    "Email OTP request/verify with rate limits",
+    "abuse defences for code requests: per-address, client, range and device limits, blocks with back-off, daily send budget, MX and throwaway-domain checks (docs/security/otp-abuse.md)",
+    "email + password sign-in and forgot password",
+    "WebAuthn passkeys",
+    "Google ID token sign-in",
+    "JWT access tokens",
+    "rotating refresh tokens with family revocation",
+    "device binding",
+    "Desk TOTP second factor",
+    "account deletion grace period"
+  ],
+  "dependsOn": [
+    "users",
+    "audit"
+  ],
+  "publishes": [
+    "auth.signed_in",
+    "auth.session_revoked"
+  ],
+  "buildWeek": 1,
+  "coverageTarget": 90,
+  "founderApprovalRequired": true
+}

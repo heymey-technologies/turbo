@@ -1,0 +1,2824 @@
+# TNPSC Group 4 questions for Part C General English (taken only by differently abled candidates), topics 8 to 14, written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md).
+# Original HeyMey questions, not copied from any previous-year paper. Shown as "practice set, not official" until verified.
+# Drafted by Ezhuthu; review by Thirutham. Each question's style is noted in the comment above it.
+set: g4-eng-b
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original questions written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md) from the government sources cited in content/lessons/g4-eng-b.yaml. Not taken from any previous-year paper. In review."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-14
+  exam: tnpsc-group-4
+questions:
+  # ---------------------------------------------------------------------------
+  # Topic 8: Degrees of comparison
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-3808-4000-8000-000000000001
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 1
+    stem: "Choose the comparative form of 'good'."
+    options:
+      - { id: a, text: "better" }
+      - { id: b, text: "gooder" }
+      - { id: c, text: "best" }
+      - { id: d, text: "more good" }
+    correct: a
+    explanation: >-
+      The comparative of good is better, an irregular form. Best is the superlative, and gooder and more good are
+      not English forms.
+
+  # style: direct fact
+  - id: 6a140000-3808-4000-8000-000000000002
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 1
+    stem: "Choose the superlative form of 'bad'."
+    options:
+      - { id: a, text: "baddest" }
+      - { id: b, text: "worse" }
+      - { id: c, text: "most bad" }
+      - { id: d, text: "worst" }
+    correct: d
+    explanation: >-
+      Bad is irregular: bad, worse, worst. Worse is the comparative, so it is the usual wrong choice.
+
+  # style: direct fact
+  - id: 6a140000-3808-4000-8000-000000000003
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 1
+    stem: "Choose the comparative form of 'much'."
+    options:
+      - { id: a, text: "most" }
+      - { id: b, text: "mucher" }
+      - { id: c, text: "more" }
+      - { id: d, text: "muchest" }
+    correct: c
+    explanation: >-
+      Much and many share the forms more and most. Most is the superlative.
+
+  # style: direct fact
+  - id: 6a140000-3808-4000-8000-000000000004
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 1
+    stem: "Complete the sentence: Mount Everest is the ___ mountain in the world."
+    options:
+      - { id: a, text: "high" }
+      - { id: b, text: "highest" }
+      - { id: c, text: "higher" }
+      - { id: d, text: "more high" }
+    correct: b
+    explanation: >-
+      The word the and the phrase in the world point to a superlative, so highest is needed. Higher compares only
+      two things.
+
+  # style: application
+  - id: 6a140000-3808-4000-8000-000000000005
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 2
+    stem: "Complete the sentence: Of the two sisters, Meena is the ___."
+    options:
+      - { id: a, text: "taller" }
+      - { id: b, text: "tallest" }
+      - { id: c, text: "more tall" }
+      - { id: d, text: "most tall" }
+    correct: a
+    explanation: >-
+      When exactly two persons are compared, the comparative is used, with the before it. Tallest is for three or
+      more.
+
+  # style: application
+  - id: 6a140000-3808-4000-8000-000000000006
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 2
+    stem: "Which sentence is correct?"
+    options:
+      - { id: a, text: "This book is more better than that one." }
+      - { id: b, text: "This book is gooder than that one." }
+      - { id: c, text: "This book is best than that one." }
+      - { id: d, text: "This book is better than that one." }
+    correct: d
+    explanation: >-
+      Better already carries the comparative meaning, so adding more is a double comparative. Best is a superlative
+      and cannot be followed by than.
+
+  # style: application
+  - id: 6a140000-3808-4000-8000-000000000007
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 2
+    stem: "Complete the sentence: The Kaveri is ___ than the Vaigai."
+    options:
+      - { id: a, text: "long" }
+      - { id: b, text: "longest" }
+      - { id: c, text: "longer" }
+      - { id: d, text: "most long" }
+    correct: c
+    explanation: >-
+      The word than signals a comparative, and short adjectives add -er. Longest would need three or more rivers.
+
+  # style: direct fact
+  - id: 6a140000-3808-4000-8000-000000000008
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 2
+    stem: "Which word correctly follows 'superior' in a comparison?"
+    options:
+      - { id: a, text: "than" }
+      - { id: b, text: "to" }
+      - { id: c, text: "from" }
+      - { id: d, text: "over than" }
+    correct: b
+    explanation: >-
+      Words of Latin origin such as superior, inferior, senior, junior and prefer take to, not than.
+
+  # style: application
+  - id: 6a140000-3808-4000-8000-000000000009
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 2
+    stem: "Complete the sentence: Ravi is two years ___ than I."
+    options:
+      - { id: a, text: "older" }
+      - { id: b, text: "elder" }
+      - { id: c, text: "eldest" }
+      - { id: d, text: "oldest" }
+    correct: a
+    explanation: >-
+      Elder is used only before a noun for family members and never with than. Older works with than.
+
+  # style: odd one out / which is not
+  - id: 6a140000-3808-4000-8000-000000000010
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 2
+    stem: "Which of these is NOT a correct set of positive, comparative and superlative?"
+    options:
+      - { id: a, text: "good, better, best" }
+      - { id: b, text: "many, more, most" }
+      - { id: c, text: "bad, worse, worst" }
+      - { id: d, text: "far, farer, farest" }
+    correct: d
+    explanation: >-
+      Far is irregular, with farther or further and farthest or furthest. The other sets are all correct.
+
+  # style: direct fact
+  - id: 6a140000-3808-4000-8000-000000000011
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 2
+    stem: "What is the comparative of 'hot'?"
+    options:
+      - { id: a, text: "hoter" }
+      - { id: b, text: "more hot" }
+      - { id: c, text: "hotter" }
+      - { id: d, text: "hottest" }
+    correct: c
+    explanation: >-
+      A short word ending in one vowel and one consonant doubles the last letter before -er, so hot becomes hotter.
+      Hottest is the superlative.
+
+  # style: direct fact
+  - id: 6a140000-3808-4000-8000-000000000012
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 2
+    stem: "What is the comparative of 'easy'?"
+    options:
+      - { id: a, text: "more easy" }
+      - { id: b, text: "easier" }
+      - { id: c, text: "easyer" }
+      - { id: d, text: "easiest" }
+    correct: b
+    explanation: >-
+      A word ending in consonant plus y changes y to i before -er. Easiest is the superlative.
+
+  # style: application
+  - id: 6a140000-3808-4000-8000-000000000013
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 3
+    stem: "Change into the superlative degree: Gold is more precious than any other metal."
+    options:
+      - { id: a, text: "Gold is the most precious metal." }
+      - { id: b, text: "Gold is most precious metal." }
+      - { id: c, text: "Gold is the more precious metal." }
+      - { id: d, text: "Gold is a most precious than metal." }
+    correct: a
+    explanation: >-
+      The superlative needs the and the plural group left implied by the noun metal. Dropping the, or using more,
+      breaks the pattern.
+
+  # style: application
+  - id: 6a140000-3808-4000-8000-000000000014
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 3
+    stem: "Change into the comparative degree: No other boy in the class is as tall as Arun."
+    options:
+      - { id: a, text: "Arun is taller than any other boys in the class." }
+      - { id: b, text: "Arun is the taller than any other boy in the class." }
+      - { id: c, text: "Arun is tallest than any other boy in the class." }
+      - { id: d, text: "Arun is taller than any other boy in the class." }
+    correct: d
+    explanation: >-
+      The pattern is comparative + than any other + singular noun. Tallest cannot be followed by than.
+
+  # style: application
+  - id: 6a140000-3808-4000-8000-000000000015
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 3
+    stem: "Change into the positive degree: Rani is wiser than her sister."
+    options:
+      - { id: a, text: "Her sister is as wise as Rani." }
+      - { id: b, text: "Her sister is not so wiser as Rani." }
+      - { id: c, text: "Her sister is not as wise as Rani." }
+      - { id: d, text: "Rani is not as wise as her sister." }
+    correct: c
+    explanation: >-
+      In the positive degree the weaker person is placed first with not as ... as. The second option reverses the
+      meaning.
+
+  # style: statement
+  - id: 6a140000-3808-4000-8000-000000000016
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 3
+    stem: "Consider the statements: 1. 'Later' refers to time. 2. 'Latter' means the second of two things named. 3. 'Latest' means last in order. Which are correct?"
+    options:
+      - { id: a, text: "2 and 3 only" }
+      - { id: b, text: "1 and 2 only" }
+      - { id: c, text: "1 and 3 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: b
+    explanation: >-
+      Latest means most recent. The word that means final in order is last, so statement 3 is wrong.
+
+  # style: application
+  - id: 6a140000-3808-4000-8000-000000000017
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 3
+    stem: "Which sentence about the best players is correct?"
+    options:
+      - { id: a, text: "She is one of the best players in the team." }
+      - { id: b, text: "She is one of the best player in the team." }
+      - { id: c, text: "She is one of best players in the team." }
+      - { id: d, text: "She is the one of the best players in the team." }
+    correct: a
+    explanation: >-
+      The pattern one of the + superlative + plural noun is fixed. The singular noun and the missing the both break
+      it.
+
+  # style: application
+  - id: 6a140000-3808-4000-8000-000000000018
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 3
+    stem: "Which sentence uses 'senior' correctly?"
+    options:
+      - { id: a, text: "Ravi is senior than me." }
+      - { id: b, text: "Ravi is senior from me." }
+      - { id: c, text: "Ravi is seniorer to me." }
+      - { id: d, text: "Ravi is senior to me." }
+    correct: d
+    explanation: >-
+      Senior, junior, superior and inferior take to. Than is wrong after them.
+
+  # style: application
+  - id: 6a140000-3808-4000-8000-000000000019
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 3
+    stem: "Change into the superlative degree: Very few students are as brilliant as Mala."
+    options:
+      - { id: a, text: "Mala is most brilliant student." }
+      - { id: b, text: "Mala is the more brilliant students." }
+      - { id: c, text: "Mala is one of the most brilliant students." }
+      - { id: d, text: "Mala is brilliantest of the students." }
+    correct: c
+    explanation: >-
+      Very few becomes one of the most with a plural noun. Long adjectives use most, not -est.
+
+  # style: application
+  - id: 6a140000-3808-4000-8000-000000000020
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 3
+    stem: "Which sentence uses 'prefer' correctly?"
+    options:
+      - { id: a, text: "She prefers walking than cycling." }
+      - { id: b, text: "She prefers walking to cycling." }
+      - { id: c, text: "She prefers walking from cycling." }
+      - { id: d, text: "She prefers walking over than cycling." }
+    correct: b
+    explanation: >-
+      The verb prefer takes to, never than.
+
+  # style: odd one out / which is not
+  - id: 6a140000-3808-4000-8000-000000000021
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 3
+    stem: "Which of these words is NOT normally compared with more or most?"
+    options:
+      - { id: a, text: "unique" }
+      - { id: b, text: "tall" }
+      - { id: c, text: "bright" }
+      - { id: d, text: "happy" }
+    correct: a
+    explanation: >-
+      Unique means one of a kind, so it has no degrees. Tall, bright and happy can all be compared.
+
+  # style: application
+  - id: 6a140000-3808-4000-8000-000000000022
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 4
+    stem: "Choose the correction: This is the most unkindest remark I have heard."
+    options:
+      - { id: a, text: "Replace 'remark' with 'remarks'." }
+      - { id: b, text: "Replace 'the' with 'a'." }
+      - { id: c, text: "Replace 'unkindest' with 'unkind'." }
+      - { id: d, text: "Remove 'most'; the word is already a superlative." }
+    correct: d
+    explanation: >-
+      A double superlative is wrong. Unkindest alone, or most unkind, is enough.
+
+  # style: application
+  - id: 6a140000-3808-4000-8000-000000000023
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 4
+    stem: "Change into the positive degree: Mercury is smaller than any other planet."
+    options:
+      - { id: a, text: "Mercury is not as small as other planets." }
+      - { id: b, text: "No other planet is smaller as Mercury." }
+      - { id: c, text: "No other planet is as small as Mercury." }
+      - { id: d, text: "Mercury is as small as any other planet." }
+    correct: c
+    explanation: >-
+      The positive form uses No other + as ... as. Smaller as is a mixed pattern.
+
+  # style: application
+  - id: 6a140000-3808-4000-8000-000000000024
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 4
+    stem: "Change into the comparative degree: Chennai is the largest city in Tamil Nadu."
+    options:
+      - { id: a, text: "Chennai is larger than any city in Tamil Nadu." }
+      - { id: b, text: "Chennai is larger than any other city in Tamil Nadu." }
+      - { id: c, text: "Chennai is larger than other city in Tamil Nadu." }
+      - { id: d, text: "Chennai is the larger than any other city in Tamil Nadu." }
+    correct: b
+    explanation: >-
+      Without other, the sentence would compare Chennai with itself. Any other must be followed by a singular noun.
+
+  # style: application
+  - id: 6a140000-3808-4000-8000-000000000025
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 4
+    stem: "Which sentence shows a gradual increase correctly?"
+    options:
+      - { id: a, text: "The days are getting hotter and hotter." }
+      - { id: b, text: "The days are getting more hotter." }
+      - { id: c, text: "The days are getting hottest and hottest." }
+      - { id: d, text: "The days are getting the hotter." }
+    correct: a
+    explanation: >-
+      Repeating the comparative shows steady growth. More hotter is a double comparative.
+
+  # style: application
+  - id: 6a140000-3808-4000-8000-000000000026
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 4
+    stem: "Which sentence uses 'the ... the' correctly?"
+    options:
+      - { id: a, text: "The more you read, the best you write." }
+      - { id: b, text: "More you read, more better you write." }
+      - { id: c, text: "The more you read, the more best you write." }
+      - { id: d, text: "The more you read, the better you write." }
+    correct: d
+    explanation: >-
+      The twin pattern pairs two comparatives. Best is a superlative and more best is doubled.
+
+  # style: match the following
+  - id: 6a140000-3808-4000-8000-000000000027
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 4
+    stem: "Match each word with its comparative. A. bad B. little C. old (for family members) 1. less 2. worse 3. elder"
+    options:
+      - { id: a, text: "A-1, B-2, C-3" }
+      - { id: b, text: "A-2, B-3, C-1" }
+      - { id: c, text: "A-2, B-1, C-3" }
+      - { id: d, text: "A-3, B-1, C-2" }
+    correct: c
+    explanation: >-
+      Bad becomes worse, little becomes less, and old becomes elder when talking of family members.
+
+  # style: assertion and reason
+  - id: 6a140000-3808-4000-8000-000000000028
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 5
+    stem: "A: 'She is the more intelligent of the two sisters' is correct. R: When two things are compared, the comparative is used with the."
+    options:
+      - { id: a, text: "Both A and R are true, but R does not explain A" }
+      - { id: b, text: "Both A and R are true, and R explains A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: b
+    explanation: >-
+      The two-person comparison takes the comparative with the. R is the very rule that makes A correct.
+
+  # style: odd one out / which is not
+  - id: 6a140000-3808-4000-8000-000000000029
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 5
+    stem: "Which sentence is NOT correct?"
+    options:
+      - { id: a, text: "Kumar is the tallest of the two brothers." }
+      - { id: b, text: "Kumar is the taller of the two brothers." }
+      - { id: c, text: "Kumar is taller than any other boy in his class." }
+      - { id: d, text: "Kumar is the tallest boy in his class." }
+    correct: a
+    explanation: >-
+      Two persons need the comparative, so tallest is wrong in the first sentence. The other three are correct.
+
+  # style: application
+  - id: 6a140000-3808-4000-8000-000000000030
+    topic_id: fd9ba0e5-485d-7253-8170-fe26915fa724
+    difficulty: 5
+    stem: "Which comparison is logically complete?"
+    options:
+      - { id: a, text: "The population of Chennai is larger than Madurai." }
+      - { id: b, text: "The population of Chennai is more larger than that of Madurai." }
+      - { id: c, text: "The population of Chennai is largest than that of Madurai." }
+      - { id: d, text: "The population of Chennai is larger than that of Madurai." }
+    correct: d
+    explanation: >-
+      A population must be compared with a population, so that of is needed. The other options compare a population
+      with a city or break the degree.
+
+  # ---------------------------------------------------------------------------
+  # Topic 9: Direct and indirect speech
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-3809-4000-8000-000000000001
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 1
+    stem: "In indirect speech, the word 'today' usually changes to:"
+    options:
+      - { id: a, text: "the next day" }
+      - { id: b, text: "that day" }
+      - { id: c, text: "the previous day" }
+      - { id: d, text: "this day" }
+    correct: b
+    explanation: >-
+      When the reporting verb is in the past, today becomes that day.
+
+  # style: direct fact
+  - id: 6a140000-3809-4000-8000-000000000002
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 1
+    stem: "In indirect speech, the word 'tomorrow' usually changes to:"
+    options:
+      - { id: a, text: "the next day" }
+      - { id: b, text: "that day" }
+      - { id: c, text: "the previous day" }
+      - { id: d, text: "today" }
+    correct: a
+    explanation: >-
+      Tomorrow shifts to the next day or the following day. The previous day replaces yesterday.
+
+  # style: direct fact
+  - id: 6a140000-3809-4000-8000-000000000003
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 1
+    stem: "Which word usually joins a reported statement to the reporting verb?"
+    options:
+      - { id: a, text: "which" }
+      - { id: b, text: "what" }
+      - { id: c, text: "how" }
+      - { id: d, text: "that" }
+    correct: d
+    explanation: >-
+      A reported statement is introduced by that, often dropped in speech.
+
+  # style: direct fact
+  - id: 6a140000-3809-4000-8000-000000000004
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 1
+    stem: "In the sentence He said, \"I am tired,\" the reporting verb is:"
+    options:
+      - { id: a, text: "am" }
+      - { id: b, text: "tired" }
+      - { id: c, text: "said" }
+      - { id: d, text: "I" }
+    correct: c
+    explanation: >-
+      The reporting verb is the one that introduces the speaker's words, here said.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000005
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 2
+    stem: "Change into indirect speech: She said, \"I like tea.\""
+    options:
+      - { id: a, text: "She said that I liked tea." }
+      - { id: b, text: "She said that she liked tea." }
+      - { id: c, text: "She said that she likes tea yesterday." }
+      - { id: d, text: "She said she is liking tea." }
+    correct: b
+    explanation: >-
+      With a past reporting verb the present tense moves to the past, and I becomes she.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000006
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 2
+    stem: "Change into indirect speech: He said, \"I will come.\""
+    options:
+      - { id: a, text: "He said that he would come." }
+      - { id: b, text: "He said that he will come." }
+      - { id: c, text: "He said that I would come." }
+      - { id: d, text: "He said that he came." }
+    correct: a
+    explanation: >-
+      Will changes to would after a past reporting verb.
+
+  # style: direct fact
+  - id: 6a140000-3809-4000-8000-000000000007
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 2
+    stem: "In indirect speech after a past reporting verb, 'can' changes to:"
+    options:
+      - { id: a, text: "can" }
+      - { id: b, text: "would" }
+      - { id: c, text: "might" }
+      - { id: d, text: "could" }
+    correct: d
+    explanation: >-
+      Can becomes could. May becomes might and shall becomes should or would.
+
+  # style: direct fact
+  - id: 6a140000-3809-4000-8000-000000000008
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 2
+    stem: "In indirect speech, the word 'yesterday' usually changes to:"
+    options:
+      - { id: a, text: "the next day" }
+      - { id: b, text: "that day" }
+      - { id: c, text: "the previous day" }
+      - { id: d, text: "today" }
+    correct: c
+    explanation: >-
+      Yesterday becomes the previous day or the day before.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000010
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 2
+    stem: "Change into indirect speech: \"Please help me,\" he said to her."
+    options:
+      - { id: a, text: "He requested her to help him." }
+      - { id: b, text: "He said her to help him." }
+      - { id: c, text: "He requested her that help him." }
+      - { id: d, text: "He asked her helping him." }
+    correct: a
+    explanation: >-
+      A polite request is reported with requested and the to-infinitive.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000011
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 2
+    stem: "Change into indirect speech: She says, \"I am busy.\""
+    options:
+      - { id: a, text: "She says that she was busy." }
+      - { id: b, text: "She said that she is busy." }
+      - { id: c, text: "She says that I am busy." }
+      - { id: d, text: "She says that she is busy." }
+    correct: d
+    explanation: >-
+      If the reporting verb is in the present tense, the tense of the spoken words does not change.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000012
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 2
+    stem: "Change into indirect speech: He said, \"Honesty is the best policy.\""
+    options:
+      - { id: a, text: "He said that honesty was the best policy." }
+      - { id: b, text: "He said that honesty had been the best policy." }
+      - { id: c, text: "He said that honesty is the best policy." }
+      - { id: d, text: "He said honesty to be the best policy." }
+    correct: c
+    explanation: >-
+      A universal truth keeps its present tense even after a past reporting verb.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000013
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 3
+    stem: "Change into indirect speech: He said to me, \"Do you know her?\""
+    options:
+      - { id: a, text: "He asked me that did I know her." }
+      - { id: b, text: "He asked me if I knew her." }
+      - { id: c, text: "He asked me if did I know her." }
+      - { id: d, text: "He told me if I knew her." }
+    correct: b
+    explanation: >-
+      A yes-or-no question is reported with if or whether and normal statement order.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000014
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 3
+    stem: "Change into indirect speech: The teacher said to the students, \"Sit down.\""
+    options:
+      - { id: a, text: "The teacher ordered the students to sit down." }
+      - { id: b, text: "The teacher said that the students sit down." }
+      - { id: c, text: "The teacher asked that sit down the students." }
+      - { id: d, text: "The teacher ordered the students that they sat." }
+    correct: a
+    explanation: >-
+      A command is reported with ordered or told and a to-infinitive.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000015
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 3
+    stem: "Change into indirect speech: She said, \"Alas! I have lost my purse.\""
+    options:
+      - { id: a, text: "She said alas that she has lost her purse." }
+      - { id: b, text: "She exclaimed with joy that she lost her purse." }
+      - { id: c, text: "She told alas that I had lost my purse." }
+      - { id: d, text: "She exclaimed with sorrow that she had lost her purse." }
+    correct: d
+    explanation: >-
+      An exclamation is reported with exclaimed and a word for the feeling. Alas shows sorrow, and have lost shifts
+      to had lost.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000016
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 3
+    stem: "Change into indirect speech: He said, \"I saw her yesterday.\""
+    options:
+      - { id: a, text: "He said that he saw her yesterday." }
+      - { id: b, text: "He said that he has seen her the previous day." }
+      - { id: c, text: "He said that he had seen her the previous day." }
+      - { id: d, text: "He said that he had seen her the next day." }
+    correct: c
+    explanation: >-
+      Simple past becomes past perfect and yesterday becomes the previous day.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000017
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 3
+    stem: "Change into indirect speech: \"Let us go for a walk,\" said Raja."
+    options:
+      - { id: a, text: "Raja said that let us go for a walk." }
+      - { id: b, text: "Raja suggested that they should go for a walk." }
+      - { id: c, text: "Raja ordered that they go for a walk." }
+      - { id: d, text: "Raja suggested to go for a walk us." }
+    correct: b
+    explanation: >-
+      Let us is a proposal, reported with suggested that ... should.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000018
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 3
+    stem: "Change into indirect speech: Mother said to me, \"Don't touch the stove.\""
+    options:
+      - { id: a, text: "Mother told me not to touch the stove." }
+      - { id: b, text: "Mother told me do not touch the stove." }
+      - { id: c, text: "Mother said me not touching the stove." }
+      - { id: d, text: "Mother asked that I don't touch the stove." }
+    correct: a
+    explanation: >-
+      A negative command uses told or forbade with not to.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000019
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 3
+    stem: "Change into indirect speech: \"What a lovely garden!\" she said."
+    options:
+      - { id: a, text: "She said that what a lovely garden." }
+      - { id: b, text: "She asked what a lovely garden it was." }
+      - { id: c, text: "She exclaimed with sorrow that the garden is lovely." }
+      - { id: d, text: "She exclaimed with delight that it was a very lovely garden." }
+    correct: d
+    explanation: >-
+      The exclamation becomes a statement with that, and the mood word shows delight.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000020
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 3
+    stem: "Change into indirect speech: The officer asked the clerk, \"Have you finished the file?\""
+    options:
+      - { id: a, text: "The officer asked the clerk that he has finished the file." }
+      - { id: b, text: "The officer asked the clerk had he finished the file." }
+      - { id: c, text: "The officer asked the clerk if he had finished the file." }
+      - { id: d, text: "The officer told the clerk if he finished the file." }
+    correct: c
+    explanation: >-
+      Have finished moves back to had finished, you becomes he, and if joins the question.
+
+  # style: odd one out / which is not
+  - id: 6a140000-3809-4000-8000-000000000021
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 3
+    stem: "Which of these pairs of time words is NOT correct in reported speech?"
+    options:
+      - { id: a, text: "now - then" }
+      - { id: b, text: "tomorrow - the day before" }
+      - { id: c, text: "here - there" }
+      - { id: d, text: "ago - before" }
+    correct: b
+    explanation: >-
+      Tomorrow becomes the next day. The day before is the form for yesterday.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000022
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 4
+    stem: "Change into indirect speech: He said to her, \"I shall help you if you ask me.\""
+    options:
+      - { id: a, text: "He told her that he would help her if she asked him." }
+      - { id: b, text: "He told her that he will help her if she asks him." }
+      - { id: c, text: "He told her that I would help you if she asked me." }
+      - { id: d, text: "He said to her he shall help her if she asked him." }
+    correct: a
+    explanation: >-
+      Shall becomes would, asks becomes asked, and the pronouns follow the speaker and listener.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000023
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 4
+    stem: "Change into indirect speech: \"Will you lend me your pen?\" she asked him."
+    options:
+      - { id: a, text: "She asked him that will he lend her his pen." }
+      - { id: b, text: "She asked him if he will lend me his pen." }
+      - { id: c, text: "She told him if he would lend her her pen." }
+      - { id: d, text: "She asked him if he would lend her his pen." }
+    correct: d
+    explanation: >-
+      The question becomes a clause with if, and the pronouns your and me become his and her.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000024
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 4
+    stem: "Change into indirect speech: Rani said, \"Father is going to Madurai tomorrow.\""
+    options:
+      - { id: a, text: "Rani said that father is going to Madurai tomorrow." }
+      - { id: b, text: "Rani said that her father is going to Madurai tomorrow." }
+      - { id: c, text: "Rani said that her father was going to Madurai the next day." }
+      - { id: d, text: "Rani said her father going to Madurai the previous day." }
+    correct: c
+    explanation: >-
+      Tense moves back, tomorrow becomes the next day, and Father needs her.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000025
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 4
+    stem: "Change into indirect speech: He said to her, \"May God bless you!\""
+    options:
+      - { id: a, text: "He said that may God bless her." }
+      - { id: b, text: "He prayed that God might bless her." }
+      - { id: c, text: "He prayed that God may bless you." }
+      - { id: d, text: "He told her God to bless her." }
+    correct: b
+    explanation: >-
+      A blessing is reported with prayed and might.
+
+  # style: statement
+  - id: 6a140000-3809-4000-8000-000000000026
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 4
+    stem: "Consider: 1. A reported question loses its question mark. 2. A reported question keeps the auxiliary before the subject. 3. If or whether introduces a yes-or-no question. Which are correct?"
+    options:
+      - { id: a, text: "1 and 3 only" }
+      - { id: b, text: "1 and 2 only" }
+      - { id: c, text: "2 and 3 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: a
+    explanation: >-
+      A reported question uses statement order, so statement 2 is wrong.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000027
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 4
+    stem: "Change into indirect speech: He said, \"I had finished the work before she came.\""
+    options:
+      - { id: a, text: "He said that he had had finished the work before she came." }
+      - { id: b, text: "He said that he has finished the work before she came." }
+      - { id: c, text: "He said that he finished the work before she had come." }
+      - { id: d, text: "He said that he had finished the work before she came." }
+    correct: d
+    explanation: >-
+      Past perfect stays past perfect in reported speech.
+
+  # style: assertion and reason
+  - id: 6a140000-3809-4000-8000-000000000028
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 5
+    stem: "A: 'She said, \"I am leaving now\"' becomes 'She said that she was leaving then'. R: With a past reporting verb the present tense shifts back and now becomes then."
+    options:
+      - { id: a, text: "Both A and R are true, but R does not explain A" }
+      - { id: b, text: "A is true, but R is false" }
+      - { id: c, text: "Both A and R are true, and R explains A" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: c
+    explanation: >-
+      The shift in A is exactly what R describes, so R explains A.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000029
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 5
+    stem: "Change into indirect speech: The principal said to the students, \"Wait here until I return.\""
+    options:
+      - { id: a, text: "The principal told the students that wait here until he returns." }
+      - { id: b, text: "The principal told the students to wait there until he returned." }
+      - { id: c, text: "The principal said the students wait there until I returned." }
+      - { id: d, text: "The principal told that the students wait here until he returned." }
+    correct: b
+    explanation: >-
+      Here becomes there, I becomes he, return becomes returned, and the command takes told ... to.
+
+  # style: application
+  - id: 6a140000-3809-4000-8000-000000000030
+    topic_id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+    difficulty: 5
+    stem: "Choose the direct speech for: She asked him if he would come the next day."
+    options:
+      - { id: a, text: "She said to him, \"Will you come tomorrow?\"" }
+      - { id: b, text: "She said to him, \"Will you come the next day?\"" }
+      - { id: c, text: "She said to him, \"Did he come tomorrow?\"" }
+      - { id: d, text: "She said to him, \"Would he come yesterday?\"" }
+    correct: a
+    explanation: >-
+      Undo the changes: the next day goes back to tomorrow, would goes back to will, and he goes back to you.
+
+  # ---------------------------------------------------------------------------
+  # Topic 10: Synthesis of sentences and punctuation
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-3810-4000-8000-000000000001
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 1
+    stem: "Which punctuation mark ends a statement?"
+    options:
+      - { id: a, text: "question mark" }
+      - { id: b, text: "comma" }
+      - { id: c, text: "full stop" }
+      - { id: d, text: "colon" }
+    correct: c
+    explanation: >-
+      A full stop ends a statement. A question mark ends a direct question.
+
+  # style: direct fact
+  - id: 6a140000-3810-4000-8000-000000000002
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 1
+    stem: "Which punctuation mark ends a direct question?"
+    options:
+      - { id: a, text: "full stop" }
+      - { id: b, text: "question mark" }
+      - { id: c, text: "semicolon" }
+      - { id: d, text: "hyphen" }
+    correct: b
+    explanation: >-
+      A direct question ends with a question mark.
+
+  # style: direct fact
+  - id: 6a140000-3810-4000-8000-000000000003
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 1
+    stem: "Which mark is used to show possession, as in Ravi's book?"
+    options:
+      - { id: a, text: "apostrophe" }
+      - { id: b, text: "hyphen" }
+      - { id: c, text: "colon" }
+      - { id: d, text: "dash" }
+    correct: a
+    explanation: >-
+      The apostrophe with s shows ownership.
+
+  # style: direct fact
+  - id: 6a140000-3810-4000-8000-000000000004
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 1
+    stem: "Every sentence begins with a:"
+    options:
+      - { id: a, text: "small letter" }
+      - { id: b, text: "comma" }
+      - { id: c, text: "bracket" }
+      - { id: d, text: "capital letter" }
+    correct: d
+    explanation: >-
+      The first word of a sentence takes a capital letter.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000005
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 2
+    stem: "Combine: Raja is tall. Raja is strong."
+    options:
+      - { id: a, text: "Raja is tall but strong." }
+      - { id: b, text: "Raja is tall, so strong." }
+      - { id: c, text: "Raja is tall and strong." }
+      - { id: d, text: "Raja is tall because strong." }
+    correct: c
+    explanation: >-
+      And joins two similar ideas. But and because change the relation.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000006
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 2
+    stem: "Combine: He was tired. He kept working."
+    options:
+      - { id: a, text: "Because he was tired, he kept working." }
+      - { id: b, text: "Although he was tired, he kept working." }
+      - { id: c, text: "If he was tired, he kept working." }
+      - { id: d, text: "Unless he was tired, he kept working." }
+    correct: b
+    explanation: >-
+      Although shows contrast between the two facts.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000007
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 2
+    stem: "Complete the sentence: The cat licked ___ paws."
+    options:
+      - { id: a, text: "its" }
+      - { id: b, text: "it's" }
+      - { id: c, text: "its'" }
+      - { id: d, text: "it is" }
+    correct: a
+    explanation: >-
+      Its without an apostrophe is the possessive. It's means it is or it has.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000008
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 2
+    stem: "Which sentence is correctly punctuated?"
+    options:
+      - { id: a, text: "My sister who lives, in Salem is a doctor." }
+      - { id: b, text: "My sister, who lives in Salem is, a doctor." }
+      - { id: c, text: "My sister who, lives in Salem, is a doctor." }
+      - { id: d, text: "My sister, who lives in Salem, is a doctor." }
+    correct: d
+    explanation: >-
+      The commas surround the extra detail, who lives in Salem.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000009
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 2
+    stem: "Which is correct for 'the toys of the children'?"
+    options:
+      - { id: a, text: "the childrens' toys" }
+      - { id: b, text: "the childrens toys" }
+      - { id: c, text: "the children's toys" }
+      - { id: d, text: "the children toys'" }
+    correct: c
+    explanation: >-
+      Children is already plural, so the possessive adds apostrophe s.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000010
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 2
+    stem: "Combine: The tea was very hot. I could not drink it."
+    options:
+      - { id: a, text: "The tea was too hot for drinking not." }
+      - { id: b, text: "The tea was too hot to drink." }
+      - { id: c, text: "The tea was so hot to drink." }
+      - { id: d, text: "The tea was too hot that I could not drink." }
+    correct: b
+    explanation: >-
+      Too ... to joins the result without a separate negative.
+
+  # style: direct fact
+  - id: 6a140000-3810-4000-8000-000000000011
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 2
+    stem: "A semicolon is mainly used to:"
+    options:
+      - { id: a, text: "join two closely related complete clauses" }
+      - { id: b, text: "end a question" }
+      - { id: c, text: "show a missing letter" }
+      - { id: d, text: "introduce direct speech" }
+    correct: a
+    explanation: >-
+      A semicolon links independent clauses that belong together.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000012
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 2
+    stem: "Which sentence with spoken words is correctly punctuated?"
+    options:
+      - { id: a, text: "He said \"I will come tomorrow\"." }
+      - { id: b, text: "He said, I will come tomorrow.\"" }
+      - { id: c, text: "He said: \"I will, come tomorrow.\"" }
+      - { id: d, text: "He said, \"I will come tomorrow.\"" }
+    correct: d
+    explanation: >-
+      The spoken words go inside quotation marks, with the full stop inside them.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000013
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 3
+    stem: "Combine using a participle: He heard the bell. He ran to the class."
+    options:
+      - { id: a, text: "Heard the bell, he ran to the class." }
+      - { id: b, text: "Hear the bell, he ran to the class." }
+      - { id: c, text: "Hearing the bell, he ran to the class." }
+      - { id: d, text: "Having hearing the bell, he ran to the class." }
+    correct: c
+    explanation: >-
+      The present participle joins two actions by one doer.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000014
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 3
+    stem: "Combine: As soon as the teacher entered, the students stood up."
+    options:
+      - { id: a, text: "No sooner the teacher entered when the students stood up." }
+      - { id: b, text: "No sooner had the teacher entered than the students stood up." }
+      - { id: c, text: "No sooner had the teacher entered when the students stood up." }
+      - { id: d, text: "No sooner did the teacher entered than the students stood up." }
+    correct: b
+    explanation: >-
+      No sooner takes had and subject-verb inversion, followed by than.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000015
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 3
+    stem: "Combine: The man is my uncle. He is wearing a cap."
+    options:
+      - { id: a, text: "The man who is wearing a cap is my uncle." }
+      - { id: b, text: "The man which is wearing a cap is my uncle." }
+      - { id: c, text: "The man whose wearing a cap is my uncle." }
+      - { id: d, text: "The man he is wearing a cap is my uncle." }
+    correct: a
+    explanation: >-
+      Who is the relative pronoun for a person.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000016
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 3
+    stem: "Combine: She is intelligent. She is hardworking."
+    options:
+      - { id: a, text: "She is not only intelligent and also hardworking." }
+      - { id: b, text: "She not only is intelligent but hardworking also." }
+      - { id: c, text: "She is neither intelligent nor hardworking." }
+      - { id: d, text: "She is not only intelligent but also hardworking." }
+    correct: d
+    explanation: >-
+      Not only goes with but also, and both parts are in the same form.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000017
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 3
+    stem: "Which sentence uses the colon correctly?"
+    options:
+      - { id: a, text: "You will need: three things a pen, a pencil and a ruler." }
+      - { id: b, text: "You will: need three things a pen, a pencil and a ruler." }
+      - { id: c, text: "You will need three things: a pen, a pencil and a ruler." }
+      - { id: d, text: "You will need three things a pen: a pencil and a ruler." }
+    correct: c
+    explanation: >-
+      A colon follows a complete clause and introduces the list.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000018
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 3
+    stem: "Combine: He did not write. He did not call."
+    options:
+      - { id: a, text: "He neither wrote or called." }
+      - { id: b, text: "He neither wrote nor called." }
+      - { id: c, text: "He neither wrote nor did not call." }
+      - { id: d, text: "He did not neither write nor call." }
+    correct: b
+    explanation: >-
+      Neither goes with nor, and the verb already carries the negative.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000019
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 3
+    stem: "Which is the correctly hyphenated phrase?"
+    options:
+      - { id: a, text: "a well-known writer" }
+      - { id: b, text: "a well known-writer" }
+      - { id: c, text: "a-well known writer" }
+      - { id: d, text: "a well-known-writer" }
+    correct: a
+    explanation: >-
+      Compound adjectives before a noun are joined with a hyphen.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000020
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 3
+    stem: "Rewrite with unless: If you do not hurry, you will miss the bus."
+    options:
+      - { id: a, text: "Unless you do not hurry, you will miss the bus." }
+      - { id: b, text: "Unless you hurry not, you will miss the bus." }
+      - { id: c, text: "Unless you will hurry, you will miss the bus." }
+      - { id: d, text: "Unless you hurry, you will miss the bus." }
+    correct: d
+    explanation: >-
+      Unless already means if not, so no second negative.
+
+  # style: odd one out / which is not
+  - id: 6a140000-3810-4000-8000-000000000021
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 3
+    stem: "Which of these does NOT need a capital letter in 'The ___ was cold'?"
+    options:
+      - { id: a, text: "Monday" }
+      - { id: b, text: "Kaveri" }
+      - { id: c, text: "winter" }
+      - { id: d, text: "Tamil" }
+    correct: c
+    explanation: >-
+      Days, rivers and languages are proper nouns, but seasons are common nouns.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000022
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 4
+    stem: "Combine: He reached the station. The train left at once."
+    options:
+      - { id: a, text: "Hardly he had reached the station than the train left." }
+      - { id: b, text: "Hardly had he reached the station when the train left." }
+      - { id: c, text: "Hardly had he reached the station than the train left." }
+      - { id: d, text: "Hardly did he reach the station when left the train." }
+    correct: b
+    explanation: >-
+      Hardly goes with when, and the helping verb comes before the subject.
+
+  # style: odd one out / which is not
+  - id: 6a140000-3810-4000-8000-000000000023
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 4
+    stem: "Which sentence is a comma splice (two complete clauses joined only by a comma)?"
+    options:
+      - { id: a, text: "The bus was late, we missed the train." }
+      - { id: b, text: "The bus was late, so we missed the train." }
+      - { id: c, text: "The bus was late; we missed the train." }
+      - { id: d, text: "The bus was late. We missed the train." }
+    correct: a
+    explanation: >-
+      A comma alone cannot join two complete sentences. It needs a conjunction, a semicolon or a full stop.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000024
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 4
+    stem: "Choose the right words: The dog wagged ___ tail because ___ happy."
+    options:
+      - { id: a, text: "it's, its" }
+      - { id: b, text: "its, its" }
+      - { id: c, text: "it's, it's" }
+      - { id: d, text: "its, it's" }
+    correct: d
+    explanation: >-
+      The possessive is its, and it's is the short form of it is.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000025
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 4
+    stem: "Combine: I met a girl. Her father is a doctor."
+    options:
+      - { id: a, text: "I met a girl who father is a doctor." }
+      - { id: b, text: "I met a girl which her father is a doctor." }
+      - { id: c, text: "I met a girl whose father is a doctor." }
+      - { id: d, text: "I met a girl whom father is a doctor." }
+    correct: c
+    explanation: >-
+      Whose shows ownership and replaces her.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000026
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 4
+    stem: "Combine using a participle: He finished the work. He went home."
+    options:
+      - { id: a, text: "Finish the work, he went home." }
+      - { id: b, text: "Having finished the work, he went home." }
+      - { id: c, text: "Having finish the work, he went home." }
+      - { id: d, text: "Finishing the work, went home he." }
+    correct: b
+    explanation: >-
+      Having plus the past participle shows the first action is complete.
+
+  # style: match the following
+  - id: 6a140000-3810-4000-8000-000000000027
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 4
+    stem: "Match each mark with its use. A. colon B. semicolon C. apostrophe 1. shows possession or omission 2. introduces a list 3. links two related clauses"
+    options:
+      - { id: a, text: "A-2, B-3, C-1" }
+      - { id: b, text: "A-3, B-2, C-1" }
+      - { id: c, text: "A-2, B-1, C-3" }
+      - { id: d, text: "A-1, B-3, C-2" }
+    correct: a
+    explanation: >-
+      A colon introduces, a semicolon links and an apostrophe marks possession or a missing letter.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000028
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 5
+    stem: "Rewrite as a simple sentence: He worked hard because he wanted to pass."
+    options:
+      - { id: a, text: "He worked hard for passing it wanted." }
+      - { id: b, text: "He worked hard because to pass." }
+      - { id: c, text: "He worked hard so to pass he wanted." }
+      - { id: d, text: "He worked hard to pass." }
+    correct: d
+    explanation: >-
+      An infinitive of purpose replaces the because clause.
+
+  # style: assertion and reason
+  - id: 6a140000-3810-4000-8000-000000000029
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 5
+    stem: "A: \"It's\" is the short form of \"it is\" or \"it has\". R: The apostrophe in \"it's\" shows possession."
+    options:
+      - { id: a, text: "Both A and R are true, and R explains A" }
+      - { id: b, text: "Both A and R are true, but R does not explain A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: c
+    explanation: >-
+      A is true. R is false because the apostrophe there marks a missing letter, and the possessive form is its.
+
+  # style: application
+  - id: 6a140000-3810-4000-8000-000000000030
+    topic_id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+    difficulty: 5
+    stem: "Which dialogue line is correctly punctuated?"
+    options:
+      - { id: a, text: "\"Where are you going\", asked Meena?" }
+      - { id: b, text: "\"Where are you going?\" asked Meena." }
+      - { id: c, text: "\"Where are you going?\" Asked Meena." }
+      - { id: d, text: "\"Where are you going.\" asked Meena." }
+    correct: b
+    explanation: >-
+      The question mark stays inside the quotation marks, and asked starts lower case because the sentence
+      continues.
+
+  # ---------------------------------------------------------------------------
+  # Topic 11: Synonyms, antonyms, homonyms and homophones
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-3811-4000-8000-000000000001
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 1
+    stem: "Choose the synonym of 'begin'."
+    options:
+      - { id: a, text: "conclude" }
+      - { id: b, text: "cancel" }
+      - { id: c, text: "hesitate" }
+      - { id: d, text: "commence" }
+    correct: d
+    explanation: >-
+      Commence means to start. Conclude is its opposite.
+
+  # style: direct fact
+  - id: 6a140000-3811-4000-8000-000000000002
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 1
+    stem: "Which word is the opposite of 'victory'?"
+    options:
+      - { id: a, text: "triumph" }
+      - { id: b, text: "success" }
+      - { id: c, text: "defeat" }
+      - { id: d, text: "glory" }
+    correct: c
+    explanation: >-
+      Victory means winning, and defeat means losing.
+
+  # style: direct fact
+  - id: 6a140000-3811-4000-8000-000000000003
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 1
+    stem: "Which word sounds like 'write' but has a different spelling and meaning?"
+    options:
+      - { id: a, text: "wrote" }
+      - { id: b, text: "right" }
+      - { id: c, text: "writ" }
+      - { id: d, text: "rite-up" }
+    correct: b
+    explanation: >-
+      Right and write are homophones. Wrote is a different form of the same verb.
+
+  # style: direct fact
+  - id: 6a140000-3811-4000-8000-000000000004
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 1
+    stem: "Choose the synonym of 'enormous'."
+    options:
+      - { id: a, text: "huge" }
+      - { id: b, text: "tiny" }
+      - { id: c, text: "narrow" }
+      - { id: d, text: "weak" }
+    correct: a
+    explanation: >-
+      Enormous means very large, the same as huge.
+
+  # style: direct fact
+  - id: 6a140000-3811-4000-8000-000000000007
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 2
+    stem: "Which word sounds like 'weight'?"
+    options:
+      - { id: a, text: "white" }
+      - { id: b, text: "wait" }
+      - { id: c, text: "wet" }
+      - { id: d, text: "wheat" }
+    correct: b
+    explanation: >-
+      Wait and weight are homophones. The others sound different.
+
+  # style: direct fact
+  - id: 6a140000-3811-4000-8000-000000000009
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 2
+    stem: "Choose the synonym of 'conceal'."
+    options:
+      - { id: a, text: "reveal" }
+      - { id: b, text: "expose" }
+      - { id: c, text: "declare" }
+      - { id: d, text: "hide" }
+    correct: d
+    explanation: >-
+      Conceal means to keep out of sight, the same as hide.
+
+  # style: direct fact
+  - id: 6a140000-3811-4000-8000-000000000011
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 2
+    stem: "Which word sounds like 'piece' but means calm and quiet?"
+    options:
+      - { id: a, text: "pace" }
+      - { id: b, text: "peace" }
+      - { id: c, text: "piss" }
+      - { id: d, text: "pies" }
+    correct: b
+    explanation: >-
+      Peace and piece are homophones.
+
+  # style: direct fact
+  - id: 6a140000-3811-4000-8000-000000000012
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 2
+    stem: "A word with the same spelling and sound as another but a different meaning, such as 'bark' of a tree and 'bark' of a dog, is a:"
+    options:
+      - { id: a, text: "homonym" }
+      - { id: b, text: "synonym" }
+      - { id: c, text: "antonym" }
+      - { id: d, text: "prefix" }
+    correct: a
+    explanation: >-
+      Homonyms share spelling and sound but not meaning.
+
+  # style: direct fact
+  - id: 6a140000-3811-4000-8000-000000000013
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 3
+    stem: "Choose the synonym of 'frugal'."
+    options:
+      - { id: a, text: "wasteful" }
+      - { id: b, text: "greedy" }
+      - { id: c, text: "careless" }
+      - { id: d, text: "thrifty" }
+    correct: d
+    explanation: >-
+      A frugal person spends carefully, like a thrifty one.
+
+  # style: odd one out / which is not
+  - id: 6a140000-3811-4000-8000-000000000017
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 3
+    stem: "Which word is NOT a synonym of 'brave'?"
+    options:
+      - { id: a, text: "courageous" }
+      - { id: b, text: "fearless" }
+      - { id: c, text: "valiant" }
+      - { id: d, text: "timid" }
+    correct: d
+    explanation: >-
+      Timid means shy or fearful, which is the opposite of brave.
+
+  # style: application
+  - id: 6a140000-3811-4000-8000-000000000018
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 3
+    stem: "Complete the sentence: The ___ of the school addressed the students."
+    options:
+      - { id: a, text: "principle" }
+      - { id: b, text: "principals" }
+      - { id: c, text: "principal" }
+      - { id: d, text: "principled" }
+    correct: c
+    explanation: >-
+      Principal is the head of a school. Principle means a rule or belief.
+
+  # style: application
+  - id: 6a140000-3811-4000-8000-000000000019
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 3
+    stem: "Complete the sentence: Everyone ___ Meena came to the meeting."
+    options:
+      - { id: a, text: "accept" }
+      - { id: b, text: "except" }
+      - { id: c, text: "expect" }
+      - { id: d, text: "excerpt" }
+    correct: b
+    explanation: >-
+      Except means leaving out. Accept means to receive.
+
+  # style: direct fact
+  - id: 6a140000-3811-4000-8000-000000000020
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 3
+    stem: "Choose the synonym of 'eminent'."
+    options:
+      - { id: a, text: "distinguished" }
+      - { id: b, text: "ordinary" }
+      - { id: c, text: "hidden" }
+      - { id: d, text: "useless" }
+    correct: a
+    explanation: >-
+      Eminent means famous and respected.
+
+  # style: direct fact
+  - id: 6a140000-3811-4000-8000-000000000021
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 3
+    stem: "Choose the antonym of 'voluntary'."
+    options:
+      - { id: a, text: "willing" }
+      - { id: b, text: "optional" }
+      - { id: c, text: "free" }
+      - { id: d, text: "compulsory" }
+    correct: d
+    explanation: >-
+      Voluntary means by choice, and compulsory means required.
+
+  # style: application
+  - id: 6a140000-3811-4000-8000-000000000022
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 4
+    stem: "Complete the sentence: The sauce is a perfect ___ to the dish."
+    options:
+      - { id: a, text: "compliment" }
+      - { id: b, text: "complements" }
+      - { id: c, text: "complement" }
+      - { id: d, text: "compliments" }
+    correct: c
+    explanation: >-
+      Complement means something that completes or goes well. Compliment means praise.
+
+  # style: direct fact
+  - id: 6a140000-3811-4000-8000-000000000023
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 4
+    stem: "Choose the synonym of 'obstinate'."
+    options:
+      - { id: a, text: "flexible" }
+      - { id: b, text: "stubborn" }
+      - { id: c, text: "gentle" }
+      - { id: d, text: "timid" }
+    correct: b
+    explanation: >-
+      An obstinate person will not change their mind, like a stubborn one.
+
+  # style: match the following
+  - id: 6a140000-3811-4000-8000-000000000024
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 4
+    stem: "Match the words with meanings. A. Hostile B. Benevolent C. Diligent 1. kind 2. unfriendly 3. hardworking"
+    options:
+      - { id: a, text: "A-2, B-1, C-3" }
+      - { id: b, text: "A-1, B-2, C-3" }
+      - { id: c, text: "A-3, B-1, C-2" }
+      - { id: d, text: "A-2, B-3, C-1" }
+    correct: a
+    explanation: >-
+      Hostile means unfriendly, benevolent means kind and diligent means hardworking.
+
+  # style: direct fact
+  - id: 6a140000-3811-4000-8000-000000000025
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 4
+    stem: "What does 'ephemeral' mean?"
+    options:
+      - { id: a, text: "extremely large" }
+      - { id: b, text: "very old" }
+      - { id: c, text: "easy to break" }
+      - { id: d, text: "lasting a very short time" }
+    correct: d
+    explanation: >-
+      An ephemeral thing lasts only a brief while.
+
+  # style: application
+  - id: 6a140000-3811-4000-8000-000000000026
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 4
+    stem: "Complete the sentence: The bus remained ___ at the signal."
+    options:
+      - { id: a, text: "stationery" }
+      - { id: b, text: "stationer" }
+      - { id: c, text: "stationary" }
+      - { id: d, text: "stationed" }
+    correct: c
+    explanation: >-
+      Stationary means not moving. Stationery means writing material.
+
+  # style: direct fact
+  - id: 6a140000-3811-4000-8000-000000000028
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 5
+    stem: "Choose the antonym of 'verbose'."
+    options:
+      - { id: a, text: "concise" }
+      - { id: b, text: "wordy" }
+      - { id: c, text: "talkative" }
+      - { id: d, text: "lengthy" }
+    correct: a
+    explanation: >-
+      Verbose means using too many words, and concise means brief.
+
+  # style: application
+  - id: 6a140000-3811-4000-8000-000000000030
+    topic_id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+    difficulty: 5
+    stem: "Complete the sentence: She sought the ___ of her teacher before choosing a course."
+    options:
+      - { id: a, text: "council" }
+      - { id: b, text: "consul" }
+      - { id: c, text: "counsel" }
+      - { id: d, text: "console" }
+    correct: c
+    explanation: >-
+      Counsel means advice. A council is a group, and a consul is an official.
+
+  # ---------------------------------------------------------------------------
+  # Topic 12: Collocations, idioms and phrases, phrasal verbs
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000001
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 1
+    stem: "In the phrase 'a piece of cake', what is the idiomatic meaning?"
+    options:
+      - { id: a, text: "something very easy" }
+      - { id: b, text: "a sweet gift" }
+      - { id: c, text: "a small share" }
+      - { id: d, text: "a difficult task" }
+    correct: a
+    explanation: >-
+      The idiom means a task that is very easy.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000002
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 1
+    stem: "What does 'to burn the midnight oil' mean?"
+    options:
+      - { id: a, text: "to waste fuel" }
+      - { id: b, text: "to light a lamp" }
+      - { id: c, text: "to sleep early" }
+      - { id: d, text: "to study or work late at night" }
+    correct: d
+    explanation: >-
+      It means to work or study far into the night.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000003
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 1
+    stem: "What does 'once in a blue moon' mean?"
+    options:
+      - { id: a, text: "every month" }
+      - { id: b, text: "at midnight" }
+      - { id: c, text: "very rarely" }
+      - { id: d, text: "very often" }
+    correct: c
+    explanation: >-
+      The phrase means something that happens only rarely.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000004
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 1
+    stem: "What does 'break the ice' mean?"
+    options:
+      - { id: a, text: "to melt snow" }
+      - { id: b, text: "to start a conversation in an awkward situation" }
+      - { id: c, text: "to make a mistake" }
+      - { id: d, text: "to end a quarrel" }
+    correct: b
+    explanation: >-
+      It means to ease the first stiffness between strangers.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000005
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 2
+    stem: "What does 'spill the beans' mean?"
+    options:
+      - { id: a, text: "to reveal a secret" }
+      - { id: b, text: "to cook a meal" }
+      - { id: c, text: "to make a mess" }
+      - { id: d, text: "to lose money" }
+    correct: a
+    explanation: >-
+      It means to let out secret information.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000006
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 2
+    stem: "What does 'under the weather' mean?"
+    options:
+      - { id: a, text: "standing in the rain" }
+      - { id: b, text: "very happy" }
+      - { id: c, text: "working outdoors" }
+      - { id: d, text: "feeling unwell" }
+    correct: d
+    explanation: >-
+      The idiom means slightly ill.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000007
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 2
+    stem: "What does 'call it a day' mean?"
+    options:
+      - { id: a, text: "to name the date" }
+      - { id: b, text: "to start early" }
+      - { id: c, text: "to stop working for now" }
+      - { id: d, text: "to cancel a holiday" }
+    correct: c
+    explanation: >-
+      It means to decide to stop work.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000008
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 2
+    stem: "What does the phrasal verb 'give up' mean?"
+    options:
+      - { id: a, text: "to present" }
+      - { id: b, text: "to quit" }
+      - { id: c, text: "to receive" }
+      - { id: d, text: "to donate" }
+    correct: b
+    explanation: >-
+      Give up means to stop trying or to quit.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000009
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 2
+    stem: "What does the phrasal verb 'look after' mean?"
+    options:
+      - { id: a, text: "to take care of" }
+      - { id: b, text: "to search for" }
+      - { id: c, text: "to look behind" }
+      - { id: d, text: "to ignore" }
+    correct: a
+    explanation: >-
+      Look after means to care for.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000010
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 2
+    stem: "What does the phrasal verb 'call off' mean?"
+    options:
+      - { id: a, text: "to telephone" }
+      - { id: b, text: "to invite" }
+      - { id: c, text: "to postpone" }
+      - { id: d, text: "to cancel" }
+    correct: d
+    explanation: >-
+      Call off means to cancel something planned.
+
+  # style: application
+  - id: 6a140000-3812-4000-8000-000000000011
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 2
+    stem: "Complete the collocation: Please ___ a photograph of the group."
+    options:
+      - { id: a, text: "make" }
+      - { id: b, text: "do" }
+      - { id: c, text: "take" }
+      - { id: d, text: "hold" }
+    correct: c
+    explanation: >-
+      We take a photograph. Make and do do not collocate with it.
+
+  # style: application
+  - id: 6a140000-3812-4000-8000-000000000012
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 2
+    stem: "Which phrase is the natural collocation?"
+    options:
+      - { id: a, text: "strong rain" }
+      - { id: b, text: "heavy rain" }
+      - { id: c, text: "tall rain" }
+      - { id: d, text: "big rain" }
+    correct: b
+    explanation: >-
+      Heavy is the word that goes with rain.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000013
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 3
+    stem: "What does 'cost an arm and a leg' mean?"
+    options:
+      - { id: a, text: "to be very expensive" }
+      - { id: b, text: "to cause an injury" }
+      - { id: c, text: "to need hard work" }
+      - { id: d, text: "to be useless" }
+    correct: a
+    explanation: >-
+      The idiom means to cost a great deal of money.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000014
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 3
+    stem: "What does 'a blessing in disguise' mean?"
+    options:
+      - { id: a, text: "a hidden prayer" }
+      - { id: b, text: "a lucky person" }
+      - { id: c, text: "an unexpected gift" }
+      - { id: d, text: "something that seems bad but turns out good" }
+    correct: d
+    explanation: >-
+      It describes a misfortune that brings a good result.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000015
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 3
+    stem: "What does 'bite the bullet' mean?"
+    options:
+      - { id: a, text: "to eat quickly" }
+      - { id: b, text: "to speak harshly" }
+      - { id: c, text: "to face an unpleasant task bravely" }
+      - { id: d, text: "to avoid trouble" }
+    correct: c
+    explanation: >-
+      It means to go through something difficult with courage.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000016
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 3
+    stem: "What does 'hit the nail on the head' mean?"
+    options:
+      - { id: a, text: "to do carpentry" }
+      - { id: b, text: "to say exactly the right thing" }
+      - { id: c, text: "to make a loud noise" }
+      - { id: d, text: "to miss the point" }
+    correct: b
+    explanation: >-
+      It means to be exactly right.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000017
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 3
+    stem: "What does the phrasal verb 'put off' mean?"
+    options:
+      - { id: a, text: "to postpone" }
+      - { id: b, text: "to wear" }
+      - { id: c, text: "to switch on" }
+      - { id: d, text: "to cancel" }
+    correct: a
+    explanation: >-
+      Put off means to delay to a later time.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000018
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 3
+    stem: "What does the phrasal verb 'run out of' mean?"
+    options:
+      - { id: a, text: "to jog away" }
+      - { id: b, text: "to meet by chance" }
+      - { id: c, text: "to be in charge of" }
+      - { id: d, text: "to have no more of something" }
+    correct: d
+    explanation: >-
+      Run out of means that the supply is finished.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000019
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 3
+    stem: "What does the phrasal verb 'turn down' mean?"
+    options:
+      - { id: a, text: "to lower" }
+      - { id: b, text: "to invite" }
+      - { id: c, text: "to reject" }
+      - { id: d, text: "to accept" }
+    correct: c
+    explanation: >-
+      Turn down means to reject an offer.
+
+  # style: application
+  - id: 6a140000-3812-4000-8000-000000000020
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 3
+    stem: "Complete the collocation: I think I have ___ a cold."
+    options:
+      - { id: a, text: "taken" }
+      - { id: b, text: "caught" }
+      - { id: c, text: "made" }
+      - { id: d, text: "done" }
+    correct: b
+    explanation: >-
+      The usual collocation is catch a cold.
+
+  # style: odd one out / which is not
+  - id: 6a140000-3812-4000-8000-000000000021
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 3
+    stem: "Which phrasal verb does NOT mean 'to delay'?"
+    options:
+      - { id: a, text: "call off" }
+      - { id: b, text: "put off" }
+      - { id: c, text: "put back" }
+      - { id: d, text: "hold over" }
+    correct: a
+    explanation: >-
+      Call off means to cancel. The other three can all mean to delay.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000022
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 4
+    stem: "What does 'a white elephant' mean?"
+    options:
+      - { id: a, text: "a rare animal" }
+      - { id: b, text: "a sacred gift" }
+      - { id: c, text: "a large pet" }
+      - { id: d, text: "a costly possession that is of little use" }
+    correct: d
+    explanation: >-
+      The idiom refers to an expensive thing that is a burden.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000023
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 4
+    stem: "What does 'at the eleventh hour' mean?"
+    options:
+      - { id: a, text: "very early in the morning" }
+      - { id: b, text: "at noon" }
+      - { id: c, text: "at the last possible moment" }
+      - { id: d, text: "after a long delay" }
+    correct: c
+    explanation: >-
+      It means just before it is too late.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000024
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 4
+    stem: "What does 'to turn a deaf ear' mean?"
+    options:
+      - { id: a, text: "to lose hearing" }
+      - { id: b, text: "to ignore on purpose" }
+      - { id: c, text: "to listen carefully" }
+      - { id: d, text: "to speak softly" }
+    correct: b
+    explanation: >-
+      It means to refuse to listen.
+
+  # style: application
+  - id: 6a140000-3812-4000-8000-000000000025
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 4
+    stem: "Complete the sentence: The police promised to ___ the matter."
+    options:
+      - { id: a, text: "look into" }
+      - { id: b, text: "look after" }
+      - { id: c, text: "look up to" }
+      - { id: d, text: "look down on" }
+    correct: a
+    explanation: >-
+      Look into means to investigate.
+
+  # style: match the following
+  - id: 6a140000-3812-4000-8000-000000000026
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 4
+    stem: "Match the phrasal verbs with meanings. A. take after B. put up with C. bring up 1. tolerate 2. resemble a family member 3. raise a child"
+    options:
+      - { id: a, text: "A-1, B-2, C-3" }
+      - { id: b, text: "A-3, B-1, C-2" }
+      - { id: c, text: "A-2, B-3, C-1" }
+      - { id: d, text: "A-2, B-1, C-3" }
+    correct: d
+    explanation: >-
+      Take after means resemble, put up with means tolerate and bring up means raise.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000027
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 4
+    stem: "What does 'to bell the cat' mean?"
+    options:
+      - { id: a, text: "to find a lost pet" }
+      - { id: b, text: "to tease someone" }
+      - { id: c, text: "to undertake a risky task for the group" }
+      - { id: d, text: "to give a warning" }
+    correct: c
+    explanation: >-
+      It comes from the fable of the mice and means to take on a dangerous job.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000028
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 5
+    stem: "What does 'the lion's share' mean?"
+    options:
+      - { id: a, text: "a fair share" }
+      - { id: b, text: "the largest part" }
+      - { id: c, text: "a very small part" }
+      - { id: d, text: "a hunted animal" }
+    correct: b
+    explanation: >-
+      It means the biggest portion.
+
+  # style: direct fact
+  - id: 6a140000-3812-4000-8000-000000000029
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 5
+    stem: "What does 'a bolt from the blue' mean?"
+    options:
+      - { id: a, text: "a completely unexpected event" }
+      - { id: b, text: "a flash of lightning at night" }
+      - { id: c, text: "a sudden decision to travel" }
+      - { id: d, text: "a happy surprise party" }
+    correct: a
+    explanation: >-
+      It means shocking news that comes without warning.
+
+  # style: application
+  - id: 6a140000-3812-4000-8000-000000000030
+    topic_id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+    difficulty: 5
+    stem: "What does 'came across' mean in: While cleaning, I came across my old diary?"
+    options:
+      - { id: a, text: "crossed a road" }
+      - { id: b, text: "argued with" }
+      - { id: c, text: "looked for" }
+      - { id: d, text: "found by chance" }
+    correct: d
+    explanation: >-
+      Come across means to meet or find by chance.
+
+  # ---------------------------------------------------------------------------
+  # Topic 13: Spelling, correct usage, one-word substitution and word creation
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000001
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 1
+    stem: "Choose the one word for 'a person who loves books'."
+    options:
+      - { id: a, text: "bibliographer" }
+      - { id: b, text: "bibliophile" }
+      - { id: c, text: "librarian" }
+      - { id: d, text: "bookie" }
+    correct: b
+    explanation: >-
+      A bibliophile is a lover of books.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000002
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 1
+    stem: "The study of birds is called:"
+    options:
+      - { id: a, text: "ornithology" }
+      - { id: b, text: "zoology" }
+      - { id: c, text: "entomology" }
+      - { id: d, text: "geology" }
+    correct: a
+    explanation: >-
+      Ornithology is the branch of zoology dealing with birds.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000003
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 1
+    stem: "Which of these is the correct spelling of the word for 'needed, essential'?"
+    options:
+      - { id: a, text: "neccessary" }
+      - { id: b, text: "necesary" }
+      - { id: c, text: "nessesary" }
+      - { id: d, text: "necessary" }
+    correct: d
+    explanation: >-
+      Necessary has one c and two s.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000004
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 1
+    stem: "Which prefix makes the opposite of 'possible'?"
+    options:
+      - { id: a, text: "un-" }
+      - { id: b, text: "dis-" }
+      - { id: c, text: "im-" }
+      - { id: d, text: "non-" }
+    correct: c
+    explanation: >-
+      Words beginning with p take im, giving impossible.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000005
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 2
+    stem: "Choose the one word for 'one who knows everything'."
+    options:
+      - { id: a, text: "omnipotent" }
+      - { id: b, text: "omniscient" }
+      - { id: c, text: "omnipresent" }
+      - { id: d, text: "omnivorous" }
+    correct: b
+    explanation: >-
+      Omniscient means all-knowing.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000006
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 2
+    stem: "Choose the one word for 'that which cannot be read'."
+    options:
+      - { id: a, text: "illegible" }
+      - { id: b, text: "inaudible" }
+      - { id: c, text: "invisible" }
+      - { id: d, text: "incredible" }
+    correct: a
+    explanation: >-
+      Illegible describes writing that cannot be read.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000007
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 2
+    stem: "Choose the correctly spelt word meaning 'to divide or keep apart'."
+    options:
+      - { id: a, text: "seperate" }
+      - { id: b, text: "separete" }
+      - { id: c, text: "seprate" }
+      - { id: d, text: "separate" }
+    correct: d
+    explanation: >-
+      Separate has the letters par in the middle.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000008
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 2
+    stem: "Choose the one word for 'government by the people'."
+    options:
+      - { id: a, text: "autocracy" }
+      - { id: b, text: "monarchy" }
+      - { id: c, text: "democracy" }
+      - { id: d, text: "aristocracy" }
+    correct: c
+    explanation: >-
+      Democracy means rule by the people.
+
+  # style: application
+  - id: 6a140000-3813-4000-8000-000000000009
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 2
+    stem: "Complete the sentence: Please ___ me what to do."
+    options:
+      - { id: a, text: "advice" }
+      - { id: b, text: "advise" }
+      - { id: c, text: "advices" }
+      - { id: d, text: "advisor" }
+    correct: b
+    explanation: >-
+      Advise is the verb and advice is the noun.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000010
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 2
+    stem: "Choose the one word for 'a person who travels on foot'."
+    options:
+      - { id: a, text: "pedestrian" }
+      - { id: b, text: "passenger" }
+      - { id: c, text: "tourist" }
+      - { id: d, text: "traveller" }
+    correct: a
+    explanation: >-
+      A pedestrian is a walker.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000011
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 2
+    stem: "Choose the one word for 'that which cannot be avoided'."
+    options:
+      - { id: a, text: "impossible" }
+      - { id: b, text: "invisible" }
+      - { id: c, text: "inedible" }
+      - { id: d, text: "inevitable" }
+    correct: d
+    explanation: >-
+      Inevitable means certain to happen.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000012
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 2
+    stem: "Which prefix makes the opposite of 'regular'?"
+    options:
+      - { id: a, text: "un-" }
+      - { id: b, text: "in-" }
+      - { id: c, text: "ir-" }
+      - { id: d, text: "im-" }
+    correct: c
+    explanation: >-
+      Irregular begins with ir because regular begins with r.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000013
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 3
+    stem: "Choose the one word for 'fear of closed spaces'."
+    options:
+      - { id: a, text: "agoraphobia" }
+      - { id: b, text: "claustrophobia" }
+      - { id: c, text: "hydrophobia" }
+      - { id: d, text: "acrophobia" }
+    correct: b
+    explanation: >-
+      Claustrophobia is fear of confined places.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000014
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 3
+    stem: "Choose the correctly spelt word meaning 'lodging or a place to stay'."
+    options:
+      - { id: a, text: "accommodation" }
+      - { id: b, text: "acommodation" }
+      - { id: c, text: "accomodation" }
+      - { id: d, text: "acomodation" }
+    correct: a
+    explanation: >-
+      Accommodation has double c and double m.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000015
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 3
+    stem: "Choose the one word for 'the killing of a king'."
+    options:
+      - { id: a, text: "suicide" }
+      - { id: b, text: "homicide" }
+      - { id: c, text: "genocide" }
+      - { id: d, text: "regicide" }
+    correct: d
+    explanation: >-
+      Regicide is the killing of a king.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000016
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 3
+    stem: "Choose the one word for 'one who speaks many languages'."
+    options:
+      - { id: a, text: "bilingual" }
+      - { id: b, text: "linguist" }
+      - { id: c, text: "polyglot" }
+      - { id: d, text: "orator" }
+    correct: c
+    explanation: >-
+      A polyglot knows several languages.
+
+  # style: application
+  - id: 6a140000-3813-4000-8000-000000000017
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 3
+    stem: "Complete the sentence: Do not ___ your ticket."
+    options:
+      - { id: a, text: "loose" }
+      - { id: b, text: "lose" }
+      - { id: c, text: "lost" }
+      - { id: d, text: "loss" }
+    correct: b
+    explanation: >-
+      Lose is the verb meaning to misplace. Loose means not tight.
+
+  # style: application
+  - id: 6a140000-3813-4000-8000-000000000018
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 3
+    stem: "Complete the sentence (British usage): She wants to ___ the piano daily."
+    options:
+      - { id: a, text: "practise" }
+      - { id: b, text: "practice" }
+      - { id: c, text: "practises" }
+      - { id: d, text: "practicing" }
+    correct: a
+    explanation: >-
+      In British usage practice is the noun and practise is the verb.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000019
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 3
+    stem: "Choose the correctly spelt word meaning 'a feeling of shame in public'."
+    options:
+      - { id: a, text: "embarassment" }
+      - { id: b, text: "embarrasment" }
+      - { id: c, text: "embarassement" }
+      - { id: d, text: "embarrassment" }
+    correct: d
+    explanation: >-
+      Embarrassment has double r and double s.
+
+  # style: odd one out / which is not
+  - id: 6a140000-3813-4000-8000-000000000020
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 3
+    stem: "Which of these words is spelt INCORRECTLY?"
+    options:
+      - { id: a, text: "receive" }
+      - { id: b, text: "believe" }
+      - { id: c, text: "recieve" }
+      - { id: d, text: "achieve" }
+    correct: c
+    explanation: >-
+      The rule is i before e except after c, so receive is correct.
+
+  # style: application
+  - id: 6a140000-3813-4000-8000-000000000021
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 3
+    stem: "Complete the sentence: There are ___ students in class today than yesterday."
+    options:
+      - { id: a, text: "less" }
+      - { id: b, text: "fewer" }
+      - { id: c, text: "lesser" }
+      - { id: d, text: "least" }
+    correct: b
+    explanation: >-
+      Fewer goes with countable nouns such as students.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000022
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 4
+    stem: "Choose the one word for 'a person who cannot pay his debts'."
+    options:
+      - { id: a, text: "insolvent" }
+      - { id: b, text: "incurable" }
+      - { id: c, text: "indebted" }
+      - { id: d, text: "idle" }
+    correct: a
+    explanation: >-
+      An insolvent person cannot pay what is owed.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000023
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 4
+    stem: "Choose the one word for 'a speech made by a character alone on the stage'."
+    options:
+      - { id: a, text: "monologue" }
+      - { id: b, text: "dialogue" }
+      - { id: c, text: "prologue" }
+      - { id: d, text: "soliloquy" }
+    correct: d
+    explanation: >-
+      A soliloquy is spoken by a character to himself or herself.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000024
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 4
+    stem: "Choose the one word for 'the murder of one's brother'."
+    options:
+      - { id: a, text: "patricide" }
+      - { id: b, text: "matricide" }
+      - { id: c, text: "fratricide" }
+      - { id: d, text: "homicide" }
+    correct: c
+    explanation: >-
+      Fratricide means killing a brother.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000025
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 4
+    stem: "Which is the noun form of 'decide'?"
+    options:
+      - { id: a, text: "decisive" }
+      - { id: b, text: "decision" }
+      - { id: c, text: "decidedly" }
+      - { id: d, text: "deciding" }
+    correct: b
+    explanation: >-
+      The noun is decision.
+
+  # style: application
+  - id: 6a140000-3813-4000-8000-000000000026
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 4
+    stem: "Complete the sentence: She has lived here ___ 2015."
+    options:
+      - { id: a, text: "since" }
+      - { id: b, text: "for" }
+      - { id: c, text: "from" }
+      - { id: d, text: "ago" }
+    correct: a
+    explanation: >-
+      Since goes with a point in time, and for goes with a period.
+
+  # style: match the following
+  - id: 6a140000-3813-4000-8000-000000000027
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 4
+    stem: "Match each word with its meaning. A. Novice B. Orphan C. Centenarian 1. a beginner 2. a child without parents 3. a person aged a hundred or more"
+    options:
+      - { id: a, text: "A-2, B-1, C-3" }
+      - { id: b, text: "A-1, B-3, C-2" }
+      - { id: c, text: "A-3, B-2, C-1" }
+      - { id: d, text: "A-1, B-2, C-3" }
+    correct: d
+    explanation: >-
+      Novice means beginner, orphan means a child who has lost parents and centenarian means a person of a hundred.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000028
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 5
+    stem: "Choose the correctly spelt word meaning 'a regular beat in music or speech'."
+    options:
+      - { id: a, text: "rythm" }
+      - { id: b, text: "rhythem" }
+      - { id: c, text: "rhythm" }
+      - { id: d, text: "rhytm" }
+    correct: c
+    explanation: >-
+      Rhythm has two h letters and no vowel except y.
+
+  # style: application
+  - id: 6a140000-3813-4000-8000-000000000029
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 5
+    stem: "Complete the sentence: The sweets were shared ___ the three children."
+    options:
+      - { id: a, text: "between" }
+      - { id: b, text: "among" }
+      - { id: c, text: "amongst of" }
+      - { id: d, text: "betwixt" }
+    correct: b
+    explanation: >-
+      Among is used for more than two persons or things.
+
+  # style: direct fact
+  - id: 6a140000-3813-4000-8000-000000000030
+    topic_id: bcf73698-81dc-79b4-8fb5-4682315ce726
+    difficulty: 5
+    stem: "Which is the noun form of 'ignorant'?"
+    options:
+      - { id: a, text: "ignorance" }
+      - { id: b, text: "ignorancy" }
+      - { id: c, text: "ignorantness" }
+      - { id: d, text: "ignoring" }
+    correct: a
+    explanation: >-
+      The noun is ignorance.
+
+  # ---------------------------------------------------------------------------
+  # Topic 14: Singular and plural, derivatives, abbreviations, British and American English, compound words
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000002
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 1
+    stem: "What is the plural of 'tooth'?"
+    options:
+      - { id: a, text: "tooths" }
+      - { id: b, text: "teeth" }
+      - { id: c, text: "toothes" }
+      - { id: d, text: "teeths" }
+    correct: b
+    explanation: >-
+      Tooth changes its vowel in the plural.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000003
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 1
+    stem: "ATM stands for:"
+    options:
+      - { id: a, text: "Automated Teller Machine" }
+      - { id: b, text: "Automatic Time Money" }
+      - { id: c, text: "Advanced Transfer Machine" }
+      - { id: d, text: "Account Transfer Method" }
+    correct: a
+    explanation: >-
+      ATM is Automated Teller Machine.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000004
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 1
+    stem: "What is the American spelling of 'colour'?"
+    options:
+      - { id: a, text: "colur" }
+      - { id: b, text: "colour" }
+      - { id: c, text: "coulour" }
+      - { id: d, text: "color" }
+    correct: d
+    explanation: >-
+      American English drops the u.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000005
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 2
+    stem: "What is the plural of 'mouse' (the animal)?"
+    options:
+      - { id: a, text: "mouses" }
+      - { id: b, text: "mices" }
+      - { id: c, text: "mice" }
+      - { id: d, text: "meese" }
+    correct: c
+    explanation: >-
+      Mouse has the irregular plural mice.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000006
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 2
+    stem: "What is the usual plural of 'person'?"
+    options:
+      - { id: a, text: "persons" }
+      - { id: b, text: "people" }
+      - { id: c, text: "peoples" }
+      - { id: d, text: "personnes" }
+    correct: b
+    explanation: >-
+      People is the common plural.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000007
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 2
+    stem: "The abbreviation 'e.g.' stands for:"
+    options:
+      - { id: a, text: "for example" }
+      - { id: b, text: "that is" }
+      - { id: c, text: "and so on" }
+      - { id: d, text: "note well" }
+    correct: a
+    explanation: >-
+      E.g. comes from Latin exempli gratia.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000008
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 2
+    stem: "What is the British word for the American 'elevator'?"
+    options:
+      - { id: a, text: "stairs" }
+      - { id: b, text: "escalator" }
+      - { id: c, text: "hoist" }
+      - { id: d, text: "lift" }
+    correct: d
+    explanation: >-
+      British English uses lift.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000009
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 2
+    stem: "What is the plural of 'knife'?"
+    options:
+      - { id: a, text: "knifes" }
+      - { id: b, text: "knifs" }
+      - { id: c, text: "knives" }
+      - { id: d, text: "knivs" }
+    correct: c
+    explanation: >-
+      Words ending in fe often change to ves.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000010
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 2
+    stem: "Which of these is a compound word?"
+    options:
+      - { id: a, text: "beautiful" }
+      - { id: b, text: "toothbrush" }
+      - { id: c, text: "unhappy" }
+      - { id: d, text: "nation" }
+    correct: b
+    explanation: >-
+      Toothbrush is made of tooth and brush.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000011
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 2
+    stem: "Which noun has the same form in singular and plural?"
+    options:
+      - { id: a, text: "sheep" }
+      - { id: b, text: "child" }
+      - { id: c, text: "tooth" }
+      - { id: d, text: "goose" }
+    correct: a
+    explanation: >-
+      Sheep does not change in the plural.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000012
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 2
+    stem: "The abbreviation 'i.e.' stands for:"
+    options:
+      - { id: a, text: "for example" }
+      - { id: b, text: "and so on" }
+      - { id: c, text: "after noon" }
+      - { id: d, text: "that is" }
+    correct: d
+    explanation: >-
+      I.e. comes from Latin id est.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000013
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 3
+    stem: "What is the plural of 'mother-in-law'?"
+    options:
+      - { id: a, text: "mother-in-laws" }
+      - { id: b, text: "mothers-in-laws" }
+      - { id: c, text: "mothers-in-law" }
+      - { id: d, text: "mother-in-law's" }
+    correct: c
+    explanation: >-
+      The main noun takes the plural.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000014
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 3
+    stem: "Give the correct plural of 'criterion' as used in 'several criterion'."
+    options:
+      - { id: a, text: "criterions" }
+      - { id: b, text: "criteria" }
+      - { id: c, text: "criterias" }
+      - { id: d, text: "criterii" }
+    correct: b
+    explanation: >-
+      Criterion is Greek and keeps its Greek plural.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000015
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 3
+    stem: "What is the plural of 'analysis'?"
+    options:
+      - { id: a, text: "analyses" }
+      - { id: b, text: "analysises" }
+      - { id: c, text: "analysis's" }
+      - { id: d, text: "analysi" }
+    correct: a
+    explanation: >-
+      Words ending in is change to es.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000016
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 3
+    stem: "What is the British word for the American 'sidewalk'?"
+    options:
+      - { id: a, text: "highway" }
+      - { id: b, text: "lane" }
+      - { id: c, text: "gutter" }
+      - { id: d, text: "pavement" }
+    correct: d
+    explanation: >-
+      British English uses pavement.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000017
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 3
+    stem: "PIN, as used with a bank card, stands for:"
+    options:
+      - { id: a, text: "Private Internet Number" }
+      - { id: b, text: "Payment Index Number" }
+      - { id: c, text: "Personal Identification Number" }
+      - { id: d, text: "Personal Income Number" }
+    correct: c
+    explanation: >-
+      PIN is Personal Identification Number.
+
+  # style: odd one out / which is not
+  - id: 6a140000-3814-4000-8000-000000000018
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 3
+    stem: "Which word is normally used only in the plural?"
+    options:
+      - { id: a, text: "table" }
+      - { id: b, text: "trousers" }
+      - { id: c, text: "window" }
+      - { id: d, text: "book" }
+    correct: b
+    explanation: >-
+      Trousers has no common singular form.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000019
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 3
+    stem: "What is the plural of 'phenomenon'?"
+    options:
+      - { id: a, text: "phenomena" }
+      - { id: b, text: "phenomenons" }
+      - { id: c, text: "phenomenas" }
+      - { id: d, text: "phenomenae" }
+    correct: a
+    explanation: >-
+      Phenomenon keeps its Greek plural.
+
+  # style: application
+  - id: 6a140000-3814-4000-8000-000000000020
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 3
+    stem: "Which sentence uses the noun 'furniture' correctly?"
+    options:
+      - { id: a, text: "The furnitures in the hall are old." }
+      - { id: b, text: "The furniture in the hall are old." }
+      - { id: c, text: "A furniture in the hall is old." }
+      - { id: d, text: "The furniture in the hall is old." }
+    correct: d
+    explanation: >-
+      Furniture is an uncountable noun and takes a singular verb.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000021
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 3
+    stem: "Which of these is the American spelling?"
+    options:
+      - { id: a, text: "theatre" }
+      - { id: b, text: "centre" }
+      - { id: c, text: "theater" }
+      - { id: d, text: "defence" }
+    correct: c
+    explanation: >-
+      Theater is American. The others are British.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000022
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 4
+    stem: "What is the plural of 'radius'?"
+    options:
+      - { id: a, text: "radiuses" }
+      - { id: b, text: "radii" }
+      - { id: c, text: "radius's" }
+      - { id: d, text: "radia" }
+    correct: b
+    explanation: >-
+      Radius has the Latin plural radii.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000023
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 4
+    stem: "GST stands for:"
+    options:
+      - { id: a, text: "Goods and Services Tax" }
+      - { id: b, text: "General Sales Tax" }
+      - { id: c, text: "Government Service Tax" }
+      - { id: d, text: "Goods and Sales Tariff" }
+    correct: a
+    explanation: >-
+      GST is Goods and Services Tax.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000024
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 4
+    stem: "RTI stands for:"
+    options:
+      - { id: a, text: "Right to Investigate" }
+      - { id: b, text: "Rule of Taxes in India" }
+      - { id: c, text: "Report to Inspector" }
+      - { id: d, text: "Right to Information" }
+    correct: d
+    explanation: >-
+      RTI is Right to Information.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000025
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 4
+    stem: "Which is the noun form of 'strong'?"
+    options:
+      - { id: a, text: "strongness" }
+      - { id: b, text: "strongity" }
+      - { id: c, text: "strength" }
+      - { id: d, text: "stronger" }
+    correct: c
+    explanation: >-
+      The noun is strength.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000026
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 4
+    stem: "UPI stands for:"
+    options:
+      - { id: a, text: "Universal Payment Index" }
+      - { id: b, text: "Unified Payments Interface" }
+      - { id: c, text: "United Public Interface" }
+      - { id: d, text: "Unique Payment Identity" }
+    correct: b
+    explanation: >-
+      UPI is Unified Payments Interface.
+
+  # style: match the following
+  - id: 6a140000-3814-4000-8000-000000000027
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 4
+    stem: "Match the British word with the American one. A. lorry B. petrol C. autumn 1. truck 2. gasoline 3. fall"
+    options:
+      - { id: a, text: "A-1, B-2, C-3" }
+      - { id: b, text: "A-2, B-1, C-3" }
+      - { id: c, text: "A-1, B-3, C-2" }
+      - { id: d, text: "A-3, B-2, C-1" }
+    correct: a
+    explanation: >-
+      Lorry is truck, petrol is gasoline and autumn is fall.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000028
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 5
+    stem: "What is the plural of 'appendix' (of a book)?"
+    options:
+      - { id: a, text: "appendixs" }
+      - { id: b, text: "appendixes'" }
+      - { id: c, text: "appendixi" }
+      - { id: d, text: "appendices" }
+    correct: d
+    explanation: >-
+      Appendix has the Latin plural appendices.
+
+  # style: direct fact
+  - id: 6a140000-3814-4000-8000-000000000029
+    topic_id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+    difficulty: 5
+    stem: "The abbreviation 'P.S.' stands for:"
+    options:
+      - { id: a, text: "post session" }
+      - { id: b, text: "public service" }
+      - { id: c, text: "postscript" }
+      - { id: d, text: "past simple" }
+    correct: c
+    explanation: >-
+      P.S. means postscript, an addition after a letter.
+
+  # @@END@@

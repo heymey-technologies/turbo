@@ -1,0 +1,3310 @@
+# R35 UGC NET practice questions, part 20. Original questions written for HeyMey. Shown as "practice set, not official".
+set: r35-net-20
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R35 draft, in review), written from the official UGC NET syllabus topic names (NTA, ugcnet.nta.ac.in)."
+  url: https://ugcnet.nta.ac.in/
+  retrieved_at: 2026-12-06
+  exam: ugc-net
+questions:
+  - id: 5e350000-0200-4000-8000-000000000001
+    topic_id: 01f295c8-ec7b-78c9-80c1-0f09e216f2c2
+    difficulty: 1
+    stem: "How many Vedas are traditionally recognised in Vedic literature?"
+    options:
+      - { id: a, text: "Three" }
+      - { id: b, text: "Four" }
+      - { id: c, text: "Five" }
+      - { id: d, text: "Six" }
+    correct: b
+    explanation: "The tradition recognises the Rigveda, Yajurveda, Samaveda and Atharvaveda."
+  - id: 5e350000-0200-4000-8000-000000000002
+    topic_id: 01f295c8-ec7b-78c9-80c1-0f09e216f2c2
+    difficulty: 1
+    stem: "Which Veda is regarded as the oldest collection of hymns in the Vedic corpus?"
+    options:
+      - { id: a, text: "Samaveda" }
+      - { id: b, text: "Yajurveda" }
+      - { id: c, text: "Rigveda" }
+      - { id: d, text: "Atharvaveda" }
+    correct: c
+    explanation: "The Rigveda Samhita is the earliest Vedic collection, composed of hymns (rcas)."
+  - id: 5e350000-0200-4000-8000-000000000003
+    topic_id: 01f295c8-ec7b-78c9-80c1-0f09e216f2c2
+    difficulty: 1
+    stem: "The Vedic Samhitas are traditionally followed by which class of texts that explain sacrificial rites?"
+    options:
+      - { id: a, text: "Puranas" }
+      - { id: b, text: "Smritis" }
+      - { id: c, text: "Kavyas" }
+      - { id: d, text: "Brahmanas" }
+    correct: d
+    explanation: "The Brahmana texts explain and interpret the ritual use of Samhita mantras."
+  - id: 5e350000-0200-4000-8000-000000000004
+    topic_id: 01f295c8-ec7b-78c9-80c1-0f09e216f2c2
+    difficulty: 2
+    stem: "The Vedic term for a hymn verse in the Rigveda is:"
+    options:
+      - { id: a, text: "Rc" }
+      - { id: b, text: "Saman" }
+      - { id: c, text: "Yajus" }
+      - { id: d, text: "Sutra" }
+    correct: a
+    explanation: "A verse of the Rigveda is called rc; saman is a sung verse and yajus a prose formula."
+  - id: 5e350000-0200-4000-8000-000000000005
+    topic_id: 01f295c8-ec7b-78c9-80c1-0f09e216f2c2
+    difficulty: 2
+    stem: "Which Veda is chiefly a collection of melodies drawn largely from Rigvedic verses?"
+    options:
+      - { id: a, text: "Atharvaveda" }
+      - { id: b, text: "Samaveda" }
+      - { id: c, text: "Krishna Yajurveda" }
+      - { id: d, text: "Rigveda" }
+    correct: b
+    explanation: "The Samaveda arranges verses, mostly from the Rigveda, for chanting."
+  - id: 5e350000-0200-4000-8000-000000000006
+    topic_id: 01f295c8-ec7b-78c9-80c1-0f09e216f2c2
+    difficulty: 2
+    stem: "Aranyakas are commonly described as texts that:"
+    options:
+      - { id: a, text: "Belong only to the Atharvaveda" }
+      - { id: b, text: "Are metrical treatises on prosody" }
+      - { id: c, text: "Stand between the Brahmanas and the Upanishads, dealing with ritual and its meaning" }
+      - { id: d, text: "Are grammars of Vedic Sanskrit" }
+    correct: c
+    explanation: "Aranyakas mark a transition from ritual towards philosophical reflection."
+  - id: 5e350000-0200-4000-8000-000000000007
+    topic_id: 01f295c8-ec7b-78c9-80c1-0f09e216f2c2
+    difficulty: 2
+    stem: "The six auxiliary disciplines attached to the Vedas are known as:"
+    options:
+      - { id: a, text: "Upavedas" }
+      - { id: b, text: "Darshanas" }
+      - { id: c, text: "Smritis" }
+      - { id: d, text: "Vedangas" }
+    correct: d
+    explanation: "Shiksha, Kalpa, Vyakarana, Nirukta, Chandas and Jyotisha are the Vedangas."
+  - id: 5e350000-0200-4000-8000-000000000008
+    topic_id: 01f295c8-ec7b-78c9-80c1-0f09e216f2c2
+    difficulty: 3
+    stem: "Which Vedic branch is divided into the Krishna and Shukla recensions?"
+    options:
+      - { id: a, text: "Yajurveda" }
+      - { id: b, text: "Rigveda" }
+      - { id: c, text: "Samaveda" }
+      - { id: d, text: "Atharvaveda" }
+    correct: a
+    explanation: "The Yajurveda has the Krishna (Taittiriya, etc.) and Shukla (Vajasaneyi) traditions."
+  - id: 5e350000-0200-4000-8000-000000000009
+    topic_id: 01f295c8-ec7b-78c9-80c1-0f09e216f2c2
+    difficulty: 3
+    stem: "Which Vedanga is concerned with the correct pronunciation and phonetics of Vedic mantras?"
+    options:
+      - { id: a, text: "Nirukta" }
+      - { id: b, text: "Shiksha" }
+      - { id: c, text: "Kalpa" }
+      - { id: d, text: "Jyotisha" }
+    correct: b
+    explanation: "Shiksha treats sounds, accent and recitation of the Veda."
+  - id: 5e350000-0200-4000-8000-000000000010
+    topic_id: 01f295c8-ec7b-78c9-80c1-0f09e216f2c2
+    difficulty: 4
+    stem: "Yaska's work, which explains difficult Vedic words by etymology, is called:"
+    options:
+      - { id: a, text: "Ashtadhyayi" }
+      - { id: b, text: "Brihaddevata" }
+      - { id: c, text: "Nirukta" }
+      - { id: d, text: "Nighantu" }
+    correct: c
+    explanation: "Nirukta is Yaska's commentary on the Nighantu, a Vedic word list."
+  - id: 5e350000-0200-4000-8000-000000000011
+    topic_id: 5323ee5a-e927-7528-859c-e70b0e6e90b2
+    difficulty: 1
+    stem: "The Purusha Sukta is found in which mandala of the Rigveda?"
+    options:
+      - { id: a, text: "The first" }
+      - { id: b, text: "The fifth" }
+      - { id: c, text: "The seventh" }
+      - { id: d, text: "The tenth" }
+    correct: d
+    explanation: "The Purusha Sukta is Rigveda 10.90, so it is found in the tenth mandala."
+  - id: 5e350000-0200-4000-8000-000000000012
+    topic_id: 5323ee5a-e927-7528-859c-e70b0e6e90b2
+    difficulty: 1
+    stem: "The Gayatri mantra is addressed to which Vedic deity?"
+    options:
+      - { id: a, text: "Savitr" }
+      - { id: b, text: "Indra" }
+      - { id: c, text: "Varuna" }
+      - { id: d, text: "Agni" }
+    correct: a
+    explanation: "The Gayatri mantra (RV 3.62.10) invokes Savitr."
+  - id: 5e350000-0200-4000-8000-000000000013
+    topic_id: 5323ee5a-e927-7528-859c-e70b0e6e90b2
+    difficulty: 2
+    stem: "Which Rigvedic hymn is commonly called the Nasadiya Sukta?"
+    options:
+      - { id: a, text: "The hymn to Agni in the first mandala" }
+      - { id: b, text: "The hymn of creation in the tenth mandala" }
+      - { id: c, text: "The dialogue of Yama and Yami" }
+      - { id: d, text: "The hymn to Soma" }
+    correct: b
+    explanation: "Nasadiya Sukta (RV 10.129) reflects on the origin of the universe."
+  - id: 5e350000-0200-4000-8000-000000000014
+    topic_id: 5323ee5a-e927-7528-859c-e70b0e6e90b2
+    difficulty: 2
+    stem: "Which Rigvedic deity is most often praised as the thunderbolt-wielding slayer of Vritra?"
+    options:
+      - { id: a, text: "Rudra" }
+      - { id: b, text: "Pushan" }
+      - { id: c, text: "Indra" }
+      - { id: d, text: "Mitra" }
+    correct: c
+    explanation: "Indra is the chief warrior god who slays Vritra."
+  - id: 5e350000-0200-4000-8000-000000000015
+    topic_id: 5323ee5a-e927-7528-859c-e70b0e6e90b2
+    difficulty: 2
+    stem: "The Upanishad that opens with the question of who moves the mind and senses is the:"
+    options:
+      - { id: a, text: "Isha Upanishad" }
+      - { id: b, text: "Katha Upanishad" }
+      - { id: c, text: "Mandukya Upanishad" }
+      - { id: d, text: "Kena Upanishad" }
+    correct: d
+    explanation: "The Kena Upanishad begins 'kenesitam patati preshitam manah'."
+  - id: 5e350000-0200-4000-8000-000000000016
+    topic_id: 5323ee5a-e927-7528-859c-e70b0e6e90b2
+    difficulty: 2
+    stem: "Which Upanishad contains the dialogue between Nachiketa and Yama?"
+    options:
+      - { id: a, text: "Katha Upanishad" }
+      - { id: b, text: "Prashna Upanishad" }
+      - { id: c, text: "Mundaka Upanishad" }
+      - { id: d, text: "Taittiriya Upanishad" }
+    correct: a
+    explanation: "The Katha Upanishad narrates Nachiketa's teaching by Yama on the self."
+  - id: 5e350000-0200-4000-8000-000000000017
+    topic_id: 5323ee5a-e927-7528-859c-e70b0e6e90b2
+    difficulty: 3
+    stem: "The Upanishadic great saying 'Tat tvam asi' occurs in the:"
+    options:
+      - { id: a, text: "Mandukya Upanishad" }
+      - { id: b, text: "Chandogya Upanishad" }
+      - { id: c, text: "Isha Upanishad" }
+      - { id: d, text: "Kena Upanishad" }
+    correct: b
+    explanation: "Uddalaka teaches it to Shvetaketu in the Chandogya Upanishad."
+  - id: 5e350000-0200-4000-8000-000000000018
+    topic_id: 5323ee5a-e927-7528-859c-e70b0e6e90b2
+    difficulty: 3
+    stem: "The Isha Upanishad forms part of which Vedic text?"
+    options:
+      - { id: a, text: "The Rigveda Samhita" }
+      - { id: b, text: "The Samaveda Brahmana" }
+      - { id: c, text: "The Shukla Yajurveda Samhita (Vajasaneyi)" }
+      - { id: d, text: "The Atharvaveda Samhita" }
+    correct: c
+    explanation: "The Isha Upanishad is the final chapter of the Vajasaneyi Samhita."
+  - id: 5e350000-0200-4000-8000-000000000019
+    topic_id: 5323ee5a-e927-7528-859c-e70b0e6e90b2
+    difficulty: 3
+    stem: "The Upanishad that analyses the four states of consciousness with the syllable Om is the:"
+    options:
+      - { id: a, text: "Aitareya Upanishad" }
+      - { id: b, text: "Prashna Upanishad" }
+      - { id: c, text: "Katha Upanishad" }
+      - { id: d, text: "Mandukya Upanishad" }
+    correct: d
+    explanation: "Mandukya examines waking, dream, deep sleep and the fourth state (turiya)."
+  - id: 5e350000-0200-4000-8000-000000000020
+    topic_id: 5323ee5a-e927-7528-859c-e70b0e6e90b2
+    difficulty: 4
+    stem: "The famous Rigvedic dialogue hymns include which pair of speakers?"
+    options:
+      - { id: a, text: "Pururavas and Urvashi" }
+      - { id: b, text: "Rama and Sita" }
+      - { id: c, text: "Arjuna and Krishna" }
+      - { id: d, text: "Savitri and Satyavan" }
+    correct: a
+    explanation: "The dialogue hymn between Pururavas and Urvashi is Rigveda 10.95, one of the best-known dialogue hymns."
+  - id: 5e350000-0200-4000-8000-000000000021
+    topic_id: c0190f12-485f-77c6-8312-291a3ab68990
+    difficulty: 1
+    stem: "How many orthodox (astika) systems of Indian philosophy are traditionally listed?"
+    options:
+      - { id: a, text: "Four" }
+      - { id: b, text: "Six" }
+      - { id: c, text: "Five" }
+      - { id: d, text: "Nine" }
+    correct: b
+    explanation: "Nyaya, Vaisheshika, Samkhya, Yoga, Mimamsa and Vedanta are the six."
+  - id: 5e350000-0200-4000-8000-000000000022
+    topic_id: c0190f12-485f-77c6-8312-291a3ab68990
+    difficulty: 1
+    stem: "The Nyaya system is traditionally attributed to:"
+    options:
+      - { id: a, text: "Kanada" }
+      - { id: b, text: "Kapila" }
+      - { id: c, text: "Gautama" }
+      - { id: d, text: "Jaimini" }
+    correct: c
+    explanation: "Gautama (Akshapada) is the author of the Nyaya Sutras."
+  - id: 5e350000-0200-4000-8000-000000000023
+    topic_id: c0190f12-485f-77c6-8312-291a3ab68990
+    difficulty: 1
+    stem: "Which system is traditionally founded by Kapila?"
+    options:
+      - { id: a, text: "Yoga" }
+      - { id: b, text: "Vedanta" }
+      - { id: c, text: "Nyaya" }
+      - { id: d, text: "Samkhya" }
+    correct: d
+    explanation: "Kapila is regarded as the founder of Samkhya."
+  - id: 5e350000-0200-4000-8000-000000000024
+    topic_id: c0190f12-485f-77c6-8312-291a3ab68990
+    difficulty: 2
+    stem: "The Vaisheshika Sutras were composed by:"
+    options:
+      - { id: a, text: "Kanada" }
+      - { id: b, text: "Gautama" }
+      - { id: c, text: "Patanjali" }
+      - { id: d, text: "Badarayana" }
+    correct: a
+    explanation: "Kanada (Uluka) authored the Vaisheshika Sutras."
+  - id: 5e350000-0200-4000-8000-000000000025
+    topic_id: c0190f12-485f-77c6-8312-291a3ab68990
+    difficulty: 2
+    stem: "Which Darshana accepts only perception, inference, and verbal testimony as valid means of knowledge besides being dualistic with prakriti and purusha?"
+    options:
+      - { id: a, text: "Advaita Vedanta" }
+      - { id: b, text: "Samkhya" }
+      - { id: c, text: "Purva Mimamsa" }
+      - { id: d, text: "Charvaka" }
+    correct: b
+    explanation: "Samkhya accepts pratyaksha, anumana and shabda."
+  - id: 5e350000-0200-4000-8000-000000000026
+    topic_id: c0190f12-485f-77c6-8312-291a3ab68990
+    difficulty: 2
+    stem: "Purva Mimamsa primarily investigates:"
+    options:
+      - { id: a, text: "Brahman as the sole reality" }
+      - { id: b, text: "The nature of atoms" }
+      - { id: c, text: "Dharma as enjoined by Vedic injunctions" }
+      - { id: d, text: "The eight limbs of yoga" }
+    correct: c
+    explanation: "Jaimini's Mimamsa Sutra begins with the inquiry into dharma."
+  - id: 5e350000-0200-4000-8000-000000000027
+    topic_id: c0190f12-485f-77c6-8312-291a3ab68990
+    difficulty: 2
+    stem: "The Brahma Sutras are attributed to:"
+    options:
+      - { id: a, text: "Jaimini" }
+      - { id: b, text: "Patanjali" }
+      - { id: c, text: "Kanada" }
+      - { id: d, text: "Badarayana" }
+    correct: d
+    explanation: "Badarayana composed the Brahma Sutras of Vedanta."
+  - id: 5e350000-0200-4000-8000-000000000028
+    topic_id: c0190f12-485f-77c6-8312-291a3ab68990
+    difficulty: 3
+    stem: "Which pramana is accepted by Charvaka alone?"
+    options:
+      - { id: a, text: "Perception" }
+      - { id: b, text: "Inference" }
+      - { id: c, text: "Comparison" }
+      - { id: d, text: "Testimony" }
+    correct: a
+    explanation: "Charvaka admits only pratyaksha (perception)."
+  - id: 5e350000-0200-4000-8000-000000000029
+    topic_id: c0190f12-485f-77c6-8312-291a3ab68990
+    difficulty: 3
+    stem: "In Samkhya, the number of fundamental principles (tattvas) enumerated is:"
+    options:
+      - { id: a, text: "Twenty-four" }
+      - { id: b, text: "Twenty-five" }
+      - { id: c, text: "Sixteen" }
+      - { id: d, text: "Nine" }
+    correct: b
+    explanation: "Samkhya counts twenty-five tattvas from prakriti to purusha."
+  - id: 5e350000-0200-4000-8000-000000000030
+    topic_id: c0190f12-485f-77c6-8312-291a3ab68990
+    difficulty: 4
+    stem: "Which of these is the correct pairing of a Vedanta teacher and his doctrine?"
+    options:
+      - { id: a, text: "Madhva and Advaita" }
+      - { id: b, text: "Shankara and Dvaita" }
+      - { id: c, text: "Ramanuja and Vishishtadvaita" }
+      - { id: d, text: "Nimbarka and Kevaladvaita" }
+    correct: c
+    explanation: "Ramanuja propounded qualified non-dualism (Vishishtadvaita)."
+  - id: 5e350000-0200-4000-8000-000000000031
+    topic_id: 41f1d1dd-8aeb-7670-8259-4806f738bbbd
+    difficulty: 1
+    stem: "Patanjali's Yoga Sutras are divided into how many padas (chapters)?"
+    options:
+      - { id: a, text: "Three" }
+      - { id: b, text: "Five" }
+      - { id: c, text: "Six" }
+      - { id: d, text: "Four" }
+    correct: d
+    explanation: "The Yoga Sutras have Samadhi, Sadhana, Vibhuti and Kaivalya padas."
+  - id: 5e350000-0200-4000-8000-000000000032
+    topic_id: 41f1d1dd-8aeb-7670-8259-4806f738bbbd
+    difficulty: 1
+    stem: "The Yoga Sutras define yoga as:"
+    options:
+      - { id: a, text: "Chitta-vritti-nirodha" }
+      - { id: b, text: "Atma-jnana" }
+      - { id: c, text: "Karma-sannyasa" }
+      - { id: d, text: "Dharana alone" }
+    correct: a
+    explanation: "Yoga is the cessation of the fluctuations of the mind (YS 1.2)."
+  - id: 5e350000-0200-4000-8000-000000000033
+    topic_id: 41f1d1dd-8aeb-7670-8259-4806f738bbbd
+    difficulty: 2
+    stem: "The eight limbs of Patanjali's yoga are called:"
+    options:
+      - { id: a, text: "Shadanga" }
+      - { id: b, text: "Ashtanga" }
+      - { id: c, text: "Trayi" }
+      - { id: d, text: "Panchanga" }
+    correct: b
+    explanation: "Ashtanga yoga comprises yama, niyama, asana, pranayama, pratyahara, dharana, dhyana and samadhi."
+  - id: 5e350000-0200-4000-8000-000000000034
+    topic_id: 41f1d1dd-8aeb-7670-8259-4806f738bbbd
+    difficulty: 2
+    stem: "The Tarkasamgraha, a basic manual of Nyaya-Vaisheshika, was written by:"
+    options:
+      - { id: a, text: "Vishvanatha" }
+      - { id: b, text: "Udayana" }
+      - { id: c, text: "Annambhatta" }
+      - { id: d, text: "Gangesha" }
+    correct: c
+    explanation: "Annambhatta composed the Tarkasamgraha with its own commentary Dipika."
+  - id: 5e350000-0200-4000-8000-000000000035
+    topic_id: 41f1d1dd-8aeb-7670-8259-4806f738bbbd
+    difficulty: 2
+    stem: "Ishvarakrishna's Samkhyakarika consists of about how many verses?"
+    options:
+      - { id: a, text: "Twenty-five" }
+      - { id: b, text: "One hundred eight" }
+      - { id: c, text: "Three hundred" }
+      - { id: d, text: "Seventy-two" }
+    correct: d
+    explanation: "The Samkhyakarika has 72 (or 73) karikas."
+  - id: 5e350000-0200-4000-8000-000000000036
+    topic_id: 41f1d1dd-8aeb-7670-8259-4806f738bbbd
+    difficulty: 3
+    stem: "Which text is the standard Navya-Nyaya work by Gangesha Upadhyaya?"
+    options:
+      - { id: a, text: "Tattvachintamani" }
+      - { id: b, text: "Nyayakusumanjali" }
+      - { id: c, text: "Tarkabhasha" }
+      - { id: d, text: "Vedantaparibhasha" }
+    correct: a
+    explanation: "Tattvachintamani founded the Navya-Nyaya school."
+  - id: 5e350000-0200-4000-8000-000000000037
+    topic_id: 41f1d1dd-8aeb-7670-8259-4806f738bbbd
+    difficulty: 3
+    stem: "Vedantasara, a short introductory manual of Advaita, is by:"
+    options:
+      - { id: a, text: "Dharmaraja Adhvarindra" }
+      - { id: b, text: "Sadananda" }
+      - { id: c, text: "Madhusudana Sarasvati" }
+      - { id: d, text: "Vidyaranya" }
+    correct: b
+    explanation: "Sadananda wrote the Vedantasara, a short introductory manual of Advaita Vedanta."
+  - id: 5e350000-0200-4000-8000-000000000038
+    topic_id: 41f1d1dd-8aeb-7670-8259-4806f738bbbd
+    difficulty: 3
+    stem: "Shabara's Bhashya is a commentary on which text?"
+    options:
+      - { id: a, text: "Brahma Sutra" }
+      - { id: b, text: "Nyaya Sutra" }
+      - { id: c, text: "Mimamsa Sutra of Jaimini" }
+      - { id: d, text: "Yoga Sutra" }
+    correct: c
+    explanation: "Shabarabhashya is the classic commentary on the Mimamsa Sutras."
+  - id: 5e350000-0200-4000-8000-000000000039
+    topic_id: 41f1d1dd-8aeb-7670-8259-4806f738bbbd
+    difficulty: 3
+    stem: "Which work is Shankaracharya's commentary on the Upanishads, Gita and Brahma Sutras collectively known as?"
+    options:
+      - { id: a, text: "Trayi Vyakhya" }
+      - { id: b, text: "Sutra Vritti" }
+      - { id: c, text: "Vartika Samgraha" }
+      - { id: d, text: "Prasthanatrayi Bhashya" }
+    correct: d
+    explanation: "Shankara commented on the three canonical texts (prasthanatrayi)."
+  - id: 5e350000-0200-4000-8000-000000000040
+    topic_id: 41f1d1dd-8aeb-7670-8259-4806f738bbbd
+    difficulty: 4
+    stem: "Kanada's Vaisheshika classifies reality into padarthas; which is NOT among the original six?"
+    options:
+      - { id: a, text: "Abhava" }
+      - { id: b, text: "Dravya" }
+      - { id: c, text: "Guna" }
+      - { id: d, text: "Karma" }
+    correct: a
+    explanation: "Abhava (non-existence) was added later; the original six are dravya, guna, karma, samanya, vishesha and samavaya."
+  - id: 5e350000-0200-4000-8000-000000000041
+    topic_id: 95c84a16-42a6-7a77-814d-29b6eef61112
+    difficulty: 1
+    stem: "Panini's celebrated grammar is called:"
+    options:
+      - { id: a, text: "Mahabhashya" }
+      - { id: b, text: "Ashtadhyayi" }
+      - { id: c, text: "Siddhantakaumudi" }
+      - { id: d, text: "Kashika" }
+    correct: b
+    explanation: "The Ashtadhyayi has eight chapters of sutras on Sanskrit grammar."
+  - id: 5e350000-0200-4000-8000-000000000042
+    topic_id: 95c84a16-42a6-7a77-814d-29b6eef61112
+    difficulty: 1
+    stem: "In Sanskrit grammar, the term 'vibhakti' refers to:"
+    options:
+      - { id: a, text: "Tense" }
+      - { id: b, text: "Compound" }
+      - { id: c, text: "Case endings" }
+      - { id: d, text: "Prefix" }
+    correct: c
+    explanation: "Vibhakti denotes the nominal case endings (sup) and also verbal endings."
+  - id: 5e350000-0200-4000-8000-000000000043
+    topic_id: 95c84a16-42a6-7a77-814d-29b6eef61112
+    difficulty: 1
+    stem: "How many cases (vibhaktis) does Sanskrit traditionally have, excluding the vocative as a separate numbered case?"
+    options:
+      - { id: a, text: "Five" }
+      - { id: b, text: "Eight" }
+      - { id: c, text: "Ten" }
+      - { id: d, text: "Seven" }
+    correct: d
+    explanation: "The seven cases run from prathama to saptami, with sambodhana separate."
+  - id: 5e350000-0200-4000-8000-000000000044
+    topic_id: 95c84a16-42a6-7a77-814d-29b6eef61112
+    difficulty: 2
+    stem: "Which term denotes the rule of euphonic combination in Sanskrit?"
+    options:
+      - { id: a, text: "Sandhi" }
+      - { id: b, text: "Samasa" }
+      - { id: c, text: "Karaka" }
+      - { id: d, text: "Pratyaya" }
+    correct: a
+    explanation: "Sandhi governs sound changes at word or morpheme junctions."
+  - id: 5e350000-0200-4000-8000-000000000045
+    topic_id: 95c84a16-42a6-7a77-814d-29b6eef61112
+    difficulty: 2
+    stem: "The Mahabhashya is a work by:"
+    options:
+      - { id: a, text: "Katyayana" }
+      - { id: b, text: "Patanjali" }
+      - { id: c, text: "Bhartrihari" }
+      - { id: d, text: "Vamana" }
+    correct: b
+    explanation: "Patanjali wrote the Mahabhashya on Panini's sutras and Katyayana's vartikas."
+  - id: 5e350000-0200-4000-8000-000000000046
+    topic_id: 95c84a16-42a6-7a77-814d-29b6eef61112
+    difficulty: 2
+    stem: "Katyayana is known for composing:"
+    options:
+      - { id: a, text: "The Nirukta" }
+      - { id: b, text: "The Vakyapadiya" }
+      - { id: c, text: "Vartikas on the Ashtadhyayi" }
+      - { id: d, text: "The Kashika" }
+    correct: c
+    explanation: "Katyayana's vartikas supplement and correct Panini's sutras."
+  - id: 5e350000-0200-4000-8000-000000000047
+    topic_id: 95c84a16-42a6-7a77-814d-29b6eef61112
+    difficulty: 3
+    stem: "Bhartrihari's major work on the philosophy of language is:"
+    options:
+      - { id: a, text: "Mahabhashya" }
+      - { id: b, text: "Shabdakaustubha" }
+      - { id: c, text: "Dhatupatha" }
+      - { id: d, text: "Vakyapadiya" }
+    correct: d
+    explanation: "The Vakyapadiya develops the sphota and shabda-brahman ideas."
+  - id: 5e350000-0200-4000-8000-000000000048
+    topic_id: 95c84a16-42a6-7a77-814d-29b6eef61112
+    difficulty: 3
+    stem: "The 'Dhatupatha' is:"
+    options:
+      - { id: a, text: "A list of verbal roots" }
+      - { id: b, text: "A list of nominal stems" }
+      - { id: c, text: "A treatise on poetics" }
+      - { id: d, text: "A work on metre" }
+    correct: a
+    explanation: "Dhatupatha lists verbal roots with their meanings and conjugational classes."
+  - id: 5e350000-0200-4000-8000-000000000049
+    topic_id: 95c84a16-42a6-7a77-814d-29b6eef61112
+    difficulty: 3
+    stem: "The grammarian triad (Muni-traya) comprises Panini, Katyayana and:"
+    options:
+      - { id: a, text: "Bhartrihari" }
+      - { id: b, text: "Patanjali" }
+      - { id: c, text: "Kaiyata" }
+      - { id: d, text: "Vamana" }
+    correct: b
+    explanation: "The three sages of Sanskrit grammar are Panini, Katyayana and Patanjali."
+  - id: 5e350000-0200-4000-8000-000000000050
+    topic_id: 95c84a16-42a6-7a77-814d-29b6eef61112
+    difficulty: 4
+    stem: "Which concept in Bhartrihari's thought holds that meaning is conveyed through an indivisible whole?"
+    options:
+      - { id: a, text: "Apoha" }
+      - { id: b, text: "Anvitabhidhana" }
+      - { id: c, text: "Sphota" }
+      - { id: d, text: "Lakshana" }
+    correct: c
+    explanation: "Sphota is the indivisible meaning-bearing unit revealed by sounds."
+  - id: 5e350000-0200-4000-8000-000000000051
+    topic_id: 65bf6cc9-d4dc-78a1-8445-17771bf11f31
+    difficulty: 1
+    stem: "In Panini's system, 'karaka' denotes:"
+    options:
+      - { id: a, text: "A type of compound" }
+      - { id: b, text: "A verbal prefix" }
+      - { id: c, text: "A type of suffix only" }
+      - { id: d, text: "The relation between a noun and the verb in an action" }
+    correct: d
+    explanation: "Karakas such as kartr and karman express syntactic-semantic roles."
+  - id: 5e350000-0200-4000-8000-000000000052
+    topic_id: 65bf6cc9-d4dc-78a1-8445-17771bf11f31
+    difficulty: 2
+    stem: "Which karaka is expressed by the agent of an action?"
+    options:
+      - { id: a, text: "Kartr" }
+      - { id: b, text: "Karman" }
+      - { id: c, text: "Karana" }
+      - { id: d, text: "Apadana" }
+    correct: a
+    explanation: "Kartr is the independent agent in the action."
+  - id: 5e350000-0200-4000-8000-000000000053
+    topic_id: 65bf6cc9-d4dc-78a1-8445-17771bf11f31
+    difficulty: 2
+    stem: "The karaka called 'apadana' signifies:"
+    options:
+      - { id: a, text: "The recipient" }
+      - { id: b, text: "The point of separation (ablative sense)" }
+      - { id: c, text: "The instrument" }
+      - { id: d, text: "The locus" }
+    correct: b
+    explanation: "Apadana is that from which separation occurs, as with the fifth case."
+  - id: 5e350000-0200-4000-8000-000000000054
+    topic_id: 65bf6cc9-d4dc-78a1-8445-17771bf11f31
+    difficulty: 2
+    stem: "The compound in which the meaning of the final member is primary, as in 'tatpurusha', is classed as:"
+    options:
+      - { id: a, text: "Anyapada-pradhana" }
+      - { id: b, text: "Purvapada-pradhana" }
+      - { id: c, text: "Uttarapada-pradhana" }
+      - { id: d, text: "Ubhayapada-pradhana" }
+    correct: c
+    explanation: "Tatpurusha gives primacy to its final member."
+  - id: 5e350000-0200-4000-8000-000000000055
+    topic_id: 65bf6cc9-d4dc-78a1-8445-17771bf11f31
+    difficulty: 2
+    stem: "Bahuvrihi compounds are those in which:"
+    options:
+      - { id: a, text: "The first member is primary" }
+      - { id: b, text: "The members are in apposition only" }
+      - { id: c, text: "Numbers appear only" }
+      - { id: d, text: "The meaning lies outside the component words" }
+    correct: d
+    explanation: "Bahuvrihi is anyapadartha-pradhana, describing something external to the compound."
+  - id: 5e350000-0200-4000-8000-000000000056
+    topic_id: 65bf6cc9-d4dc-78a1-8445-17771bf11f31
+    difficulty: 3
+    stem: "The Siddhantakaumudi, a topical rearrangement of the Ashtadhyayi, was written by:"
+    options:
+      - { id: a, text: "Bhattoji Dikshita" }
+      - { id: b, text: "Varadaraja" }
+      - { id: c, text: "Nagesha Bhatta" }
+      - { id: d, text: "Kaiyata" }
+    correct: a
+    explanation: "Bhattoji Dikshita reorganised Panini's sutras topically in the Siddhantakaumudi."
+  - id: 5e350000-0200-4000-8000-000000000057
+    topic_id: 65bf6cc9-d4dc-78a1-8445-17771bf11f31
+    difficulty: 3
+    stem: "The Kashika Vritti is a commentary on Panini by:"
+    options:
+      - { id: a, text: "Patanjali and Katyayana" }
+      - { id: b, text: "Vamana and Jayaditya" }
+      - { id: c, text: "Bhartrihari and Kaiyata" }
+      - { id: d, text: "Nagesha and Bhattoji" }
+    correct: b
+    explanation: "Kashika is attributed to Jayaditya and Vamana."
+  - id: 5e350000-0200-4000-8000-000000000058
+    topic_id: 65bf6cc9-d4dc-78a1-8445-17771bf11f31
+    difficulty: 3
+    stem: "The Paninian technical term 'pratyahara' refers to:"
+    options:
+      - { id: a, text: "A type of compound" }
+      - { id: b, text: "A kind of root" }
+      - { id: c, text: "A compact abbreviation formed from the Shiva Sutras" }
+      - { id: d, text: "A rule of exception" }
+    correct: c
+    explanation: "Pratyaharas like 'ac' and 'hal' are made from the Maheshvara Sutras."
+  - id: 5e350000-0200-4000-8000-000000000059
+    topic_id: 65bf6cc9-d4dc-78a1-8445-17771bf11f31
+    difficulty: 3
+    stem: "The 'Shiva Sutras' (Maheshvara Sutras) contain how many sutras that arrange the phonemes?"
+    options:
+      - { id: a, text: "Ten" }
+      - { id: b, text: "Twenty" }
+      - { id: c, text: "Seven" }
+      - { id: d, text: "Fourteen" }
+    correct: d
+    explanation: "The fourteen sutras order the Sanskrit sounds for abbreviations."
+  - id: 5e350000-0200-4000-8000-000000000060
+    topic_id: 65bf6cc9-d4dc-78a1-8445-17771bf11f31
+    difficulty: 4
+    stem: "Which Paninian sutra-type provides a general rule that can be overridden by a special one?"
+    options:
+      - { id: a, text: "Utsarga" }
+      - { id: b, text: "Apavada" }
+      - { id: c, text: "Paribhasha" }
+      - { id: d, text: "Atidesha" }
+    correct: a
+    explanation: "Utsarga is the general rule, apavada its exception."
+  - id: 5e350000-0200-4000-8000-000000000061
+    topic_id: 76b30b24-2606-79ce-8e3b-06e026db0983
+    difficulty: 1
+    stem: "Who is regarded as the author of the Ramayana?"
+    options:
+      - { id: a, text: "Vyasa" }
+      - { id: b, text: "Valmiki" }
+      - { id: c, text: "Kalidasa" }
+      - { id: d, text: "Bhasa" }
+    correct: b
+    explanation: "Valmiki is the Adikavi, composer of the Ramayana."
+  - id: 5e350000-0200-4000-8000-000000000062
+    topic_id: 76b30b24-2606-79ce-8e3b-06e026db0983
+    difficulty: 1
+    stem: "The Sanskrit poem 'Meghaduta' is by:"
+    options:
+      - { id: a, text: "Bharavi" }
+      - { id: b, text: "Magha" }
+      - { id: c, text: "Kalidasa" }
+      - { id: d, text: "Bana" }
+    correct: c
+    explanation: "Meghaduta is Kalidasa's lyrical messenger poem."
+  - id: 5e350000-0200-4000-8000-000000000063
+    topic_id: 76b30b24-2606-79ce-8e3b-06e026db0983
+    difficulty: 2
+    stem: "The Sanskrit term for a metre is:"
+    options:
+      - { id: a, text: "Alamkara" }
+      - { id: b, text: "Riti" }
+      - { id: c, text: "Rasa" }
+      - { id: d, text: "Chandas" }
+    correct: d
+    explanation: "Chandas denotes metre in Sanskrit poetics and prosody."
+  - id: 5e350000-0200-4000-8000-000000000064
+    topic_id: 76b30b24-2606-79ce-8e3b-06e026db0983
+    difficulty: 2
+    stem: "Which of the following is the author of the Natyashastra?"
+    options:
+      - { id: a, text: "Bharata" }
+      - { id: b, text: "Dandin" }
+      - { id: c, text: "Mammata" }
+      - { id: d, text: "Anandavardhana" }
+    correct: a
+    explanation: "The Natyashastra is traditionally attributed to Bharata Muni."
+  - id: 5e350000-0200-4000-8000-000000000065
+    topic_id: 76b30b24-2606-79ce-8e3b-06e026db0983
+    difficulty: 2
+    stem: "How many basic rasas are enumerated in Bharata's Natyashastra?"
+    options:
+      - { id: a, text: "Four" }
+      - { id: b, text: "Eight" }
+      - { id: c, text: "Nine" }
+      - { id: d, text: "Six" }
+    correct: b
+    explanation: "Bharata lists eight rasas; shanta was added later."
+  - id: 5e350000-0200-4000-8000-000000000066
+    topic_id: 76b30b24-2606-79ce-8e3b-06e026db0983
+    difficulty: 3
+    stem: "The author of the Dhvanyaloka, founding the dhvani theory, is:"
+    options:
+      - { id: a, text: "Kuntaka" }
+      - { id: b, text: "Bhamaha" }
+      - { id: c, text: "Anandavardhana" }
+      - { id: d, text: "Vamana" }
+    correct: c
+    explanation: "Anandavardhana argued that suggestion (dhvani) is the soul of poetry."
+  - id: 5e350000-0200-4000-8000-000000000067
+    topic_id: 76b30b24-2606-79ce-8e3b-06e026db0983
+    difficulty: 3
+    stem: "The Kavyaprakasha is a major poetics text by:"
+    options:
+      - { id: a, text: "Rudrata" }
+      - { id: b, text: "Bhoja" }
+      - { id: c, text: "Jagannatha" }
+      - { id: d, text: "Mammata" }
+    correct: d
+    explanation: "Mammata composed the Kavyaprakasha, a major Sanskrit poetics text."
+  - id: 5e350000-0200-4000-8000-000000000068
+    topic_id: 76b30b24-2606-79ce-8e3b-06e026db0983
+    difficulty: 3
+    stem: "The riti school ('riti is the soul of poetry') is associated with:"
+    options:
+      - { id: a, text: "Vamana" }
+      - { id: b, text: "Anandavardhana" }
+      - { id: c, text: "Kuntaka" }
+      - { id: d, text: "Mahimabhatta" }
+    correct: a
+    explanation: "Vamana belongs to the riti school and declared that riti is the soul of poetry, ritir atma kavyasya."
+  - id: 5e350000-0200-4000-8000-000000000069
+    topic_id: 76b30b24-2606-79ce-8e3b-06e026db0983
+    difficulty: 3
+    stem: "The metre 'Anushtubh' has how many syllables per quarter (pada)?"
+    options:
+      - { id: a, text: "Eleven" }
+      - { id: b, text: "Eight" }
+      - { id: c, text: "Twelve" }
+      - { id: d, text: "Fourteen" }
+    correct: b
+    explanation: "Anushtubh (shloka) has four padas of eight syllables."
+  - id: 5e350000-0200-4000-8000-000000000070
+    topic_id: 76b30b24-2606-79ce-8e3b-06e026db0983
+    difficulty: 4
+    stem: "Which author wrote the Kavyadarsha, an early work on poetic ornaments and styles?"
+    options:
+      - { id: a, text: "Bhamaha" }
+      - { id: b, text: "Udbhata" }
+      - { id: c, text: "Dandin" }
+      - { id: d, text: "Rajashekhara" }
+    correct: c
+    explanation: "Dandin's Kavyadarsha discusses the Vaidarbha and Gauda margas."
+  - id: 5e350000-0200-4000-8000-000000000071
+    topic_id: bad5ffc0-9d8a-7199-83f2-1d345f445e42
+    difficulty: 1
+    stem: "Abhijnanashakuntalam is a play by:"
+    options:
+      - { id: a, text: "Bhavabhuti" }
+      - { id: b, text: "Shudraka" }
+      - { id: c, text: "Vishakhadatta" }
+      - { id: d, text: "Kalidasa" }
+    correct: d
+    explanation: "Kalidasa composed the play Abhijnanashakuntalam."
+  - id: 5e350000-0200-4000-8000-000000000072
+    topic_id: bad5ffc0-9d8a-7199-83f2-1d345f445e42
+    difficulty: 1
+    stem: "The Mricchakatika is attributed to:"
+    options:
+      - { id: a, text: "Shudraka" }
+      - { id: b, text: "Bhasa" }
+      - { id: c, text: "Harsha" }
+      - { id: d, text: "Bhatta Narayana" }
+    correct: a
+    explanation: "Shudraka is the traditional author of the 'Little Clay Cart'."
+  - id: 5e350000-0200-4000-8000-000000000073
+    topic_id: bad5ffc0-9d8a-7199-83f2-1d345f445e42
+    difficulty: 2
+    stem: "Who wrote the play Uttararamacharita?"
+    options:
+      - { id: a, text: "Kalidasa" }
+      - { id: b, text: "Bhavabhuti" }
+      - { id: c, text: "Bhasa" }
+      - { id: d, text: "Rajashekhara" }
+    correct: b
+    explanation: "Bhavabhuti wrote Uttararamacharita, Malatimadhava and Mahaviracharita."
+  - id: 5e350000-0200-4000-8000-000000000074
+    topic_id: bad5ffc0-9d8a-7199-83f2-1d345f445e42
+    difficulty: 2
+    stem: "Which poet composed the Kiratarjuniya?"
+    options:
+      - { id: a, text: "Magha" }
+      - { id: b, text: "Shriharsha" }
+      - { id: c, text: "Bharavi" }
+      - { id: d, text: "Kalidasa" }
+    correct: c
+    explanation: "Bharavi's Kiratarjuniya narrates Arjuna's encounter with Shiva as a hunter."
+  - id: 5e350000-0200-4000-8000-000000000075
+    topic_id: bad5ffc0-9d8a-7199-83f2-1d345f445e42
+    difficulty: 2
+    stem: "The Mudrarakshasa is a political drama by:"
+    options:
+      - { id: a, text: "Shudraka" }
+      - { id: b, text: "Bhasa" }
+      - { id: c, text: "Harsha" }
+      - { id: d, text: "Vishakhadatta" }
+    correct: d
+    explanation: "Vishakhadatta wrote this play centred on Chanakya and Chandragupta."
+  - id: 5e350000-0200-4000-8000-000000000076
+    topic_id: bad5ffc0-9d8a-7199-83f2-1d345f445e42
+    difficulty: 3
+    stem: "Which of these is a prose romance (katha/akhyayika) by Bana?"
+    options:
+      - { id: a, text: "Kadambari" }
+      - { id: b, text: "Dashakumaracharita" }
+      - { id: c, text: "Vasavadatta" }
+      - { id: d, text: "Mricchakatika" }
+    correct: a
+    explanation: "Bana wrote the Kadambari and the Harshacharita."
+  - id: 5e350000-0200-4000-8000-000000000077
+    topic_id: bad5ffc0-9d8a-7199-83f2-1d345f445e42
+    difficulty: 3
+    stem: "The Dashakumaracharita is the work of:"
+    options:
+      - { id: a, text: "Subandhu" }
+      - { id: b, text: "Dandin" }
+      - { id: c, text: "Bana" }
+      - { id: d, text: "Somadeva" }
+    correct: b
+    explanation: "The Dashakumaracharita is traditionally attributed to Dandin, a Sanskrit prose writer."
+  - id: 5e350000-0200-4000-8000-000000000078
+    topic_id: bad5ffc0-9d8a-7199-83f2-1d345f445e42
+    difficulty: 3
+    stem: "Which dramatist composed the Svapnavasavadatta?"
+    options:
+      - { id: a, text: "Kalidasa" }
+      - { id: b, text: "Harsha" }
+      - { id: c, text: "Bhasa" }
+      - { id: d, text: "Bhavabhuti" }
+    correct: c
+    explanation: "Bhasa is credited with Svapnavasavadatta."
+  - id: 5e350000-0200-4000-8000-000000000079
+    topic_id: bad5ffc0-9d8a-7199-83f2-1d345f445e42
+    difficulty: 3
+    stem: "'Naishadhacharita' is a mahakavya by:"
+    options:
+      - { id: a, text: "Magha" }
+      - { id: b, text: "Bharavi" }
+      - { id: c, text: "Ashvaghosha" }
+      - { id: d, text: "Shriharsha" }
+    correct: d
+    explanation: "Shriharsha wrote the Naishadhacharita on Nala and Damayanti."
+  - id: 5e350000-0200-4000-8000-000000000080
+    topic_id: bad5ffc0-9d8a-7199-83f2-1d345f445e42
+    difficulty: 4
+    stem: "Which mahakavya is known for the saying 'in Magha there are the three: simile, depth of meaning and word-beauty' and deals with Shishupala's slaying?"
+    options:
+      - { id: a, text: "Shishupalavadha" }
+      - { id: b, text: "Raghuvamsha" }
+      - { id: c, text: "Buddhacharita" }
+      - { id: d, text: "Kumarasambhava" }
+    correct: a
+    explanation: "The Shishupalavadha, on the slaying of Shishupala, is the mahakavya of Magha, whom the saying praises for simile, depth of meaning and word-beauty."
+  - id: 5e350000-0200-4000-8000-000000000081
+    topic_id: 9ff49278-3503-7506-870c-a6a096beb79a
+    difficulty: 1
+    stem: "The Mahabharata is traditionally attributed to:"
+    options:
+      - { id: a, text: "Valmiki" }
+      - { id: b, text: "Vyasa" }
+      - { id: c, text: "Kalidasa" }
+      - { id: d, text: "Bhasa" }
+    correct: b
+    explanation: "Krishna Dvaipayana Vyasa is regarded as its author."
+  - id: 5e350000-0200-4000-8000-000000000082
+    topic_id: 9ff49278-3503-7506-870c-a6a096beb79a
+    difficulty: 1
+    stem: "How many Mahapuranas are traditionally counted?"
+    options:
+      - { id: a, text: "Twelve" }
+      - { id: b, text: "Ten" }
+      - { id: c, text: "Eighteen" }
+      - { id: d, text: "Twenty-four" }
+    correct: c
+    explanation: "Eighteen Mahapuranas are traditionally listed."
+  - id: 5e350000-0200-4000-8000-000000000083
+    topic_id: 9ff49278-3503-7506-870c-a6a096beb79a
+    difficulty: 2
+    stem: "The Manusmriti is a major text of:"
+    options:
+      - { id: a, text: "Arthashastra" }
+      - { id: b, text: "Kamashastra" }
+      - { id: c, text: "Natyashastra" }
+      - { id: d, text: "Dharmashastra" }
+    correct: d
+    explanation: "Manusmriti is the best known Dharmashastra work."
+  - id: 5e350000-0200-4000-8000-000000000084
+    topic_id: 9ff49278-3503-7506-870c-a6a096beb79a
+    difficulty: 2
+    stem: "The Bhagavad Gita is found in which parva of the Mahabharata?"
+    options:
+      - { id: a, text: "Bhishma Parva" }
+      - { id: b, text: "Adi Parva" }
+      - { id: c, text: "Shanti Parva" }
+      - { id: d, text: "Udyoga Parva" }
+    correct: a
+    explanation: "The Bhagavad Gita forms part of the Bhishma Parva of the Mahabharata."
+  - id: 5e350000-0200-4000-8000-000000000085
+    topic_id: 9ff49278-3503-7506-870c-a6a096beb79a
+    difficulty: 2
+    stem: "The five characteristics (pancha-lakshana) traditionally ascribed to a Purana include sarga and:"
+    options:
+      - { id: a, text: "Rasa" }
+      - { id: b, text: "Pratisarga" }
+      - { id: c, text: "Chandas" }
+      - { id: d, text: "Riti" }
+    correct: b
+    explanation: "Sarga, pratisarga, vamsha, manvantara and vamshanucharita."
+  - id: 5e350000-0200-4000-8000-000000000086
+    topic_id: 9ff49278-3503-7506-870c-a6a096beb79a
+    difficulty: 3
+    stem: "Which famous inscription at Junagadh records Rudradaman's repairs of the Sudarshana lake?"
+    options:
+      - { id: a, text: "The Allahabad Pillar Inscription" }
+      - { id: b, text: "The Hathigumpha inscription" }
+      - { id: c, text: "The Junagadh Rock Inscription of Rudradaman" }
+      - { id: d, text: "The Aihole inscription" }
+    correct: c
+    explanation: "The Junagadh inscription is an early Sanskrit prose inscription (c. 150 CE)."
+  - id: 5e350000-0200-4000-8000-000000000087
+    topic_id: 9ff49278-3503-7506-870c-a6a096beb79a
+    difficulty: 3
+    stem: "The Yajnavalkya Smriti is a text on:"
+    options:
+      - { id: a, text: "Prosody" }
+      - { id: b, text: "Grammar" }
+      - { id: c, text: "Astronomy" }
+      - { id: d, text: "Dharma law" }
+    correct: d
+    explanation: "It is a major Dharmashastra text of law and conduct."
+  - id: 5e350000-0200-4000-8000-000000000088
+    topic_id: 9ff49278-3503-7506-870c-a6a096beb79a
+    difficulty: 3
+    stem: "Which script was used for the Ashokan edicts in most of India?"
+    options:
+      - { id: a, text: "Brahmi" }
+      - { id: b, text: "Devanagari" }
+      - { id: c, text: "Grantha" }
+      - { id: d, text: "Sharada" }
+    correct: a
+    explanation: "Brahmi was used for most Ashokan inscriptions."
+  - id: 5e350000-0200-4000-8000-000000000089
+    topic_id: 9ff49278-3503-7506-870c-a6a096beb79a
+    difficulty: 3
+    stem: "The Allahabad (Prayaga) Pillar Inscription praises which ruler?"
+    options:
+      - { id: a, text: "Chandragupta Maurya" }
+      - { id: b, text: "Samudragupta" }
+      - { id: c, text: "Ashoka" }
+      - { id: d, text: "Harshavardhana" }
+    correct: b
+    explanation: "The prashasti composed by Harishena eulogises Samudragupta."
+  - id: 5e350000-0200-4000-8000-000000000090
+    topic_id: 9ff49278-3503-7506-870c-a6a096beb79a
+    difficulty: 4
+    stem: "The Ramayana's major divisions are called:"
+    options:
+      - { id: a, text: "Parvas" }
+      - { id: b, text: "Adhyayas only" }
+      - { id: c, text: "Kandas" }
+      - { id: d, text: "Skandhas" }
+    correct: c
+    explanation: "The Ramayana is divided into kandas, such as Bala and Ayodhya."
+  - id: 5e350000-0200-4000-8000-000000000091
+    topic_id: 4d95ffb3-1925-76a3-888b-838729a15a42
+    difficulty: 1
+    stem: "Which Purana is best known for the Bhagavata narrative of Krishna's life?"
+    options:
+      - { id: a, text: "Matsya Purana" }
+      - { id: b, text: "Vayu Purana" }
+      - { id: c, text: "Linga Purana" }
+      - { id: d, text: "Bhagavata Purana" }
+    correct: d
+    explanation: "The Bhagavata Purana's tenth skandha narrates Krishna's life."
+  - id: 5e350000-0200-4000-8000-000000000092
+    topic_id: 4d95ffb3-1925-76a3-888b-838729a15a42
+    difficulty: 2
+    stem: "The Bhagavata Purana is divided into how many skandhas?"
+    options:
+      - { id: a, text: "Twelve" }
+      - { id: b, text: "Ten" }
+      - { id: c, text: "Eighteen" }
+      - { id: d, text: "Seven" }
+    correct: a
+    explanation: "The Bhagavata Purana is divided into twelve skandhas."
+  - id: 5e350000-0200-4000-8000-000000000093
+    topic_id: 4d95ffb3-1925-76a3-888b-838729a15a42
+    difficulty: 2
+    stem: "The Mahabharata has how many parvas in its standard eighteen-part division?"
+    options:
+      - { id: a, text: "Twelve" }
+      - { id: b, text: "Eighteen" }
+      - { id: c, text: "Twenty-four" }
+      - { id: d, text: "Seven" }
+    correct: b
+    explanation: "The epic is traditionally arranged in eighteen parvas."
+  - id: 5e350000-0200-4000-8000-000000000094
+    topic_id: 4d95ffb3-1925-76a3-888b-838729a15a42
+    difficulty: 2
+    stem: "The Arthashastra, a text on statecraft, is attributed to:"
+    options:
+      - { id: a, text: "Manu" }
+      - { id: b, text: "Vatsyayana" }
+      - { id: c, text: "Kautilya" }
+      - { id: d, text: "Bharata" }
+    correct: c
+    explanation: "Kautilya (Chanakya) is the traditional author."
+  - id: 5e350000-0200-4000-8000-000000000095
+    topic_id: 4d95ffb3-1925-76a3-888b-838729a15a42
+    difficulty: 3
+    stem: "Which Dharmashastra writer is known for the Mitakshara commentary?"
+    options:
+      - { id: a, text: "Medhatithi" }
+      - { id: b, text: "Kulluka" }
+      - { id: c, text: "Jimutavahana" }
+      - { id: d, text: "Vijnaneshvara" }
+    correct: d
+    explanation: "Vijnaneshvara's Mitakshara comments on the Yajnavalkya Smriti."
+  - id: 5e350000-0200-4000-8000-000000000096
+    topic_id: 4d95ffb3-1925-76a3-888b-838729a15a42
+    difficulty: 3
+    stem: "Jimutavahana, author of the Dayabhaga, is associated chiefly with:"
+    options:
+      - { id: a, text: "The Bengal school of inheritance law" }
+      - { id: b, text: "The Mithila school of grammar" }
+      - { id: c, text: "The Kerala school of astronomy" }
+      - { id: d, text: "The Banaras school of philosophy" }
+    correct: a
+    explanation: "The Dayabhaga governs inheritance in Bengal."
+  - id: 5e350000-0200-4000-8000-000000000097
+    topic_id: 4d95ffb3-1925-76a3-888b-838729a15a42
+    difficulty: 3
+    stem: "The Hathigumpha inscription belongs to which ruler?"
+    options:
+      - { id: a, text: "Rudradaman" }
+      - { id: b, text: "Kharavela" }
+      - { id: c, text: "Samudragupta" }
+      - { id: d, text: "Pulakeshin II" }
+    correct: b
+    explanation: "The Hathigumpha inscription in Odisha is of Kharavela of Kalinga."
+  - id: 5e350000-0200-4000-8000-000000000098
+    topic_id: 4d95ffb3-1925-76a3-888b-838729a15a42
+    difficulty: 3
+    stem: "The Aihole inscription, composed by Ravikirti, praises:"
+    options:
+      - { id: a, text: "Harsha" }
+      - { id: b, text: "Skandagupta" }
+      - { id: c, text: "Pulakeshin II" }
+      - { id: d, text: "Bhoja" }
+    correct: c
+    explanation: "The Aihole prashasti glorifies the Chalukya king Pulakeshin II."
+  - id: 5e350000-0200-4000-8000-000000000099
+    topic_id: 4d95ffb3-1925-76a3-888b-838729a15a42
+    difficulty: 3
+    stem: "Which Smriti text is conventionally known as 'Manava Dharmashastra'?"
+    options:
+      - { id: a, text: "Narada Smriti" }
+      - { id: b, text: "Parashara Smriti" }
+      - { id: c, text: "Gautama Dharmasutra" }
+      - { id: d, text: "Manusmriti" }
+    correct: d
+    explanation: "Manusmriti is also called the Manava Dharmashastra."
+  - id: 5e350000-0200-4000-8000-000000000100
+    topic_id: 4d95ffb3-1925-76a3-888b-838729a15a42
+    difficulty: 4
+    stem: "The Rudradaman Junagadh inscription is significant in Sanskrit literature as:"
+    options:
+      - { id: a, text: "An early example of ornate Sanskrit prose in an inscription" }
+      - { id: b, text: "The earliest Prakrit grammar" }
+      - { id: c, text: "A commentary on Panini" }
+      - { id: d, text: "A lexicon of Vedic words" }
+    correct: a
+    explanation: "It shows developed kavya-style Sanskrit prose in epigraphy."
+  - id: 5e350000-0200-4000-8000-000000000101
+    topic_id: 7df0f8ad-e9f4-7fbe-8f26-0e592d349629
+    difficulty: 1
+    stem: "Who is credited with the formulation 'the medium is the message'?"
+    options:
+      - { id: a, text: "Harold Lasswell" }
+      - { id: b, text: "Marshall McLuhan" }
+      - { id: c, text: "Wilbur Schramm" }
+      - { id: d, text: "Paul Lazarsfeld" }
+    correct: b
+    explanation: "McLuhan argued in Understanding Media that the medium shapes society more than its content."
+  - id: 5e350000-0200-4000-8000-000000000102
+    topic_id: 7df0f8ad-e9f4-7fbe-8f26-0e592d349629
+    difficulty: 1
+    stem: "Lasswell's model of communication asks 'who says what in which channel to whom with what effect'. It is chiefly a:"
+    options:
+      - { id: a, text: "Circular model" }
+      - { id: b, text: "Convergence model" }
+      - { id: c, text: "Linear model" }
+      - { id: d, text: "Spiral model" }
+    correct: c
+    explanation: "Lasswell's formula is a one-way linear description of communication."
+  - id: 5e350000-0200-4000-8000-000000000103
+    topic_id: 7df0f8ad-e9f4-7fbe-8f26-0e592d349629
+    difficulty: 1
+    stem: "India's first newspaper, Hicky's Bengal Gazette, began in:"
+    options:
+      - { id: a, text: "1857" }
+      - { id: b, text: "1822" }
+      - { id: c, text: "1905" }
+      - { id: d, text: "1780" }
+    correct: d
+    explanation: "James Augustus Hicky launched it in Calcutta in 1780."
+  - id: 5e350000-0200-4000-8000-000000000104
+    topic_id: 7df0f8ad-e9f4-7fbe-8f26-0e592d349629
+    difficulty: 2
+    stem: "Which model of communication stresses noise as a disturbance in a technical channel?"
+    options:
+      - { id: a, text: "Shannon and Weaver model" }
+      - { id: b, text: "Osgood-Schramm model" }
+      - { id: c, text: "Berlo's SMCR model" }
+      - { id: d, text: "Dance's helical model" }
+    correct: a
+    explanation: "Shannon and Weaver came from information theory and introduced noise."
+  - id: 5e350000-0200-4000-8000-000000000105
+    topic_id: 7df0f8ad-e9f4-7fbe-8f26-0e592d349629
+    difficulty: 2
+    stem: "The 'two-step flow' theory of communication was proposed by:"
+    options:
+      - { id: a, text: "McLuhan and Innis" }
+      - { id: b, text: "Lazarsfeld and Katz" }
+      - { id: c, text: "Adorno and Horkheimer" }
+      - { id: d, text: "Gerbner and Gross" }
+    correct: b
+    explanation: "Opinion leaders mediate between media and the wider public in the two-step flow."
+  - id: 5e350000-0200-4000-8000-000000000106
+    topic_id: 7df0f8ad-e9f4-7fbe-8f26-0e592d349629
+    difficulty: 2
+    stem: "The 'agenda-setting' hypothesis claims that media mainly influence:"
+    options:
+      - { id: a, text: "Voting preferences directly" }
+      - { id: b, text: "Language of the audience" }
+      - { id: c, text: "Which issues the public thinks about" }
+      - { id: d, text: "Consumption of advertising only" }
+    correct: c
+    explanation: "McCombs and Shaw argued media shape the salience of issues."
+  - id: 5e350000-0200-4000-8000-000000000107
+    topic_id: 7df0f8ad-e9f4-7fbe-8f26-0e592d349629
+    difficulty: 3
+    stem: "Cultivation theory, linking heavy television viewing to perceptions of a 'mean world', is associated with:"
+    options:
+      - { id: a, text: "Elihu Katz" }
+      - { id: b, text: "Denis McQuail" }
+      - { id: c, text: "Raymond Williams" }
+      - { id: d, text: "George Gerbner" }
+    correct: d
+    explanation: "George Gerbner developed cultivation theory, which links heavy television viewing to a belief in a mean world."
+  - id: 5e350000-0200-4000-8000-000000000108
+    topic_id: 7df0f8ad-e9f4-7fbe-8f26-0e592d349629
+    difficulty: 3
+    stem: "The 'uses and gratifications' approach asks primarily:"
+    options:
+      - { id: a, text: "What people do with media" }
+      - { id: b, text: "What media do to people" }
+      - { id: c, text: "Who owns the media" }
+      - { id: d, text: "How content is regulated" }
+    correct: a
+    explanation: "It treats the audience as active selectors of media for needs."
+  - id: 5e350000-0200-4000-8000-000000000109
+    topic_id: 7df0f8ad-e9f4-7fbe-8f26-0e592d349629
+    difficulty: 3
+    stem: "Which pioneering Indian journalist started the weekly 'Kesari' and Marathi's 'Mahratta'?"
+    options:
+      - { id: a, text: "Raja Ram Mohan Roy" }
+      - { id: b, text: "Bal Gangadhar Tilak" }
+      - { id: c, text: "Subramania Bharati" }
+      - { id: d, text: "Lala Lajpat Rai" }
+    correct: b
+    explanation: "Tilak's Kesari (Marathi) and Mahratta (English) were nationalist weeklies."
+  - id: 5e350000-0200-4000-8000-000000000110
+    topic_id: 7df0f8ad-e9f4-7fbe-8f26-0e592d349629
+    difficulty: 4
+    stem: "The 'spiral of silence' theory, which suggests people hesitate to voice minority views, was proposed by:"
+    options:
+      - { id: a, text: "Walter Lippmann" }
+      - { id: b, text: "Harold Innis" }
+      - { id: c, text: "Elisabeth Noelle-Neumann" }
+      - { id: d, text: "Stuart Hall" }
+    correct: c
+    explanation: "Noelle-Neumann introduced the spiral of silence in 1974."
+  - id: 5e350000-0200-4000-8000-000000000111
+    topic_id: aaad6f99-9938-7212-8c5c-a4f175780f4a
+    difficulty: 1
+    stem: "Development communication most centrally aims at:"
+    options:
+      - { id: a, text: "Increasing newspaper circulation" }
+      - { id: b, text: "Promoting entertainment" }
+      - { id: c, text: "Training news anchors" }
+      - { id: d, text: "Using communication to support social and economic development" }
+    correct: d
+    explanation: "It applies communication strategies to development goals."
+  - id: 5e350000-0200-4000-8000-000000000112
+    topic_id: aaad6f99-9938-7212-8c5c-a4f175780f4a
+    difficulty: 2
+    stem: "The 'dominant paradigm' of development is mostly linked with the thinker:"
+    options:
+      - { id: a, text: "Everett Rogers (diffusion)" }
+      - { id: b, text: "Paulo Freire" }
+      - { id: c, text: "Antonio Gramsci" }
+      - { id: d, text: "Noam Chomsky" }
+    correct: a
+    explanation: "Rogers' diffusion of innovations is a classic modernisation approach."
+  - id: 5e350000-0200-4000-8000-000000000113
+    topic_id: aaad6f99-9938-7212-8c5c-a4f175780f4a
+    difficulty: 2
+    stem: "Paulo Freire's concept of 'conscientisation' stresses:"
+    options:
+      - { id: a, text: "One-way transmission of information" }
+      - { id: b, text: "Dialogue and critical awareness among the oppressed" }
+      - { id: c, text: "Advertising to farmers" }
+      - { id: d, text: "Censorship of rural media" }
+    correct: b
+    explanation: "Freire's pedagogy relies on dialogic participation."
+  - id: 5e350000-0200-4000-8000-000000000114
+    topic_id: aaad6f99-9938-7212-8c5c-a4f175780f4a
+    difficulty: 2
+    stem: "India's SITE experiment of 1975-76 used which technology for rural education?"
+    options:
+      - { id: a, text: "Cable television" }
+      - { id: b, text: "Community radio" }
+      - { id: c, text: "Satellite broadcasting" }
+      - { id: d, text: "Print newspapers" }
+    correct: c
+    explanation: "The Satellite Instructional Television Experiment used the ATS-6 satellite."
+  - id: 5e350000-0200-4000-8000-000000000115
+    topic_id: aaad6f99-9938-7212-8c5c-a4f175780f4a
+    difficulty: 2
+    stem: "In diffusion of innovations, the earliest adopters are called:"
+    options:
+      - { id: a, text: "Laggards" }
+      - { id: b, text: "Late majority" }
+      - { id: c, text: "Early majority" }
+      - { id: d, text: "Innovators" }
+    correct: d
+    explanation: "Rogers categorised adopters starting with innovators."
+  - id: 5e350000-0200-4000-8000-000000000116
+    topic_id: aaad6f99-9938-7212-8c5c-a4f175780f4a
+    difficulty: 3
+    stem: "Participatory communication approaches differ from top-down ones because they:"
+    options:
+      - { id: a, text: "Involve communities as active producers of messages" }
+      - { id: b, text: "Rely on a central expert" }
+      - { id: c, text: "Avoid dialogue" }
+      - { id: d, text: "Focus only on mass media" }
+    correct: a
+    explanation: "Participation positions communities as co-creators."
+  - id: 5e350000-0200-4000-8000-000000000117
+    topic_id: aaad6f99-9938-7212-8c5c-a4f175780f4a
+    difficulty: 3
+    stem: "The MacBride Commission's report (1980) is titled:"
+    options:
+      - { id: a, text: "The Global Village" }
+      - { id: b, text: "Many Voices, One World" }
+      - { id: c, text: "One World, Many Media" }
+      - { id: d, text: "Voices of Freedom" }
+    correct: b
+    explanation: "The UNESCO commission called for a New World Information and Communication Order."
+  - id: 5e350000-0200-4000-8000-000000000118
+    topic_id: aaad6f99-9938-7212-8c5c-a4f175780f4a
+    difficulty: 3
+    stem: "Community radio in India is licensed to:"
+    options:
+      - { id: a, text: "Commercial FM chains only" }
+      - { id: b, text: "State governments alone" }
+      - { id: c, text: "Non-profit community organisations" }
+      - { id: d, text: "Foreign broadcasters" }
+    correct: c
+    explanation: "Community radio stations are operated by non-profit groups under the policy guidelines."
+  - id: 5e350000-0200-4000-8000-000000000119
+    topic_id: aaad6f99-9938-7212-8c5c-a4f175780f4a
+    difficulty: 3
+    stem: "The knowledge gap hypothesis holds that:"
+    options:
+      - { id: a, text: "All groups learn at the same rate" }
+      - { id: b, text: "Knowledge is equal in all media" }
+      - { id: c, text: "Media reduce inequality automatically" }
+      - { id: d, text: "Higher socio-economic groups acquire information faster than lower groups" }
+    correct: d
+    explanation: "Tichenor, Donohue and Olien proposed this hypothesis."
+  - id: 5e350000-0200-4000-8000-000000000120
+    topic_id: aaad6f99-9938-7212-8c5c-a4f175780f4a
+    difficulty: 4
+    stem: "Behaviour change communication campaigns usually stress:"
+    options:
+      - { id: a, text: "Changing attitudes and practices through targeted messages" }
+      - { id: b, text: "Increasing viewership only" }
+      - { id: c, text: "Media ownership rules" }
+      - { id: d, text: "Technical equipment" }
+    correct: a
+    explanation: "BCC seeks to change individual and community behaviour."
+  - id: 5e350000-0200-4000-8000-000000000121
+    topic_id: 371b7802-3d1a-7a19-8fb4-061bb5667df4
+    difficulty: 1
+    stem: "The 'inverted pyramid' style of news writing places:"
+    options:
+      - { id: a, text: "Background first" }
+      - { id: b, text: "The most important facts first" }
+      - { id: c, text: "The conclusion last only" }
+      - { id: d, text: "Quotes first" }
+    correct: b
+    explanation: "Key facts open the story, details follow in descending importance."
+  - id: 5e350000-0200-4000-8000-000000000122
+    topic_id: 371b7802-3d1a-7a19-8fb4-061bb5667df4
+    difficulty: 1
+    stem: "The opening paragraph of a news story is called the:"
+    options:
+      - { id: a, text: "Dateline" }
+      - { id: b, text: "Byline" }
+      - { id: c, text: "Lead (intro)" }
+      - { id: d, text: "Caption" }
+    correct: c
+    explanation: "The lead carries the main facts of the story."
+  - id: 5e350000-0200-4000-8000-000000000123
+    topic_id: 371b7802-3d1a-7a19-8fb4-061bb5667df4
+    difficulty: 1
+    stem: "The line giving the place and date of a news report's origin is the:"
+    options:
+      - { id: a, text: "Byline" }
+      - { id: b, text: "Slug" }
+      - { id: c, text: "Masthead" }
+      - { id: d, text: "Dateline" }
+    correct: d
+    explanation: "A dateline names the source location and date."
+  - id: 5e350000-0200-4000-8000-000000000124
+    topic_id: 371b7802-3d1a-7a19-8fb4-061bb5667df4
+    difficulty: 2
+    stem: "The 'five Ws and one H' include which question beyond who, what, when, where and why?"
+    options:
+      - { id: a, text: "How" }
+      - { id: b, text: "Whom" }
+      - { id: c, text: "Whose" }
+      - { id: d, text: "Which" }
+    correct: a
+    explanation: "News reporting covers who, what, when, where, why and how."
+  - id: 5e350000-0200-4000-8000-000000000125
+    topic_id: 371b7802-3d1a-7a19-8fb4-061bb5667df4
+    difficulty: 2
+    stem: "A 'beat' in reporting refers to:"
+    options:
+      - { id: a, text: "A typesetting error" }
+      - { id: b, text: "A reporter's assigned subject or area of coverage" }
+      - { id: c, text: "A kind of headline" }
+      - { id: d, text: "An advertisement slot" }
+    correct: b
+    explanation: "Beats such as crime, courts or sport are assigned to reporters."
+  - id: 5e350000-0200-4000-8000-000000000126
+    topic_id: 371b7802-3d1a-7a19-8fb4-061bb5667df4
+    difficulty: 2
+    stem: "The editorial page of a newspaper chiefly carries:"
+    options:
+      - { id: a, text: "Only advertisements" }
+      - { id: b, text: "Weather charts" }
+      - { id: c, text: "Opinion pieces and the paper's views" }
+      - { id: d, text: "Obituaries only" }
+    correct: c
+    explanation: "Editorials express the paper's stance on issues."
+  - id: 5e350000-0200-4000-8000-000000000127
+    topic_id: 371b7802-3d1a-7a19-8fb4-061bb5667df4
+    difficulty: 3
+    stem: "'Embargo' in news means:"
+    options:
+      - { id: a, text: "A ban on photographs" }
+      - { id: b, text: "A paid news item" }
+      - { id: c, text: "A correction note" }
+      - { id: d, text: "Information not to be published before a stated time" }
+    correct: d
+    explanation: "Embargoed material is released to media only for later publication."
+  - id: 5e350000-0200-4000-8000-000000000128
+    topic_id: 371b7802-3d1a-7a19-8fb4-061bb5667df4
+    difficulty: 3
+    stem: "Copy editing generally includes all EXCEPT:"
+    options:
+      - { id: a, text: "Setting advertising rates" }
+      - { id: b, text: "Correcting grammar" }
+      - { id: c, text: "Checking facts" }
+      - { id: d, text: "Trimming for space" }
+    correct: a
+    explanation: "Advertising rates are a business, not editorial, function."
+  - id: 5e350000-0200-4000-8000-000000000129
+    topic_id: 371b7802-3d1a-7a19-8fb4-061bb5667df4
+    difficulty: 3
+    stem: "A 'sting operation' in journalism is:"
+    options:
+      - { id: a, text: "A routine press conference" }
+      - { id: b, text: "Undercover investigation using concealed recording" }
+      - { id: c, text: "A style of headline" }
+      - { id: d, text: "An opinion column" }
+    correct: b
+    explanation: "Sting reporting is covert investigation to expose wrongdoing."
+  - id: 5e350000-0200-4000-8000-000000000130
+    topic_id: 371b7802-3d1a-7a19-8fb4-061bb5667df4
+    difficulty: 4
+    stem: "The 'gatekeeping' concept in news selection was first applied to news by:"
+    options:
+      - { id: a, text: "Harold Lasswell" }
+      - { id: b, text: "Walter Lippmann" }
+      - { id: c, text: "David Manning White" }
+      - { id: d, text: "Wilbur Schramm" }
+    correct: c
+    explanation: "White studied a wire editor's choices in 1950 based on Kurt Lewin's concept."
+  - id: 5e350000-0200-4000-8000-000000000131
+    topic_id: d7c4b912-f5ba-7f70-8478-f511bd53152c
+    difficulty: 1
+    stem: "AIDA in advertising stands for Attention, Interest, Desire and:"
+    options:
+      - { id: a, text: "Appeal" }
+      - { id: b, text: "Awareness" }
+      - { id: c, text: "Acceptance" }
+      - { id: d, text: "Action" }
+    correct: d
+    explanation: "AIDA outlines the stages to move a consumer towards purchase."
+  - id: 5e350000-0200-4000-8000-000000000132
+    topic_id: d7c4b912-f5ba-7f70-8478-f511bd53152c
+    difficulty: 1
+    stem: "The four Ps of the marketing mix are product, price, place and:"
+    options:
+      - { id: a, text: "Promotion" }
+      - { id: b, text: "People" }
+      - { id: c, text: "Process" }
+      - { id: d, text: "Packaging" }
+    correct: a
+    explanation: "McCarthy's 4Ps: product, price, place, promotion."
+  - id: 5e350000-0200-4000-8000-000000000133
+    topic_id: d7c4b912-f5ba-7f70-8478-f511bd53152c
+    difficulty: 2
+    stem: "A 'tagline' in advertising is:"
+    options:
+      - { id: a, text: "A legal disclaimer" }
+      - { id: b, text: "A short memorable phrase associated with a brand" }
+      - { id: c, text: "A media discount" }
+      - { id: d, text: "A circulation number" }
+    correct: b
+    explanation: "A tagline is a short, memorable phrase associated with a brand, and it sums up the brand's promise."
+  - id: 5e350000-0200-4000-8000-000000000134
+    topic_id: d7c4b912-f5ba-7f70-8478-f511bd53152c
+    difficulty: 2
+    stem: "USP in advertising stands for:"
+    options:
+      - { id: a, text: "Universal Sales Plan" }
+      - { id: b, text: "Unified Service Policy" }
+      - { id: c, text: "Unique Selling Proposition" }
+      - { id: d, text: "Usual Spending Pattern" }
+    correct: c
+    explanation: "Rosser Reeves coined the term unique selling proposition."
+  - id: 5e350000-0200-4000-8000-000000000135
+    topic_id: d7c4b912-f5ba-7f70-8478-f511bd53152c
+    difficulty: 2
+    stem: "The term 'copywriting' in an agency refers to:"
+    options:
+      - { id: a, text: "Printing copies of ads" }
+      - { id: b, text: "Buying media space" }
+      - { id: c, text: "Photographing products" }
+      - { id: d, text: "Writing the text of advertisements" }
+    correct: d
+    explanation: "Copywriters write advertising text and scripts."
+  - id: 5e350000-0200-4000-8000-000000000136
+    topic_id: d7c4b912-f5ba-7f70-8478-f511bd53152c
+    difficulty: 3
+    stem: "'Media mix' in an advertising plan means:"
+    options:
+      - { id: a, text: "The combination of media channels used for a campaign" }
+      - { id: b, text: "A colour scheme" }
+      - { id: c, text: "A mix of brand names" }
+      - { id: d, text: "A type of font" }
+    correct: a
+    explanation: "A media plan selects channels to reach target audiences."
+  - id: 5e350000-0200-4000-8000-000000000137
+    topic_id: d7c4b912-f5ba-7f70-8478-f511bd53152c
+    difficulty: 3
+    stem: "Which regulatory body in India deals with self-regulation of advertising content?"
+    options:
+      - { id: a, text: "Press Council of India" }
+      - { id: b, text: "Advertising Standards Council of India" }
+      - { id: c, text: "Election Commission" }
+      - { id: d, text: "Film Certification Board" }
+    correct: b
+    explanation: "ASCI is the voluntary self-regulatory body for ads."
+  - id: 5e350000-0200-4000-8000-000000000138
+    topic_id: d7c4b912-f5ba-7f70-8478-f511bd53152c
+    difficulty: 3
+    stem: "'Positioning' of a brand is chiefly about:"
+    options:
+      - { id: a, text: "Its shelf location" }
+      - { id: b, text: "Its price alone" }
+      - { id: c, text: "Its place in the consumer's mind relative to competitors" }
+      - { id: d, text: "Its packaging size" }
+    correct: c
+    explanation: "Ries and Trout popularised positioning as a perceptual idea."
+  - id: 5e350000-0200-4000-8000-000000000139
+    topic_id: d7c4b912-f5ba-7f70-8478-f511bd53152c
+    difficulty: 3
+    stem: "Cost per thousand impressions is abbreviated as:"
+    options:
+      - { id: a, text: "CPC" }
+      - { id: b, text: "CTR" }
+      - { id: c, text: "ROI" }
+      - { id: d, text: "CPM" }
+    correct: d
+    explanation: "Cost per thousand impressions is abbreviated CPM, from cost per mille."
+  - id: 5e350000-0200-4000-8000-000000000140
+    topic_id: d7c4b912-f5ba-7f70-8478-f511bd53152c
+    difficulty: 4
+    stem: "The 'Hierarchy of Effects' model (Lavidge and Steiner) proposes consumers move through stages from:"
+    options:
+      - { id: a, text: "Awareness to purchase" }
+      - { id: b, text: "Purchase to awareness" }
+      - { id: c, text: "Liking to ignorance" }
+      - { id: d, text: "Price to loyalty" }
+    correct: a
+    explanation: "The model charts awareness, knowledge, liking, preference, conviction, purchase."
+  - id: 5e350000-0200-4000-8000-000000000141
+    topic_id: c1e070d6-2cf3-7393-8f35-f96a593f9466
+    difficulty: 1
+    stem: "Public relations is chiefly concerned with:"
+    options:
+      - { id: a, text: "Selling products directly" }
+      - { id: b, text: "Building mutual understanding between an organisation and its publics" }
+      - { id: c, text: "Printing newspapers" }
+      - { id: d, text: "Operating TV channels" }
+    correct: b
+    explanation: "PR manages relationships and reputation."
+  - id: 5e350000-0200-4000-8000-000000000142
+    topic_id: c1e070d6-2cf3-7393-8f35-f96a593f9466
+    difficulty: 2
+    stem: "A 'press release' is:"
+    options:
+      - { id: a, text: "An advertisement" }
+      - { id: b, text: "A court order" }
+      - { id: c, text: "A written statement sent to the media to announce news" }
+      - { id: d, text: "A subscription form" }
+    correct: c
+    explanation: "It is a standard PR tool for informing journalists."
+  - id: 5e350000-0200-4000-8000-000000000143
+    topic_id: c1e070d6-2cf3-7393-8f35-f96a593f9466
+    difficulty: 2
+    stem: "Grunig and Hunt's four PR models include press agentry, public information, two-way asymmetric and:"
+    options:
+      - { id: a, text: "One-way dialogic" }
+      - { id: b, text: "Mass symmetric" }
+      - { id: c, text: "Reflective" }
+      - { id: d, text: "Two-way symmetric" }
+    correct: d
+    explanation: "The excellence theory ranks two-way symmetric as the ideal model."
+  - id: 5e350000-0200-4000-8000-000000000144
+    topic_id: c1e070d6-2cf3-7393-8f35-f96a593f9466
+    difficulty: 2
+    stem: "Corporate social responsibility (CSR) in India's Companies Act applies to companies meeting thresholds and requires spending of at least:"
+    options:
+      - { id: a, text: "2% of average net profit" }
+      - { id: b, text: "10% of turnover" }
+      - { id: c, text: "5% of profit" }
+      - { id: d, text: "1% of assets" }
+    correct: a
+    explanation: "Section 135 prescribes 2% of average net profits of preceding three years."
+  - id: 5e350000-0200-4000-8000-000000000145
+    topic_id: c1e070d6-2cf3-7393-8f35-f96a593f9466
+    difficulty: 2
+    stem: "The term 'stakeholders' refers to:"
+    options:
+      - { id: a, text: "Only shareholders" }
+      - { id: b, text: "Groups affected by or influencing an organisation" }
+      - { id: c, text: "Only employees" }
+      - { id: d, text: "Only media" }
+    correct: b
+    explanation: "Stakeholders include customers, staff, investors, communities and others."
+  - id: 5e350000-0200-4000-8000-000000000146
+    topic_id: c1e070d6-2cf3-7393-8f35-f96a593f9466
+    difficulty: 3
+    stem: "In crisis communication, the first recommended step is usually to:"
+    options:
+      - { id: a, text: "Wait silently" }
+      - { id: b, text: "Blame outsiders" }
+      - { id: c, text: "Respond quickly with accurate information" }
+      - { id: d, text: "Delete public records" }
+    correct: c
+    explanation: "Prompt, truthful communication limits damage."
+  - id: 5e350000-0200-4000-8000-000000000147
+    topic_id: c1e070d6-2cf3-7393-8f35-f96a593f9466
+    difficulty: 3
+    stem: "A 'house journal' is a publication meant for:"
+    options:
+      - { id: a, text: "General newsstand sale" }
+      - { id: b, text: "Foreign press" }
+      - { id: c, text: "Election campaigns" }
+      - { id: d, text: "Employees and internal audiences of an organisation" }
+    correct: d
+    explanation: "House journals support internal communication."
+  - id: 5e350000-0200-4000-8000-000000000148
+    topic_id: c1e070d6-2cf3-7393-8f35-f96a593f9466
+    difficulty: 3
+    stem: "The Public Relations Society of India was founded in:"
+    options:
+      - { id: a, text: "1958" }
+      - { id: b, text: "1990" }
+      - { id: c, text: "1947" }
+      - { id: d, text: "2005" }
+    correct: a
+    explanation: "The Public Relations Society of India was founded in 1958."
+  - id: 5e350000-0200-4000-8000-000000000149
+    topic_id: c1e070d6-2cf3-7393-8f35-f96a593f9466
+    difficulty: 3
+    stem: "A 'lobbying' activity chiefly aims to:"
+    options:
+      - { id: a, text: "Edit news" }
+      - { id: b, text: "Influence legislators and policymakers" }
+      - { id: c, text: "Design ads" }
+      - { id: d, text: "Conduct audience surveys" }
+    correct: b
+    explanation: "Lobbying seeks to shape public policy decisions."
+  - id: 5e350000-0200-4000-8000-000000000150
+    topic_id: c1e070d6-2cf3-7393-8f35-f96a593f9466
+    difficulty: 4
+    stem: "The PR campaign planning acronym RACE stands for Research, Action, Communication and:"
+    options:
+      - { id: a, text: "Entertainment" }
+      - { id: b, text: "Expansion" }
+      - { id: c, text: "Evaluation" }
+      - { id: d, text: "Engagement" }
+    correct: c
+    explanation: "RACE: Research, Action planning, Communication, Evaluation."
+  - id: 5e350000-0200-4000-8000-000000000151
+    topic_id: 21650a96-beb7-7be5-83b1-93047eba84dd
+    difficulty: 1
+    stem: "Freedom of speech and expression in India is guaranteed under which article of the Constitution?"
+    options:
+      - { id: a, text: "Article 14" }
+      - { id: b, text: "Article 21" }
+      - { id: c, text: "Article 32" }
+      - { id: d, text: "Article 19(1)(a)" }
+    correct: d
+    explanation: "Article 19(1)(a) grants freedom of speech and expression."
+  - id: 5e350000-0200-4000-8000-000000000152
+    topic_id: 21650a96-beb7-7be5-83b1-93047eba84dd
+    difficulty: 1
+    stem: "The statutory body that oversees the standards of the press in India is the:"
+    options:
+      - { id: a, text: "Press Council of India" }
+      - { id: b, text: "Election Commission" }
+      - { id: c, text: "Law Commission" }
+      - { id: d, text: "University Grants Commission" }
+    correct: a
+    explanation: "The Press Council Act established the Council to preserve press freedom and standards."
+  - id: 5e350000-0200-4000-8000-000000000153
+    topic_id: 21650a96-beb7-7be5-83b1-93047eba84dd
+    difficulty: 2
+    stem: "Reasonable restrictions on speech are listed in which clause of Article 19?"
+    options:
+      - { id: a, text: "Clause (1)" }
+      - { id: b, text: "Clause (2)" }
+      - { id: c, text: "Clause (6)" }
+      - { id: d, text: "Clause (8)" }
+    correct: b
+    explanation: "Article 19(2) lists grounds like sovereignty and public order."
+  - id: 5e350000-0200-4000-8000-000000000154
+    topic_id: 21650a96-beb7-7be5-83b1-93047eba84dd
+    difficulty: 2
+    stem: "The Right to Information Act, a transparency law governing public authorities in India, came into force in the year:"
+    options:
+      - { id: a, text: "1995" }
+      - { id: b, text: "2013" }
+      - { id: c, text: "2005" }
+      - { id: d, text: "2019" }
+    correct: c
+    explanation: "The Right to Information Act came into force in 2005."
+  - id: 5e350000-0200-4000-8000-000000000155
+    topic_id: 21650a96-beb7-7be5-83b1-93047eba84dd
+    difficulty: 2
+    stem: "Which Act regulates certification of films for public exhibition in India?"
+    options:
+      - { id: a, text: "Press and Registration of Books Act" }
+      - { id: b, text: "Copyright Act" }
+      - { id: c, text: "Information Technology Act" }
+      - { id: d, text: "Cinematograph Act, 1952" }
+    correct: d
+    explanation: "The Cinematograph Act established the Central Board of Film Certification."
+  - id: 5e350000-0200-4000-8000-000000000156
+    topic_id: 21650a96-beb7-7be5-83b1-93047eba84dd
+    difficulty: 3
+    stem: "'Defamation' in media law concerns:"
+    options:
+      - { id: a, text: "Harm to a person's reputation by publication" }
+      - { id: b, text: "Copyright piracy" }
+      - { id: c, text: "Obscene content only" }
+      - { id: d, text: "Unlicensed broadcast" }
+    correct: a
+    explanation: "Defamation is injury to reputation through words or images."
+  - id: 5e350000-0200-4000-8000-000000000157
+    topic_id: 21650a96-beb7-7be5-83b1-93047eba84dd
+    difficulty: 3
+    stem: "Contempt of court by media typically involves:"
+    options:
+      - { id: a, text: "Misplaced advertising" }
+      - { id: b, text: "Publishing material that prejudices or scandalises a court" }
+      - { id: c, text: "Late payment of taxes" }
+      - { id: d, text: "Inaccurate weather reports" }
+    correct: b
+    explanation: "Contempt of Courts Act covers civil and criminal contempt."
+  - id: 5e350000-0200-4000-8000-000000000158
+    topic_id: 21650a96-beb7-7be5-83b1-93047eba84dd
+    difficulty: 3
+    stem: "The Copyright Act protects:"
+    options:
+      - { id: a, text: "Facts alone" }
+      - { id: b, text: "Ideas only" }
+      - { id: c, text: "Original literary, artistic and cinematic works" }
+      - { id: d, text: "Common news events" }
+    correct: c
+    explanation: "Copyright covers the expression of original works, not mere facts."
+  - id: 5e350000-0200-4000-8000-000000000159
+    topic_id: 21650a96-beb7-7be5-83b1-93047eba84dd
+    difficulty: 3
+    stem: "In the 'Romesh Thapar' case (1950), the Supreme Court held that:"
+    options:
+      - { id: a, text: "Press freedom does not exist" }
+      - { id: b, text: "Films cannot be shown" }
+      - { id: c, text: "Journals need a licence always" }
+      - { id: d, text: "Pre-censorship of a journal violated free speech" }
+    correct: d
+    explanation: "The ban on a journal's circulation was struck down as inconsistent with Article 19(1)(a)."
+  - id: 5e350000-0200-4000-8000-000000000160
+    topic_id: 21650a96-beb7-7be5-83b1-93047eba84dd
+    difficulty: 4
+    stem: "The Indian Express v. Union of India (1985) case dealt mainly with:"
+    options:
+      - { id: a, text: "Customs duty on newsprint and press freedom" }
+      - { id: b, text: "Film certification" }
+      - { id: c, text: "Radio licences" }
+      - { id: d, text: "Defamation by TV" }
+    correct: a
+    explanation: "The Court held taxes on newsprint must respect press freedom."
+  - id: 5e350000-0200-4000-8000-000000000161
+    topic_id: dbfa2b1a-caaa-7e94-8ec3-2743887997a1
+    difficulty: 1
+    stem: "A 'storyboard' in video production is:"
+    options:
+      - { id: a, text: "A type of microphone" }
+      - { id: b, text: "A sequence of drawings planning the shots" }
+      - { id: c, text: "A news report" }
+      - { id: d, text: "A rate card" }
+    correct: b
+    explanation: "Storyboards visualise shots before filming."
+  - id: 5e350000-0200-4000-8000-000000000162
+    topic_id: dbfa2b1a-caaa-7e94-8ec3-2743887997a1
+    difficulty: 1
+    stem: "The person who has overall creative control of a film or television programme is the:"
+    options:
+      - { id: a, text: "Cameraman" }
+      - { id: b, text: "Make-up artist" }
+      - { id: c, text: "Director" }
+      - { id: d, text: "Sound engineer" }
+    correct: c
+    explanation: "The director guides creative decisions on set."
+  - id: 5e350000-0200-4000-8000-000000000163
+    topic_id: dbfa2b1a-caaa-7e94-8ec3-2743887997a1
+    difficulty: 2
+    stem: "A 'rate card' in a media house lists:"
+    options:
+      - { id: a, text: "Staff salaries" }
+      - { id: b, text: "Production costs of a film" }
+      - { id: c, text: "Subscribers' names" }
+      - { id: d, text: "Advertising rates for time or space" }
+    correct: d
+    explanation: "Rate cards state prices for advertisements."
+  - id: 5e350000-0200-4000-8000-000000000164
+    topic_id: dbfa2b1a-caaa-7e94-8ec3-2743887997a1
+    difficulty: 2
+    stem: "The three stages of media production are pre-production, production and:"
+    options:
+      - { id: a, text: "Post-production" }
+      - { id: b, text: "Distribution only" }
+      - { id: c, text: "Subscription" }
+      - { id: d, text: "Syndication" }
+    correct: a
+    explanation: "Editing and finishing occur in post-production."
+  - id: 5e350000-0200-4000-8000-000000000165
+    topic_id: dbfa2b1a-caaa-7e94-8ec3-2743887997a1
+    difficulty: 3
+    stem: "'ABC' in print media measures:"
+    options:
+      - { id: a, text: "Advertising revenue" }
+      - { id: b, text: "Circulation" }
+      - { id: c, text: "Editorial quality" }
+      - { id: d, text: "Readership age" }
+    correct: b
+    explanation: "The Audit Bureau of Circulations certifies circulation figures."
+  - id: 5e350000-0200-4000-8000-000000000166
+    topic_id: dbfa2b1a-caaa-7e94-8ec3-2743887997a1
+    difficulty: 3
+    stem: "TRP in television stands for:"
+    options:
+      - { id: a, text: "Total Revenue Price" }
+      - { id: b, text: "Transmission Rate Policy" }
+      - { id: c, text: "Television Rating Point" }
+      - { id: d, text: "Telecast Reach Percentage" }
+    correct: c
+    explanation: "TRP measures audience size for programmes."
+  - id: 5e350000-0200-4000-8000-000000000167
+    topic_id: dbfa2b1a-caaa-7e94-8ec3-2743887997a1
+    difficulty: 3
+    stem: "An 'anchor' in a news bulletin:"
+    options:
+      - { id: a, text: "Prints the paper" }
+      - { id: b, text: "Sells time slots" }
+      - { id: c, text: "Writes only editorials" }
+      - { id: d, text: "Presents and links news items" }
+    correct: d
+    explanation: "The anchor presents and guides the show."
+  - id: 5e350000-0200-4000-8000-000000000168
+    topic_id: dbfa2b1a-caaa-7e94-8ec3-2743887997a1
+    difficulty: 3
+    stem: "Media convergence in management means:"
+    options:
+      - { id: a, text: "Merging of formerly separate media forms and platforms" }
+      - { id: b, text: "Closing newspapers" }
+      - { id: c, text: "Reducing TV hours" }
+      - { id: d, text: "Banning ads" }
+    correct: a
+    explanation: "Convergence combines print, broadcast and online operations."
+  - id: 5e350000-0200-4000-8000-000000000169
+    topic_id: dbfa2b1a-caaa-7e94-8ec3-2743887997a1
+    difficulty: 3
+    stem: "Broadcast scripts differ from print because they are written:"
+    options:
+      - { id: a, text: "In long paragraphs" }
+      - { id: b, text: "For the ear and visuals" }
+      - { id: c, text: "Without timings" }
+      - { id: d, text: "Only in passive voice" }
+    correct: b
+    explanation: "Broadcast copy is conversational and timed."
+  - id: 5e350000-0200-4000-8000-000000000170
+    topic_id: dbfa2b1a-caaa-7e94-8ec3-2743887997a1
+    difficulty: 4
+    stem: "A 'syndicate' in the news sense refers to:"
+    options:
+      - { id: a, text: "A censor board" }
+      - { id: b, text: "A film jury" }
+      - { id: c, text: "An agency selling content to many outlets" }
+      - { id: d, text: "An advertising code" }
+    correct: c
+    explanation: "Syndication licenses features to multiple publishers."
+  - id: 5e350000-0200-4000-8000-000000000171
+    topic_id: d7beec37-c2e3-779f-8a57-f77167105d09
+    difficulty: 1
+    stem: "HTML is used primarily for:"
+    options:
+      - { id: a, text: "Editing photographs" }
+      - { id: b, text: "Printing newspapers" }
+      - { id: c, text: "Recording sound" }
+      - { id: d, text: "Structuring web pages" }
+    correct: d
+    explanation: "HyperText Markup Language structures web content."
+  - id: 5e350000-0200-4000-8000-000000000172
+    topic_id: d7beec37-c2e3-779f-8a57-f77167105d09
+    difficulty: 1
+    stem: "The 'World Wide Web' was invented by:"
+    options:
+      - { id: a, text: "Tim Berners-Lee" }
+      - { id: b, text: "Bill Gates" }
+      - { id: c, text: "Steve Jobs" }
+      - { id: d, text: "Vint Cerf" }
+    correct: a
+    explanation: "Berners-Lee proposed the Web in 1989 at CERN."
+  - id: 5e350000-0200-4000-8000-000000000173
+    topic_id: d7beec37-c2e3-779f-8a57-f77167105d09
+    difficulty: 2
+    stem: "A 'blog' is best described as:"
+    options:
+      - { id: a, text: "A radio programme" }
+      - { id: b, text: "A regularly updated online journal or site" }
+      - { id: c, text: "A printing method" }
+      - { id: d, text: "A film genre" }
+    correct: b
+    explanation: "Blogs are chronologically ordered online posts."
+  - id: 5e350000-0200-4000-8000-000000000174
+    topic_id: d7beec37-c2e3-779f-8a57-f77167105d09
+    difficulty: 2
+    stem: "'Citizen journalism' refers to:"
+    options:
+      - { id: a, text: "News by government only" }
+      - { id: b, text: "News from agencies only" }
+      - { id: c, text: "News gathered and shared by ordinary people" }
+      - { id: d, text: "News from foreign embassies" }
+    correct: c
+    explanation: "Citizen journalists use digital tools to report events."
+  - id: 5e350000-0200-4000-8000-000000000175
+    topic_id: d7beec37-c2e3-779f-8a57-f77167105d09
+    difficulty: 2
+    stem: "A 'hyperlink' lets a user:"
+    options:
+      - { id: a, text: "Record video" }
+      - { id: b, text: "Compress files" }
+      - { id: c, text: "Print pages" }
+      - { id: d, text: "Jump from one online document to another" }
+    correct: d
+    explanation: "A hyperlink lets a user jump from one online document to another, and so it connects web resources."
+  - id: 5e350000-0200-4000-8000-000000000176
+    topic_id: d7beec37-c2e3-779f-8a57-f77167105d09
+    difficulty: 3
+    stem: "'Fake news' is best countered by:"
+    options:
+      - { id: a, text: "Fact-checking and verification" }
+      - { id: b, text: "Faster sharing" }
+      - { id: c, text: "Anonymous posting" }
+      - { id: d, text: "Longer headlines" }
+    correct: a
+    explanation: "Verification and fact-checking are the main defence."
+  - id: 5e350000-0200-4000-8000-000000000177
+    topic_id: d7beec37-c2e3-779f-8a57-f77167105d09
+    difficulty: 3
+    stem: "Which type of media is characterised by two-way, interactive communication online?"
+    options:
+      - { id: a, text: "Wall posters" }
+      - { id: b, text: "Social media" }
+      - { id: c, text: "Street theatre only" }
+      - { id: d, text: "Broadsheet newspaper" }
+    correct: b
+    explanation: "Social platforms enable user-generated and interactive content."
+  - id: 5e350000-0200-4000-8000-000000000178
+    topic_id: d7beec37-c2e3-779f-8a57-f77167105d09
+    difficulty: 3
+    stem: "SEO stands for:"
+    options:
+      - { id: a, text: "Secure Email Operation" }
+      - { id: b, text: "Social Engagement Order" }
+      - { id: c, text: "Search Engine Optimisation" }
+      - { id: d, text: "Standard Editing Output" }
+    correct: c
+    explanation: "SEO improves visibility in search results."
+  - id: 5e350000-0200-4000-8000-000000000179
+    topic_id: d7beec37-c2e3-779f-8a57-f77167105d09
+    difficulty: 3
+    stem: "In the study of ICT and media, the term digital divide refers to:"
+    options:
+      - { id: a, text: "A fault in a screen" }
+      - { id: b, text: "A format of video" }
+      - { id: c, text: "A type of cable" }
+      - { id: d, text: "Unequal access to information technology" }
+    correct: d
+    explanation: "It describes gaps in access and skills across groups."
+  - id: 5e350000-0200-4000-8000-000000000180
+    topic_id: d7beec37-c2e3-779f-8a57-f77167105d09
+    difficulty: 4
+    stem: "The Information Technology Act in India was first passed in:"
+    options:
+      - { id: a, text: "2000" }
+      - { id: b, text: "1986" }
+      - { id: c, text: "2010" }
+      - { id: d, text: "2016" }
+    correct: a
+    explanation: "The IT Act, 2000 is India's main cyber law."
+  - id: 5e350000-0200-4000-8000-000000000181
+    topic_id: b1ab9417-6b4d-730c-8caf-98c38c66e3fa
+    difficulty: 1
+    stem: "Who is known as the 'Father of Indian cinema' for making Raja Harishchandra (1913)?"
+    options:
+      - { id: a, text: "Satyajit Ray" }
+      - { id: b, text: "Dadasaheb Phalke" }
+      - { id: c, text: "Raj Kapoor" }
+      - { id: d, text: "V. Shantaram" }
+    correct: b
+    explanation: "Phalke made India's first full-length feature film."
+  - id: 5e350000-0200-4000-8000-000000000182
+    topic_id: b1ab9417-6b4d-730c-8caf-98c38c66e3fa
+    difficulty: 1
+    stem: "India's first full-length talkie, Alam Ara, was released in:"
+    options:
+      - { id: a, text: "1913" }
+      - { id: b, text: "1947" }
+      - { id: c, text: "1931" }
+      - { id: d, text: "1955" }
+    correct: c
+    explanation: "Alam Ara (1931), directed by Ardeshir Irani, was the first Indian sound film."
+  - id: 5e350000-0200-4000-8000-000000000183
+    topic_id: b1ab9417-6b4d-730c-8caf-98c38c66e3fa
+    difficulty: 2
+    stem: "The term 'mise-en-scene' refers to:"
+    options:
+      - { id: a, text: "The film's budget" }
+      - { id: b, text: "Dubbing of dialogues" }
+      - { id: c, text: "Film rating" }
+      - { id: d, text: "Everything placed within the frame of a shot" }
+    correct: d
+    explanation: "Mise-en-scene covers setting, lighting, costume and composition."
+  - id: 5e350000-0200-4000-8000-000000000184
+    topic_id: b1ab9417-6b4d-730c-8caf-98c38c66e3fa
+    difficulty: 2
+    stem: "A 'close-up' shot typically shows:"
+    options:
+      - { id: a, text: "A subject's face or detail in a tight frame" }
+      - { id: b, text: "A wide landscape" }
+      - { id: c, text: "A bird's eye view" }
+      - { id: d, text: "A moving background" }
+    correct: a
+    explanation: "A close-up shows a subject's face or a detail in a tight frame, which emphasises emotion or detail."
+  - id: 5e350000-0200-4000-8000-000000000185
+    topic_id: b1ab9417-6b4d-730c-8caf-98c38c66e3fa
+    difficulty: 2
+    stem: "Soviet montage theory is associated with:"
+    options:
+      - { id: a, text: "Alfred Hitchcock" }
+      - { id: b, text: "Sergei Eisenstein" }
+      - { id: c, text: "Orson Welles" }
+      - { id: d, text: "Satyajit Ray" }
+    correct: b
+    explanation: "Eisenstein theorised editing as the collision of shots."
+  - id: 5e350000-0200-4000-8000-000000000186
+    topic_id: b1ab9417-6b4d-730c-8caf-98c38c66e3fa
+    difficulty: 3
+    stem: "Satyajit Ray's debut film was:"
+    options:
+      - { id: a, text: "Charulata" }
+      - { id: b, text: "Apur Sansar" }
+      - { id: c, text: "Pather Panchali" }
+      - { id: d, text: "Jalsaghar" }
+    correct: c
+    explanation: "Pather Panchali (1955) opened the Apu Trilogy."
+  - id: 5e350000-0200-4000-8000-000000000187
+    topic_id: b1ab9417-6b4d-730c-8caf-98c38c66e3fa
+    difficulty: 3
+    stem: "A 'jump cut' is an edit that:"
+    options:
+      - { id: a, text: "Fades to black" }
+      - { id: b, text: "Joins sound only" }
+      - { id: c, text: "Rolls credits" }
+      - { id: d, text: "Creates a visible discontinuity in time within a scene" }
+    correct: d
+    explanation: "Jump cuts skip time within the same shot setup."
+  - id: 5e350000-0200-4000-8000-000000000188
+    topic_id: b1ab9417-6b4d-730c-8caf-98c38c66e3fa
+    difficulty: 3
+    stem: "Which film movement emphasised location shooting and non-professional actors in post-war Italy?"
+    options:
+      - { id: a, text: "Italian neorealism" }
+      - { id: b, text: "German expressionism" }
+      - { id: c, text: "French new wave" }
+      - { id: d, text: "Dogme" }
+    correct: a
+    explanation: "Neorealism depicted everyday life with realism."
+  - id: 5e350000-0200-4000-8000-000000000189
+    topic_id: b1ab9417-6b4d-730c-8caf-98c38c66e3fa
+    difficulty: 3
+    stem: "The Films Division of India is mainly known for producing:"
+    options:
+      - { id: a, text: "Feature film blockbusters" }
+      - { id: b, text: "Documentaries and newsreels" }
+      - { id: c, text: "Television serials" }
+      - { id: d, text: "Music albums" }
+    correct: b
+    explanation: "Films Division was set up for documentaries and news magazines."
+  - id: 5e350000-0200-4000-8000-000000000190
+    topic_id: b1ab9417-6b4d-730c-8caf-98c38c66e3fa
+    difficulty: 4
+    stem: "'Auteur theory' holds that:"
+    options:
+      - { id: a, text: "The producer is the author" }
+      - { id: b, text: "The editor decides everything" }
+      - { id: c, text: "The director is the primary author of a film" }
+      - { id: d, text: "The audience writes it" }
+    correct: c
+    explanation: "The auteur theory arose in French film criticism of the 1950s."
+  - id: 5e350000-0200-4000-8000-000000000191
+    topic_id: 78979d37-675f-70c9-8aac-43b57ac2101c
+    difficulty: 1
+    stem: "A 'hypothesis' in research is:"
+    options:
+      - { id: a, text: "A final conclusion" }
+      - { id: b, text: "A survey form" }
+      - { id: c, text: "A data set" }
+      - { id: d, text: "A testable statement about a relationship between variables" }
+    correct: d
+    explanation: "A hypothesis is a testable statement about a relationship between variables, and it is tested through data."
+  - id: 5e350000-0200-4000-8000-000000000192
+    topic_id: 78979d37-675f-70c9-8aac-43b57ac2101c
+    difficulty: 1
+    stem: "Content analysis is used to:"
+    options:
+      - { id: a, text: "Systematically study media messages" }
+      - { id: b, text: "Measure radio frequency" }
+      - { id: c, text: "Repair equipment" }
+      - { id: d, text: "Edit video" }
+    correct: a
+    explanation: "Content analysis systematically studies media messages by coding and quantifying their content."
+  - id: 5e350000-0200-4000-8000-000000000193
+    topic_id: 78979d37-675f-70c9-8aac-43b57ac2101c
+    difficulty: 2
+    stem: "In a survey, a 'sample' is:"
+    options:
+      - { id: a, text: "The entire population" }
+      - { id: b, text: "A subset drawn from a population" }
+      - { id: c, text: "A questionnaire" }
+      - { id: d, text: "A report" }
+    correct: b
+    explanation: "Samples represent the larger population."
+  - id: 5e350000-0200-4000-8000-000000000194
+    topic_id: 78979d37-675f-70c9-8aac-43b57ac2101c
+    difficulty: 2
+    stem: "Which sampling method gives every unit an equal chance of selection?"
+    options:
+      - { id: a, text: "Quota sampling" }
+      - { id: b, text: "Snowball sampling" }
+      - { id: c, text: "Simple random sampling" }
+      - { id: d, text: "Purposive sampling" }
+    correct: c
+    explanation: "Random selection ensures equal probability."
+  - id: 5e350000-0200-4000-8000-000000000195
+    topic_id: 78979d37-675f-70c9-8aac-43b57ac2101c
+    difficulty: 2
+    stem: "In communication research, a questionnaire is a:"
+    options:
+      - { id: a, text: "Statistical formula" }
+      - { id: b, text: "Software" }
+      - { id: c, text: "Newspaper section" }
+      - { id: d, text: "Set of written questions for collecting data" }
+    correct: d
+    explanation: "Questionnaires gather responses from respondents."
+  - id: 5e350000-0200-4000-8000-000000000196
+    topic_id: 78979d37-675f-70c9-8aac-43b57ac2101c
+    difficulty: 3
+    stem: "Which is a qualitative research method?"
+    options:
+      - { id: a, text: "Focus group discussion" }
+      - { id: b, text: "Random sampling" }
+      - { id: c, text: "Regression" }
+      - { id: d, text: "Chi-square test" }
+    correct: a
+    explanation: "Focus groups collect rich, non-numeric views."
+  - id: 5e350000-0200-4000-8000-000000000197
+    topic_id: 78979d37-675f-70c9-8aac-43b57ac2101c
+    difficulty: 3
+    stem: "The arithmetic mean, median and mode are measures of:"
+    options:
+      - { id: a, text: "Dispersion" }
+      - { id: b, text: "Central tendency" }
+      - { id: c, text: "Correlation" }
+      - { id: d, text: "Sampling error" }
+    correct: b
+    explanation: "They describe the centre of a distribution."
+  - id: 5e350000-0200-4000-8000-000000000198
+    topic_id: 78979d37-675f-70c9-8aac-43b57ac2101c
+    difficulty: 3
+    stem: "A 'pilot study' is done to:"
+    options:
+      - { id: a, text: "Publish final results" }
+      - { id: b, text: "Close the study" }
+      - { id: c, text: "Test the research instruments before the main study" }
+      - { id: d, text: "Hide data" }
+    correct: c
+    explanation: "A pilot study tests the research instruments before the main study, so that problems in the design show up early."
+  - id: 5e350000-0200-4000-8000-000000000199
+    topic_id: 78979d37-675f-70c9-8aac-43b57ac2101c
+    difficulty: 3
+    stem: "'Reliability' of a measure refers to:"
+    options:
+      - { id: a, text: "Colour of the tool" }
+      - { id: b, text: "Cost of study" }
+      - { id: c, text: "Length of report" }
+      - { id: d, text: "Consistency of results across repeated use" }
+    correct: d
+    explanation: "A reliable measure yields stable results."
+  - id: 5e350000-0200-4000-8000-000000000200
+    topic_id: 78979d37-675f-70c9-8aac-43b57ac2101c
+    difficulty: 4
+    stem: "An 'independent variable' is the variable that:"
+    options:
+      - { id: a, text: "Is manipulated or presumed to cause an effect" }
+      - { id: b, text: "Is always measured last" }
+      - { id: c, text: "Cannot change" }
+      - { id: d, text: "Equals the sample size" }
+    correct: a
+    explanation: "It is the presumed cause in an experiment."
+  - id: 5e350000-0200-4000-8000-000000000201
+    topic_id: 8f9ce1e3-f607-7ca3-8844-3a5e20723043
+    difficulty: 1
+    stem: "The word 'Prakrit' is generally understood to mean:"
+    options:
+      - { id: a, text: "Divine language" }
+      - { id: b, text: "Natural or derived speech" }
+      - { id: c, text: "Written script" }
+      - { id: d, text: "Secret code" }
+    correct: b
+    explanation: "The term prakrta is often explained as the natural speech of the people, in contrast to refined samskrta."
+  - id: 5e350000-0200-4000-8000-000000000202
+    topic_id: 8f9ce1e3-f607-7ca3-8844-3a5e20723043
+    difficulty: 1
+    stem: "The three broad stages of Indo-Aryan languages are Old, Middle and:"
+    options:
+      - { id: a, text: "Dravidian" }
+      - { id: b, text: "Tibeto-Burman" }
+      - { id: c, text: "New (Modern) Indo-Aryan" }
+      - { id: d, text: "Austro-Asiatic" }
+    correct: c
+    explanation: "Linguists divide Indo-Aryan into Old, Middle and New periods."
+  - id: 5e350000-0200-4000-8000-000000000203
+    topic_id: 8f9ce1e3-f607-7ca3-8844-3a5e20723043
+    difficulty: 2
+    stem: "Prakrits are classed linguistically mainly under which stage of Indo-Aryan?"
+    options:
+      - { id: a, text: "Old Indo-Aryan" }
+      - { id: b, text: "New Indo-Aryan" }
+      - { id: c, text: "Proto-Dravidian" }
+      - { id: d, text: "Middle Indo-Aryan" }
+    correct: d
+    explanation: "Pali, the Prakrits and Apabhramsha belong to Middle Indo-Aryan."
+  - id: 5e350000-0200-4000-8000-000000000204
+    topic_id: 8f9ce1e3-f607-7ca3-8844-3a5e20723043
+    difficulty: 2
+    stem: "Which script was used for most early Prakrit inscriptions such as Ashoka's edicts in central India?"
+    options:
+      - { id: a, text: "Brahmi" }
+      - { id: b, text: "Devanagari" }
+      - { id: c, text: "Grantha" }
+      - { id: d, text: "Tamil-Brahmi only" }
+    correct: a
+    explanation: "Brahmi was the principal early script of Prakrit inscriptions."
+  - id: 5e350000-0200-4000-8000-000000000205
+    topic_id: 8f9ce1e3-f607-7ca3-8844-3a5e20723043
+    difficulty: 2
+    stem: "Apabhramsha is usually regarded as the stage that:"
+    options:
+      - { id: a, text: "Precedes Vedic Sanskrit" }
+      - { id: b, text: "Follows the classical Prakrits and precedes modern Indo-Aryan languages" }
+      - { id: c, text: "Is a Dravidian language" }
+      - { id: d, text: "Is the language of the Rigveda" }
+    correct: b
+    explanation: "Apabhramsha is a transitional literary stage towards New Indo-Aryan."
+  - id: 5e350000-0200-4000-8000-000000000206
+    topic_id: 8f9ce1e3-f607-7ca3-8844-3a5e20723043
+    difficulty: 3
+    stem: "Which view derives Prakrit from Sanskrit according to the traditional grammarians?"
+    options:
+      - { id: a, text: "Prakrit is older than Vedic" }
+      - { id: b, text: "Prakrit is a Dravidian offshoot" }
+      - { id: c, text: "Prakrti means Sanskrit, and Prakrit is what comes from it" }
+      - { id: d, text: "Prakrit equals Persian" }
+    correct: c
+    explanation: "Hemachandra says prakrti is Sanskrit and Prakrit is derived from it."
+  - id: 5e350000-0200-4000-8000-000000000207
+    topic_id: 8f9ce1e3-f607-7ca3-8844-3a5e20723043
+    difficulty: 3
+    stem: "Which of these languages is NOT an Indo-Aryan Middle-stage literary language?"
+    options:
+      - { id: a, text: "Pali" }
+      - { id: b, text: "Ardhamagadhi" }
+      - { id: c, text: "Shauraseni" }
+      - { id: d, text: "Old Persian" }
+    correct: d
+    explanation: "Old Persian is Old Iranian; the others belong to Middle Indo-Aryan."
+  - id: 5e350000-0200-4000-8000-000000000208
+    topic_id: 8f9ce1e3-f607-7ca3-8844-3a5e20723043
+    difficulty: 3
+    stem: "Linguists commonly say Prakrits developed from:"
+    options:
+      - { id: a, text: "Spoken dialects (Old Indo-Aryan vernaculars)" }
+      - { id: b, text: "Chinese" }
+      - { id: c, text: "Latin" }
+      - { id: d, text: "Tamil only" }
+    correct: a
+    explanation: "Prakrits grew out of regional spoken forms of Old Indo-Aryan."
+  - id: 5e350000-0200-4000-8000-000000000209
+    topic_id: 8f9ce1e3-f607-7ca3-8844-3a5e20723043
+    difficulty: 3
+    stem: "The Ashokan inscriptions are significant for the history of Prakrit because they:"
+    options:
+      - { id: a, text: "Contain only Sanskrit" }
+      - { id: b, text: "Show regional Middle Indo-Aryan dialects in writing" }
+      - { id: c, text: "Are in Persian" }
+      - { id: d, text: "Are untranslatable" }
+    correct: b
+    explanation: "They document the dialects of Ashoka's time."
+  - id: 5e350000-0200-4000-8000-000000000210
+    topic_id: 8f9ce1e3-f607-7ca3-8844-3a5e20723043
+    difficulty: 4
+    stem: "Which pair correctly matches a Middle Indo-Aryan language and its region of origin?"
+    options:
+      - { id: a, text: "Maharashtri and Bengal only" }
+      - { id: b, text: "Shauraseni and Gujarat only" }
+      - { id: c, text: "Magadhi and eastern India" }
+      - { id: d, text: "Paishachi and Kerala" }
+    correct: c
+    explanation: "Magadhi was spoken in the Magadha region of eastern India."
+  - id: 5e350000-0200-4000-8000-000000000211
+    topic_id: 37401d18-c288-79b0-82d1-1f9dfc9e36a2
+    difficulty: 1
+    stem: "Which Prakrit is the language of the Jain Shvetambara Agamas, closely related to Magadhi?"
+    options:
+      - { id: a, text: "Paishachi" }
+      - { id: b, text: "Maharashtri" }
+      - { id: c, text: "Apabhramsha" }
+      - { id: d, text: "Ardhamagadhi" }
+    correct: d
+    explanation: "The canonical texts of the Shvetambaras are in Ardhamagadhi."
+  - id: 5e350000-0200-4000-8000-000000000212
+    topic_id: 37401d18-c288-79b0-82d1-1f9dfc9e36a2
+    difficulty: 1
+    stem: "Which Prakrit is regarded as the chief language of classical Prakrit poetry?"
+    options:
+      - { id: a, text: "Maharashtri" }
+      - { id: b, text: "Magadhi" }
+      - { id: c, text: "Paishachi" }
+      - { id: d, text: "Ardhamagadhi" }
+    correct: a
+    explanation: "Maharashtri is the main Prakrit of kavya and lyrical verse."
+  - id: 5e350000-0200-4000-8000-000000000213
+    topic_id: 37401d18-c288-79b0-82d1-1f9dfc9e36a2
+    difficulty: 2
+    stem: "Shauraseni Prakrit is chiefly associated with the region of:"
+    options:
+      - { id: a, text: "Maharashtra coast" }
+      - { id: b, text: "Mathura and the Shurasena area" }
+      - { id: c, text: "Bengal" }
+      - { id: d, text: "Odisha" }
+    correct: b
+    explanation: "It was spoken in the Shurasena (Mathura) region."
+  - id: 5e350000-0200-4000-8000-000000000214
+    topic_id: 37401d18-c288-79b0-82d1-1f9dfc9e36a2
+    difficulty: 2
+    stem: "In Sanskrit drama, which Prakrit do women of high rank and the jester commonly speak?"
+    options:
+      - { id: a, text: "Pali" }
+      - { id: b, text: "Gandhari" }
+      - { id: c, text: "Shauraseni" }
+      - { id: d, text: "Maharashtri exclusively" }
+    correct: c
+    explanation: "Women and the vidushaka speak Shauraseni prose in dramas."
+  - id: 5e350000-0200-4000-8000-000000000215
+    topic_id: 37401d18-c288-79b0-82d1-1f9dfc9e36a2
+    difficulty: 2
+    stem: "In Prakrit phonology the intervocalic 'k' of Sanskrit commonly:"
+    options:
+      - { id: a, text: "Becomes 'z'" }
+      - { id: b, text: "Doubles always" }
+      - { id: c, text: "Becomes 'ph'" }
+      - { id: d, text: "Weakens or drops" }
+    correct: d
+    explanation: "Intervocalic stops are lost in Maharashtri, e.g. loka to loa."
+  - id: 5e350000-0200-4000-8000-000000000216
+    topic_id: 37401d18-c288-79b0-82d1-1f9dfc9e36a2
+    difficulty: 3
+    stem: "Which characteristic distinguishes Magadhi Prakrit?"
+    options:
+      - { id: a, text: "Use of 'sh' for 's' and 'l' for 'r'" }
+      - { id: b, text: "Retention of Vedic accent" }
+      - { id: c, text: "Presence of dual number" }
+      - { id: d, text: "Use of case 8" }
+    correct: a
+    explanation: "Magadhi has l for r and palatal sh for dental s."
+  - id: 5e350000-0200-4000-8000-000000000217
+    topic_id: 37401d18-c288-79b0-82d1-1f9dfc9e36a2
+    difficulty: 3
+    stem: "Paishachi Prakrit is traditionally linked to which famous lost work?"
+    options:
+      - { id: a, text: "Setubandha" }
+      - { id: b, text: "Gunadhya's Brihatkatha" }
+      - { id: c, text: "Gaha Sattasai" }
+      - { id: d, text: "Karpuramanjari" }
+    correct: b
+    explanation: "The Brihatkatha was said to be written in Paishachi."
+  - id: 5e350000-0200-4000-8000-000000000218
+    topic_id: 37401d18-c288-79b0-82d1-1f9dfc9e36a2
+    difficulty: 3
+    stem: "Sanskrit conjunct consonants in Prakrit usually undergo:"
+    options:
+      - { id: a, text: "Retention unchanged" }
+      - { id: b, text: "Addition of vowels only" }
+      - { id: c, text: "Assimilation" }
+      - { id: d, text: "Conversion to tones" }
+    correct: c
+    explanation: "Prakrit assimilates clusters, e.g. dharma to dhamma."
+  - id: 5e350000-0200-4000-8000-000000000219
+    topic_id: 37401d18-c288-79b0-82d1-1f9dfc9e36a2
+    difficulty: 3
+    stem: "The dual number of Sanskrit is in Prakrit:"
+    options:
+      - { id: a, text: "Preserved fully" }
+      - { id: b, text: "Expanded" }
+      - { id: c, text: "Used only in poetry" }
+      - { id: d, text: "Lost" }
+    correct: d
+    explanation: "Prakrits dropped the dual number that Sanskrit has, so it was lost."
+  - id: 5e350000-0200-4000-8000-000000000220
+    topic_id: 37401d18-c288-79b0-82d1-1f9dfc9e36a2
+    difficulty: 4
+    stem: "The Sanskrit vowel 'r' in Prakrit commonly becomes:"
+    options:
+      - { id: a, text: "a, i or u" }
+      - { id: b, text: "m" }
+      - { id: c, text: "The same r" }
+      - { id: d, text: "h" }
+    correct: a
+    explanation: "For example, krta becomes kaa/kia, and sprsati becomes phusai."
+  - id: 5e350000-0200-4000-8000-000000000221
+    topic_id: be65ff5b-9ed2-7ac6-89eb-8a29eca8dbcd
+    difficulty: 1
+    stem: "The sacred texts of Jainism are collectively called:"
+    options:
+      - { id: a, text: "Vedas" }
+      - { id: b, text: "Agamas" }
+      - { id: c, text: "Tripitaka" }
+      - { id: d, text: "Smritis" }
+    correct: b
+    explanation: "Jain scriptures are known as Agamas (Siddhanta)."
+  - id: 5e350000-0200-4000-8000-000000000222
+    topic_id: be65ff5b-9ed2-7ac6-89eb-8a29eca8dbcd
+    difficulty: 1
+    stem: "Mahavira's teachings were compiled into how many main Angas in the Shvetambara canon?"
+    options:
+      - { id: a, text: "Four" }
+      - { id: b, text: "Six" }
+      - { id: c, text: "Twelve" }
+      - { id: d, text: "Twenty" }
+    correct: c
+    explanation: "The Shvetambara canon had twelve Angas (the twelfth, Drishtivada, is lost)."
+  - id: 5e350000-0200-4000-8000-000000000223
+    topic_id: be65ff5b-9ed2-7ac6-89eb-8a29eca8dbcd
+    difficulty: 2
+    stem: "The Acharanga Sutra is the first Anga and deals mainly with:"
+    options:
+      - { id: a, text: "Astronomy" }
+      - { id: b, text: "Poetics" }
+      - { id: c, text: "Grammar" }
+      - { id: d, text: "Monastic conduct" }
+    correct: d
+    explanation: "The Ayaranga covers the conduct of Jain monks."
+  - id: 5e350000-0200-4000-8000-000000000224
+    topic_id: be65ff5b-9ed2-7ac6-89eb-8a29eca8dbcd
+    difficulty: 2
+    stem: "Which council compiled the Shvetambara Agamas in written form in the 5th century CE?"
+    options:
+      - { id: a, text: "Valabhi council" }
+      - { id: b, text: "Pataliputra council only" }
+      - { id: c, text: "Rajagriha council" }
+      - { id: d, text: "Ujjain council" }
+    correct: a
+    explanation: "The Valabhi council under Devardhigani put the canon in writing."
+  - id: 5e350000-0200-4000-8000-000000000225
+    topic_id: be65ff5b-9ed2-7ac6-89eb-8a29eca8dbcd
+    difficulty: 2
+    stem: "Niryukti, Bhashya, Churni and Tika are examples of:"
+    options:
+      - { id: a, text: "Jain epics" }
+      - { id: b, text: "Commentary literature on the Agamas" }
+      - { id: c, text: "Dramas" }
+      - { id: d, text: "Inscriptions" }
+    correct: b
+    explanation: "These are genres of exegesis on the canon."
+  - id: 5e350000-0200-4000-8000-000000000226
+    topic_id: be65ff5b-9ed2-7ac6-89eb-8a29eca8dbcd
+    difficulty: 3
+    stem: "Which Digambara work, composed in Shauraseni Prakrit, is Kundakunda's famous treatise?"
+    options:
+      - { id: a, text: "Acharanga" }
+      - { id: b, text: "Kalpasutra" }
+      - { id: c, text: "Samayasara" }
+      - { id: d, text: "Uttaradhyayana" }
+    correct: c
+    explanation: "Kundakunda composed Samayasara, Pravachanasara and others."
+  - id: 5e350000-0200-4000-8000-000000000227
+    topic_id: be65ff5b-9ed2-7ac6-89eb-8a29eca8dbcd
+    difficulty: 3
+    stem: "The Kalpa Sutra is read during which Jain observance?"
+    options:
+      - { id: a, text: "Diwali only" }
+      - { id: b, text: "Holi" }
+      - { id: c, text: "Dussehra" }
+      - { id: d, text: "Paryushana" }
+    correct: d
+    explanation: "The Kalpa Sutra is recited during Paryushana, a Jain observance."
+  - id: 5e350000-0200-4000-8000-000000000228
+    topic_id: be65ff5b-9ed2-7ac6-89eb-8a29eca8dbcd
+    difficulty: 3
+    stem: "The 'Shatkhandagama' is a key text of which tradition?"
+    options:
+      - { id: a, text: "Digambara" }
+      - { id: b, text: "Shvetambara" }
+      - { id: c, text: "Buddhist" }
+      - { id: d, text: "Vedic" }
+    correct: a
+    explanation: "Pushpadanta and Bhutabali composed the Shatkhandagama for Digambaras."
+  - id: 5e350000-0200-4000-8000-000000000229
+    topic_id: be65ff5b-9ed2-7ac6-89eb-8a29eca8dbcd
+    difficulty: 3
+    stem: "The Uttaradhyayana Sutra is notable as:"
+    options:
+      - { id: a, text: "A lexicon" }
+      - { id: b, text: "One of the Mulasutras with ethical teachings and parables" }
+      - { id: c, text: "A play" }
+      - { id: d, text: "A grammar" }
+    correct: b
+    explanation: "The Uttaradhyayana Sutra is one of the Jain Mulasutras. It has ethical teachings and parables."
+  - id: 5e350000-0200-4000-8000-000000000230
+    topic_id: be65ff5b-9ed2-7ac6-89eb-8a29eca8dbcd
+    difficulty: 4
+    stem: "Who is traditionally credited with the Tattvartha Sutra, accepted by both major Jain sects, though written in Sanskrit?"
+    options:
+      - { id: a, text: "Kundakunda" }
+      - { id: b, text: "Hemachandra" }
+      - { id: c, text: "Umasvati" }
+      - { id: d, text: "Bhadrabahu" }
+    correct: c
+    explanation: "The Tattvartha Sutra is traditionally credited to Umasvati, also called Umasvami, and both major Jain sects accept it."
+  - id: 5e350000-0200-4000-8000-000000000231
+    topic_id: 1bd3bec2-1316-73f8-8670-1925a9ae7386
+    difficulty: 1
+    stem: "The Prakrit anthology Gaha Sattasai (Gathasaptashati) is attributed to:"
+    options:
+      - { id: a, text: "Pravarasena" }
+      - { id: b, text: "Vakpatiraja" }
+      - { id: c, text: "Gunadhya" }
+      - { id: d, text: "Hala" }
+    correct: d
+    explanation: "Hala (Satavahana) compiled the Gathasaptashati."
+  - id: 5e350000-0200-4000-8000-000000000232
+    topic_id: 1bd3bec2-1316-73f8-8670-1925a9ae7386
+    difficulty: 1
+    stem: "Setubandha (Ravanavaha), a Prakrit mahakavya on Rama's bridge, is by:"
+    options:
+      - { id: a, text: "Pravarasena" }
+      - { id: b, text: "Hala" }
+      - { id: c, text: "Kalidasa" }
+      - { id: d, text: "Bhasa" }
+    correct: a
+    explanation: "The Prakrit mahakavya Setubandha, also called Ravanavaha, is attributed to Pravarasena."
+  - id: 5e350000-0200-4000-8000-000000000233
+    topic_id: 1bd3bec2-1316-73f8-8670-1925a9ae7386
+    difficulty: 2
+    stem: "Gaudavaho, a Prakrit poem on the slaying of the Gauda king, was written by:"
+    options:
+      - { id: a, text: "Hala" }
+      - { id: b, text: "Vakpatiraja" }
+      - { id: c, text: "Jayavallabha" }
+      - { id: d, text: "Rajashekhara" }
+    correct: b
+    explanation: "Vakpatiraja composed Gaudavaho in praise of Yashovarman."
+  - id: 5e350000-0200-4000-8000-000000000234
+    topic_id: 1bd3bec2-1316-73f8-8670-1925a9ae7386
+    difficulty: 2
+    stem: "Gaha Sattasai consists of about how many verses (gathas)?"
+    options:
+      - { id: a, text: "One hundred" }
+      - { id: b, text: "Three thousand" }
+      - { id: c, text: "Seven hundred" }
+      - { id: d, text: "Twelve" }
+    correct: c
+    explanation: "The title 'saptashati' denotes seven hundred verses."
+  - id: 5e350000-0200-4000-8000-000000000235
+    topic_id: 1bd3bec2-1316-73f8-8670-1925a9ae7386
+    difficulty: 2
+    stem: "The chief poetic theme of the Gaha Sattasai is:"
+    options:
+      - { id: a, text: "War epic" }
+      - { id: b, text: "Philosophy" }
+      - { id: c, text: "Astronomy" }
+      - { id: d, text: "Love and everyday rural life" }
+    correct: d
+    explanation: "Its verses are short lyrics on love and daily life."
+  - id: 5e350000-0200-4000-8000-000000000236
+    topic_id: 1bd3bec2-1316-73f8-8670-1925a9ae7386
+    difficulty: 3
+    stem: "Which Prakrit mahakavya is known as 'Lilavai' by Kutuhala?"
+    options:
+      - { id: a, text: "A romance in Maharashtri Prakrit" }
+      - { id: b, text: "A Jain canonical text" }
+      - { id: c, text: "A grammar" }
+      - { id: d, text: "An inscription" }
+    correct: a
+    explanation: "Lilavai by Kutuhala is a romantic narrative poem in Maharashtri Prakrit."
+  - id: 5e350000-0200-4000-8000-000000000237
+    topic_id: 1bd3bec2-1316-73f8-8670-1925a9ae7386
+    difficulty: 3
+    stem: "Vasudevahindi, an early Prakrit prose narrative, is associated with which tradition?"
+    options:
+      - { id: a, text: "Buddhist" }
+      - { id: b, text: "Jain" }
+      - { id: c, text: "Vedic" }
+      - { id: d, text: "Lokayata" }
+    correct: b
+    explanation: "It retells legends from Vasudeva's wanderings in Jain tradition."
+  - id: 5e350000-0200-4000-8000-000000000238
+    topic_id: 1bd3bec2-1316-73f8-8670-1925a9ae7386
+    difficulty: 3
+    stem: "Which Jain author wrote the Prakrit novel 'Samaraiccakaha'?"
+    options:
+      - { id: a, text: "Hemachandra" }
+      - { id: b, text: "Uddyotana" }
+      - { id: c, text: "Haribhadra Suri" }
+      - { id: d, text: "Siddhasena" }
+    correct: c
+    explanation: "Haribhadra Suri, a Jain author, composed the Prakrit novel Samaraiccakaha."
+  - id: 5e350000-0200-4000-8000-000000000239
+    topic_id: 1bd3bec2-1316-73f8-8670-1925a9ae7386
+    difficulty: 3
+    stem: "Kuvalayamala is a Prakrit campu work by:"
+    options:
+      - { id: a, text: "Haribhadra" }
+      - { id: b, text: "Pushpadanta" }
+      - { id: c, text: "Kutuhala" }
+      - { id: d, text: "Uddyotanasuri" }
+    correct: d
+    explanation: "Uddyotana wrote the Kuvalayamala in 779 CE."
+  - id: 5e350000-0200-4000-8000-000000000240
+    topic_id: 1bd3bec2-1316-73f8-8670-1925a9ae7386
+    difficulty: 4
+    stem: "The tradition that classical kavya in Prakrit used verse form mainly called:"
+    options:
+      - { id: a, text: "Gatha (Arya)" }
+      - { id: b, text: "Anushtubh only" }
+      - { id: c, text: "Vasantatilaka only" }
+      - { id: d, text: "Shardulavikridita only" }
+    correct: a
+    explanation: "Gatha or Arya metre is the chief Prakrit verse type."
+  - id: 5e350000-0200-4000-8000-000000000241
+    topic_id: 541562fe-9877-76a7-808b-54a7cf9caad4
+    difficulty: 1
+    stem: "A 'Sattaka' is a type of:"
+    options:
+      - { id: a, text: "Epic poem" }
+      - { id: b, text: "Prakrit drama" }
+      - { id: c, text: "Grammar" }
+      - { id: d, text: "Lexicon" }
+    correct: b
+    explanation: "Sattaka is a minor dramatic form written wholly in Prakrit."
+  - id: 5e350000-0200-4000-8000-000000000242
+    topic_id: 541562fe-9877-76a7-808b-54a7cf9caad4
+    difficulty: 2
+    stem: "Which Sattaka is attributed to Rajashekhara?"
+    options:
+      - { id: a, text: "Ratnavali" }
+      - { id: b, text: "Mudrarakshasa" }
+      - { id: c, text: "Karpuramanjari" }
+      - { id: d, text: "Mricchakatika" }
+    correct: c
+    explanation: "Karpuramanjari is the best known Sattaka."
+  - id: 5e350000-0200-4000-8000-000000000243
+    topic_id: 541562fe-9877-76a7-808b-54a7cf9caad4
+    difficulty: 2
+    stem: "In Sanskrit plays, Prakrit is chiefly spoken by:"
+    options:
+      - { id: a, text: "Kings only" }
+      - { id: b, text: "Sages only" }
+      - { id: c, text: "Gods only" }
+      - { id: d, text: "Women and lower-ranking characters" }
+    correct: d
+    explanation: "Characters of lower status or women use Prakrits."
+  - id: 5e350000-0200-4000-8000-000000000244
+    topic_id: 541562fe-9877-76a7-808b-54a7cf9caad4
+    difficulty: 2
+    stem: "The jester (vidushaka) in Sanskrit drama generally speaks:"
+    options:
+      - { id: a, text: "Prakrit" }
+      - { id: b, text: "Sanskrit" }
+      - { id: c, text: "Pali" }
+      - { id: d, text: "Persian" }
+    correct: a
+    explanation: "The vidushaka uses Prakrit, typically Shauraseni."
+  - id: 5e350000-0200-4000-8000-000000000245
+    topic_id: 541562fe-9877-76a7-808b-54a7cf9caad4
+    difficulty: 3
+    stem: "The Natyashastra recommends which Prakrit for use in plays among others?"
+    options:
+      - { id: a, text: "Latin" }
+      - { id: b, text: "Shauraseni" }
+      - { id: c, text: "Avestan" }
+      - { id: d, text: "Hebrew" }
+    correct: b
+    explanation: "Bharata prescribes Shauraseni and other Prakrits for characters."
+  - id: 5e350000-0200-4000-8000-000000000246
+    topic_id: 541562fe-9877-76a7-808b-54a7cf9caad4
+    difficulty: 3
+    stem: "Which Sattaka is by Nayachandra?"
+    options:
+      - { id: a, text: "Karpuramanjari" }
+      - { id: b, text: "Chandralekha" }
+      - { id: c, text: "Rambhamanjari" }
+      - { id: d, text: "Anargharaghava" }
+    correct: c
+    explanation: "Rambhamanjari by Nayachandra is a Sattaka."
+  - id: 5e350000-0200-4000-8000-000000000247
+    topic_id: 541562fe-9877-76a7-808b-54a7cf9caad4
+    difficulty: 3
+    stem: "A Sattaka differs from a Natika in that it has:"
+    options:
+      - { id: a, text: "Many Sanskrit scenes" }
+      - { id: b, text: "No love plot" }
+      - { id: c, text: "Only battle scenes" }
+      - { id: d, text: "No vishkambhaka or pravesha and is wholly in Prakrit" }
+    correct: d
+    explanation: "Sattaka has no interludes and is wholly Prakrit."
+  - id: 5e350000-0200-4000-8000-000000000248
+    topic_id: 541562fe-9877-76a7-808b-54a7cf9caad4
+    difficulty: 3
+    stem: "In the Mricchakatika, which Prakrit appears for rustic characters?"
+    options:
+      - { id: a, text: "Several, including Shakari and Magadhi" }
+      - { id: b, text: "Only Sanskrit" }
+      - { id: c, text: "Only Persian" }
+      - { id: d, text: "No Prakrit" }
+    correct: a
+    explanation: "The play uses many Prakrits for varied characters."
+  - id: 5e350000-0200-4000-8000-000000000249
+    topic_id: 541562fe-9877-76a7-808b-54a7cf9caad4
+    difficulty: 3
+    stem: "The role of Prakrit in Kalidasa's Shakuntalam includes:"
+    options:
+      - { id: a, text: "All royal speech" }
+      - { id: b, text: "Songs and speeches of Shakuntala and companions" }
+      - { id: c, text: "Only prologue" }
+      - { id: d, text: "None" }
+    correct: b
+    explanation: "In Kalidasa's Shakuntalam the women characters, including Shakuntala and her companions, speak Prakrit, mainly Shauraseni, in their songs and speeches."
+  - id: 5e350000-0200-4000-8000-000000000250
+    topic_id: 541562fe-9877-76a7-808b-54a7cf9caad4
+    difficulty: 4
+    stem: "Karpuramanjari is classed as which form of drama?"
+    options:
+      - { id: a, text: "Prahasana" }
+      - { id: b, text: "Bhana" }
+      - { id: c, text: "Sattaka" }
+      - { id: d, text: "Vyayoga" }
+    correct: c
+    explanation: "Karpuramanjari is the standard Sattaka example."
+  - id: 5e350000-0200-4000-8000-000000000251
+    topic_id: 21bc04cb-df14-7b72-8295-19e057230955
+    difficulty: 1
+    stem: "Which emperor's edicts are among the best-known Prakrit inscriptions?"
+    options:
+      - { id: a, text: "Akbar" }
+      - { id: b, text: "Harsha" }
+      - { id: c, text: "Kanishka" }
+      - { id: d, text: "Ashoka" }
+    correct: d
+    explanation: "Ashoka's edicts are in Prakrit written mainly in Brahmi."
+  - id: 5e350000-0200-4000-8000-000000000252
+    topic_id: 21bc04cb-df14-7b72-8295-19e057230955
+    difficulty: 1
+    stem: "Ashokan inscriptions in the north-west were written in:"
+    options:
+      - { id: a, text: "Kharoshthi" }
+      - { id: b, text: "Brahmi only" }
+      - { id: c, text: "Devanagari" }
+      - { id: d, text: "Grantha" }
+    correct: a
+    explanation: "Kharoshthi was used at Shahbazgarhi and Mansehra."
+  - id: 5e350000-0200-4000-8000-000000000253
+    topic_id: 21bc04cb-df14-7b72-8295-19e057230955
+    difficulty: 2
+    stem: "The Hathigumpha inscription (Odisha) is in:"
+    options:
+      - { id: a, text: "Tamil" }
+      - { id: b, text: "Prakrit" }
+      - { id: c, text: "Sanskrit only" }
+      - { id: d, text: "Persian" }
+    correct: b
+    explanation: "It is in Prakrit in Brahmi script, of Kharavela."
+  - id: 5e350000-0200-4000-8000-000000000254
+    topic_id: 21bc04cb-df14-7b72-8295-19e057230955
+    difficulty: 2
+    stem: "The Nashik cave inscriptions of the Satavahanas are written mainly in:"
+    options:
+      - { id: a, text: "Pali" }
+      - { id: b, text: "Sanskrit only" }
+      - { id: c, text: "Prakrit" }
+      - { id: d, text: "Telugu" }
+    correct: c
+    explanation: "The Satavahana inscriptions at Nashik record donations in Prakrit."
+  - id: 5e350000-0200-4000-8000-000000000255
+    topic_id: 21bc04cb-df14-7b72-8295-19e057230955
+    difficulty: 2
+    stem: "The Girnar version of the Ashokan Rock Edicts is notable for being:"
+    options:
+      - { id: a, text: "In Greek" }
+      - { id: b, text: "In Persian" }
+      - { id: c, text: "In Tamil" }
+      - { id: d, text: "Close to western Prakrit with some Sanskritic features" }
+    correct: d
+    explanation: "The Girnar version of the Ashokan Rock Edicts shows features of the western dialect, close to western Prakrit with some Sanskritic features."
+  - id: 5e350000-0200-4000-8000-000000000256
+    topic_id: 21bc04cb-df14-7b72-8295-19e057230955
+    difficulty: 3
+    stem: "Which dynasty issued many Prakrit inscriptions at Nasik and Karle?"
+    options:
+      - { id: a, text: "Satavahanas" }
+      - { id: b, text: "Guptas" }
+      - { id: c, text: "Cholas" }
+      - { id: d, text: "Pallavas" }
+    correct: a
+    explanation: "Satavahana donors recorded gifts in Prakrit."
+  - id: 5e350000-0200-4000-8000-000000000257
+    topic_id: 21bc04cb-df14-7b72-8295-19e057230955
+    difficulty: 3
+    stem: "Ashoka's edicts are commonly categorised as Major Rock, Minor Rock and:"
+    options:
+      - { id: a, text: "Metal edicts" }
+      - { id: b, text: "Pillar edicts" }
+      - { id: c, text: "Cloth edicts" }
+      - { id: d, text: "Wooden edicts" }
+    correct: b
+    explanation: "There are Major and Minor Rock Edicts and Pillar Edicts."
+  - id: 5e350000-0200-4000-8000-000000000258
+    topic_id: 21bc04cb-df14-7b72-8295-19e057230955
+    difficulty: 3
+    stem: "The Gandhari Prakrit inscriptions are typically written in:"
+    options:
+      - { id: a, text: "Brahmi only" }
+      - { id: b, text: "Sharada" }
+      - { id: c, text: "Kharoshthi" }
+      - { id: d, text: "Nagari" }
+    correct: c
+    explanation: "Gandhari Prakrit inscriptions are typically written in the Kharoshthi script."
+  - id: 5e350000-0200-4000-8000-000000000259
+    topic_id: 21bc04cb-df14-7b72-8295-19e057230955
+    difficulty: 3
+    stem: "Mathura inscriptions of the Kushana period show:"
+    options:
+      - { id: a, text: "Pure Sanskrit only" }
+      - { id: b, text: "Greek only" }
+      - { id: c, text: "Persian only" }
+      - { id: d, text: "A mixture of Prakrit and Sanskrit" }
+    correct: d
+    explanation: "The shift to Sanskrit began in this period."
+  - id: 5e350000-0200-4000-8000-000000000260
+    topic_id: 21bc04cb-df14-7b72-8295-19e057230955
+    difficulty: 4
+    stem: "Which inscription is the first major evidence of the use of Sanskrit rather than Prakrit in epigraphy?"
+    options:
+      - { id: a, text: "Junagadh inscription of Rudradaman" }
+      - { id: b, text: "Ashokan Major Rock Edict XIII" }
+      - { id: c, text: "Hathigumpha" }
+      - { id: d, text: "Nashik" }
+    correct: a
+    explanation: "The Junagadh inscription of c. 150 CE is early Sanskrit epigraphy."
+  - id: 5e350000-0200-4000-8000-000000000261
+    topic_id: 67e362be-9eaa-7be8-82d2-e8a1d8d75c4d
+    difficulty: 1
+    stem: "Which Prakrit-language Jain text discusses mathematics and cosmology in the Karananuyoga tradition?"
+    options:
+      - { id: a, text: "Karpuramanjari" }
+      - { id: b, text: "Suryaprajnapti" }
+      - { id: c, text: "Gaha Sattasai" }
+      - { id: d, text: "Setubandha" }
+    correct: b
+    explanation: "Suryaprajnapti and Chandraprajnapti treat astronomy and cosmology."
+  - id: 5e350000-0200-4000-8000-000000000262
+    topic_id: 67e362be-9eaa-7be8-82d2-e8a1d8d75c4d
+    difficulty: 2
+    stem: "The Ganitasarasamgraha, a ninth-century mathematics text, was composed by:"
+    options:
+      - { id: a, text: "Aryabhata" }
+      - { id: b, text: "Bhaskara II" }
+      - { id: c, text: "Mahaviracharya" }
+      - { id: d, text: "Brahmagupta" }
+    correct: c
+    explanation: "Mahavira, a Jain mathematician, wrote it in Sanskrit; Prakrit Jain works also treat mathematics."
+  - id: 5e350000-0200-4000-8000-000000000263
+    topic_id: 67e362be-9eaa-7be8-82d2-e8a1d8d75c4d
+    difficulty: 2
+    stem: "Jain Prakrit works on astronomy are classed under which subject branch of the Agamas?"
+    options:
+      - { id: a, text: "Dravyanuyoga" }
+      - { id: b, text: "Charananuyoga" }
+      - { id: c, text: "Dharmakathanuyoga" }
+      - { id: d, text: "Ganitanuyoga" }
+    correct: d
+    explanation: "Ganitanuyoga deals with mathematics and astronomy."
+  - id: 5e350000-0200-4000-8000-000000000264
+    topic_id: 67e362be-9eaa-7be8-82d2-e8a1d8d75c4d
+    difficulty: 2
+    stem: "Which Jain Prakrit text is a treatise on cosmography?"
+    options:
+      - { id: a, text: "Jambudvipaprajnapti" }
+      - { id: b, text: "Acharanga" }
+      - { id: c, text: "Dasavaikalika" }
+      - { id: d, text: "Nandi" }
+    correct: a
+    explanation: "Jambudvipaprajnapti describes the world and Jambudvipa."
+  - id: 5e350000-0200-4000-8000-000000000265
+    topic_id: 67e362be-9eaa-7be8-82d2-e8a1d8d75c4d
+    difficulty: 3
+    stem: "The Bhagavati Sutra (Viyahapannatti) is notable for its:"
+    options:
+      - { id: a, text: "Pure love poetry" }
+      - { id: b, text: "Wide range of questions on philosophy and natural science" }
+      - { id: c, text: "Grammar rules" }
+      - { id: d, text: "Temple architecture" }
+    correct: b
+    explanation: "It contains dialogues between Mahavira and Gautama on many subjects."
+  - id: 5e350000-0200-4000-8000-000000000266
+    topic_id: 67e362be-9eaa-7be8-82d2-e8a1d8d75c4d
+    difficulty: 3
+    stem: "The Jain work Pannavana (Prajnapana) deals chiefly with:"
+    options:
+      - { id: a, text: "Dramaturgy" }
+      - { id: b, text: "Prosody" }
+      - { id: c, text: "Classification of living beings and substances" }
+      - { id: d, text: "Law of inheritance" }
+    correct: c
+    explanation: "The Jain work Pannavana, or Prajnapana, deals chiefly with the classification of living beings and substances, treating life-forms, soul and matter."
+  - id: 5e350000-0200-4000-8000-000000000267
+    topic_id: 67e362be-9eaa-7be8-82d2-e8a1d8d75c4d
+    difficulty: 3
+    stem: "Prakrit works on Ayurveda in Jain tradition are included in:"
+    options:
+      - { id: a, text: "Acharanga" }
+      - { id: b, text: "Natyashastra" }
+      - { id: c, text: "Brahmanas" }
+      - { id: d, text: "Pranavada (Pranavaya) Purva" }
+    correct: d
+    explanation: "Pranavada is traditionally the Purva on medicine, now lost."
+  - id: 5e350000-0200-4000-8000-000000000268
+    topic_id: 67e362be-9eaa-7be8-82d2-e8a1d8d75c4d
+    difficulty: 3
+    stem: "The Vatthusara is a Prakrit text on:"
+    options:
+      - { id: a, text: "Architecture" }
+      - { id: b, text: "Poetics" }
+      - { id: c, text: "Philosophy of language" }
+      - { id: d, text: "Astronomy only" }
+    correct: a
+    explanation: "Thakkura Pheru wrote the Vatthusara on architecture."
+  - id: 5e350000-0200-4000-8000-000000000269
+    topic_id: 67e362be-9eaa-7be8-82d2-e8a1d8d75c4d
+    difficulty: 3
+    stem: "Thakkura Pheru is known for texts in:"
+    options:
+      - { id: a, text: "Vedic grammar" }
+      - { id: b, text: "Apabhramsha-influenced Prakrit on metallurgy, coins and architecture" }
+      - { id: c, text: "Buddhist logic" }
+      - { id: d, text: "Natya theory" }
+    correct: b
+    explanation: "He wrote Dravyapariksha, Ganitasara and Vatthusara."
+  - id: 5e350000-0200-4000-8000-000000000270
+    topic_id: 67e362be-9eaa-7be8-82d2-e8a1d8d75c4d
+    difficulty: 4
+    stem: "The Jain Nandi Sutra is mainly about:"
+    options:
+      - { id: a, text: "Astronomy of the moon" }
+      - { id: b, text: "Medicine" }
+      - { id: c, text: "Different kinds of knowledge" }
+      - { id: d, text: "Rules of drama" }
+    correct: c
+    explanation: "Nandi expounds the five kinds of knowledge."
+  - id: 5e350000-0200-4000-8000-000000000271
+    topic_id: f0ae0f9b-2c16-76e2-8ad3-d586b175b38c
+    difficulty: 1
+    stem: "The earliest extant grammar of Prakrit is by:"
+    options:
+      - { id: a, text: "Panini" }
+      - { id: b, text: "Patanjali" }
+      - { id: c, text: "Kalidasa" }
+      - { id: d, text: "Vararuchi" }
+    correct: d
+    explanation: "Vararuchi's Prakrita-prakasha is among the oldest Prakrit grammars."
+  - id: 5e350000-0200-4000-8000-000000000272
+    topic_id: f0ae0f9b-2c16-76e2-8ad3-d586b175b38c
+    difficulty: 1
+    stem: "Hemachandra's Prakrit grammar forms part of his:"
+    options:
+      - { id: a, text: "Siddhahemachandra Shabdanushasana" }
+      - { id: b, text: "Ashtadhyayi" }
+      - { id: c, text: "Mahabhashya" }
+      - { id: d, text: "Natyashastra" }
+    correct: a
+    explanation: "The eighth adhyaya of Siddhahema covers Prakrit."
+  - id: 5e350000-0200-4000-8000-000000000273
+    topic_id: f0ae0f9b-2c16-76e2-8ad3-d586b175b38c
+    difficulty: 2
+    stem: "Prakrit Prakasha of Vararuchi commences with the rules of:"
+    options:
+      - { id: a, text: "Poetics" }
+      - { id: b, text: "Vowel and consonant changes under Maharashtri" }
+      - { id: c, text: "Prosody" }
+      - { id: d, text: "Dramaturgy" }
+    correct: b
+    explanation: "It describes Maharashtri first and then other Prakrits."
+  - id: 5e350000-0200-4000-8000-000000000274
+    topic_id: f0ae0f9b-2c16-76e2-8ad3-d586b175b38c
+    difficulty: 2
+    stem: "Which grammarian wrote the 'Prakrita Sarvasva'?"
+    options:
+      - { id: a, text: "Hemachandra" }
+      - { id: b, text: "Trivikrama" }
+      - { id: c, text: "Markandeya" }
+      - { id: d, text: "Vararuchi" }
+    correct: c
+    explanation: "Markandeya wrote Prakrita Sarvasva of the eastern school."
+  - id: 5e350000-0200-4000-8000-000000000275
+    topic_id: f0ae0f9b-2c16-76e2-8ad3-d586b175b38c
+    difficulty: 2
+    stem: "Prakrit philology studies:"
+    options:
+      - { id: a, text: "Only metre" }
+      - { id: b, text: "Only dramas" }
+      - { id: c, text: "Only painting" }
+      - { id: d, text: "Historical sound and form changes in Prakrits" }
+    correct: d
+    explanation: "Philology examines language history and texts."
+  - id: 5e350000-0200-4000-8000-000000000276
+    topic_id: f0ae0f9b-2c16-76e2-8ad3-d586b175b38c
+    difficulty: 3
+    stem: "Trivikrama's Prakrit grammar is called:"
+    options:
+      - { id: a, text: "Prakrita Shabdanushasana" }
+      - { id: b, text: "Prakrita Kalpataru" }
+      - { id: c, text: "Ashtadhyayi" }
+      - { id: d, text: "Dhatupatha" }
+    correct: a
+    explanation: "Trivikrama wrote the Prakrita Shabdanushasana."
+  - id: 5e350000-0200-4000-8000-000000000277
+    topic_id: f0ae0f9b-2c16-76e2-8ad3-d586b175b38c
+    difficulty: 3
+    stem: "Chanda (Canda) is known for the Prakrit grammar:"
+    options:
+      - { id: a, text: "Gaudavaho" }
+      - { id: b, text: "Prakrita Lakshana" }
+      - { id: c, text: "Setubandha" }
+      - { id: d, text: "Kuvalayamala" }
+    correct: b
+    explanation: "Chanda's Prakrita Lakshana is a short ancient grammar."
+  - id: 5e350000-0200-4000-8000-000000000278
+    topic_id: f0ae0f9b-2c16-76e2-8ad3-d586b175b38c
+    difficulty: 3
+    stem: "In Prakrit grammar, 'deshi' words are:"
+    options:
+      - { id: a, text: "Sanskrit loanwords" }
+      - { id: b, text: "Scientific terms" }
+      - { id: c, text: "Words not derived from Sanskrit and of local origin" }
+      - { id: d, text: "Words in dual" }
+    correct: c
+    explanation: "Deshi words have no Sanskrit derivation."
+  - id: 5e350000-0200-4000-8000-000000000279
+    topic_id: f0ae0f9b-2c16-76e2-8ad3-d586b175b38c
+    difficulty: 3
+    stem: "Hemachandra's deshi lexicon is called:"
+    options:
+      - { id: a, text: "Amarakosha" }
+      - { id: b, text: "Abhidhanachintamani" }
+      - { id: c, text: "Medinikosha" }
+      - { id: d, text: "Deshinamamala" }
+    correct: d
+    explanation: "Hemachandra's lexicon of deshi words is the Deshinamamala."
+  - id: 5e350000-0200-4000-8000-000000000280
+    topic_id: f0ae0f9b-2c16-76e2-8ad3-d586b175b38c
+    difficulty: 4
+    stem: "The Prakrit process in which a vowel is inserted to break a conjunct is called:"
+    options:
+      - { id: a, text: "Svarabhakti (anaptyxis)" }
+      - { id: b, text: "Samprasarana" }
+      - { id: c, text: "Guna" }
+      - { id: d, text: "Vriddhi" }
+    correct: a
+    explanation: "Svarabhakti inserts a vowel inside a consonant cluster."
+  - id: 5e350000-0200-4000-8000-000000000281
+    topic_id: 882044bf-cb13-7a01-82f7-a37ad9588d1d
+    difficulty: 1
+    stem: "The Gaha Sattasai verses are written in the metre called:"
+    options:
+      - { id: a, text: "Anushtubh" }
+      - { id: b, text: "Gatha (Arya)" }
+      - { id: c, text: "Mandakranta" }
+      - { id: d, text: "Indravajra" }
+    correct: b
+    explanation: "The Gaha Sattasai verses are written in the Gatha metre, also known as Arya."
+  - id: 5e350000-0200-4000-8000-000000000282
+    topic_id: 882044bf-cb13-7a01-82f7-a37ad9588d1d
+    difficulty: 1
+    stem: "In which language is the Acharanga Sutra composed?"
+    options:
+      - { id: a, text: "Classical Sanskrit" }
+      - { id: b, text: "Pali" }
+      - { id: c, text: "Ardhamagadhi Prakrit" }
+      - { id: d, text: "Tamil" }
+    correct: c
+    explanation: "It is in the Ardhamagadhi canonical language."
+  - id: 5e350000-0200-4000-8000-000000000283
+    topic_id: 882044bf-cb13-7a01-82f7-a37ad9588d1d
+    difficulty: 2
+    stem: "Studying an original Prakrit text typically requires attention to:"
+    options:
+      - { id: a, text: "Only English translations" }
+      - { id: b, text: "Only commentary of other languages" }
+      - { id: c, text: "No grammar" }
+      - { id: d, text: "Chaya (Sanskrit rendering) and word forms" }
+    correct: d
+    explanation: "The chaya helps interpret Prakrit forms."
+  - id: 5e350000-0200-4000-8000-000000000284
+    topic_id: 882044bf-cb13-7a01-82f7-a37ad9588d1d
+    difficulty: 2
+    stem: "A Sanskrit rendering of a Prakrit passage is called:"
+    options:
+      - { id: a, text: "Chhaya" }
+      - { id: b, text: "Tika" }
+      - { id: c, text: "Vritti" }
+      - { id: d, text: "Bhashya" }
+    correct: a
+    explanation: "Chhaya is the Sanskrit equivalent given in editions."
+  - id: 5e350000-0200-4000-8000-000000000285
+    topic_id: 882044bf-cb13-7a01-82f7-a37ad9588d1d
+    difficulty: 2
+    stem: "Kundakunda's Pravachanasara is in:"
+    options:
+      - { id: a, text: "Pali" }
+      - { id: b, text: "Shauraseni Prakrit" }
+      - { id: c, text: "Sanskrit" }
+      - { id: d, text: "Apabhramsha" }
+    correct: b
+    explanation: "Kundakunda's Pravachanasara is in Shauraseni Prakrit, the language of the Digambara Jain texts."
+  - id: 5e350000-0200-4000-8000-000000000286
+    topic_id: 882044bf-cb13-7a01-82f7-a37ad9588d1d
+    difficulty: 3
+    stem: "Dasaveyaliya (Dasavaikalika) is a Jain Agama dealing with:"
+    options:
+      - { id: a, text: "Poetry of love" }
+      - { id: b, text: "Astronomy" }
+      - { id: c, text: "Monastic conduct" }
+      - { id: d, text: "Grammar" }
+    correct: c
+    explanation: "The Dasaveyaliya, or Dasavaikalika, is a Jain Agama that sets out rules of monastic conduct for monks."
+  - id: 5e350000-0200-4000-8000-000000000287
+    topic_id: 882044bf-cb13-7a01-82f7-a37ad9588d1d
+    difficulty: 3
+    stem: "The Uvasagadasao is concerned with the life of:"
+    options:
+      - { id: a, text: "Ten kings" }
+      - { id: b, text: "Ten poets" }
+      - { id: c, text: "Ten gods" }
+      - { id: d, text: "Ten lay disciples (shravakas) of Mahavira" }
+    correct: d
+    explanation: "It narrates the lives of ten lay followers."
+  - id: 5e350000-0200-4000-8000-000000000288
+    topic_id: 882044bf-cb13-7a01-82f7-a37ad9588d1d
+    difficulty: 3
+    stem: "Which Jain Agama is a narrative collection of parables (Nayadhammakahao)?"
+    options:
+      - { id: a, text: "Jnatadharmakatha" }
+      - { id: b, text: "Samavayanga" }
+      - { id: c, text: "Sthananga" }
+      - { id: d, text: "Vyakhyaprajnapti" }
+    correct: a
+    explanation: "It contains stories illustrating Jain teachings."
+  - id: 5e350000-0200-4000-8000-000000000289
+    topic_id: 882044bf-cb13-7a01-82f7-a37ad9588d1d
+    difficulty: 3
+    stem: "Dhammapada-like Prakrit verse anthologies in Jain tradition include:"
+    options:
+      - { id: a, text: "Gaudavaho" }
+      - { id: b, text: "Isibhasiyaim" }
+      - { id: c, text: "Kuvalayamala" }
+      - { id: d, text: "Samaraiccakaha" }
+    correct: b
+    explanation: "Isibhasiyaim records teachings of sages."
+  - id: 5e350000-0200-4000-8000-000000000290
+    topic_id: 882044bf-cb13-7a01-82f7-a37ad9588d1d
+    difficulty: 4
+    stem: "Close reading of a Prakrit text begins with identifying the:"
+    options:
+      - { id: a, text: "Colour of paper" }
+      - { id: b, text: "Publisher" }
+      - { id: c, text: "Dialect and metre" }
+      - { id: d, text: "Price" }
+    correct: c
+    explanation: "Close reading of a Prakrit text begins by identifying its dialect and metre, which guide the analysis."
+  - id: 5e350000-0200-4000-8000-000000000291
+    topic_id: 5ea36f65-6063-7bce-8cb8-c8a777b3472d
+    difficulty: 1
+    stem: "Setubandha is a mahakavya in:"
+    options:
+      - { id: a, text: "Pali" }
+      - { id: b, text: "Shauraseni Prakrit" }
+      - { id: c, text: "Magadhi" }
+      - { id: d, text: "Maharashtri Prakrit" }
+    correct: d
+    explanation: "Setubandha is a mahakavya in Maharashtri Prakrit."
+  - id: 5e350000-0200-4000-8000-000000000292
+    topic_id: 5ea36f65-6063-7bce-8cb8-c8a777b3472d
+    difficulty: 1
+    stem: "The central hero of Setubandha is:"
+    options:
+      - { id: a, text: "Rama" }
+      - { id: b, text: "Krishna" }
+      - { id: c, text: "Arjuna" }
+      - { id: d, text: "Buddha" }
+    correct: a
+    explanation: "It narrates Rama's bridge to Lanka and victory over Ravana."
+  - id: 5e350000-0200-4000-8000-000000000293
+    topic_id: 5ea36f65-6063-7bce-8cb8-c8a777b3472d
+    difficulty: 2
+    stem: "Gaha Sattasai verses are described as:"
+    options:
+      - { id: a, text: "Long epic cantos" }
+      - { id: b, text: "Independent short lyrical stanzas" }
+      - { id: c, text: "Prose chapters" }
+      - { id: d, text: "Legal rules" }
+    correct: b
+    explanation: "Each verse of the Gaha Sattasai is an independent short lyrical stanza, a self-contained poem."
+  - id: 5e350000-0200-4000-8000-000000000294
+    topic_id: 5ea36f65-6063-7bce-8cb8-c8a777b3472d
+    difficulty: 2
+    stem: "Vakpatiraja's Gaudavaho is a:"
+    options:
+      - { id: a, text: "Philosophical treatise" }
+      - { id: b, text: "Grammar" }
+      - { id: c, text: "Historical mahakavya in Prakrit" }
+      - { id: d, text: "Drama" }
+    correct: c
+    explanation: "Vakpatiraja's Gaudavaho is a historical mahakavya in Prakrit that praises Yashovarman of Kannauj."
+  - id: 5e350000-0200-4000-8000-000000000295
+    topic_id: 5ea36f65-6063-7bce-8cb8-c8a777b3472d
+    difficulty: 3
+    stem: "Lilavai is a work in:"
+    options:
+      - { id: a, text: "Apabhramsha" }
+      - { id: b, text: "Sanskrit" }
+      - { id: c, text: "Ardhamagadhi" }
+      - { id: d, text: "Maharashtri Prakrit, a romance by Kutuhala" }
+    correct: d
+    explanation: "Lilavai is a narrative romance in Maharashtri Prakrit, written by Kutuhala."
+  - id: 5e350000-0200-4000-8000-000000000296
+    topic_id: 5ea36f65-6063-7bce-8cb8-c8a777b3472d
+    difficulty: 3
+    stem: "Paumachariya, a Jain Rama story in Prakrit, is by:"
+    options:
+      - { id: a, text: "Vimalasuri" }
+      - { id: b, text: "Svayambhu" }
+      - { id: c, text: "Pushpadanta" }
+      - { id: d, text: "Hala" }
+    correct: a
+    explanation: "Vimalasuri composed Paumachariya, an early Jain Ramayana."
+  - id: 5e350000-0200-4000-8000-000000000297
+    topic_id: 5ea36f65-6063-7bce-8cb8-c8a777b3472d
+    difficulty: 3
+    stem: "Which Prakrit kavya describes the life of Mahavira in verse by Gunabhadra?"
+    options:
+      - { id: a, text: "Setubandha" }
+      - { id: b, text: "Mahavira-chariya" }
+      - { id: c, text: "Gaudavaho" }
+      - { id: d, text: "Gaha Sattasai" }
+    correct: b
+    explanation: "Several Prakrit carita works on Mahavira exist."
+  - id: 5e350000-0200-4000-8000-000000000298
+    topic_id: 5ea36f65-6063-7bce-8cb8-c8a777b3472d
+    difficulty: 3
+    stem: "Poetic figures in Prakrit kavya most frequently include:"
+    options:
+      - { id: a, text: "Only paradox" }
+      - { id: b, text: "Only riddle" }
+      - { id: c, text: "Simile and upama" }
+      - { id: d, text: "Only meter changes" }
+    correct: c
+    explanation: "Simile (upama) is among the poetic figures used most frequently in Prakrit kavya."
+  - id: 5e350000-0200-4000-8000-000000000299
+    topic_id: 5ea36f65-6063-7bce-8cb8-c8a777b3472d
+    difficulty: 3
+    stem: "Prakrit lyrical kavya often depicts which sentiment (rasa)?"
+    options:
+      - { id: a, text: "Bibhatsa" }
+      - { id: b, text: "Raudra only" }
+      - { id: c, text: "Adbhuta only" }
+      - { id: d, text: "Shringara" }
+    correct: d
+    explanation: "Prakrit lyrical kavya most often depicts shringara, the erotic or love sentiment."
+  - id: 5e350000-0200-4000-8000-000000000300
+    topic_id: 5ea36f65-6063-7bce-8cb8-c8a777b3472d
+    difficulty: 4
+    stem: "The Karpuramanjari opening shows its Prakrit as chiefly:"
+    options:
+      - { id: a, text: "Shauraseni and Maharashtri" }
+      - { id: b, text: "Sanskrit only" }
+      - { id: c, text: "Pali only" }
+      - { id: d, text: "Persian" }
+    correct: a
+    explanation: "In the Karpuramanjari, Rajashekhara used both Shauraseni and Maharashtri Prakrit."

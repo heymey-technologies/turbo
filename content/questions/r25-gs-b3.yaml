@@ -1,0 +1,57 @@
+set: r25-gs-b3
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 05ccf028-a5c0-77c1-8db5-8fb8a1e3aa1e
+    difficulty: 3
+    stem: "The Green Revolution in India, which sharply raised wheat and rice output, began in the:"
+    options:
+      - { id: a, text: "1950s" }
+      - { id: b, text: "Mid-1960s" }
+      - { id: c, text: "1980s" }
+      - { id: d, text: "2000s" }
+    correct: b
+    explanation: "High-yielding seeds, fertilisers and irrigation spread from about 1966-67, first in Punjab, Haryana and western Uttar Pradesh."
+  - topic_id: 568ab72a-5b8c-7141-82bc-5965f9fd4a65
+    difficulty: 3
+    stem: "The French Revolution is usually said to have begun in 1789 with the:"
+    options:
+      - { id: a, text: "Execution of Louis XVI" }
+      - { id: b, text: "Rise of Napoleon" }
+      - { id: c, text: "Storming of the Bastille" }
+      - { id: d, text: "Congress of Vienna" }
+    correct: c
+    explanation: "The Bastille prison was stormed on 14 July 1789. Louis XVI was executed in 1793 and the Congress of Vienna met in 1814-15."
+  - topic_id: be14f342-c465-772a-84e9-6286b55b7784
+    difficulty: 2
+    stem: "The Indian Space Research Organisation (ISRO) was formed in:"
+    options:
+      - { id: a, text: "1947" }
+      - { id: b, text: "1958" }
+      - { id: c, text: "1969" }
+      - { id: d, text: "1984" }
+    correct: c
+    explanation: "ISRO was formed in 1969, replacing INCOSPAR, which Vikram Sarabhai had helped set up in 1962."
+  - topic_id: a0e30c32-ffbd-7342-8200-7f487cd53344
+    difficulty: 3
+    stem: "In India, the poverty line is mainly based on the minimum level of:"
+    options:
+      - { id: a, text: "Consumption expenditure needed for basic needs" }
+      - { id: b, text: "Land holding" }
+      - { id: c, text: "Number of rooms in a house" }
+      - { id: d, text: "Bank balance" }
+    correct: a
+    explanation: "The poverty line is set from the monthly consumption spending required to meet basic food and non-food needs."
+  - topic_id: 2b3a074d-ced3-7c72-825a-368502883137
+    difficulty: 2
+    stem: "Which is the hardest natural substance?"
+    options:
+      - { id: a, text: "Graphite" }
+      - { id: b, text: "Quartz" }
+      - { id: c, text: "Diamond" }
+      - { id: d, text: "Iron" }
+    correct: c
+    explanation: "Diamond, a form of carbon with a rigid network of atoms, is the hardest natural substance."

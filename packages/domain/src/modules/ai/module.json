@@ -1,0 +1,26 @@
+{
+  "name": "ai",
+  "summary": "AI tasks, model routes, usage and budgets (via @heymey/ai-gateway).",
+  "owns": [
+    "AiUsageDaily",
+    "AiBudgetCounter",
+    "AiAnswerCache",
+    "AiAbuseBlock",
+    "AiAbuseState",
+    "AiInFlightRun"
+  ],
+  "responsibilities": [
+    "Doubt help (Free 3/month, Pro 30/day)",
+    "explanation generation once per question",
+    "independent verification on a different model family",
+    "moderation",
+    "budget alerts 50/80/100%",
+    "pseudonymous usage, budget, cache, abuse and in-flight state in Postgres (SQL 080)",
+    "retention cleanup and account erasure of AI rows"
+  ],
+  "dependsOn": [],
+  "publishes": [],
+  "buildWeek": 3,
+  "coverageTarget": 80,
+  "founderApprovalRequired": false
+}

@@ -1,0 +1,1031 @@
+review_status: in_review
+source_citation: "HeyMey original lesson (R37, in review). Written from the official syllabus and standard textbooks."
+lessons:
+  - topic_id: 05f7cf88-f7aa-7021-8adc-e1ad15626b33
+    title: "Financial management and financial analysis"
+    reading_minutes: 3
+    body: |
+      # Financial management and financial analysis
+
+      ## Core ideas
+      - Financial management plans, raises and uses funds to maximise shareholder wealth, not just profit.
+      - The three decisions are investment, financing and dividend, and each affects firm value.
+      - Ratio analysis groups into liquidity, leverage, activity and profitability ratios.
+      - Current ratio is current assets divided by current liabilities; debt-equity compares borrowed funds with owners' funds.
+      - Return on equity can be unpacked into margin, asset turnover and leverage (the DuPont idea).
+
+      ## Worked example
+      A firm has net profit of 60, sales of 600, total assets of 400 and equity of 200. Margin is 10%, asset turnover is 1.5 times, and the equity multiplier is 2. Multiplying gives return on equity of 30%, which equals 60 divided by 200.
+
+      ## Common traps
+      - Maximising profit ignores timing, risk and the owners' cost of funds.
+      - Using closing balances when the question asks for average balances.
+      - Reading a high current ratio as always good; idle stock or debtors can inflate it.
+
+      ## Exam tip
+      Write the formula first, then substitute. State your assumption when the data is ambiguous, because marks follow the working.
+
+  - topic_id: 31c1830e-8826-7f64-8e78-63d632f51084
+    title: "Financing decisions and cost of capital"
+    reading_minutes: 3
+    body: |
+      # Financing decisions and cost of capital
+
+      ## Core ideas
+      - Sources of long-term finance include equity, preference shares, retained earnings and debt.
+      - Cost of debt is measured after tax, because interest is a deductible expense.
+      - Weighted average cost of capital (WACC) weights each source by its share in the capital structure.
+      - Operating leverage arises from fixed operating costs; financial leverage arises from fixed financing charges.
+      - Capital structure theories (net income, net operating income, traditional, Modigliani-Miller) debate whether mix changes value.
+
+      ## Worked example
+      Debt is 40% at 10% interest with a tax rate of 25%, and equity is 60% at 14%. After-tax debt cost is 7.5%. WACC = 0.4 x 7.5 + 0.6 x 14 = 3 + 8.4 = 11.4%.
+
+      ## Common traps
+      - Forgetting the tax adjustment on debt.
+      - Mixing book-value and market-value weights in one answer.
+      - Treating retained earnings as free; they carry an opportunity cost.
+
+      ## Exam tip
+      Use the tax rate given in the question. For theory questions, name the assumptions behind each approach.
+
+  - topic_id: bcd6230b-b650-7b4a-8f89-46ed04ae627d
+    title: "Capital investment and dividend decisions"
+    reading_minutes: 3
+    body: |
+      # Capital investment and dividend decisions
+
+      ## Core ideas
+      - Capital budgeting appraises long-term projects using cash flows, not accounting profit.
+      - Payback period is simple but ignores cash flows after recovery and the time value of money.
+      - Net present value discounts cash flows at the cost of capital; accept when it is positive.
+      - Internal rate of return is the rate that makes NPV zero; accept if it exceeds the required rate.
+      - Dividend theories include Walter, Gordon and Modigliani-Miller irrelevance.
+
+      ## Worked example
+      A project costs 1,000 and returns 600 at the end of each of two years, discounted at 10%. Present value is 600 x 0.909 + 600 x 0.826, about 1,041. NPV is roughly +41, so accept.
+
+      ## Common traps
+      - Including depreciation as a cash outflow; add it back after tax.
+      - Counting sunk costs, or ignoring working capital released at the end.
+      - Ranking mutually exclusive projects by IRR when NPV disagrees.
+
+      ## Exam tip
+      When NPV and IRR conflict for exclusive projects, prefer NPV and say why: it measures the absolute wealth added.
+
+  - topic_id: 11d5bdd1-84ab-7086-8b49-4a85b7b04d19
+    title: "Management of working capital"
+    reading_minutes: 3
+    body: |
+      # Management of working capital
+
+      ## Core ideas
+      - Working capital is current assets less current liabilities; gross working capital is total current assets.
+      - The operating cycle runs from buying raw material to collecting cash from customers.
+      - Cash management tools include the Baumol and Miller-Orr models and cash budgets.
+      - Receivables policy balances credit terms against the cost of funds blocked and bad debts.
+      - Inventory control uses the Economic Order Quantity, reorder level and safety stock.
+
+      ## Worked example
+      EOQ = square root of (2 x annual demand x ordering cost per order / carrying cost per unit). With demand 3,600 units, ordering cost 50 and carrying cost 2 per unit, EOQ = square root of 180,000, about 424 units.
+
+      ## Common traps
+      - Adding creditors' period instead of subtracting it when computing the cash cycle.
+      - Using a 360 or 365 day year inconsistently within one answer.
+      - Ignoring the cost of cash discounts when comparing credit offers.
+
+      ## Exam tip
+      State the day-count convention at the start. Show the operating cycle as a clean list of components before totalling.
+
+  - topic_id: bca7aa11-de74-76df-88b4-7dbd9ed50e47
+    title: "Introduction to strategic management"
+    reading_minutes: 3
+    body: |
+      # Introduction to strategic management
+
+      ## Core ideas
+      - Strategy is the long-term direction and scope of an organisation that gives it advantage in a changing environment.
+      - Levels of strategy are corporate, business and functional.
+      - The strategic management process runs from vision and mission to analysis, choice, implementation and evaluation.
+      - Vision says where the firm wants to be; mission says what it does and for whom; objectives are measurable targets.
+      - Strategic intent, strategic leadership and strategic decisions (long-term, resource-heavy, hard to reverse) are core vocabulary.
+
+      ## Worked example
+      A regional dairy decides to enter packaged snacks. That is a corporate-level choice about which businesses to be in. How the snack unit prices and positions against rivals is a business-level choice. The procurement plan for that unit is functional.
+
+      ## Common traps
+      - Mixing up vision and mission statements.
+      - Assuming strategy is only planning; emergent strategy arises from events too.
+      - Naming a level without linking it to the example.
+
+      ## Exam tip
+      Use a one-line example from a familiar company whenever you define a term; examiners reward application.
+
+  - topic_id: 3354a0b6-bf2e-7840-866e-84b73782e620
+    title: "Strategic analysis: external environment"
+    reading_minutes: 3
+    body: |
+      # Strategic analysis: external environment
+
+      ## Core ideas
+      - The macro environment is scanned with PESTLE: political, economic, social, technological, legal and environmental factors.
+      - Porter's five forces assess industry attractiveness: rivalry, new entrants, substitutes, buyer power and supplier power.
+      - Opportunities and threats come from this outside view.
+      - Industry life cycle stages (introduction, growth, maturity, decline) change the right strategy.
+      - Competitor analysis studies rivals' goals, strengths and likely moves.
+
+      ## Worked example
+      Consider a mobile data market. Low switching costs raise buyer power, and cheap messaging apps are substitutes for texting. Heavy licence and spectrum costs deter new entrants, so that force is weak. The industry is attractive only for firms with scale.
+
+      ## Common traps
+      - Listing PESTLE factors without saying whether each is an opportunity or a threat.
+      - Treating five forces as a firm analysis rather than an industry one.
+      - Forgetting substitutes that come from other industries.
+
+      ## Exam tip
+      Close each factor with its effect on the firm. A list with no implication earns few marks.
+
+  - topic_id: 3ecfde67-e8b2-783a-8dce-1e28bcb18e4b
+    title: "Strategic analysis: internal environment"
+    reading_minutes: 3
+    body: |
+      # Strategic analysis: internal environment
+
+      ## Core ideas
+      - Internal analysis finds strengths and weaknesses in resources, capabilities and competencies.
+      - Resources are tangible or intangible; capabilities are the skill to combine them.
+      - A core competence is valuable, rare, hard to imitate and not easily substituted (the VRIO test).
+      - The value chain separates primary activities from support activities to locate cost and differentiation sources.
+      - Tools such as SWOT, BCG matrix and benchmarking compare units and rivals.
+
+      ## Worked example
+      A tea brand has a loyal supplier network and a trusted name. The supplier network is valuable and rare but copyable over time. The brand is valuable, rare and hard to imitate, so it is the stronger source of lasting advantage.
+
+      ## Common traps
+      - Calling every strength a core competence.
+      - Placing outbound logistics among support activities.
+      - Reading BCG labels as fixed, when market growth and share keep changing.
+
+      ## Exam tip
+      Draw the value chain from memory and mark where your example firm earns its edge; it turns theory into a usable answer.
+
+  - topic_id: 551a0381-c147-7867-87c3-aff8c814678d
+    title: "Strategic choices"
+    reading_minutes: 3
+    body: |
+      # Strategic choices
+
+      ## Core ideas
+      - Corporate strategies are stability, growth, retrenchment and combinations of these.
+      - Growth can be internal (expansion, diversification) or external (mergers, acquisitions, joint ventures).
+      - Porter's generic strategies are cost leadership, differentiation and focus.
+      - Ansoff's matrix links products and markets: penetration, market development, product development, diversification.
+      - Turnaround, divestment and liquidation are retrenchment routes.
+
+      ## Worked example
+      A bakery selling bread in one city opens outlets in a neighbouring city with the same range. In Ansoff terms that is market development. Adding cakes in the same city would be product development.
+
+      ## Common traps
+      - Confusing related and unrelated diversification.
+      - Treating focus as a cost strategy only; it can be cost or differentiation based.
+      - Calling a joint venture an acquisition.
+
+      ## Exam tip
+      Match each strategy to a precise trigger, such as slow growth or high debt, before naming it in a case answer.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: cd70eabe-4f75-7dfc-89c7-824a9294e4c2
+    title: "Strategy implementation and evaluation"
+    reading_minutes: 3
+    body: |
+      # Strategy implementation and evaluation
+
+      ## Core ideas
+      - Implementation turns choice into action through structure, resources, systems and culture.
+      - The 7S model links strategy, structure, systems, shared values, skills, style and staff.
+      - Organisational structures include functional, divisional, matrix and network forms.
+      - Strategic control checks premises, implementation and special alerts; operational control tracks short-term targets.
+      - The balanced scorecard adds financial, customer, internal process and learning perspectives.
+
+      ## Worked example
+      A firm adopts a differentiation strategy but keeps a rigid, rule-bound structure. Staff cannot respond to customer needs, and the strategy fails despite being sound. The mismatch is in implementation, not in choice.
+
+      ## Common traps
+      - Evaluating only on financial results.
+      - Treating strategy and structure as independent.
+      - Ignoring culture and leadership as enablers.
+
+      ## Exam tip
+      Link each 7S element to the case facts. A quick table of element and observation keeps answers focused.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: 9d528c25-ed79-787c-8c20-3b5ca5dc1a2a
+    title: "Sources of law"
+    reading_minutes: 3
+    body: |
+      # Sources of law
+
+      ## Core ideas
+      - Law comes from custom, legislation, precedent, agreements and the writings of jurists.
+      - Legislation is enacted by a competent legislature and is the main source in India.
+      - Precedent follows the doctrine of stare decisis: courts follow earlier decisions on similar points.
+      - Ratio decidendi is the binding reasoning; obiter dicta are passing remarks without binding force.
+      - Customs must be ancient, reasonable, certain and consistently followed to be recognised.
+
+      ## Worked example
+      A High Court judgment states a rule in deciding the case, and adds a hypothetical remark in passing. Lower courts in that State must follow the rule (ratio), but the remark (obiter) only persuades.
+
+      ## Common traps
+      - Treating every sentence of a judgment as binding.
+      - Forgetting that a Supreme Court ruling binds all courts in India.
+      - Confusing delegated legislation with judicial law-making.
+
+      ## Exam tip
+      When asked to distinguish two terms, give the meaning, one feature each and one example. Keep the table form.
+
+  - topic_id: 126a0cbe-0ef8-7bae-8eb3-d2b26bf3266e
+    title: "Constitution of India"
+    reading_minutes: 3
+    body: |
+      # Constitution of India
+
+      ## Core ideas
+      - The Preamble states the ideals: justice, liberty, equality and fraternity.
+      - Part III guarantees fundamental rights; Part IV holds directive principles that guide the State.
+      - India is a federal system with a strong Centre and three lists dividing legislative subjects.
+      - The Union executive is the President acting on the aid and advice of the Council of Ministers.
+      - The judiciary is independent, and the Supreme Court and High Courts can issue writs to enforce rights.
+
+      ## Worked example
+      A State law taxes an item that falls in the Union List. The law conflicts with the Constitution's division of powers, and a court may declare it void for lack of legislative competence.
+
+      ## Common traps
+      - Saying directive principles are enforceable in court like fundamental rights.
+      - Mixing up the Union, State and Concurrent Lists.
+      - Quoting article numbers from memory without checking the official text.
+
+      ## Exam tip
+      Know the writs by name and purpose: habeas corpus, mandamus, certiorari, prohibition and quo warranto.
+
+  - topic_id: 31df2e2d-6bd5-7f76-8236-e18bd54984af
+    title: "Interpretation of statutes"
+    reading_minutes: 3
+    body: |
+      # Interpretation of statutes
+
+      ## Core ideas
+      - Interpretation finds the true meaning of the words a legislature used.
+      - The literal rule gives words their plain, ordinary meaning.
+      - The golden rule modifies plain meaning only to avoid absurdity.
+      - The mischief rule asks what defect the Act was passed to cure.
+      - Internal aids include the title, preamble, headings and definitions; external aids include debates and earlier law.
+
+      ## Worked example
+      An Act bans 'vehicles' in a park. A literal reading bans a child's tricycle and an ambulance alike. A purposive reading, asking what danger the ban targets, allows an ambulance in an emergency.
+
+      ## Common traps
+      - Applying the literal rule when it leads to an absurd result.
+      - Treating a marginal note as binding.
+      - Mixing the maxims noscitur a sociis and ejusdem generis.
+
+      ## Exam tip
+      Explain each maxim in one clause and give an everyday example; examiners prefer clarity over Latin alone.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: 90dcf838-4156-7eb4-87d0-526356a09e75
+    title: "Administrative laws"
+    reading_minutes: 3
+    body: |
+      # Administrative laws
+
+      ## Core ideas
+      - Administrative law governs the powers, duties and control of public authorities.
+      - Delegated legislation is rule-making by the executive under power given by a statute.
+      - Natural justice has two parts: no one should be a judge in their own cause, and both sides must be heard.
+      - Administrative tribunals decide specialised disputes outside the regular courts.
+      - Judicial review checks illegality, irrationality and procedural unfairness.
+
+      ## Worked example
+      An authority cancels a licence without notice or hearing. The holder challenges it, and the court may quash the order for breach of audi alteram partem, even if the authority had a good reason.
+
+      ## Common traps
+      - Assuming courts can rewrite the decision; they usually quash and send it back.
+      - Treating delegated legislation as free from judicial review.
+      - Confusing tribunals with civil courts.
+
+      ## Exam tip
+      Use a short case-style illustration to show each natural justice rule; it signals understanding.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: f6acc28f-cdf1-7279-8527-a6ae8aebcd69
+    title: "Law of torts"
+    reading_minutes: 3
+    body: |
+      # Law of torts
+
+      ## Core ideas
+      - A tort is a civil wrong, remedied mainly by damages, other than a pure breach of contract.
+      - Basic elements are a wrongful act, a legal duty and resulting legal injury or damage.
+      - Negligence needs duty of care, breach and damage caused by the breach.
+      - Strict and absolute liability make a person liable for hazardous activity without proof of fault, within limits.
+      - Defences include consent, necessity, inevitable accident and private defence.
+
+      ## Worked example
+      A shopkeeper leaves a wet floor with no warning and a customer slips and is hurt. Duty (to visitors), breach (no warning) and damage (injury) are present, so the shopkeeper is likely liable in negligence.
+
+      ## Common traps
+      - Mixing up tort and crime; a crime is a wrong against the State.
+      - Forgetting remoteness of damage.
+      - Applying strict liability to every accident.
+
+      ## Exam tip
+      Structure every tort problem as rule, application, conclusion. Name the elements before testing the facts.
+
+  - topic_id: e3b8a80e-73b0-7bcf-866c-295a7b0cde35
+    title: "Law relating to civil procedure"
+    reading_minutes: 3
+    body: |
+      # Law relating to civil procedure
+
+      ## Core ideas
+      - The Code of Civil Procedure sets how civil suits are filed, tried and executed.
+      - A suit begins with a plaint, and the defendant answers with a written statement.
+      - Jurisdiction can be pecuniary, territorial or by subject matter.
+      - Res judicata bars re-trial of a matter already decided; res sub judice bars parallel trial of the same matter.
+      - Execution enforces the decree through attachment, sale or arrest, as the Code allows.
+
+      ## Worked example
+      A buyer sues a seller over a delayed delivery and loses. Filing a new suit on the same cause between the same parties meets the bar of res judicata, and the court will dismiss it.
+
+      ## Common traps
+      - Confusing res judicata with res sub judice.
+      - Treating a decree and an order as the same thing.
+      - Forgetting limitation periods apply to suits.
+
+      ## Exam tip
+      Memorise the stages of a suit in order: plaint, summons, written statement, issues, evidence, judgment, decree, execution.
+
+  - topic_id: e1a3cf32-b46f-7b09-8fe5-5bf93e099ed8
+    title: "Laws relating to crime and its procedure"
+    reading_minutes: 3
+    body: |
+      # Laws relating to crime and its procedure
+
+      ## Core ideas
+      - A crime generally needs a guilty mind (mens rea) and a guilty act (actus reus).
+      - Offences are classified as cognizable or non-cognizable and bailable or non-bailable.
+      - Criminal procedure covers investigation, arrest, bail, trial and appeal.
+      - General exceptions include insanity, intoxication against one's will, necessity and private defence.
+      - Trials differ for warrant, summons and summary cases.
+
+      ## Worked example
+      Police can arrest without a warrant in a cognizable offence. In a non-cognizable one they need a magistrate's order to investigate, which shows why the label matters in practice.
+
+      ## Common traps
+      - Treating bailable as meaning no arrest.
+      - Mixing up the Indian criminal codes now in force with the older ones; check the current statute names.
+      - Ignoring the burden of proof, which lies on the prosecution.
+
+      ## Exam tip
+      State which criminal statute you mean, and use the current names given in the official text.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: b40dcd03-ead4-7d73-8a73-2a41e563af8a
+    title: "Law relating to evidence"
+    reading_minutes: 3
+    body: |
+      # Law relating to evidence
+
+      ## Core ideas
+      - Evidence law decides what facts may be proved and how.
+      - Facts are of two kinds: facts in issue and relevant facts.
+      - Oral evidence must be direct; documentary evidence is proved by primary or secondary copies.
+      - Admissions and confessions are treated differently, and a confession to police is generally not admissible against the accused.
+      - Burden of proof lies on whoever asserts a fact, and presumptions can shift it.
+
+      ## Worked example
+      A witness says, 'A neighbour told me he saw the accident.' This is hearsay and is not direct evidence. The neighbour himself must be called to testify.
+
+      ## Common traps
+      - Confusing relevance with admissibility.
+      - Treating all electronic records as automatically proved; follow the certificate rule in the current law.
+      - Mixing up primary and secondary evidence.
+
+      ## Exam tip
+      Define the term, give the rule and add one exception. That three-part pattern fits most short notes.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: a2cf97c2-ac40-7d6e-8e09-940c82773273
+    title: "Law relating to limitation"
+    reading_minutes: 3
+    body: |
+      # Law relating to limitation
+
+      ## Core ideas
+      - The law of limitation sets time limits within which legal action must start.
+      - It bars the remedy, not the right itself.
+      - Time normally runs from when the cause of action arises.
+      - Disability such as minority or unsoundness of mind can postpone the start of time.
+      - Acknowledgement in writing and part payment can give a fresh period.
+
+      ## Worked example
+      A lender is owed money on a loan note, and does nothing for years. If the debtor then acknowledges the debt in writing within the period, a fresh period begins from that date.
+
+      ## Common traps
+      - Saying the debt itself vanishes when time runs out.
+      - Counting from the date of the document instead of the cause of action.
+      - Ignoring the sufficient-cause power to excuse delay in appeals.
+
+      ## Exam tip
+      For period questions, check the official schedule of the Act rather than relying on memory.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: 4a71db41-9dc2-72cc-89eb-b48cf0e80d77
+    title: "Law relating to arbitration, mediation and conciliation"
+    reading_minutes: 3
+    body: |
+      # Law relating to arbitration, mediation and conciliation
+
+      ## Core ideas
+      - Arbitration is private adjudication by an agreed tribunal whose award is binding.
+      - An arbitration agreement must be in writing and can be a clause in a contract.
+      - Conciliation and mediation are facilitative; the neutral helps parties settle but does not decide.
+      - Courts have limited power to set aside an award on grounds listed in the statute.
+      - A settlement agreement reached in conciliation can have the status of an arbitral award.
+
+      ## Worked example
+      Two firms have a contract with an arbitration clause. A dispute arises and one firm goes to court. The other firm can ask the court to refer the parties to arbitration, since they agreed to it.
+
+      ## Common traps
+      - Calling mediation binding by default.
+      - Believing courts can re-examine the merits of an award.
+      - Mixing the roles of arbitrator and conciliator.
+
+      ## Exam tip
+      Make a comparison table of arbitration, conciliation and mediation; it often becomes a ready answer.
+
+  - topic_id: abd32973-35e0-72d9-886f-7063b7bba57d
+    title: "Right to information law"
+    reading_minutes: 3
+    body: |
+      # Right to information law
+
+      ## Core ideas
+      - The RTI law gives citizens access to information held by public authorities.
+      - Public authorities appoint Public Information Officers to receive and answer requests.
+      - Requests are made in writing with a prescribed fee, and replies must come within the time stated in the Act.
+      - Certain information is exempt, such as matters affecting sovereignty or security, subject to public interest tests.
+      - Appeals go to a first appellate authority and then to the Information Commission.
+
+      ## Worked example
+      A citizen asks a department for the status of a licence application. If no reply arrives within the statutory time, the citizen can file a first appeal without paying a separate fee in the usual case.
+
+      ## Common traps
+      - Assuming all records are open; exemptions exist.
+      - Mixing up central and state commissions.
+      - Forgetting the duty of proactive disclosure.
+
+      ## Exam tip
+      Check the current time limits and fees in the official text before quoting numbers.
+
+  - topic_id: adc33b0e-fdf1-7855-8187-38b086f3c750
+    title: "Law relating to information technology"
+    reading_minutes: 3
+    body: |
+      # Law relating to information technology
+
+      ## Core ideas
+      - The IT law gives legal recognition to electronic records and digital signatures.
+      - It defines offences such as hacking, identity theft and publishing obscene material online.
+      - Intermediaries have conditional protection if they follow due diligence.
+      - Certifying authorities issue digital signature certificates.
+      - Adjudicating officers and appellate tribunals handle certain disputes and penalties.
+
+      ## Worked example
+      A person signs a contract using a valid digital signature. The law treats that signature like a handwritten one for most purposes, so the contract can be proved by the electronic record.
+
+      ## Common traps
+      - Treating an electronic signature and a digital signature as identical.
+      - Assuming intermediaries are always liable for user content.
+      - Mixing the IT statute with the separate data protection law.
+
+      ## Exam tip
+      Name the current law and its later amendments from the official source, and avoid quoting section numbers from memory.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: bf71848b-4792-7c2a-8445-fbf8eb8adb9f
+    title: "Contract law"
+    reading_minutes: 3
+    body: |
+      # Contract law
+
+      ## Core ideas
+      - A contract is an agreement enforceable by law.
+      - Valid contracts need offer, acceptance, lawful consideration, capacity, free consent and a lawful object.
+      - Free consent is absent where there is coercion, undue influence, fraud, misrepresentation or mistake.
+      - Void agreements have no legal effect; voidable ones can be set aside at the option of the aggrieved party.
+      - Breach gives rise to damages and, in some cases, specific performance.
+
+      ## Worked example
+      A offers to sell his car to B for a price. B replies, 'I accept, but with a longer payment time.' That is a counter-offer, which ends the original offer rather than forming a contract.
+
+      ## Common traps
+      - Calling every agreement a contract.
+      - Treating a minor's contract as voidable; it is generally void.
+      - Confusing an invitation to treat with an offer.
+
+      ## Exam tip
+      Test any fact pattern against the essentials one at a time; the missing element gives the answer.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: f3e71eb8-5cd0-79f9-8de7-8224cd470eb9
+    title: "Law relating to negotiable instruments"
+    reading_minutes: 3
+    body: |
+      # Law relating to negotiable instruments
+
+      ## Core ideas
+      - Promissory notes, bills of exchange and cheques are the main negotiable instruments.
+      - A negotiable instrument can be transferred by delivery or by endorsement and delivery.
+      - A holder in due course takes it for value, in good faith, before it is overdue.
+      - Crossing a cheque directs the bank to pay only through another bank account.
+      - Dishonour for insufficient funds can lead to civil and criminal action if the statutory steps are followed.
+
+      ## Worked example
+      A drawer's cheque is returned unpaid for lack of funds. The payee must follow the notice and time steps in the Act to be able to prosecute, so missing a step can lose the remedy.
+
+      ## Common traps
+      - Mixing up drawer, drawee and payee.
+      - Forgetting that a holder in due course gets a better title.
+      - Quoting limits on time without checking the current Act.
+
+      ## Exam tip
+      Draw a three-party diagram for a bill and a two-party one for a note. It clears most confusion.
+
+  - topic_id: e206305d-d6c8-734e-82d6-bd2c2a1c63ac
+    title: "Introduction to company law"
+    reading_minutes: 3
+    body: |
+      # Introduction to company law
+
+      ## Core ideas
+      - A company is an artificial legal person with perpetual succession and a common seal or equivalent.
+      - It is separate from its members, a principle from Salomon v Salomon.
+      - Limited liability confines members to the unpaid amount on their shares or guarantee.
+      - Courts lift the corporate veil in cases of fraud, evasion or sham.
+      - Company law in India is mainly the Companies Act, 2013 and its rules.
+
+      ## Worked example
+      A trader forms a company and holds nearly all its shares. The company owns the shop and signs contracts. Creditors sue the company, not the trader, unless the veil is lifted for fraud.
+
+      ## Common traps
+      - Equating a company with a partnership.
+      - Using the veil exception too broadly.
+      - Forgetting that a company acts only through its agents.
+
+      ## Exam tip
+      Always state the principle, the exception and a case or example in that order.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: 051dd4aa-0b57-75d1-8436-f2e6d72ab914
+    title: "Legal status and types of registered companies"
+    reading_minutes: 3
+    body: |
+      # Legal status and types of registered companies
+
+      ## Core ideas
+      - Companies are classified by liability: limited by shares, limited by guarantee and unlimited.
+      - By membership they are private, public and one person companies.
+      - A private company restricts transfer of shares, limits members and bars public invitations for shares.
+      - Holding, subsidiary, associate, government and foreign companies have their own tests.
+      - Small companies and Section 8 type companies enjoy specific features in the Act.
+
+      ## Worked example
+      A group of friends wants a company with limited liability and no public fundraising. A private company limited by shares fits, and the members and transfer limits suit a closely held business.
+
+      ## Common traps
+      - Believing a private company can raise capital from the public.
+      - Mixing the holding company test with the associate company test.
+      - Ignoring the minimum member requirements; check the Act.
+
+      ## Exam tip
+      Create a table of types with the key feature of each; it works for short and long questions alike.
+
+  - topic_id: 5e5ab523-c27b-7f26-8acd-3475adca10c9
+    title: "Memorandum and articles of association and its alteration"
+    reading_minutes: 3
+    body: |
+      # Memorandum and articles of association and its alteration
+
+      ## Core ideas
+      - The memorandum sets the company's constitution and scope, including name, registered office, objects and liability.
+      - The articles set internal rules of management.
+      - Articles must not conflict with the memorandum or the Act.
+      - Alteration of articles needs a special resolution, and of the memorandum follows the process laid out for each clause.
+      - The doctrine of ultra vires makes acts beyond the objects void.
+
+      ## Worked example
+      A company's objects clause covers textile trading. The board buys land for a hotel. The act is outside the objects and can be treated as ultra vires, so it can bind neither company nor shareholders in the usual sense.
+
+      ## Common traps
+      - Thinking the articles override the memorandum.
+      - Confusing indoor management with ultra vires.
+      - Forgetting that articles bind members and the company.
+
+      ## Exam tip
+      Remember the doctrine of constructive notice: outsiders are taken to know the public documents.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: 8252bd2e-6d44-7259-86d6-5dc7a63da3eb
+    title: "Shares and share capital: concepts"
+    reading_minutes: 3
+    body: |
+      # Shares and share capital: concepts
+
+      ## Core ideas
+      - Share capital is divided into equity and preference classes.
+      - Authorised, issued, subscribed and paid-up capital are different stages of capital.
+      - Preference shares carry priority in dividends and return of capital.
+      - Shares can be issued at par, at a premium or, in limited cases, at a discount.
+      - Calls, forfeiture and surrender deal with unpaid share money.
+
+      ## Worked example
+      A company has authorised capital of 10,00,000, issues shares worth 6,00,000 and receives 4,50,000 so far. Issued capital is 6,00,000 and paid-up capital is 4,50,000.
+
+      ## Common traps
+      - Mixing up issued and subscribed capital.
+      - Assuming premium is part of share capital; it goes to the securities premium account.
+      - Allowing a discount where the Act forbids it.
+
+      ## Exam tip
+      Write the four capital terms as a ladder from largest to smallest; it prevents slips.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: bd9e6b2b-2271-7e93-8b33-35e4257caa8d
+    title: "Members and shareholders"
+    reading_minutes: 3
+    body: |
+      # Members and shareholders
+
+      ## Core ideas
+      - A member is a person whose name is in the register of members; a shareholder holds shares.
+      - A person becomes a member by subscribing to the memorandum, by allotment or by transfer.
+      - Members enjoy rights to vote, receive dividends and inspect registers.
+      - Membership ends by transfer, forfeiture, death or insolvency in line with the Act.
+      - A depository records shares in electronic form for listed companies.
+
+      ## Worked example
+      A holds shares in dematerialised form with a depository. The depository is the registered owner, while A is the beneficial owner, and A's rights flow through the depository records.
+
+      ## Common traps
+      - Treating every shareholder as a member in all cases; share warrant holders are an exception.
+      - Forgetting that a minor cannot be a member by application.
+      - Confusing a registered owner with a beneficial owner.
+
+      ## Exam tip
+      Ask who holds legal title and who holds the benefit; this resolves most depository questions.
+
+  - topic_id: 27932935-3b85-7622-88bb-bd7a3f6afbd0
+    title: "Debt instruments: concepts"
+    reading_minutes: 3
+    body: |
+      # Debt instruments: concepts
+
+      ## Core ideas
+      - Debentures acknowledge a debt and usually pay fixed interest.
+      - They can be secured or unsecured, convertible or non-convertible, redeemable or irredeemable.
+      - A debenture trustee protects the holders' interest in public issues.
+      - Debenture redemption reserve rules may apply; check the current rules.
+      - Bonds, commercial papers and deposits are other debt forms.
+
+      ## Worked example
+      A company issues secured debentures with a charge on its factory. If it defaults, the trustee can enforce the security on behalf of holders, who rank ahead of unsecured creditors on that asset.
+
+      ## Common traps
+      - Equating debenture holders with members.
+      - Forgetting that interest is payable even if there is no profit.
+      - Mixing convertible debentures with equity shares.
+
+      ## Exam tip
+      Contrast debentures with shares in a two-column table: owner or lender, return, risk and voting.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: 70ffa566-d7ff-7971-8bb6-321cad1e305b
+    title: "Charges"
+    reading_minutes: 3
+    body: |
+      # Charges
+
+      ## Core ideas
+      - A charge is security over a company's assets for a loan.
+      - Types include fixed charges on specific assets and floating charges on a changing pool of assets.
+      - Charges must be registered with the Registrar within the time allowed.
+      - An unregistered charge is void against a liquidator and other creditors.
+      - Satisfaction of a charge is also filed once the debt is paid.
+
+      ## Worked example
+      A bank lends against a company's stock of goods, which changes daily. A floating charge fits, and it crystallises into a fixed charge on default or winding up.
+
+      ## Common traps
+      - Thinking a charge needs no registration.
+      - Confusing a mortgage with a charge; a mortgage transfers an interest.
+      - Missing that a floating charge ranks behind some claims.
+
+      ## Exam tip
+      Remember: registration protects the lender. Look up the filing period in the official text.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: b23039e3-4364-722a-83a1-b7517d17e604
+    title: "Distribution of profits"
+    reading_minutes: 3
+    body: |
+      # Distribution of profits
+
+      ## Core ideas
+      - Dividends are paid out of profits, subject to the Act and the articles.
+      - Part of the profit may have to be transferred to reserves before declaring a dividend.
+      - Interim dividends are declared by the board; final dividends need shareholder approval.
+      - Unpaid dividends move to a special account and then to the investor protection fund after the period set.
+      - Bonus shares capitalise reserves without any cash outflow.
+
+      ## Worked example
+      A board declares an interim dividend midway through the year. Shareholders need not vote on it, but the final dividend at year end must be recommended and approved at the annual general meeting.
+
+      ## Common traps
+      - Treating a bonus issue as a dividend in cash.
+      - Paying dividends out of capital.
+      - Forgetting that dividends must be paid within the time stated.
+
+      ## Exam tip
+      Anchor each rule to who approves it and when. Check the current time limits in the Act.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: 5121bcc6-0ce3-71b5-8053-5ae7bb83e9ac
+    title: "Accounts and auditors"
+    reading_minutes: 3
+    body: |
+      # Accounts and auditors
+
+      ## Core ideas
+      - Companies keep books of account and prepare financial statements for each year.
+      - Financial statements include a balance sheet, profit and loss account, cash flow and notes.
+      - The first auditor is appointed by the board and later ones by members for a set term.
+      - Auditors report on whether accounts give a true and fair view.
+      - They have rights of access to books and duties to report fraud as the Act directs.
+
+      ## Worked example
+      An auditor finds that stock is overstated. The auditor raises a qualification in the report, and if fraud is suspected, follows the reporting process in the Act.
+
+      ## Common traps
+      - Confusing the auditor's report with the directors' report.
+      - Forgetting disqualifications such as holding shares beyond limits.
+      - Assuming auditors can approve accounts instead of reporting.
+
+      ## Exam tip
+      List the rights, duties and disqualifications of an auditor in three short blocks.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: e209c148-5d8c-7cb1-8394-5c4d1ba97f4c
+    title: "Compromise, arrangement and amalgamations: concepts"
+    reading_minutes: 3
+    body: |
+      # Compromise, arrangement and amalgamations: concepts
+
+      ## Core ideas
+      - A compromise or arrangement is an agreement between a company and its creditors or members.
+      - It needs approval by a majority representing a stated share in value and the tribunal's sanction.
+      - Amalgamation merges companies into one or forms a new one.
+      - Fast-track mergers exist for certain small and group companies.
+      - Notice to regulators and valuation reports form part of the process.
+
+      ## Worked example
+      Two group companies plan to merge. They file a scheme with the tribunal, hold meetings of members and creditors, and the tribunal sanctions it if satisfied.
+
+      ## Common traps
+      - Assuming the tribunal is a rubber stamp.
+      - Confusing amalgamation with takeover.
+      - Skipping creditor meetings where the law requires them.
+
+      ## Exam tip
+      Lay out the steps in order: scheme, notice, meetings, tribunal, filing.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: 65a51d67-8322-7fa5-8a41-7a9f4ed11af2
+    title: "Dormant company"
+    reading_minutes: 3
+    body: |
+      # Dormant company
+
+      ## Core ideas
+      - A dormant company is one formed for a future project or holding an asset or intellectual property.
+      - It has no significant accounting transaction in the period.
+      - It applies to the Registrar for dormant status.
+      - It must meet minimum directors and filing duties.
+      - Inactive status can lead to being struck off if the criteria are not met.
+
+      ## Worked example
+      A founder registers a company to hold a trademark for a product to be launched later. The company has no business, so it can apply for dormant status and file lighter returns.
+
+      ## Common traps
+      - Confusing dormant companies with inactive companies.
+      - Forgetting the annual return filing duty.
+      - Assuming dormancy ends the company; it can be revived.
+
+      ## Exam tip
+      Compare dormant and inactive companies in one line each; the distinction is a favourite question.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: e530d9d7-adee-7f38-8b8f-c40d1ec24d23
+    title: "General meetings"
+    reading_minutes: 3
+    body: |
+      # General meetings
+
+      ## Core ideas
+      - General meetings include the annual general meeting and extraordinary meetings.
+      - Notice must be given to members, directors and auditors in the form and time the Act sets.
+      - Ordinary resolutions need a simple majority; special resolutions need a higher majority.
+      - Quorum is the minimum members who must be present.
+      - Proxies let members vote through another person.
+
+      ## Worked example
+      A company wants to change its articles. It calls a general meeting, gives the required notice with an explanatory statement, and passes a special resolution by the stated majority.
+
+      ## Common traps
+      - Confusing the quorum with the vote needed.
+      - Forgetting the explanatory statement for special business.
+      - Treating a proxy as a member.
+
+      ## Exam tip
+      Make a short list of ordinary versus special business. Check notice periods in the official text.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: ce89e867-5510-7b23-8c53-7009ca9918da
+    title: "Directors"
+    reading_minutes: 3
+    body: |
+      # Directors
+
+      ## Core ideas
+      - Directors manage the company and owe it fiduciary duties.
+      - They must act in good faith, with due care and in the company's interest.
+      - Types include executive, non-executive, independent, nominee and additional directors.
+      - Appointment needs a Director Identification Number and consent to act.
+      - Disqualification, removal and vacation of office are set out in the Act.
+
+      ## Worked example
+      A director takes a business opportunity that belonged to the company for personal profit. That breaches the duty to avoid conflict, and the company can claim the gain.
+
+      ## Common traps
+      - Confusing a manager with a director.
+      - Treating independent directors as free of any duty.
+      - Assuming directors are agents of the shareholders.
+
+      ## Exam tip
+      State the duty, then its source and then the consequence of breach.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: a7216388-7f7b-7839-8294-c5cfd91e9129
+    title: "Board composition and powers of the board"
+    reading_minutes: 3
+    body: |
+      # Board composition and powers of the board
+
+      ## Core ideas
+      - The board has a minimum number of directors set by company type.
+      - Certain companies must have women and independent directors.
+      - The board exercises all powers except those reserved for members.
+      - Some powers can be used only at board meetings, such as issuing debentures or approving financial statements.
+      - Powers can be delegated to committees or officers with limits.
+
+      ## Worked example
+      A board wants to sell an undertaking of the company. That decision needs member approval by special resolution and cannot be taken by the board alone.
+
+      ## Common traps
+      - Assuming the board can do anything.
+      - Mixing up resolutions by circulation and at meetings.
+      - Ignoring related party restrictions.
+
+      ## Exam tip
+      For each power, ask: does it need board only, board plus members, or board plus a regulator?
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: d7dfee57-e10d-7195-8bd8-468dd98012a6
+    title: "Meetings of board and its committees"
+    reading_minutes: 3
+    body: |
+      # Meetings of board and its committees
+
+      ## Core ideas
+      - The board must meet at least a stated number of times each year with a limited gap.
+      - Notice, agenda and quorum are required for each meeting.
+      - Directors may attend by video where the rules permit.
+      - Committees such as audit, nomination and remuneration, and stakeholders relationship have set roles.
+      - Minutes are kept and signed by the chairperson.
+
+      ## Worked example
+      A board meets without giving notice to one director. The meeting is open to challenge, since every director must receive notice in the form required.
+
+      ## Common traps
+      - Confusing the board's quorum with the general meeting's quorum.
+      - Forgetting the duty to keep minutes.
+      - Mixing up which committees are mandatory for which companies.
+
+      ## Exam tip
+      Prepare a one page chart of committees with their purpose and member rules, from the official text.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: 3da5e0a0-20f3-78d9-8411-d61e33d2c8ec
+    title: "Annual report: concepts"
+    reading_minutes: 3
+    body: |
+      # Annual report: concepts
+
+      ## Core ideas
+      - The annual report contains the financial statements, the board's report and the auditor's report.
+      - The board's report covers state of affairs, dividends, reserves and material changes.
+      - A directors' responsibility statement confirms that proper accounting was followed.
+      - Listed companies add corporate governance and management discussion sections.
+      - Reports are sent to members before the annual meeting and filed with the Registrar.
+
+      ## Worked example
+      A listed company prepares its annual report. Along with accounts it includes corporate governance details and a statement on risk, which an unlisted small company may not need to provide.
+
+      ## Common traps
+      - Mixing the board's report with the auditor's report.
+      - Forgetting that some content applies to listed companies only.
+      - Ignoring the filing time with the Registrar.
+
+      ## Exam tip
+      Make a checklist: financials, board report, auditor report, governance extras and filing steps.
+
+      ## Quick check
+      Close the book and restate the core ideas aloud in your own words, then apply them to one fresh example of your own choosing.
+
+  - topic_id: c5fc2733-6121-7e93-832b-c925fbc64ab9
+    title: "Key managerial personnel and their remuneration"
+    reading_minutes: 3
+    body: |
+      # Key managerial personnel and their remuneration
+
+      ## Core ideas
+      - Key managerial personnel include the chief executive or managing director, company secretary and chief financial officer.
+      - Whole-time directors also count in the definition.
+      - KMP are appointed by the board, with terms and conditions fixed by it.
+      - Managerial remuneration is limited by the Act, with a ceiling linked to net profits.
+      - Higher pay needs approval by members or the government in listed or loss-making cases.
+
+      ## Worked example
+      A profitable public company wants to pay its managing director above the usual limit. It needs a special resolution, and in some cases further approval, as the Act directs.
+
+      ## Common traps
+      - Counting every senior manager as KMP.
+      - Forgetting that a vacancy in a KMP post must be filled within a set time.
+      - Quoting percentage ceilings without checking the current text.
+
+      ## Exam tip
+      Check the exact ceilings and time limits in the official Act, and quote only the principle if unsure.

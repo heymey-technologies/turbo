@@ -1,0 +1,2199 @@
+# R35 UGC NET practice questions, part 11. Original questions written for HeyMey. Shown as "practice set, not official".
+set: r35-net-11
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R35 draft, in review), written from the official UGC NET syllabus (NTA, ugcnet.nta.ac.in)."
+  url: https://ugcnet.nta.ac.in/
+  retrieved_at: 2026-12-06
+  exam: ugc-net
+questions:
+  - id: 5e350000-0011-4000-8000-000000000001
+    topic_id: c6a411f3-7c4b-7864-83ee-ec5eb48cbb2f
+    difficulty: 1
+    stem: "Who set up the first laboratory for experimental psychology at Leipzig in 1879?"
+    options:
+      - { id: a, text: "William James" }
+      - { id: b, text: "Wilhelm Wundt" }
+      - { id: c, text: "Sigmund Freud" }
+      - { id: d, text: "John B. Watson" }
+    correct: b
+    explanation: "Wilhelm Wundt opened the Leipzig laboratory in 1879, which is commonly taken as the start of psychology as a separate science."
+  - id: 5e350000-0011-4000-8000-000000000002
+    topic_id: c6a411f3-7c4b-7864-83ee-ec5eb48cbb2f
+    difficulty: 1
+    stem: "Behaviourism, which treats observable behaviour as the subject matter of psychology, was launched by:"
+    options:
+      - { id: a, text: "John B. Watson" }
+      - { id: b, text: "Wilhelm Wundt" }
+      - { id: c, text: "Carl Rogers" }
+      - { id: d, text: "Kurt Koffka" }
+    correct: a
+    explanation: "Watson's 1913 article set out the behaviourist position that psychology should study observable behaviour."
+  - id: 5e350000-0011-4000-8000-000000000003
+    topic_id: c6a411f3-7c4b-7864-83ee-ec5eb48cbb2f
+    difficulty: 1
+    stem: "Psychoanalysis was founded by:"
+    options:
+      - { id: a, text: "B. F. Skinner" }
+      - { id: b, text: "Abraham Maslow" }
+      - { id: c, text: "Sigmund Freud" }
+      - { id: d, text: "Ivan Pavlov" }
+    correct: c
+    explanation: "Freud developed psychoanalysis, which stresses unconscious motives and early experience."
+  - id: 5e350000-0011-4000-8000-000000000004
+    topic_id: c6a411f3-7c4b-7864-83ee-ec5eb48cbb2f
+    difficulty: 2
+    stem: "Which of the following is associated with the Gestalt school of psychology?"
+    options:
+      - { id: a, text: "Edward Titchener" }
+      - { id: b, text: "John Dewey" }
+      - { id: c, text: "Albert Bandura" }
+      - { id: d, text: "Max Wertheimer" }
+    correct: d
+    explanation: "Wertheimer, with Koffka and Köhler, founded Gestalt psychology, which holds that the whole is more than the sum of its parts."
+  - id: 5e350000-0011-4000-8000-000000000005
+    topic_id: c6a411f3-7c4b-7864-83ee-ec5eb48cbb2f
+    difficulty: 2
+    stem: "Titchener's structuralism mainly relied on which method?"
+    options:
+      - { id: a, text: "Psychometric testing" }
+      - { id: b, text: "Systematic introspection" }
+      - { id: c, text: "Free association" }
+      - { id: d, text: "Field experiments" }
+    correct: b
+    explanation: "Structuralists trained observers to report the elements of their conscious experience through introspection."
+  - id: 5e350000-0011-4000-8000-000000000006
+    topic_id: c6a411f3-7c4b-7864-83ee-ec5eb48cbb2f
+    difficulty: 2
+    stem: "The book 'Principles of Psychology' (1890) was written by:"
+    options:
+      - { id: a, text: "William James" }
+      - { id: b, text: "Hermann Ebbinghaus" }
+      - { id: c, text: "G. Stanley Hall" }
+      - { id: d, text: "Francis Galton" }
+    correct: a
+    explanation: "William James wrote Principles of Psychology, a major work of the functionalist tradition."
+  - id: 5e350000-0011-4000-8000-000000000007
+    topic_id: c6a411f3-7c4b-7864-83ee-ec5eb48cbb2f
+    difficulty: 2
+    stem: "Humanistic psychology, often called the 'third force', is most closely linked with:"
+    options:
+      - { id: a, text: "Watson and Skinner" }
+      - { id: b, text: "Wundt and Titchener" }
+      - { id: c, text: "Maslow and Rogers" }
+      - { id: d, text: "Freud and Jung" }
+    correct: c
+    explanation: "Maslow and Rogers stressed personal growth, free will and self-actualisation, in contrast to psychoanalysis and behaviourism."
+  - id: 5e350000-0011-4000-8000-000000000008
+    topic_id: c6a411f3-7c4b-7864-83ee-ec5eb48cbb2f
+    difficulty: 3
+    stem: "The book 'Cognitive Psychology' (1967), which helped name the cognitive approach, was written by:"
+    options:
+      - { id: a, text: "Noam Chomsky" }
+      - { id: b, text: "Jean Piaget" }
+      - { id: c, text: "George Miller" }
+      - { id: d, text: "Ulric Neisser" }
+    correct: d
+    explanation: "Neisser's 1967 book gave the cognitive approach its name and a textbook framework."
+  - id: 5e350000-0011-4000-8000-000000000009
+    topic_id: c6a411f3-7c4b-7864-83ee-ec5eb48cbb2f
+    difficulty: 3
+    stem: "Wertheimer's 1912 study of apparent movement between two flashing lights is known as the:"
+    options:
+      - { id: a, text: "Phi phenomenon" }
+      - { id: b, text: "Stroop effect" }
+      - { id: c, text: "Müller-Lyer illusion" }
+      - { id: d, text: "Ponzo illusion" }
+    correct: a
+    explanation: "The phi phenomenon, the illusion of motion from successive lights, was a key demonstration for Gestalt psychology."
+  - id: 5e350000-0011-4000-8000-000000000010
+    topic_id: c6a411f3-7c4b-7864-83ee-ec5eb48cbb2f
+    difficulty: 3
+    stem: "Martin Seligman is best known for promoting which movement within psychology?"
+    options:
+      - { id: a, text: "Psychoanalysis" }
+      - { id: b, text: "Positive psychology" }
+      - { id: c, text: "Gestalt psychology" }
+      - { id: d, text: "Structuralism" }
+    correct: b
+    explanation: "Seligman, as president of the American Psychological Association in 1998, helped launch positive psychology, the study of strengths and well-being."
+  - id: 5e350000-0011-4000-8000-000000000011
+    topic_id: 226f6a0a-8f58-7122-836d-75ba6c6ca6f1
+    difficulty: 1
+    stem: "What is the arithmetic mean of the scores 2, 4, 6, 8 and 10?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "7" }
+      - { id: c, text: "6" }
+      - { id: d, text: "8" }
+    correct: c
+    explanation: "The sum is 30 and there are 5 scores, so the mean is 30 / 5 = 6."
+  - id: 5e350000-0011-4000-8000-000000000012
+    topic_id: 226f6a0a-8f58-7122-836d-75ba6c6ca6f1
+    difficulty: 1
+    stem: "The score that occurs most often in a distribution is called the:"
+    options:
+      - { id: a, text: "Median" }
+      - { id: b, text: "Range" }
+      - { id: c, text: "Mean" }
+      - { id: d, text: "Mode" }
+    correct: d
+    explanation: "The mode is the most frequent value in a set of scores."
+  - id: 5e350000-0011-4000-8000-000000000013
+    topic_id: 226f6a0a-8f58-7122-836d-75ba6c6ca6f1
+    difficulty: 1
+    stem: "In an experiment, the variable that the researcher deliberately manipulates is the:"
+    options:
+      - { id: a, text: "Independent variable" }
+      - { id: b, text: "Dependent variable" }
+      - { id: c, text: "Extraneous variable" }
+      - { id: d, text: "Confounding variable" }
+    correct: a
+    explanation: "The experimenter changes the independent variable and measures its effect on the dependent variable."
+  - id: 5e350000-0011-4000-8000-000000000014
+    topic_id: 226f6a0a-8f58-7122-836d-75ba6c6ca6f1
+    difficulty: 2
+    stem: "In Psychology: A Type I error occurs when a researcher:"
+    options:
+      - { id: a, text: "Accepts a false null hypothesis" }
+      - { id: b, text: "Rejects a true null hypothesis" }
+      - { id: c, text: "Accepts a true null hypothesis" }
+      - { id: d, text: "Rejects a false null hypothesis" }
+    correct: b
+    explanation: "A Type I error is a false positive: rejecting a null hypothesis that is actually true."
+  - id: 5e350000-0011-4000-8000-000000000015
+    topic_id: 226f6a0a-8f58-7122-836d-75ba6c6ca6f1
+    difficulty: 2
+    stem: "The value of a Pearson correlation coefficient can range from:"
+    options:
+      - { id: a, text: "0 to 100" }
+      - { id: b, text: "0 to +1" }
+      - { id: c, text: "-1 to +1" }
+      - { id: d, text: "-100 to +100" }
+    correct: c
+    explanation: "A correlation coefficient lies between -1 (perfect negative) and +1 (perfect positive)."
+  - id: 5e350000-0011-4000-8000-000000000016
+    topic_id: 226f6a0a-8f58-7122-836d-75ba6c6ca6f1
+    difficulty: 2
+    stem: "In Psychology: Which of these is a non-probability sampling method?"
+    options:
+      - { id: a, text: "Simple random sampling" }
+      - { id: b, text: "Stratified random sampling" }
+      - { id: c, text: "Systematic sampling" }
+      - { id: d, text: "Quota sampling" }
+    correct: d
+    explanation: "In quota sampling the researcher fills fixed quotas by choice, so units do not have a known chance of selection."
+  - id: 5e350000-0011-4000-8000-000000000017
+    topic_id: 226f6a0a-8f58-7122-836d-75ba6c6ca6f1
+    difficulty: 2
+    stem: "Which test is used to compare the means of three or more groups?"
+    options:
+      - { id: a, text: "Analysis of variance (ANOVA)" }
+      - { id: b, text: "Pearson's r" }
+      - { id: c, text: "Mann-Whitney U" }
+      - { id: d, text: "Spearman's rho" }
+    correct: a
+    explanation: "ANOVA tests whether group means differ across three or more groups."
+  - id: 5e350000-0011-4000-8000-000000000018
+    topic_id: 226f6a0a-8f58-7122-836d-75ba6c6ca6f1
+    difficulty: 3
+    stem: "The standard deviation of a set of scores equals the:"
+    options:
+      - { id: a, text: "Square of the variance" }
+      - { id: b, text: "Square root of the variance" }
+      - { id: c, text: "Half of the range" }
+      - { id: d, text: "Mean of the deviations" }
+    correct: b
+    explanation: "Variance is the mean squared deviation, so the standard deviation is its square root."
+  - id: 5e350000-0011-4000-8000-000000000019
+    topic_id: 226f6a0a-8f58-7122-836d-75ba6c6ca6f1
+    difficulty: 3
+    stem: "The chi-square test is mainly used to analyse:"
+    options:
+      - { id: a, text: "Differences between two means" }
+      - { id: b, text: "Frequencies of categorical data" }
+      - { id: c, text: "Slope of a regression line" }
+      - { id: d, text: "Standard error of a mean" }
+    correct: b
+    explanation: "Chi-square compares observed and expected frequencies in categories."
+  - id: 5e350000-0011-4000-8000-000000000020
+    topic_id: 226f6a0a-8f58-7122-836d-75ba6c6ca6f1
+    difficulty: 3
+    stem: "If beta is the probability of a Type II error, the statistical power of a test is:"
+    options:
+      - { id: a, text: "Alpha" }
+      - { id: b, text: "1 + beta" }
+      - { id: c, text: "Beta squared" }
+      - { id: d, text: "1 - beta" }
+    correct: d
+    explanation: "Power is the probability of correctly rejecting a false null hypothesis, which is 1 - beta."
+  - id: 5e350000-0011-4000-8000-000000000021
+    topic_id: 88c98ce2-9137-7047-8261-a47a51bd8e24
+    difficulty: 1
+    stem: "The consistency of test scores across repeated measurements is called:"
+    options:
+      - { id: a, text: "Validity" }
+      - { id: b, text: "Objectivity" }
+      - { id: c, text: "Norm" }
+      - { id: d, text: "Reliability" }
+    correct: d
+    explanation: "Reliability refers to the stability and consistency of scores."
+  - id: 5e350000-0011-4000-8000-000000000022
+    topic_id: 88c98ce2-9137-7047-8261-a47a51bd8e24
+    difficulty: 1
+    stem: "The first practical intelligence scale (1905) was developed by:"
+    options:
+      - { id: a, text: "Binet and Simon" }
+      - { id: b, text: "Wechsler and Terman" }
+      - { id: c, text: "Cattell and Spearman" }
+      - { id: d, text: "Murray and Morgan" }
+    correct: a
+    explanation: "Alfred Binet and Théodore Simon built the first scale to identify children needing special help in school."
+  - id: 5e350000-0011-4000-8000-000000000023
+    topic_id: 88c98ce2-9137-7047-8261-a47a51bd8e24
+    difficulty: 1
+    stem: "The Rorschach inkblot test is an example of a:"
+    options:
+      - { id: a, text: "Aptitude test" }
+      - { id: b, text: "Self-report inventory" }
+      - { id: c, text: "Projective test" }
+      - { id: d, text: "Achievement test" }
+    correct: c
+    explanation: "Ambiguous inkblots invite the respondent to project their own thoughts, so the test is projective."
+  - id: 5e350000-0011-4000-8000-000000000024
+    topic_id: 88c98ce2-9137-7047-8261-a47a51bd8e24
+    difficulty: 2
+    stem: "Split-half reliability is usually corrected for test length using the:"
+    options:
+      - { id: a, text: "Kuder-Richardson formula" }
+      - { id: b, text: "Fisher z transformation" }
+      - { id: c, text: "Likert method" }
+      - { id: d, text: "Spearman-Brown formula" }
+    correct: d
+    explanation: "Correlating two halves underestimates full-test reliability, and the Spearman-Brown formula corrects this."
+  - id: 5e350000-0011-4000-8000-000000000025
+    topic_id: 88c98ce2-9137-7047-8261-a47a51bd8e24
+    difficulty: 2
+    stem: "The Thematic Apperception Test (TAT) was developed by:"
+    options:
+      - { id: a, text: "Murray and Morgan" }
+      - { id: b, text: "Hathaway and McKinley" }
+      - { id: c, text: "Cattell and Eber" }
+      - { id: d, text: "Rotter and Sacks" }
+    correct: a
+    explanation: "Henry Murray and Christiana Morgan introduced the TAT, in which people tell stories about pictures."
+  - id: 5e350000-0011-4000-8000-000000000026
+    topic_id: 88c98ce2-9137-7047-8261-a47a51bd8e24
+    difficulty: 2
+    stem: "The MMPI is best described as a:"
+    options:
+      - { id: a, text: "Projective technique" }
+      - { id: b, text: "Self-report personality inventory" }
+      - { id: c, text: "Test of creativity" }
+      - { id: d, text: "Test of vocational aptitude" }
+    correct: b
+    explanation: "The Minnesota Multiphasic Personality Inventory has true-false items on which people describe themselves."
+  - id: 5e350000-0011-4000-8000-000000000027
+    topic_id: 88c98ce2-9137-7047-8261-a47a51bd8e24
+    difficulty: 2
+    stem: "Wechsler IQ scores are deviation scores with a mean and standard deviation of:"
+    options:
+      - { id: a, text: "50 and 10" }
+      - { id: b, text: "100 and 10" }
+      - { id: c, text: "100 and 15" }
+      - { id: d, text: "500 and 100" }
+    correct: c
+    explanation: "Wechsler deviation IQs are scaled to a mean of 100 and a standard deviation of 15."
+  - id: 5e350000-0011-4000-8000-000000000028
+    topic_id: 88c98ce2-9137-7047-8261-a47a51bd8e24
+    difficulty: 3
+    stem: "Content validity of an achievement test is judged by how well:"
+    options:
+      - { id: a, text: "Its items sample the subject area being tested" }
+      - { id: b, text: "Scores predict future job success" }
+      - { id: c, text: "Two forms give equal scores" }
+      - { id: d, text: "Scores correlate with another test taken today" }
+    correct: a
+    explanation: "Content validity concerns whether the items adequately represent the domain, usually judged by experts."
+  - id: 5e350000-0011-4000-8000-000000000029
+    topic_id: 88c98ce2-9137-7047-8261-a47a51bd8e24
+    difficulty: 3
+    stem: "In item analysis, the difficulty index of an item is the:"
+    options:
+      - { id: a, text: "Correlation of the item with the total score" }
+      - { id: b, text: "Difference between upper and lower group scores" }
+      - { id: c, text: "Number of options in the item" }
+      - { id: d, text: "Proportion of test takers who answer it correctly" }
+    correct: d
+    explanation: "The difficulty index p is the proportion answering the item correctly; a higher p means an easier item."
+  - id: 5e350000-0011-4000-8000-000000000030
+    topic_id: 88c98ce2-9137-7047-8261-a47a51bd8e24
+    difficulty: 3
+    stem: "Cronbach's alpha is a measure of a test's:"
+    options:
+      - { id: a, text: "Internal consistency" }
+      - { id: b, text: "Predictive validity" }
+      - { id: c, text: "Face validity" }
+      - { id: d, text: "Test-retest stability only" }
+    correct: a
+    explanation: "Alpha estimates how consistently the items of a scale measure the same construct."
+  - id: 5e350000-0011-4000-8000-000000000031
+    topic_id: 2021dd70-8944-7006-806c-fdaca435556b
+    difficulty: 1
+    stem: "The basic structural and functional unit of the nervous system is the:"
+    options:
+      - { id: a, text: "Synapse" }
+      - { id: b, text: "Glial cell" }
+      - { id: c, text: "Neuron" }
+      - { id: d, text: "Nerve" }
+    correct: c
+    explanation: "Neurons receive, process and transmit signals, and they form the basic unit of the nervous system."
+  - id: 5e350000-0011-4000-8000-000000000032
+    topic_id: 2021dd70-8944-7006-806c-fdaca435556b
+    difficulty: 1
+    stem: "Which part of the brain is mainly responsible for balance and coordination of movement?"
+    options:
+      - { id: a, text: "Cerebellum" }
+      - { id: b, text: "Thalamus" }
+      - { id: c, text: "Hippocampus" }
+      - { id: d, text: "Amygdala" }
+    correct: a
+    explanation: "The cerebellum coordinates voluntary movement, posture and balance."
+  - id: 5e350000-0011-4000-8000-000000000033
+    topic_id: 2021dd70-8944-7006-806c-fdaca435556b
+    difficulty: 1
+    stem: "Which hormone released by the adrenal medulla prepares the body for fight or flight?"
+    options:
+      - { id: a, text: "Insulin" }
+      - { id: b, text: "Thyroxine" }
+      - { id: c, text: "Melatonin" }
+      - { id: d, text: "Adrenaline (epinephrine)" }
+    correct: d
+    explanation: "Adrenaline raises heart rate and blood sugar during an emergency response."
+  - id: 5e350000-0011-4000-8000-000000000034
+    topic_id: 2021dd70-8944-7006-806c-fdaca435556b
+    difficulty: 2
+    stem: "Broca's area, important for speech production, lies in the:"
+    options:
+      - { id: a, text: "Occipital lobe" }
+      - { id: b, text: "Frontal lobe" }
+      - { id: c, text: "Temporal lobe" }
+      - { id: d, text: "Parietal lobe" }
+    correct: b
+    explanation: "Broca's area is in the left frontal lobe for most people, and damage causes difficulty producing speech."
+  - id: 5e350000-0011-4000-8000-000000000035
+    topic_id: 2021dd70-8944-7006-806c-fdaca435556b
+    difficulty: 2
+    stem: "The hippocampus is most closely involved in:"
+    options:
+      - { id: a, text: "Regulating breathing" }
+      - { id: b, text: "Processing vision" }
+      - { id: c, text: "Forming new long-term memories" }
+      - { id: d, text: "Controlling body temperature" }
+    correct: c
+    explanation: "Damage to the hippocampus impairs the ability to form new explicit memories."
+  - id: 5e350000-0011-4000-8000-000000000036
+    topic_id: 2021dd70-8944-7006-806c-fdaca435556b
+    difficulty: 2
+    stem: "Loss of dopamine-producing neurons in the substantia nigra is linked to:"
+    options:
+      - { id: a, text: "Parkinson's disease" }
+      - { id: b, text: "Huntington's chorea only" }
+      - { id: c, text: "Multiple sclerosis" }
+      - { id: d, text: "Myasthenia gravis" }
+    correct: a
+    explanation: "Parkinson's disease involves degeneration of dopamine neurons, which causes tremor and slowed movement."
+  - id: 5e350000-0011-4000-8000-000000000037
+    topic_id: 2021dd70-8944-7006-806c-fdaca435556b
+    difficulty: 2
+    stem: "In the central nervous system, myelin is formed by:"
+    options:
+      - { id: a, text: "Schwann cells" }
+      - { id: b, text: "Astrocytes" }
+      - { id: c, text: "Microglia" }
+      - { id: d, text: "Oligodendrocytes" }
+    correct: d
+    explanation: "Oligodendrocytes myelinate axons in the brain and spinal cord, while Schwann cells do so in the peripheral nervous system."
+  - id: 5e350000-0011-4000-8000-000000000038
+    topic_id: 2021dd70-8944-7006-806c-fdaca435556b
+    difficulty: 3
+    stem: "The resting membrane potential of a typical neuron is about:"
+    options:
+      - { id: a, text: "+70 mV" }
+      - { id: b, text: "0 mV" }
+      - { id: c, text: "-70 mV" }
+      - { id: d, text: "+30 mV" }
+    correct: c
+    explanation: "The inside of a resting neuron is about 70 millivolts more negative than the outside."
+  - id: 5e350000-0011-4000-8000-000000000039
+    topic_id: 2021dd70-8944-7006-806c-fdaca435556b
+    difficulty: 3
+    stem: "The parasympathetic division of the autonomic nervous system mainly:"
+    options:
+      - { id: a, text: "Speeds the heart during stress" }
+      - { id: b, text: "Calms the body and conserves energy" }
+      - { id: c, text: "Controls skeletal muscles" }
+      - { id: d, text: "Releases adrenaline" }
+    correct: b
+    explanation: "The parasympathetic system supports rest and digestion by slowing the heart and promoting digestion."
+  - id: 5e350000-0011-4000-8000-000000000040
+    topic_id: 2021dd70-8944-7006-806c-fdaca435556b
+    difficulty: 3
+    stem: "Damage to Wernicke's area typically produces:"
+    options:
+      - { id: a, text: "Fluent speech with poor comprehension" }
+      - { id: b, text: "Slow, effortful speech with good comprehension" }
+      - { id: c, text: "Complete loss of hearing" }
+      - { id: d, text: "Loss of vision on one side" }
+    correct: a
+    explanation: "Wernicke's (receptive) aphasia leaves speech fluent but often meaningless, with poor understanding."
+  - id: 5e350000-0011-4000-8000-000000000041
+    topic_id: 4ef7e237-890a-72fb-8e50-fea13736b59e
+    difficulty: 1
+    stem: "Classical conditioning was first studied systematically by:"
+    options:
+      - { id: a, text: "Skinner" }
+      - { id: b, text: "Thorndike" }
+      - { id: c, text: "Köhler" }
+      - { id: d, text: "Pavlov" }
+    correct: d
+    explanation: "Ivan Pavlov showed that dogs could learn to salivate to a neutral signal paired with food."
+  - id: 5e350000-0011-4000-8000-000000000042
+    topic_id: 4ef7e237-890a-72fb-8e50-fea13736b59e
+    difficulty: 1
+    stem: "George Miller's 'magical number' describes the capacity of short-term memory as about:"
+    options:
+      - { id: a, text: "Seven plus or minus two items" }
+      - { id: b, text: "Two items" }
+      - { id: c, text: "Twenty items" }
+      - { id: d, text: "Fifty items" }
+    correct: a
+    explanation: "Miller (1956) proposed a span of roughly 7 ± 2 chunks."
+  - id: 5e350000-0011-4000-8000-000000000043
+    topic_id: 4ef7e237-890a-72fb-8e50-fea13736b59e
+    difficulty: 1
+    stem: "Operant conditioning is most closely associated with:"
+    options:
+      - { id: a, text: "Pavlov" }
+      - { id: b, text: "B. F. Skinner" }
+      - { id: c, text: "Wertheimer" }
+      - { id: d, text: "Piaget" }
+    correct: b
+    explanation: "Skinner studied how behaviour is shaped by its consequences, such as reinforcement."
+  - id: 5e350000-0011-4000-8000-000000000044
+    topic_id: 4ef7e237-890a-72fb-8e50-fea13736b59e
+    difficulty: 2
+    stem: "The forgetting curve, showing rapid early loss of memorised material, was described by:"
+    options:
+      - { id: a, text: "Bartlett" }
+      - { id: b, text: "Tolman" }
+      - { id: c, text: "Hermann Ebbinghaus" }
+      - { id: d, text: "Sperling" }
+    correct: c
+    explanation: "Ebbinghaus memorised nonsense syllables and plotted how retention fell over time."
+  - id: 5e350000-0011-4000-8000-000000000045
+    topic_id: 4ef7e237-890a-72fb-8e50-fea13736b59e
+    difficulty: 2
+    stem: "Noticing your own name in a conversation you were ignoring at a party illustrates:"
+    options:
+      - { id: a, text: "Retroactive interference" }
+      - { id: b, text: "The cocktail party effect" }
+      - { id: c, text: "Latent learning" }
+      - { id: d, text: "Habituation" }
+    correct: b
+    explanation: "The cocktail party effect, studied by Cherry, shows that personally relevant information can break through selective attention."
+  - id: 5e350000-0011-4000-8000-000000000046
+    topic_id: 4ef7e237-890a-72fb-8e50-fea13736b59e
+    difficulty: 2
+    stem: "In negative reinforcement, a behaviour becomes more likely because:"
+    options:
+      - { id: a, text: "An unpleasant stimulus is removed" }
+      - { id: b, text: "A pleasant stimulus is added" }
+      - { id: c, text: "A pleasant stimulus is removed" }
+      - { id: d, text: "An unpleasant stimulus is added" }
+    correct: a
+    explanation: "Negative reinforcement strengthens behaviour by taking away an aversive stimulus; it is not the same as punishment."
+  - id: 5e350000-0011-4000-8000-000000000047
+    topic_id: 4ef7e237-890a-72fb-8e50-fea13736b59e
+    difficulty: 2
+    stem: "The Müller-Lyer illusion involves misjudging the:"
+    options:
+      - { id: a, text: "Colour of lines" }
+      - { id: b, text: "Speed of a moving object" }
+      - { id: c, text: "Depth of a surface" }
+      - { id: d, text: "Length of lines" }
+    correct: d
+    explanation: "Two equal lines look unequal because of the inward or outward pointing fins at their ends."
+  - id: 5e350000-0011-4000-8000-000000000048
+    topic_id: 4ef7e237-890a-72fb-8e50-fea13736b59e
+    difficulty: 3
+    stem: "The levels of processing model of memory was proposed by:"
+    options:
+      - { id: a, text: "Atkinson and Shiffrin" }
+      - { id: b, text: "Craik and Lockhart" }
+      - { id: c, text: "Baddeley and Hitch" }
+      - { id: d, text: "Tulving and Schacter" }
+    correct: b
+    explanation: "Craik and Lockhart (1972) argued that deeper, meaning-based processing produces stronger memory traces."
+  - id: 5e350000-0011-4000-8000-000000000049
+    topic_id: 4ef7e237-890a-72fb-8e50-fea13736b59e
+    difficulty: 3
+    stem: "Which reinforcement schedule typically produces a high, steady rate of responding that resists extinction?"
+    options:
+      - { id: a, text: "Continuous reinforcement" }
+      - { id: b, text: "Fixed interval" }
+      - { id: c, text: "Variable ratio" }
+      - { id: d, text: "Extinction schedule" }
+    correct: c
+    explanation: "Because rewards come after an unpredictable number of responses, variable ratio schedules sustain steady responding."
+  - id: 5e350000-0011-4000-8000-000000000050
+    topic_id: 4ef7e237-890a-72fb-8e50-fea13736b59e
+    difficulty: 3
+    stem: "Retroactive interference occurs when:"
+    options:
+      - { id: a, text: "Old learning disrupts recall of new learning" }
+      - { id: b, text: "New learning disrupts recall of old learning" }
+      - { id: c, text: "Memory fails because of brain injury" }
+      - { id: d, text: "A cue fully restores a lost memory" }
+    correct: b
+    explanation: "In retroactive interference, material learned later makes earlier material harder to recall."
+  - id: 5e350000-0011-4000-8000-000000000051
+    topic_id: 618c72f9-aaa9-7868-853d-c254f6f5c83f
+    difficulty: 1
+    stem: "The classical ratio IQ is calculated as:"
+    options:
+      - { id: a, text: "(Chronological age / mental age) x 100" }
+      - { id: b, text: "(Mental age / chronological age) x 100" }
+      - { id: c, text: "Mental age + chronological age" }
+      - { id: d, text: "Mental age - chronological age" }
+    correct: b
+    explanation: "Ratio IQ divides mental age by chronological age and multiplies by 100."
+  - id: 5e350000-0011-4000-8000-000000000052
+    topic_id: 618c72f9-aaa9-7868-853d-c254f6f5c83f
+    difficulty: 1
+    stem: "Guilford linked creativity most closely with:"
+    options:
+      - { id: a, text: "Convergent thinking" }
+      - { id: b, text: "Rote memory" }
+      - { id: c, text: "Divergent thinking" }
+      - { id: d, text: "Deductive reasoning" }
+    correct: c
+    explanation: "Divergent thinking produces many different ideas, and Guilford saw it as central to creativity."
+  - id: 5e350000-0011-4000-8000-000000000053
+    topic_id: 618c72f9-aaa9-7868-853d-c254f6f5c83f
+    difficulty: 1
+    stem: "The 'g' factor of general intelligence was proposed by:"
+    options:
+      - { id: a, text: "Charles Spearman" }
+      - { id: b, text: "L. L. Thurstone" }
+      - { id: c, text: "Howard Gardner" }
+      - { id: d, text: "J. P. Guilford" }
+    correct: a
+    explanation: "Spearman's two-factor theory proposed a general factor g plus specific factors s."
+  - id: 5e350000-0011-4000-8000-000000000054
+    topic_id: 618c72f9-aaa9-7868-853d-c254f6f5c83f
+    difficulty: 2
+    stem: "Thurstone's theory of intelligence proposed:"
+    options:
+      - { id: a, text: "Three types of intelligence" }
+      - { id: b, text: "Eight intelligences" }
+      - { id: c, text: "One single general factor only" }
+      - { id: d, text: "Several primary mental abilities" }
+    correct: d
+    explanation: "Thurstone identified a set of primary mental abilities, such as verbal comprehension and number facility."
+  - id: 5e350000-0011-4000-8000-000000000055
+    topic_id: 618c72f9-aaa9-7868-853d-c254f6f5c83f
+    difficulty: 2
+    stem: "Howard Gardner is known for the theory of:"
+    options:
+      - { id: a, text: "Triarchic intelligence" }
+      - { id: b, text: "Multiple intelligences" }
+      - { id: c, text: "Fluid and crystallised intelligence" }
+      - { id: d, text: "Structure of intellect" }
+    correct: b
+    explanation: "Gardner proposed several relatively independent intelligences, such as linguistic, musical and bodily-kinaesthetic."
+  - id: 5e350000-0011-4000-8000-000000000056
+    topic_id: 618c72f9-aaa9-7868-853d-c254f6f5c83f
+    difficulty: 2
+    stem: "The triarchic theory of intelligence was put forward by:"
+    options:
+      - { id: a, text: "Robert Sternberg" }
+      - { id: b, text: "Raymond Cattell" }
+      - { id: c, text: "Alfred Binet" }
+      - { id: d, text: "David Wechsler" }
+    correct: a
+    explanation: "Sternberg described analytical, creative and practical aspects of intelligence."
+  - id: 5e350000-0011-4000-8000-000000000057
+    topic_id: 618c72f9-aaa9-7868-853d-c254f6f5c83f
+    difficulty: 2
+    stem: "In Cattell's theory, crystallised intelligence refers to:"
+    options:
+      - { id: a, text: "Speed of solving novel puzzles" }
+      - { id: b, text: "Inborn reflexes" }
+      - { id: c, text: "Knowledge and skills gained through experience" }
+      - { id: d, text: "Perceptual speed only" }
+    correct: c
+    explanation: "Crystallised intelligence depends on accumulated learning, while fluid intelligence handles new problems."
+  - id: 5e350000-0011-4000-8000-000000000058
+    topic_id: 618c72f9-aaa9-7868-853d-c254f6f5c83f
+    difficulty: 3
+    stem: "Difficulty seeing that a familiar object can be used in a new way is called:"
+    options:
+      - { id: a, text: "Mental set" }
+      - { id: b, text: "Insight" }
+      - { id: c, text: "Algorithmic thinking" }
+      - { id: d, text: "Functional fixedness" }
+    correct: d
+    explanation: "Duncker's candle problem is the classic example of functional fixedness."
+  - id: 5e350000-0011-4000-8000-000000000059
+    topic_id: 618c72f9-aaa9-7868-853d-c254f6f5c83f
+    difficulty: 3
+    stem: "The representativeness heuristic was described by:"
+    options:
+      - { id: a, text: "Kahneman and Tversky" }
+      - { id: b, text: "Newell and Simon" }
+      - { id: c, text: "Wason and Johnson-Laird" }
+      - { id: d, text: "Bruner and Goodnow" }
+    correct: a
+    explanation: "Kahneman and Tversky showed that people judge probability by how closely something resembles a typical case."
+  - id: 5e350000-0011-4000-8000-000000000060
+    topic_id: 618c72f9-aaa9-7868-853d-c254f6f5c83f
+    difficulty: 3
+    stem: "In Wallas's stages of creative thought, which stage follows incubation?"
+    options:
+      - { id: a, text: "Preparation" }
+      - { id: b, text: "Illumination" }
+      - { id: c, text: "Verification" }
+      - { id: d, text: "Evaluation" }
+    correct: b
+    explanation: "Wallas's order is preparation, incubation, illumination and verification."
+  - id: 5e350000-0011-4000-8000-000000000061
+    topic_id: b2f46c5d-285b-70e7-870b-713acb162a6a
+    difficulty: 1
+    stem: "The structure of personality as id, ego and superego comes from:"
+    options:
+      - { id: a, text: "Carl Rogers" }
+      - { id: b, text: "Gordon Allport" }
+      - { id: c, text: "Sigmund Freud" }
+      - { id: d, text: "Raymond Cattell" }
+    correct: c
+    explanation: "Freud's structural model divides the mind into id, ego and superego."
+  - id: 5e350000-0011-4000-8000-000000000062
+    topic_id: b2f46c5d-285b-70e7-870b-713acb162a6a
+    difficulty: 1
+    stem: "At the base of Maslow's hierarchy of needs are the:"
+    options:
+      - { id: a, text: "Esteem needs" }
+      - { id: b, text: "Safety needs" }
+      - { id: c, text: "Belongingness needs" }
+      - { id: d, text: "Physiological needs" }
+    correct: d
+    explanation: "Basic needs such as food, water and sleep form the base, followed by safety, belonging, esteem and self-actualisation."
+  - id: 5e350000-0011-4000-8000-000000000063
+    topic_id: b2f46c5d-285b-70e7-870b-713acb162a6a
+    difficulty: 1
+    stem: "The General Adaptation Syndrome describing stages of response to stress was proposed by:"
+    options:
+      - { id: a, text: "Hans Selye" }
+      - { id: b, text: "Richard Lazarus" }
+      - { id: c, text: "Walter Cannon" }
+      - { id: d, text: "Albert Ellis" }
+    correct: a
+    explanation: "Selye described the alarm, resistance and exhaustion stages."
+  - id: 5e350000-0011-4000-8000-000000000064
+    topic_id: b2f46c5d-285b-70e7-870b-713acb162a6a
+    difficulty: 2
+    stem: "Which of the following is NOT one of the Big Five personality factors?"
+    options:
+      - { id: a, text: "Openness to experience" }
+      - { id: b, text: "Agreeableness" }
+      - { id: c, text: "Conscientiousness" }
+      - { id: d, text: "Psychoticism" }
+    correct: d
+    explanation: "Psychoticism is one of Eysenck's dimensions. The Big Five are openness, conscientiousness, extraversion, agreeableness and neuroticism."
+  - id: 5e350000-0011-4000-8000-000000000065
+    topic_id: b2f46c5d-285b-70e7-870b-713acb162a6a
+    difficulty: 2
+    stem: "According to the James-Lange theory, emotion:"
+    options:
+      - { id: a, text: "Occurs before bodily changes" }
+      - { id: b, text: "Occurs at the same time as bodily changes" }
+      - { id: c, text: "Follows our perception of bodily changes" }
+      - { id: d, text: "Does not involve the body" }
+    correct: c
+    explanation: "James and Lange held that we feel afraid because we notice our body trembling or racing."
+  - id: 5e350000-0011-4000-8000-000000000066
+    topic_id: b2f46c5d-285b-70e7-870b-713acb162a6a
+    difficulty: 2
+    stem: "The Cannon-Bard theory holds that emotional feeling and bodily arousal:"
+    options:
+      - { id: a, text: "Occur separately but at the same time" }
+      - { id: b, text: "Occur one after the other, body first" }
+      - { id: c, text: "Depend only on a cognitive label" }
+      - { id: d, text: "Occur only in the spinal cord" }
+    correct: a
+    explanation: "Cannon and Bard proposed that the thalamus triggers the feeling and the bodily response together."
+  - id: 5e350000-0011-4000-8000-000000000067
+    topic_id: b2f46c5d-285b-70e7-870b-713acb162a6a
+    difficulty: 2
+    stem: "The two-factor theory of emotion (Schachter and Singer) stresses:"
+    options:
+      - { id: a, text: "Instinct and learning" }
+      - { id: b, text: "Hormones and genes" }
+      - { id: c, text: "Reward and punishment" }
+      - { id: d, text: "Physiological arousal and a cognitive label" }
+    correct: d
+    explanation: "In this theory the emotion we feel depends on arousal plus how we interpret the situation."
+  - id: 5e350000-0011-4000-8000-000000000068
+    topic_id: b2f46c5d-285b-70e7-870b-713acb162a6a
+    difficulty: 3
+    stem: "The need for achievement (n Ach) was studied extensively by:"
+    options:
+      - { id: a, text: "David McClelland" }
+      - { id: b, text: "Clark Hull" }
+      - { id: c, text: "Victor Vroom" }
+      - { id: d, text: "Frederick Herzberg" }
+    correct: a
+    explanation: "McClelland studied achievement, affiliation and power motives."
+  - id: 5e350000-0011-4000-8000-000000000069
+    topic_id: b2f46c5d-285b-70e7-870b-713acb162a6a
+    difficulty: 3
+    stem: "A student who handles exam stress by drawing up a revision timetable is mainly using:"
+    options:
+      - { id: a, text: "Denial" }
+      - { id: b, text: "Problem-focused coping" }
+      - { id: c, text: "Emotion-focused coping" }
+      - { id: d, text: "Repression" }
+    correct: b
+    explanation: "Lazarus and Folkman call actions that tackle the source of stress problem-focused coping."
+  - id: 5e350000-0011-4000-8000-000000000070
+    topic_id: b2f46c5d-285b-70e7-870b-713acb162a6a
+    difficulty: 3
+    stem: "In Herzberg's two-factor theory, which is a motivator rather than a hygiene factor?"
+    options:
+      - { id: a, text: "Salary" }
+      - { id: b, text: "Working conditions" }
+      - { id: c, text: "Recognition for achievement" }
+      - { id: d, text: "Company policy" }
+    correct: c
+    explanation: "Achievement and recognition are motivators; salary, conditions and policy are hygiene factors."
+  - id: 5e350000-0011-4000-8000-000000000071
+    topic_id: a81dc3da-6e61-73c2-8e18-7f110cae8743
+    difficulty: 1
+    stem: "Experiments on conformity using judgements of line lengths were carried out by:"
+    options:
+      - { id: a, text: "Stanley Milgram" }
+      - { id: b, text: "Solomon Asch" }
+      - { id: c, text: "Philip Zimbardo" }
+      - { id: d, text: "Leon Festinger" }
+    correct: b
+    explanation: "Asch showed that many people gave a clearly wrong answer to agree with a unanimous group."
+  - id: 5e350000-0011-4000-8000-000000000072
+    topic_id: a81dc3da-6e61-73c2-8e18-7f110cae8743
+    difficulty: 1
+    stem: "Classic electric-shock studies of obedience to authority were done by:"
+    options:
+      - { id: a, text: "Solomon Asch" }
+      - { id: b, text: "Muzafer Sherif" }
+      - { id: c, text: "Stanley Milgram" }
+      - { id: d, text: "Albert Bandura" }
+    correct: c
+    explanation: "Milgram's studies showed that many ordinary people obeyed instructions to give what they believed were painful shocks."
+  - id: 5e350000-0011-4000-8000-000000000073
+    topic_id: a81dc3da-6e61-73c2-8e18-7f110cae8743
+    difficulty: 1
+    stem: "A stereotype is best described as:"
+    options:
+      - { id: a, text: "A generalised belief about members of a group" }
+      - { id: b, text: "A violent act toward a group" }
+      - { id: c, text: "A law against discrimination" }
+      - { id: d, text: "A group's shared goal" }
+    correct: a
+    explanation: "A stereotype is a fixed belief about a group; prejudice is the attitude and discrimination is the behaviour."
+  - id: 5e350000-0011-4000-8000-000000000074
+    topic_id: a81dc3da-6e61-73c2-8e18-7f110cae8743
+    difficulty: 2
+    stem: "The theory of cognitive dissonance was proposed by:"
+    options:
+      - { id: a, text: "Fritz Heider" }
+      - { id: b, text: "Daryl Bem" }
+      - { id: c, text: "Carl Hovland" }
+      - { id: d, text: "Leon Festinger" }
+    correct: d
+    explanation: "Festinger proposed that people feel discomfort when beliefs and actions conflict and try to reduce it."
+  - id: 5e350000-0011-4000-8000-000000000075
+    topic_id: a81dc3da-6e61-73c2-8e18-7f110cae8743
+    difficulty: 2
+    stem: "The bystander effect, studied by Darley and Latané, is mainly explained by:"
+    options:
+      - { id: a, text: "Deindividuation" }
+      - { id: b, text: "Diffusion of responsibility" }
+      - { id: c, text: "Social loafing" }
+      - { id: d, text: "Reactance" }
+    correct: b
+    explanation: "With more onlookers, each person feels less personally responsible for helping."
+  - id: 5e350000-0011-4000-8000-000000000076
+    topic_id: a81dc3da-6e61-73c2-8e18-7f110cae8743
+    difficulty: 2
+    stem: "The fundamental attribution error is the tendency to:"
+    options:
+      - { id: a, text: "Overestimate the role of the situation in others' behaviour" }
+      - { id: b, text: "Blame ourselves for everything" }
+      - { id: c, text: "Overestimate personality and underestimate the situation in others' behaviour" }
+      - { id: d, text: "Ignore all causes of behaviour" }
+    correct: c
+    explanation: "We tend to explain other people's actions by their traits and to underrate situational pressures."
+  - id: 5e350000-0011-4000-8000-000000000077
+    topic_id: a81dc3da-6e61-73c2-8e18-7f110cae8743
+    difficulty: 2
+    stem: "Social facilitation, the improved performance of well-learned tasks in front of others, was explained by:"
+    options:
+      - { id: a, text: "Robert Zajonc" }
+      - { id: b, text: "Irving Janis" }
+      - { id: c, text: "Gordon Allport" }
+      - { id: d, text: "Kurt Lewin" }
+    correct: a
+    explanation: "Zajonc argued that an audience raises arousal, which strengthens dominant responses."
+  - id: 5e350000-0011-4000-8000-000000000078
+    topic_id: a81dc3da-6e61-73c2-8e18-7f110cae8743
+    difficulty: 3
+    stem: "Allport's contact hypothesis suggests that prejudice between groups can be reduced by:"
+    options:
+      - { id: a, text: "Keeping groups separate" }
+      - { id: b, text: "Contact under equal status and shared goals" }
+      - { id: c, text: "Punishing prejudiced people" }
+      - { id: d, text: "Increasing competition for resources" }
+    correct: b
+    explanation: "Contact helps most when groups have equal status, common goals, cooperation and institutional support."
+  - id: 5e350000-0011-4000-8000-000000000079
+    topic_id: a81dc3da-6e61-73c2-8e18-7f110cae8743
+    difficulty: 3
+    stem: "The term 'groupthink', where a cohesive group's desire for harmony overrides realistic appraisal, was coined by:"
+    options:
+      - { id: a, text: "Irving Janis" }
+      - { id: b, text: "Solomon Asch" }
+      - { id: c, text: "Muzafer Sherif" }
+      - { id: d, text: "Kurt Lewin" }
+    correct: a
+    explanation: "Janis used the Bay of Pigs decision as an example of groupthink."
+  - id: 5e350000-0011-4000-8000-000000000080
+    topic_id: a81dc3da-6e61-73c2-8e18-7f110cae8743
+    difficulty: 3
+    stem: "Balance theory of attitude change, which deals with the person (P), other (O) and object (X), was proposed by:"
+    options:
+      - { id: a, text: "Leon Festinger" }
+      - { id: b, text: "Charles Osgood" }
+      - { id: c, text: "Muzafer Sherif" }
+      - { id: d, text: "Fritz Heider" }
+    correct: d
+    explanation: "Heider's P-O-X triad holds that people prefer balanced relations among their attitudes."
+  - id: 5e350000-0011-4000-8000-000000000081
+    topic_id: 13ff8dbb-24a9-7442-8785-10e7f2d5d442
+    difficulty: 1
+    stem: "In Erikson's theory, the first psychosocial stage of infancy is:"
+    options:
+      - { id: a, text: "Trust versus mistrust" }
+      - { id: b, text: "Autonomy versus shame" }
+      - { id: c, text: "Initiative versus guilt" }
+      - { id: d, text: "Industry versus inferiority" }
+    correct: a
+    explanation: "In the first year infants develop basic trust if caregivers are reliable."
+  - id: 5e350000-0011-4000-8000-000000000082
+    topic_id: 13ff8dbb-24a9-7442-8785-10e7f2d5d442
+    difficulty: 1
+    stem: "The 'Strange Situation' procedure is used to study:"
+    options:
+      - { id: a, text: "Moral reasoning" }
+      - { id: b, text: "Infant attachment" }
+      - { id: c, text: "Language acquisition" }
+      - { id: d, text: "Memory in old age" }
+    correct: b
+    explanation: "Mary Ainsworth used it to classify the attachment styles of infants."
+  - id: 5e350000-0011-4000-8000-000000000083
+    topic_id: 13ff8dbb-24a9-7442-8785-10e7f2d5d442
+    difficulty: 1
+    stem: "The last stage in Piaget's theory of cognitive development is the:"
+    options:
+      - { id: a, text: "Sensorimotor stage" }
+      - { id: b, text: "Preoperational stage" }
+      - { id: c, text: "Formal operational stage" }
+      - { id: d, text: "Concrete operational stage" }
+    correct: c
+    explanation: "The formal operational stage, from about 11 or 12 years, brings abstract and hypothetical reasoning."
+  - id: 5e350000-0011-4000-8000-000000000084
+    topic_id: 13ff8dbb-24a9-7442-8785-10e7f2d5d442
+    difficulty: 2
+    stem: "Bandura's Bobo doll study demonstrated:"
+    options:
+      - { id: a, text: "Classical conditioning" }
+      - { id: b, text: "Latent learning" }
+      - { id: c, text: "Trial-and-error learning" }
+      - { id: d, text: "Learning by observing a model" }
+    correct: d
+    explanation: "Children who watched an adult act aggressively toward the doll later imitated that behaviour."
+  - id: 5e350000-0011-4000-8000-000000000085
+    topic_id: 13ff8dbb-24a9-7442-8785-10e7f2d5d442
+    difficulty: 2
+    stem: "Systematic desensitisation, used to treat phobias, was developed by:"
+    options:
+      - { id: a, text: "Joseph Wolpe" }
+      - { id: b, text: "Aaron Beck" }
+      - { id: c, text: "Carl Rogers" }
+      - { id: d, text: "Fritz Perls" }
+    correct: a
+    explanation: "Wolpe paired relaxation with a graded hierarchy of feared situations."
+  - id: 5e350000-0011-4000-8000-000000000086
+    topic_id: 13ff8dbb-24a9-7442-8785-10e7f2d5d442
+    difficulty: 2
+    stem: "Client-centred therapy was developed by:"
+    options:
+      - { id: a, text: "Sigmund Freud" }
+      - { id: b, text: "Albert Ellis" }
+      - { id: c, text: "Carl Rogers" }
+      - { id: d, text: "B. F. Skinner" }
+    correct: c
+    explanation: "Rogers stressed empathy, genuineness and unconditional positive regard from the therapist."
+  - id: 5e350000-0011-4000-8000-000000000087
+    topic_id: 13ff8dbb-24a9-7442-8785-10e7f2d5d442
+    difficulty: 2
+    stem: "Albert Ellis's Rational Emotive Behaviour Therapy uses the ABC model, in which B stands for:"
+    options:
+      - { id: a, text: "Behaviour" }
+      - { id: b, text: "Brain" }
+      - { id: c, text: "Biology" }
+      - { id: d, text: "Beliefs" }
+    correct: d
+    explanation: "A is the activating event, B the person's beliefs about it and C the emotional consequence."
+  - id: 5e350000-0011-4000-8000-000000000088
+    topic_id: 13ff8dbb-24a9-7442-8785-10e7f2d5d442
+    difficulty: 3
+    stem: "Cognitive therapy for depression was developed mainly by:"
+    options:
+      - { id: a, text: "Albert Bandura" }
+      - { id: b, text: "Aaron Beck" }
+      - { id: c, text: "Joseph Wolpe" }
+      - { id: d, text: "Viktor Frankl" }
+    correct: b
+    explanation: "Beck helped patients identify and challenge negative automatic thoughts."
+  - id: 5e350000-0011-4000-8000-000000000089
+    topic_id: 13ff8dbb-24a9-7442-8785-10e7f2d5d442
+    difficulty: 3
+    stem: "In Erikson's theory, the main task of adolescence is:"
+    options:
+      - { id: a, text: "Intimacy versus isolation" }
+      - { id: b, text: "Generativity versus stagnation" }
+      - { id: c, text: "Identity versus role confusion" }
+      - { id: d, text: "Integrity versus despair" }
+    correct: c
+    explanation: "Adolescents work out who they are and where they are heading."
+  - id: 5e350000-0011-4000-8000-000000000090
+    topic_id: 13ff8dbb-24a9-7442-8785-10e7f2d5d442
+    difficulty: 3
+    stem: "Free association is a core technique of:"
+    options:
+      - { id: a, text: "Psychoanalysis" }
+      - { id: b, text: "Behaviour therapy" }
+      - { id: c, text: "Gestalt therapy" }
+      - { id: d, text: "Cognitive therapy" }
+    correct: a
+    explanation: "In free association the patient says whatever comes to mind, so the analyst can uncover unconscious material."
+  - id: 5e350000-0011-4000-8000-000000000091
+    topic_id: 3132f9a5-df26-726f-8727-aec222789b67
+    difficulty: 1
+    stem: "Positive psychology mainly studies:"
+    options:
+      - { id: a, text: "Only mental disorders" }
+      - { id: b, text: "Animal instincts" }
+      - { id: c, text: "Brain injuries" }
+      - { id: d, text: "Strengths, well-being and flourishing" }
+    correct: d
+    explanation: "Positive psychology focuses on what helps individuals and communities thrive."
+  - id: 5e350000-0011-4000-8000-000000000092
+    topic_id: 3132f9a5-df26-726f-8727-aec222789b67
+    difficulty: 1
+    stem: "Health psychology examines:"
+    options:
+      - { id: a, text: "How psychological and behavioural factors affect health and illness" }
+      - { id: b, text: "Only the design of hospitals" }
+      - { id: c, text: "Drug manufacture" }
+      - { id: d, text: "Surgical techniques" }
+    correct: a
+    explanation: "It studies topics such as stress, health behaviour and coping with illness."
+  - id: 5e350000-0011-4000-8000-000000000093
+    topic_id: 3132f9a5-df26-726f-8727-aec222789b67
+    difficulty: 1
+    stem: "Forensic psychology applies psychological knowledge to:"
+    options:
+      - { id: a, text: "Sports coaching" }
+      - { id: b, text: "Legal and criminal justice matters" }
+      - { id: c, text: "Advertising" }
+      - { id: d, text: "Agriculture" }
+    correct: b
+    explanation: "Forensic psychologists work on matters such as testimony, offender assessment and court evaluations."
+  - id: 5e350000-0011-4000-8000-000000000094
+    topic_id: 3132f9a5-df26-726f-8727-aec222789b67
+    difficulty: 2
+    stem: "In Seligman's PERMA model, the letter 'M' stands for:"
+    options:
+      - { id: a, text: "Money" }
+      - { id: b, text: "Motivation" }
+      - { id: c, text: "Meaning" }
+      - { id: d, text: "Memory" }
+    correct: c
+    explanation: "PERMA stands for positive emotion, engagement, relationships, meaning and accomplishment."
+  - id: 5e350000-0011-4000-8000-000000000095
+    topic_id: 3132f9a5-df26-726f-8727-aec222789b67
+    difficulty: 2
+    stem: "Mindfulness-Based Stress Reduction (MBSR) was developed by:"
+    options:
+      - { id: a, text: "Aaron Beck" }
+      - { id: b, text: "Martin Seligman" }
+      - { id: c, text: "Albert Ellis" }
+      - { id: d, text: "Jon Kabat-Zinn" }
+    correct: d
+    explanation: "Kabat-Zinn created the eight-week MBSR programme at the University of Massachusetts."
+  - id: 5e350000-0011-4000-8000-000000000096
+    topic_id: 3132f9a5-df26-726f-8727-aec222789b67
+    difficulty: 2
+    stem: "The Hawthorne studies of worker productivity are associated with:"
+    options:
+      - { id: a, text: "Elton Mayo" }
+      - { id: b, text: "Frederick Taylor" }
+      - { id: c, text: "Kurt Lewin" }
+      - { id: d, text: "Douglas McGregor" }
+    correct: a
+    explanation: "Mayo and colleagues found that attention and social factors affected output in the Hawthorne works."
+  - id: 5e350000-0011-4000-8000-000000000097
+    topic_id: 3132f9a5-df26-726f-8727-aec222789b67
+    difficulty: 2
+    stem: "Functional MRI (fMRI) studies brain activity by measuring changes in:"
+    options:
+      - { id: a, text: "Blood oxygen level" }
+      - { id: b, text: "Skin temperature" }
+      - { id: c, text: "Heartbeat" }
+      - { id: d, text: "Eye movements" }
+    correct: a
+    explanation: "fMRI detects the blood-oxygen-level-dependent (BOLD) signal as an indirect sign of neural activity."
+  - id: 5e350000-0011-4000-8000-000000000098
+    topic_id: 3132f9a5-df26-726f-8727-aec222789b67
+    difficulty: 3
+    stem: "The concept of 'flow', a state of complete absorption in an activity, was developed by:"
+    options:
+      - { id: a, text: "Abraham Maslow" }
+      - { id: b, text: "Mihaly Csikszentmihalyi" }
+      - { id: c, text: "Daniel Goleman" }
+      - { id: d, text: "Albert Bandura" }
+    correct: b
+    explanation: "Csikszentmihalyi described flow as a state of deep engagement when challenge matches skill."
+  - id: 5e350000-0011-4000-8000-000000000099
+    topic_id: 3132f9a5-df26-726f-8727-aec222789b67
+    difficulty: 3
+    stem: "Which of the following is a dimension of Ryff's model of psychological well-being?"
+    options:
+      - { id: a, text: "Neuroticism" }
+      - { id: b, text: "Social desirability" }
+      - { id: c, text: "Purpose in life" }
+      - { id: d, text: "Locus of control" }
+    correct: c
+    explanation: "Ryff's six dimensions are autonomy, environmental mastery, personal growth, positive relations, purpose in life and self-acceptance."
+  - id: 5e350000-0011-4000-8000-000000000100
+    topic_id: 3132f9a5-df26-726f-8727-aec222789b67
+    difficulty: 3
+    stem: "In community mental health, primary prevention aims to:"
+    options:
+      - { id: a, text: "Reduce the number of new cases of a disorder" }
+      - { id: b, text: "Treat people already seriously ill" }
+      - { id: c, text: "Rehabilitate after long hospital stays" }
+      - { id: d, text: "Detect only advanced cases" }
+    correct: a
+    explanation: "Primary prevention acts before a disorder develops, which lowers its incidence."
+  - id: 5e350000-0011-4000-8000-000000000101
+    topic_id: b293e441-30e9-7807-8125-68e1701797cf
+    difficulty: 1
+    stem: "Who coined the term 'sociology'?"
+    options:
+      - { id: a, text: "Herbert Spencer" }
+      - { id: b, text: "Auguste Comte" }
+      - { id: c, text: "Karl Marx" }
+      - { id: d, text: "Max Weber" }
+    correct: b
+    explanation: "Comte introduced the word in the nineteenth century for the scientific study of society."
+  - id: 5e350000-0011-4000-8000-000000000102
+    topic_id: b293e441-30e9-7807-8125-68e1701797cf
+    difficulty: 1
+    stem: "The study 'Suicide' (1897) was written by:"
+    options:
+      - { id: a, text: "Émile Durkheim" }
+      - { id: b, text: "Max Weber" }
+      - { id: c, text: "Talcott Parsons" }
+      - { id: d, text: "Georg Simmel" }
+    correct: a
+    explanation: "Durkheim used suicide rates to show that social facts explain individual behaviour."
+  - id: 5e350000-0011-4000-8000-000000000103
+    topic_id: b293e441-30e9-7807-8125-68e1701797cf
+    difficulty: 1
+    stem: "'The Protestant Ethic and the Spirit of Capitalism' was written by:"
+    options:
+      - { id: a, text: "Karl Marx" }
+      - { id: b, text: "Émile Durkheim" }
+      - { id: c, text: "Max Weber" }
+      - { id: d, text: "Auguste Comte" }
+    correct: c
+    explanation: "Weber linked certain Protestant beliefs to the rise of modern rational capitalism."
+  - id: 5e350000-0011-4000-8000-000000000104
+    topic_id: b293e441-30e9-7807-8125-68e1701797cf
+    difficulty: 2
+    stem: "In Marxist theory, the class that owns the means of production under capitalism is the:"
+    options:
+      - { id: a, text: "Proletariat" }
+      - { id: b, text: "Peasantry" }
+      - { id: c, text: "Lumpenproletariat" }
+      - { id: d, text: "Bourgeoisie" }
+    correct: d
+    explanation: "Marx called the owners of capital the bourgeoisie and the wage workers the proletariat."
+  - id: 5e350000-0011-4000-8000-000000000105
+    topic_id: b293e441-30e9-7807-8125-68e1701797cf
+    difficulty: 2
+    stem: "The distinction between manifest and latent functions was made by:"
+    options:
+      - { id: a, text: "Radcliffe-Brown" }
+      - { id: b, text: "Robert K. Merton" }
+      - { id: c, text: "Bronisław Malinowski" }
+      - { id: d, text: "Erving Goffman" }
+    correct: b
+    explanation: "Merton separated intended, recognised functions (manifest) from unintended, unrecognised ones (latent)."
+  - id: 5e350000-0011-4000-8000-000000000106
+    topic_id: b293e441-30e9-7807-8125-68e1701797cf
+    difficulty: 2
+    stem: "Parsons's AGIL scheme stands for adaptation, goal attainment, integration and:"
+    options:
+      - { id: a, text: "Legitimation" }
+      - { id: b, text: "Latency" }
+      - { id: c, text: "Liberation" }
+      - { id: d, text: "Labour" }
+    correct: b
+    explanation: "Latency, also called pattern maintenance, is the fourth functional requirement in Parsons's scheme."
+  - id: 5e350000-0011-4000-8000-000000000107
+    topic_id: b293e441-30e9-7807-8125-68e1701797cf
+    difficulty: 2
+    stem: "The idea of the 'looking-glass self' comes from:"
+    options:
+      - { id: a, text: "Charles Horton Cooley" }
+      - { id: b, text: "Karl Marx" }
+      - { id: c, text: "Vilfredo Pareto" }
+      - { id: d, text: "Auguste Comte" }
+    correct: a
+    explanation: "Cooley argued that our self-image forms through how we imagine others see us."
+  - id: 5e350000-0011-4000-8000-000000000108
+    topic_id: b293e441-30e9-7807-8125-68e1701797cf
+    difficulty: 3
+    stem: "Durkheim used the term 'anomie' for a condition of:"
+    options:
+      - { id: a, text: "Strong group solidarity" }
+      - { id: b, text: "Rational bureaucracy" }
+      - { id: c, text: "Class consciousness" }
+      - { id: d, text: "Normlessness" }
+    correct: d
+    explanation: "Anomie describes a breakdown of social norms that leaves individuals without clear guidance."
+  - id: 5e350000-0011-4000-8000-000000000109
+    topic_id: b293e441-30e9-7807-8125-68e1701797cf
+    difficulty: 3
+    stem: "The theory of structuration, linking structure and agency, is associated with:"
+    options:
+      - { id: a, text: "Anthony Giddens" }
+      - { id: b, text: "Louis Althusser" }
+      - { id: c, text: "Talcott Parsons" }
+      - { id: d, text: "Claude Lévi-Strauss" }
+    correct: a
+    explanation: "Giddens argued that social structures are produced and reproduced through everyday human action."
+  - id: 5e350000-0011-4000-8000-000000000110
+    topic_id: b293e441-30e9-7807-8125-68e1701797cf
+    difficulty: 3
+    stem: "The concept of 'cultural capital' is most closely associated with:"
+    options:
+      - { id: a, text: "Pierre Bourdieu" }
+      - { id: b, text: "Michel Foucault" }
+      - { id: c, text: "Jürgen Habermas" }
+      - { id: d, text: "Herbert Blumer" }
+    correct: a
+    explanation: "Bourdieu used cultural capital for knowledge, tastes and credentials that help people gain advantage in society."
+  - id: 5e350000-0011-4000-8000-000000000111
+    topic_id: 274248ba-7e5c-7265-858a-dccbaa694823
+    difficulty: 1
+    stem: "A set of written questions given to respondents to collect data is called a:"
+    options:
+      - { id: a, text: "Case study" }
+      - { id: b, text: "Questionnaire" }
+      - { id: c, text: "Census" }
+      - { id: d, text: "Sample" }
+    correct: b
+    explanation: "A questionnaire is a written list of questions that respondents fill in themselves."
+  - id: 5e350000-0011-4000-8000-000000000112
+    topic_id: 274248ba-7e5c-7265-858a-dccbaa694823
+    difficulty: 1
+    stem: "In participant observation the researcher:"
+    options:
+      - { id: a, text: "Sends a postal survey" }
+      - { id: b, text: "Studies only official records" }
+      - { id: c, text: "Joins the group and observes it from within" }
+      - { id: d, text: "Uses only statistical tables" }
+    correct: c
+    explanation: "The researcher takes part in the group's life while recording what happens."
+  - id: 5e350000-0011-4000-8000-000000000114
+    topic_id: 274248ba-7e5c-7265-858a-dccbaa694823
+    difficulty: 2
+    stem: "A case study is an:"
+    options:
+      - { id: a, text: "In-depth study of a single unit such as a village or family" }
+      - { id: b, text: "Analysis of random numbers" }
+      - { id: c, text: "Experiment in a laboratory only" }
+      - { id: d, text: "Review of census tables only" }
+    correct: a
+    explanation: "A case study looks closely at one case in its full context."
+  - id: 5e350000-0011-4000-8000-000000000115
+    topic_id: 274248ba-7e5c-7265-858a-dccbaa694823
+    difficulty: 2
+    stem: "In simple random sampling:"
+    options:
+      - { id: a, text: "The researcher picks convenient people" }
+      - { id: b, text: "Each unit has an equal chance of selection" }
+      - { id: c, text: "Respondents refer other respondents" }
+      - { id: d, text: "Only volunteers are included" }
+    correct: b
+    explanation: "Equal chance of selection is what makes the sample random."
+  - id: 5e350000-0011-4000-8000-000000000116
+    topic_id: 274248ba-7e5c-7265-858a-dccbaa694823
+    difficulty: 2
+    stem: "Snowball sampling is useful when:"
+    options:
+      - { id: a, text: "A complete list of the population exists" }
+      - { id: b, text: "The population is very large and uniform" }
+      - { id: c, text: "Members of a hidden group are hard to find" }
+      - { id: d, text: "A census is planned" }
+    correct: c
+    explanation: "Each respondent refers the researcher to others, which helps reach hard-to-find groups."
+  - id: 5e350000-0011-4000-8000-000000000117
+    topic_id: 274248ba-7e5c-7265-858a-dccbaa694823
+    difficulty: 2
+    stem: "Modern fieldwork-based ethnography was pioneered by the anthropologist:"
+    options:
+      - { id: a, text: "Herbert Spencer" }
+      - { id: b, text: "Auguste Comte" }
+      - { id: c, text: "Vilfredo Pareto" }
+      - { id: d, text: "Bronisław Malinowski" }
+    correct: d
+    explanation: "Malinowski's long stay among the Trobriand Islanders set the model for participant fieldwork."
+  - id: 5e350000-0011-4000-8000-000000000118
+    topic_id: 274248ba-7e5c-7265-858a-dccbaa694823
+    difficulty: 3
+    stem: "Using more than one method or data source to study the same problem is called:"
+    options:
+      - { id: a, text: "Triangulation" }
+      - { id: b, text: "Randomisation" }
+      - { id: c, text: "Standardisation" }
+      - { id: d, text: "Stratification" }
+    correct: a
+    explanation: "Triangulation cross-checks findings from different methods to improve confidence in them."
+  - id: 5e350000-0011-4000-8000-000000000119
+    topic_id: 274248ba-7e5c-7265-858a-dccbaa694823
+    difficulty: 3
+    stem: "Weber's concept of 'Verstehen' refers to:"
+    options:
+      - { id: a, text: "Counting social facts" }
+      - { id: b, text: "Interpretive understanding of the meaning of action" }
+      - { id: c, text: "Statistical prediction" }
+      - { id: d, text: "Random selection" }
+    correct: b
+    explanation: "Verstehen means understanding social action by grasping the meanings actors give it."
+  - id: 5e350000-0011-4000-8000-000000000120
+    topic_id: 274248ba-7e5c-7265-858a-dccbaa694823
+    difficulty: 3
+    stem: "The Bogardus scale is used to measure:"
+    options:
+      - { id: a, text: "Intelligence" }
+      - { id: b, text: "Income inequality" }
+      - { id: c, text: "Social distance" }
+      - { id: d, text: "Population growth" }
+    correct: c
+    explanation: "The Bogardus social distance scale measures how close a person is willing to be to members of other groups."
+  - id: 5e350000-0011-4000-8000-000000000121
+    topic_id: b4d482e3-3339-759e-8e74-e2bcedd47ecf
+    difficulty: 1
+    stem: "The division of society into ranked layers such as castes or classes is called:"
+    options:
+      - { id: a, text: "Socialisation" }
+      - { id: b, text: "Assimilation" }
+      - { id: c, text: "Acculturation" }
+      - { id: d, text: "Social stratification" }
+    correct: d
+    explanation: "Stratification is the hierarchical ranking of groups in a society."
+  - id: 5e350000-0011-4000-8000-000000000122
+    topic_id: b4d482e3-3339-759e-8e74-e2bcedd47ecf
+    difficulty: 1
+    stem: "Caste, which a person is born into, is an example of an:"
+    options:
+      - { id: a, text: "Ascribed status" }
+      - { id: b, text: "Achieved status" }
+      - { id: c, text: "Earned status" }
+      - { id: d, text: "Voluntary status" }
+    correct: a
+    explanation: "An ascribed status is assigned by birth, while an achieved status is gained by effort."
+  - id: 5e350000-0011-4000-8000-000000000123
+    topic_id: b4d482e3-3339-759e-8e74-e2bcedd47ecf
+    difficulty: 1
+    stem: "In sociology, a 'role' is:"
+    options:
+      - { id: a, text: "A person's income" }
+      - { id: b, text: "A type of law" }
+      - { id: c, text: "The behaviour expected of someone holding a status" }
+      - { id: d, text: "A kind of group" }
+    correct: c
+    explanation: "A status is a position, and the role is the set of behaviours expected of its holder."
+  - id: 5e350000-0011-4000-8000-000000000124
+    topic_id: b4d482e3-3339-759e-8e74-e2bcedd47ecf
+    difficulty: 2
+    stem: "'Sanskritisation' was a term introduced by:"
+    options:
+      - { id: a, text: "A. R. Desai" }
+      - { id: b, text: "G. S. Ghurye" }
+      - { id: c, text: "Louis Dumont" }
+      - { id: d, text: "M. N. Srinivas" }
+    correct: d
+    explanation: "Srinivas used the term for lower groups adopting the practices of higher castes to rise in status."
+  - id: 5e350000-0011-4000-8000-000000000125
+    topic_id: b4d482e3-3339-759e-8e74-e2bcedd47ecf
+    difficulty: 2
+    stem: "The term 'primary group' was introduced by:"
+    options:
+      - { id: a, text: "Charles Horton Cooley" }
+      - { id: b, text: "Max Weber" }
+      - { id: c, text: "Emile Durkheim" }
+      - { id: d, text: "Karl Marx" }
+    correct: a
+    explanation: "Cooley described primary groups, like the family, as marked by close, face-to-face and lasting ties."
+  - id: 5e350000-0011-4000-8000-000000000126
+    topic_id: b4d482e3-3339-759e-8e74-e2bcedd47ecf
+    difficulty: 2
+    stem: "William Graham Sumner distinguished between:"
+    options:
+      - { id: a, text: "Caste and class" }
+      - { id: b, text: "Folkways and mores" }
+      - { id: c, text: "Status and role" }
+      - { id: d, text: "Rural and urban" }
+    correct: b
+    explanation: "Folkways are everyday customs, while mores carry strong moral weight."
+  - id: 5e350000-0011-4000-8000-000000000127
+    topic_id: b4d482e3-3339-759e-8e74-e2bcedd47ecf
+    difficulty: 2
+    stem: "Socialisation is best defined as the process by which:"
+    options:
+      - { id: a, text: "Individuals learn the norms and values of their society" }
+      - { id: b, text: "People migrate to cities" }
+      - { id: c, text: "Groups compete for resources" }
+      - { id: d, text: "Laws are made" }
+    correct: a
+    explanation: "Through socialisation people learn the culture, roles and expectations of their society."
+  - id: 5e350000-0011-4000-8000-000000000128
+    topic_id: b4d482e3-3339-759e-8e74-e2bcedd47ecf
+    difficulty: 3
+    stem: "The idea of 'cultural lag' was put forward by:"
+    options:
+      - { id: a, text: "Robert Redfield" }
+      - { id: b, text: "Ralph Linton" }
+      - { id: c, text: "William F. Ogburn" }
+      - { id: d, text: "Edward Tylor" }
+    correct: c
+    explanation: "Ogburn argued that non-material culture, such as norms, adapts more slowly than material culture, such as technology."
+  - id: 5e350000-0011-4000-8000-000000000129
+    topic_id: b4d482e3-3339-759e-8e74-e2bcedd47ecf
+    difficulty: 3
+    stem: "The terms 'Gemeinschaft' and 'Gesellschaft' were used by:"
+    options:
+      - { id: a, text: "Ferdinand Tönnies" }
+      - { id: b, text: "Georg Simmel" }
+      - { id: c, text: "Karl Marx" }
+      - { id: d, text: "Herbert Spencer" }
+    correct: a
+    explanation: "Tönnies contrasted community (Gemeinschaft) with association (Gesellschaft)."
+  - id: 5e350000-0011-4000-8000-000000000130
+    topic_id: b4d482e3-3339-759e-8e74-e2bcedd47ecf
+    difficulty: 3
+    stem: "Durkheim linked 'organic solidarity' mainly with societies that have:"
+    options:
+      - { id: a, text: "Little division of labour" }
+      - { id: b, text: "No shared norms" }
+      - { id: c, text: "Only kin-based groups" }
+      - { id: d, text: "A complex division of labour" }
+    correct: d
+    explanation: "In modern societies people depend on each other's specialised work, which produces organic solidarity."
+  - id: 5e350000-0011-4000-8000-000000000131
+    topic_id: 4160075b-1726-7fda-8c84-cb82ba873eb9
+    difficulty: 1
+    stem: "The Census of India is conducted:"
+    options:
+      - { id: a, text: "Every year" }
+      - { id: b, text: "Every ten years" }
+      - { id: c, text: "Every five years" }
+      - { id: d, text: "Every twenty years" }
+    correct: b
+    explanation: "India has held a decennial census since 1881."
+  - id: 5e350000-0011-4000-8000-000000000132
+    topic_id: 4160075b-1726-7fda-8c84-cb82ba873eb9
+    difficulty: 1
+    stem: "The Green Revolution in India in the 1960s mainly involved:"
+    options:
+      - { id: a, text: "High-yielding varieties of wheat and rice" }
+      - { id: b, text: "Nationalising banks" }
+      - { id: c, text: "Setting up steel plants" }
+      - { id: d, text: "Land ceilings only" }
+    correct: a
+    explanation: "High-yielding seeds, fertiliser and irrigation raised wheat and rice output."
+  - id: 5e350000-0011-4000-8000-000000000133
+    topic_id: 4160075b-1726-7fda-8c84-cb82ba873eb9
+    difficulty: 1
+    stem: "Urbanisation refers to:"
+    options:
+      - { id: a, text: "A fall in the number of towns" }
+      - { id: b, text: "Return of people to villages" }
+      - { id: c, text: "An increase in the share of population living in towns and cities" }
+      - { id: d, text: "Growth of forests" }
+    correct: c
+    explanation: "Urbanisation is the rising proportion of people living in urban areas."
+  - id: 5e350000-0011-4000-8000-000000000134
+    topic_id: 4160075b-1726-7fda-8c84-cb82ba873eb9
+    difficulty: 2
+    stem: "The jajmani system describes:"
+    options:
+      - { id: a, text: "Land tax collection" }
+      - { id: b, text: "A cooperative bank" }
+      - { id: c, text: "A form of tribal council" }
+      - { id: d, text: "Hereditary exchange of goods and services between castes in villages" }
+    correct: d
+    explanation: "Under jajmani, service castes provided goods and services to patron families, often for grain or other payment in kind."
+  - id: 5e350000-0011-4000-8000-000000000135
+    topic_id: 4160075b-1726-7fda-8c84-cb82ba873eb9
+    difficulty: 2
+    stem: "The abolition of zamindari after independence was part of:"
+    options:
+      - { id: a, text: "Industrial policy" }
+      - { id: b, text: "Land reforms" }
+      - { id: c, text: "Urban planning" }
+      - { id: d, text: "Tax on services" }
+    correct: b
+    explanation: "Abolishing intermediaries like zamindars was the first step of land reforms."
+  - id: 5e350000-0011-4000-8000-000000000136
+    topic_id: 4160075b-1726-7fda-8c84-cb82ba873eb9
+    difficulty: 2
+    stem: "Panchayati Raj institutions received constitutional status through the:"
+    options:
+      - { id: a, text: "42nd Amendment" }
+      - { id: b, text: "44th Amendment" }
+      - { id: c, text: "73rd Amendment" }
+      - { id: d, text: "86th Amendment" }
+    correct: c
+    explanation: "The 73rd Constitutional Amendment Act (1992) gave Panchayati Raj institutions constitutional status."
+  - id: 5e350000-0011-4000-8000-000000000137
+    topic_id: 4160075b-1726-7fda-8c84-cb82ba873eb9
+    difficulty: 2
+    stem: "The concept of the 'dominant caste' was developed by:"
+    options:
+      - { id: a, text: "M. N. Srinivas" }
+      - { id: b, text: "Louis Dumont" }
+      - { id: c, text: "B. R. Ambedkar" }
+      - { id: d, text: "Andre Beteille" }
+    correct: a
+    explanation: "Srinivas used it for a numerically strong, land-owning caste with local political power."
+  - id: 5e350000-0011-4000-8000-000000000138
+    topic_id: 4160075b-1726-7fda-8c84-cb82ba873eb9
+    difficulty: 3
+    stem: "The concentric zone model of urban structure was proposed by:"
+    options:
+      - { id: a, text: "Harris and Ullman" }
+      - { id: b, text: "Burgess" }
+      - { id: c, text: "Homer Hoyt" }
+      - { id: d, text: "Max Weber" }
+    correct: b
+    explanation: "Ernest Burgess of the Chicago School described cities as rings spreading out from a central business district."
+  - id: 5e350000-0011-4000-8000-000000000139
+    topic_id: 4160075b-1726-7fda-8c84-cb82ba873eb9
+    difficulty: 3
+    stem: "The essay 'Urbanism as a Way of Life' was written by:"
+    options:
+      - { id: a, text: "Robert Park" }
+      - { id: b, text: "Georg Simmel" }
+      - { id: c, text: "Louis Wirth" }
+      - { id: d, text: "Ferdinand Tönnies" }
+    correct: c
+    explanation: "Wirth defined the city by large size, high density and social heterogeneity."
+  - id: 5e350000-0011-4000-8000-000000000140
+    topic_id: 4160075b-1726-7fda-8c84-cb82ba873eb9
+    difficulty: 3
+    stem: "Urban local bodies were given constitutional status by the:"
+    options:
+      - { id: a, text: "73rd Amendment" }
+      - { id: b, text: "61st Amendment" }
+      - { id: c, text: "52nd Amendment" }
+      - { id: d, text: "74th Amendment" }
+    correct: d
+    explanation: "The 74th Constitutional Amendment Act (1992) covers municipalities."
+  - id: 5e350000-0011-4000-8000-000000000141
+    topic_id: 10b61e06-0b9d-7b9c-8187-7dc5a687dee1
+    difficulty: 1
+    stem: "Which of these is one of Weber's three types of legitimate authority?"
+    options:
+      - { id: a, text: "Charismatic authority" }
+      - { id: b, text: "Military authority" }
+      - { id: c, text: "Economic authority" }
+      - { id: d, text: "Religious authority only" }
+    correct: a
+    explanation: "Weber's types are traditional, charismatic and legal-rational authority."
+  - id: 5e350000-0011-4000-8000-000000000142
+    topic_id: 10b61e06-0b9d-7b9c-8187-7dc5a687dee1
+    difficulty: 1
+    stem: "Civil society refers to:"
+    options:
+      - { id: a, text: "The army" }
+      - { id: b, text: "Voluntary associations and groups outside the state and the market" }
+      - { id: c, text: "The judiciary" }
+      - { id: d, text: "Government departments" }
+    correct: b
+    explanation: "Civil society includes NGOs, associations, unions and movements that act independently of the state."
+  - id: 5e350000-0011-4000-8000-000000000143
+    topic_id: 10b61e06-0b9d-7b9c-8187-7dc5a687dee1
+    difficulty: 1
+    stem: "A social movement is best described as:"
+    options:
+      - { id: a, text: "A random crowd" }
+      - { id: b, text: "A government department" }
+      - { id: c, text: "An organised collective effort to bring about or resist social change" }
+      - { id: d, text: "A single election" }
+    correct: c
+    explanation: "Social movements are sustained collective actions aimed at change."
+  - id: 5e350000-0011-4000-8000-000000000144
+    topic_id: 10b61e06-0b9d-7b9c-8187-7dc5a687dee1
+    difficulty: 2
+    stem: "The Chipko movement was mainly about:"
+    options:
+      - { id: a, text: "Wage increases" }
+      - { id: b, text: "Language rights" }
+      - { id: c, text: "Temple entry" }
+      - { id: d, text: "Protecting forests and trees" }
+    correct: d
+    explanation: "Villagers in the Himalayan region hugged trees to stop commercial felling."
+  - id: 5e350000-0011-4000-8000-000000000145
+    topic_id: 10b61e06-0b9d-7b9c-8187-7dc5a687dee1
+    difficulty: 2
+    stem: "Weber defined the state as the body that claims a monopoly of:"
+    options:
+      - { id: a, text: "Wealth" }
+      - { id: b, text: "The legitimate use of physical force" }
+      - { id: c, text: "Education" }
+      - { id: d, text: "Religion" }
+    correct: b
+    explanation: "Weber's well-known definition stresses a legitimate monopoly on force within a territory."
+  - id: 5e350000-0011-4000-8000-000000000146
+    topic_id: 10b61e06-0b9d-7b9c-8187-7dc5a687dee1
+    difficulty: 2
+    stem: "The concept of 'hegemony' as cultural leadership by the ruling class is associated with:"
+    options:
+      - { id: a, text: "Antonio Gramsci" }
+      - { id: b, text: "Max Weber" }
+      - { id: c, text: "Emile Durkheim" }
+      - { id: d, text: "Alexis de Tocqueville" }
+    correct: a
+    explanation: "Gramsci argued that rulers keep power partly by winning consent through culture and ideas."
+  - id: 5e350000-0011-4000-8000-000000000147
+    topic_id: 10b61e06-0b9d-7b9c-8187-7dc5a687dee1
+    difficulty: 2
+    stem: "Groups that try to influence government policy without seeking to form the government are called:"
+    options:
+      - { id: a, text: "Political parties" }
+      - { id: b, text: "Pressure groups" }
+      - { id: c, text: "Armed forces" }
+      - { id: d, text: "Election commissions" }
+    correct: b
+    explanation: "Pressure or interest groups lobby for their concerns, but they do not contest elections to govern."
+  - id: 5e350000-0011-4000-8000-000000000148
+    topic_id: 10b61e06-0b9d-7b9c-8187-7dc5a687dee1
+    difficulty: 3
+    stem: "The 'Congress system' in Indian politics was a phrase used by:"
+    options:
+      - { id: a, text: "M. N. Srinivas" }
+      - { id: b, text: "A. R. Desai" }
+      - { id: c, text: "Rajni Kothari" }
+      - { id: d, text: "Yogendra Singh" }
+    correct: c
+    explanation: "Kothari used it for the dominance of the Congress party in the decades after independence."
+  - id: 5e350000-0011-4000-8000-000000000149
+    topic_id: 10b61e06-0b9d-7b9c-8187-7dc5a687dee1
+    difficulty: 3
+    stem: "The Right to Information Act in India was passed in:"
+    options:
+      - { id: a, text: "1991" }
+      - { id: b, text: "2013" }
+      - { id: c, text: "1975" }
+      - { id: d, text: "2005" }
+    correct: d
+    explanation: "The RTI Act, 2005 lets citizens request information from public authorities."
+  - id: 5e350000-0011-4000-8000-000000000150
+    topic_id: 10b61e06-0b9d-7b9c-8187-7dc5a687dee1
+    difficulty: 3
+    stem: "Dependency theory of underdevelopment is associated with:"
+    options:
+      - { id: a, text: "Walt Rostow" }
+      - { id: b, text: "Andre Gunder Frank" }
+      - { id: c, text: "Talcott Parsons" }
+      - { id: d, text: "Herbert Spencer" }
+    correct: b
+    explanation: "Frank argued that underdevelopment results from the unequal relationship between core and peripheral economies."
+  - id: 5e350000-0011-4000-8000-000000000151
+    topic_id: b0dfaabb-2caf-7fe5-88b3-340acb3a98ac
+    difficulty: 1
+    stem: "'Das Kapital' was written by:"
+    options:
+      - { id: a, text: "Adam Smith" }
+      - { id: b, text: "Max Weber" }
+      - { id: c, text: "Karl Marx" }
+      - { id: d, text: "Emile Durkheim" }
+    correct: c
+    explanation: "Marx analysed capitalism in Capital, whose first volume appeared in 1867."
+  - id: 5e350000-0011-4000-8000-000000000152
+    topic_id: b0dfaabb-2caf-7fe5-88b3-340acb3a98ac
+    difficulty: 1
+    stem: "Barter is the exchange of:"
+    options:
+      - { id: a, text: "Goods for money" }
+      - { id: b, text: "Money for shares" }
+      - { id: c, text: "Land for taxes" }
+      - { id: d, text: "Goods or services for other goods or services without money" }
+    correct: d
+    explanation: "Barter exchanges goods directly and uses no money."
+  - id: 5e350000-0011-4000-8000-000000000153
+    topic_id: b0dfaabb-2caf-7fe5-88b3-340acb3a98ac
+    difficulty: 1
+    stem: "The informal sector of an economy mainly includes work that is:"
+    options:
+      - { id: a, text: "Largely unregistered and outside formal regulation" }
+      - { id: b, text: "Done only by government" }
+      - { id: c, text: "Done only in large factories" }
+      - { id: d, text: "Paid only through banks" }
+    correct: a
+    explanation: "Informal work, such as street vending and casual labour, usually lacks contracts and social security."
+  - id: 5e350000-0011-4000-8000-000000000154
+    topic_id: b0dfaabb-2caf-7fe5-88b3-340acb3a98ac
+    difficulty: 2
+    stem: "Globalisation in economic terms mainly refers to:"
+    options:
+      - { id: a, text: "Closing borders to trade" }
+      - { id: b, text: "Growing integration of economies through trade, finance and communication" }
+      - { id: c, text: "Reducing the role of money" }
+      - { id: d, text: "Ending all taxes" }
+    correct: b
+    explanation: "Globalisation links markets, production and finance across countries."
+  - id: 5e350000-0011-4000-8000-000000000155
+    topic_id: b0dfaabb-2caf-7fe5-88b3-340acb3a98ac
+    difficulty: 2
+    stem: "Weber saw modern capitalism as marked above all by:"
+    options:
+      - { id: a, text: "Magic and tradition" }
+      - { id: b, text: "Barter exchange" }
+      - { id: c, text: "Rational, calculated pursuit of profit" }
+      - { id: d, text: "Communal ownership" }
+    correct: c
+    explanation: "Weber stressed rational organisation, bookkeeping and systematic pursuit of profit."
+  - id: 5e350000-0011-4000-8000-000000000156
+    topic_id: b0dfaabb-2caf-7fe5-88b3-340acb3a98ac
+    difficulty: 2
+    stem: "Durkheim's 'The Division of Labour in Society' argues that specialisation:"
+    options:
+      - { id: a, text: "Always destroys social bonds" }
+      - { id: b, text: "Is found only in primitive societies" }
+      - { id: c, text: "Has no effect on solidarity" }
+      - { id: d, text: "Can create interdependence and a new form of solidarity" }
+    correct: d
+    explanation: "Durkheim held that a specialised division of labour makes people depend on each other, which produces organic solidarity."
+  - id: 5e350000-0011-4000-8000-000000000157
+    topic_id: b0dfaabb-2caf-7fe5-88b3-340acb3a98ac
+    difficulty: 2
+    stem: "Karl Polanyi's 'The Great Transformation' stresses that markets are:"
+    options:
+      - { id: a, text: "Embedded in social relations" }
+      - { id: b, text: "Independent of society" }
+      - { id: c, text: "Unknown before modern times" }
+      - { id: d, text: "Controlled by only one class" }
+    correct: a
+    explanation: "Polanyi argued that economies are embedded in social and political institutions and not separate from them."
+  - id: 5e350000-0011-4000-8000-000000000158
+    topic_id: b0dfaabb-2caf-7fe5-88b3-340acb3a98ac
+    difficulty: 3
+    stem: "Marcel Mauss's 'The Gift' studies:"
+    options:
+      - { id: a, text: "Stock markets" }
+      - { id: b, text: "Reciprocal gift exchange as a social obligation" }
+      - { id: c, text: "Tax policy" }
+      - { id: d, text: "Industrial wages" }
+    correct: b
+    explanation: "Mauss showed that gifts in many societies carry obligations to give, receive and return."
+  - id: 5e350000-0011-4000-8000-000000000159
+    topic_id: b0dfaabb-2caf-7fe5-88b3-340acb3a98ac
+    difficulty: 3
+    stem: "Fordism refers to:"
+    options:
+      - { id: a, text: "Craft production by guilds" }
+      - { id: b, text: "Subsistence farming" }
+      - { id: c, text: "Mass production on assembly lines with standardised goods" }
+      - { id: d, text: "Digital freelancing" }
+    correct: c
+    explanation: "Named after Henry Ford, Fordism combined assembly-line mass production with relatively high wages."
+  - id: 5e350000-0011-4000-8000-000000000160
+    topic_id: b0dfaabb-2caf-7fe5-88b3-340acb3a98ac
+    difficulty: 3
+    stem: "In Marx's theory, 'alienation' describes workers' separation from:"
+    options:
+      - { id: a, text: "The weather" }
+      - { id: b, text: "The state's laws only" }
+      - { id: c, text: "Their language" }
+      - { id: d, text: "The product, process and fellow workers in their labour" }
+    correct: d
+    explanation: "Under capitalism workers do not control what they make or how, which Marx called alienation."
+  - id: 5e350000-0011-4000-8000-000000000161
+    topic_id: 9fcac7b0-8ca6-7acb-8303-0f92ae28fd7e
+    difficulty: 1
+    stem: "The Narmada Bachao Andolan opposed:"
+    options:
+      - { id: a, text: "Large dams on the Narmada river and the displacement they caused" }
+      - { id: b, text: "Railway expansion" }
+      - { id: c, text: "School fees" }
+      - { id: d, text: "Mobile phone towers" }
+    correct: a
+    explanation: "The movement protested the displacement and environmental costs of dams on the Narmada."
+  - id: 5e350000-0011-4000-8000-000000000162
+    topic_id: 9fcac7b0-8ca6-7acb-8303-0f92ae28fd7e
+    difficulty: 1
+    stem: "The Brundtland Report of 1987 is titled:"
+    options:
+      - { id: a, text: "Silent Spring" }
+      - { id: b, text: "Our Common Future" }
+      - { id: c, text: "Limits to Growth" }
+      - { id: d, text: "The Population Bomb" }
+    correct: b
+    explanation: "Our Common Future popularised the definition of sustainable development."
+  - id: 5e350000-0011-4000-8000-000000000163
+    topic_id: 9fcac7b0-8ca6-7acb-8303-0f92ae28fd7e
+    difficulty: 1
+    stem: "Sustainable development is development that meets the needs of the present:"
+    options:
+      - { id: a, text: "By using all resources quickly" }
+      - { id: b, text: "Only for rich nations" }
+      - { id: c, text: "Without compromising the ability of future generations to meet their needs" }
+      - { id: d, text: "Without any economic growth" }
+    correct: c
+    explanation: "This is the definition from the Brundtland Report."
+  - id: 5e350000-0011-4000-8000-000000000164
+    topic_id: 9fcac7b0-8ca6-7acb-8303-0f92ae28fd7e
+    difficulty: 2
+    stem: "The book 'Silent Spring' (1962), which warned of pesticide harm, was written by:"
+    options:
+      - { id: a, text: "Vandana Shiva" }
+      - { id: b, text: "Sunderlal Bahuguna" }
+      - { id: c, text: "Medha Patkar" }
+      - { id: d, text: "Rachel Carson" }
+    correct: d
+    explanation: "Carson's book helped launch the modern environmental movement."
+  - id: 5e350000-0011-4000-8000-000000000165
+    topic_id: 9fcac7b0-8ca6-7acb-8303-0f92ae28fd7e
+    difficulty: 2
+    stem: "Ecofeminism links:"
+    options:
+      - { id: a, text: "The domination of women and the exploitation of nature" }
+      - { id: b, text: "Only urban planning" }
+      - { id: c, text: "Industrial wages and trade" }
+      - { id: d, text: "Voting rights only" }
+    correct: a
+    explanation: "Ecofeminists argue that both women and nature are treated as resources to be controlled."
+  - id: 5e350000-0011-4000-8000-000000000166
+    topic_id: 9fcac7b0-8ca6-7acb-8303-0f92ae28fd7e
+    difficulty: 2
+    stem: "The 'risk society' thesis was developed by:"
+    options:
+      - { id: a, text: "Pierre Bourdieu" }
+      - { id: b, text: "Ulrich Beck" }
+      - { id: c, text: "Emile Durkheim" }
+      - { id: d, text: "Talcott Parsons" }
+    correct: b
+    explanation: "Beck argued that modern societies are increasingly organised around managing risks produced by industrial development."
+  - id: 5e350000-0011-4000-8000-000000000167
+    topic_id: 9fcac7b0-8ca6-7acb-8303-0f92ae28fd7e
+    difficulty: 2
+    stem: "The phrase 'environmentalism of the poor' is associated with:"
+    options:
+      - { id: a, text: "Rachel Carson" }
+      - { id: b, text: "Garrett Hardin" }
+      - { id: c, text: "Ramachandra Guha and Joan Martinez-Alier" }
+      - { id: d, text: "Ulrich Beck" }
+    correct: c
+    explanation: "They used the phrase for struggles in which poor communities defend the natural resources they depend on."
+  - id: 5e350000-0011-4000-8000-000000000168
+    topic_id: 9fcac7b0-8ca6-7acb-8303-0f92ae28fd7e
+    difficulty: 3
+    stem: "The essay 'The Tragedy of the Commons' (1968) was written by:"
+    options:
+      - { id: a, text: "Elinor Ostrom" }
+      - { id: b, text: "Karl Polanyi" }
+      - { id: c, text: "James Scott" }
+      - { id: d, text: "Garrett Hardin" }
+    correct: d
+    explanation: "Hardin argued that shared resources tend to be overused when individuals act in their own interest."
+  - id: 5e350000-0011-4000-8000-000000000169
+    topic_id: 9fcac7b0-8ca6-7acb-8303-0f92ae28fd7e
+    difficulty: 3
+    stem: "The United Nations Conference on Environment and Development (Earth Summit) of 1992 was held in:"
+    options:
+      - { id: a, text: "Rio de Janeiro" }
+      - { id: b, text: "Stockholm" }
+      - { id: c, text: "Kyoto" }
+      - { id: d, text: "Paris" }
+    correct: a
+    explanation: "The 1992 Earth Summit took place in Rio de Janeiro; Stockholm hosted the 1972 conference."
+  - id: 5e350000-0011-4000-8000-000000000170
+    topic_id: 9fcac7b0-8ca6-7acb-8303-0f92ae28fd7e
+    difficulty: 3
+    stem: "The Kyoto Protocol of 1997 dealt with:"
+    options:
+      - { id: a, text: "Protection of wetlands" }
+      - { id: b, text: "Limiting greenhouse gas emissions" }
+      - { id: c, text: "Trade in endangered species" }
+      - { id: d, text: "Ocean fishing quotas" }
+    correct: b
+    explanation: "The protocol set binding emission targets for industrialised countries under the UN climate framework."
+  - id: 5e350000-0011-4000-8000-000000000171
+    topic_id: 206f73ff-fb8b-79c9-8fb1-14876b84e0b1
+    difficulty: 1
+    stem: "A family made up of parents and their unmarried children is called a:"
+    options:
+      - { id: a, text: "Joint family" }
+      - { id: b, text: "Extended family" }
+      - { id: c, text: "Nuclear family" }
+      - { id: d, text: "Clan" }
+    correct: c
+    explanation: "A nuclear family consists of a couple and their dependent children."
+  - id: 5e350000-0011-4000-8000-000000000172
+    topic_id: 206f73ff-fb8b-79c9-8fb1-14876b84e0b1
+    difficulty: 1
+    stem: "Marriage to one spouse at a time is called:"
+    options:
+      - { id: a, text: "Polygyny" }
+      - { id: b, text: "Polyandry" }
+      - { id: c, text: "Group marriage" }
+      - { id: d, text: "Monogamy" }
+    correct: d
+    explanation: "Monogamy is marriage to one spouse at a time. Polygyny means several wives and polyandry several husbands."
+  - id: 5e350000-0011-4000-8000-000000000173
+    topic_id: 206f73ff-fb8b-79c9-8fb1-14876b84e0b1
+    difficulty: 1
+    stem: "A woman having more than one husband at the same time is called:"
+    options:
+      - { id: a, text: "Polyandry" }
+      - { id: b, text: "Polygyny" }
+      - { id: c, text: "Endogamy" }
+      - { id: d, text: "Exogamy" }
+    correct: a
+    explanation: "Polyandry is the marriage of one woman to several men."
+  - id: 5e350000-0011-4000-8000-000000000174
+    topic_id: 206f73ff-fb8b-79c9-8fb1-14876b84e0b1
+    difficulty: 2
+    stem: "In a patrilineal society, descent is traced through the:"
+    options:
+      - { id: a, text: "Mother's line" }
+      - { id: b, text: "Father's line" }
+      - { id: c, text: "Eldest sibling" }
+      - { id: d, text: "Place of residence" }
+    correct: b
+    explanation: "Patrilineal descent follows the male line, and property often passes from father to son."
+  - id: 5e350000-0011-4000-8000-000000000175
+    topic_id: 206f73ff-fb8b-79c9-8fb1-14876b84e0b1
+    difficulty: 2
+    stem: "The rule that a person must marry within a specified group, such as a caste, is:"
+    options:
+      - { id: a, text: "Exogamy" }
+      - { id: b, text: "Hypergamy" }
+      - { id: c, text: "Endogamy" }
+      - { id: d, text: "Neolocal residence" }
+    correct: c
+    explanation: "Endogamy means marriage within one's own group, as in caste endogamy."
+  - id: 5e350000-0011-4000-8000-000000000176
+    topic_id: 206f73ff-fb8b-79c9-8fb1-14876b84e0b1
+    difficulty: 2
+    stem: "Levirate is the custom by which a widow marries:"
+    options:
+      - { id: a, text: "Her late husband's brother" }
+      - { id: b, text: "Her own brother" }
+      - { id: c, text: "A stranger only" }
+      - { id: d, text: "Her father's friend" }
+    correct: a
+    explanation: "Levirate keeps the widow within the late husband's kin group."
+  - id: 5e350000-0011-4000-8000-000000000177
+    topic_id: 206f73ff-fb8b-79c9-8fb1-14876b84e0b1
+    difficulty: 2
+    stem: "A well-known Indian sociological study of the joint family was by:"
+    options:
+      - { id: a, text: "Verrier Elwin" }
+      - { id: b, text: "I. P. Desai" }
+      - { id: c, text: "S. C. Dube" }
+      - { id: d, text: "Radhakamal Mukerjee" }
+    correct: b
+    explanation: "I. P. Desai's study of the joint family in Gujarat proposed a definition based on property, income and mutual rights and duties."
+  - id: 5e350000-0011-4000-8000-000000000178
+    topic_id: 206f73ff-fb8b-79c9-8fb1-14876b84e0b1
+    difficulty: 3
+    stem: "'Kinship Organisation in India' is a work by:"
+    options:
+      - { id: a, text: "Louis Dumont" }
+      - { id: b, text: "M. N. Srinivas" }
+      - { id: c, text: "Irawati Karve" }
+      - { id: d, text: "A. M. Shah" }
+    correct: c
+    explanation: "Karve's book describes kinship terms and patterns across the northern, central, southern and eastern zones of India."
+  - id: 5e350000-0011-4000-8000-000000000179
+    topic_id: 206f73ff-fb8b-79c9-8fb1-14876b84e0b1
+    difficulty: 3
+    stem: "'Systems of Consanguinity and Affinity of the Human Family' was written by:"
+    options:
+      - { id: a, text: "Edward Tylor" }
+      - { id: b, text: "Bronisław Malinowski" }
+      - { id: c, text: "A. R. Radcliffe-Brown" }
+      - { id: d, text: "Lewis Henry Morgan" }
+    correct: d
+    explanation: "Morgan's 1871 work compared kinship terminologies across many societies."
+  - id: 5e350000-0011-4000-8000-000000000180
+    topic_id: 206f73ff-fb8b-79c9-8fb1-14876b84e0b1
+    difficulty: 3
+    stem: "Which Indian community is well known for following matrilineal descent?"
+    options:
+      - { id: a, text: "Khasi of Meghalaya" }
+      - { id: b, text: "Jats of Haryana" }
+      - { id: c, text: "Rajputs of Rajasthan" }
+      - { id: d, text: "Sikhs of Punjab" }
+    correct: a
+    explanation: "The Khasi, like the Garo, trace descent through the mother's line."
+  - id: 5e350000-0011-4000-8000-000000000181
+    topic_id: 6c4f0957-7f47-72e1-8afd-6a3c80fe980b
+    difficulty: 1
+    stem: "The 'digital divide' refers to:"
+    options:
+      - { id: a, text: "Unequal access to digital technology and the internet" }
+      - { id: b, text: "A fault in a computer" }
+      - { id: c, text: "A type of software" }
+      - { id: d, text: "Division of a company's profits" }
+    correct: a
+    explanation: "It describes the gap between those who can use digital technologies and those who cannot."
+  - id: 5e350000-0011-4000-8000-000000000182
+    topic_id: 6c4f0957-7f47-72e1-8afd-6a3c80fe980b
+    difficulty: 1
+    stem: "The idea of scientific 'paradigms' and 'paradigm shifts' comes from:"
+    options:
+      - { id: a, text: "Karl Popper" }
+      - { id: b, text: "Thomas Kuhn" }
+      - { id: c, text: "Auguste Comte" }
+      - { id: d, text: "Max Weber" }
+    correct: b
+    explanation: "Kuhn's 'The Structure of Scientific Revolutions' (1962) introduced these ideas."
+  - id: 5e350000-0011-4000-8000-000000000183
+    topic_id: 6c4f0957-7f47-72e1-8afd-6a3c80fe980b
+    difficulty: 1
+    stem: "An 'information society' is one in which:"
+    options:
+      - { id: a, text: "Farming is the main activity" }
+      - { id: b, text: "Trade is forbidden" }
+      - { id: c, text: "Creating and sharing information is central to the economy and social life" }
+      - { id: d, text: "No technology is used" }
+    correct: c
+    explanation: "In an information society, knowledge and communication technology drive much economic and social activity."
+  - id: 5e350000-0011-4000-8000-000000000184
+    topic_id: 6c4f0957-7f47-72e1-8afd-6a3c80fe980b
+    difficulty: 2
+    stem: "Robert Merton's norms of science, summarised as CUDOS, include:"
+    options:
+      - { id: a, text: "Secrecy and profit" }
+      - { id: b, text: "Authority and tradition" }
+      - { id: c, text: "Obedience and loyalty" }
+      - { id: d, text: "Communalism and organised scepticism" }
+    correct: d
+    explanation: "CUDOS stands for communalism, universalism, disinterestedness and organised scepticism."
+  - id: 5e350000-0011-4000-8000-000000000185
+    topic_id: 6c4f0957-7f47-72e1-8afd-6a3c80fe980b
+    difficulty: 2
+    stem: "The idea of the 'network society' is developed by:"
+    options:
+      - { id: a, text: "Manuel Castells" }
+      - { id: b, text: "Emile Durkheim" }
+      - { id: c, text: "Pierre Bourdieu" }
+      - { id: d, text: "Robert Park" }
+    correct: a
+    explanation: "Castells argued that networks of information and communication now organise key social structures."
+  - id: 5e350000-0011-4000-8000-000000000186
+    topic_id: 6c4f0957-7f47-72e1-8afd-6a3c80fe980b
+    difficulty: 2
+    stem: "The social construction of technology approach holds that:"
+    options:
+      - { id: a, text: "Technology develops by its own internal logic only" }
+      - { id: b, text: "Social groups shape how technologies are designed and used" }
+      - { id: c, text: "Society has no effect on technology" }
+      - { id: d, text: "Technologies cannot change" }
+    correct: b
+    explanation: "This approach, associated with Pinch and Bijker, stresses the role of social groups in shaping technology."
+  - id: 5e350000-0011-4000-8000-000000000187
+    topic_id: 6c4f0957-7f47-72e1-8afd-6a3c80fe980b
+    difficulty: 2
+    stem: "Technological determinism is the view that:"
+    options:
+      - { id: a, text: "People fully control technology" }
+      - { id: b, text: "Technology is irrelevant to society" }
+      - { id: c, text: "Technology is the main driver of social change" }
+      - { id: d, text: "Only politics changes society" }
+    correct: c
+    explanation: "Technological determinism holds that technology largely shapes social structure and culture."
+  - id: 5e350000-0011-4000-8000-000000000188
+    topic_id: 6c4f0957-7f47-72e1-8afd-6a3c80fe980b
+    difficulty: 3
+    stem: "Actor-Network Theory is associated with:"
+    options:
+      - { id: a, text: "Bruno Latour" }
+      - { id: b, text: "Talcott Parsons" }
+      - { id: c, text: "Karl Marx" }
+      - { id: d, text: "Max Weber" }
+    correct: a
+    explanation: "Latour, with Callon and Law, treated both human and non-human actors as part of networks."
+  - id: 5e350000-0011-4000-8000-000000000189
+    topic_id: 6c4f0957-7f47-72e1-8afd-6a3c80fe980b
+    difficulty: 3
+    stem: "Karl Popper held that a scientific theory must be:"
+    options:
+      - { id: a, text: "Beyond criticism" }
+      - { id: b, text: "Based on belief" }
+      - { id: c, text: "Based only on tradition" }
+      - { id: d, text: "Falsifiable" }
+    correct: d
+    explanation: "Popper's criterion of falsifiability says a theory must be open to being shown wrong by evidence."
+  - id: 5e350000-0011-4000-8000-000000000190
+    topic_id: 6c4f0957-7f47-72e1-8afd-6a3c80fe980b
+    difficulty: 3
+    stem: "The Digital India programme of the Government of India was launched in:"
+    options:
+      - { id: a, text: "1995" }
+      - { id: b, text: "2015" }
+      - { id: c, text: "2005" }
+      - { id: d, text: "2021" }
+    correct: b
+    explanation: "Digital India was launched in July 2015 to expand digital services and infrastructure."
+  - id: 5e350000-0011-4000-8000-000000000191
+    topic_id: 37b4ce69-2bfa-7839-88aa-2b3d21b69922
+    difficulty: 1
+    stem: "Edward Tylor's classic definition describes culture as a:"
+    options:
+      - { id: a, text: "Complex whole including knowledge, belief, art, morals, law and custom" }
+      - { id: b, text: "Set of genes" }
+      - { id: c, text: "Type of climate" }
+      - { id: d, text: "Form of government" }
+    correct: a
+    explanation: "Tylor (1871) defined culture as the complex whole acquired by people as members of society."
+  - id: 5e350000-0011-4000-8000-000000000192
+    topic_id: 37b4ce69-2bfa-7839-88aa-2b3d21b69922
+    difficulty: 1
+    stem: "In Ogburn's terms, a mobile phone is an example of:"
+    options:
+      - { id: a, text: "Non-material culture" }
+      - { id: b, text: "Material culture" }
+      - { id: c, text: "A norm" }
+      - { id: d, text: "A folkway" }
+    correct: b
+    explanation: "Material culture covers physical objects and technology."
+  - id: 5e350000-0011-4000-8000-000000000193
+    topic_id: 37b4ce69-2bfa-7839-88aa-2b3d21b69922
+    difficulty: 1
+    stem: "A subculture is a:"
+    options:
+      - { id: a, text: "Culture of the whole nation" }
+      - { id: b, text: "Culture with no values" }
+      - { id: c, text: "Group within a larger culture with distinct norms or values" }
+      - { id: d, text: "Culture of animals" }
+    correct: c
+    explanation: "A subculture shares much of the wider culture while keeping its own distinctive patterns."
+  - id: 5e350000-0011-4000-8000-000000000194
+    topic_id: 37b4ce69-2bfa-7839-88aa-2b3d21b69922
+    difficulty: 2
+    stem: "Cultural relativism, the view that cultures should be understood on their own terms, was championed by:"
+    options:
+      - { id: a, text: "Herbert Spencer" }
+      - { id: b, text: "Lewis Henry Morgan" }
+      - { id: c, text: "Auguste Comte" }
+      - { id: d, text: "Franz Boas" }
+    correct: d
+    explanation: "Boas argued against ranking cultures on a single scale of progress."
+  - id: 5e350000-0011-4000-8000-000000000195
+    topic_id: 37b4ce69-2bfa-7839-88aa-2b3d21b69922
+    difficulty: 2
+    stem: "The term 'ethnocentrism' was popularised by:"
+    options:
+      - { id: a, text: "William Graham Sumner" }
+      - { id: b, text: "Max Weber" }
+      - { id: c, text: "Emile Durkheim" }
+      - { id: d, text: "Karl Marx" }
+    correct: a
+    explanation: "Sumner used it for judging other cultures by the standards of one's own."
+  - id: 5e350000-0011-4000-8000-000000000196
+    topic_id: 37b4ce69-2bfa-7839-88aa-2b3d21b69922
+    difficulty: 2
+    stem: "'Thick description' is a concept from the work of:"
+    options:
+      - { id: a, text: "Pierre Bourdieu" }
+      - { id: b, text: "Clifford Geertz" }
+      - { id: c, text: "Talcott Parsons" }
+      - { id: d, text: "Robert Merton" }
+    correct: b
+    explanation: "Geertz used thick description for interpreting the layered meanings of social action in context."
+  - id: 5e350000-0011-4000-8000-000000000197
+    topic_id: 37b4ce69-2bfa-7839-88aa-2b3d21b69922
+    difficulty: 2
+    stem: "Durkheim's study of religion divides the world into the:"
+    options:
+      - { id: a, text: "Rural and urban" }
+      - { id: b, text: "Rich and poor" }
+      - { id: c, text: "Sacred and profane" }
+      - { id: d, text: "Old and young" }
+    correct: c
+    explanation: "In 'The Elementary Forms of Religious Life', Durkheim defined religion by the distinction between sacred and profane things."
+  - id: 5e350000-0011-4000-8000-000000000198
+    topic_id: 37b4ce69-2bfa-7839-88aa-2b3d21b69922
+    difficulty: 3
+    stem: "Structural analysis of myth and kinship is associated with:"
+    options:
+      - { id: a, text: "Erving Goffman" }
+      - { id: b, text: "Ferdinand Tönnies" }
+      - { id: c, text: "Herbert Blumer" }
+      - { id: d, text: "Claude Lévi-Strauss" }
+    correct: d
+    explanation: "Lévi-Strauss argued that myths and kinship systems follow underlying structures, often built on binary oppositions."
+  - id: 5e350000-0011-4000-8000-000000000199
+    topic_id: 37b4ce69-2bfa-7839-88aa-2b3d21b69922
+    difficulty: 3
+    stem: "The concepts of 'simulacra' and 'hyperreality' are associated with:"
+    options:
+      - { id: a, text: "Jean Baudrillard" }
+      - { id: b, text: "Karl Marx" }
+      - { id: c, text: "Emile Durkheim" }
+      - { id: d, text: "Max Weber" }
+    correct: a
+    explanation: "Baudrillard argued that in consumer and media culture, signs and images can replace the reality they represent."
+  - id: 5e350000-0011-4000-8000-000000000200
+    topic_id: 37b4ce69-2bfa-7839-88aa-2b3d21b69922
+    difficulty: 3
+    stem: "The distinction between 'great tradition' and 'little tradition' was made by:"
+    options:
+      - { id: a, text: "Louis Dumont" }
+      - { id: b, text: "Robert Redfield" }
+      - { id: c, text: "G. S. Ghurye" }
+      - { id: d, text: "A. R. Radcliffe-Brown" }
+    correct: b
+    explanation: "Redfield contrasted the reflective, literate great tradition with the local, oral little tradition of villages."

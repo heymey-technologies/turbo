@@ -1,0 +1,697 @@
+set: r25-gs-b1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: df00946d-e8cc-7fc7-8611-e32cf1eb438f
+    difficulty: 1
+    stem: "Which Article of the Constitution of India protects life and personal liberty?"
+    options:
+      - { id: a, text: "Article 19" }
+      - { id: b, text: "Article 21" }
+      - { id: c, text: "Article 22" }
+      - { id: d, text: "Article 32" }
+    correct: b
+    explanation: "Article 21 says no person shall be deprived of life or personal liberty except by procedure established by law. Article 19 lists the freedoms such as speech and movement."
+  - topic_id: df00946d-e8cc-7fc7-8611-e32cf1eb438f
+    difficulty: 2
+    stem: "The Fundamental Duties were added to the Constitution by which Amendment?"
+    options:
+      - { id: a, text: "24th Amendment" }
+      - { id: b, text: "42nd Amendment" }
+      - { id: c, text: "44th Amendment" }
+      - { id: d, text: "73rd Amendment" }
+    correct: b
+    explanation: "The 42nd Amendment (1976) inserted Part IVA with Article 51A on Fundamental Duties, on the recommendation of the Swaran Singh Committee."
+  - topic_id: df00946d-e8cc-7fc7-8611-e32cf1eb438f
+    difficulty: 2
+    stem: "Who presides over a joint sitting of the two Houses of Parliament?"
+    options:
+      - { id: a, text: "The President of India" }
+      - { id: b, text: "The Vice-President of India" }
+      - { id: c, text: "The Prime Minister" }
+      - { id: d, text: "The Speaker of the Lok Sabha" }
+    correct: d
+    explanation: "Under Article 108 the Speaker of the Lok Sabha presides over a joint sitting. In the Speaker's absence the Deputy Speaker presides."
+  - topic_id: df00946d-e8cc-7fc7-8611-e32cf1eb438f
+    difficulty: 2
+    stem: "Which Article is described as the 'heart and soul' of the Constitution by Dr B. R. Ambedkar?"
+    options:
+      - { id: a, text: "Article 32" }
+      - { id: b, text: "Article 14" }
+      - { id: c, text: "Article 21" }
+      - { id: d, text: "Article 368" }
+    correct: a
+    explanation: "Article 32 gives the right to move the Supreme Court to enforce Fundamental Rights. Ambedkar called it the very soul of the Constitution."
+  - topic_id: df00946d-e8cc-7fc7-8611-e32cf1eb438f
+    difficulty: 3
+    stem: "The words 'Socialist' and 'Secular' were inserted in the Preamble by which Amendment?"
+    options:
+      - { id: a, text: "1st Amendment" }
+      - { id: b, text: "7th Amendment" }
+      - { id: c, text: "42nd Amendment" }
+      - { id: d, text: "61st Amendment" }
+    correct: c
+    explanation: "The 42nd Amendment Act, 1976 added 'Socialist', 'Secular' and 'Integrity' to the Preamble."
+  - topic_id: df00946d-e8cc-7fc7-8611-e32cf1eb438f
+    difficulty: 2
+    stem: "Equality before law and equal protection of the laws is guaranteed by which Article?"
+    options:
+      - { id: a, text: "Article 15" }
+      - { id: b, text: "Article 16" }
+      - { id: c, text: "Article 14" }
+      - { id: d, text: "Article 18" }
+    correct: c
+    explanation: "Article 14 guarantees equality before the law and equal protection of laws. Articles 15 and 16 deal with non-discrimination and equal public employment."
+  - topic_id: df00946d-e8cc-7fc7-8611-e32cf1eb438f
+    difficulty: 3
+    stem: "The idea of Directive Principles of State Policy was borrowed from the Constitution of which country?"
+    options:
+      - { id: a, text: "Ireland" }
+      - { id: b, text: "Canada" }
+      - { id: c, text: "Australia" }
+      - { id: d, text: "Germany" }
+    correct: a
+    explanation: "The Directive Principles in Part IV were inspired by the Irish Constitution. Canada is the source of a strong Centre and residuary powers with the Union."
+  - topic_id: df00946d-e8cc-7fc7-8611-e32cf1eb438f
+    difficulty: 2
+    stem: "Which Article abolishes untouchability and forbids its practice in any form?"
+    options:
+      - { id: a, text: "Article 15" }
+      - { id: b, text: "Article 16" }
+      - { id: c, text: "Article 18" }
+      - { id: d, text: "Article 17" }
+    correct: d
+    explanation: "Article 17 abolishes untouchability. Article 18 abolishes titles, and Article 15 prohibits discrimination."
+  - topic_id: df00946d-e8cc-7fc7-8611-e32cf1eb438f
+    difficulty: 3
+    stem: "Article 40, which asks the State to organise village panchayats, is found in which Part of the Constitution?"
+    options:
+      - { id: a, text: "Part III, Fundamental Rights" }
+      - { id: b, text: "Part IV, Directive Principles" }
+      - { id: c, text: "Part IVA, Fundamental Duties" }
+      - { id: d, text: "Part IX, The Panchayats" }
+    correct: b
+    explanation: "Article 40 is a Directive Principle in Part IV. Part IX was added later by the 73rd Amendment to give panchayats a constitutional form."
+  - topic_id: df00946d-e8cc-7fc7-8611-e32cf1eb438f
+    difficulty: 4
+    stem: "How many Schedules does the Constitution of India contain at present?"
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "10" }
+      - { id: c, text: "11" }
+      - { id: d, text: "12" }
+    correct: d
+    explanation: "The Constitution began with 8 Schedules. The 9th, 10th, 11th and 12th were added by later amendments, making 12."
+  - topic_id: df00946d-e8cc-7fc7-8611-e32cf1eb438f
+    difficulty: 4
+    stem: "The Right to Education for children aged 6 to 14 years became a Fundamental Right under which Article, inserted by the 86th Amendment?"
+    options:
+      - { id: a, text: "Article 21A" }
+      - { id: b, text: "Article 24" }
+      - { id: c, text: "Article 29" }
+      - { id: d, text: "Article 45" }
+    correct: a
+    explanation: "The 86th Amendment Act, 2002 inserted Article 21A. Article 45 is a Directive Principle about early childhood care."
+  - topic_id: 2cd4a0cb-acba-7d9c-84a8-7cdf06129a3b
+    difficulty: 2
+    stem: "The electoral college that elects the President of India consists of:"
+    options:
+      - { id: a, text: "Elected members of both Houses of Parliament and of State Legislative Assemblies" }
+      - { id: b, text: "All members of Parliament only" }
+      - { id: c, text: "Members of Lok Sabha and State Legislative Councils" }
+      - { id: d, text: "Elected members of Lok Sabha and Gram Panchayats" }
+    correct: a
+    explanation: "Article 54 names the elected members of both Houses and of the Legislative Assemblies of the States. Nominated members and Council members do not vote."
+  - topic_id: 2cd4a0cb-acba-7d9c-84a8-7cdf06129a3b
+    difficulty: 2
+    stem: "What is the maximum strength of the Rajya Sabha as laid down in the Constitution?"
+    options:
+      - { id: a, text: "238" }
+      - { id: b, text: "245" }
+      - { id: c, text: "250" }
+      - { id: d, text: "552" }
+    correct: c
+    explanation: "Article 80 fixes the maximum at 250: up to 238 representatives of States and Union Territories plus 12 nominated by the President."
+  - topic_id: 2cd4a0cb-acba-7d9c-84a8-7cdf06129a3b
+    difficulty: 1
+    stem: "Unless dissolved earlier, the normal term of the Lok Sabha is:"
+    options:
+      - { id: a, text: "4 years" }
+      - { id: b, text: "5 years" }
+      - { id: c, text: "6 years" }
+      - { id: d, text: "Permanent" }
+    correct: b
+    explanation: "Article 83 gives the Lok Sabha a term of five years from its first sitting. The Rajya Sabha is a permanent House with one-third retiring every two years."
+  - topic_id: 2cd4a0cb-acba-7d9c-84a8-7cdf06129a3b
+    difficulty: 2
+    stem: "The Governor of a State is appointed by:"
+    options:
+      - { id: a, text: "The Chief Minister" }
+      - { id: b, text: "The Chief Justice of the High Court" }
+      - { id: c, text: "The Prime Minister" }
+      - { id: d, text: "The President" }
+    correct: d
+    explanation: "Article 155 says the Governor is appointed by the President by warrant, and holds office during the pleasure of the President."
+  - topic_id: 2cd4a0cb-acba-7d9c-84a8-7cdf06129a3b
+    difficulty: 3
+    stem: "President's Rule in a State is imposed under which Article?"
+    options:
+      - { id: a, text: "Article 352" }
+      - { id: b, text: "Article 356" }
+      - { id: c, text: "Article 360" }
+      - { id: d, text: "Article 365" }
+    correct: b
+    explanation: "Article 356 deals with failure of constitutional machinery in a State. Article 352 is National Emergency and Article 360 is Financial Emergency."
+  - topic_id: 2cd4a0cb-acba-7d9c-84a8-7cdf06129a3b
+    difficulty: 2
+    stem: "What is the minimum age required to be elected President of India?"
+    options:
+      - { id: a, text: "25 years" }
+      - { id: b, text: "30 years" }
+      - { id: c, text: "35 years" }
+      - { id: d, text: "40 years" }
+    correct: c
+    explanation: "Article 58 requires the candidate to be a citizen who has completed 35 years and is qualified for election to the Lok Sabha."
+  - topic_id: 2cd4a0cb-acba-7d9c-84a8-7cdf06129a3b
+    difficulty: 3
+    stem: "Which of the following subjects is in the Union List of the Seventh Schedule?"
+    options:
+      - { id: a, text: "Police" }
+      - { id: b, text: "Public health" }
+      - { id: c, text: "Defence of India" }
+      - { id: d, text: "Agriculture" }
+    correct: c
+    explanation: "Defence is a Union subject. Police, public health and agriculture are State List subjects."
+  - topic_id: 2cd4a0cb-acba-7d9c-84a8-7cdf06129a3b
+    difficulty: 3
+    stem: "The Attorney General of India is appointed by:"
+    options:
+      - { id: a, text: "The Prime Minister" }
+      - { id: b, text: "The Chief Justice of India" }
+      - { id: c, text: "The President" }
+      - { id: d, text: "The Law Minister" }
+    correct: c
+    explanation: "Article 76 provides that the President appoints the Attorney General, who must be qualified to be a Supreme Court judge."
+  - topic_id: 2cd4a0cb-acba-7d9c-84a8-7cdf06129a3b
+    difficulty: 3
+    stem: "As per Article 85, the gap between two sessions of Parliament cannot exceed:"
+    options:
+      - { id: a, text: "Three months" }
+      - { id: b, text: "Four months" }
+      - { id: c, text: "Nine months" }
+      - { id: d, text: "Six months" }
+    correct: d
+    explanation: "Article 85 requires that six months must not pass between the last sitting of one session and the first sitting of the next."
+  - topic_id: 2cd4a0cb-acba-7d9c-84a8-7cdf06129a3b
+    difficulty: 4
+    stem: "Judges of the Supreme Court and High Courts retire at the ages of ____ and ____ respectively."
+    options:
+      - { id: a, text: "62 and 60" }
+      - { id: b, text: "65 and 62" }
+      - { id: c, text: "65 and 60" }
+      - { id: d, text: "67 and 65" }
+    correct: b
+    explanation: "A Supreme Court judge holds office until 65 years (Article 124) and a High Court judge until 62 years (Article 217)."
+  - topic_id: 2cd4a0cb-acba-7d9c-84a8-7cdf06129a3b
+    difficulty: 4
+    stem: "Which one of the following is NOT a qualification for a person to be appointed Governor of a State?"
+    options:
+      - { id: a, text: "Must be a citizen of India" }
+      - { id: b, text: "Must have completed 35 years of age" }
+      - { id: c, text: "Must not hold any office of profit" }
+      - { id: d, text: "Must be a member of the State Legislature" }
+    correct: d
+    explanation: "Article 157 lists citizenship and age 35. Article 158 bars office of profit. A Governor need not be a legislator; a legislator who is appointed must vacate the seat."
+  - topic_id: c22ca433-3f27-70d5-8fdd-4173e302e8c4
+    difficulty: 2
+    stem: "Panchayati Raj institutions were given constitutional status by which Amendment?"
+    options:
+      - { id: a, text: "42nd Amendment" }
+      - { id: b, text: "61st Amendment" }
+      - { id: c, text: "74th Amendment" }
+      - { id: d, text: "73rd Amendment" }
+    correct: d
+    explanation: "The 73rd Amendment Act, 1992 added Part IX (Articles 243 to 243O) and the Eleventh Schedule. It came into force in April 1993."
+  - topic_id: c22ca433-3f27-70d5-8fdd-4173e302e8c4
+    difficulty: 2
+    stem: "The 74th Constitutional Amendment deals with:"
+    options:
+      - { id: a, text: "Urban local bodies (municipalities)" }
+      - { id: b, text: "Village panchayats" }
+      - { id: c, text: "Cooperative societies" }
+      - { id: d, text: "Goods and Services Tax" }
+    correct: a
+    explanation: "The 74th Amendment added Part IXA and the Twelfth Schedule for municipalities. The 73rd dealt with rural panchayats."
+  - topic_id: c22ca433-3f27-70d5-8fdd-4173e302e8c4
+    difficulty: 3
+    stem: "Which committee, set up in 1957, recommended a three-tier Panchayati Raj system?"
+    options:
+      - { id: a, text: "Ashok Mehta Committee" }
+      - { id: b, text: "Balwant Rai Mehta Committee" }
+      - { id: c, text: "Sarkaria Commission" }
+      - { id: d, text: "G. V. K. Rao Committee" }
+    correct: b
+    explanation: "The Balwant Rai Mehta Committee proposed village, block and district levels. The Ashok Mehta Committee (1977) suggested a two-tier system."
+  - topic_id: c22ca433-3f27-70d5-8fdd-4173e302e8c4
+    difficulty: 3
+    stem: "Which State was the first to introduce Panchayati Raj, in 1959?"
+    options:
+      - { id: a, text: "Tamil Nadu" }
+      - { id: b, text: "Gujarat" }
+      - { id: c, text: "Kerala" }
+      - { id: d, text: "Rajasthan" }
+    correct: d
+    explanation: "Panchayati Raj was inaugurated at Nagaur in Rajasthan on 2 October 1959, followed by Andhra Pradesh."
+  - topic_id: c22ca433-3f27-70d5-8fdd-4173e302e8c4
+    difficulty: 3
+    stem: "How many subjects does the Twelfth Schedule list for municipalities?"
+    options:
+      - { id: a, text: "29" }
+      - { id: b, text: "18" }
+      - { id: c, text: "20" }
+      - { id: d, text: "12" }
+    correct: b
+    explanation: "The Twelfth Schedule contains 18 functional items, including urban planning, water supply and public health."
+  - topic_id: c22ca433-3f27-70d5-8fdd-4173e302e8c4
+    difficulty: 3
+    stem: "Elections to Panchayats are conducted by:"
+    options:
+      - { id: a, text: "The Election Commission of India" }
+      - { id: b, text: "The District Collector" }
+      - { id: c, text: "The State Election Commission" }
+      - { id: d, text: "The Governor" }
+    correct: c
+    explanation: "Article 243K gives superintendence of panchayat elections to a State Election Commission, headed by a State Election Commissioner."
+  - topic_id: c22ca433-3f27-70d5-8fdd-4173e302e8c4
+    difficulty: 3
+    stem: "The Constitution reserves for women not less than what fraction of seats in Panchayats?"
+    options:
+      - { id: a, text: "One-fourth" }
+      - { id: b, text: "One-third" }
+      - { id: c, text: "One-half" }
+      - { id: d, text: "Two-fifths" }
+    correct: b
+    explanation: "Article 243D reserves not less than one-third of seats, including those for women of SC and ST, for women."
+  - topic_id: c22ca433-3f27-70d5-8fdd-4173e302e8c4
+    difficulty: 3
+    stem: "If a Panchayat is dissolved before its term ends, a fresh election must be completed within:"
+    options:
+      - { id: a, text: "One month" }
+      - { id: b, text: "Three months" }
+      - { id: c, text: "Six months" }
+      - { id: d, text: "One year" }
+    correct: c
+    explanation: "Article 243E says the election must be held within six months of dissolution. The normal term is five years."
+  - topic_id: c22ca433-3f27-70d5-8fdd-4173e302e8c4
+    difficulty: 4
+    stem: "A State Finance Commission to review the finances of Panchayats must be constituted every:"
+    options:
+      - { id: a, text: "Two years" }
+      - { id: b, text: "Three years" }
+      - { id: c, text: "Ten years" }
+      - { id: d, text: "Five years" }
+    correct: d
+    explanation: "Article 243I requires the Governor to constitute a Finance Commission at the end of every five years."
+  - topic_id: c22ca433-3f27-70d5-8fdd-4173e302e8c4
+    difficulty: 4
+    stem: "Which committee of 1977 recommended a two-tier Panchayati Raj system with the Mandal as the lower tier?"
+    options:
+      - { id: a, text: "Balwant Rai Mehta Committee" }
+      - { id: b, text: "Ashok Mehta Committee" }
+      - { id: c, text: "L. M. Singhvi Committee" }
+      - { id: d, text: "Rajamannar Committee" }
+    correct: b
+    explanation: "The Ashok Mehta Committee proposed Zilla Parishad and Mandal Panchayat. The Singhvi Committee (1986) urged constitutional recognition."
+  - topic_id: c22ca433-3f27-70d5-8fdd-4173e302e8c4
+    difficulty: 4
+    stem: "Which part of the Constitution is titled 'The Panchayats'?"
+    options:
+      - { id: a, text: "Part VIII" }
+      - { id: b, text: "Part IX" }
+      - { id: c, text: "Part IXA" }
+      - { id: d, text: "Part X" }
+    correct: b
+    explanation: "Part IX deals with Panchayats and Part IXA with Municipalities. Both were added in 1992."
+  - topic_id: 6f374d9d-a806-7644-8df8-0774f82e2532
+    difficulty: 2
+    stem: "The Annual Financial Statement, or Budget, is described in which Article?"
+    options:
+      - { id: a, text: "Article 112" }
+      - { id: b, text: "Article 110" }
+      - { id: c, text: "Article 148" }
+      - { id: d, text: "Article 280" }
+    correct: a
+    explanation: "Article 112 requires the President to lay the estimated receipts and expenditure of the year before Parliament. Article 110 defines a Money Bill."
+  - topic_id: 6f374d9d-a806-7644-8df8-0774f82e2532
+    difficulty: 3
+    stem: "Which Article establishes the Consolidated Fund of India?"
+    options:
+      - { id: a, text: "Article 266" }
+      - { id: b, text: "Article 267" }
+      - { id: c, text: "Article 265" }
+      - { id: d, text: "Article 270" }
+    correct: a
+    explanation: "Article 266 creates the Consolidated Fund and the Public Account. Article 267 creates the Contingency Fund."
+  - topic_id: 6f374d9d-a806-7644-8df8-0774f82e2532
+    difficulty: 3
+    stem: "The Contingency Fund of India is placed at the disposal of:"
+    options:
+      - { id: a, text: "The Prime Minister" }
+      - { id: b, text: "The Finance Minister" }
+      - { id: c, text: "The Reserve Bank of India" }
+      - { id: d, text: "The President" }
+    correct: d
+    explanation: "Under Article 267 the fund is at the President's disposal, to meet urgent unforeseen expenditure before Parliament approves it."
+  - topic_id: 6f374d9d-a806-7644-8df8-0774f82e2532
+    difficulty: 3
+    stem: "In a year, total expenditure is ₹100 crore, total receipts excluding borrowings are ₹70 crore. The fiscal deficit is:"
+    options:
+      - { id: a, text: "₹170 crore" }
+      - { id: b, text: "₹30 crore" }
+      - { id: c, text: "₹70 crore" }
+      - { id: d, text: "₹100 crore" }
+    correct: b
+    explanation: "Fiscal deficit = total expenditure − total receipts excluding borrowings = 100 − 70 = ₹30 crore."
+  - topic_id: 6f374d9d-a806-7644-8df8-0774f82e2532
+    difficulty: 3
+    stem: "Revenue deficit is the excess of:"
+    options:
+      - { id: a, text: "Total expenditure over total receipts" }
+      - { id: b, text: "Capital expenditure over capital receipts" }
+      - { id: c, text: "Revenue expenditure over revenue receipts" }
+      - { id: d, text: "Imports over exports" }
+    correct: c
+    explanation: "Revenue deficit = revenue expenditure − revenue receipts. Imports exceeding exports is the trade deficit."
+  - topic_id: 6f374d9d-a806-7644-8df8-0774f82e2532
+    difficulty: 2
+    stem: "Which of the following is an indirect tax?"
+    options:
+      - { id: a, text: "Income tax" }
+      - { id: b, text: "Corporation tax" }
+      - { id: c, text: "Wealth tax on individuals" }
+      - { id: d, text: "Goods and Services Tax" }
+    correct: d
+    explanation: "An indirect tax can be passed on to another person; GST is charged on goods and services and collected from the buyer. Income tax and corporation tax are direct."
+  - topic_id: 6f374d9d-a806-7644-8df8-0774f82e2532
+    difficulty: 2
+    stem: "The Reserve Bank of India began functioning in which year?"
+    options:
+      - { id: a, text: "1935" }
+      - { id: b, text: "1947" }
+      - { id: c, text: "1949" }
+      - { id: d, text: "1969" }
+    correct: a
+    explanation: "The RBI was established on 1 April 1935 under the RBI Act, 1934, and was nationalised in 1949."
+  - topic_id: 6f374d9d-a806-7644-8df8-0774f82e2532
+    difficulty: 3
+    stem: "The Cash Reserve Ratio (CRR) is the share of a bank's deposits that it must:"
+    options:
+      - { id: a, text: "Lend to farmers" }
+      - { id: b, text: "Invest in government bonds" }
+      - { id: c, text: "Keep as cash with the Reserve Bank of India" }
+      - { id: d, text: "Pay as tax" }
+    correct: c
+    explanation: "CRR is the percentage of net deposits that banks keep as cash balances with the RBI. The share kept in bonds is the SLR."
+  - topic_id: 6f374d9d-a806-7644-8df8-0774f82e2532
+    difficulty: 3
+    stem: "Goods and Services Tax was introduced through which Constitutional Amendment?"
+    options:
+      - { id: a, text: "42nd" }
+      - { id: b, text: "86th" }
+      - { id: c, text: "101st" }
+      - { id: d, text: "73rd" }
+    correct: c
+    explanation: "The 101st Amendment Act, 2016 inserted Article 246A and Article 279A, creating the GST framework and the GST Council."
+  - topic_id: 6f374d9d-a806-7644-8df8-0774f82e2532
+    difficulty: 3
+    stem: "A Finance Commission is constituted by the President under Article 280 once every:"
+    options:
+      - { id: a, text: "Year" }
+      - { id: b, text: "Three years" }
+      - { id: c, text: "Five years" }
+      - { id: d, text: "Ten years" }
+    correct: c
+    explanation: "Article 280 provides for a Finance Commission at the end of every fifth year to recommend sharing of taxes between the Union and States."
+  - topic_id: 6f374d9d-a806-7644-8df8-0774f82e2532
+    difficulty: 4
+    stem: "A government has a fiscal deficit of ₹50 crore and pays ₹20 crore as interest. The primary deficit is:"
+    options:
+      - { id: a, text: "₹70 crore" }
+      - { id: b, text: "₹20 crore" }
+      - { id: c, text: "₹50 crore" }
+      - { id: d, text: "₹30 crore" }
+    correct: d
+    explanation: "Primary deficit = fiscal deficit − interest payments = 50 − 20 = ₹30 crore."
+  - topic_id: 6f374d9d-a806-7644-8df8-0774f82e2532
+    difficulty: 3
+    stem: "NABARD was set up in 1982 as the apex institution for:"
+    options:
+      - { id: a, text: "Stock market regulation" }
+      - { id: b, text: "Agriculture and rural development finance" }
+      - { id: c, text: "Insurance regulation" }
+      - { id: d, text: "Housing finance for cities" }
+    correct: b
+    explanation: "NABARD, the National Bank for Agriculture and Rural Development, refinances banks that lend for agriculture and rural activity. SEBI regulates the securities market."
+  - topic_id: 05ccf028-a5c0-77c1-8db5-8fb8a1e3aa1e
+    difficulty: 2
+    stem: "NITI Aayog replaced which body in 2015?"
+    options:
+      - { id: a, text: "Finance Commission" }
+      - { id: b, text: "National Development Council" }
+      - { id: c, text: "Planning Commission" }
+      - { id: d, text: "Election Commission" }
+    correct: c
+    explanation: "NITI Aayog (National Institution for Transforming India) replaced the Planning Commission, which was set up in 1950, on 1 January 2015."
+  - topic_id: 05ccf028-a5c0-77c1-8db5-8fb8a1e3aa1e
+    difficulty: 2
+    stem: "India's First Five Year Plan (1951–56) mainly emphasised:"
+    options:
+      - { id: a, text: "Heavy industry" }
+      - { id: b, text: "Agriculture, irrigation and power" }
+      - { id: c, text: "Defence" }
+      - { id: d, text: "Foreign trade" }
+    correct: b
+    explanation: "The First Plan, based on the Harrod-Domar model, gave priority to agriculture, irrigation and power projects such as Bhakra Nangal."
+  - topic_id: 05ccf028-a5c0-77c1-8db5-8fb8a1e3aa1e
+    difficulty: 3
+    stem: "The Second Five Year Plan, which stressed rapid industrialisation, was based on the model of:"
+    options:
+      - { id: a, text: "P. C. Mahalanobis" }
+      - { id: b, text: "Amartya Sen" }
+      - { id: c, text: "Dadabhai Naoroji" }
+      - { id: d, text: "M. Visvesvaraya" }
+    correct: a
+    explanation: "The Second Plan (1956–61) followed the Mahalanobis model, favouring capital goods and heavy industry."
+  - topic_id: 05ccf028-a5c0-77c1-8db5-8fb8a1e3aa1e
+    difficulty: 2
+    stem: "GDP stands for the total ____ of final goods and services produced within a country in a year."
+    options:
+      - { id: a, text: "Weight" }
+      - { id: b, text: "Number" }
+      - { id: c, text: "Value" }
+      - { id: d, text: "Profit" }
+    correct: c
+    explanation: "Gross Domestic Product is the market value of all final goods and services produced within a country's borders in a year."
+  - topic_id: 05ccf028-a5c0-77c1-8db5-8fb8a1e3aa1e
+    difficulty: 2
+    stem: "How many major commercial banks were nationalised in July 1969?"
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "14" }
+      - { id: c, text: "20" }
+      - { id: d, text: "28" }
+    correct: b
+    explanation: "Fourteen banks with deposits above ₹50 crore were nationalised in 1969. Six more followed in 1980."
+  - topic_id: 05ccf028-a5c0-77c1-8db5-8fb8a1e3aa1e
+    difficulty: 2
+    stem: "The economic reforms of 1991 are commonly summed up as:"
+    options:
+      - { id: a, text: "Land reform and rationing" }
+      - { id: b, text: "Liberalisation, privatisation and globalisation" }
+      - { id: c, text: "Nationalisation and licensing" }
+      - { id: d, text: "Import substitution and price control" }
+    correct: b
+    explanation: "The 1991 reforms reduced licensing, opened sectors to private and foreign players and linked India more closely to the world economy."
+  - topic_id: 05ccf028-a5c0-77c1-8db5-8fb8a1e3aa1e
+    difficulty: 3
+    stem: "In which sector of the economy does banking fall?"
+    options:
+      - { id: a, text: "Primary" }
+      - { id: b, text: "Secondary" }
+      - { id: c, text: "Tertiary" }
+      - { id: d, text: "Informal manufacturing" }
+    correct: c
+    explanation: "Banking is a service, so it belongs to the tertiary sector. Primary covers agriculture and mining; secondary covers manufacturing."
+  - topic_id: 05ccf028-a5c0-77c1-8db5-8fb8a1e3aa1e
+    difficulty: 3
+    stem: "National income is ₹60,00,000 crore and the population is 120 crore. The per capita income is:"
+    options:
+      - { id: a, text: "₹5,000" }
+      - { id: b, text: "₹25,000" }
+      - { id: c, text: "₹72,00,00,000" }
+      - { id: d, text: "₹50,000" }
+    correct: d
+    explanation: "Per capita income = national income ÷ population = 60,00,000 crore ÷ 120 crore = ₹50,000."
+  - topic_id: 05ccf028-a5c0-77c1-8db5-8fb8a1e3aa1e
+    difficulty: 2
+    stem: "If GDP rises from ₹200 lakh crore to ₹210 lakh crore, the growth rate is:"
+    options:
+      - { id: a, text: "5%" }
+      - { id: b, text: "10%" }
+      - { id: c, text: "4.76%" }
+      - { id: d, text: "21%" }
+    correct: a
+    explanation: "Growth = (210 − 200) ÷ 200 × 100 = 5%."
+  - topic_id: 05ccf028-a5c0-77c1-8db5-8fb8a1e3aa1e
+    difficulty: 3
+    stem: "Real GDP differs from nominal GDP because real GDP is:"
+    options:
+      - { id: a, text: "Calculated at constant prices, removing the effect of inflation" }
+      - { id: b, text: "Calculated only for rural areas" }
+      - { id: c, text: "Always lower than nominal GDP" }
+      - { id: d, text: "Calculated at current market prices" }
+    correct: a
+    explanation: "Real GDP uses base-year prices so that only changes in output show. Nominal GDP uses current prices and includes inflation."
+  - topic_id: 05ccf028-a5c0-77c1-8db5-8fb8a1e3aa1e
+    difficulty: 3
+    stem: "Who was the ex-officio Chairman of the Planning Commission of India?"
+    options:
+      - { id: a, text: "The President" }
+      - { id: b, text: "The Finance Minister" }
+      - { id: c, text: "The Prime Minister" }
+      - { id: d, text: "The Deputy Chairman" }
+    correct: c
+    explanation: "The Prime Minister chaired the Planning Commission, while the Deputy Chairman handled day-to-day work."
+  - topic_id: 05ccf028-a5c0-77c1-8db5-8fb8a1e3aa1e
+    difficulty: 4
+    stem: "Which Five Year Plan period was 1961–66, with the stated goal of a self-reliant and self-generating economy?"
+    options:
+      - { id: a, text: "Second Plan" }
+      - { id: b, text: "Fourth Plan" }
+      - { id: c, text: "Third Plan" }
+      - { id: d, text: "Fifth Plan" }
+    correct: c
+    explanation: "The Third Plan ran from 1961 to 1966. The Second Plan was 1956–61 and the Fourth Plan began in 1969."
+  - topic_id: 568ab72a-5b8c-7141-82bc-5965f9fd4a65
+    difficulty: 1
+    stem: "The slogan 'Liberty, Equality, Fraternity' is associated with which revolution?"
+    options:
+      - { id: a, text: "American Revolution" }
+      - { id: b, text: "French Revolution" }
+      - { id: c, text: "Russian Revolution" }
+      - { id: d, text: "Glorious Revolution" }
+    correct: b
+    explanation: "The French Revolution of 1789 popularised these three ideals, which later entered the Preamble of India's Constitution."
+  - topic_id: 568ab72a-5b8c-7141-82bc-5965f9fd4a65
+    difficulty: 2
+    stem: "The American Declaration of Independence was adopted in:"
+    options:
+      - { id: a, text: "1776" }
+      - { id: b, text: "1789" }
+      - { id: c, text: "1815" }
+      - { id: d, text: "1857" }
+    correct: a
+    explanation: "The thirteen colonies adopted the Declaration on 4 July 1776, announcing separation from Britain."
+  - topic_id: 568ab72a-5b8c-7141-82bc-5965f9fd4a65
+    difficulty: 2
+    stem: "The Bolshevik Revolution of 1917 in Russia was led by:"
+    options:
+      - { id: a, text: "Joseph Stalin" }
+      - { id: b, text: "Tsar Nicholas II" }
+      - { id: c, text: "Leon Trotsky alone" }
+      - { id: d, text: "Vladimir Lenin" }
+    correct: d
+    explanation: "Lenin led the Bolsheviks to power in the October Revolution of 1917, ending the Provisional Government."
+  - topic_id: 568ab72a-5b8c-7141-82bc-5965f9fd4a65
+    difficulty: 1
+    stem: "The First World War began in:"
+    options:
+      - { id: a, text: "1905" }
+      - { id: b, text: "1914" }
+      - { id: c, text: "1918" }
+      - { id: d, text: "1939" }
+    correct: b
+    explanation: "The war began in July 1914 after the assassination of Archduke Franz Ferdinand and ended in November 1918."
+  - topic_id: 568ab72a-5b8c-7141-82bc-5965f9fd4a65
+    difficulty: 2
+    stem: "The League of Nations was created after:"
+    options:
+      - { id: a, text: "The Second World War" }
+      - { id: b, text: "The Napoleonic Wars" }
+      - { id: c, text: "The First World War" }
+      - { id: d, text: "The Cold War" }
+    correct: c
+    explanation: "The League was formed in 1920 following the Paris Peace Conference. It failed to prevent the Second World War, after which the United Nations replaced it."
+  - topic_id: 568ab72a-5b8c-7141-82bc-5965f9fd4a65
+    difficulty: 1
+    stem: "The United Nations was founded in:"
+    options:
+      - { id: a, text: "1919" }
+      - { id: b, text: "1939" }
+      - { id: c, text: "1945" }
+      - { id: d, text: "1950" }
+    correct: c
+    explanation: "The UN Charter came into force on 24 October 1945, with 51 original members."
+  - topic_id: 568ab72a-5b8c-7141-82bc-5965f9fd4a65
+    difficulty: 2
+    stem: "The Industrial Revolution began first in:"
+    options:
+      - { id: a, text: "France" }
+      - { id: b, text: "Germany" }
+      - { id: c, text: "Britain" }
+      - { id: d, text: "Japan" }
+    correct: c
+    explanation: "It began in Britain in the second half of the 18th century, with textile machines, the steam engine and coal."
+  - topic_id: 568ab72a-5b8c-7141-82bc-5965f9fd4a65
+    difficulty: 3
+    stem: "The Treaty of Versailles of 1919 was signed after:"
+    options:
+      - { id: a, text: "The First World War, with Germany" }
+      - { id: b, text: "The Second World War, with Japan" }
+      - { id: c, text: "The French Revolution, with Austria" }
+      - { id: d, text: "The Crimean War, with Russia" }
+    correct: a
+    explanation: "The Treaty of Versailles formally ended the First World War with Germany and imposed territorial losses, limits on its army and reparations."
+  - topic_id: 568ab72a-5b8c-7141-82bc-5965f9fd4a65
+    difficulty: 2
+    stem: "The Renaissance, a revival of art and learning in Europe, began in:"
+    options:
+      - { id: a, text: "Spain" }
+      - { id: b, text: "Russia" }
+      - { id: c, text: "England" }
+      - { id: d, text: "Italy" }
+    correct: d
+    explanation: "It began in Italian city-states such as Florence in the 14th century, with artists like Leonardo da Vinci and Michelangelo."
+  - topic_id: 568ab72a-5b8c-7141-82bc-5965f9fd4a65
+    difficulty: 3
+    stem: "The Second World War in Asia ended after atomic bombs were dropped on Hiroshima and Nagasaki, in:"
+    options:
+      - { id: a, text: "1943" }
+      - { id: b, text: "1945" }
+      - { id: c, text: "1947" }
+      - { id: d, text: "1941" }
+    correct: b
+    explanation: "The bombs were dropped in August 1945 and Japan surrendered shortly afterwards."
+  - topic_id: 568ab72a-5b8c-7141-82bc-5965f9fd4a65
+    difficulty: 4
+    stem: "The Magna Carta, which limited the powers of the English king, was signed in 1215 by:"
+    options:
+      - { id: a, text: "Henry VIII" }
+      - { id: b, text: "Charles I" }
+      - { id: c, text: "King John" }
+      - { id: d, text: "William the Conqueror" }
+    correct: c
+    explanation: "King John accepted the Magna Carta at Runnymede in 1215 under pressure from his barons."
+  - topic_id: 568ab72a-5b8c-7141-82bc-5965f9fd4a65
+    difficulty: 3
+    stem: "The fall of the Berlin Wall took place in:"
+    options:
+      - { id: a, text: "1961" }
+      - { id: b, text: "1975" }
+      - { id: c, text: "1991" }
+      - { id: d, text: "1989" }
+    correct: d
+    explanation: "The wall opened on 9 November 1989; Germany was reunified in 1990. The wall had been built in 1961."

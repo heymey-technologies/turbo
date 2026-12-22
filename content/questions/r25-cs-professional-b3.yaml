@@ -1,0 +1,637 @@
+set: r25-cs-professional-b3
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 3
+    stem: "Under Section 10 of the IGST Act, when goods are supplied involving movement from the supplier to the buyer, the place of supply is where?"
+    options:
+      - { id: a, text: "The location where the supplier is registered" }
+      - { id: b, text: "The location where the order was placed" }
+      - { id: c, text: "The location where the goods are manufactured" }
+      - { id: d, text: "The location where the movement of goods terminates for delivery" }
+    correct: d
+    explanation: "Section 10(1)(a) fixes the place of supply as the location of the goods at the time when the movement terminates for delivery to the recipient."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 4
+    stem: "Under Section 3 of the Transfer of Property Act, 1882, an instrument is 'attested' when it is signed by how many witnesses, each of whom has seen the execution?"
+    options:
+      - { id: a, text: "One witness" }
+      - { id: b, text: "Two or more witnesses" }
+      - { id: c, text: "Three witnesses exactly" }
+      - { id: d, text: "A notary alone" }
+    correct: b
+    explanation: "Attested means attested by two or more witnesses, each of whom saw the executant sign or received his acknowledgment of the signature."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 4
+    stem: "Under Section 25 of the Indian Contract Act, an agreement made without consideration is void, unless it is which of the following?"
+    options:
+      - { id: a, text: "Made orally between friends" }
+      - { id: b, text: "Written, registered and made on account of natural love and affection between near relations" }
+      - { id: c, text: "Made on a Sunday" }
+      - { id: d, text: "Made by a company in its own name" }
+    correct: b
+    explanation: "One exception to Section 25 is a written and registered agreement made on account of natural love and affection between parties standing in a near relation to each other."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 4
+    stem: "Under Section 69 of the Indian Partnership Act, 1932, what is the position of an unregistered firm in a suit against a third party arising out of a contract?"
+    options:
+      - { id: a, text: "It may sue freely without any limit" }
+      - { id: b, text: "It cannot file such a suit" }
+      - { id: c, text: "It can sue only after the court registers it" }
+      - { id: d, text: "It can sue only if all partners are advocates" }
+    correct: b
+    explanation: "Section 69(2) bars a suit by or on behalf of an unregistered firm against a third party to enforce a right arising from a contract. The firm can still be sued."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 4
+    stem: "Under Order VIII Rule 9 of the Code of Civil Procedure, a pleading after the written statement may be presented only in which case?"
+    options:
+      - { id: a, text: "Whenever a party wishes, without leave" }
+      - { id: b, text: "With the leave of the court, or when the court requires it" }
+      - { id: c, text: "Only on a Monday" }
+      - { id: d, text: "Only by the court's own motion" }
+    correct: b
+    explanation: "No pleading subsequent to the written statement of a defendant, other than by way of defence to a set-off or counterclaim, is allowed except by leave of the court, which may also require it."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 4
+    stem: "A review of a decree under Order XLVII of the Code of Civil Procedure may be sought on which ground?"
+    options:
+      - { id: a, text: "Mere dissatisfaction with the result" }
+      - { id: b, text: "Discovery of new and important evidence, or an error apparent on the face of the record" }
+      - { id: c, text: "The judge's age" }
+      - { id: d, text: "The cost of litigation" }
+    correct: b
+    explanation: "Order XLVII Rule 1 allows review on discovery of new important matter, mistake or error apparent on the face of the record, or any other sufficient reason."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 4
+    stem: "Under Section 80 of the Code of Civil Procedure, a notice must be given before a suit is filed against the Government. What is the minimum notice period?"
+    options:
+      - { id: a, text: "One month" }
+      - { id: b, text: "Two months" }
+      - { id: c, text: "Six months" }
+      - { id: d, text: "One year" }
+    correct: b
+    explanation: "Section 80 requires two months' notice, with the court able to allow an urgent suit for immediate relief."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 1
+    stem: "A 'company secretary' under the Companies Act, 2013 means a person who is a member of which institute?"
+    options:
+      - { id: a, text: "The Institute of Company Secretaries of India" }
+      - { id: b, text: "The Institute of Chartered Accountants of India" }
+      - { id: c, text: "The Institute of Cost Accountants of India" }
+      - { id: d, text: "The Bar Council of India" }
+    correct: a
+    explanation: "A company secretary means a person who is a member of the ICSI under the Company Secretaries Act, 1980."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 3
+    stem: "Which of these companies must undergo secretarial audit under Section 204 and its rules?"
+    options:
+      - { id: a, text: "Every listed company" }
+      - { id: b, text: "Every One Person Company" }
+      - { id: c, text: "Every small company" }
+      - { id: d, text: "Every Section 8 company" }
+    correct: a
+    explanation: "Secretarial audit applies to every listed company and to prescribed larger public companies. OPCs and small companies are not covered by default."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 2
+    stem: "A company secretary who wishes to practise independently must hold what from the ICSI?"
+    options:
+      - { id: a, text: "A certificate of practice" }
+      - { id: b, text: "A licence from the Registrar of Companies" }
+      - { id: c, text: "A permit from the Bar Council" }
+      - { id: d, text: "A certificate from the Income-tax Department" }
+    correct: a
+    explanation: "Under the Company Secretaries Act, 1980, a member in practice must hold a certificate of practice issued by the ICSI."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 3
+    stem: "Under Section 173(3) of the Companies Act, 2013, how many days' notice is needed to call a Board meeting, unless it is a shorter-notice meeting?"
+    options:
+      - { id: a, text: "Three days" }
+      - { id: b, text: "Seven days" }
+      - { id: c, text: "Fourteen days" }
+      - { id: d, text: "Twenty-one days" }
+    correct: b
+    explanation: "A Board meeting needs at least seven days' notice to every director. Shorter notice is possible if an independent director, where applicable, is present."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 3
+    stem: "Under Section 101 of the Companies Act, 2013, how much notice is required for a general meeting?"
+    options:
+      - { id: a, text: "At least seven days" }
+      - { id: b, text: "At least fourteen days" }
+      - { id: c, text: "At least twenty-one clear days" }
+      - { id: d, text: "At least ninety days" }
+    correct: c
+    explanation: "A general meeting needs at least twenty-one clear days' notice, but it can be held on shorter notice with the consent of the prescribed majority of members."
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 1
+    stem: "What is due diligence in a business transaction?"
+    options:
+      - { id: a, text: "A careful investigation of a target before a deal is concluded" }
+      - { id: b, text: "A fine imposed for late filing of a return" }
+      - { id: c, text: "A final audit after a company is wound up" }
+      - { id: d, text: "A payment made to a regulator" }
+    correct: a
+    explanation: "Due diligence is a structured review of the legal, financial and other affairs of a target so that the buyer or investor knows what it is getting into."
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 2
+    stem: "Which of the following is a main part of legal due diligence on a target company?"
+    options:
+      - { id: a, text: "Checking the target's title deeds, contracts and pending litigation" }
+      - { id: b, text: "Counting the number of staff in the canteen" }
+      - { id: c, text: "Choosing the colour of the new logo" }
+      - { id: d, text: "Setting the advertising budget" }
+    correct: a
+    explanation: "Legal due diligence checks incorporation records, title to assets, material contracts, licences and litigation."
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 3
+    stem: "Financial due diligence mainly aims to do which of the following?"
+    options:
+      - { id: a, text: "Check the quality of earnings, assets, liabilities and cash flows of the target" }
+      - { id: b, text: "Decide the target's brand name" }
+      - { id: c, text: "Count the target's customers by city" }
+      - { id: d, text: "Approve the target's office layout" }
+    correct: a
+    explanation: "Financial due diligence tests whether reported profits are sustainable and whether there are hidden liabilities."
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 3
+    stem: "Regulation 6 of the SEBI LODR Regulations requires a listed entity to appoint whom as its compliance officer?"
+    options:
+      - { id: a, text: "A qualified company secretary" }
+      - { id: b, text: "A practising advocate" }
+      - { id: c, text: "A bank manager" }
+      - { id: d, text: "A statutory auditor" }
+    correct: a
+    explanation: "A listed entity must appoint a qualified company secretary as its compliance officer."
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 4
+    stem: "Under Regulation 33 of the LODR Regulations, a listed entity must submit its quarterly financial results within how many days of the end of the quarter?"
+    options:
+      - { id: a, text: "21 days" }
+      - { id: b, text: "30 days" }
+      - { id: c, text: "45 days" }
+      - { id: d, text: "60 days" }
+    correct: c
+    explanation: "Quarterly results are due within 45 days of quarter end. Annual audited results are due within 60 days of the financial year end."
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 4
+    stem: "Under Regulation 31 of the LODR Regulations, a listed entity must file its shareholding pattern within how many days of the end of each quarter?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "21 days" }
+      - { id: c, text: "45 days" }
+      - { id: d, text: "60 days" }
+    correct: b
+    explanation: "The shareholding pattern is filed within twenty-one days of the end of each quarter."
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 3
+    stem: "Regulation 30 of the LODR Regulations deals with which subject?"
+    options:
+      - { id: a, text: "Disclosure of events or information that are material" }
+      - { id: b, text: "Payment of auditors' fees" }
+      - { id: c, text: "Rate of dividend" }
+      - { id: d, text: "Appointment of the compliance officer" }
+    correct: a
+    explanation: "Regulation 30 requires a listed entity to disclose material events and information to stock exchanges."
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 3
+    stem: "Regulation 18 of the LODR Regulations deals with which committee?"
+    options:
+      - { id: a, text: "Nomination and Remuneration Committee" }
+      - { id: b, text: "Audit Committee" }
+      - { id: c, text: "Stakeholders Relationship Committee" }
+      - { id: d, text: "Risk Management Committee" }
+    correct: b
+    explanation: "Regulation 18 covers the audit committee. Regulation 19 covers the NRC, 20 the stakeholders committee and 21 the risk management committee."
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 4
+    stem: "Under Section 90 of the Companies Act, 2013, a significant beneficial owner is an individual who holds at least what share of shares or voting rights, directly or indirectly?"
+    options:
+      - { id: a, text: "5 per cent" }
+      - { id: b, text: "10 per cent" }
+      - { id: c, text: "25 per cent" }
+      - { id: d, text: "51 per cent" }
+    correct: b
+    explanation: "A person holding at least ten per cent of shares, voting rights or the right to receive distributable dividend is a significant beneficial owner."
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 2
+    stem: "Which section of the Companies Act, 2013 deals with related party transactions?"
+    options:
+      - { id: a, text: "Section 177" }
+      - { id: b, text: "Section 188" }
+      - { id: c, text: "Section 203" }
+      - { id: d, text: "Section 447" }
+    correct: b
+    explanation: "Section 188 regulates related party transactions, which need Board approval and, above limits, shareholders' approval."
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 3
+    stem: "A charge created on the assets of a company must be registered with the Registrar within how many days of creation, as per Section 77 (without extension)?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "30 days" }
+      - { id: c, text: "60 days" }
+      - { id: d, text: "90 days" }
+    correct: b
+    explanation: "Section 77 requires registration within thirty days. The Registrar can allow a further period with additional fees."
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 3
+    stem: "Under Section 137, a company must file a copy of its adopted financial statements with the Registrar within how many days of the AGM?"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "45 days" }
+      - { id: c, text: "60 days" }
+      - { id: d, text: "90 days" }
+    correct: a
+    explanation: "Financial statements, in Form AOC-4, are filed within thirty days of the AGM."
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 3
+    stem: "Under Section 184, a director must disclose his interest in other entities in Form MBP-1 at which time?"
+    options:
+      - { id: a, text: "At the first Board meeting of each financial year" }
+      - { id: b, text: "Only when he is removed from office" }
+      - { id: c, text: "Only at the time of the AGM" }
+      - { id: d, text: "Never, since it is voluntary" }
+    correct: a
+    explanation: "A director discloses his concern or interest at the first Board meeting of every financial year, and again when the disclosure changes."
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 4
+    stem: "Who is an 'officer who is in default' under Section 2(60) of the Companies Act, 2013?"
+    options:
+      - { id: a, text: "Only the statutory auditor" }
+      - { id: b, text: "Includes whole-time directors and key managerial personnel, among others" }
+      - { id: c, text: "Every shareholder of the company" }
+      - { id: d, text: "Only the Registrar of Companies" }
+    correct: b
+    explanation: "Section 2(60) lists the whole-time director, KMP, the directors specified by the Board, and in some cases every director aware of the default."
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 3
+    stem: "In an acquisition agreement, what does a 'material adverse change' clause allow?"
+    options:
+      - { id: a, text: "The buyer to refuse to close if the target suffers a serious negative change before closing" }
+      - { id: b, text: "The seller to increase the price after signing" }
+      - { id: c, text: "The auditor to resign" }
+      - { id: d, text: "The regulator to waive filing" }
+    correct: a
+    explanation: "A MAC clause protects the buyer: if the target's business or condition is seriously harmed between signing and closing, the buyer may walk away or renegotiate."
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 2
+    stem: "Which of the following is a typical red flag found during due diligence?"
+    options:
+      - { id: a, text: "Large undisclosed litigation or contingent liabilities" }
+      - { id: b, text: "A well-kept register of members" }
+      - { id: c, text: "Timely filing of returns" }
+      - { id: d, text: "Clear title to all properties" }
+    correct: a
+    explanation: "Hidden liabilities, disputes, missing approvals and poor records are warning signs that may change the price or the deal terms."
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 2
+    stem: "What is a compliance calendar used for?"
+    options:
+      - { id: a, text: "To track due dates of statutory filings and meetings so that none is missed" }
+      - { id: b, text: "To record the birthdays of directors" }
+      - { id: c, text: "To plan the company's holidays" }
+      - { id: d, text: "To fix the dates of customer discounts" }
+    correct: a
+    explanation: "A compliance calendar lists every legal due date with owners, so filings and meetings happen on time."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 2
+    stem: "Which sections of the Companies Act, 2013 deal with compromises, arrangements and amalgamations?"
+    options:
+      - { id: a, text: "Sections 230 to 232" }
+      - { id: b, text: "Sections 2 to 4" }
+      - { id: c, text: "Sections 100 to 102" }
+      - { id: d, text: "Sections 270 to 272" }
+    correct: a
+    explanation: "Sections 230 to 232 govern schemes of compromise, arrangement and amalgamation, and they are administered through the NCLT."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 3
+    stem: "A scheme of arrangement under Section 230 must be approved by what majority of creditors or members present and voting?"
+    options:
+      - { id: a, text: "Majority in number representing three-fourths in value" }
+      - { id: b, text: "Simple majority in value only" }
+      - { id: c, text: "Unanimous consent" }
+      - { id: d, text: "One-fourth in value" }
+    correct: a
+    explanation: "Section 230(6) requires a majority in number representing three-fourths in value of the creditors or class of creditors, or members, present and voting."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 4
+    stem: "Section 233 of the Companies Act, 2013 provides which of the following?"
+    options:
+      - { id: a, text: "A fast-track merger between small companies or a holding and its wholly owned subsidiary" }
+      - { id: b, text: "A merger that needs no approval at all" }
+      - { id: c, text: "A merger of any two listed companies without approval" }
+      - { id: d, text: "A merger for banking companies only" }
+    correct: a
+    explanation: "Section 233 offers a simpler procedure, with approval from the Central Government instead of the NCLT in the ordinary case, for specified classes of companies."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 2
+    stem: "In an amalgamation by merger, what happens to the transferor company?"
+    options:
+      - { id: a, text: "It is dissolved without winding up" }
+      - { id: b, text: "It continues as before" }
+      - { id: c, text: "It is wound up by a liquidator" }
+      - { id: d, text: "It becomes a branch of the Registrar" }
+    correct: a
+    explanation: "On the scheme taking effect, the transferor merges into the transferee and is dissolved without the process of winding up."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 3
+    stem: "In a demerger, who receives shares of the resulting company?"
+    options:
+      - { id: a, text: "The shareholders of the demerged company" }
+      - { id: b, text: "The lenders of the demerged company" }
+      - { id: c, text: "The employees of the resulting company only" }
+      - { id: d, text: "The Registrar of Companies" }
+    correct: a
+    explanation: "In a demerger, the undertaking moves to the resulting company, and its shares are issued to the shareholders of the demerged company in proportion to their holding."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 4
+    stem: "Under the SEBI (SAST) Regulations, 2011, an acquirer must make an open offer when acquiring shares or voting rights that take his holding to what level?"
+    options:
+      - { id: a, text: "10 per cent or more" }
+      - { id: b, text: "15 per cent or more" }
+      - { id: c, text: "20 per cent or more" }
+      - { id: d, text: "25 per cent or more" }
+    correct: d
+    explanation: "Regulation 3(1) triggers an open offer when an acquirer, with persons acting in concert, would hold 25 per cent or more of the voting rights."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 4
+    stem: "What is the minimum offer size, as a share of the total shares of the target, in an open offer under the SAST Regulations, 2011?"
+    options:
+      - { id: a, text: "10 per cent" }
+      - { id: b, text: "26 per cent" }
+      - { id: c, text: "51 per cent" }
+      - { id: d, text: "75 per cent" }
+    correct: b
+    explanation: "The open offer must be for at least twenty-six per cent of the total shares of the target company, as of the tenth working day after the closure of the tendering period."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 5
+    stem: "Under Regulation 3(2) of the SAST Regulations, a person already holding between 25 and 75 per cent may acquire, without an open offer, up to how much additional voting rights in a financial year?"
+    options:
+      - { id: a, text: "2 per cent" }
+      - { id: b, text: "5 per cent" }
+      - { id: c, text: "10 per cent" }
+      - { id: d, text: "15 per cent" }
+    correct: b
+    explanation: "This is called creeping acquisition: up to five per cent in a financial year, as long as the post-acquisition holding does not exceed the maximum permitted non-public shareholding."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 3
+    stem: "A merger scheme gives a swap ratio of 2 shares of the transferee for every 3 shares of the transferor. A shareholder holding 600 shares of the transferor will receive how many shares of the transferee?"
+    options:
+      - { id: a, text: "300" }
+      - { id: b, text: "400" }
+      - { id: c, text: "900" }
+      - { id: d, text: "1,200" }
+    correct: b
+    explanation: "The ratio gives 2 transferee shares for each 3 held, so 600 shares fall into 200 groups of 3. 200 × 2 = 400 shares. The option 900 applies the ratio upside down."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 3
+    stem: "In an amalgamation, the transferee company takes over assets of ₹50 lakh and liabilities of ₹10 lakh. Under the net assets method, what is the purchase consideration?"
+    options:
+      - { id: a, text: "₹10 lakh" }
+      - { id: b, text: "₹40 lakh" }
+      - { id: c, text: "₹50 lakh" }
+      - { id: d, text: "₹60 lakh" }
+    correct: b
+    explanation: "Net assets taken over are ₹50 lakh − ₹10 lakh = ₹40 lakh."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 4
+    stem: "Under Ind AS 103, how is a business combination, other than one under common control, accounted for?"
+    options:
+      - { id: a, text: "Under the acquisition method" }
+      - { id: b, text: "Under the pooling of interests method only" }
+      - { id: c, text: "By ignoring the combination" }
+      - { id: d, text: "By writing off all assets" }
+    correct: a
+    explanation: "Ind AS 103 requires the acquisition method, where the acquirer recognises identifiable assets and liabilities at fair value and any goodwill. Common control combinations follow Appendix C."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 3
+    stem: "An acquirer pays ₹80 lakh for a business whose identifiable net assets have a fair value of ₹60 lakh. What is the goodwill?"
+    options:
+      - { id: a, text: "₹20 lakh" }
+      - { id: b, text: "₹60 lakh" }
+      - { id: c, text: "₹80 lakh" }
+      - { id: d, text: "₹140 lakh" }
+    correct: a
+    explanation: "Goodwill = consideration − fair value of net identifiable assets = 80 − 60 = ₹20 lakh."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 3
+    stem: "After the NCLT sanctions a scheme, a certified copy of the order must be filed with the Registrar within how many days?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "15 days" }
+      - { id: c, text: "30 days" }
+      - { id: d, text: "90 days" }
+    correct: c
+    explanation: "Section 232(5) requires the order to be filed with the Registrar within thirty days of the date of receipt."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 3
+    stem: "In a scheme of amalgamation, what is the 'appointed date'?"
+    options:
+      - { id: a, text: "The date from which the scheme is to take effect for accounting and tax, as stated in it" }
+      - { id: b, text: "The date on which the first hearing is held" }
+      - { id: c, text: "The date on which the auditors resign" }
+      - { id: d, text: "The date on which shares are listed" }
+    correct: a
+    explanation: "The appointed date is the date from which the transfer is deemed to take effect. The effective date is when the court order is filed and takes effect."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 2
+    stem: "Which authority examines mergers and acquisitions above prescribed size for their effect on competition?"
+    options:
+      - { id: a, text: "The Competition Commission of India" }
+      - { id: b, text: "The Reserve Bank of India" }
+      - { id: c, text: "The Registrar of Companies" }
+      - { id: d, text: "The Insolvency and Bankruptcy Board" }
+    correct: a
+    explanation: "Combinations above the thresholds in Section 5 of the Competition Act, 2002 need notice to and approval from the CCI."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 4
+    stem: "A reverse merger most commonly refers to which situation?"
+    options:
+      - { id: a, text: "A healthy company merging into a weaker or loss-making company, or an unlisted company merging into a listed one" }
+      - { id: b, text: "A merger that is later cancelled" }
+      - { id: c, text: "A merger of a company with its own auditors" }
+      - { id: d, text: "A merger done without shareholders" }
+    correct: a
+    explanation: "In a reverse merger the usual order is flipped, with the stronger or unlisted entity merging into the weaker or listed one."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 2
+    stem: "A company has assets of ₹500 lakh, outside liabilities of ₹200 lakh and 10 lakh equity shares. What is the net asset value per share?"
+    options:
+      - { id: a, text: "₹20" }
+      - { id: b, text: "₹30" }
+      - { id: c, text: "₹50" }
+      - { id: d, text: "₹70" }
+    correct: b
+    explanation: "Net assets = 500 − 200 = ₹300 lakh. Dividing by 10 lakh shares gives ₹30 per share."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 2
+    stem: "A company has earnings per share of ₹12 and the comparable industry price-earnings multiple is 8. What is the estimated value per share?"
+    options:
+      - { id: a, text: "₹1.5" }
+      - { id: b, text: "₹20" }
+      - { id: c, text: "₹96" }
+      - { id: d, text: "₹100" }
+    correct: c
+    explanation: "Multiplying earnings per share by the industry price-earnings multiple gives the estimated value: 12 × 8 = ₹96. The option ₹1.5 divides instead of multiplying."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 2
+    stem: "What is the present value of ₹1,100 received exactly one year from now, if the discount rate is 10 per cent a year?"
+    options:
+      - { id: a, text: "₹1,000" }
+      - { id: b, text: "₹990" }
+      - { id: c, text: "₹1,210" }
+      - { id: d, text: "₹1,090" }
+    correct: a
+    explanation: "A sum received in a year is worth less today, so divide by 1.10: ₹1,100 ÷ 1.10 = ₹1,000. The option ₹1,210 compounds forward instead of discounting."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 3
+    stem: "A company has a market capitalisation of ₹500 crore, debt of ₹200 crore and cash of ₹50 crore. What is its enterprise value?"
+    options:
+      - { id: a, text: "₹450 crore" }
+      - { id: b, text: "₹650 crore" }
+      - { id: c, text: "₹700 crore" }
+      - { id: d, text: "₹750 crore" }
+    correct: b
+    explanation: "Enterprise value = market cap + debt − cash = 500 + 200 − 50 = ₹650 crore."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 2
+    stem: "A share pays a dividend of ₹5 and its market price is ₹100. What is the dividend yield?"
+    options:
+      - { id: a, text: "2 per cent" }
+      - { id: b, text: "5 per cent" }
+      - { id: c, text: "10 per cent" }
+      - { id: d, text: "20 per cent" }
+    correct: b
+    explanation: "Dividend yield = dividend ÷ price = 5 ÷ 100 = 5 per cent."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 4
+    stem: "Under the constant growth (Gordon) model, the next dividend is ₹6, the cost of equity is 12 per cent and the growth rate is 4 per cent. What is the value of the share?"
+    options:
+      - { id: a, text: "₹50" }
+      - { id: b, text: "₹60" }
+      - { id: c, text: "₹75" }
+      - { id: d, text: "₹150" }
+    correct: c
+    explanation: "Value = D1 ÷ (ke − g) = 6 ÷ (0.12 − 0.04) = 6 ÷ 0.08 = ₹75."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 4
+    stem: "A firm is financed 60 per cent by equity costing 15 per cent and 40 per cent by debt costing 5 per cent after tax. What is its weighted average cost of capital?"
+    options:
+      - { id: a, text: "9 per cent" }
+      - { id: b, text: "10 per cent" }
+      - { id: c, text: "10.5 per cent" }
+      - { id: d, text: "11 per cent" }
+    correct: d
+    explanation: "WACC = 0.6 × 15 + 0.4 × 5 = 9 + 2 = 11 per cent."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 2
+    stem: "Which section of the Companies Act, 2013 provides for valuation by registered valuers?"
+    options:
+      - { id: a, text: "Section 247" }
+      - { id: b, text: "Section 149" }
+      - { id: c, text: "Section 166" }
+      - { id: d, text: "Section 300" }
+    correct: a
+    explanation: "Section 247 requires that valuation of any property, stock, shares, debentures, securities or goodwill under the Act be made by a registered valuer."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 3
+    stem: "Which body regulates registered valuers under the Companies (Registered Valuers and Valuation) Rules, 2017?"
+    options:
+      - { id: a, text: "SEBI" }
+      - { id: b, text: "The Insolvency and Bankruptcy Board of India" }
+      - { id: c, text: "The Reserve Bank of India" }
+      - { id: d, text: "The Competition Commission of India" }
+    correct: b
+    explanation: "The IBBI is the authority that oversees registered valuers, with registered valuer organisations conducting their day-to-day regulation."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 3
+    stem: "The average profit of a firm is ₹120 lakh, normal profit is ₹100 lakh and goodwill is valued at 3 years' purchase of super profit. What is the goodwill?"
+    options:
+      - { id: a, text: "₹20 lakh" }
+      - { id: b, text: "₹60 lakh" }
+      - { id: c, text: "₹300 lakh" }
+      - { id: d, text: "₹360 lakh" }
+    correct: b
+    explanation: "Super profit = 120 − 100 = ₹20 lakh. Goodwill = 20 × 3 = ₹60 lakh."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 3
+    stem: "According to Ind AS 113, fair value is the price that would be which of the following?"
+    options:
+      - { id: a, text: "Received to sell an asset in an orderly transaction between market participants at the measurement date" }
+      - { id: b, text: "Paid when the asset was first bought" }
+      - { id: c, text: "Fixed by the tax department" }
+      - { id: d, text: "Received in a forced sale at the lowest price" }
+    correct: a
+    explanation: "Fair value is an exit price in an orderly transaction between market participants, not the original cost or a distress price."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 3
+    stem: "Which of the following valuation methods falls under the income approach?"
+    options:
+      - { id: a, text: "Discounted cash flow method" }
+      - { id: b, text: "Comparable company multiples" }
+      - { id: c, text: "Replacement cost method" }
+      - { id: d, text: "Net asset value method" }
+    correct: a
+    explanation: "DCF values a business by the present value of its future cash flows. Multiples are the market approach and net asset or replacement cost methods are the cost approach."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 2
+    stem: "What does liquidation value of a business mean?"
+    options:
+      - { id: a, text: "The amount likely to be realised by selling its assets in a forced sale, after paying liabilities" }
+      - { id: b, text: "The value if it is expected to grow forever" }
+      - { id: c, text: "The value given by the share price on a good day" }
+      - { id: d, text: "The value printed in the annual report cover" }
+    correct: a
+    explanation: "Liquidation value assumes the business is closed and its assets are sold, so it is usually lower than going-concern value."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 3
+    stem: "What is a 'control premium' in valuation?"
+    options:
+      - { id: a, text: "An extra amount paid to acquire a controlling stake" }
+      - { id: b, text: "A discount for a stake with no voting rights" }
+      - { id: c, text: "An insurance premium for company directors" }
+      - { id: d, text: "A fee paid to the valuer" }
+    correct: a
+    explanation: "A buyer often pays more per share for a controlling stake than for a minority stake, because control gives power to run the business."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 4
+    stem: "Using CAPM, the risk-free rate is 6 per cent, beta is 1.2 and the market return is 11 per cent. What is the cost of equity?"
+    options:
+      - { id: a, text: "11 per cent" }
+      - { id: b, text: "12 per cent" }
+      - { id: c, text: "13.2 per cent" }
+      - { id: d, text: "17 per cent" }
+    correct: b
+    explanation: "ke = 6 + 1.2 × (11 − 6) = 6 + 6 = 12 per cent."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 3
+    stem: "What is a minority (lack of control) discount?"
+    options:
+      - { id: a, text: "A reduction in the value of a stake that gives no control over the business" }
+      - { id: b, text: "A reduction in tax for small companies" }
+      - { id: c, text: "A reduction in rent for small tenants" }
+      - { id: d, text: "A reduction in audit fees for small firms" }
+    correct: a
+    explanation: "A small holder cannot decide dividends or management, so a stake is often valued below its proportionate share of the whole."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 3
+    stem: "In a DCF valuation, what does the terminal value represent?"
+    options:
+      - { id: a, text: "The value of cash flows beyond the explicit forecast period" }
+      - { id: b, text: "The value of the firm's inventory at the year end" }
+      - { id: c, text: "The value of the firm after liquidation only" }
+      - { id: d, text: "The value of the firm's last dividend" }
+    correct: a
+    explanation: "Forecasts cover a limited number of years, so a terminal value captures the value of all later cash flows."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 2
+    stem: "Which of the following is a key difference between book value and market value of a share?"
+    options:
+      - { id: a, text: "Book value comes from the balance sheet, while market value comes from trading prices" }
+      - { id: b, text: "Book value is always higher than market value" }
+      - { id: c, text: "Market value is fixed by the Registrar" }
+      - { id: d, text: "Book value changes every second" }
+    correct: a
+    explanation: "Book value is net worth divided by number of shares from the accounts, while market value reflects what buyers and sellers are paying."

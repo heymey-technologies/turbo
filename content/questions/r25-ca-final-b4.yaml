@@ -1,0 +1,47 @@
+set: r25-ca-final-b4
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 865881a8-990b-7453-83f2-928f3ee45161
+    difficulty: 3
+    stem: "Ind AS 107 requires an entity to disclose information that lets users evaluate:"
+    options:
+      - { id: a, text: "The personal wealth of directors" }
+      - { id: b, text: "Only the dividend history" }
+      - { id: c, text: "The marketing plan of the entity" }
+      - { id: d, text: "The significance of financial instruments and the nature and extent of risks arising from them" }
+    correct: d
+    explanation: "Ind AS 107 deals with financial instrument disclosures, including credit, liquidity and market risk."
+  - topic_id: 865881a8-990b-7453-83f2-928f3ee45161
+    difficulty: 3
+    stem: "For trade receivables without a significant financing component, Ind AS 109 permits a simplified approach under which the loss allowance is:"
+    options:
+      - { id: a, text: "Always 12-month expected credit losses" }
+      - { id: b, text: "Zero until the debtor defaults" }
+      - { id: c, text: "Based on a fixed 5% of sales" }
+      - { id: d, text: "Always equal to lifetime expected credit losses, often using a provision matrix" }
+    correct: d
+    explanation: "Under the simplified approach, lifetime expected credit losses are recognised from the start, and a provision matrix based on past experience is a common tool."
+  - topic_id: 865881a8-990b-7453-83f2-928f3ee45161
+    difficulty: 3
+    stem: "Under Ind AS 32, a preference share that the issuer must redeem for cash on a fixed date is classified as:"
+    options:
+      - { id: a, text: "Equity" }
+      - { id: b, text: "Other comprehensive income" }
+      - { id: c, text: "A reserve" }
+      - { id: d, text: "A financial liability" }
+    correct: d
+    explanation: "A contractual obligation to deliver cash makes the instrument a financial liability, whatever it is called legally."
+  - topic_id: 995ff848-c885-7223-8a89-497cffe1bf91
+    difficulty: 3
+    stem: "Under Ind AS 10, which of these events after the reporting period is an adjusting event?"
+    options:
+      - { id: a, text: "A fire that destroys a factory after the year end" }
+      - { id: b, text: "A decline in market value of investments after the year end" }
+      - { id: c, text: "A dividend declared after the year end" }
+      - { id: d, text: "A court settlement after the year end that confirms a present obligation existing at the year end" }
+    correct: d
+    explanation: "An event that gives evidence of conditions existing at the reporting date is adjusting. The other three arise after the date and are non-adjusting."

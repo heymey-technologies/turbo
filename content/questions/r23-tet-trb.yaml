@@ -1,0 +1,683 @@
+# TET (CTET and TN TET) and TN TRB pedagogy: practice questions for the opening topics (R23 draft).
+# Original questions written for HeyMey. Not taken from any CTET, TN TET or TRB paper, coaching institute, app or book.
+# References: CTET syllabus, NCF 2005, RTE Act 2009, NCERT textbooks as background. Shown as "practice set, not official".
+set: r23-tet-trb
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R23 draft, in review). Syllabus: CTET Paper I and II (Child Development and Pedagogy, Language I, Mathematics, EVS); NCF 2005; RTE Act, 2009."
+  url: https://ctet.nic.in/
+  retrieved_at: 2026-12-01
+  exam: ctet, tn-tet, trb-tn
+questions:
+  # Pedagogy: Concept of development and learning
+  - id: 5e230000-0601-4000-8000-000000000001
+    topic_id: 9e55338c-da84-7b8a-896c-3ab9c1efabc3
+    difficulty: 1
+    stem: "Which statement about growth and development is correct?"
+    options:
+      - { id: a, text: "Growth and development mean exactly the same thing" }
+      - { id: b, text: "Development is wider and includes growth" }
+      - { id: c, text: "Growth continues throughout life but development stops" }
+      - { id: d, text: "Development is only physical" }
+    correct: b
+    explanation: "Growth is a measurable change in size. Development includes growth and also changes in thinking, language, emotions and social behaviour."
+  - id: 5e230000-0601-4000-8000-000000000002
+    topic_id: 9e55338c-da84-7b8a-896c-3ab9c1efabc3
+    difficulty: 1
+    stem: "Learning is best described as:"
+    options:
+      - { id: a, text: "A relatively permanent change in behaviour due to experience" }
+      - { id: b, text: "A temporary change caused by tiredness" }
+      - { id: c, text: "A change caused only by heredity" }
+      - { id: d, text: "An increase in height and weight" }
+    correct: a
+    explanation: "Learning comes from experience or practice and lasts. Changes from fatigue are temporary, and changes from heredity alone are maturation."
+  - id: 5e230000-0601-4000-8000-000000000003
+    topic_id: 9e55338c-da84-7b8a-896c-3ab9c1efabc3
+    difficulty: 2
+    stem: "Changes that unfold from within the child according to a genetic timetable are called:"
+    options:
+      - { id: a, text: "Learning" }
+      - { id: b, text: "Socialisation" }
+      - { id: c, text: "Maturation" }
+      - { id: d, text: "Conditioning" }
+    correct: c
+    explanation: "Maturation is internally guided change, such as a baby sitting and walking at about the same ages without being taught."
+  - id: 5e230000-0601-4000-8000-000000000004
+    topic_id: 9e55338c-da84-7b8a-896c-3ab9c1efabc3
+    difficulty: 2
+    stem: "A teacher waits until children's finger muscles are ready before expecting neat handwriting. She is respecting:"
+    options:
+      - { id: a, text: "Punishment" }
+      - { id: b, text: "Rote learning" }
+      - { id: c, text: "Competition" }
+      - { id: d, text: "Readiness that depends on maturation" }
+    correct: d
+    explanation: "Some skills cannot be learnt until the body or mind is mature enough. Teaching at the right time uses this readiness."
+  - id: 5e230000-0601-4000-8000-000000000005
+    topic_id: 9e55338c-da84-7b8a-896c-3ab9c1efabc3
+    difficulty: 1
+    stem: "Development is:"
+    options:
+      - { id: a, text: "Both quantitative and qualitative" }
+      - { id: b, text: "Only quantitative" }
+      - { id: c, text: "Only qualitative" }
+      - { id: d, text: "Neither quantitative nor qualitative" }
+    correct: a
+    explanation: "Development includes measurable changes (quantitative) and changes in quality, such as more mature reasoning (qualitative)."
+  - id: 5e230000-0601-4000-8000-000000000006
+    topic_id: 9e55338c-da84-7b8a-896c-3ab9c1efabc3
+    difficulty: 2
+    stem: "A child with poor hearing falls behind in speech and then finds it hard to make friends. This shows that:"
+    options:
+      - { id: a, text: "Development is uniform for all children" }
+      - { id: b, text: "Domains of development are interrelated" }
+      - { id: c, text: "Development stops after childhood" }
+      - { id: d, text: "Only cognitive development matters" }
+    correct: b
+    explanation: "A physical difficulty affected language and then social development. Domains influence each other."
+  - id: 5e230000-0601-4000-8000-000000000007
+    topic_id: 9e55338c-da84-7b8a-896c-3ab9c1efabc3
+    difficulty: 2
+    stem: "Which stage usually comes between early childhood and adolescence?"
+    options:
+      - { id: a, text: "Infancy" }
+      - { id: b, text: "Adulthood" }
+      - { id: c, text: "Later childhood" }
+      - { id: d, text: "Prenatal stage" }
+    correct: c
+    explanation: "The usual order is infancy, early childhood, later childhood (about 6 to 12 years) and adolescence."
+  - id: 5e230000-0601-4000-8000-000000000008
+    topic_id: 9e55338c-da84-7b8a-896c-3ab9c1efabc3
+    difficulty: 2
+    stem: "Which of these is an example of growth rather than development?"
+    options:
+      - { id: a, text: "A child learning to share toys" }
+      - { id: b, text: "A child solving a puzzle in a new way" }
+      - { id: c, text: "A child understanding a joke" }
+      - { id: d, text: "A child's height increasing by 5 cm in a year" }
+    correct: d
+    explanation: "An increase in height is a measurable change in size, which is growth. The others are social or cognitive development."
+  - id: 5e230000-0601-4000-8000-000000000009
+    topic_id: 9e55338c-da84-7b8a-896c-3ab9c1efabc3
+    difficulty: 3
+    stem: "A Class 1 teacher keeps drilling a child to skip on one foot, but the child cannot do it yet while most classmates can. What is the most suitable action?"
+    options:
+      - { id: a, text: "Give simpler balancing activities and let the child progress at her pace" }
+      - { id: b, text: "Punish the child for not trying" }
+      - { id: c, text: "Compare her publicly with others to motivate her" }
+      - { id: d, text: "Stop all physical activity for her" }
+    correct: a
+    explanation: "Children reach motor milestones at different rates. Building up with easier tasks respects both maturation and individual pace."
+  - id: 5e230000-0601-4000-8000-000000000010
+    topic_id: 9e55338c-da84-7b8a-896c-3ab9c1efabc3
+    difficulty: 1
+    stem: "Development takes place:"
+    options:
+      - { id: a, text: "Only up to 6 years" }
+      - { id: b, text: "Throughout life" }
+      - { id: c, text: "Only during adolescence" }
+      - { id: d, text: "Only in school years" }
+    correct: b
+    explanation: "Development is lifelong, though it is fastest in the early years."
+
+  # Pedagogy: Principles of child development
+  - id: 5e230000-0602-4000-8000-000000000001
+    topic_id: c3e3f927-fbb0-7f6d-84f5-9f7e05fa9496
+    difficulty: 1
+    stem: "A baby controls its head before it can control its legs. This follows the:"
+    options:
+      - { id: a, text: "Proximodistal principle" }
+      - { id: b, text: "Cephalocaudal principle" }
+      - { id: c, text: "Principle of individual differences" }
+      - { id: d, text: "Principle of discontinuity" }
+    correct: b
+    explanation: "Cephalocaudal means from head to tail. Control develops from the head downward."
+  - id: 5e230000-0602-4000-8000-000000000002
+    topic_id: c3e3f927-fbb0-7f6d-84f5-9f7e05fa9496
+    difficulty: 1
+    stem: "Control of the arms develops before control of the fingers. This follows the:"
+    options:
+      - { id: a, text: "Cephalocaudal principle" }
+      - { id: b, text: "Principle of integration" }
+      - { id: c, text: "Proximodistal principle" }
+      - { id: d, text: "Principle of uniform rate" }
+    correct: c
+    explanation: "Proximodistal means from near the centre of the body outward, so arms come before fingers."
+  - id: 5e230000-0602-4000-8000-000000000003
+    topic_id: c3e3f927-fbb0-7f6d-84f5-9f7e05fa9496
+    difficulty: 2
+    stem: "Which statement is NOT a principle of development?"
+    options:
+      - { id: a, text: "Development follows a predictable sequence" }
+      - { id: b, text: "Development is continuous" }
+      - { id: c, text: "Development results from heredity and environment together" }
+      - { id: d, text: "All children develop at the same rate" }
+    correct: d
+    explanation: "The sequence is broadly the same, but the rate differs from child to child."
+  - id: 5e230000-0602-4000-8000-000000000004
+    topic_id: c3e3f927-fbb0-7f6d-84f5-9f7e05fa9496
+    difficulty: 2
+    stem: "An infant first waves the whole arm at a toy and later picks it up with two fingers. This shows development from:"
+    options:
+      - { id: a, text: "General to specific" }
+      - { id: b, text: "Specific to general" }
+      - { id: c, text: "Abstract to concrete" }
+      - { id: d, text: "Complex to simple" }
+    correct: a
+    explanation: "Responses start as broad mass movements and become precise and specific."
+  - id: 5e230000-0602-4000-8000-000000000005
+    topic_id: c3e3f927-fbb0-7f6d-84f5-9f7e05fa9496
+    difficulty: 2
+    stem: "Children babble before they speak words, and speak words before sentences. This illustrates that development:"
+    options:
+      - { id: a, text: "Is random" }
+      - { id: b, text: "Follows a sequence" }
+      - { id: c, text: "Depends only on teaching" }
+      - { id: d, text: "Happens only in school" }
+    correct: b
+    explanation: "Development moves through an orderly sequence, even though children move through it at different speeds."
+  - id: 5e230000-0602-4000-8000-000000000006
+    topic_id: c3e3f927-fbb0-7f6d-84f5-9f7e05fa9496
+    difficulty: 2
+    stem: "Because children develop at different rates, a teacher should:"
+    options:
+      - { id: a, text: "Use one fixed pace for everyone" }
+      - { id: b, text: "Rank children by speed of learning" }
+      - { id: c, text: "Compare each child's progress with that child's own earlier work" }
+      - { id: d, text: "Hold back the faster learners" }
+    correct: c
+    explanation: "Individual differences mean the fairest comparison is with the child's own previous level."
+  - id: 5e230000-0602-4000-8000-000000000007
+    topic_id: c3e3f927-fbb0-7f6d-84f5-9f7e05fa9496
+    difficulty: 3
+    stem: "For Class 1, which order of activities best fits the principles of motor development?"
+    options:
+      - { id: a, text: "Threading beads, then running games, then tearing paper" }
+      - { id: b, text: "Running and jumping, then tearing paper, then threading beads" }
+      - { id: c, text: "Threading beads, then tearing paper, then running and jumping" }
+      - { id: d, text: "Writing letters first, then everything else" }
+    correct: b
+    explanation: "Gross motor skills come before fine motor skills. Running uses large muscles; threading beads needs precise finger control."
+  - id: 5e230000-0602-4000-8000-000000000008
+    topic_id: c3e3f927-fbb0-7f6d-84f5-9f7e05fa9496
+    difficulty: 1
+    stem: "Development during the early years is:"
+    options:
+      - { id: a, text: "Slower than at any later time" }
+      - { id: b, text: "Absent" }
+      - { id: c, text: "Unaffected by the environment" }
+      - { id: d, text: "Rapid" }
+    correct: d
+    explanation: "Development is fastest in the early years, which is why early childhood experiences matter so much."
+  - id: 5e230000-0602-4000-8000-000000000009
+    topic_id: c3e3f927-fbb0-7f6d-84f5-9f7e05fa9496
+    difficulty: 2
+    stem: "'Development is continuous' means that:"
+    options:
+      - { id: a, text: "It proceeds without sudden breaks, each stage building on the last" }
+      - { id: b, text: "It happens at the same speed at all ages" }
+      - { id: c, text: "It ends at adolescence" }
+      - { id: d, text: "It can be skipped if a child is clever" }
+    correct: a
+    explanation: "Continuity means development is an ongoing process. It does not mean the speed is constant."
+  - id: 5e230000-0602-4000-8000-000000000010
+    topic_id: c3e3f927-fbb0-7f6d-84f5-9f7e05fa9496
+    difficulty: 3
+    stem: "Ravi walked at 10 months and Meena at 14 months. Both are now developing normally. This best illustrates:"
+    options:
+      - { id: a, text: "Cephalocaudal development" }
+      - { id: b, text: "That Meena has a learning disability" }
+      - { id: c, text: "Individual differences in the rate of development" }
+      - { id: d, text: "That development is unpredictable in sequence" }
+    correct: c
+    explanation: "Both followed the same sequence but at different rates. A few months' difference in walking is within the normal range."
+
+  # Pedagogy: Influence of heredity and environment
+  - id: 5e230000-0603-4000-8000-000000000001
+    topic_id: 357b39dc-c236-70d4-8b6a-d5cbff5896dc
+    difficulty: 1
+    stem: "How many chromosomes are there in a normal human body cell?"
+    options:
+      - { id: a, text: "23" }
+      - { id: b, text: "44" }
+      - { id: c, text: "48" }
+      - { id: d, text: "46" }
+    correct: d
+    explanation: "Human body cells have 23 pairs of chromosomes, 46 in all. Egg and sperm cells carry 23 each."
+  - id: 5e230000-0603-4000-8000-000000000002
+    topic_id: 357b39dc-c236-70d4-8b6a-d5cbff5896dc
+    difficulty: 1
+    stem: "Which trait is mainly decided by heredity?"
+    options:
+      - { id: a, text: "Blood group" }
+      - { id: b, text: "Language spoken at home" }
+      - { id: c, text: "Favourite food" }
+      - { id: d, text: "Religious beliefs" }
+    correct: a
+    explanation: "Blood group is inherited through genes. The other three come from the environment and upbringing."
+  - id: 5e230000-0603-4000-8000-000000000003
+    topic_id: 357b39dc-c236-70d4-8b6a-d5cbff5896dc
+    difficulty: 2
+    stem: "The best description of how heredity and environment affect development is:"
+    options:
+      - { id: a, text: "Heredity alone decides everything" }
+      - { id: b, text: "Development is a product of the interaction of both" }
+      - { id: c, text: "Environment alone decides everything" }
+      - { id: d, text: "Neither has any effect" }
+    correct: b
+    explanation: "Heredity gives the potential and environment shapes how much of it is realised. The two work together."
+  - id: 5e230000-0603-4000-8000-000000000004
+    topic_id: 357b39dc-c236-70d4-8b6a-d5cbff5896dc
+    difficulty: 2
+    stem: "Identical twins are useful in studying heredity because they:"
+    options:
+      - { id: a, text: "Are always raised apart" }
+      - { id: b, text: "Have different parents" }
+      - { id: c, text: "Share the same genes" }
+      - { id: d, text: "Have identical environments in all cases" }
+    correct: c
+    explanation: "Identical (monozygotic) twins come from one fertilised egg and share their genes, so differences between them point to environment."
+  - id: 5e230000-0603-4000-8000-000000000005
+    topic_id: 357b39dc-c236-70d4-8b6a-d5cbff5896dc
+    difficulty: 2
+    stem: "Which psychologist claimed that, given control of the environment, he could train any healthy infant to become any type of specialist?"
+    options:
+      - { id: a, text: "J. B. Watson" }
+      - { id: b, text: "Francis Galton" }
+      - { id: c, text: "Jean Piaget" }
+      - { id: d, text: "Gregor Mendel" }
+    correct: a
+    explanation: "Watson, a behaviourist, stressed environment over heredity. Galton emphasised heredity, and Mendel studied inheritance in pea plants."
+  - id: 5e230000-0603-4000-8000-000000000006
+    topic_id: 357b39dc-c236-70d4-8b6a-d5cbff5896dc
+    difficulty: 2
+    stem: "The phrase 'nature and nurture' is associated with the work of:"
+    options:
+      - { id: a, text: "Lev Vygotsky" }
+      - { id: b, text: "B. F. Skinner" }
+      - { id: c, text: "Lawrence Kohlberg" }
+      - { id: d, text: "Francis Galton" }
+    correct: d
+    explanation: "Galton studied how abilities run in families and popularised the phrase 'nature and nurture'."
+  - id: 5e230000-0603-4000-8000-000000000007
+    topic_id: 357b39dc-c236-70d4-8b6a-d5cbff5896dc
+    difficulty: 1
+    stem: "Which is part of a child's environment?"
+    options:
+      - { id: a, text: "Genes from the mother" }
+      - { id: b, text: "Chromosomes" }
+      - { id: c, text: "Nutrition and family support" }
+      - { id: d, text: "Eye colour" }
+    correct: c
+    explanation: "Environment is every outside influence, starting with nutrition in the womb and including family, school and culture."
+  - id: 5e230000-0603-4000-8000-000000000008
+    topic_id: 357b39dc-c236-70d4-8b6a-d5cbff5896dc
+    difficulty: 3
+    stem: "Two identical twins raised in different homes differ widely in vocabulary. The most reasonable conclusion is that vocabulary:"
+    options:
+      - { id: a, text: "Is entirely genetic" }
+      - { id: b, text: "Is strongly influenced by environment" }
+      - { id: c, text: "Cannot be measured" }
+      - { id: d, text: "Has no link to development" }
+    correct: b
+    explanation: "Their genes are the same, so the difference must come largely from their different environments."
+  - id: 5e230000-0603-4000-8000-000000000009
+    topic_id: 357b39dc-c236-70d4-8b6a-d5cbff5896dc
+    difficulty: 3
+    stem: "A teacher says a student is 'born weak in maths' and gives him no extra help. From the heredity-environment view, this is poor practice because:"
+    options:
+      - { id: a, text: "Maths ability is never inherited" }
+      - { id: b, text: "Teachers should only teach the bright students" }
+      - { id: c, text: "The classroom environment can strongly affect how much of the child's potential is realised" }
+      - { id: d, text: "Heredity changes every year" }
+    correct: c
+    explanation: "Whatever the inherited potential, a supportive environment helps the child reach more of it. Labelling closes that door."
+  - id: 5e230000-0603-4000-8000-000000000010
+    topic_id: 357b39dc-c236-70d4-8b6a-d5cbff5896dc
+    difficulty: 1
+    stem: "Heredity is transmitted from parents to children through:"
+    options:
+      - { id: a, text: "Genes" }
+      - { id: b, text: "Textbooks" }
+      - { id: c, text: "Habits" }
+      - { id: d, text: "Language" }
+    correct: a
+    explanation: "Genes carried on chromosomes pass inherited traits from parents to children at conception."
+
+  # Language I (English): comprehension and pedagogy
+  - id: 5e230000-0701-4000-8000-000000000001
+    topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 1
+    stem: "Who proposed that children are born with a Language Acquisition Device?"
+    options:
+      - { id: a, text: "B. F. Skinner" }
+      - { id: b, text: "Noam Chomsky" }
+      - { id: c, text: "Jean Piaget" }
+      - { id: d, text: "Stephen Krashen" }
+    correct: b
+    explanation: "Chomsky argued that an inborn capacity, the Language Acquisition Device, helps children acquire the grammar of the language around them."
+  - id: 5e230000-0701-4000-8000-000000000002
+    topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 2
+    stem: "Krashen's idea of 'comprehensible input' means learners need language that is:"
+    options:
+      - { id: a, text: "Far above their level" }
+      - { id: b, text: "Only grammar rules" }
+      - { id: c, text: "Understandable and slightly above their current level" }
+      - { id: d, text: "Exactly at their current level, never above" }
+    correct: c
+    explanation: "Krashen described this as i + 1: input the learner mostly understands, with a little that stretches them."
+  - id: 5e230000-0701-4000-8000-000000000003
+    topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 1
+    stem: "Which two are receptive language skills?"
+    options:
+      - { id: a, text: "Listening and reading" }
+      - { id: b, text: "Speaking and writing" }
+      - { id: c, text: "Reading and writing" }
+      - { id: d, text: "Listening and speaking" }
+    correct: a
+    explanation: "Listening and reading take language in, so they are receptive. Speaking and writing produce language."
+  - id: 5e230000-0701-4000-8000-000000000004
+    topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 1
+    stem: "Reading a railway timetable only to find the departure time of one train is:"
+    options:
+      - { id: a, text: "Skimming" }
+      - { id: b, text: "Extensive reading" }
+      - { id: c, text: "Loud reading" }
+      - { id: d, text: "Scanning" }
+    correct: d
+    explanation: "Scanning is searching for one specific piece of information. Skimming is reading quickly for the general idea."
+  - id: 5e230000-0701-4000-8000-000000000005
+    topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 2
+    stem: "A Class 2 child says 'I goed to the market'. The teacher should see this error as:"
+    options:
+      - { id: a, text: "A sign the child cannot learn English" }
+      - { id: b, text: "A natural step that shows the child is applying a rule" }
+      - { id: c, text: "Something to punish immediately" }
+      - { id: d, text: "Proof that the parents speak poorly" }
+    correct: b
+    explanation: "The child has applied the regular '-ed' rule to an irregular verb. Such errors show active learning and fade with exposure."
+  - id: 5e230000-0701-4000-8000-000000000006
+    topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 2
+    stem: "Which activity best supports language acquisition in a primary class?"
+    options:
+      - { id: a, text: "Copying grammar rules from the board" }
+      - { id: b, text: "Memorising word lists without context" }
+      - { id: c, text: "Storytelling followed by children retelling in their own words" }
+      - { id: d, text: "Silent copying of a textbook page" }
+    correct: c
+    explanation: "Stories give meaningful input and retelling lets children use language. Acquisition happens through meaningful use."
+  - id: 5e230000-0701-4000-8000-000000000007
+    topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 2
+    stem: "Observing children during a group discussion to note how they use new words is an example of:"
+    options:
+      - { id: a, text: "Formative assessment" }
+      - { id: b, text: "Summative assessment" }
+      - { id: c, text: "Placement test" }
+      - { id: d, text: "Board examination" }
+    correct: a
+    explanation: "Formative assessment happens during learning and guides what the teacher does next."
+  - id: 5e230000-0701-4000-8000-000000000008
+    topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 3
+    stem: "Passage: 'The old banyan tree at the edge of the village gave shade to travellers, a home to birds, and a meeting place for elders.' The word 'edge' in the passage means:"
+    options:
+      - { id: a, text: "Centre" }
+      - { id: b, text: "Sharp blade" }
+      - { id: c, text: "Advantage" }
+      - { id: d, text: "Outer limit or border" }
+    correct: d
+    explanation: "In this context the tree stands at the border of the village. 'Edge' can mean a blade or an advantage elsewhere, but not here."
+  - id: 5e230000-0701-4000-8000-000000000009
+    topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 2
+    stem: "Using the banyan tree passage, which is NOT mentioned as a use of the tree?"
+    options:
+      - { id: a, text: "Shade for travellers" }
+      - { id: b, text: "Home for birds" }
+      - { id: c, text: "Wood for building houses" }
+      - { id: d, text: "Meeting place for elders" }
+    correct: c
+    explanation: "The passage lists shade, a home for birds and a meeting place. Wood for houses is not mentioned."
+  - id: 5e230000-0701-4000-8000-000000000010
+    topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 3
+    stem: "A teacher corrects every mistake a shy child makes while speaking. The most likely effect is that the child:"
+    options:
+      - { id: a, text: "Speaks less to avoid being corrected" }
+      - { id: b, text: "Becomes fluent faster" }
+      - { id: c, text: "Stops making all errors at once" }
+      - { id: d, text: "Learns grammar rules by heart" }
+    correct: a
+    explanation: "Constant correction raises anxiety and reduces willingness to speak. Teachers can note error patterns and address them later."
+
+  # Mathematics content and pedagogy
+  - id: 5e230000-0702-4000-8000-000000000001
+    topic_id: 03ba22d9-f345-7a1b-8959-61c05c2789d1
+    difficulty: 1
+    stem: "What is the place value of 7 in 47,325?"
+    options:
+      - { id: a, text: "7" }
+      - { id: b, text: "700" }
+      - { id: c, text: "70,000" }
+      - { id: d, text: "7,000" }
+    correct: d
+    explanation: "7 is in the thousands place, so its place value is 7,000. Its face value is 7."
+  - id: 5e230000-0702-4000-8000-000000000002
+    topic_id: 03ba22d9-f345-7a1b-8959-61c05c2789d1
+    difficulty: 2
+    stem: "According to NCF 2005, the main goal of mathematics education in school is:"
+    options:
+      - { id: a, text: "Memorising formulas" }
+      - { id: b, text: "The mathematisation of the child's thinking" }
+      - { id: c, text: "Speed in written calculation only" }
+      - { id: d, text: "Preparing for competitive exams" }
+    correct: b
+    explanation: "NCF 2005 stresses developing the child's ability to think mathematically, not only to compute or memorise."
+  - id: 5e230000-0702-4000-8000-000000000003
+    topic_id: 03ba22d9-f345-7a1b-8959-61c05c2789d1
+    difficulty: 2
+    stem: "A child says a shape is a square 'because it looks like a window'. On the van Hiele scale, the child is at:"
+    options:
+      - { id: a, text: "Level 0, visualisation" }
+      - { id: b, text: "Level 1, analysis" }
+      - { id: c, text: "Level 2, informal deduction" }
+      - { id: d, text: "Level 3, deduction" }
+    correct: a
+    explanation: "At the visualisation level, shapes are judged by overall appearance, not by their properties."
+  - id: 5e230000-0702-4000-8000-000000000004
+    topic_id: 03ba22d9-f345-7a1b-8959-61c05c2789d1
+    difficulty: 2
+    stem: "A child writes 23 + 19 = 32. What is the most likely error?"
+    options:
+      - { id: a, text: "The child cannot count" }
+      - { id: b, text: "The child subtracted instead of adding" }
+      - { id: c, text: "The child did not carry the ten from the ones column" }
+      - { id: d, text: "The child copied the wrong numbers" }
+    correct: c
+    explanation: "3 + 9 = 12. The child wrote 2 but did not carry 1 to the tens, giving 3 tens instead of 4. The correct answer is 42."
+  - id: 5e230000-0702-4000-8000-000000000005
+    topic_id: 03ba22d9-f345-7a1b-8959-61c05c2789d1
+    difficulty: 1
+    stem: "What is the HCF of 12 and 18?"
+    options:
+      - { id: a, text: "3" }
+      - { id: b, text: "6" }
+      - { id: c, text: "36" }
+      - { id: d, text: "2" }
+    correct: b
+    explanation: "12 = 2² × 3 and 18 = 2 × 3². The common factors with lowest powers give 2 × 3 = 6."
+  - id: 5e230000-0702-4000-8000-000000000006
+    topic_id: 03ba22d9-f345-7a1b-8959-61c05c2789d1
+    difficulty: 2
+    stem: "The HCF of two numbers is 4 and their product is 192. What is their LCM?"
+    options:
+      - { id: a, text: "768" }
+      - { id: b, text: "24" }
+      - { id: c, text: "48" }
+      - { id: d, text: "96" }
+    correct: c
+    explanation: "HCF × LCM = product of the two numbers. LCM = 192 ÷ 4 = 48. (The numbers could be 12 and 16.)"
+  - id: 5e230000-0702-4000-8000-000000000007
+    topic_id: 03ba22d9-f345-7a1b-8959-61c05c2789d1
+    difficulty: 1
+    stem: "Bundles of ten sticks and loose sticks are best used in Class 2 to teach:"
+    options:
+      - { id: a, text: "Place value" }
+      - { id: b, text: "Fractions" }
+      - { id: c, text: "Area" }
+      - { id: d, text: "Angles" }
+    correct: a
+    explanation: "Bundles show tens and loose sticks show ones, which makes place value concrete."
+  - id: 5e230000-0702-4000-8000-000000000008
+    topic_id: 03ba22d9-f345-7a1b-8959-61c05c2789d1
+    difficulty: 2
+    stem: "The best sequence for introducing a new mathematical idea to young children is:"
+    options:
+      - { id: a, text: "Symbols, then pictures, then objects" }
+      - { id: b, text: "Concrete objects, then pictures, then symbols" }
+      - { id: c, text: "Pictures only" }
+      - { id: d, text: "Symbols only, with drill" }
+    correct: b
+    explanation: "Moving from concrete to pictorial to abstract helps children build meaning before they handle symbols."
+  - id: 5e230000-0702-4000-8000-000000000009
+    topic_id: 03ba22d9-f345-7a1b-8959-61c05c2789d1
+    difficulty: 3
+    stem: "A teacher studies the mistakes in students' answer sheets to find what each child has misunderstood. She is using errors for:"
+    options:
+      - { id: a, text: "Ranking students" }
+      - { id: b, text: "Punishment" }
+      - { id: c, text: "Diagnosis and planning remedial teaching" }
+      - { id: d, text: "Reducing the syllabus" }
+    correct: c
+    explanation: "Error analysis reveals the thinking behind wrong answers, so the teacher can reteach exactly what is missing."
+  - id: 5e230000-0702-4000-8000-000000000010
+    topic_id: 03ba22d9-f345-7a1b-8959-61c05c2789d1
+    difficulty: 2
+    stem: "Which number is the smallest?"
+    options:
+      - { id: a, text: "0.5" }
+      - { id: b, text: "0.45" }
+      - { id: c, text: "0.405" }
+      - { id: d, text: "0.054" }
+    correct: d
+    explanation: "Compare place by place: 0.054 has 0 in the tenths place, while the others have 4 or 5. So 0.054 is the smallest."
+
+  # EVS content and pedagogy
+  - id: 5e230000-0703-4000-8000-000000000001
+    topic_id: ee5fdf9b-b446-7e03-8b70-bc084eac7921
+    difficulty: 1
+    stem: "Under NCF 2005, EVS is taught as an integrated subject in which classes?"
+    options:
+      - { id: a, text: "Classes 1 to 2" }
+      - { id: b, text: "Classes 3 to 5" }
+      - { id: c, text: "Classes 6 to 8" }
+      - { id: d, text: "Classes 9 to 10" }
+    correct: b
+    explanation: "EVS is a separate integrated subject in Classes 3 to 5. In Classes 1 and 2, its ideas are woven into language and mathematics."
+  - id: 5e230000-0703-4000-8000-000000000002
+    topic_id: ee5fdf9b-b446-7e03-8b70-bc084eac7921
+    difficulty: 2
+    stem: "EVS at the primary level integrates concepts from:"
+    options:
+      - { id: a, text: "Science, social science and environmental education" }
+      - { id: b, text: "Mathematics and music only" }
+      - { id: c, text: "Physics and chemistry only" }
+      - { id: d, text: "History only" }
+    correct: a
+    explanation: "Primary EVS brings science, social science and environmental education together around the child's surroundings."
+  - id: 5e230000-0703-4000-8000-000000000003
+    topic_id: ee5fdf9b-b446-7e03-8b70-bc084eac7921
+    difficulty: 2
+    stem: "Which is the best starting point for teaching EVS?"
+    options:
+      - { id: a, text: "Definitions from the textbook" }
+      - { id: b, text: "Facts about distant countries" }
+      - { id: c, text: "A written test" }
+      - { id: d, text: "The child's own surroundings and experiences" }
+    correct: d
+    explanation: "EVS begins from what children see and do every day, then moves outward."
+  - id: 5e230000-0703-4000-8000-000000000004
+    topic_id: ee5fdf9b-b446-7e03-8b70-bc084eac7921
+    difficulty: 2
+    stem: "A child says 'plants eat soil'. The best response from the teacher is to:"
+    options:
+      - { id: a, text: "Tell the child the answer is wrong and move on" }
+      - { id: b, text: "Plan an activity, such as growing seeds in different conditions, to explore the idea" }
+      - { id: c, text: "Ask the child to copy the correct answer five times" }
+      - { id: d, text: "Ignore the comment" }
+    correct: b
+    explanation: "Children's ideas are a starting point for inquiry. An activity lets them test the idea and build a better one."
+  - id: 5e230000-0703-4000-8000-000000000005
+    topic_id: ee5fdf9b-b446-7e03-8b70-bc084eac7921
+    difficulty: 1
+    stem: "In the water cycle, water vapour turning into tiny droplets that form clouds is called:"
+    options:
+      - { id: a, text: "Evaporation" }
+      - { id: b, text: "Precipitation" }
+      - { id: c, text: "Condensation" }
+      - { id: d, text: "Transpiration" }
+    correct: c
+    explanation: "Condensation turns vapour back into liquid droplets. Evaporation is liquid to vapour; precipitation is water falling as rain, snow or hail."
+  - id: 5e230000-0703-4000-8000-000000000006
+    topic_id: ee5fdf9b-b446-7e03-8b70-bc084eac7921
+    difficulty: 1
+    stem: "An animal that eats both plants and animals is called:"
+    options:
+      - { id: a, text: "Omnivore" }
+      - { id: b, text: "Herbivore" }
+      - { id: c, text: "Carnivore" }
+      - { id: d, text: "Decomposer" }
+    correct: a
+    explanation: "Omnivores eat both. Herbivores eat only plants and carnivores eat only other animals."
+  - id: 5e230000-0703-4000-8000-000000000007
+    topic_id: ee5fdf9b-b446-7e03-8b70-bc084eac7921
+    difficulty: 1
+    stem: "During photosynthesis, plants release:"
+    options:
+      - { id: a, text: "Carbon dioxide" }
+      - { id: b, text: "Nitrogen" }
+      - { id: c, text: "Hydrogen" }
+      - { id: d, text: "Oxygen" }
+    correct: d
+    explanation: "Plants use sunlight, water and carbon dioxide to make food and give out oxygen."
+  - id: 5e230000-0703-4000-8000-000000000008
+    topic_id: ee5fdf9b-b446-7e03-8b70-bc084eac7921
+    difficulty: 2
+    stem: "Which of these is one of the six themes in NCERT's primary EVS syllabus?"
+    options:
+      - { id: a, text: "Electricity and magnetism" }
+      - { id: b, text: "Shelter" }
+      - { id: c, text: "Algebra" }
+      - { id: d, text: "World history" }
+    correct: b
+    explanation: "The themes are Family and Friends, Food, Shelter, Water, Travel, and Things We Make and Do."
+  - id: 5e230000-0703-4000-8000-000000000009
+    topic_id: ee5fdf9b-b446-7e03-8b70-bc084eac7921
+    difficulty: 3
+    stem: "Which is the most suitable way to assess Class 4 children's understanding of local plants?"
+    options:
+      - { id: a, text: "Only a written test of definitions" }
+      - { id: b, text: "Asking them to memorise scientific names" }
+      - { id: c, text: "A nature walk where children observe, draw and describe plants, recorded in a portfolio" }
+      - { id: d, text: "No assessment at all" }
+    correct: c
+    explanation: "EVS assessment should capture observation, explanation and expression. A portfolio of drawings and notes shows this better than a definitions test."
+  - id: 5e230000-0703-4000-8000-000000000010
+    topic_id: ee5fdf9b-b446-7e03-8b70-bc084eac7921
+    difficulty: 2
+    stem: "A teacher invites a local farmer to talk to Class 5 about seasonal crops. This mainly shows:"
+    options:
+      - { id: a, text: "Use of local knowledge and the community as a learning resource" }
+      - { id: b, text: "Avoiding the textbook completely" }
+      - { id: c, text: "Rote learning" }
+      - { id: d, text: "Exam-focused drilling" }
+    correct: a
+    explanation: "EVS values knowledge from the community. A farmer's experience connects classroom ideas with real life."

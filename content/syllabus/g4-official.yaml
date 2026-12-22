@@ -1,0 +1,744 @@
+# g4-official: TNPSC Group 4 (including VAO) topic map, one topic per official syllabus line (or natural group of lines).
+# Source: the official Group IV syllabus PDF (code 496, dated 12.12.2024) linked from https://tnpsc.gov.in/English/syllabus.html.
+# Existing topic ids are reused (with their original codes) so lamps, lessons and questions stay attached; new ids are
+# sha256('heymey-topic:' + code), the same convention as scripts/content/syllabus-r29/lib.mjs. Mapping and retire list: README-g4.md.
+exam:
+  code: tnpsc-group-4
+  name: TNPSC Group 4 (including VAO)
+  official_syllabus_url: https://tnpsc.gov.in/English/syllabus.html
+  syllabus_pdf_url: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+  source_retrieved_at: 2026-12-14
+  pattern:
+    mode: omr
+    questions: 200
+    standard: SSLC
+    parts: "Part A General Studies 75, Part B Aptitude and Mental Ability 25, Part C Tamil Eligibility-cum-Scoring Test 100 (General English 100 for differently abled candidates only)"
+review_status: in_review
+
+subjects:
+  - code: g4-tn-gs-u1
+    name: "TNPSC Group 4 · Part A General Studies · Unit I General Science (5 questions)"
+    exam: tnpsc-group-4
+    shared_with: [tnpsc-group-2, tnpsc-group-2a]
+    level: basics
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services Examination IV, Group IV Services (single paper, SSLC standard), code 496, dated 12.12.2024"
+    retrieved_at: "2026-12-14T08:18:45Z"
+    topics:
+      - id: d67877b1-38d5-7372-8cc1-c0a23ac6d92b
+        code: tnpsc-gs.nature-of-the-universe-and-measurement-of-physical-quantities
+        name: "Nature of the universe and measurement of physical quantities"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 0dc6c3c4-951e-70bb-845f-3c7177c4b512
+        code: tnpsc-gs.laws-of-motion-force-pressure-and-energy
+        name: "General scientific laws of motion: force, pressure and energy"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 34db051a-0569-739a-8bf3-d11d894ee4d1
+        code: tnpsc-gs.mechanics-electricity-magnetism-light-sound-and-heat-in-daily-life
+        name: "Everyday applications of mechanics, electricity, magnetism, light, sound, heat and nuclear physics"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: aea5ee9a-828e-7f51-8bda-d1668b782a13
+        code: tnpsc-gs.elements-compounds-acids-bases-and-salts
+        name: "Elements and compounds, acids, bases and salts"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 07ef2248-ee8e-7cbb-86f5-86200cbd37e5
+        code: tnpsc-gs.petroleum-products-fertilisers-pesticides-and-metallurgy
+        name: "Petroleum products, fertilizers, pesticides and metallurgy"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 14dfddfa-0672-70c9-8459-dc973d724a4e
+        code: g4-tn-gs-u1.food-adulterants
+        name: "Food adulterants"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 60ac45e7-37fd-7427-85af-088c52d75c09
+        code: tnpsc-gs.classification-of-living-organisms
+        name: "Main concepts of life science and classification of living organisms"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 2b8318d0-e90d-738e-830b-bd9764a508f9
+        code: tnpsc-gs.evolution-genetics-and-physiology
+        name: "Evolution, genetics and physiology"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 8bda9636-f938-7196-8803-ccb6f50b1c86
+        code: tnpsc-gs.nutrition-health-hygiene-and-human-diseases
+        name: "Nutrition, health and hygiene, and human diseases"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 6ae3358c-fe57-7d56-8d70-d99c42590ea0
+        code: tnpsc-gs.environmental-science-and-ecology
+        name: "Environmental science"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 2d106f96-57e3-7578-8a7b-350d0d30d8b2
+        code: tnpsc-gs.latest-inventions-in-science-and-technology
+        name: "Latest inventions in science and technology"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: f02de9d5-e329-7c4d-84aa-30092b606155
+        code: g4-tn-gs-u1.current-affairs-in-science
+        name: "Current affairs in science"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+  - code: g4-tn-gs-u2
+    name: "TNPSC Group 4 · Part A General Studies · Unit II Geography (5 questions)"
+    exam: tnpsc-group-4
+    shared_with: [tnpsc-group-2, tnpsc-group-2a]
+    level: basics
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services Examination IV, Group IV Services (single paper, SSLC standard), code 496, dated 12.12.2024"
+    retrieved_at: "2026-12-14T08:18:45Z"
+    topics:
+      - id: b67158d0-d3b3-7b61-811a-1e8813de3597
+        code: tnpsc-gs.location-and-physical-features-of-india
+        name: "Location and physical features"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 4ac3765f-88fc-7313-816c-4118f9caea73
+        code: tnpsc-gs.monsoon-rainfall-weather-and-climate
+        name: "Monsoon, rainfall, weather and climate"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 483fc958-f23d-7ff4-8a06-aec07cb68462
+        code: tnpsc-gs.rivers-and-water-resources
+        name: "Water resources and rivers"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: bff3c1ce-de4d-78d5-8f3e-51c6794228a5
+        code: tnpsc-gs.soil-minerals-and-natural-resources
+        name: "Soil, minerals and natural resources"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: df50e9ae-8648-7ac3-8025-9f673fd95cf8
+        code: tnpsc-gs.forest-and-wildlife
+        name: "Forest and wildlife"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 985d3fb4-f71e-7e55-8944-d92b7f83d837
+        code: tnpsc-gs.agricultural-pattern
+        name: "Agricultural pattern"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 939c4c1d-acc7-7c06-83fb-7d99b00359cf
+        code: tnpsc-gs.transport-and-communication
+        name: "Transport and communication"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 9eae7ed6-0e23-7397-8fe6-de9041a11bbb
+        code: tnpsc-gs.population-density-and-distribution
+        name: "Population density and distribution in Tamil Nadu and India"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 41df019f-7505-71a4-81aa-da0f7434d95a
+        code: tnpsc-gs.calamities-disaster-management-and-climate-change
+        name: "Calamities, disaster management, environment and climate change"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 68bf80c1-253e-757a-85cf-f5f6a37928d3
+        code: tnpsc-gs.geographical-landmarks
+        name: "Geographical landmarks"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: b5d6d77c-03b9-73d4-8090-d20f21bf40b3
+        code: g4-tn-gs-u2.current-affairs-in-geography
+        name: "Current affairs in geography"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+  - code: g4-tn-gs-u3
+    name: "TNPSC Group 4 · Part A General Studies · Unit III History, Culture of India and Indian National Movement (10 questions)"
+    exam: tnpsc-group-4
+    shared_with: [tnpsc-group-2, tnpsc-group-2a]
+    level: basics
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services Examination IV, Group IV Services (single paper, SSLC standard), code 496, dated 12.12.2024"
+    retrieved_at: "2026-12-14T08:18:45Z"
+    topics:
+      - id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+        code: tnpsc-gs.indus-valley-civilisation
+        name: "Indus Valley Civilization"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 2751e944-8f8d-76f8-8728-d964bad20851
+        code: tnpsc-gs.guptas-delhi-sultans-mughals-and-marathas
+        name: "Guptas, Delhi Sultans, Mughals and Marathas"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: a337bd43-a277-7d86-8424-5950b0e7339a
+        code: tnpsc-gs.south-indian-history
+        name: "South Indian history"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+        code: tnpsc-gs.national-renaissance-and-early-uprisings-against-british-rule
+        name: "National renaissance and early uprisings against British rule"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+        code: tnpsc-gs.indian-national-congress-and-the-emergence-of-leaders
+        name: "Indian National Congress"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+        code: g4-tn-gs-u3.emergence-of-leaders-ambedkar-bhagat-singh-bharathia
+        name: "Emergence of leaders: Ambedkar, Bhagat Singh, Bharathiar, V.O. Chidambaranar, Periyar, Nehru, Tagore, Kamarajar, Gandhi, Azad, Rajaji, Bose, Muthulakshmi Ammaiyar, Muvalur Ramamirtham and others"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: a893e028-df78-70de-8482-6da5e1ebd466
+        code: tnpsc-gs.different-modes-of-agitation-in-the-freedom-struggle
+        name: "Different modes of agitation in Tamil Nadu and movements"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 9ffdc563-8ac6-77fe-844a-9636696edfdf
+        code: tnpsc-gs.characteristics-of-indian-culture-and-unity-in-diversity
+        name: "Characteristics of Indian culture; unity in diversity: race, language, custom"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 650add24-6763-760e-8325-6269812b4d45
+        code: tnpsc-gs.india-as-a-secular-state
+        name: "India as a secular state"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+  - code: g4-tn-gs-u4
+    name: "TNPSC Group 4 · Part A General Studies · Unit IV Indian Polity (15 questions)"
+    exam: tnpsc-group-4
+    shared_with: [tnpsc-group-2, tnpsc-group-2a]
+    level: basics
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services Examination IV, Group IV Services (single paper, SSLC standard), code 496, dated 12.12.2024"
+    retrieved_at: "2026-12-14T08:18:45Z"
+    topics:
+      - id: de1019f6-8e16-7948-8022-b9c5b12ec9c9
+        code: tnpsc-gs.preamble-and-salient-features-of-the-constitution
+        name: "Constitution of India: Preamble and salient features"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: f5352206-d1f3-7ff0-8349-52ab01784d8d
+        code: tnpsc-gs.union-states-and-union-territories
+        name: "Union, State and Union Territory"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 7beeb3a9-d3a2-7db8-8cd1-54df7a9c62c4
+        code: tnpsc-gs.citizenship-fundamental-rights-fundamental-duties-and-directive-principles
+        name: "Citizenship, Fundamental Rights, Fundamental Duties and Directive Principles of State Policy"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: a084ee3d-bd34-71a5-8611-c5de77e9eaeb
+        code: tnpsc-gs.union-executive-and-union-legislature
+        name: "Union Executive and Union Legislature"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: aff08488-d1eb-7c5a-8970-97547dd138ce
+        code: tnpsc-gs.state-executive-and-state-legislature
+        name: "State Executive and State Legislature"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 60dfc9fd-7f5b-7bcc-8ff5-ccf6a3756872
+        code: tnpsc-gs.local-governments-and-panchayat-raj
+        name: "Local governments and Panchayat Raj"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 56e1c24a-ebc5-73c5-83ee-f6f17bc1529f
+        code: tnpsc-gs.centre-state-relations-and-the-spirit-of-federalism
+        name: "Spirit of federalism: Centre-State relationships"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: e9ac55e0-6c59-74ff-87d8-4aa8bd35c9f0
+        code: tnpsc-gs.elections-the-judiciary-and-the-rule-of-law
+        name: "Elections, the judiciary in India and the rule of law"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 2e84f75f-b51c-7e79-8712-85506bd4a697
+        code: tnpsc-gs.corruption-in-public-life-lokpal-and-lokayukta
+        name: "Corruption in public life, anti-corruption measures, Lokpal and Lokayukta"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 4c63347a-d5f7-7d4b-85da-4175eb597233
+        code: tnpsc-gs.right-to-information-consumer-protection-and-human-rights
+        name: "Right to Information, Consumer Protection Forums and the Human Rights Charter"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: d93eb79f-9fe9-7c1b-8729-79fffb813429
+        code: tnpsc-gs.empowerment-of-women
+        name: "Empowerment of women"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 17498c3a-0910-7c8c-84d1-b5fabac929b6
+        code: tamil-nadu.political-parties-and-the-political-system-in-tamil-nadu
+        name: "Political parties and the political system in Tamil Nadu and India"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 1054944b-2c20-7636-8e58-7e79b24558f6
+        code: g4-tn-gs-u4.current-affairs-in-polity
+        name: "Current affairs in polity"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+  - code: g4-tn-gs-u5
+    name: "TNPSC Group 4 · Part A General Studies · Unit V Indian Economy and Development Administration in Tamil Nadu (20 questions)"
+    exam: tnpsc-group-4
+    shared_with: [tnpsc-group-2, tnpsc-group-2a]
+    level: basics
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services Examination IV, Group IV Services (single paper, SSLC standard), code 496, dated 12.12.2024"
+    retrieved_at: "2026-12-14T08:18:45Z"
+    topics:
+      - id: 7f9c51f6-b6e1-7ff0-8f5e-3173df9b752c
+        code: tnpsc-gs.nature-of-the-indian-economy
+        name: "Nature of the Indian economy"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 1412a1a2-a07f-7245-8e71-6ae3e42197d4
+        code: tnpsc-gs.five-year-plans-the-planning-commission-and-niti-aayog
+        name: "Five-year plan models (an assessment), Planning Commission and NITI Aayog"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 002bc0bc-2b12-7176-89c6-54291a3fdfe3
+        code: tnpsc-gs.sources-of-revenue-the-reserve-bank-of-india-and-the-finance-commission
+        name: "Sources of revenue, Reserve Bank of India and Finance Commission"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 1df37c49-40a8-7a49-896a-6d47618fb85e
+        code: tnpsc-gs.goods-and-services-tax-and-union-state-resource-sharing
+        name: "Resource sharing between Union and State Governments; Goods and Services Tax"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: af67278d-13d1-7839-801b-8c62c7cb461b
+        code: tnpsc-gs.employment-generation-land-reforms-and-agriculture
+        name: "Economic trends: employment generation, land reforms and agriculture"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: aeb551f0-68ea-7771-861f-255d336c8b3a
+        code: tnpsc-gs.science-and-technology-in-agriculture
+        name: "Application of science and technology in agriculture"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: e5182bc6-92ad-7afd-8cad-837d47799acb
+        code: tnpsc-gs.industrial-growth-and-rural-welfare-programmes
+        name: "Industrial growth and rural welfare oriented programmes"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 8b172cea-619a-76a6-8291-f042eca9ce84
+        code: tnpsc-gs.social-problems-population-education-health-employment-and-poverty
+        name: "Social problems: population, education, health, employment and poverty"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: acd8f3e4-07bf-7ec4-8d10-1dff5b2a8ecc
+        code: tamil-nadu.social-justice-and-the-tamil-nadu-development-model
+        name: "Social justice and social harmony as the cornerstones of socio-economic development"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: d7ffc03a-b7b1-774d-8316-ca14e581643f
+        code: tamil-nadu.education-and-health-systems-in-tamil-nadu
+        name: "Education and health systems in Tamil Nadu"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 93fc2214-7ac6-726f-8f5f-925a11d895a5
+        code: tamil-nadu.geography-of-tamil-nadu-and-its-economic-impact
+        name: "Geography of Tamil Nadu and its impact on economic growth"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 47871eff-0e8a-7be0-81af-bd391ff6f06e
+        code: tamil-nadu.welfare-schemes-of-tamil-nadu
+        name: "Welfare schemes of the Government"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 8afabc37-4467-7a62-8eea-3689d0cbbd12
+        code: g4-tn-gs-u5.current-socio-economic-issues-and-current-affairs
+        name: "Current socio-economic issues and current affairs"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+  - code: g4-tn-gs-u6
+    name: "TNPSC Group 4 · Part A General Studies · Unit VI History, Culture, Heritage and Socio-Political Movements of Tamil Nadu (20 questions)"
+    exam: tnpsc-group-4
+    shared_with: [tnpsc-group-2, tnpsc-group-2a]
+    level: basics
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services Examination IV, Group IV Services (single paper, SSLC standard), code 496, dated 12.12.2024"
+    retrieved_at: "2026-12-14T08:18:45Z"
+    topics:
+      - id: 9549dc40-48b6-7626-863f-10029fb9c465
+        code: tamil-nadu.history-of-tamil-society-and-archaeological-discoveries
+        name: "History of Tamil society and related archaeological discoveries"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 66dd2807-9cf7-7f96-8c05-ff8a5e593572
+        code: tamil-nadu.tamil-literature-from-the-sangam-age-to-today
+        name: "Tamil literature from the Sangam age till contemporary times"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 18a705a3-c505-799a-86ea-6c03b8cdc46d
+        code: tamil-nadu.thirukkural
+        name: "Thirukkural: secular literature, relevance to everyday life, impact on humanity, universal values, socio-politico-economic relevance and philosophical content"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: a1b18a95-6026-7a01-877c-f0575b92f3c7
+        code: tamil-nadu.role-of-tamil-nadu-in-the-freedom-struggle
+        name: "Role of Tamil Nadu in the freedom struggle and early agitations against British rule"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=1"
+      - id: 11dff37e-5668-7168-814f-8b7a81f43d6d
+        code: tamil-nadu.role-of-women-in-the-freedom-struggle
+        name: "Role of women in the freedom struggle"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: 2f6eaa81-9ab0-71a6-8d6b-39278aade8eb
+        code: tamil-nadu.social-reform-movements-in-tamil-nadu
+        name: "Social reformers, social reform movements and social transformation of Tamil Nadu"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+  - code: g4-tn-apt-u1
+    name: "TNPSC Group 4 · Part B Aptitude and Mental Ability · Unit I Aptitude (15 questions)"
+    exam: tnpsc-group-4
+    shared_with: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a]
+    level: basics
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services Examination IV, Group IV Services (single paper, SSLC standard), code 496, dated 12.12.2024"
+    retrieved_at: "2026-12-14T08:18:45Z"
+    notes: "The same Part B text appears in the Group 1 (497) and Group 2/2A (495) prelims syllabi, so the R29 shared topic ids are reused."
+    topics:
+      - id: 1f0649f5-7838-70f4-8a69-785bfa491def
+        code: r29-tn-common-pre-aptitude.simplification
+        name: "Simplification"
+        level: basics
+        shared_with: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: 9b707e95-3152-7621-8d52-ce93048751b2
+        code: r29-tn-common-pre-aptitude.percentage
+        name: "Percentage"
+        level: basics
+        shared_with: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: 81a9cd9a-138d-7a38-8aef-0a88597de8ec
+        code: r29-tn-common-pre-aptitude.highest-common-factor-and-lowest-common-multiple
+        name: "Highest Common Factor and Lowest Common Multiple"
+        level: basics
+        shared_with: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: 287d2142-a7b9-7703-87cd-c757810aa45f
+        code: r29-tn-common-pre-aptitude.ratio-and-proportion
+        name: "Ratio and Proportion"
+        level: basics
+        shared_with: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: a7f21a9c-b310-743a-830c-7b1b68632e5b
+        code: r29-tn-common-pre-aptitude.simple-interest
+        name: "Simple Interest"
+        level: basics
+        shared_with: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: 74c77852-9aec-7fa9-8750-809178e2be06
+        code: r29-tn-common-pre-aptitude.compound-interest
+        name: "Compound Interest"
+        level: basics
+        shared_with: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: d82ed3f0-a49d-7ac2-8c44-4fef44a21a6c
+        code: r29-tn-common-pre-aptitude.area
+        name: "Area"
+        level: basics
+        shared_with: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: 535b727d-c344-739c-8ca9-bc8085677230
+        code: r29-tn-common-pre-aptitude.volume
+        name: "Volume"
+        level: basics
+        shared_with: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: 53ebb4c2-0a60-7e7c-8fe0-25e4c6cf47b7
+        code: r29-tn-common-pre-aptitude.time-and-work
+        name: "Time and Work"
+        level: basics
+        shared_with: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+  - code: g4-tn-apt-u2
+    name: "TNPSC Group 4 · Part B Aptitude and Mental Ability · Unit II Reasoning (10 questions)"
+    exam: tnpsc-group-4
+    shared_with: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a]
+    level: basics
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services Examination IV, Group IV Services (single paper, SSLC standard), code 496, dated 12.12.2024"
+    retrieved_at: "2026-12-14T08:18:45Z"
+    topics:
+      - id: 6823ae94-ce23-716f-817a-a11a8c918a8c
+        code: r29-tn-common-pre-aptitude.logical-reasoning
+        name: "Logical Reasoning"
+        level: basics
+        shared_with: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: 4c01650e-fc36-7e87-8e52-51c7d40c16ed
+        code: r29-tn-common-pre-aptitude.puzzles
+        name: "Puzzles"
+        level: basics
+        shared_with: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: 5e6887cd-652a-7ac1-8099-db3b49eb597e
+        code: r29-tn-common-pre-aptitude.dice
+        name: "Dice"
+        level: basics
+        shared_with: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: 1c01533b-a56b-72be-8b5b-f3929f8c5380
+        code: r29-tn-common-pre-aptitude.visual-reasoning
+        name: "Visual Reasoning"
+        level: basics
+        shared_with: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: 43e55aa6-7bd3-7c2c-8efb-f29c5f7cb7ef
+        code: r29-tn-common-pre-aptitude.alpha-numeric-reasoning
+        name: "Alpha-numeric Reasoning"
+        level: basics
+        shared_with: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: ba36c42f-d621-771f-8eb7-242b830eb3c5
+        code: r29-tn-common-pre-aptitude.number-series
+        name: "Number Series"
+        level: basics
+        shared_with: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+  - code: g4-tn-tamil
+    name: "TNPSC Group 4 · Part C Tamil Eligibility-cum-Scoring Test (100 questions)"
+    exam: tnpsc-group-4
+    level: basics
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services Examination IV, Group IV Services (single paper, SSLC standard), code 496, dated 12.12.2024"
+    retrieved_at: "2026-12-14T08:18:45Z"
+    notes: "Unit headings only, in English, as in r29. The official detail is Tamil script in a legacy font that does not extract as text; a person must type the detailed headings from pages 2-3 of the PDF before this part is split further."
+    topics:
+      - id: 240d78ad-c459-72ae-8333-698f3309dcca
+        code: r29-tn-g4-tamil.u01-grammar
+        name: "Unit I · Grammar (25 questions)"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: 9c78c780-66d9-75c1-858c-377994800c95
+        code: r29-tn-g4-tamil.u02-vocabulary
+        name: "Unit II · Vocabulary (15 questions)"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: b03ed0ae-734a-745a-89b8-19d742852ada
+        code: r29-tn-g4-tamil.u03-writing-skills
+        name: "Unit III · Writing Skills (15 questions)"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: 8eef898a-9bf7-7935-85fd-e27695fa5c52
+        code: r29-tn-g4-tamil.u04-technical-and-arts-terms
+        name: "Unit IV · Technical and Arts Terms (10 questions)"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: 10b51c1c-721a-70ec-819c-eca56e00a87b
+        code: r29-tn-g4-tamil.u05-reading-comprehension
+        name: "Unit V · Reading Comprehension (15 questions)"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: 3bc877d0-1fa2-7bf6-8cdf-a2bcc2859554
+        code: r29-tn-g4-tamil.u06-simple-translation
+        name: "Unit VI · Simple Translation (5 questions)"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+      - id: 7a81ab96-894b-7f15-8ad5-a6da2e2905b7
+        code: r29-tn-g4-tamil.u07-literature-tamil-scholars-and-service-to-tamil-inclu
+        name: "Unit VII · Literature, Tamil Scholars and Service to Tamil (including Thirukkural) (15 questions)"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=2"
+  - code: g4-tn-english
+    name: "TNPSC Group 4 · Part C General English (100 questions, for differently abled candidates only)"
+    exam: tnpsc-group-4
+    shared_with: [tnpsc-group-2, tnpsc-group-2a]
+    level: basics
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services Examination IV, Group IV Services (single paper, SSLC standard), code 496, dated 12.12.2024"
+    retrieved_at: "2026-12-14T08:18:45Z"
+    notes: "Taken instead of the Tamil test only by differently abled candidates. The text is identical to Part C General English in the Group 2/2A prelims syllabus (495), so the topics are shared."
+    topics:
+      - id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+        code: tnpsc-english.parts-of-speech-and-concord
+        name: "Grammar: parts of speech and concord"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=3"
+      - id: e5c72008-2968-746f-8cac-0bb858cb4539
+        code: tnpsc-english.tenses
+        name: "Grammar: tense"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=3"
+      - id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+        code: tnpsc-english.active-and-passive-voice
+        name: "Grammar: active voice and passive voice"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=3"
+      - id: a46373bb-da10-7a40-8431-6a7c9b0db760
+        code: tnpsc-english.types-of-sentences-and-their-transformation
+        name: "Grammar: types of sentences and their transformation"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=3"
+      - id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+        code: tnpsc-english.main-and-auxiliary-verbs-infinitives-gerunds-and-participles
+        name: "Grammar: main and auxiliary verbs, regular and irregular verbs, infinitives, gerunds and participles"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=3"
+      - id: a720c40f-45df-78df-8681-28a54684aaa2
+        code: tnpsc-english.question-tags-and-sentence-patterns
+        name: "Grammar: question tags and sentence patterns"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=3"
+      - id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+        code: tnpsc-english.simple-compound-and-complex-sentences
+        name: "Grammar: simple, compound and complex sentences; phrases and clauses"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=3"
+      - id: fd9ba0e5-485d-7253-8170-fe26915fa724
+        code: tnpsc-english.degrees-of-comparison
+        name: "Grammar: degrees of comparison"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=3"
+      - id: 6518e21c-7e4e-755c-8946-4e9f32a7f93f
+        code: tnpsc-english.direct-and-indirect-speech
+        name: "Grammar: direct and indirect speech"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=3"
+      - id: cf041fea-675f-7b2a-82a2-4fb23a6a7bbe
+        code: tnpsc-english.synthesis-of-sentences-and-punctuation
+        name: "Grammar: synthesis of sentences and punctuation"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=3"
+      - id: 1c792152-c313-7a9e-81e2-dc9f9603923a
+        code: tnpsc-english.synonyms-antonyms-homonyms-and-homophones
+        name: "Vocabulary: synonyms, antonyms, homonyms and homophones"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=3"
+      - id: 5aa8f5e4-acdc-7a3b-8ec3-9cedc08f667a
+        code: tnpsc-english.collocations-idioms-phrases-and-phrasal-verbs
+        name: "Vocabulary: collocations, idioms and phrases, phrasal verbs"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=3"
+      - id: bcf73698-81dc-79b4-8fb5-4682315ce726
+        code: tnpsc-english.one-word-substitution-and-correct-usage-of-words
+        name: "Vocabulary: spelling, correct usage, one-word substitution and word creation"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=3"
+      - id: 2f8b053a-09d3-7ecd-8359-1f53bf4fea21
+        code: tnpsc-english.singular-and-plural-abbreviations-and-compound-words
+        name: "Vocabulary: singular and plural, derivatives, abbreviations, British and American English, compound words"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=3"
+      - id: 4b2b8f17-f995-7ffa-835b-74d1706742ac
+        code: tnpsc-english.letter-writing-and-jumbled-sentences
+        name: "Writing skills: letters, jumbled sentences, sentence order, queries, inferences, blanks and substitutions"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=4"
+      - id: 707481c0-a38b-7a5a-8abf-debc50736b56
+        code: tnpsc-english.administrative-and-official-technical-terms
+        name: "Technical terms: administrative, departmental, general and official terms, official correspondence"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=4"
+      - id: f09b0412-1cb5-764c-8d6d-da58b8c2feed
+        code: tnpsc-english.reading-comprehension-news-headlines-and-editorials
+        name: "Reading comprehension: unseen passages from newspapers, headlines, editorials and government news"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=4"
+      - id: 96347979-7377-7649-8ba0-9e5bc9f84c68
+        code: tnpsc-english.translation-words-sentences-tense-and-voice
+        name: "Translation: words, sentences, tense and voice"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=4"
+      - id: 9fa88157-80cf-73ad-8917-44dd0919ca49
+        code: tnpsc-english.figures-of-speech
+        name: "Figures of speech"
+        level: advanced
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=3"
+      - id: cad56252-2fdb-799a-87ba-1967c2a76824
+        code: tnpsc-english.poetry-appreciation-sslc-textbook-poems
+        name: "Literary works: appreciation and analysis of the SSLC textbook poems"
+        level: advanced
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=4"
+      - id: 3324ac00-0198-7e5d-8afd-13c12c18ca83
+        code: tnpsc-english.prose-and-drama-sslc-textbook-lessons
+        name: "Literary works: SSLC textbook prose and drama"
+        level: advanced
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf#page=4"

@@ -1,0 +1,677 @@
+set: r25-cs-executive-b3
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 7507c080-5ae0-742b-87a6-5b60838f2447
+    difficulty: 2
+    stem: "A Limited Liability Partnership under the LLP Act, 2008 is:"
+    options:
+      - { id: a, text: "A body corporate with a separate legal existence" }
+      - { id: b, text: "An unregistered association" }
+      - { id: c, text: "Always a public company" }
+      - { id: d, text: "A sole proprietorship" }
+    correct: a
+    explanation: "Section 3 makes an LLP a body corporate and a legal entity separate from its partners, with perpetual succession."
+  - topic_id: 7507c080-5ae0-742b-87a6-5b60838f2447
+    difficulty: 1
+    stem: "The minimum number of partners required in an LLP is:"
+    options:
+      - { id: a, text: "One" }
+      - { id: b, text: "Three" }
+      - { id: c, text: "Two" }
+      - { id: d, text: "Seven" }
+    correct: c
+    explanation: "The LLP Act requires a minimum of two partners, and there is no upper limit. Seven is the minimum for a public company's members, so it does not apply to an LLP."
+  - topic_id: 7507c080-5ae0-742b-87a6-5b60838f2447
+    difficulty: 2
+    stem: "Registration of a partnership firm under the Indian Partnership Act, 1932 is:"
+    options:
+      - { id: a, text: "Compulsory with penalty" }
+      - { id: b, text: "Optional, but unregistered firms face disabilities in suing" }
+      - { id: c, text: "Compulsory only for firms having capital above one crore" }
+      - { id: d, text: "Not possible" }
+    correct: b
+    explanation: "Under Section 69, an unregistered firm cannot enforce contractual rights in court, but registration is not compulsory."
+  - topic_id: 7507c080-5ae0-742b-87a6-5b60838f2447
+    difficulty: 3
+    stem: "The maximum number of partners in an ordinary partnership firm is:"
+    options:
+      - { id: a, text: "20" }
+      - { id: b, text: "10" }
+      - { id: c, text: "100" }
+      - { id: d, text: "50" }
+    correct: d
+    explanation: "The Companies (Miscellaneous) Rules, 2014 prescribe a limit of 50 partners."
+  - topic_id: 7507c080-5ae0-742b-87a6-5b60838f2447
+    difficulty: 2
+    stem: "A sole proprietorship:"
+    options:
+      - { id: a, text: "Has no separate legal existence from its owner" }
+      - { id: b, text: "Is a separate legal person" }
+      - { id: c, text: "Has limited liability" }
+      - { id: d, text: "Needs two owners" }
+    correct: a
+    explanation: "The proprietor and the business are the same in law, so the proprietor has unlimited liability."
+  - topic_id: 7507c080-5ae0-742b-87a6-5b60838f2447
+    difficulty: 2
+    stem: "The head of a Hindu undivided family is known as the:"
+    options:
+      - { id: a, text: "Coparcener" }
+      - { id: b, text: "Manager of the court" }
+      - { id: c, text: "Karta" }
+      - { id: d, text: "Trustee" }
+    correct: c
+    explanation: "The Karta manages the affairs of the HUF."
+  - topic_id: 7507c080-5ae0-742b-87a6-5b60838f2447
+    difficulty: 3
+    stem: "An LLP must have at least two designated partners, and at least one of them must be:"
+    options:
+      - { id: a, text: "A chartered accountant" }
+      - { id: b, text: "A company secretary" }
+      - { id: c, text: "An Indian citizen above 50 years" }
+      - { id: d, text: "A resident in India" }
+    correct: d
+    explanation: "A designated partner who is a resident in India is required (resident means 182 days or more in the preceding year)."
+  - topic_id: 7507c080-5ae0-742b-87a6-5b60838f2447
+    difficulty: 4
+    stem: "The LLP agreement must be filed with the Registrar within:"
+    options:
+      - { id: a, text: "7 days of incorporation" }
+      - { id: b, text: "30 days of incorporation" }
+      - { id: c, text: "60 days of incorporation" }
+      - { id: d, text: "90 days of incorporation" }
+    correct: b
+    explanation: "Under the LLP Rules, the LLP agreement is filed in Form 3 within 30 days of incorporation."
+  - topic_id: 7507c080-5ae0-742b-87a6-5b60838f2447
+    difficulty: 3
+    stem: "The liability of the partners in an ordinary partnership firm is:"
+    options:
+      - { id: a, text: "Joint and several, and unlimited" }
+      - { id: b, text: "Limited to the capital contributed" }
+      - { id: c, text: "Limited to profit share" }
+      - { id: d, text: "Several only, limited to share" }
+    correct: a
+    explanation: "Each partner is liable for all the acts of the firm, jointly with all the other partners and also individually."
+  - topic_id: 7507c080-5ae0-742b-87a6-5b60838f2447
+    difficulty: 2
+    stem: "Udyam Registration is meant for:"
+    options:
+      - { id: a, text: "Charitable trusts" }
+      - { id: b, text: "Micro, small and medium enterprises" }
+      - { id: c, text: "Stock exchanges" }
+      - { id: d, text: "Foreign companies only" }
+    correct: b
+    explanation: "Udyam Registration is the online registration of MSMEs."
+  - topic_id: 7507c080-5ae0-742b-87a6-5b60838f2447
+    difficulty: 3
+    stem: "For incorporating a company in India through the MCA portal, the integrated incorporation form is:"
+    options:
+      - { id: a, text: "MGT-7" }
+      - { id: b, text: "AOC-4" }
+      - { id: c, text: "SPICe+ (INC-32)" }
+      - { id: d, text: "ADT-1" }
+    correct: c
+    explanation: "SPICe+ offers a number of services in one form. MGT-7 is annual return, AOC-4 financial statements and ADT-1 auditor appointment."
+  - topic_id: 7507c080-5ae0-742b-87a6-5b60838f2447
+    difficulty: 3
+    stem: "A Section 8 company needs a licence from the:"
+    options:
+      - { id: a, text: "Reserve Bank of India" }
+      - { id: b, text: "State Government" }
+      - { id: c, text: "Securities and Exchange Board of India" }
+      - { id: d, text: "Central Government" }
+    correct: d
+    explanation: "Under Section 8, the licence is issued by the Central Government, which delegates it to the Registrar of Companies, with a prior name approval."
+  - topic_id: 7507c080-5ae0-742b-87a6-5b60838f2447
+    difficulty: 3
+    stem: "A trust is created by:"
+    options:
+      - { id: a, text: "The settlor, who transfers property to a trustee for a beneficiary" }
+      - { id: b, text: "The beneficiary alone" }
+      - { id: c, text: "The court" }
+      - { id: d, text: "The Registrar of Companies" }
+    correct: a
+    explanation: "Under the Indian Trusts Act, 1882, a trust is created by an author of trust (settlor) for the benefit of beneficiaries."
+  - topic_id: 7507c080-5ae0-742b-87a6-5b60838f2447
+    difficulty: 3
+    stem: "A society for charitable purposes is registered under:"
+    options:
+      - { id: a, text: "The Companies Act, 2013 only" }
+      - { id: b, text: "The Partnership Act, 1932" }
+      - { id: c, text: "The Sale of Goods Act, 1930" }
+      - { id: d, text: "The Societies Registration Act, 1860 (or the relevant State law)" }
+    correct: d
+    explanation: "Societies are registered under the Societies Registration Act, 1860, or State laws that replace it."
+  - topic_id: 7507c080-5ae0-742b-87a6-5b60838f2447
+    difficulty: 2
+    stem: "For a private limited company, the minimum paid-up capital requirement under the Companies Act, 2013 (as amended in 2015) is:"
+    options:
+      - { id: a, text: "₹1 lakh" }
+      - { id: b, text: "₹5 lakh" }
+      - { id: c, text: "No minimum" }
+      - { id: d, text: "₹10 lakh" }
+    correct: c
+    explanation: "The Companies (Amendment) Act, 2015 removed the minimum paid-up capital requirement for private and public companies."
+  - topic_id: 7507c080-5ae0-742b-87a6-5b60838f2447
+    difficulty: 4
+    stem: "Section 248 of the Companies Act, 2013 allows the Registrar to:"
+    options:
+      - { id: a, text: "Wind up a company" }
+      - { id: b, text: "Remove the name of a defunct company from the register" }
+      - { id: c, text: "Merge two companies" }
+      - { id: d, text: "Appoint a liquidator" }
+    correct: b
+    explanation: "This is the striking off of defunct companies; the Registrar acts after notice and inquiry."
+  - topic_id: 7507c080-5ae0-742b-87a6-5b60838f2447
+    difficulty: 3
+    stem: "A company that is a legal entity can sue and be sued in:"
+    options:
+      - { id: a, text: "Its own name" }
+      - { id: b, text: "The name of its directors only" }
+      - { id: c, text: "The name of the Registrar" }
+      - { id: d, text: "The name of its auditors" }
+    correct: a
+    explanation: "A company has a separate personality and so has perpetual succession and a common seal or name for legal proceedings."
+  - topic_id: 6cb8c760-fa69-73fa-8571-7c4dbaeb55cd
+    difficulty: 2
+    stem: "The net annual value of a let-out house property is ₹3,00,000. The standard deduction under Section 24(a) is:"
+    options:
+      - { id: a, text: "₹1,00,000" }
+      - { id: b, text: "₹60,000" }
+      - { id: c, text: "₹30,000" }
+      - { id: d, text: "₹90,000" }
+    correct: d
+    explanation: "Standard deduction is 30% of the net annual value: 30% of 3,00,000 = 90,000."
+  - topic_id: 6cb8c760-fa69-73fa-8571-7c4dbaeb55cd
+    difficulty: 4
+    stem: "A salaried person (non-metro city) has basic salary plus DA of ₹4,00,000 a year, receives HRA of ₹1,60,000 and pays rent of ₹1,50,000. The HRA exempt under Section 10(13A) is (non-metro: 40% of salary):"
+    options:
+      - { id: a, text: "₹1,60,000" }
+      - { id: b, text: "₹1,50,000" }
+      - { id: c, text: "₹40,000" }
+      - { id: d, text: "₹1,10,000" }
+    correct: d
+    explanation: "Least of: actual HRA 1,60,000; rent minus 10% of salary = 1,50,000 - 40,000 = 1,10,000; 40% of salary = 1,60,000. The least is 1,10,000."
+  - topic_id: 6cb8c760-fa69-73fa-8571-7c4dbaeb55cd
+    difficulty: 2
+    stem: "Total income is arrived at by deducting from the gross total income:"
+    options:
+      - { id: a, text: "Direct taxes paid" }
+      - { id: b, text: "Deductions under Chapter VI-A" }
+      - { id: c, text: "Brought forward losses only" }
+      - { id: d, text: "Rebate under Section 87A" }
+    correct: b
+    explanation: "Total income = GTI minus Chapter VI-A deductions such as Section 80C."
+  - topic_id: 6cb8c760-fa69-73fa-8571-7c4dbaeb55cd
+    difficulty: 2
+    stem: "Under the old regime, the maximum deduction under Section 80C is:"
+    options:
+      - { id: a, text: "₹1,00,000" }
+      - { id: b, text: "₹2,00,000" }
+      - { id: c, text: "₹1,50,000" }
+      - { id: d, text: "₹2,50,000" }
+    correct: c
+    explanation: "The overall cap for 80C, 80CCC and 80CCD(1) is ₹1,50,000."
+  - topic_id: 6cb8c760-fa69-73fa-8571-7c4dbaeb55cd
+    difficulty: 3
+    stem: "Under the old regime, a loss under the head 'Income from house property' can be set off against income from other heads in the same year only up to:"
+    options:
+      - { id: a, text: "₹50,000" }
+      - { id: b, text: "₹2,00,000" }
+      - { id: c, text: "₹1,00,000" }
+      - { id: d, text: "No limit" }
+    correct: b
+    explanation: "Section 71(3A) caps the inter-head set-off of a house property loss at ₹2 lakh."
+  - topic_id: 6cb8c760-fa69-73fa-8571-7c4dbaeb55cd
+    difficulty: 3
+    stem: "Land held for more than how many months is a long-term capital asset?"
+    options:
+      - { id: a, text: "12 months" }
+      - { id: b, text: "36 months" }
+      - { id: c, text: "6 months" }
+      - { id: d, text: "24 months" }
+    correct: d
+    explanation: "Land or building is long-term if held more than 24 months before transfer."
+  - topic_id: 6cb8c760-fa69-73fa-8571-7c4dbaeb55cd
+    difficulty: 4
+    stem: "A share is sold for ₹5,00,000 and was bought for ₹3,50,000. Transfer expenses are ₹10,000. If this is a short-term capital gain, its amount is:"
+    options:
+      - { id: a, text: "₹1,40,000" }
+      - { id: b, text: "₹1,50,000" }
+      - { id: c, text: "₹1,60,000" }
+      - { id: d, text: "₹1,30,000" }
+    correct: a
+    explanation: "Gain = 5,00,000 - 10,000 - 3,50,000 = 1,40,000."
+  - topic_id: 6cb8c760-fa69-73fa-8571-7c4dbaeb55cd
+    difficulty: 2
+    stem: "Interest on a savings bank account is taxable under the head:"
+    options:
+      - { id: a, text: "Salaries" }
+      - { id: b, text: "Income from other sources" }
+      - { id: c, text: "Capital gains" }
+      - { id: d, text: "Income from house property" }
+    correct: b
+    explanation: "Interest income is taxed under 'Income from other sources', with a deduction under Section 80TTA/80TTB where available."
+  - topic_id: 6cb8c760-fa69-73fa-8571-7c4dbaeb55cd
+    difficulty: 3
+    stem: "Salary is taxable in the hands of an employee:"
+    options:
+      - { id: a, text: "Only on receipt basis" }
+      - { id: b, text: "Only on due basis" }
+      - { id: c, text: "Only at the year end" }
+      - { id: d, text: "On due basis or receipt basis, whichever is earlier" }
+    correct: d
+    explanation: "Section 15 taxes salary when it becomes due or when it is paid, whichever comes first."
+  - topic_id: 6cb8c760-fa69-73fa-8571-7c4dbaeb55cd
+    difficulty: 3
+    stem: "For a person who owns two self-occupied house properties, the annual value of those properties is:"
+    options:
+      - { id: a, text: "The municipal value" }
+      - { id: b, text: "The fair rent" }
+      - { id: c, text: "The standard rent" }
+      - { id: d, text: "Nil" }
+    correct: d
+    explanation: "For self-occupied properties (up to two) the annual value is taken as nil; interest deduction is capped under Section 24(b)."
+  - topic_id: 6cb8c760-fa69-73fa-8571-7c4dbaeb55cd
+    difficulty: 4
+    stem: "Under Section 72, business loss (other than speculative loss) can be carried forward for a maximum of:"
+    options:
+      - { id: a, text: "4 assessment years" }
+      - { id: b, text: "10 assessment years" }
+      - { id: c, text: "8 assessment years" }
+      - { id: d, text: "Indefinitely" }
+    correct: c
+    explanation: "Non-speculative business loss is carried forward for up to eight assessment years, provided the return was filed on time."
+  - topic_id: 6cb8c760-fa69-73fa-8571-7c4dbaeb55cd
+    difficulty: 4
+    stem: "A speculative business loss can be carried forward for:"
+    options:
+      - { id: a, text: "8 assessment years" }
+      - { id: b, text: "4 assessment years" }
+      - { id: c, text: "2 assessment years" }
+      - { id: d, text: "Indefinitely" }
+    correct: b
+    explanation: "Under Section 73, speculative loss can be set off only against speculative profit and carried forward for four years."
+  - topic_id: 6cb8c760-fa69-73fa-8571-7c4dbaeb55cd
+    difficulty: 3
+    stem: "Unabsorbed depreciation can be carried forward:"
+    options:
+      - { id: a, text: "For 8 years" }
+      - { id: b, text: "For an indefinite period" }
+      - { id: c, text: "For 4 years" }
+      - { id: d, text: "For 2 years" }
+    correct: b
+    explanation: "Section 32(2) allows unabsorbed depreciation to be carried forward without any time limit."
+  - topic_id: 6cb8c760-fa69-73fa-8571-7c4dbaeb55cd
+    difficulty: 4
+    stem: "Under the clubbing provisions, the income of a minor child is generally clubbed with the income of:"
+    options:
+      - { id: a, text: "The parent whose total income is smaller" }
+      - { id: b, text: "The grandparent" }
+      - { id: c, text: "The guardian, in all cases" }
+      - { id: d, text: "The parent whose total income is greater" }
+    correct: d
+    explanation: "Section 64(1A) clubs the income of a minor with that of the parent whose income is higher, subject to a small exemption for each child."
+  - topic_id: 6cb8c760-fa69-73fa-8571-7c4dbaeb55cd
+    difficulty: 3
+    stem: "A person is liable to pay advance tax if the estimated tax payable in the year is:"
+    options:
+      - { id: a, text: "₹1,000 or more" }
+      - { id: b, text: "₹10,000 or more" }
+      - { id: c, text: "₹50,000 or more" }
+      - { id: d, text: "₹5,000 or more" }
+    correct: b
+    explanation: "Section 208 sets the threshold at ₹10,000."
+  - topic_id: 6cb8c760-fa69-73fa-8571-7c4dbaeb55cd
+    difficulty: 2
+    stem: "The due date for filing the income-tax return by an individual not required to get accounts audited is generally:"
+    options:
+      - { id: a, text: "31 July of the assessment year" }
+      - { id: b, text: "31 March" }
+      - { id: c, text: "30 September" }
+      - { id: d, text: "31 October" }
+    correct: a
+    explanation: "Non-audit individuals normally file by 31 July, unless the date is extended by the Government."
+  - topic_id: 6cb8c760-fa69-73fa-8571-7c4dbaeb55cd
+    difficulty: 4
+    stem: "Interest under Section 234A is charged for default in:"
+    options:
+      - { id: a, text: "Payment of advance tax" }
+      - { id: b, text: "Deferment of advance tax" }
+      - { id: c, text: "Late payment of TDS" }
+      - { id: d, text: "Furnishing the return of income on time" }
+    correct: d
+    explanation: "Section 234A charges simple interest at 1% per month on the unpaid tax for the period of delay in filing the return."
+  - topic_id: 31fb062b-fbd6-7a0f-8f8c-23ff480e3072
+    difficulty: 2
+    stem: "Which of the following returns contains the details of outward supplies of goods or services?"
+    options:
+      - { id: a, text: "GSTR-2A" }
+      - { id: b, text: "GSTR-9" }
+      - { id: c, text: "GSTR-1" }
+      - { id: d, text: "GSTR-10" }
+    correct: c
+    explanation: "GSTR-1 reports outward supplies. GSTR-9 is the annual return and GSTR-10 the final return."
+  - topic_id: 31fb062b-fbd6-7a0f-8f8c-23ff480e3072
+    difficulty: 2
+    stem: "GSTR-3B is:"
+    options:
+      - { id: a, text: "A summary return of outward supplies, input tax credit and tax payable" }
+      - { id: b, text: "The annual return" }
+      - { id: c, text: "The final return on cancellation" }
+      - { id: d, text: "The return for composition dealers" }
+    correct: a
+    explanation: "GSTR-3B is the monthly (or quarterly) summary return, through which tax is paid."
+  - topic_id: 31fb062b-fbd6-7a0f-8f8c-23ff480e3072
+    difficulty: 2
+    stem: "The annual return under GST for regular taxpayers is:"
+    options:
+      - { id: a, text: "GSTR-1" }
+      - { id: b, text: "GSTR-3B" }
+      - { id: c, text: "GSTR-9" }
+      - { id: d, text: "GSTR-4" }
+    correct: c
+    explanation: "GSTR-9 is the annual return; GSTR-4 is for composition taxpayers."
+  - topic_id: 31fb062b-fbd6-7a0f-8f8c-23ff480e3072
+    difficulty: 3
+    stem: "The usual due date for GSTR-1 of a monthly filer is:"
+    options:
+      - { id: a, text: "20th of the following month" }
+      - { id: b, text: "1st of the following month" }
+      - { id: c, text: "30th of the following month" }
+      - { id: d, text: "11th of the following month" }
+    correct: d
+    explanation: "Monthly GSTR-1 is due on the eleventh day of the next month; GSTR-3B is generally due on the twentieth."
+  - topic_id: 31fb062b-fbd6-7a0f-8f8c-23ff480e3072
+    difficulty: 3
+    stem: "Which of the following is a condition for claiming input tax credit under Section 16?"
+    options:
+      - { id: a, text: "The buyer is registered in the same State as the seller" }
+      - { id: b, text: "The recipient has received the goods or services" }
+      - { id: c, text: "The supplier has no registration" }
+      - { id: d, text: "The goods are exempt supplies" }
+    correct: b
+    explanation: "The conditions are possession of a tax invoice, receipt of the goods or services, tax actually paid to the Government and filing of the return."
+  - topic_id: 31fb062b-fbd6-7a0f-8f8c-23ff480e3072
+    difficulty: 4
+    stem: "Input tax credit is blocked under Section 17(5) for:"
+    options:
+      - { id: a, text: "Raw materials used for taxable supplies" }
+      - { id: b, text: "Machinery used in the business" }
+      - { id: c, text: "Membership of a club" }
+      - { id: d, text: "Services of an auditor" }
+    correct: c
+    explanation: "Section 17(5) blocks credit on items such as club membership, health services (with exceptions) and certain motor vehicles."
+  - topic_id: 31fb062b-fbd6-7a0f-8f8c-23ff480e3072
+    difficulty: 3
+    stem: "A tax invoice for a supply of services (other than for a few special cases) must be issued within:"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "15 days" }
+      - { id: c, text: "30 days from the date of supply" }
+      - { id: d, text: "60 days" }
+    correct: c
+    explanation: "Rule 47 allows 30 days for service providers; for goods the invoice is issued before or at the time of removal or delivery."
+  - topic_id: 31fb062b-fbd6-7a0f-8f8c-23ff480e3072
+    difficulty: 3
+    stem: "An e-way bill is required for the movement of goods whose consignment value exceeds:"
+    options:
+      - { id: a, text: "₹10,000" }
+      - { id: b, text: "₹50,000" }
+      - { id: c, text: "₹1,00,000" }
+      - { id: d, text: "₹5,000" }
+    correct: b
+    explanation: "Under the GST Rules, an e-way bill is generated for a consignment value exceeding ₹50,000, with a few exceptions."
+  - topic_id: 31fb062b-fbd6-7a0f-8f8c-23ff480e3072
+    difficulty: 3
+    stem: "The first two digits of a GSTIN denote:"
+    options:
+      - { id: a, text: "The state code" }
+      - { id: b, text: "The PAN holder's age" }
+      - { id: c, text: "The year of registration" }
+      - { id: d, text: "The entity type" }
+    correct: a
+    explanation: "The first two digits are the state code, followed by the 10-character PAN."
+  - topic_id: 31fb062b-fbd6-7a0f-8f8c-23ff480e3072
+    difficulty: 4
+    stem: "A person who becomes liable to be registered under GST must apply for registration within:"
+    options:
+      - { id: a, text: "7 days from the date" }
+      - { id: b, text: "15 days from the date" }
+      - { id: c, text: "30 days from the date he becomes liable" }
+      - { id: d, text: "60 days from the date" }
+    correct: c
+    explanation: "Section 25 and the Registration Rules require the application within thirty days of becoming liable."
+  - topic_id: 31fb062b-fbd6-7a0f-8f8c-23ff480e3072
+    difficulty: 4
+    stem: "A registered person must apply for a refund of tax within:"
+    options:
+      - { id: a, text: "Two years from the relevant date" }
+      - { id: b, text: "One year from the relevant date" }
+      - { id: c, text: "Three years from the relevant date" }
+      - { id: d, text: "Six months from the relevant date" }
+    correct: a
+    explanation: "Section 54(1) prescribes two years from the relevant date."
+  - topic_id: 31fb062b-fbd6-7a0f-8f8c-23ff480e3072
+    difficulty: 4
+    stem: "The proper officer may cancel the registration of a regular taxpayer if he has not furnished returns for a continuous period of:"
+    options:
+      - { id: a, text: "Six months" }
+      - { id: b, text: "Three months" }
+      - { id: c, text: "One month" }
+      - { id: d, text: "Twelve months" }
+    correct: a
+    explanation: "Section 29(2)(c) provides for cancellation for non-filing for six consecutive months."
+  - topic_id: 31fb062b-fbd6-7a0f-8f8c-23ff480e3072
+    difficulty: 3
+    stem: "The composition scheme under Section 10 is:"
+    options:
+      - { id: a, text: "Compulsory for all small suppliers" }
+      - { id: b, text: "Available for inter-State suppliers of goods" }
+      - { id: c, text: "An optional simplified scheme with tax at a fixed percentage of turnover" }
+      - { id: d, text: "Available to e-commerce operators" }
+    correct: c
+    explanation: "Composition dealers pay tax at a low rate on turnover and cannot claim input tax credit or make inter-State supplies."
+  - topic_id: 31fb062b-fbd6-7a0f-8f8c-23ff480e3072
+    difficulty: 2
+    stem: "IGST is levied on:"
+    options:
+      - { id: a, text: "Only intra-State sales" }
+      - { id: b, text: "Only exports" }
+      - { id: c, text: "Import of goods into India" }
+      - { id: d, text: "Only agricultural goods" }
+    correct: c
+    explanation: "Under Section 5 of the IGST Act, import of goods attracts IGST in addition to customs duty."
+  - topic_id: 31fb062b-fbd6-7a0f-8f8c-23ff480e3072
+    difficulty: 4
+    stem: "The 'aggregate turnover' for GST registration purposes includes:"
+    options:
+      - { id: a, text: "Taxable, exempt and export supplies, across all registrations with the same PAN" }
+      - { id: b, text: "Only taxable supplies in one State" }
+      - { id: c, text: "Only exports" }
+      - { id: d, text: "Only the turnover from the last month" }
+    correct: a
+    explanation: "Section 2(6) includes all taxable supplies, exempt supplies and exports of persons having the same PAN, and excludes the tax itself and inward supplies on reverse charge."
+  - topic_id: 31fb062b-fbd6-7a0f-8f8c-23ff480e3072
+    difficulty: 3
+    stem: "A supplier of goods only, in a normal category State, is required to register if his aggregate turnover in a financial year exceeds:"
+    options:
+      - { id: a, text: "₹10 lakh" }
+      - { id: b, text: "₹20 lakh" }
+      - { id: c, text: "₹40 lakh" }
+      - { id: d, text: "₹1 crore" }
+    correct: c
+    explanation: "The threshold for suppliers of goods is ₹40 lakh in normal States, subject to the current notifications."
+  - topic_id: 72892da9-c8f6-7026-87d5-fcbf2b8ca819
+    difficulty: 2
+    stem: "On forfeiture of shares, the Share Capital account is debited with:"
+    options:
+      - { id: a, text: "The amount paid by the shareholder" }
+      - { id: b, text: "The face value of all the shares" }
+      - { id: c, text: "The amount of arrears only" }
+      - { id: d, text: "The amount called up on the forfeited shares" }
+    correct: d
+    explanation: "The share capital account stood credited with the called-up amount, so forfeiture debits that amount."
+  - topic_id: 72892da9-c8f6-7026-87d5-fcbf2b8ca819
+    difficulty: 2
+    stem: "A company issues 10,000 shares of ₹10 each at a premium of 20%. The amount credited to Securities Premium account is:"
+    options:
+      - { id: a, text: "₹20,000" }
+      - { id: b, text: "₹10,000" }
+      - { id: c, text: "₹2,000" }
+      - { id: d, text: "₹1,00,000" }
+    correct: a
+    explanation: "Premium per share = 20% of 10 = ₹2; total = 10,000 × 2 = ₹20,000."
+  - topic_id: 72892da9-c8f6-7026-87d5-fcbf2b8ca819
+    difficulty: 3
+    stem: "Under Section 52, the securities premium account can be used for:"
+    options:
+      - { id: a, text: "Paying dividend" }
+      - { id: b, text: "Issuing fully paid bonus shares to members" }
+      - { id: c, text: "Paying directors' salary" }
+      - { id: d, text: "Writing off trading losses" }
+    correct: b
+    explanation: "Section 52(2) permits use of securities premium for bonus shares, share issue expenses, premium on redemption and buy-back."
+  - topic_id: 72892da9-c8f6-7026-87d5-fcbf2b8ca819
+    difficulty: 4
+    stem: "When preference shares are redeemed out of profits, the company must create:"
+    options:
+      - { id: a, text: "A Securities Premium Reserve" }
+      - { id: b, text: "A Capital Redemption Reserve equal to the nominal value redeemed" }
+      - { id: c, text: "A General Reserve of equal amount" }
+      - { id: d, text: "A Dividend Equalisation Reserve" }
+    correct: b
+    explanation: "Section 55(2) requires a transfer of an amount equal to the nominal value of the shares redeemed to the capital redemption reserve."
+  - topic_id: 72892da9-c8f6-7026-87d5-fcbf2b8ca819
+    difficulty: 3
+    stem: "A discount allowed on issue of debentures is treated as:"
+    options:
+      - { id: a, text: "Income of the company" }
+      - { id: b, text: "A loss on issue of debentures, written off over the life of the debentures" }
+      - { id: c, text: "Part of share capital" }
+      - { id: d, text: "Contingent liability" }
+    correct: b
+    explanation: "It is a capital loss that is written off, ideally against securities premium or profits over the debenture period."
+  - topic_id: 72892da9-c8f6-7026-87d5-fcbf2b8ca819
+    difficulty: 2
+    stem: "Prime cost is made up of:"
+    options:
+      - { id: a, text: "Direct material, direct labour and direct expenses" }
+      - { id: b, text: "Direct material and factory overheads" }
+      - { id: c, text: "Indirect material and indirect labour" }
+      - { id: d, text: "Selling and distribution cost" }
+    correct: a
+    explanation: "Prime cost is all direct costs of production."
+  - topic_id: 72892da9-c8f6-7026-87d5-fcbf2b8ca819
+    difficulty: 3
+    stem: "Direct material ₹50,000, direct labour ₹30,000, direct expenses ₹5,000. The prime cost is:"
+    options:
+      - { id: a, text: "₹80,000" }
+      - { id: b, text: "₹75,000" }
+      - { id: c, text: "₹90,000" }
+      - { id: d, text: "₹85,000" }
+    correct: d
+    explanation: "Prime cost = 50,000 + 30,000 + 5,000 = 85,000."
+  - topic_id: 72892da9-c8f6-7026-87d5-fcbf2b8ca819
+    difficulty: 3
+    stem: "Which of the following is a factory overhead?"
+    options:
+      - { id: a, text: "Office rent" }
+      - { id: b, text: "Factory rent" }
+      - { id: c, text: "Salesmen's commission" }
+      - { id: d, text: "Advertisement" }
+    correct: b
+    explanation: "Factory rent is an indirect cost of production. Office rent is administration cost and the other two are selling costs."
+  - topic_id: 72892da9-c8f6-7026-87d5-fcbf2b8ca819
+    difficulty: 4
+    stem: "Prime cost ₹85,000, factory overheads ₹15,000, administration overheads ₹10,000, selling overheads ₹6,000. Assuming no stock changes, the cost of sales is:"
+    options:
+      - { id: a, text: "₹1,16,000" }
+      - { id: b, text: "₹1,10,000" }
+      - { id: c, text: "₹1,06,000" }
+      - { id: d, text: "₹1,31,000" }
+    correct: a
+    explanation: "Factory cost = 1,00,000; plus administration 10,000 = cost of production 1,10,000; plus selling 6,000 = cost of sales 1,16,000."
+  - topic_id: 72892da9-c8f6-7026-87d5-fcbf2b8ca819
+    difficulty: 4
+    stem: "Annual demand is 1,600 units, ordering cost is ₹50 per order and the holding cost is ₹1 per unit per year. The economic order quantity is:"
+    options:
+      - { id: a, text: "200 units" }
+      - { id: b, text: "800 units" }
+      - { id: c, text: "1,600 units" }
+      - { id: d, text: "400 units" }
+    correct: d
+    explanation: "EOQ = √(2AO/C) = √(2 × 1,600 × 50 / 1) = √1,60,000 = 400."
+  - topic_id: 72892da9-c8f6-7026-87d5-fcbf2b8ca819
+    difficulty: 3
+    stem: "The maximum usage of a material is 100 units a day and the maximum lead time is 8 days. The reorder level is:"
+    options:
+      - { id: a, text: "108 units" }
+      - { id: b, text: "800 units" }
+      - { id: c, text: "200 units" }
+      - { id: d, text: "1,000 units" }
+    correct: b
+    explanation: "Reorder level = maximum usage × maximum lead time = 100 × 8 = 800."
+  - topic_id: 72892da9-c8f6-7026-87d5-fcbf2b8ca819
+    difficulty: 3
+    stem: "In times of rising prices, under the FIFO method of issue of materials, closing stock is valued at:"
+    options:
+      - { id: a, text: "The earliest purchase prices" }
+      - { id: b, text: "The latest purchase prices" }
+      - { id: c, text: "The average of all prices" }
+      - { id: d, text: "The market price on the date of issue" }
+    correct: b
+    explanation: "FIFO issues the oldest stock first, so what remains is valued at the most recent prices."
+  - topic_id: 72892da9-c8f6-7026-87d5-fcbf2b8ca819
+    difficulty: 3
+    stem: "Contribution under marginal costing is:"
+    options:
+      - { id: a, text: "Sales minus variable cost" }
+      - { id: b, text: "Sales minus fixed cost" }
+      - { id: c, text: "Sales minus total cost" }
+      - { id: d, text: "Variable cost minus fixed cost" }
+    correct: a
+    explanation: "Contribution covers fixed cost and gives profit."
+  - topic_id: 72892da9-c8f6-7026-87d5-fcbf2b8ca819
+    difficulty: 3
+    stem: "Sales ₹2,00,000 and variable cost ₹1,20,000. The P/V ratio is:"
+    options:
+      - { id: a, text: "60%" }
+      - { id: b, text: "40%" }
+      - { id: c, text: "80%" }
+      - { id: d, text: "20%" }
+    correct: b
+    explanation: "Contribution = 80,000; P/V ratio = 80,000 / 2,00,000 = 40%."
+  - topic_id: 72892da9-c8f6-7026-87d5-fcbf2b8ca819
+    difficulty: 4
+    stem: "Fixed cost ₹60,000, selling price ₹20 per unit, variable cost ₹14 per unit. The break-even point in units is:"
+    options:
+      - { id: a, text: "3,000" }
+      - { id: b, text: "4,286" }
+      - { id: c, text: "6,000" }
+      - { id: d, text: "10,000" }
+    correct: d
+    explanation: "Contribution per unit = 6; break-even = 60,000 / 6 = 10,000 units."
+  - topic_id: 72892da9-c8f6-7026-87d5-fcbf2b8ca819
+    difficulty: 4
+    stem: "Factory overhead of ₹1,20,000 is to be absorbed on the basis of 6,000 direct labour hours. The overhead absorption rate is:"
+    options:
+      - { id: a, text: "₹10 per hour" }
+      - { id: b, text: "₹20 per hour" }
+      - { id: c, text: "₹72 per hour" }
+      - { id: d, text: "₹120 per hour" }
+    correct: b
+    explanation: "Rate = 1,20,000 / 6,000 = ₹20 per direct labour hour."
+  - topic_id: 72892da9-c8f6-7026-87d5-fcbf2b8ca819
+    difficulty: 3
+    stem: "Actual factory overhead is ₹50,000 and overhead absorbed is ₹45,000. The position is:"
+    options:
+      - { id: a, text: "Over-absorption of ₹5,000" }
+      - { id: b, text: "Under-absorption of ₹95,000" }
+      - { id: c, text: "No variance" }
+      - { id: d, text: "Under-absorption of ₹5,000" }
+    correct: d
+    explanation: "Absorbed overhead is lower than actual, so overhead is under-absorbed by 5,000."

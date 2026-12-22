@@ -1,0 +1,96 @@
+# r30-tnpsc-1a: official syllabus, one subject per paper (or per shared topic block). Built by scripts/content/build-syllabus-r30.mjs; edit the data modules, not this file.
+# Every subject is its own verifiable unit with source_url, source_title and retrieved_at. Draft until a reviewer checks it against the official document.
+# Subject names: '<Level> · Group <N> · Paper <N> <Title>' (see content/syllabus/README-r29.md). Topic ids are stable hashes of the topic code.
+exam:
+  code: tnpsc-group-1a
+  official_syllabus_url: https://tnpsc.gov.in/English/syllabus.html
+review_status: in_review
+
+subjects:
+  - code: r30-tn-g1a-mains-p2
+    name: "TNPSC Group 1A · Mains · Paper II General Studies I (Degree standard)"
+    exam: tnpsc-group-1a
+    level: core
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/499_Group-1A%20mains.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services IA (Main) Examination, Assistant Conservator of Forests (Group IA), Papers II to IV"
+    retrieved_at: "2026-12-04T10:40Z"
+    sources:
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/499_Group-1A%20mains.pdf"
+        title: "TNPSC syllabus: Combined Civil Services IA (Main) Examination, Assistant Conservator of Forests (Group IA), Papers II to IV"
+        retrieved_at: "2026-12-04T10:40Z"
+    notes: "Descriptive paper, 250 marks. Group 1A Paper I is the Tamil Eligibility Test (Tamil-script PDF, not machine readable; see MISSING.md)."
+    topics:
+      - id: f57fcd60-5580-73f9-85b2-2928e63644aa
+        code: r30-tn-g1a-mains-p2.u01-modern-history-of-india-with-specific-reference-to-t
+        name: "Unit I · Modern History of India with specific reference to Tamil Nadu"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/499_Group-1A%20mains.pdf"
+      - id: 1b8b6fdd-4daf-7c3f-8df3-1c5b800fb595
+        code: r30-tn-g1a-mains-p2.u02-tamil-nadu-economy-and-social-issues-in-tamil-nadu
+        name: "Unit II · Tamil Nadu Economy and Social Issues in Tamil Nadu"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/499_Group-1A%20mains.pdf"
+      - id: 5dbb55f2-36c2-77c4-8623-ca8ad55c6234
+        code: r30-tn-g1a-mains-p2.u03-constitution-polity-and-governance-in-india-with-spe
+        name: "Unit III · Constitution, Polity and Governance in India with specific reference to Tamil Nadu"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/499_Group-1A%20mains.pdf"
+
+  - code: r30-tn-g1a-mains-p3
+    name: "TNPSC Group 1A · Mains · Paper III General Studies II (Degree standard)"
+    exam: tnpsc-group-1a
+    level: core
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/499_Group-1A%20mains.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services IA (Main) Examination, Assistant Conservator of Forests (Group IA), Papers II to IV"
+    retrieved_at: "2026-12-04T10:40Z"
+    sources:
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/499_Group-1A%20mains.pdf"
+        title: "TNPSC syllabus: Combined Civil Services IA (Main) Examination, Assistant Conservator of Forests (Group IA), Papers II to IV"
+        retrieved_at: "2026-12-04T10:40Z"
+    notes: "Descriptive paper, 250 marks. Group 1A Paper I is the Tamil Eligibility Test (Tamil-script PDF, not machine readable; see MISSING.md)."
+    topics:
+      - id: 68060608-9bbc-7d75-8aa1-276dcbe3b998
+        code: r30-tn-g1a-mains-p3.u01-general-science
+        name: "Unit I · General Science"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/499_Group-1A%20mains.pdf"
+      - id: 0c64f6d5-7558-7595-85ba-dafd2d0e7fb0
+        code: r30-tn-g1a-mains-p3.u02-science-and-technology-in-development
+        name: "Unit II · Science and Technology in Development"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/499_Group-1A%20mains.pdf"
+      - id: fd194eef-3eb3-7ad3-8f02-3a4979557643
+        code: r30-tn-g1a-mains-p3.u03-geography-of-india-climate-change-and-disaster-manag
+        name: "Unit III · Geography of India, Climate Change and Disaster Management"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/499_Group-1A%20mains.pdf"
+
+  - code: r30-tn-g1a-mains-p4
+    name: "TNPSC Group 1A · Mains · Paper IV General Studies III (Degree standard)"
+    exam: tnpsc-group-1a
+    level: core
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/499_Group-1A%20mains.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services IA (Main) Examination, Assistant Conservator of Forests (Group IA), Papers II to IV"
+    retrieved_at: "2026-12-04T10:40Z"
+    sources:
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/499_Group-1A%20mains.pdf"
+        title: "TNPSC syllabus: Combined Civil Services IA (Main) Examination, Assistant Conservator of Forests (Group IA), Papers II to IV"
+        retrieved_at: "2026-12-04T10:40Z"
+    notes: "Descriptive paper, 250 marks. Group 1A Paper I is the Tamil Eligibility Test (Tamil-script PDF, not machine readable; see MISSING.md)."
+    topics:
+      - id: e2cd934f-765b-7a6f-8011-b5c42cd31cfd
+        code: r30-tn-g1a-mains-p4.u01-forestry
+        name: "Unit I · Forestry"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/499_Group-1A%20mains.pdf"
+      - id: cee383c6-3f20-795b-80c1-93b90bb1476c
+        code: r30-tn-g1a-mains-p4.u02-environment
+        name: "Unit II · Environment"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/499_Group-1A%20mains.pdf"
+      - id: 0e4aedb3-8fc6-7849-8558-3355932a14fb
+        code: r30-tn-g1a-mains-p4.u03-biodiversity-conservation-and-wildlife-management
+        name: "Unit III · Biodiversity Conservation and Wildlife Management"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/499_Group-1A%20mains.pdf"
+

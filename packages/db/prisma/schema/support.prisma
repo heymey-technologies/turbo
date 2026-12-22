@@ -1,0 +1,62 @@
+// Tables owned by the `support` module. No other module may query these (blueprint §34.8).
+// BOLT-0128: in-app Help -> ticket queue on Desk. Card data never stored.
+
+model Ticket {
+  id           String    @id @default(uuid(7)) @db.Uuid
+  number       Int       @unique @default(autoincrement()) // shown as #1405
+  userId       String    @db.Uuid
+  subject      String
+  category     String // billing | account | content_mistake | technical | other
+  priority     String    @default("normal") // high | normal | low (billing starts high, §support 4h target)
+  status       String    @default("waiting_on_us") // waiting_on_us | waiting_on_user | solved
+  assigneeId   String?   @db.Uuid
+  firstReplyAt DateTime?
+  solvedAt     DateTime?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  messages TicketMessage[]
+
+  @@index([status, updatedAt])
+  @@index([assigneeId, status])
+  @@index([userId, createdAt])
+}
+
+model TicketMessage {
+  id        String   @id @default(uuid(7)) @db.Uuid
+  ticketId  String   @db.Uuid
+  authorId  String?  @db.Uuid
+  kind      String // user | staff | note (internal, never shown to the user)
+  body      String
+  createdAt DateTime @default(now())
+
+  ticket Ticket @relation(fields: [ticketId], references: [id])
+
+  @@index([ticketId, createdAt])
+}
+
+model SavedReply {
+  id         String   @id @default(uuid(7)) @db.Uuid
+  title      String
+  category   String
+  body       String
+  createdBy  String?  @db.Uuid
+  usageCount Int      @default(0)
+  updatedAt  DateTime @updatedAt
+  createdAt  DateTime @default(now())
+}
+
+/// A photo attached to a Help request (private Storage bucket help-images; up to 3 per request, 5 MB each).
+/// ticketId stays null until the request is created; unclaimed rows are ignored after an hour.
+model TicketImage {
+  id          String   @id @db.Uuid
+  userId      String   @db.Uuid
+  ticketId    String?  @db.Uuid
+  path        String   @unique
+  contentType String
+  bytes       Int
+  createdAt   DateTime @default(now())
+
+  @@index([ticketId])
+  @@index([userId, createdAt])
+}

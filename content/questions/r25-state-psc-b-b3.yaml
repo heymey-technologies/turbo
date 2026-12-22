@@ -1,0 +1,757 @@
+set: r25-state-psc-b-b3
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: a08a0da9-9134-7c5e-8567-fa2969f649d2
+    difficulty: 2
+    stem: "West Bengal is a leading producer of which fibre crop?"
+    options:
+      - { id: a, text: "Cotton" }
+      - { id: b, text: "Flax" }
+      - { id: c, text: "Jute" }
+      - { id: d, text: "Hemp" }
+    correct: c
+    explanation: "The Gangetic delta's warm, wet climate suits jute, and the state is a top producer."
+  - topic_id: a08a0da9-9134-7c5e-8567-fa2969f649d2
+    difficulty: 1
+    stem: "Which crop is the staple food crop of West Bengal?"
+    options:
+      - { id: a, text: "Wheat" }
+      - { id: b, text: "Jowar" }
+      - { id: c, text: "Bajra" }
+      - { id: d, text: "Rice" }
+    correct: d
+    explanation: "Rice dominates farming because of heavy rainfall and alluvial soil."
+  - topic_id: a08a0da9-9134-7c5e-8567-fa2969f649d2
+    difficulty: 2
+    stem: "Which of these steel plants is in West Bengal?"
+    options:
+      - { id: a, text: "Durgapur" }
+      - { id: b, text: "Bhilai" }
+      - { id: c, text: "Rourkela" }
+      - { id: d, text: "Bokaro" }
+    correct: a
+    explanation: "Durgapur Steel Plant is in Paschim Bardhaman district. Bhilai, Rourkela and Bokaro are in other states."
+  - topic_id: a08a0da9-9134-7c5e-8567-fa2969f649d2
+    difficulty: 3
+    stem: "Kolkata port is what type of port?"
+    options:
+      - { id: a, text: "Natural deep-water port" }
+      - { id: b, text: "Riverine port on the Hooghly" }
+      - { id: c, text: "Offshore oil terminal" }
+      - { id: d, text: "Lake port" }
+    correct: b
+    explanation: "It stands about 130 km inland on the Hooghly, so it needs constant dredging."
+  - topic_id: a08a0da9-9134-7c5e-8567-fa2969f649d2
+    difficulty: 2
+    stem: "Raniganj in West Bengal is known for which mineral?"
+    options:
+      - { id: a, text: "Iron ore" }
+      - { id: b, text: "Bauxite" }
+      - { id: c, text: "Coal" }
+      - { id: d, text: "Copper" }
+    correct: c
+    explanation: "The Raniganj coalfield is one of the oldest coalfields in India."
+  - topic_id: 984bbefa-79a8-7eed-8e0e-ade491e99630
+    difficulty: 2
+    stem: "How many members are there in the West Bengal Legislative Assembly?"
+    options:
+      - { id: a, text: "243" }
+      - { id: b, text: "294" }
+      - { id: c, text: "403" }
+      - { id: d, text: "224" }
+    correct: b
+    explanation: "The West Bengal Vidhan Sabha has 294 elected members."
+  - topic_id: 984bbefa-79a8-7eed-8e0e-ade491e99630
+    difficulty: 3
+    stem: "The Legislative Council of West Bengal was abolished in which year?"
+    options:
+      - { id: a, text: "1952" }
+      - { id: b, text: "1969" }
+      - { id: c, text: "1975" }
+      - { id: d, text: "1990" }
+    correct: b
+    explanation: "West Bengal's Council was abolished in 1969, leaving a unicameral legislature."
+  - topic_id: 984bbefa-79a8-7eed-8e0e-ade491e99630
+    difficulty: 3
+    stem: "Calcutta High Court was established in which year, as one of the first three High Courts?"
+    options:
+      - { id: a, text: "1801" }
+      - { id: b, text: "1862" }
+      - { id: c, text: "1900" }
+      - { id: d, text: "1947" }
+    correct: b
+    explanation: "The Calcutta, Bombay and Madras High Courts were set up in 1862 under the Indian High Courts Act of 1861."
+  - topic_id: 984bbefa-79a8-7eed-8e0e-ade491e99630
+    difficulty: 3
+    stem: "Under which Article is there a Council of Ministers to aid and advise the Governor?"
+    options:
+      - { id: a, text: "Article 161" }
+      - { id: b, text: "Article 165" }
+      - { id: c, text: "Article 163" }
+      - { id: d, text: "Article 167" }
+    correct: c
+    explanation: "Article 163 provides for a Council of Ministers headed by the Chief Minister to aid and advise the Governor."
+  - topic_id: 984bbefa-79a8-7eed-8e0e-ade491e99630
+    difficulty: 1
+    stem: "Which of the following is the correct three-tier Panchayati Raj structure?"
+    options:
+      - { id: a, text: "Gram Sabha, Nagar Palika, Collector" }
+      - { id: b, text: "Block, Municipality, Corporation" }
+      - { id: c, text: "Gram Panchayat, Mandal, Corporation" }
+      - { id: d, text: "Gram Panchayat, Panchayat Samiti, Zilla Parishad" }
+    correct: d
+    explanation: "The three tiers are village (Gram Panchayat), block (Panchayat Samiti) and district (Zilla Parishad), known by different names in some states."
+  - topic_id: 635497a9-e482-7dc7-80f3-140524ef2d99
+    difficulty: 2
+    stem: "The Kanyashree Prakalpa scheme of West Bengal mainly aims to do what?"
+    options:
+      - { id: a, text: "Improve girls' education and delay child marriage" }
+      - { id: b, text: "Build roads" }
+      - { id: c, text: "Provide free tractors" }
+      - { id: d, text: "Train sportspersons" }
+    correct: a
+    explanation: "It gives cash support to girls to stay in school and reduces child marriage."
+  - topic_id: 635497a9-e482-7dc7-80f3-140524ef2d99
+    difficulty: 1
+    stem: "Ration under the Public Distribution System is sold through which outlets?"
+    options:
+      - { id: a, text: "Post offices" }
+      - { id: b, text: "Fair price shops" }
+      - { id: c, text: "Kisan markets" }
+      - { id: d, text: "Anganwadis" }
+    correct: b
+    explanation: "Fair price shops, also called ration shops, sell subsidised grain to cardholders."
+  - topic_id: 635497a9-e482-7dc7-80f3-140524ef2d99
+    difficulty: 1
+    stem: "The Pradhan Mantri Jan Dhan Yojana of 2014 focused on what?"
+    options:
+      - { id: a, text: "Housing" }
+      - { id: b, text: "Crop insurance" }
+      - { id: c, text: "Bank accounts for all" }
+      - { id: d, text: "Free cooking gas" }
+    correct: c
+    explanation: "PMJDY aimed to give every household access to a basic bank account."
+  - topic_id: 635497a9-e482-7dc7-80f3-140524ef2d99
+    difficulty: 2
+    stem: "ASHA workers, found in villages, work under which programme?"
+    options:
+      - { id: a, text: "Mid-Day Meal" }
+      - { id: b, text: "MGNREGA" }
+      - { id: c, text: "Skill India" }
+      - { id: d, text: "National Health Mission" }
+    correct: d
+    explanation: "Accredited Social Health Activists link village women and children to health services under the National Health Mission."
+  - topic_id: 635497a9-e482-7dc7-80f3-140524ef2d99
+    difficulty: 3
+    stem: "The Integrated Child Development Services scheme was launched on which date?"
+    options:
+      - { id: a, text: "15 August 1947" }
+      - { id: b, text: "2 October 1975" }
+      - { id: c, text: "26 January 1985" }
+      - { id: d, text: "14 November 1995" }
+    correct: b
+    explanation: "ICDS began on 2 October 1975 in selected blocks and was later extended across the country."
+  - topic_id: ff9f15bc-98a5-7fc4-87bd-e5950efc56fc
+    difficulty: 1
+    stem: "Who won the Nobel Prize in Literature in 1913 for 'Gitanjali'?"
+    options:
+      - { id: a, text: "Bankim Chandra" }
+      - { id: b, text: "Rabindranath Tagore" }
+      - { id: c, text: "Sarat Chandra" }
+      - { id: d, text: "Michael Madhusudan Dutt" }
+    correct: b
+    explanation: "Rabindranath Tagore became the first Asian Nobel laureate in 1913."
+  - topic_id: ff9f15bc-98a5-7fc4-87bd-e5950efc56fc
+    difficulty: 1
+    stem: "The Bengali language belongs to which language family?"
+    options:
+      - { id: a, text: "Dravidian" }
+      - { id: b, text: "Munda" }
+      - { id: c, text: "Indo-Aryan" }
+      - { id: d, text: "Tibeto-Burman" }
+    correct: c
+    explanation: "Bengali is an Indo-Aryan language derived from Sanskrit through Prakrit and Apabhramsha."
+  - topic_id: ff9f15bc-98a5-7fc4-87bd-e5950efc56fc
+    difficulty: 2
+    stem: "The novel 'Anandamath', containing the song 'Vande Mataram', was written by whom?"
+    options:
+      - { id: a, text: "Tarashankar Bandyopadhyay" }
+      - { id: b, text: "Bibhutibhushan Bandyopadhyay" }
+      - { id: c, text: "Sarat Chandra Chattopadhyay" }
+      - { id: d, text: "Bankim Chandra Chattopadhyay" }
+    correct: d
+    explanation: "Bankim Chandra wrote Anandamath in 1882, and it contains Vande Mataram."
+  - topic_id: ff9f15bc-98a5-7fc4-87bd-e5950efc56fc
+    difficulty: 3
+    stem: "International Mother Language Day, 21 February, honours which language movement?"
+    options:
+      - { id: a, text: "The Bengali language movement" }
+      - { id: b, text: "The Tamil anti-Hindi agitation" }
+      - { id: c, text: "The Urdu movement" }
+      - { id: d, text: "The Telugu movement" }
+    correct: a
+    explanation: "UNESCO declared the day in 1999 in memory of the 1952 Bengali language movement in Dhaka."
+  - topic_id: ff9f15bc-98a5-7fc4-87bd-e5950efc56fc
+    difficulty: 2
+    stem: "Who wrote the Bengali novel 'Devdas'?"
+    options:
+      - { id: a, text: "Bankim Chandra Chattopadhyay" }
+      - { id: b, text: "Sarat Chandra Chattopadhyay" }
+      - { id: c, text: "Rabindranath Tagore" }
+      - { id: d, text: "Tarashankar Bandyopadhyay" }
+    correct: b
+    explanation: "Devdas (1917) is a novel by Sarat Chandra Chattopadhyay."
+  - topic_id: f1a5af24-ac5a-78a7-8471-78f9195bc500
+    difficulty: 2
+    stem: "Why is the Sundarbans coast vulnerable to climate change?"
+    options:
+      - { id: a, text: "It lacks any rivers" }
+      - { id: b, text: "It is a high plateau" }
+      - { id: c, text: "Rising sea level and cyclones threaten the low delta" }
+      - { id: d, text: "It has no vegetation" }
+    correct: c
+    explanation: "The delta lies barely above sea level, so rising seas and storm surges erode land and bring salt into soil and water."
+  - topic_id: f1a5af24-ac5a-78a7-8471-78f9195bc500
+    difficulty: 2
+    stem: "Arsenic in groundwater in parts of West Bengal is mainly harmful to what?"
+    options:
+      - { id: a, text: "Only road building" }
+      - { id: b, text: "Only industrial machines" }
+      - { id: c, text: "Only sea fishing" }
+      - { id: d, text: "Human health through drinking water" }
+    correct: d
+    explanation: "Long-term drinking of arsenic-rich water causes skin lesions and increases cancer risk."
+  - topic_id: f1a5af24-ac5a-78a7-8471-78f9195bc500
+    difficulty: 3
+    stem: "Cyclones in the Bay of Bengal are most frequent in which seasons?"
+    options:
+      - { id: a, text: "Pre-monsoon and post-monsoon" }
+      - { id: b, text: "Winter only" }
+      - { id: c, text: "Mid-monsoon only" }
+      - { id: d, text: "Spring and mid-summer" }
+    correct: a
+    explanation: "They peak in April-May and October-November, the pre- and post-monsoon months."
+  - topic_id: f1a5af24-ac5a-78a7-8471-78f9195bc500
+    difficulty: 1
+    stem: "How do mangroves protect the coast?"
+    options:
+      - { id: a, text: "They create waves" }
+      - { id: b, text: "They reduce wave energy and soil erosion" }
+      - { id: c, text: "They block rivers" }
+      - { id: d, text: "They make water salty" }
+    correct: b
+    explanation: "Dense roots and stems slow waves and trap silt, shielding villages from storm surges."
+  - topic_id: f1a5af24-ac5a-78a7-8471-78f9195bc500
+    difficulty: 2
+    stem: "Kolkata Metro, the first metro rail in India, started running in which year?"
+    options:
+      - { id: a, text: "1972" }
+      - { id: b, text: "1984" }
+      - { id: c, text: "1995" }
+      - { id: d, text: "2002" }
+    correct: b
+    explanation: "The first stretch opened in October 1984."
+  - topic_id: 070ba0b2-97b8-7292-842c-793800bbe766
+    difficulty: 1
+    stem: "The Victoria Memorial in Kolkata was built in memory of whom?"
+    options:
+      - { id: a, text: "Lord Curzon" }
+      - { id: b, text: "Robert Clive" }
+      - { id: c, text: "Warren Hastings" }
+      - { id: d, text: "Queen Victoria" }
+    correct: d
+    explanation: "The marble building honours Queen Victoria and now houses a museum."
+  - topic_id: 070ba0b2-97b8-7292-842c-793800bbe766
+    difficulty: 2
+    stem: "Howrah Bridge, a cantilever bridge, spans which river?"
+    options:
+      - { id: a, text: "Hooghly" }
+      - { id: b, text: "Damodar" }
+      - { id: c, text: "Teesta" }
+      - { id: d, text: "Mahananda" }
+    correct: a
+    explanation: "Howrah Bridge, officially Rabindra Setu, crosses the Hooghly, linking Howrah and Kolkata."
+  - topic_id: 070ba0b2-97b8-7292-842c-793800bbe766
+    difficulty: 3
+    stem: "Visva-Bharati University at Santiniketan was established by whom in 1921?"
+    options:
+      - { id: a, text: "Debendranath Tagore" }
+      - { id: b, text: "Rabindranath Tagore" }
+      - { id: c, text: "Raja Ram Mohan Roy" }
+      - { id: d, text: "Ishwar Chandra Vidyasagar" }
+    correct: b
+    explanation: "Rabindranath Tagore built Visva-Bharati on the ashram started by his father Debendranath."
+  - topic_id: 070ba0b2-97b8-7292-842c-793800bbe766
+    difficulty: 3
+    stem: "In 2021, Durga Puja in Kolkata was added to which UNESCO list?"
+    options:
+      - { id: a, text: "World Heritage Sites" }
+      - { id: b, text: "Biosphere Reserves" }
+      - { id: c, text: "Representative List of Intangible Cultural Heritage" }
+      - { id: d, text: "Geoparks" }
+    correct: c
+    explanation: "UNESCO inscribed it on the Representative List of the Intangible Cultural Heritage of Humanity."
+  - topic_id: 070ba0b2-97b8-7292-842c-793800bbe766
+    difficulty: 3
+    stem: "The narrow Siliguri Corridor in West Bengal is often called what?"
+    options:
+      - { id: a, text: "Gateway of India" }
+      - { id: b, text: "Rann Strip" }
+      - { id: c, text: "Palk Strait" }
+      - { id: d, text: "Chicken's Neck" }
+    correct: d
+    explanation: "This strip links the north-eastern states to the rest of India, and is about 20-22 km wide at the narrowest."
+  - topic_id: a2639a29-125e-7a4b-8d02-58485153fd7d
+    difficulty: 1
+    stem: "What is the capital of Madhya Pradesh?"
+    options:
+      - { id: a, text: "Bhopal" }
+      - { id: b, text: "Indore" }
+      - { id: c, text: "Gwalior" }
+      - { id: d, text: "Jabalpur" }
+    correct: a
+    explanation: "Bhopal is the capital."
+  - topic_id: a2639a29-125e-7a4b-8d02-58485153fd7d
+    difficulty: 2
+    stem: "Which of these states does NOT border Madhya Pradesh?"
+    options:
+      - { id: a, text: "Gujarat" }
+      - { id: b, text: "Karnataka" }
+      - { id: c, text: "Rajasthan" }
+      - { id: d, text: "Chhattisgarh" }
+    correct: b
+    explanation: "Madhya Pradesh borders Uttar Pradesh, Rajasthan, Gujarat, Maharashtra and Chhattisgarh."
+  - topic_id: a2639a29-125e-7a4b-8d02-58485153fd7d
+    difficulty: 2
+    stem: "Chhattisgarh was carved out of Madhya Pradesh in which year?"
+    options:
+      - { id: a, text: "1996" }
+      - { id: b, text: "1998" }
+      - { id: c, text: "2000" }
+      - { id: d, text: "2004" }
+    correct: c
+    explanation: "Chhattisgarh became a separate state on 1 November 2000."
+  - topic_id: a2639a29-125e-7a4b-8d02-58485153fd7d
+    difficulty: 3
+    stem: "In which year was the present Madhya Pradesh formed, with Bhopal as capital?"
+    options:
+      - { id: a, text: "1950" }
+      - { id: b, text: "1956" }
+      - { id: c, text: "1960" }
+      - { id: d, text: "1966" }
+    correct: b
+    explanation: "The States Reorganisation Act created the new state on 1 November 1956."
+  - topic_id: a2639a29-125e-7a4b-8d02-58485153fd7d
+    difficulty: 1
+    stem: "Which river is the longest in Madhya Pradesh and flows westwards?"
+    options:
+      - { id: a, text: "Narmada" }
+      - { id: b, text: "Chambal" }
+      - { id: c, text: "Betwa" }
+      - { id: d, text: "Son" }
+    correct: a
+    explanation: "The Narmada rises at Amarkantak and flows west into the Arabian Sea."
+  - topic_id: b88c2283-22f3-73a8-89ea-229fd4bfc8e7
+    difficulty: 1
+    stem: "The Great Stupa at Sanchi was originally built by whom?"
+    options:
+      - { id: a, text: "Chandragupta" }
+      - { id: b, text: "Ashoka" }
+      - { id: c, text: "Harsha" }
+      - { id: d, text: "Kanishka" }
+    correct: b
+    explanation: "Ashoka built the original stupa in the 3rd century BCE."
+  - topic_id: b88c2283-22f3-73a8-89ea-229fd4bfc8e7
+    difficulty: 2
+    stem: "The temples of Khajuraho were built by which dynasty?"
+    options:
+      - { id: a, text: "Chola" }
+      - { id: b, text: "Pallava" }
+      - { id: c, text: "Chandela" }
+      - { id: d, text: "Pala" }
+    correct: c
+    explanation: "The Chandela rulers built them between about 950 and 1050 CE."
+  - topic_id: b88c2283-22f3-73a8-89ea-229fd4bfc8e7
+    difficulty: 2
+    stem: "The Bhimbetka rock shelters are famous for what?"
+    options:
+      - { id: a, text: "Buddhist stupas" }
+      - { id: b, text: "Mughal tombs" }
+      - { id: c, text: "Medieval forts" }
+      - { id: d, text: "Prehistoric cave paintings" }
+    correct: d
+    explanation: "Bhimbetka, near Bhopal, has paintings that are thousands of years old."
+  - topic_id: b88c2283-22f3-73a8-89ea-229fd4bfc8e7
+    difficulty: 3
+    stem: "Rani Durgavati of Gondwana fought against the army of which Mughal emperor?"
+    options:
+      - { id: a, text: "Akbar" }
+      - { id: b, text: "Babur" }
+      - { id: c, text: "Jahangir" }
+      - { id: d, text: "Aurangzeb" }
+    correct: a
+    explanation: "She fought Akbar's general Asaf Khan in 1564 and died in the battle."
+  - topic_id: b88c2283-22f3-73a8-89ea-229fd4bfc8e7
+    difficulty: 3
+    stem: "The musician Tansen, born near Gwalior, was a member of whose court?"
+    options:
+      - { id: a, text: "Shah Jahan's" }
+      - { id: b, text: "Akbar's" }
+      - { id: c, text: "Humayun's" }
+      - { id: d, text: "Aurangzeb's" }
+    correct: b
+    explanation: "Tansen was one of the Navaratnas of Akbar's court."
+  - topic_id: 4f95cee0-b82d-7c0d-8c49-ce54572160bf
+    difficulty: 2
+    stem: "The Narmada flows in a rift valley between which two ranges?"
+    options:
+      - { id: a, text: "Aravalli and Vindhya" }
+      - { id: b, text: "Satpura and Western Ghats" }
+      - { id: c, text: "Vindhya and Satpura" }
+      - { id: d, text: "Nilgiri and Annamalai" }
+    correct: c
+    explanation: "The river flows westwards between the Vindhya range on the north and the Satpura range on the south."
+  - topic_id: 4f95cee0-b82d-7c0d-8c49-ce54572160bf
+    difficulty: 2
+    stem: "Amarkantak in Madhya Pradesh is the source of which river?"
+    options:
+      - { id: a, text: "Tapti" }
+      - { id: b, text: "Mahi" }
+      - { id: c, text: "Godavari" }
+      - { id: d, text: "Narmada" }
+    correct: d
+    explanation: "The Narmada and the Son both rise near Amarkantak."
+  - topic_id: 4f95cee0-b82d-7c0d-8c49-ce54572160bf
+    difficulty: 3
+    stem: "Which soil, rich in lime and good for cotton, is common in Malwa plateau?"
+    options:
+      - { id: a, text: "Black soil" }
+      - { id: b, text: "Red soil" }
+      - { id: c, text: "Laterite" }
+      - { id: d, text: "Desert soil" }
+    correct: a
+    explanation: "Black (regur) soil formed from basalt holds moisture and is common in Malwa and southwest Madhya Pradesh."
+  - topic_id: 4f95cee0-b82d-7c0d-8c49-ce54572160bf
+    difficulty: 2
+    stem: "Kanha National Park in Madhya Pradesh is mainly known for what?"
+    options:
+      - { id: a, text: "Red pandas" }
+      - { id: b, text: "Tigers and barasingha" }
+      - { id: c, text: "Snow leopards" }
+      - { id: d, text: "Great Indian bustard" }
+    correct: b
+    explanation: "Kanha is a tiger reserve and the main home of the hard-ground barasingha."
+  - topic_id: 4f95cee0-b82d-7c0d-8c49-ce54572160bf
+    difficulty: 2
+    stem: "Which range forms the northern edge of the Deccan plateau in Madhya Pradesh?"
+    options:
+      - { id: a, text: "Aravalli" }
+      - { id: b, text: "Siwalik" }
+      - { id: c, text: "Vindhya" }
+      - { id: d, text: "Nilgiri" }
+    correct: c
+    explanation: "The Vindhya range is the northern boundary of the Deccan region in central India."
+  - topic_id: 1f4e5dda-fd6a-79db-85c1-54bdbd061dda
+    difficulty: 2
+    stem: "Madhya Pradesh is a leading producer of which oilseed?"
+    options:
+      - { id: a, text: "Sunflower" }
+      - { id: b, text: "Coconut" }
+      - { id: c, text: "Groundnut oil palm" }
+      - { id: d, text: "Soybean" }
+    correct: d
+    explanation: "The Malwa region has made Madhya Pradesh the top soybean producer."
+  - topic_id: 1f4e5dda-fd6a-79db-85c1-54bdbd061dda
+    difficulty: 1
+    stem: "Wheat is grown in Madhya Pradesh mainly in which season?"
+    options:
+      - { id: a, text: "Rabi" }
+      - { id: b, text: "Kharif" }
+      - { id: c, text: "Zaid" }
+      - { id: d, text: "All seasons equally" }
+    correct: a
+    explanation: "Wheat is sown in winter and harvested in spring."
+  - topic_id: 1f4e5dda-fd6a-79db-85c1-54bdbd061dda
+    difficulty: 2
+    stem: "India's main diamond mines are located at which place in Madhya Pradesh?"
+    options:
+      - { id: a, text: "Rewa" }
+      - { id: b, text: "Panna" }
+      - { id: c, text: "Satna" }
+      - { id: d, text: "Katni" }
+    correct: b
+    explanation: "Panna is the only region in India with working diamond mines."
+  - topic_id: 1f4e5dda-fd6a-79db-85c1-54bdbd061dda
+    difficulty: 3
+    stem: "Pithampur, a major industrial area known for the automobile sector, lies near which city?"
+    options:
+      - { id: a, text: "Gwalior" }
+      - { id: b, text: "Rewa" }
+      - { id: c, text: "Indore" }
+      - { id: d, text: "Sagar" }
+    correct: c
+    explanation: "Pithampur, in Dhar district, is close to Indore and is often called the Detroit of India."
+  - topic_id: 1f4e5dda-fd6a-79db-85c1-54bdbd061dda
+    difficulty: 3
+    stem: "Malanjkhand in Madhya Pradesh is known for the mining of which metal?"
+    options:
+      - { id: a, text: "Aluminium" }
+      - { id: b, text: "Zinc" }
+      - { id: c, text: "Tin" }
+      - { id: d, text: "Copper" }
+    correct: d
+    explanation: "Malanjkhand in Balaghat district has one of India's largest copper ore deposits."
+  - topic_id: 163536bd-5b86-73c7-80e5-5abcf347a5f4
+    difficulty: 2
+    stem: "How many seats are there in the Madhya Pradesh Legislative Assembly?"
+    options:
+      - { id: a, text: "200" }
+      - { id: b, text: "230" }
+      - { id: c, text: "243" }
+      - { id: d, text: "294" }
+    correct: b
+    explanation: "The Madhya Pradesh Vidhan Sabha has 230 members."
+  - topic_id: 163536bd-5b86-73c7-80e5-5abcf347a5f4
+    difficulty: 2
+    stem: "The legislature of Madhya Pradesh is what type?"
+    options:
+      - { id: a, text: "Bicameral" }
+      - { id: b, text: "Unicameral" }
+      - { id: c, text: "Tricameral" }
+      - { id: d, text: "Not elected" }
+    correct: b
+    explanation: "Madhya Pradesh has only a Vidhan Sabha."
+  - topic_id: 163536bd-5b86-73c7-80e5-5abcf347a5f4
+    difficulty: 2
+    stem: "Where is the principal seat of the Madhya Pradesh High Court?"
+    options:
+      - { id: a, text: "Bhopal" }
+      - { id: b, text: "Indore" }
+      - { id: c, text: "Jabalpur" }
+      - { id: d, text: "Gwalior" }
+    correct: c
+    explanation: "The principal seat is at Jabalpur, with benches at Indore and Gwalior."
+  - topic_id: 163536bd-5b86-73c7-80e5-5abcf347a5f4
+    difficulty: 3
+    stem: "Scheduled Areas in parts of Madhya Pradesh are governed under which Schedule?"
+    options:
+      - { id: a, text: "Sixth Schedule" }
+      - { id: b, text: "Eighth Schedule" }
+      - { id: c, text: "Ninth Schedule" }
+      - { id: d, text: "Fifth Schedule" }
+    correct: d
+    explanation: "The Fifth Schedule covers administration of Scheduled Areas and Scheduled Tribes in states other than the north-east."
+  - topic_id: 163536bd-5b86-73c7-80e5-5abcf347a5f4
+    difficulty: 3
+    stem: "How many Lok Sabha seats does Madhya Pradesh have?"
+    options:
+      - { id: a, text: "26" }
+      - { id: b, text: "29" }
+      - { id: c, text: "32" }
+      - { id: d, text: "40" }
+    correct: b
+    explanation: "Madhya Pradesh sends 29 members to the Lok Sabha."
+  - topic_id: 0e235579-5395-7912-852b-1c3af64e02e3
+    difficulty: 2
+    stem: "The Ladli Laxmi Yojana of Madhya Pradesh is meant for whom?"
+    options:
+      - { id: a, text: "Senior citizens" }
+      - { id: b, text: "Girl children" }
+      - { id: c, text: "Farmers" }
+      - { id: d, text: "Industrial workers" }
+    correct: b
+    explanation: "It gives financial support to families for the education and welfare of girl children, started in 2007."
+  - topic_id: 0e235579-5395-7912-852b-1c3af64e02e3
+    difficulty: 1
+    stem: "The Swachh Bharat Mission was launched on which date?"
+    options:
+      - { id: a, text: "15 August 2014" }
+      - { id: b, text: "2 October 2014" }
+      - { id: c, text: "26 January 2015" }
+      - { id: d, text: "1 April 2016" }
+    correct: b
+    explanation: "It was launched on Gandhi Jayanti, 2 October 2014, to improve sanitation."
+  - topic_id: 0e235579-5395-7912-852b-1c3af64e02e3
+    difficulty: 3
+    stem: "Mission Indradhanush is a campaign for what?"
+    options:
+      - { id: a, text: "Free bicycle distribution" }
+      - { id: b, text: "Rural electrification" }
+      - { id: c, text: "Crop insurance" }
+      - { id: d, text: "Free immunisation of children and pregnant women" }
+    correct: d
+    explanation: "Launched in 2014, it aims to reach children who missed vaccines against preventable diseases."
+  - topic_id: 0e235579-5395-7912-852b-1c3af64e02e3
+    difficulty: 3
+    stem: "PM-KISAN gives eligible farmer families how much per year?"
+    options:
+      - { id: a, text: "₹2,000" }
+      - { id: b, text: "₹4,000" }
+      - { id: c, text: "₹6,000" }
+      - { id: d, text: "₹10,000" }
+    correct: c
+    explanation: "The amount is ₹6,000 per year, paid in three equal instalments of ₹2,000."
+  - topic_id: 0e235579-5395-7912-852b-1c3af64e02e3
+    difficulty: 3
+    stem: "Which scheme provides free delivery and treatment to pregnant women and sick newborns in government facilities?"
+    options:
+      - { id: a, text: "Mid-Day Meal" }
+      - { id: b, text: "Janani Shishu Suraksha Karyakram" }
+      - { id: c, text: "Jan Dhan Yojana" }
+      - { id: d, text: "Skill India" }
+    correct: b
+    explanation: "JSSK, started in 2011, makes delivery and care of sick newborns free of cost in public health facilities."
+  - topic_id: c92d65c7-3368-7f95-8315-20c44e32f178
+    difficulty: 3
+    stem: "The poem 'Pushp ki Abhilasha' was written by whom?"
+    options:
+      - { id: a, text: "Maithili Sharan Gupt" }
+      - { id: b, text: "Nirala" }
+      - { id: c, text: "Makhanlal Chaturvedi" }
+      - { id: d, text: "Dinkar" }
+    correct: c
+    explanation: "Makhanlal Chaturvedi, who is linked with Madhya Pradesh, wrote it."
+  - topic_id: c92d65c7-3368-7f95-8315-20c44e32f178
+    difficulty: 2
+    stem: "In which language did Tulsidas write the Ramcharitmanas?"
+    options:
+      - { id: a, text: "Braj" }
+      - { id: b, text: "Maithili" }
+      - { id: c, text: "Sanskrit" }
+      - { id: d, text: "Awadhi" }
+    correct: d
+    explanation: "Tulsidas wrote it in Awadhi, a dialect of Hindi, in the 16th century."
+  - topic_id: c92d65c7-3368-7f95-8315-20c44e32f178
+    difficulty: 3
+    stem: "Surdas is known as a devotional poet who wrote mainly in which language?"
+    options:
+      - { id: a, text: "Braj Bhasha" }
+      - { id: b, text: "Awadhi" }
+      - { id: c, text: "Bhojpuri" }
+      - { id: d, text: "Urdu" }
+    correct: a
+    explanation: "Surdas's Sur Sagar is composed in Braj Bhasha."
+  - topic_id: c92d65c7-3368-7f95-8315-20c44e32f178
+    difficulty: 1
+    stem: "In Hindi grammar, vowels are called what?"
+    options:
+      - { id: a, text: "Vyanjan" }
+      - { id: b, text: "Swar" }
+      - { id: c, text: "Matra" }
+      - { id: d, text: "Varna" }
+    correct: b
+    explanation: "Vowels are 'swar' and consonants are 'vyanjan'."
+  - topic_id: c92d65c7-3368-7f95-8315-20c44e32f178
+    difficulty: 3
+    stem: "Which of these is NOT counted among the four pillars of Chhayavaad poetry?"
+    options:
+      - { id: a, text: "Jaishankar Prasad" }
+      - { id: b, text: "Suryakant Tripathi Nirala" }
+      - { id: c, text: "Premchand" }
+      - { id: d, text: "Mahadevi Verma" }
+    correct: c
+    explanation: "The pillars are Prasad, Nirala, Sumitranandan Pant and Mahadevi Verma. Premchand is a novelist."
+  - topic_id: 90aebfd3-ae45-737b-85aa-3c4b56c8709d
+    difficulty: 2
+    stem: "The Bhopal gas tragedy occurred in which year?"
+    options:
+      - { id: a, text: "1974" }
+      - { id: b, text: "1984" }
+      - { id: c, text: "1994" }
+      - { id: d, text: "2004" }
+    correct: b
+    explanation: "Methyl isocyanate leaked from the Union Carbide plant in December 1984."
+  - topic_id: 90aebfd3-ae45-737b-85aa-3c4b56c8709d
+    difficulty: 2
+    stem: "The Narmada Bachao Andolan opposed what?"
+    options:
+      - { id: a, text: "Displacement caused by large dams on the Narmada" }
+      - { id: b, text: "Mining in the Aravallis" }
+      - { id: c, text: "Tiger hunting" }
+      - { id: d, text: "Tea plantations" }
+    correct: a
+    explanation: "It protested over the loss of homes and land due to dams such as Sardar Sarovar."
+  - topic_id: 90aebfd3-ae45-737b-85aa-3c4b56c8709d
+    difficulty: 2
+    stem: "Project Tiger was launched in which year?"
+    options:
+      - { id: a, text: "1953" }
+      - { id: b, text: "1973" }
+      - { id: c, text: "1983" }
+      - { id: d, text: "1993" }
+    correct: b
+    explanation: "It was launched in 1973 to protect tigers and their habitats."
+  - topic_id: 90aebfd3-ae45-737b-85aa-3c4b56c8709d
+    difficulty: 3
+    stem: "Gully erosion is a major problem in which region near Madhya Pradesh's northern border?"
+    options:
+      - { id: a, text: "Western Ghats" }
+      - { id: b, text: "Sundarbans" }
+      - { id: c, text: "Chambal ravines" }
+      - { id: d, text: "Deccan trap" }
+    correct: c
+    explanation: "The soft alluvium of the Chambal valley has been cut into deep ravines by running water."
+  - topic_id: 90aebfd3-ae45-737b-85aa-3c4b56c8709d
+    difficulty: 2
+    stem: "PM2.5 refers to particles of what size?"
+    options:
+      - { id: a, text: "Weight of 2.5 grams" }
+      - { id: b, text: "Length of 2.5 millimetres" }
+      - { id: c, text: "Diameter of 25 micrometres" }
+      - { id: d, text: "Diameter less than 2.5 micrometres" }
+    correct: d
+    explanation: "PM2.5 are fine particles that can enter the lungs and bloodstream."
+  - topic_id: ed9cba51-534e-75bd-86bb-9410dda1beea
+    difficulty: 2
+    stem: "Mahakaleshwar, one of the twelve Jyotirlingas, is in which city?"
+    options:
+      - { id: a, text: "Ujjain" }
+      - { id: b, text: "Indore" }
+      - { id: c, text: "Bhopal" }
+      - { id: d, text: "Sagar" }
+    correct: a
+    explanation: "The Mahakaleshwar temple is at Ujjain on the Shipra river."
+  - topic_id: ed9cba51-534e-75bd-86bb-9410dda1beea
+    difficulty: 2
+    stem: "On which river does Ujjain stand?"
+    options:
+      - { id: a, text: "Narmada" }
+      - { id: b, text: "Shipra" }
+      - { id: c, text: "Betwa" }
+      - { id: d, text: "Chambal" }
+    correct: b
+    explanation: "Ujjain lies on the Shipra and hosts the Simhastha Kumbh."
+  - topic_id: ed9cba51-534e-75bd-86bb-9410dda1beea
+    difficulty: 2
+    stem: "Omkareshwar, an island temple, is on the bank of which river?"
+    options:
+      - { id: a, text: "Tapti" }
+      - { id: b, text: "Ganga" }
+      - { id: c, text: "Narmada" }
+      - { id: d, text: "Son" }
+    correct: c
+    explanation: "The island shaped like the sacred 'Om' lies in the Narmada."
+  - topic_id: ed9cba51-534e-75bd-86bb-9410dda1beea
+    difficulty: 3
+    stem: "Orchha, with its palaces and temples, lies on the bank of which river?"
+    options:
+      - { id: a, text: "Chambal" }
+      - { id: b, text: "Ken" }
+      - { id: c, text: "Mahanadi" }
+      - { id: d, text: "Betwa" }
+    correct: d
+    explanation: "Orchha, built by the Bundela rulers, stands on the Betwa river."
+  - topic_id: ed9cba51-534e-75bd-86bb-9410dda1beea
+    difficulty: 2
+    stem: "Pachmarhi hill station lies in which range?"
+    options:
+      - { id: a, text: "Satpura" }
+      - { id: b, text: "Vindhya" }
+      - { id: c, text: "Aravalli" }
+      - { id: d, text: "Nilgiri" }
+    correct: a
+    explanation: "Pachmarhi is the only hill station of Madhya Pradesh, in the Satpura range."

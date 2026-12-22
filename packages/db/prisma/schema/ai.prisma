@@ -1,0 +1,77 @@
+// Tables owned by the `ai` module. No other module may query these (blueprint §34.8).
+// To model: AiTask, AiModelRoute (routes come from env until then).
+
+/// Per UTC day, feature (task), model and pseudonymous subject: what AI calls cost. Counts only, never prompt or answer
+/// text. subjectId is an HMAC pseudonym of the user id, "" for calls with no user. Kept 90 days, then removed by the
+/// `cleanup` job. Rows of an erased account go with it.
+model AiUsageDaily {
+  day          String // UTC day, YYYY-MM-DD
+  task         String
+  model        String
+  subjectId    String @default("")
+  inputTokens  BigInt @default(0)
+  outputTokens BigInt @default(0)
+  costMicroUsd BigInt @default(0)
+  requests     Int    @default(0)
+  failures     Int    @default(0)
+  cached       Int    @default(0)
+
+  @@id([day, task, model, subjectId])
+  @@index([subjectId])
+}
+
+/// Budget and plan-limit counters, one row per key and unit. `add` is one atomic statement with the limit check inside.
+/// scope user|global, period day|month, unit tokens|cost|requests|once (once = an alert already fired).
+model AiBudgetCounter {
+  key       String   @id
+  scope     String
+  period    String
+  unit      String
+  subjectId String   @default("")
+  used      BigInt   @default(0)
+  expiresAt DateTime
+
+  @@index([expiresAt])
+  @@index([subjectId])
+}
+
+/// Answers to shared prompts (explanations, verifications, weekly report), by cache key. Never user questions.
+model AiAnswerCache {
+  cacheKey  String   @id
+  text      String
+  model     String
+  createdAt DateTime
+  expiresAt DateTime
+
+  @@index([expiresAt])
+}
+
+/// A throttled or blocked subject. Holds the pseudonym, the end time and a reason code, never prompt text.
+model AiAbuseBlock {
+  subjectId String   @id
+  until     DateTime
+  reason    String
+  createdAt DateTime
+
+  @@index([until])
+}
+
+/// Recent request times, prompt hashes (never text), outcomes and any block end for one pseudonym, shared by every instance.
+model AiAbuseState {
+  subjectId String   @id
+  state     Json
+  updatedAt DateTime
+  expiresAt DateTime
+
+  @@index([expiresAt])
+}
+
+/// One running agent loop per row; the lease makes a crashed run free its slot by itself.
+model AiInFlightRun {
+  runId      String   @id
+  subjectId  String
+  leaseUntil DateTime
+
+  @@index([subjectId, leaseUntil])
+  @@index([leaseUntil])
+}

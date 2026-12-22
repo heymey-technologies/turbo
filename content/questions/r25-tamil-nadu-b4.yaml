@@ -1,0 +1,127 @@
+set: r25-tamil-nadu-b4
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: d1dc799c-f65b-7a00-8eab-9555776b8ac8
+    difficulty: 2
+    stem: "The SI unit of electric potential difference is the"
+    options:
+      - { id: a, text: "Ampere" }
+      - { id: b, text: "Volt" }
+      - { id: c, text: "Ohm" }
+      - { id: d, text: "Coulomb" }
+    correct: b
+    explanation: "Potential difference is measured in volts."
+  - topic_id: d1dc799c-f65b-7a00-8eab-9555776b8ac8
+    difficulty: 2
+    stem: "A force of 20 N moves an object 5 m in the direction of the force. Work done is"
+    options:
+      - { id: a, text: "4 J" }
+      - { id: b, text: "25 J" }
+      - { id: c, text: "15 J" }
+      - { id: d, text: "100 J" }
+    correct: d
+    explanation: "Work done equals force times the distance moved in the direction of the force: 20 N × 5 m = 100 J. The option 25 J adds the two numbers instead."
+  - topic_id: d1dc799c-f65b-7a00-8eab-9555776b8ac8
+    difficulty: 3
+    stem: "A 60 W lamp runs for 5 hours. Energy used is"
+    options:
+      - { id: a, text: "0.3 kWh" }
+      - { id: b, text: "3 kWh" }
+      - { id: c, text: "12 kWh" }
+      - { id: d, text: "0.012 kWh" }
+    correct: a
+    explanation: "Energy is power times time. 60 W × 5 h = 300 Wh, and dividing by 1000 gives 0.3 kWh. The option 3 kWh forgets the conversion from watt-hours."
+  - topic_id: d1dc799c-f65b-7a00-8eab-9555776b8ac8
+    difficulty: 3
+    stem: "Pressure equals"
+    options:
+      - { id: a, text: "Force × area" }
+      - { id: b, text: "Force ÷ area" }
+      - { id: c, text: "Mass ÷ area" }
+      - { id: d, text: "Area ÷ force" }
+    correct: b
+    explanation: "Pressure is the force spread over the area it acts on, so it is force divided by area, measured in pascals. A larger area lowers the pressure, which rules out multiplying."
+  - topic_id: d1dc799c-f65b-7a00-8eab-9555776b8ac8
+    difficulty: 3
+    stem: "A car moves at 72 km/h. Its speed in m/s is"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "15" }
+      - { id: c, text: "25" }
+      - { id: d, text: "20" }
+    correct: d
+    explanation: "To change km/h into m/s multiply by 1000 m per km and divide by 3600 s per hour, which is the same as dividing by 3.6: 72 ÷ 3.6 = 20 m/s."
+  - topic_id: d1dc799c-f65b-7a00-8eab-9555776b8ac8
+    difficulty: 3
+    stem: "Which of the following is a scalar quantity?"
+    options:
+      - { id: a, text: "Velocity" }
+      - { id: b, text: "Force" }
+      - { id: c, text: "Energy" }
+      - { id: d, text: "Acceleration" }
+    correct: c
+    explanation: "Energy has only magnitude; the others have direction."
+  - topic_id: d1dc799c-f65b-7a00-8eab-9555776b8ac8
+    difficulty: 3
+    stem: "A metal rod of length 2 m expands by 0.002 m when heated. The strain-like ratio (change in length ÷ original length) is"
+    options:
+      - { id: a, text: "0.001" }
+      - { id: b, text: "0.004" }
+      - { id: c, text: "0.01" }
+      - { id: d, text: "1" }
+    correct: a
+    explanation: "The ratio is the change in length divided by the original length: 0.002 ÷ 2 = 0.001. The ratio has no unit because it compares two lengths."
+  - topic_id: d1dc799c-f65b-7a00-8eab-9555776b8ac8
+    difficulty: 4
+    stem: "Three resistors of 2 Ω, 3 Ω and 6 Ω are connected in parallel. Equivalent resistance is"
+    options:
+      - { id: a, text: "11 Ω" }
+      - { id: b, text: "1 Ω" }
+      - { id: c, text: "0.5 Ω" }
+      - { id: d, text: "3 Ω" }
+    correct: b
+    explanation: "1/R = 1/2 + 1/3 + 1/6 = 3/6 + 2/6 + 1/6 = 1, so R = 1 Ω."
+  - topic_id: d1dc799c-f65b-7a00-8eab-9555776b8ac8
+    difficulty: 3
+    stem: "Which process describes heat transfer through a solid without movement of the material?"
+    options:
+      - { id: a, text: "Convection" }
+      - { id: b, text: "Radiation" }
+      - { id: c, text: "Conduction" }
+      - { id: d, text: "Evaporation" }
+    correct: c
+    explanation: "Conduction passes heat from particle to particle in a solid."
+  - topic_id: d1dc799c-f65b-7a00-8eab-9555776b8ac8
+    difficulty: 4
+    stem: "A pump lifts 200 kg of water through 10 m in 20 s. Taking g = 10 m/s², its power output is"
+    options:
+      - { id: a, text: "100 W" }
+      - { id: b, text: "1,000 W" }
+      - { id: c, text: "2,000 W" }
+      - { id: d, text: "400 W" }
+    correct: b
+    explanation: "Work = mgh = 200 × 10 × 10 = 20,000 J; power = 20,000 ÷ 20 = 1,000 W."
+  - topic_id: d1dc799c-f65b-7a00-8eab-9555776b8ac8
+    difficulty: 3
+    stem: "In an AC supply of 230 V rms, the peak voltage is about"
+    options:
+      - { id: a, text: "230 V" }
+      - { id: b, text: "163 V" }
+      - { id: c, text: "325 V" }
+      - { id: d, text: "460 V" }
+    correct: c
+    explanation: "The peak voltage of an AC supply is the rms value times the square root of 2, about 1.414. So 230 × 1.414 ≈ 325 V. The peak is always higher than the rms value, so 163 V cannot be right."
+  - topic_id: d1dc799c-f65b-7a00-8eab-9555776b8ac8
+    difficulty: 2
+    stem: "Which law states that the pressure of a gas at constant temperature varies inversely with its volume?"
+    options:
+      - { id: a, text: "Charles's law" }
+      - { id: b, text: "Boyle's law" }
+      - { id: c, text: "Ohm's law" }
+      - { id: d, text: "Hooke's law" }
+    correct: b
+    explanation: "Boyle's law: PV is constant at fixed temperature."

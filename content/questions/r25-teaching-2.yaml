@@ -1,0 +1,764 @@
+set: r25-teaching-2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  # Learning and pedagogy
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 2
+    stem: "Which of Thorndike's laws states that a response followed by a satisfying result is strengthened?"
+    options:
+      - { id: a, text: "Law of readiness" }
+      - { id: b, text: "Law of effect" }
+      - { id: c, text: "Law of exercise" }
+      - { id: d, text: "Law of contiguity" }
+    correct: b
+    explanation: "The law of effect says satisfying outcomes strengthen the link between a situation and a response, and annoying outcomes weaken it."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 3
+    stem: "Taking away an unpleasant stimulus so that a desired behaviour increases is called:"
+    options:
+      - { id: a, text: "Punishment" }
+      - { id: b, text: "Extinction" }
+      - { id: c, text: "Positive reinforcement" }
+      - { id: d, text: "Negative reinforcement" }
+    correct: d
+    explanation: "Any reinforcement increases behaviour. It is negative when something unpleasant is removed, for example ending a nagging reminder once homework is done."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 1
+    stem: "Thorndike's theory of learning is commonly known as:"
+    options:
+      - { id: a, text: "Trial and error learning" }
+      - { id: b, text: "Insight learning" }
+      - { id: c, text: "Observational learning" }
+      - { id: d, text: "Classical conditioning" }
+    correct: a
+    explanation: "Thorndike's cats in a puzzle box escaped by trying many responses until one worked, so his theory is called trial and error learning (connectionism)."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 2
+    stem: "In Bandura's Bobo doll study, children who watched an adult hit a doll later hit it themselves. This shows:"
+    options:
+      - { id: a, text: "Insight learning" }
+      - { id: b, text: "Classical conditioning" }
+      - { id: c, text: "Observational learning" }
+      - { id: d, text: "Maturation" }
+    correct: c
+    explanation: "The children copied a model they had watched, without being rewarded themselves. That is observational (social) learning."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 2
+    stem: "In Pavlov's experiment, the bell at first produced no salivation. After pairing with food, the bell became a:"
+    options:
+      - { id: a, text: "Unconditioned stimulus" }
+      - { id: b, text: "Unconditioned response" }
+      - { id: c, text: "Conditioned stimulus" }
+      - { id: d, text: "Neutral response" }
+    correct: c
+    explanation: "A neutral stimulus that comes to produce a response through pairing is a conditioned stimulus. Food was the unconditioned stimulus."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 2
+    stem: "In Köhler's experiments, a chimpanzee suddenly joined two sticks to reach a banana. This demonstrated:"
+    options:
+      - { id: a, text: "Trial and error learning" }
+      - { id: b, text: "Insight learning" }
+      - { id: c, text: "Classical conditioning" }
+      - { id: d, text: "Imitation" }
+    correct: b
+    explanation: "The solution came suddenly once the animal saw how the parts of the problem related. Gestalt psychologists called this insight."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 3
+    stem: "Skinner's work on operant conditioning led directly to:"
+    options:
+      - { id: a, text: "Programmed instruction" }
+      - { id: b, text: "The Montessori method" }
+      - { id: c, text: "Socratic questioning" }
+      - { id: d, text: "The project method" }
+    correct: a
+    explanation: "Programmed instruction breaks content into small steps with immediate feedback, applying Skinner's idea of reinforcing each correct response."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 3
+    stem: "Bruner's three modes of representation, in the order they develop, are:"
+    options:
+      - { id: a, text: "Iconic, enactive, symbolic" }
+      - { id: b, text: "Symbolic, iconic, enactive" }
+      - { id: c, text: "Enactive, symbolic, iconic" }
+      - { id: d, text: "Enactive, iconic, symbolic" }
+    correct: d
+    explanation: "Children first represent through action (enactive), then through images (iconic) and finally through language and symbols (symbolic)."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 1
+    stem: "A student reads extra books on space because she finds the topic fascinating. Her motivation is mainly:"
+    options:
+      - { id: a, text: "Extrinsic" }
+      - { id: b, text: "Competitive" }
+      - { id: c, text: "Intrinsic" }
+      - { id: d, text: "Fear-based" }
+    correct: c
+    explanation: "Intrinsic motivation comes from interest in the activity itself, with no outside reward."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 3
+    stem: "An 'advance organiser' given at the start of a lesson is associated with:"
+    options:
+      - { id: a, text: "David Ausubel" }
+      - { id: b, text: "Edward Thorndike" }
+      - { id: c, text: "Ivan Pavlov" }
+      - { id: d, text: "Arnold Gesell" }
+    correct: a
+    explanation: "Ausubel's meaningful reception learning uses advance organisers, short introductions that link new material to what learners already know."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 2
+    stem: "Howard Gardner's theory proposes that:"
+    options:
+      - { id: a, text: "Intelligence is a single general factor" }
+      - { id: b, text: "There are multiple intelligences such as linguistic, logical-mathematical and spatial" }
+      - { id: c, text: "Intelligence is fixed at birth and measured fully by one test" }
+      - { id: d, text: "Only verbal ability counts as intelligence" }
+    correct: b
+    explanation: "Gardner described several relatively independent intelligences, including linguistic, logical-mathematical, spatial, musical, bodily-kinaesthetic, interpersonal, intrapersonal and naturalist."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 2
+    stem: "A child writes thirteen as '31'. The most useful way for a teacher to view this error is that it:"
+    options:
+      - { id: a, text: "Shows the child is simply careless" }
+      - { id: b, text: "Gives insight into the child's thinking and needs attention" }
+      - { id: c, text: "Must be punished so it is not repeated" }
+      - { id: d, text: "Should be ignored as unimportant" }
+    correct: b
+    explanation: "Errors show how a child is thinking, here a confusion about place value or the order of digits. The teacher can plan help from it."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 1
+    stem: "In a constructivist classroom, the teacher mainly acts as a:"
+    options:
+      - { id: a, text: "Facilitator who helps learners build their own understanding" }
+      - { id: b, text: "Lecturer who supplies all the answers" }
+      - { id: c, text: "Strict examiner who checks memorised facts" }
+      - { id: d, text: "Silent observer who never steps in" }
+    correct: a
+    explanation: "Constructivism holds that learners build knowledge actively. The teacher sets up experiences, asks questions and guides."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 2
+    stem: "In Maslow's hierarchy, which needs must usually be met first?"
+    options:
+      - { id: a, text: "Self-actualisation needs" }
+      - { id: b, text: "Esteem needs" }
+      - { id: c, text: "Belongingness needs" }
+      - { id: d, text: "Physiological needs" }
+    correct: d
+    explanation: "Physiological needs such as food, water and sleep are at the base. A hungry child finds it hard to focus on learning."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 2
+    stem: "Learning is most effective when:"
+    options:
+      - { id: a, text: "Children memorise definitions word for word" }
+      - { id: b, text: "Children only listen to the teacher" }
+      - { id: c, text: "Learners connect new ideas to their own experience" }
+      - { id: d, text: "The class stays completely silent all period" }
+    correct: c
+    explanation: "Linking new ideas to what learners already know and have lived makes learning meaningful and lasting."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 3
+    stem: "Which practice encourages meaningful learning rather than rote learning?"
+    options:
+      - { id: a, text: "Repeating answers until they are memorised" }
+      - { id: b, text: "Copying notes from the board" }
+      - { id: c, text: "Writing a new word twenty times" }
+      - { id: d, text: "Asking students to explain a concept in their own words with examples" }
+    correct: d
+    explanation: "Explaining in one's own words with examples needs understanding. The other three can be done without understanding."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 4
+    stem: "In classical conditioning, spontaneous recovery means:"
+    options:
+      - { id: a, text: "An extinguished conditioned response reappears after a rest period" }
+      - { id: b, text: "A completely new response is learned" }
+      - { id: c, text: "The response spreads to similar stimuli" }
+      - { id: d, text: "The response grows stronger with reward" }
+    correct: a
+    explanation: "After extinction, the conditioned response can return briefly when the stimulus is presented after a pause. Option c describes generalisation."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 4
+    stem: "A teacher praises a student every time she finishes homework, and homework completion rises. Later the teacher praises only now and then, at unpredictable times. According to Skinner, this variable schedule will most likely make the behaviour:"
+    options:
+      - { id: a, text: "Disappear at once" }
+      - { id: b, text: "Die out faster than under continuous praise" }
+      - { id: c, text: "Change into a classically conditioned reflex" }
+      - { id: d, text: "More resistant to extinction" }
+    correct: d
+    explanation: "Behaviour kept up by variable (intermittent) reinforcement lasts longer when rewards stop, because the learner cannot tell when the next reward will come."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 3
+    stem: "Which of these is a learner-related factor that affects learning?"
+    options:
+      - { id: a, text: "Ventilation in the classroom" }
+      - { id: b, text: "The teacher's qualification" }
+      - { id: c, text: "The learner's motivation and prior knowledge" }
+      - { id: d, text: "The size of the school building" }
+    correct: c
+    explanation: "Motivation and prior knowledge belong to the learner. Ventilation and building size are environmental, and qualification is a teacher factor."
+  - topic_id: fdf3b8b2-a18f-7119-8a31-8c7ab1d5e68e
+    difficulty: 2
+    stem: "Discovery learning, in which learners work out principles through their own exploration, is most closely linked with:"
+    options:
+      - { id: a, text: "Ivan Pavlov" }
+      - { id: b, text: "Jerome Bruner" }
+      - { id: c, text: "John B. Watson" }
+      - { id: d, text: "Edward Thorndike" }
+    correct: b
+    explanation: "Bruner argued that learners understand and remember better when they discover structures and principles for themselves."
+
+  # Inclusive education and children with special needs
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 3
+    stem: "Under the Rights of Persons with Disabilities Act, 2016, a 'person with benchmark disability' has not less than what percentage of a specified disability?"
+    options:
+      - { id: a, text: "20 per cent" }
+      - { id: b, text: "30 per cent" }
+      - { id: c, text: "40 per cent" }
+      - { id: d, text: "50 per cent" }
+    correct: c
+    explanation: "The RPwD Act, 2016 defines benchmark disability as not less than 40 per cent of a specified disability, as certified by the authority."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 2
+    stem: "Inclusive education means that:"
+    options:
+      - { id: a, text: "All children, including those with disabilities, learn together in regular schools with suitable support" }
+      - { id: b, text: "Children with disabilities study only in special schools" }
+      - { id: c, text: "Children with disabilities sit in a separate room of the regular school" }
+      - { id: d, text: "Only children without disabilities are admitted to regular schools" }
+    correct: a
+    explanation: "Inclusion places every child in the regular classroom and changes teaching, materials and support so that all can learn."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 2
+    stem: "Dyslexia is a learning disability that mainly affects:"
+    options:
+      - { id: a, text: "Writing by hand" }
+      - { id: b, text: "Calculation" }
+      - { id: c, text: "Motor coordination" }
+      - { id: d, text: "Reading" }
+    correct: d
+    explanation: "Dyslexia is a specific difficulty with reading, such as decoding words and linking letters to sounds."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 3
+    stem: "How many types of disabilities does the Rights of Persons with Disabilities Act, 2016 recognise?"
+    options:
+      - { id: a, text: "7" }
+      - { id: b, text: "21" }
+      - { id: c, text: "14" }
+      - { id: d, text: "25" }
+    correct: b
+    explanation: "The 2016 Act lists 21 specified disabilities, up from 7 in the Persons with Disabilities Act, 1995."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 3
+    stem: "Dysgraphia mainly affects:"
+    options:
+      - { id: a, text: "Reading" }
+      - { id: b, text: "Handwriting and written expression" }
+      - { id: c, text: "Hearing" }
+      - { id: d, text: "Speech fluency" }
+    correct: b
+    explanation: "Dysgraphia is a difficulty with writing: forming letters, spacing and putting thoughts on paper."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 3
+    stem: "A specific difficulty with numbers and arithmetic, in a child of normal intelligence, is called:"
+    options:
+      - { id: a, text: "Dyscalculia" }
+      - { id: b, text: "Dysgraphia" }
+      - { id: c, text: "Dysphasia" }
+      - { id: d, text: "Dyspraxia" }
+    correct: a
+    explanation: "Dyscalculia affects number sense and calculation. Dyspraxia affects motor coordination and dysphasia affects language."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 4
+    stem: "The main difference between integration and inclusion is that, in inclusion:"
+    options:
+      - { id: a, text: "The child must adjust to the existing school system" }
+      - { id: b, text: "More special schools are opened" }
+      - { id: c, text: "Children with disabilities are taught separately within the school" }
+      - { id: d, text: "The school changes its practices to meet the needs of every child" }
+    correct: d
+    explanation: "Integration places the child in a regular school and expects the child to fit in. Inclusion expects the school to adapt to the child."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 4
+    stem: "Which international statement of 1994 strongly supported inclusive education?"
+    options:
+      - { id: a, text: "Jomtien Declaration" }
+      - { id: b, text: "Dakar Framework for Action" }
+      - { id: c, text: "Salamanca Statement" }
+      - { id: d, text: "Incheon Declaration" }
+    correct: c
+    explanation: "The UNESCO Salamanca Statement (1994) called for regular schools with an inclusive orientation. Jomtien was 1990, Dakar 2000 and Incheon 2015."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 3
+    stem: "A Class 3 child often cannot sit still, blurts out answers before questions are finished and keeps losing things. The teacher should observe the child further for possible:"
+    options:
+      - { id: a, text: "Dyslexia" }
+      - { id: b, text: "Attention deficit hyperactivity disorder (ADHD)" }
+      - { id: c, text: "Dyscalculia" }
+      - { id: d, text: "Low vision" }
+    correct: b
+    explanation: "Restlessness, impulsive answers and disorganisation are common signs of ADHD. Only a qualified professional can diagnose it."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 3
+    stem: "Under Section 12(1)(c) of the RTE Act, 2009, private unaided schools must reserve at least what share of entry-level seats for children from weaker sections and disadvantaged groups?"
+    options:
+      - { id: a, text: "10 per cent" }
+      - { id: b, text: "15 per cent" }
+      - { id: c, text: "20 per cent" }
+      - { id: d, text: "25 per cent" }
+    correct: d
+    explanation: "Section 12(1)(c) requires at least 25 per cent of the class strength at the entry level for such children, who receive free and compulsory education."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 3
+    stem: "An Individualised Education Programme (IEP) is:"
+    options:
+      - { id: a, text: "A written plan of goals and supports designed for one child with special needs" }
+      - { id: b, text: "A common syllabus for all children of a class" }
+      - { id: c, text: "A standard test given to every child" }
+      - { id: d, text: "A scholarship for children with disabilities" }
+    correct: a
+    explanation: "An IEP sets out a particular child's current level, goals, teaching methods, aids and the people responsible, and is reviewed over time."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 2
+    stem: "Which is the most suitable support for a child with low vision in a regular class?"
+    options:
+      - { id: a, text: "Seating the child at the back of the room" }
+      - { id: b, text: "Excusing the child from all reading tasks" }
+      - { id: c, text: "Large-print material and a seat close to the board" }
+      - { id: d, text: "Asking the child to copy notes from a classmate later" }
+    correct: c
+    explanation: "Large print and sitting near the board make text easier to see, so the child takes part fully in class work."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 3
+    stem: "Gifted children in a regular class are best supported through:"
+    options:
+      - { id: a, text: "Making them repeat what they already know" }
+      - { id: b, text: "Enrichment activities that add depth and challenge" }
+      - { id: c, text: "Asking them to teach full lessons alone" }
+      - { id: d, text: "Giving them less work than others" }
+    correct: b
+    explanation: "Enrichment gives gifted learners challenging, deeper tasks so they stay engaged and keep growing."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 5
+    stem: "Under Section 31 of the RPwD Act, 2016, every child with a benchmark disability has the right to free education between the ages of:"
+    options:
+      - { id: a, text: "6 and 18 years" }
+      - { id: b, text: "6 and 14 years" }
+      - { id: c, text: "3 and 14 years" }
+      - { id: d, text: "5 and 16 years" }
+    correct: a
+    explanation: "Section 31 gives children with benchmark disabilities aged six to eighteen the right to free education in a neighbourhood school or a special school of their choice. The RTE Act's general range is 6 to 14."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 4
+    stem: "The social model of disability holds that:"
+    options:
+      - { id: a, text: "Disability is only a medical defect to be cured" }
+      - { id: b, text: "Children with disabilities cannot learn in regular schools" }
+      - { id: c, text: "Disability is the fault of the individual" }
+      - { id: d, text: "Barriers in society and the environment disable people more than impairments do" }
+    correct: d
+    explanation: "The social model focuses on removing barriers such as steps without ramps, inaccessible materials and negative attitudes, rather than on 'fixing' the person."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 4
+    stem: "Universal Design for Learning (UDL) suggests that teachers should:"
+    options:
+      - { id: a, text: "Use one fixed method for every learner" }
+      - { id: b, text: "Teach only to the average child" }
+      - { id: c, text: "Plan multiple ways of presenting, engaging and expressing from the start" }
+      - { id: d, text: "Adapt lessons only after a child fails" }
+    correct: c
+    explanation: "UDL builds flexibility into the lesson plan from the beginning so that learners with different needs can access and show learning."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 3
+    stem: "A child from a tribal community speaks a home language different from the school language. The most inclusive practice is to:"
+    options:
+      - { id: a, text: "Forbid the home language in class" }
+      - { id: b, text: "Use the child's home language as a bridge while introducing the school language" }
+      - { id: c, text: "Move the child to a lower class" }
+      - { id: d, text: "Ignore the language difference" }
+    correct: b
+    explanation: "Starting from the home language respects the child and makes the move to the school language easier."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 5
+    stem: "Consider the statements. 1. Inclusion benefits only children with disabilities. 2. Inclusion treats diversity as a resource for learning. 3. Inclusion needs a flexible curriculum and flexible assessment. Which are correct?"
+    options:
+      - { id: a, text: "1 and 2 only" }
+      - { id: b, text: "1 and 3 only" }
+      - { id: c, text: "1, 2 and 3" }
+      - { id: d, text: "2 and 3 only" }
+    correct: d
+    explanation: "Statements 2 and 3 are correct. Statement 1 is wrong because inclusive classrooms benefit all learners, not only those with disabilities."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 2
+    stem: "Which of these is a writing system of raised dots used by people with visual impairment?"
+    options:
+      - { id: a, text: "Braille" }
+      - { id: b, text: "Morse code" }
+      - { id: c, text: "Cursive" }
+      - { id: d, text: "Shorthand" }
+    correct: a
+    explanation: "Braille uses patterns of raised dots read by touch. It was devised by Louis Braille."
+  - topic_id: 26fdfdb2-81dc-7093-8fd9-25b9e6ff3382
+    difficulty: 4
+    stem: "Which statutory body in India regulates the training of rehabilitation professionals and special educators?"
+    options:
+      - { id: a, text: "National Council for Teacher Education" }
+      - { id: b, text: "National Council of Educational Research and Training" }
+      - { id: c, text: "Rehabilitation Council of India" }
+      - { id: d, text: "University Grants Commission" }
+    correct: c
+    explanation: "The Rehabilitation Council of India, set up under the RCI Act, 1992, regulates courses for special educators and rehabilitation professionals and keeps their register."
+
+  # Assessment and evaluation
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 4
+    stem: "Continuous and comprehensive evaluation is laid down in which section of the RTE Act, 2009?"
+    options:
+      - { id: a, text: "Section 12" }
+      - { id: b, text: "Section 17" }
+      - { id: c, text: "Section 21" }
+      - { id: d, text: "Section 29" }
+    correct: d
+    explanation: "Section 29 deals with curriculum and evaluation. Clause 29(2)(h) asks for comprehensive and continuous evaluation of the child's understanding and ability to apply it."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 2
+    stem: "A test that gives nearly the same results when repeated under similar conditions is said to be:"
+    options:
+      - { id: a, text: "Valid" }
+      - { id: b, text: "Reliable" }
+      - { id: c, text: "Objective" }
+      - { id: d, text: "Comprehensive" }
+    correct: b
+    explanation: "Reliability means consistency of results across repeated use."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 2
+    stem: "Formative assessment is mainly used to:"
+    options:
+      - { id: a, text: "Improve learning while teaching is still going on" }
+      - { id: b, text: "Rank students at the end of the year" }
+      - { id: c, text: "Certify students for promotion" }
+      - { id: d, text: "Select students for admission" }
+    correct: a
+    explanation: "Formative assessment happens during teaching and gives feedback to the teacher and learner so they can adjust."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 2
+    stem: "The validity of a test refers to:"
+    options:
+      - { id: a, text: "The number of questions in it" }
+      - { id: b, text: "Its consistency over time" }
+      - { id: c, text: "How far it measures what it is meant to measure" }
+      - { id: d, text: "How easily it can be scored" }
+    correct: c
+    explanation: "A valid test measures the intended ability or knowledge. Consistency is reliability."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 3
+    stem: "A test given to find the specific points where a student is having difficulty is a:"
+    options:
+      - { id: a, text: "Placement test" }
+      - { id: b, text: "Summative test" }
+      - { id: c, text: "Diagnostic test" }
+      - { id: d, text: "Aptitude test" }
+    correct: c
+    explanation: "A diagnostic test pinpoints learning difficulties so that remedial teaching can target them."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 3
+    stem: "In continuous and comprehensive evaluation, 'comprehensive' refers to assessing:"
+    options:
+      - { id: a, text: "Both scholastic and co-scholastic areas of the child's development" }
+      - { id: b, text: "Only written tests" }
+      - { id: c, text: "Only the final examination" }
+      - { id: d, text: "Only language and mathematics" }
+    correct: a
+    explanation: "Comprehensive means covering all areas of growth: subjects, and also attitudes, values, health, arts and life skills."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 3
+    stem: "'Assessment as learning' focuses mainly on:"
+    options:
+      - { id: a, text: "Grades for the report card" }
+      - { id: b, text: "Comparing one school with another" }
+      - { id: c, text: "Selecting the toppers" }
+      - { id: d, text: "Students monitoring and reflecting on their own learning" }
+    correct: d
+    explanation: "In assessment as learning, students use self-assessment and reflection to understand and manage their own learning."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 3
+    stem: "A test that compares a student's performance with that of other students in a group is:"
+    options:
+      - { id: a, text: "Criterion-referenced" }
+      - { id: b, text: "Norm-referenced" }
+      - { id: c, text: "Diagnostic" }
+      - { id: d, text: "Formative" }
+    correct: b
+    explanation: "Norm-referenced tests interpret a score by its position relative to the group, for example a percentile rank."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 3
+    stem: "In the revised Bloom's taxonomy (2001), the highest level of the cognitive process dimension is:"
+    options:
+      - { id: a, text: "Evaluating" }
+      - { id: b, text: "Analysing" }
+      - { id: c, text: "Creating" }
+      - { id: d, text: "Applying" }
+    correct: c
+    explanation: "The revised order is remember, understand, apply, analyse, evaluate, create. Creating is at the top."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 2
+    stem: "In assessment, a portfolio is:"
+    options:
+      - { id: a, text: "A planned collection of a learner's work over time that shows progress" }
+      - { id: b, text: "A single end-of-term examination" }
+      - { id: c, text: "A list of marks in all subjects" }
+      - { id: d, text: "The teacher's personal diary" }
+    correct: a
+    explanation: "A portfolio gathers samples of a learner's work across time, so both learner and teacher can see growth."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 4
+    stem: "In the original Bloom's taxonomy (1956), the correct order of the cognitive levels from lower to higher is:"
+    options:
+      - { id: a, text: "Knowledge, application, comprehension, analysis, evaluation, synthesis" }
+      - { id: b, text: "Comprehension, knowledge, analysis, application, synthesis, evaluation" }
+      - { id: c, text: "Knowledge, comprehension, analysis, application, evaluation, synthesis" }
+      - { id: d, text: "Knowledge, comprehension, application, analysis, synthesis, evaluation" }
+    correct: d
+    explanation: "Bloom's 1956 order is knowledge, comprehension, application, analysis, synthesis and evaluation."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 2
+    stem: "A scoring guide that describes levels of performance for each criterion of a task is a:"
+    options:
+      - { id: a, text: "Checklist" }
+      - { id: b, text: "Rubric" }
+      - { id: c, text: "Anecdotal record" }
+      - { id: d, text: "Sociogram" }
+    correct: b
+    explanation: "A rubric lists criteria and describes what each level of quality looks like. A checklist only records whether something is present."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 2
+    stem: "The main purpose of summative assessment is to:"
+    options:
+      - { id: a, text: "Find daily learning difficulties" }
+      - { id: b, text: "Give feedback in the middle of a lesson" }
+      - { id: c, text: "Judge overall learning at the end of a unit or term" }
+      - { id: d, text: "Decide the next classroom activity" }
+    correct: c
+    explanation: "Summative assessment sums up what has been learned at the end of a period of teaching."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 2
+    stem: "An anecdotal record is:"
+    options:
+      - { id: a, text: "A brief factual note of a significant incident in a child's behaviour" }
+      - { id: b, text: "A graded test paper" }
+      - { id: c, text: "A rating of a child on a five-point scale" }
+      - { id: d, text: "A summary of the year's marks" }
+    correct: a
+    explanation: "Teachers write short, objective notes on notable incidents as they happen. Over time these show patterns in behaviour."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 3
+    stem: "A Class 5 teacher wants to check whether children can measure length with a scale. Which assessment is most valid?"
+    options:
+      - { id: a, text: "An essay on the history of measurement" }
+      - { id: b, text: "A multiple-choice question about scales" }
+      - { id: c, text: "An oral question asking for the definition of length" }
+      - { id: d, text: "Asking each child to measure objects and record the results" }
+    correct: d
+    explanation: "To check a practical skill, the child must perform it. The other tasks test knowledge about measuring, not measuring itself."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 3
+    stem: "Which question best assesses higher-order thinking?"
+    options:
+      - { id: a, text: "Name the capital of Tamil Nadu." }
+      - { id: b, text: "Suggest two ways your school could reduce water wastage and justify them." }
+      - { id: c, text: "List the parts of a flower." }
+      - { id: d, text: "Define photosynthesis." }
+    correct: b
+    explanation: "Suggesting and justifying solutions needs analysis, evaluation and creation. The other three only need recall."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 3
+    stem: "Objectivity of a test means that:"
+    options:
+      - { id: a, text: "The test has a large number of questions" }
+      - { id: b, text: "The test is easy for most students" }
+      - { id: c, text: "Different examiners give the same score to the same answer" }
+      - { id: d, text: "The test measures attitudes rather than knowledge" }
+    correct: c
+    explanation: "An objective test is scored the same way whoever marks it, so the examiner's personal judgement does not change the result."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 3
+    stem: "A criterion-referenced test interprets a student's score by comparing it with:"
+    options:
+      - { id: a, text: "A fixed standard of mastery" }
+      - { id: b, text: "The class average" }
+      - { id: c, text: "Last year's toppers" }
+      - { id: d, text: "The national rank list" }
+    correct: a
+    explanation: "Criterion-referenced tests ask whether the learner has reached a set standard, not how she compares with others."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 5
+    stem: "Consider the statements. 1. A test can be reliable without being valid. 2. A test can be valid without being reliable. 3. Reliability is necessary but not sufficient for validity. Which are correct?"
+    options:
+      - { id: a, text: "1 and 2 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1, 2 and 3" }
+      - { id: d, text: "1 and 3 only" }
+    correct: d
+    explanation: "A test can give consistent but wrong measurements, so 1 is true. A test that gives inconsistent results cannot measure accurately, so 2 is false and 3 is true."
+  - topic_id: 8c673224-a70a-73d7-8637-4d0312688768
+    difficulty: 3
+    stem: "Which of these is a feature of 'assessment for learning'?"
+    options:
+      - { id: a, text: "Marks are displayed publicly" }
+      - { id: b, text: "Descriptive feedback that helps the learner improve" }
+      - { id: c, text: "A single examination at the end of the year" }
+      - { id: d, text: "Ranking students against each other" }
+    correct: b
+    explanation: "Assessment for learning gives specific feedback during teaching so learners know what to do next."
+
+  # Language I: comprehension and pedagogy
+  - topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 2
+    stem: "Read the passage and answer. \"The village pond had dried up by the end of May. Every evening, Meena and her grandmother walked two kilometres to the hand pump near the temple. One day Meena counted the buckets people carried and found that most families made four trips a day. She wrote a letter to the panchayat asking for a second pump in the middle of the village. Three months later a new pump was fixed, and the long walks became short ones.\" What did Meena do before writing to the panchayat?"
+    options:
+      - { id: a, text: "She dug a new well near her house" }
+      - { id: b, text: "She counted how many trips families made for water" }
+      - { id: c, text: "She asked the temple priest for help" }
+      - { id: d, text: "She cleaned the village pond" }
+    correct: b
+    explanation: "The passage says she counted the buckets and found most families made four trips a day, and then she wrote the letter."
+  - topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 1
+    stem: "Read the passage and answer. \"The village pond had dried up by the end of May. Every evening, Meena and her grandmother walked two kilometres to the hand pump near the temple. One day Meena counted the buckets people carried and found that most families made four trips a day. She wrote a letter to the panchayat asking for a second pump in the middle of the village. Three months later a new pump was fixed, and the long walks became short ones.\" Why did Meena and her grandmother walk to the hand pump?"
+    options:
+      - { id: a, text: "The village pond had dried up" }
+      - { id: b, text: "They were going to the temple festival" }
+      - { id: c, text: "The panchayat had asked them to check it" }
+      - { id: d, text: "The pump water was sweeter than pond water" }
+    correct: a
+    explanation: "The first sentence says the pond had dried up, which is why they had to walk to the pump for water."
+  - topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 2
+    stem: "Read the passage and answer. \"The village pond had dried up by the end of May. Every evening, Meena and her grandmother walked two kilometres to the hand pump near the temple. One day Meena counted the buckets people carried and found that most families made four trips a day. She wrote a letter to the panchayat asking for a second pump in the middle of the village. Three months later a new pump was fixed, and the long walks became short ones.\" Which is the most suitable title for the passage?"
+    options:
+      - { id: a, text: "The Temple Festival" }
+      - { id: b, text: "Grandmother's Stories" }
+      - { id: c, text: "A Summer Holiday Trip" }
+      - { id: d, text: "Meena's Letter for Water" }
+    correct: d
+    explanation: "The passage is about Meena noticing the water problem and getting a new pump through her letter, so this title fits best."
+  - topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 3
+    stem: "Read the passage and answer. \"The village pond had dried up by the end of May. Every evening, Meena and her grandmother walked two kilometres to the hand pump near the temple. One day Meena counted the buckets people carried and found that most families made four trips a day. She wrote a letter to the panchayat asking for a second pump in the middle of the village. Three months later a new pump was fixed, and the long walks became short ones.\" The phrase 'the long walks became short ones' suggests that:"
+    options:
+      - { id: a, text: "People stopped fetching water altogether" }
+      - { id: b, text: "The pond filled up again in August" }
+      - { id: c, text: "The new pump was closer to people's homes" }
+      - { id: d, text: "The old pump near the temple was removed" }
+    correct: c
+    explanation: "The new pump was in the middle of the village, so people no longer had to walk far to the temple pump."
+  - topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 3
+    stem: "In Krashen's theory, 'comprehensible input' means language input that is:"
+    options:
+      - { id: a, text: "A little beyond the learner's present level but still understandable" }
+      - { id: b, text: "Exactly at the learner's present level and no higher" }
+      - { id: c, text: "Far above the learner's level so that it challenges" }
+      - { id: d, text: "Made up only of grammar rules and examples" }
+    correct: a
+    explanation: "Krashen described it as 'i + 1': input slightly above the current level that the learner can still understand from context."
+  - topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 1
+    stem: "The natural order in which children acquire language skills is:"
+    options:
+      - { id: a, text: "Reading, writing, listening, speaking" }
+      - { id: b, text: "Listening, speaking, reading, writing" }
+      - { id: c, text: "Speaking, listening, writing, reading" }
+      - { id: d, text: "Writing, reading, speaking, listening" }
+    correct: b
+    explanation: "Children listen first, then speak, and only later learn to read and write."
+  - topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 2
+    stem: "Looking quickly through a railway timetable to find the departure time of one train is an example of:"
+    options:
+      - { id: a, text: "Skimming" }
+      - { id: b, text: "Extensive reading" }
+      - { id: c, text: "Summarising" }
+      - { id: d, text: "Scanning" }
+    correct: d
+    explanation: "Scanning is searching a text for a specific piece of information. Skimming is reading quickly for the general idea."
+  - topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 2
+    stem: "Reading a text quickly to get its general idea is called:"
+    options:
+      - { id: a, text: "Scanning" }
+      - { id: b, text: "Intensive reading" }
+      - { id: c, text: "Skimming" }
+      - { id: d, text: "Reading aloud" }
+    correct: c
+    explanation: "Skimming gives the gist of a text, for example glancing over a newspaper article to see what it is about."
+  - topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 3
+    stem: "A young learner says, 'I goed to the market.' The teacher should understand that the child:"
+    options:
+      - { id: a, text: "Has a speech disorder that needs referral" }
+      - { id: b, text: "Is overgeneralising a grammar rule, which is a normal stage of learning" }
+      - { id: c, text: "Has not been taught any grammar at all" }
+      - { id: d, text: "Is copying the language of careless adults" }
+    correct: b
+    explanation: "The child has applied the regular '-ed' rule to an irregular verb. This shows the child is working out rules, a normal step in acquiring language."
+  - topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 2
+    stem: "Noam Chomsky proposed that children are born with an inborn capacity for language, which he called the:"
+    options:
+      - { id: a, text: "Language Acquisition Device" }
+      - { id: b, text: "Zone of proximal development" }
+      - { id: c, text: "Affective filter" }
+      - { id: d, text: "Operant language response" }
+    correct: a
+    explanation: "Chomsky's Language Acquisition Device explains how children pick up complex grammar quickly. The affective filter is Krashen's idea."
+  - topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 2
+    stem: "According to NCF 2005, the many languages children bring to an Indian classroom should be treated as:"
+    options:
+      - { id: a, text: "A problem to be removed quickly" }
+      - { id: b, text: "A reason to use only English in class" }
+      - { id: c, text: "A resource for teaching and learning" }
+      - { id: d, text: "Unrelated to language teaching" }
+    correct: c
+    explanation: "NCF 2005 sees multilingualism as a resource and asks teachers to use children's languages in learning."
+  - topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 1
+    stem: "Which activity best develops speaking skills in a primary class?"
+    options:
+      - { id: a, text: "Copying sentences from the board" }
+      - { id: b, text: "Silent reading of a story" }
+      - { id: c, text: "Taking a dictation" }
+      - { id: d, text: "A role-play between a shopkeeper and a customer" }
+    correct: d
+    explanation: "Role-play makes children talk in a real-life situation. The other activities practise writing or reading."
+  - topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 3
+    stem: "Section 29(2)(f) of the RTE Act, 2009 says that the medium of instruction shall, as far as practicable, be:"
+    options:
+      - { id: a, text: "The child's mother tongue" }
+      - { id: b, text: "English" }
+      - { id: c, text: "Hindi" }
+      - { id: d, text: "The official language of the Union" }
+    correct: a
+    explanation: "Section 29(2)(f) asks that, as far as practicable, children be taught in their mother tongue."
+  - topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 4
+    stem: "A teacher gives many example sentences, lets children notice the pattern, and then helps them state the rule. This way of teaching grammar is:"
+    options:
+      - { id: a, text: "Deductive" }
+      - { id: b, text: "Grammar-translation" }
+      - { id: c, text: "Inductive" }
+      - { id: d, text: "Prescriptive" }
+    correct: c
+    explanation: "The inductive method moves from examples to the rule. The deductive method states the rule first and then gives examples."
+  - topic_id: e3592162-8889-7cb1-8495-820d16ae554a
+    difficulty: 2
+    stem: "The main purpose of reading poems aloud in a primary class is to help children:"
+    options:
+      - { id: a, text: "Memorise difficult spellings" }
+      - { id: b, text: "Enjoy the rhythm, sound and meaning of language" }
+      - { id: c, text: "Learn grammar rules by heart" }
+      - { id: d, text: "Prepare for a written test" }
+    correct: b
+    explanation: "Poetry in the early years is for enjoyment and for feeling the sound and rhythm of language. Drill and testing are not its main aim."

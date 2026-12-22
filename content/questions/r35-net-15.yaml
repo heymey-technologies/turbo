@@ -1,0 +1,2133 @@
+# R35 UGC NET practice questions, part 15. Original questions written for HeyMey. Shown as "practice set, not official".
+set: r35-net-15
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R35 draft, in review), written from the official UGC NET syllabus topic names (NTA, ugcnet.nta.ac.in)."
+  url: https://ugcnet.nta.ac.in/
+  retrieved_at: 2026-12-06
+  exam: ugc-net
+questions:
+  - id: 5e350000-0015-4000-8000-000000000001
+    topic_id: 9eed965c-9c36-79cc-8815-e3f6dda225ea
+    difficulty: 1
+    stem: "The Census of India is conducted after every:"
+    options:
+      - { id: a, text: "10 years" }
+      - { id: b, text: "5 years" }
+      - { id: c, text: "7 years" }
+      - { id: d, text: "15 years" }
+    correct: a
+    explanation: "India holds a population census once every ten years."
+  - id: 5e350000-0015-4000-8000-000000000002
+    topic_id: 9eed965c-9c36-79cc-8815-e3f6dda225ea
+    difficulty: 1
+    stem: "The Registrar General and Census Commissioner of India works under the Ministry of:"
+    options:
+      - { id: a, text: "Finance" }
+      - { id: b, text: "Home Affairs" }
+      - { id: c, text: "Health and Family Welfare" }
+      - { id: d, text: "Statistics and Programme Implementation" }
+    correct: b
+    explanation: "The office of the Registrar General and Census Commissioner is under the Ministry of Home Affairs."
+  - id: 5e350000-0015-4000-8000-000000000003
+    topic_id: 9eed965c-9c36-79cc-8815-e3f6dda225ea
+    difficulty: 1
+    stem: "In Population Studies: The first synchronous census of India was held in:"
+    options:
+      - { id: a, text: "1872" }
+      - { id: b, text: "1901" }
+      - { id: c, text: "1881" }
+      - { id: d, text: "1951" }
+    correct: c
+    explanation: "A census was held across the whole country on one reference date for the first time in 1881."
+  - id: 5e350000-0015-4000-8000-000000000004
+    topic_id: 9eed965c-9c36-79cc-8815-e3f6dda225ea
+    difficulty: 2
+    stem: "The Sample Registration System (SRS) in India is mainly used to obtain:"
+    options:
+      - { id: a, text: "Literacy rates by village" }
+      - { id: b, text: "Land-holding patterns" }
+      - { id: c, text: "Household income data" }
+      - { id: d, text: "Annual estimates of birth and death rates" }
+    correct: d
+    explanation: "SRS is a large sample survey that gives yearly estimates of fertility and mortality indicators."
+  - id: 5e350000-0015-4000-8000-000000000005
+    topic_id: 9eed965c-9c36-79cc-8815-e3f6dda225ea
+    difficulty: 2
+    stem: "The nodal agency for the National Family Health Survey in India is:"
+    options:
+      - { id: a, text: "National Sample Survey Office" }
+      - { id: b, text: "Indian Council of Medical Research" }
+      - { id: c, text: "International Institute for Population Sciences, Mumbai" }
+      - { id: d, text: "Registrar General of India" }
+    correct: c
+    explanation: "The Ministry of Health and Family Welfare designated IIPS, Mumbai, as the nodal agency for NFHS."
+  - id: 5e350000-0015-4000-8000-000000000006
+    topic_id: 9eed965c-9c36-79cc-8815-e3f6dda225ea
+    difficulty: 2
+    stem: "In a de facto census, people are counted at:"
+    options:
+      - { id: a, text: "The place where they are present at the time of the census" }
+      - { id: b, text: "Their place of birth" }
+      - { id: c, text: "Their place of work only" }
+      - { id: d, text: "Their legal residence regardless of where they are" }
+    correct: a
+    explanation: "A de facto count records people where they physically are on the census night or reference time."
+  - id: 5e350000-0015-4000-8000-000000000007
+    topic_id: 9eed965c-9c36-79cc-8815-e3f6dda225ea
+    difficulty: 2
+    stem: "The Registration of Births and Deaths Act in India was passed in:"
+    options:
+      - { id: a, text: "1947" }
+      - { id: b, text: "1951" }
+      - { id: c, text: "1961" }
+      - { id: d, text: "1969" }
+    correct: d
+    explanation: "The Registration of Births and Deaths Act, 1969 made registration of vital events a uniform legal requirement across India."
+  - id: 5e350000-0015-4000-8000-000000000008
+    topic_id: 9eed965c-9c36-79cc-8815-e3f6dda225ea
+    difficulty: 3
+    stem: "Reporting of ages mostly as numbers ending in 0 or 5 is an example of:"
+    options:
+      - { id: a, text: "Coverage error" }
+      - { id: b, text: "Content error" }
+      - { id: c, text: "Sampling error" }
+      - { id: d, text: "Processing error" }
+    correct: b
+    explanation: "Age heaping is a content error: people are counted but their age is reported wrongly."
+  - id: 5e350000-0015-4000-8000-000000000009
+    topic_id: 9eed965c-9c36-79cc-8815-e3f6dda225ea
+    difficulty: 3
+    stem: "The 2011 Census of India was the:"
+    options:
+      - { id: a, text: "12th census" }
+      - { id: b, text: "14th census" }
+      - { id: c, text: "15th census" }
+      - { id: d, text: "16th census" }
+    correct: c
+    explanation: "Counting from 1872, the 2011 Census was the 15th, and the 7th since Independence."
+  - id: 5e350000-0015-4000-8000-000000000010
+    topic_id: 9eed965c-9c36-79cc-8815-e3f6dda225ea
+    difficulty: 3
+    stem: "A Post-Enumeration Survey after a census is carried out to:"
+    options:
+      - { id: a, text: "Measure coverage and content errors in the census" }
+      - { id: b, text: "Collect data on migration only" }
+      - { id: c, text: "Replace the census in the next decade" }
+      - { id: d, text: "Count only the homeless population" }
+    correct: a
+    explanation: "A Post-Enumeration Survey re-checks a sample of areas to estimate how many people were missed and how accurate the answers were."
+  - id: 5e350000-0015-4000-8000-000000000011
+    topic_id: 26849e24-8a1f-7ca6-8471-0ff2b668b595
+    difficulty: 1
+    stem: "The crude birth rate is the number of live births per:"
+    options:
+      - { id: a, text: "100 mid-year population" }
+      - { id: b, text: "1,000 mid-year population" }
+      - { id: c, text: "10,000 mid-year population" }
+      - { id: d, text: "100,000 mid-year population" }
+    correct: b
+    explanation: "CBR is live births in a year per 1,000 of the mid-year population."
+  - id: 5e350000-0015-4000-8000-000000000012
+    topic_id: 26849e24-8a1f-7ca6-8471-0ff2b668b595
+    difficulty: 1
+    stem: "The rate of natural increase of a population equals:"
+    options:
+      - { id: a, text: "Births plus deaths" }
+      - { id: b, text: "Births plus in-migration" }
+      - { id: c, text: "Births minus deaths" }
+      - { id: d, text: "In-migration minus out-migration" }
+    correct: c
+    explanation: "Natural increase is the excess of births over deaths and leaves migration out."
+  - id: 5e350000-0015-4000-8000-000000000013
+    topic_id: 26849e24-8a1f-7ca6-8471-0ff2b668b595
+    difficulty: 1
+    stem: "By the rule of 70, a population growing at 2% a year doubles in about:"
+    options:
+      - { id: a, text: "70 years" }
+      - { id: b, text: "20 years" }
+      - { id: c, text: "50 years" }
+      - { id: d, text: "35 years" }
+    correct: d
+    explanation: "Doubling time is roughly 70 divided by the growth rate in percent, so 70/2 = 35 years."
+  - id: 5e350000-0015-4000-8000-000000000014
+    topic_id: 26849e24-8a1f-7ca6-8471-0ff2b668b595
+    difficulty: 2
+    stem: "A Lexis diagram is used to show the relation between:"
+    options:
+      - { id: a, text: "Age, period and cohort" }
+      - { id: b, text: "Income, caste and religion" }
+      - { id: c, text: "Births, marriages and deaths only" }
+      - { id: d, text: "Area, density and growth" }
+    correct: a
+    explanation: "A Lexis diagram plots life lines against calendar time and age, linking age, period and cohort."
+  - id: 5e350000-0015-4000-8000-000000000015
+    topic_id: 26849e24-8a1f-7ca6-8471-0ff2b668b595
+    difficulty: 2
+    stem: "The radix l0 of a life table is conventionally taken as:"
+    options:
+      - { id: a, text: "1,000" }
+      - { id: b, text: "10,000" }
+      - { id: c, text: "100,000" }
+      - { id: d, text: "1,000,000" }
+    correct: c
+    explanation: "Life tables usually start with a hypothetical cohort of 100,000 births."
+  - id: 5e350000-0015-4000-8000-000000000016
+    topic_id: 26849e24-8a1f-7ca6-8471-0ff2b668b595
+    difficulty: 2
+    stem: "When age-specific fertility rates are given for five-year age groups, the total fertility rate is:"
+    options:
+      - { id: a, text: "The sum of the rates divided by 5" }
+      - { id: b, text: "The sum of the rates multiplied by 5" }
+      - { id: c, text: "The average of the rates" }
+      - { id: d, text: "The highest rate multiplied by 7" }
+    correct: b
+    explanation: "Each rate applies to a five-year span, so the sum of the rates is multiplied by 5."
+  - id: 5e350000-0015-4000-8000-000000000017
+    topic_id: 26849e24-8a1f-7ca6-8471-0ff2b668b595
+    difficulty: 2
+    stem: "In direct standardisation of death rates, the age-specific rates of each population are applied to:"
+    options:
+      - { id: a, text: "Its own age distribution" }
+      - { id: b, text: "The mid-year total only" }
+      - { id: c, text: "The number of births" }
+      - { id: d, text: "A common standard age distribution" }
+    correct: d
+    explanation: "Using one standard age structure removes the effect of differing age composition when comparing populations."
+  - id: 5e350000-0015-4000-8000-000000000018
+    topic_id: 26849e24-8a1f-7ca6-8471-0ff2b668b595
+    difficulty: 3
+    stem: "If a population has a crude birth rate of 25 and a crude death rate of 9 per 1,000 and no migration, its annual growth rate is:"
+    options:
+      - { id: a, text: "1.6 per cent" }
+      - { id: b, text: "3.4 per cent" }
+      - { id: c, text: "16 per cent" }
+      - { id: d, text: "0.16 per cent" }
+    correct: a
+    explanation: "Natural increase is 25 minus 9, which is 16 per 1,000, or 1.6 per cent."
+  - id: 5e350000-0015-4000-8000-000000000019
+    topic_id: 26849e24-8a1f-7ca6-8471-0ff2b668b595
+    difficulty: 3
+    stem: "The gross reproduction rate counts only:"
+    options:
+      - { id: a, text: "All births" }
+      - { id: b, text: "Male births" }
+      - { id: c, text: "Female births (daughters)" }
+      - { id: d, text: "Births to married women" }
+    correct: c
+    explanation: "GRR is the number of daughters a woman would have if she lived through her childbearing years with no mortality."
+  - id: 5e350000-0015-4000-8000-000000000020
+    topic_id: 26849e24-8a1f-7ca6-8471-0ff2b668b595
+    difficulty: 3
+    stem: "A net reproduction rate of exactly 1 means that:"
+    options:
+      - { id: a, text: "The population will double" }
+      - { id: b, text: "The population will fall by half" }
+      - { id: c, text: "There are no births" }
+      - { id: d, text: "Each generation of women just replaces itself, allowing for mortality" }
+    correct: d
+    explanation: "NRR of 1 means a cohort of women is replaced by an equal number of daughters, after accounting for deaths."
+  - id: 5e350000-0015-4000-8000-000000000021
+    topic_id: ee897685-994e-77c0-843c-1d87928903e1
+    difficulty: 1
+    stem: "A population pyramid with a very broad base indicates:"
+    options:
+      - { id: a, text: "An ageing population" }
+      - { id: b, text: "Low fertility" }
+      - { id: c, text: "High fertility and a young population" }
+      - { id: d, text: "Zero growth" }
+    correct: c
+    explanation: "A wide base means many children, which comes from high fertility."
+  - id: 5e350000-0015-4000-8000-000000000022
+    topic_id: ee897685-994e-77c0-843c-1d87928903e1
+    difficulty: 1
+    stem: "In India the sex ratio is defined as the number of:"
+    options:
+      - { id: a, text: "Males per 100 females" }
+      - { id: b, text: "Males per 1,000 females" }
+      - { id: c, text: "Females per 100 males" }
+      - { id: d, text: "Females per 1,000 males" }
+    correct: d
+    explanation: "Indian census reports give the sex ratio as females per 1,000 males."
+  - id: 5e350000-0015-4000-8000-000000000023
+    topic_id: ee897685-994e-77c0-843c-1d87928903e1
+    difficulty: 1
+    stem: "The total dependency ratio is the number of persons aged 0 to 14 and 65 and over per:"
+    options:
+      - { id: a, text: "100 persons aged 15 to 64" }
+      - { id: b, text: "100 persons aged 0 to 14" }
+      - { id: c, text: "100 women aged 15 to 49" }
+      - { id: d, text: "100 persons aged 65 and over" }
+    correct: a
+    explanation: "Dependents (young and old) are compared with the working-age group of 15 to 64."
+  - id: 5e350000-0015-4000-8000-000000000024
+    topic_id: ee897685-994e-77c0-843c-1d87928903e1
+    difficulty: 2
+    stem: "The median age of a population is the age that:"
+    options:
+      - { id: a, text: "Most people have" }
+      - { id: b, text: "Divides the population into two equal-sized groups" }
+      - { id: c, text: "Is the average of all ages" }
+      - { id: d, text: "Is the oldest age recorded" }
+    correct: b
+    explanation: "Half the people are younger and half are older than the median age."
+  - id: 5e350000-0015-4000-8000-000000000025
+    topic_id: ee897685-994e-77c0-843c-1d87928903e1
+    difficulty: 2
+    stem: "A demographic dividend arises when:"
+    options:
+      - { id: a, text: "The population is very small" }
+      - { id: b, text: "Everyone is above 60" }
+      - { id: c, text: "Birth rates rise sharply" }
+      - { id: d, text: "The working-age share of the population is large compared with dependants" }
+    correct: d
+    explanation: "A high share of working-age people can raise savings and output if jobs are available."
+  - id: 5e350000-0015-4000-8000-000000000026
+    topic_id: ee897685-994e-77c0-843c-1d87928903e1
+    difficulty: 2
+    stem: "According to Malthus, if unchecked, population grows:"
+    options:
+      - { id: a, text: "Geometrically, while food supply grows arithmetically" }
+      - { id: b, text: "Arithmetically, while food supply grows geometrically" }
+      - { id: c, text: "At the same rate as food supply" }
+      - { id: d, text: "Only when food is plentiful" }
+    correct: a
+    explanation: "Malthus argued that population multiplies geometrically while subsistence rises only arithmetically."
+  - id: 5e350000-0015-4000-8000-000000000027
+    topic_id: ee897685-994e-77c0-843c-1d87928903e1
+    difficulty: 2
+    stem: "In the demographic transition model, the stage with high birth rates and high death rates is:"
+    options:
+      - { id: a, text: "Stage 4" }
+      - { id: b, text: "Stage 3" }
+      - { id: c, text: "Stage 1" }
+      - { id: d, text: "Stage 2" }
+    correct: c
+    explanation: "Stage 1 is the pre-transition stage where both rates are high, so growth is slow."
+  - id: 5e350000-0015-4000-8000-000000000028
+    topic_id: ee897685-994e-77c0-843c-1d87928903e1
+    difficulty: 3
+    stem: "The sex ratio of India in Census 2011 was:"
+    options:
+      - { id: a, text: "933 females per 1,000 males" }
+      - { id: b, text: "943 females per 1,000 males" }
+      - { id: c, text: "927 females per 1,000 males" }
+      - { id: d, text: "972 females per 1,000 males" }
+    correct: b
+    explanation: "Census 2011 recorded 943 females per 1,000 males for India."
+  - id: 5e350000-0015-4000-8000-000000000029
+    topic_id: ee897685-994e-77c0-843c-1d87928903e1
+    difficulty: 3
+    stem: "The child sex ratio (age 0 to 6) of India in Census 2011 was:"
+    options:
+      - { id: a, text: "945" }
+      - { id: b, text: "927" }
+      - { id: c, text: "950" }
+      - { id: d, text: "919" }
+    correct: d
+    explanation: "Census 2011 recorded 919 girls per 1,000 boys in the 0 to 6 age group, lower than the 2001 figure of 927."
+  - id: 5e350000-0015-4000-8000-000000000030
+    topic_id: ee897685-994e-77c0-843c-1d87928903e1
+    difficulty: 3
+    stem: "Whipple's index is used to measure:"
+    options:
+      - { id: a, text: "Preference for ages ending in 0 and 5" }
+      - { id: b, text: "Literacy" }
+      - { id: c, text: "Child mortality" }
+      - { id: d, text: "Urban growth" }
+    correct: a
+    explanation: "Whipple's index checks how strongly reported ages cluster on digits 0 and 5, a sign of age heaping."
+  - id: 5e350000-0015-4000-8000-000000000031
+    topic_id: 9fbd1334-46b5-7afe-8e66-74fce67e550e
+    difficulty: 1
+    stem: "Fecundity refers to a woman's:"
+    options:
+      - { id: a, text: "Actual number of children born" }
+      - { id: b, text: "Number of marriages" }
+      - { id: c, text: "Use of contraception" }
+      - { id: d, text: "Physiological capacity to reproduce" }
+    correct: d
+    explanation: "Fecundity is the biological ability to have children, while fertility is actual childbearing."
+  - id: 5e350000-0015-4000-8000-000000000032
+    topic_id: 9fbd1334-46b5-7afe-8e66-74fce67e550e
+    difficulty: 1
+    stem: "The replacement-level total fertility rate in low-mortality countries is about:"
+    options:
+      - { id: a, text: "2.1 children per woman" }
+      - { id: b, text: "1.0 child per woman" }
+      - { id: c, text: "3.5 children per woman" }
+      - { id: d, text: "5.0 children per woman" }
+    correct: a
+    explanation: "A TFR of about 2.1 lets each generation replace itself where mortality is low."
+  - id: 5e350000-0015-4000-8000-000000000033
+    topic_id: 9fbd1334-46b5-7afe-8e66-74fce67e550e
+    difficulty: 1
+    stem: "Under the Prohibition of Child Marriage Act, 2006, the minimum legal age at marriage for a woman is:"
+    options:
+      - { id: a, text: "16 years" }
+      - { id: b, text: "18 years" }
+      - { id: c, text: "20 years" }
+      - { id: d, text: "21 years" }
+    correct: b
+    explanation: "The 2006 Act sets 18 years for women and 21 years for men."
+  - id: 5e350000-0015-4000-8000-000000000034
+    topic_id: 9fbd1334-46b5-7afe-8e66-74fce67e550e
+    difficulty: 2
+    stem: "The Singulate Mean Age at Marriage (SMAM) method was devised by:"
+    options:
+      - { id: a, text: "Davis and Blake" }
+      - { id: b, text: "Bongaarts" }
+      - { id: c, text: "Hajnal" }
+      - { id: d, text: "Omran" }
+    correct: c
+    explanation: "John Hajnal developed SMAM, which estimates mean age at first marriage from census data on proportions single."
+  - id: 5e350000-0015-4000-8000-000000000035
+    topic_id: 9fbd1334-46b5-7afe-8e66-74fce67e550e
+    difficulty: 2
+    stem: "Which of these is one of the four main proximate determinants of fertility in Bongaarts' model?"
+    options:
+      - { id: a, text: "Contraceptive use" }
+      - { id: b, text: "Per capita income" }
+      - { id: c, text: "Literacy rate" }
+      - { id: d, text: "Share of urban population" }
+    correct: a
+    explanation: "Bongaarts' four are marriage, contraception, induced abortion and postpartum infecundability."
+  - id: 5e350000-0015-4000-8000-000000000036
+    topic_id: 9fbd1334-46b5-7afe-8e66-74fce67e550e
+    difficulty: 2
+    stem: "Davis and Blake's framework for studying fertility is built around:"
+    options:
+      - { id: a, text: "Economic cycles" }
+      - { id: b, text: "Migration streams" }
+      - { id: c, text: "Mortality tables" }
+      - { id: d, text: "Intermediate variables" }
+    correct: d
+    explanation: "Davis and Blake listed intermediate variables through which social factors affect fertility."
+  - id: 5e350000-0015-4000-8000-000000000037
+    topic_id: 9fbd1334-46b5-7afe-8e66-74fce67e550e
+    difficulty: 2
+    stem: "Parity of a woman means the number of:"
+    options:
+      - { id: a, text: "Pregnancies including abortions" }
+      - { id: b, text: "Live births she has had" }
+      - { id: c, text: "Years she has been married" }
+      - { id: d, text: "Children living with her" }
+    correct: b
+    explanation: "Parity counts the live births a woman has had up to a given time."
+  - id: 5e350000-0015-4000-8000-000000000038
+    topic_id: 9fbd1334-46b5-7afe-8e66-74fce67e550e
+    difficulty: 3
+    stem: "The total marital fertility rate is calculated for women who are:"
+    options:
+      - { id: a, text: "All women aged 15 to 49" }
+      - { id: b, text: "Unmarried" }
+      - { id: c, text: "Married" }
+      - { id: d, text: "Widowed only" }
+    correct: c
+    explanation: "TMFR sums age-specific marital fertility rates, which use only married women in the denominator."
+  - id: 5e350000-0015-4000-8000-000000000039
+    topic_id: 9fbd1334-46b5-7afe-8e66-74fce67e550e
+    difficulty: 3
+    stem: "NFHS-5 (2019-21) estimated India's total fertility rate at about:"
+    options:
+      - { id: a, text: "2.5" }
+      - { id: b, text: "2.0" }
+      - { id: c, text: "3.0" }
+      - { id: d, text: "1.5" }
+    correct: b
+    explanation: "NFHS-5 put India's TFR at 2.0, just below the replacement level of 2.1."
+  - id: 5e350000-0015-4000-8000-000000000040
+    topic_id: 9fbd1334-46b5-7afe-8e66-74fce67e550e
+    difficulty: 3
+    stem: "In Coale's Princeton indices, the index Im measures:"
+    options:
+      - { id: a, text: "The proportion married" }
+      - { id: b, text: "Overall fertility" }
+      - { id: c, text: "Fertility of unmarried women" }
+      - { id: d, text: "Age at death" }
+    correct: a
+    explanation: "Im is the index of proportion married, while Ig measures marital fertility and If overall fertility."
+  - id: 5e350000-0015-4000-8000-000000000041
+    topic_id: 09ccae07-075b-726c-8431-de968e165c19
+    difficulty: 1
+    stem: "The infant mortality rate is the number of deaths under one year of age per:"
+    options:
+      - { id: a, text: "1,000 live births" }
+      - { id: b, text: "100 live births" }
+      - { id: c, text: "100,000 live births" }
+      - { id: d, text: "1,000 mid-year population" }
+    correct: a
+    explanation: "IMR is infant deaths in a year per 1,000 live births in that year."
+  - id: 5e350000-0015-4000-8000-000000000042
+    topic_id: 09ccae07-075b-726c-8431-de968e165c19
+    difficulty: 1
+    stem: "The neonatal period covers the first:"
+    options:
+      - { id: a, text: "7 days of life" }
+      - { id: b, text: "6 months of life" }
+      - { id: c, text: "28 completed days of life" }
+      - { id: d, text: "12 months of life" }
+    correct: c
+    explanation: "Neonatal deaths are those within the first 28 completed days after birth."
+  - id: 5e350000-0015-4000-8000-000000000043
+    topic_id: 09ccae07-075b-726c-8431-de968e165c19
+    difficulty: 1
+    stem: "The maternal mortality ratio is usually expressed per:"
+    options:
+      - { id: a, text: "1,000 live births" }
+      - { id: b, text: "100,000 live births" }
+      - { id: c, text: "10,000 women" }
+      - { id: d, text: "1,000 pregnancies" }
+    correct: b
+    explanation: "MMR is maternal deaths per 100,000 live births."
+  - id: 5e350000-0015-4000-8000-000000000044
+    topic_id: 09ccae07-075b-726c-8431-de968e165c19
+    difficulty: 2
+    stem: "The theory of epidemiological transition was proposed by:"
+    options:
+      - { id: a, text: "Malthus" }
+      - { id: b, text: "Thompson" }
+      - { id: c, text: "Ravenstein" }
+      - { id: d, text: "Omran" }
+    correct: d
+    explanation: "Abdel Omran described the shift from infectious to degenerative diseases as mortality falls."
+  - id: 5e350000-0015-4000-8000-000000000045
+    topic_id: 09ccae07-075b-726c-8431-de968e165c19
+    difficulty: 2
+    stem: "Incidence of a disease refers to:"
+    options:
+      - { id: a, text: "New cases occurring in a population during a period" }
+      - { id: b, text: "All existing cases at a point in time" }
+      - { id: c, text: "Deaths among the sick" }
+      - { id: d, text: "Cases cured in a year" }
+    correct: a
+    explanation: "Incidence counts new cases, while prevalence counts all existing cases."
+  - id: 5e350000-0015-4000-8000-000000000046
+    topic_id: 09ccae07-075b-726c-8431-de968e165c19
+    difficulty: 2
+    stem: "Disability-adjusted life years (DALY) combine:"
+    options:
+      - { id: a, text: "Births and deaths" }
+      - { id: b, text: "Income and education" }
+      - { id: c, text: "Years of life lost to early death and years lived with disability" }
+      - { id: d, text: "Cases and cures" }
+    correct: c
+    explanation: "One DALY is one lost year of healthy life, adding premature mortality and time lived with disability."
+  - id: 5e350000-0015-4000-8000-000000000047
+    topic_id: 09ccae07-075b-726c-8431-de968e165c19
+    difficulty: 2
+    stem: "Life expectancy at birth (e0) is the:"
+    options:
+      - { id: a, text: "Age at which most people die" }
+      - { id: b, text: "Oldest age reached in a population" }
+      - { id: c, text: "Average age of the living population" }
+      - { id: d, text: "Average number of years a newborn would live under current age-specific death rates" }
+    correct: d
+    explanation: "e0 is computed from a life table built on the death rates of a given period."
+  - id: 5e350000-0015-4000-8000-000000000048
+    topic_id: 09ccae07-075b-726c-8431-de968e165c19
+    difficulty: 3
+    stem: "Bourgeois-Pichat's biometric method splits infant deaths into:"
+    options:
+      - { id: a, text: "Male and female deaths" }
+      - { id: b, text: "Endogenous and exogenous deaths" }
+      - { id: c, text: "Urban and rural deaths" }
+      - { id: d, text: "Early and late fertility deaths" }
+    correct: b
+    explanation: "Endogenous deaths arise from congenital and birth factors, and exogenous deaths from the environment."
+  - id: 5e350000-0015-4000-8000-000000000049
+    topic_id: 09ccae07-075b-726c-8431-de968e165c19
+    difficulty: 3
+    stem: "The case fatality rate is the proportion of:"
+    options:
+      - { id: a, text: "Diagnosed cases of a disease that die from it" }
+      - { id: b, text: "The whole population that dies of it" }
+      - { id: c, text: "Deaths that occur in hospitals" }
+      - { id: d, text: "Births that end in death" }
+    correct: a
+    explanation: "Case fatality compares deaths from a disease with the number of people diagnosed with it."
+  - id: 5e350000-0015-4000-8000-000000000050
+    topic_id: 09ccae07-075b-726c-8431-de968e165c19
+    difficulty: 3
+    stem: "The Gompertz law of mortality states that, in adult ages, the force of mortality:"
+    options:
+      - { id: a, text: "Stays constant" }
+      - { id: b, text: "Falls steadily" }
+      - { id: c, text: "Is the same for both sexes" }
+      - { id: d, text: "Rises exponentially with age" }
+    correct: d
+    explanation: "Gompertz found that death rates increase roughly geometrically across adult ages."
+  - id: 5e350000-0015-4000-8000-000000000051
+    topic_id: 0adb6c14-c08b-7feb-815a-def8194b0b96
+    difficulty: 1
+    stem: "The 'laws of migration' were formulated by:"
+    options:
+      - { id: a, text: "Malthus" }
+      - { id: b, text: "Ravenstein" }
+      - { id: c, text: "Omran" }
+      - { id: d, text: "Hajnal" }
+    correct: b
+    explanation: "E. G. Ravenstein set out his laws of migration in the 1880s."
+  - id: 5e350000-0015-4000-8000-000000000052
+    topic_id: 0adb6c14-c08b-7feb-815a-def8194b0b96
+    difficulty: 1
+    stem: "One condition for a place to be classed a census town in India is a minimum population of:"
+    options:
+      - { id: a, text: "1,000" }
+      - { id: b, text: "2,500" }
+      - { id: c, text: "10,000" }
+      - { id: d, text: "5,000" }
+    correct: d
+    explanation: "A census town needs at least 5,000 people, 75 per cent of male main workers in non-farm work, and a density of 400 per sq km."
+  - id: 5e350000-0015-4000-8000-000000000053
+    topic_id: 0adb6c14-c08b-7feb-815a-def8194b0b96
+    difficulty: 1
+    stem: "The push-pull theory of migration is associated with:"
+    options:
+      - { id: a, text: "Karl Marx" }
+      - { id: b, text: "Adam Smith" }
+      - { id: c, text: "Everett Lee" }
+      - { id: d, text: "Amartya Sen" }
+    correct: c
+    explanation: "Everett Lee's 1966 theory explains migration by factors at origin, factors at destination and intervening obstacles."
+  - id: 5e350000-0015-4000-8000-000000000054
+    topic_id: 0adb6c14-c08b-7feb-815a-def8194b0b96
+    difficulty: 2
+    stem: "A million-plus city in the Indian census is one with a population of at least:"
+    options:
+      - { id: a, text: "One million" }
+      - { id: b, text: "Five lakh" }
+      - { id: c, text: "Ten million" }
+      - { id: d, text: "Two million" }
+    correct: a
+    explanation: "Cities with one million or more people are called million-plus cities."
+  - id: 5e350000-0015-4000-8000-000000000055
+    topic_id: 0adb6c14-c08b-7feb-815a-def8194b0b96
+    difficulty: 2
+    stem: "In census data, a lifetime migrant is identified by:"
+    options:
+      - { id: a, text: "A change of job" }
+      - { id: b, text: "A change of religion" }
+      - { id: c, text: "Place of birth being different from place of enumeration" }
+      - { id: d, text: "Owning more than one house" }
+    correct: c
+    explanation: "Lifetime migration compares where a person was born with where they are counted."
+  - id: 5e350000-0015-4000-8000-000000000056
+    topic_id: 0adb6c14-c08b-7feb-815a-def8194b0b96
+    difficulty: 2
+    stem: "The Harris-Todaro model explains rural-to-urban migration mainly by:"
+    options:
+      - { id: a, text: "Religious differences" }
+      - { id: b, text: "The gap in expected income between city and village" }
+      - { id: c, text: "Climate alone" }
+      - { id: d, text: "Colonial borders" }
+    correct: b
+    explanation: "People move when the expected urban income, allowing for the chance of getting a job, exceeds rural income."
+  - id: 5e350000-0015-4000-8000-000000000057
+    topic_id: 0adb6c14-c08b-7feb-815a-def8194b0b96
+    difficulty: 2
+    stem: "A statutory town in India is one that:"
+    options:
+      - { id: a, text: "Has more than a million people" }
+      - { id: b, text: "Has only farmland" }
+      - { id: c, text: "Is a former capital" }
+      - { id: d, text: "Is notified by law and has a municipality, corporation or similar body" }
+    correct: d
+    explanation: "Statutory towns are legally notified urban local bodies, irrespective of size."
+  - id: 5e350000-0015-4000-8000-000000000058
+    topic_id: 0adb6c14-c08b-7feb-815a-def8194b0b96
+    difficulty: 3
+    stem: "The rank-size rule of city sizes (Zipf) says that the second-largest city is about:"
+    options:
+      - { id: a, text: "Half the size of the largest" }
+      - { id: b, text: "Equal to the largest" }
+      - { id: c, text: "Twice the largest" }
+      - { id: d, text: "One-tenth the largest" }
+    correct: a
+    explanation: "Under the rank-size rule, the city of rank n has about 1/n the population of the largest."
+  - id: 5e350000-0015-4000-8000-000000000059
+    topic_id: 0adb6c14-c08b-7feb-815a-def8194b0b96
+    difficulty: 3
+    stem: "According to Census 2011, the share of India's population living in urban areas was about:"
+    options:
+      - { id: a, text: "27.8 per cent" }
+      - { id: b, text: "31.1 per cent" }
+      - { id: c, text: "35.0 per cent" }
+      - { id: d, text: "40.2 per cent" }
+    correct: b
+    explanation: "Census 2011 recorded about 31.1 per cent of the population as urban, up from 27.8 per cent in 2001."
+  - id: 5e350000-0015-4000-8000-000000000060
+    topic_id: 0adb6c14-c08b-7feb-815a-def8194b0b96
+    difficulty: 3
+    stem: "Stouffer's theory of mobility stresses the role of:"
+    options:
+      - { id: a, text: "Distance alone" }
+      - { id: b, text: "Wages alone" }
+      - { id: c, text: "Intervening opportunities" }
+      - { id: d, text: "Land reforms" }
+    correct: c
+    explanation: "Stouffer held that migration to a place depends on the opportunities available between origin and destination, not on distance itself."
+  - id: 5e350000-0015-4000-8000-000000000061
+    topic_id: 462fbc84-1a42-75ff-8804-17f1b737a204
+    difficulty: 1
+    stem: "The 1987 report 'Our Common Future', which popularised sustainable development, came from the:"
+    options:
+      - { id: a, text: "Club of Rome" }
+      - { id: b, text: "World Bank" }
+      - { id: c, text: "Planning Commission" }
+      - { id: d, text: "Brundtland Commission" }
+    correct: d
+    explanation: "The World Commission on Environment and Development, chaired by Gro Harlem Brundtland, issued the report."
+  - id: 5e350000-0015-4000-8000-000000000062
+    topic_id: 462fbc84-1a42-75ff-8804-17f1b737a204
+    difficulty: 1
+    stem: "Ester Boserup argued that population pressure leads to:"
+    options:
+      - { id: a, text: "Agricultural intensification" }
+      - { id: b, text: "Famine always" }
+      - { id: c, text: "Lower yields" }
+      - { id: d, text: "A fall in technology" }
+    correct: a
+    explanation: "Boserup held that growing numbers push farmers to adopt more intensive methods."
+  - id: 5e350000-0015-4000-8000-000000000063
+    topic_id: 462fbc84-1a42-75ff-8804-17f1b737a204
+    difficulty: 1
+    stem: "In the IPAT identity, environmental impact equals:"
+    options:
+      - { id: a, text: "Population + Affluence + Technology" }
+      - { id: b, text: "Population x Affluence x Technology" }
+      - { id: c, text: "Population / Affluence" }
+      - { id: d, text: "Affluence - Technology" }
+    correct: b
+    explanation: "Ehrlich and Holdren wrote I = P x A x T, a product of the three factors."
+  - id: 5e350000-0015-4000-8000-000000000064
+    topic_id: 462fbc84-1a42-75ff-8804-17f1b737a204
+    difficulty: 2
+    stem: "The three dimensions of the Human Development Index are:"
+    options:
+      - { id: a, text: "Population, area and density" }
+      - { id: b, text: "Exports, imports and savings" }
+      - { id: c, text: "Health, education and standard of living" }
+      - { id: d, text: "Birth rate, death rate and migration" }
+    correct: c
+    explanation: "HDI combines a long and healthy life, knowledge, and a decent standard of living."
+  - id: 5e350000-0015-4000-8000-000000000065
+    topic_id: 462fbc84-1a42-75ff-8804-17f1b737a204
+    difficulty: 2
+    stem: "The International Conference on Population and Development of 1994 was held in:"
+    options:
+      - { id: a, text: "Cairo" }
+      - { id: b, text: "Beijing" }
+      - { id: c, text: "Rio de Janeiro" }
+      - { id: d, text: "Bucharest" }
+    correct: a
+    explanation: "The ICPD in Cairo shifted focus from population targets to reproductive health and rights."
+  - id: 5e350000-0015-4000-8000-000000000066
+    topic_id: 462fbc84-1a42-75ff-8804-17f1b737a204
+    difficulty: 2
+    stem: "Carrying capacity of an area refers to:"
+    options:
+      - { id: a, text: "Its road-carrying ability" }
+      - { id: b, text: "The number of tourists per year" }
+      - { id: c, text: "Its total area" }
+      - { id: d, text: "The largest population its resources can sustain" }
+    correct: d
+    explanation: "Carrying capacity is the maximum population an environment can support over time."
+  - id: 5e350000-0015-4000-8000-000000000067
+    topic_id: 462fbc84-1a42-75ff-8804-17f1b737a204
+    difficulty: 2
+    stem: "'The Limits to Growth' (1972) was a report to the:"
+    options:
+      - { id: a, text: "United Nations General Assembly" }
+      - { id: b, text: "Club of Rome" }
+      - { id: c, text: "World Health Organization" }
+      - { id: d, text: "International Monetary Fund" }
+    correct: b
+    explanation: "The study was commissioned by the Club of Rome and used a computer model of world trends."
+  - id: 5e350000-0015-4000-8000-000000000068
+    topic_id: 462fbc84-1a42-75ff-8804-17f1b737a204
+    difficulty: 3
+    stem: "The Sustainable Development Goals adopted in 2015 number:"
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "10" }
+      - { id: c, text: "17" }
+      - { id: d, text: "25" }
+    correct: c
+    explanation: "The 2030 Agenda set 17 Sustainable Development Goals, replacing the 8 Millennium Development Goals."
+  - id: 5e350000-0015-4000-8000-000000000069
+    topic_id: 462fbc84-1a42-75ff-8804-17f1b737a204
+    difficulty: 3
+    stem: "The ecological footprint measures:"
+    options:
+      - { id: a, text: "Human demand on nature, expressed as the land and water area needed" }
+      - { id: b, text: "The number of national parks" }
+      - { id: c, text: "Forest cover alone" }
+      - { id: d, text: "The length of coastlines" }
+    correct: a
+    explanation: "It estimates the area of productive land and sea needed to supply what people consume and absorb their waste."
+  - id: 5e350000-0015-4000-8000-000000000070
+    topic_id: 462fbc84-1a42-75ff-8804-17f1b737a204
+    difficulty: 3
+    stem: "The concept of 'optimum population' was developed in particular by:"
+    options:
+      - { id: a, text: "Karl Pearson" }
+      - { id: b, text: "Frank Notestein" }
+      - { id: c, text: "Thomas Malthus" }
+      - { id: d, text: "Edwin Cannan" }
+    correct: d
+    explanation: "Edwin Cannan argued that an optimum population gives the maximum income per head for a given state of resources and technology."
+  - id: 5e350000-0015-4000-8000-000000000071
+    topic_id: 5630616f-0464-703b-8949-2c68619ed3ed
+    difficulty: 1
+    stem: "The Pre-Conception and Pre-Natal Diagnostic Techniques (PCPNDT) Act, 1994 prohibits:"
+    options:
+      - { id: a, text: "All ultrasound scans" }
+      - { id: b, text: "Marriage before 18" }
+      - { id: c, text: "Sex determination before birth" }
+      - { id: d, text: "Adoption of girl children" }
+    correct: c
+    explanation: "The Act bans prenatal sex determination and sex-selective abortion."
+  - id: 5e350000-0015-4000-8000-000000000072
+    topic_id: 5630616f-0464-703b-8949-2c68619ed3ed
+    difficulty: 1
+    stem: "The phrase 'missing women' in demography is associated with:"
+    options:
+      - { id: a, text: "Karl Pearson" }
+      - { id: b, text: "Amartya Sen" }
+      - { id: c, text: "Thomas Malthus" }
+      - { id: d, text: "Frank Notestein" }
+    correct: b
+    explanation: "Amartya Sen used it for the women who would be alive if they had received the same care as men."
+  - id: 5e350000-0015-4000-8000-000000000073
+    topic_id: 5630616f-0464-703b-8949-2c68619ed3ed
+    difficulty: 1
+    stem: "The Maintenance and Welfare of Parents and Senior Citizens Act of 2007 requires:"
+    options:
+      - { id: a, text: "Children and heirs to maintain their parents and senior citizens" }
+      - { id: b, text: "Employers to retire workers at 50" }
+      - { id: c, text: "States to build one school per village" }
+      - { id: d, text: "Banks to waive loans of the old" }
+    correct: a
+    explanation: "The Act makes maintenance of senior citizens a legal obligation for children and relatives who inherit property."
+  - id: 5e350000-0015-4000-8000-000000000074
+    topic_id: 5630616f-0464-703b-8949-2c68619ed3ed
+    difficulty: 2
+    stem: "The Dowry Prohibition Act in India was enacted in:"
+    options:
+      - { id: a, text: "1947" }
+      - { id: b, text: "1955" }
+      - { id: c, text: "1986" }
+      - { id: d, text: "1961" }
+    correct: d
+    explanation: "The Dowry Prohibition Act was passed in 1961."
+  - id: 5e350000-0015-4000-8000-000000000075
+    topic_id: 5630616f-0464-703b-8949-2c68619ed3ed
+    difficulty: 2
+    stem: "The old-age dependency ratio compares:"
+    options:
+      - { id: a, text: "Children with the elderly" }
+      - { id: b, text: "The elderly population with the working-age population" }
+      - { id: c, text: "Women with men" }
+      - { id: d, text: "Urban with rural people" }
+    correct: b
+    explanation: "It is the number of elderly persons per 100 working-age persons."
+  - id: 5e350000-0015-4000-8000-000000000076
+    topic_id: 5630616f-0464-703b-8949-2c68619ed3ed
+    difficulty: 2
+    stem: "The Rights of Persons with Disabilities Act, 2016 recognises how many specified disabilities?"
+    options:
+      - { id: a, text: "7" }
+      - { id: b, text: "14" }
+      - { id: c, text: "21" }
+      - { id: d, text: "30" }
+    correct: c
+    explanation: "The 2016 Act raised the earlier list of 7 disabilities to 21."
+  - id: 5e350000-0015-4000-8000-000000000077
+    topic_id: 5630616f-0464-703b-8949-2c68619ed3ed
+    difficulty: 2
+    stem: "'Feminisation of ageing' means that:"
+    options:
+      - { id: a, text: "Women outnumber men among the oldest age groups" }
+      - { id: b, text: "Men live longer than women" }
+      - { id: c, text: "Women retire earlier" }
+      - { id: d, text: "Old women leave the labour force" }
+    correct: a
+    explanation: "Women usually live longer, so their share rises with age."
+  - id: 5e350000-0015-4000-8000-000000000078
+    topic_id: 5630616f-0464-703b-8949-2c68619ed3ed
+    difficulty: 3
+    stem: "The Gender Development Index compares:"
+    options:
+      - { id: a, text: "Male and female literacy only" }
+      - { id: b, text: "Parliamentary seats of the two sexes" }
+      - { id: c, text: "Birth rates of the two sexes" }
+      - { id: d, text: "Female and male HDI values" }
+    correct: d
+    explanation: "GDI is the ratio of the female HDI to the male HDI."
+  - id: 5e350000-0015-4000-8000-000000000079
+    topic_id: 5630616f-0464-703b-8949-2c68619ed3ed
+    difficulty: 3
+    stem: "In Population Studies: The Transgender Persons (Protection of Rights) Act was passed in:"
+    options:
+      - { id: a, text: "2005" }
+      - { id: b, text: "2019" }
+      - { id: c, text: "2011" }
+      - { id: d, text: "1999" }
+    correct: b
+    explanation: "Parliament passed the Transgender Persons (Protection of Rights) Act in 2019."
+  - id: 5e350000-0015-4000-8000-000000000080
+    topic_id: 5630616f-0464-703b-8949-2c68619ed3ed
+    difficulty: 3
+    stem: "A strong preference for sons tends to push the sex ratio at birth:"
+    options:
+      - { id: a, text: "Towards more girls than boys" }
+      - { id: b, text: "To exactly 1,000" }
+      - { id: c, text: "Towards more boys than the natural level" }
+      - { id: d, text: "Down to zero" }
+    correct: c
+    explanation: "Sex-selective abortion and neglect of girls shift the ratio away from the natural level of about 105 boys per 100 girls."
+  - id: 5e350000-0015-4000-8000-000000000081
+    topic_id: 9edc8f72-d370-7acd-806a-0bae51fa6682
+    difficulty: 1
+    stem: "India launched the first national family planning programme in:"
+    options:
+      - { id: a, text: "1952" }
+      - { id: b, text: "1976" }
+      - { id: c, text: "1991" }
+      - { id: d, text: "2000" }
+    correct: a
+    explanation: "India was among the first countries to adopt an official family planning programme, in 1952."
+  - id: 5e350000-0015-4000-8000-000000000082
+    topic_id: 9edc8f72-d370-7acd-806a-0bae51fa6682
+    difficulty: 1
+    stem: "The National Population Policy 2000 aimed to reach replacement-level TFR by:"
+    options:
+      - { id: a, text: "2001" }
+      - { id: b, text: "2005" }
+      - { id: c, text: "2020" }
+      - { id: d, text: "2010" }
+    correct: d
+    explanation: "NPP 2000 set the goal of replacement-level fertility by 2010."
+  - id: 5e350000-0015-4000-8000-000000000083
+    topic_id: 9edc8f72-d370-7acd-806a-0bae51fa6682
+    difficulty: 1
+    stem: "Janani Suraksha Yojana promotes:"
+    options:
+      - { id: a, text: "Sterilisation targets" }
+      - { id: b, text: "Home delivery" }
+      - { id: c, text: "Institutional delivery" }
+      - { id: d, text: "Girl child education" }
+    correct: c
+    explanation: "JSY gives cash assistance to women who deliver in a health facility."
+  - id: 5e350000-0015-4000-8000-000000000084
+    topic_id: 9edc8f72-d370-7acd-806a-0bae51fa6682
+    difficulty: 2
+    stem: "In Population Studies: The Integrated Child Development Services (ICDS) scheme was launched in:"
+    options:
+      - { id: a, text: "1965" }
+      - { id: b, text: "1975" }
+      - { id: c, text: "1985" }
+      - { id: d, text: "1995" }
+    correct: b
+    explanation: "The Integrated Child Development Services scheme began on 2 October 1975."
+  - id: 5e350000-0015-4000-8000-000000000085
+    topic_id: 9edc8f72-d370-7acd-806a-0bae51fa6682
+    difficulty: 2
+    stem: "The National Rural Health Mission was launched in:"
+    options:
+      - { id: a, text: "1990" }
+      - { id: b, text: "1997" }
+      - { id: c, text: "2002" }
+      - { id: d, text: "2005" }
+    correct: d
+    explanation: "NRHM was launched in April 2005 and later became part of the National Health Mission."
+  - id: 5e350000-0015-4000-8000-000000000086
+    topic_id: 9edc8f72-d370-7acd-806a-0bae51fa6682
+    difficulty: 2
+    stem: "The Medical Termination of Pregnancy Act in India was passed in:"
+    options:
+      - { id: a, text: "1971" }
+      - { id: b, text: "1961" }
+      - { id: c, text: "1981" }
+      - { id: d, text: "1991" }
+    correct: a
+    explanation: "The MTP Act of 1971 legalised abortion under specified conditions."
+  - id: 5e350000-0015-4000-8000-000000000087
+    topic_id: 9edc8f72-d370-7acd-806a-0bae51fa6682
+    difficulty: 2
+    stem: "Ayushman Bharat PM-JAY gives health cover of up to how much per family per year?"
+    options:
+      - { id: a, text: "Rs 50,000" }
+      - { id: b, text: "Rs 1 lakh" }
+      - { id: c, text: "Rs 5 lakh" }
+      - { id: d, text: "Rs 10 lakh" }
+    correct: c
+    explanation: "PM-JAY, launched in 2018, offers cover of Rs 5 lakh per family per year for secondary and tertiary hospital care."
+  - id: 5e350000-0015-4000-8000-000000000088
+    topic_id: 9edc8f72-d370-7acd-806a-0bae51fa6682
+    difficulty: 3
+    stem: "The Reproductive and Child Health (RCH) programme was introduced in India in:"
+    options:
+      - { id: a, text: "1992" }
+      - { id: b, text: "1997" }
+      - { id: c, text: "2000" }
+      - { id: d, text: "2005" }
+    correct: b
+    explanation: "RCH merged family planning with child survival and safe motherhood work from 1997."
+  - id: 5e350000-0015-4000-8000-000000000089
+    topic_id: 9edc8f72-d370-7acd-806a-0bae51fa6682
+    difficulty: 3
+    stem: "The most recent National Health Policy of India, which targets universal access to quality health care, was released in:"
+    options:
+      - { id: a, text: "1983" }
+      - { id: b, text: "2002" }
+      - { id: c, text: "2010" }
+      - { id: d, text: "2017" }
+    correct: d
+    explanation: "The National Health Policy 2017 replaced the 2002 policy."
+  - id: 5e350000-0015-4000-8000-000000000090
+    topic_id: 9edc8f72-d370-7acd-806a-0bae51fa6682
+    difficulty: 3
+    stem: "The 'target-free approach' in the Indian family welfare programme was adopted in:"
+    options:
+      - { id: a, text: "1996" }
+      - { id: b, text: "1976" }
+      - { id: c, text: "1985" }
+      - { id: d, text: "2005" }
+    correct: a
+    explanation: "Method-specific contraceptive targets were dropped in 1996 in favour of community-needs assessment."
+  - id: 5e350000-0015-4000-8000-000000000091
+    topic_id: be26384c-bc36-76d8-833b-b9ca12d5f7de
+    difficulty: 1
+    stem: "In simple random sampling, every unit of the population has:"
+    options:
+      - { id: a, text: "No chance of selection" }
+      - { id: b, text: "An equal chance of being selected" }
+      - { id: c, text: "A chance depending on its size" }
+      - { id: d, text: "Certain selection" }
+    correct: b
+    explanation: "Equal probability for each unit is the defining feature of simple random sampling."
+  - id: 5e350000-0015-4000-8000-000000000092
+    topic_id: be26384c-bc36-76d8-833b-b9ca12d5f7de
+    difficulty: 1
+    stem: "The chi-square test is mainly used to test the association between:"
+    options:
+      - { id: a, text: "Categorical variables" }
+      - { id: b, text: "Two continuous variables" }
+      - { id: c, text: "Three means" }
+      - { id: d, text: "Time and money" }
+    correct: a
+    explanation: "Chi-square compares observed and expected counts in categories."
+  - id: 5e350000-0015-4000-8000-000000000093
+    topic_id: be26384c-bc36-76d8-833b-b9ca12d5f7de
+    difficulty: 1
+    stem: "A Likert scale is used to measure:"
+    options:
+      - { id: a, text: "Height" }
+      - { id: b, text: "Population density" }
+      - { id: c, text: "Income" }
+      - { id: d, text: "Attitudes and opinions" }
+    correct: d
+    explanation: "A Likert item asks respondents to rate agreement on a graded scale."
+  - id: 5e350000-0015-4000-8000-000000000094
+    topic_id: be26384c-bc36-76d8-833b-b9ca12d5f7de
+    difficulty: 2
+    stem: "Logistic regression is suited to an outcome that is:"
+    options:
+      - { id: a, text: "Continuous and unbounded" }
+      - { id: b, text: "A count with no upper limit" }
+      - { id: c, text: "Binary, such as yes or no" }
+      - { id: d, text: "A date" }
+    correct: c
+    explanation: "Logistic regression models the probability of one of two outcomes."
+  - id: 5e350000-0015-4000-8000-000000000095
+    topic_id: be26384c-bc36-76d8-833b-b9ca12d5f7de
+    difficulty: 2
+    stem: "In Population Studies: Cronbach's alpha is used to assess a scale's:"
+    options:
+      - { id: a, text: "Internal consistency reliability" }
+      - { id: b, text: "Sampling error" }
+      - { id: c, text: "Population size" }
+      - { id: d, text: "Response rate" }
+    correct: a
+    explanation: "Alpha shows how closely the items of a scale are related as a group."
+  - id: 5e350000-0015-4000-8000-000000000096
+    topic_id: be26384c-bc36-76d8-833b-b9ca12d5f7de
+    difficulty: 2
+    stem: "A Type I error occurs when we:"
+    options:
+      - { id: a, text: "Accept a true null hypothesis" }
+      - { id: b, text: "Accept a false null hypothesis" }
+      - { id: c, text: "Fail to collect data" }
+      - { id: d, text: "Reject a true null hypothesis" }
+    correct: d
+    explanation: "Type I error is a false positive: rejecting a null hypothesis that is actually true."
+  - id: 5e350000-0015-4000-8000-000000000097
+    topic_id: be26384c-bc36-76d8-833b-b9ca12d5f7de
+    difficulty: 2
+    stem: "Stratified sampling divides the population into strata that are:"
+    options:
+      - { id: a, text: "Chosen by the interviewer's convenience" }
+      - { id: b, text: "Internally similar, and then samples each stratum" }
+      - { id: c, text: "Of exactly one person each" }
+      - { id: d, text: "Always equal in area" }
+    correct: b
+    explanation: "Units within a stratum share a characteristic, and a sample is drawn from every stratum."
+  - id: 5e350000-0015-4000-8000-000000000098
+    topic_id: be26384c-bc36-76d8-833b-b9ca12d5f7de
+    difficulty: 3
+    stem: "A rigorous impact evaluation of a programme needs:"
+    options:
+      - { id: a, text: "Only the opinion of programme staff" }
+      - { id: b, text: "Data from the programme budget alone" }
+      - { id: c, text: "A counterfactual or comparison group" }
+      - { id: d, text: "A single before-and-after number" }
+    correct: c
+    explanation: "A comparison group shows what would have happened without the programme."
+  - id: 5e350000-0015-4000-8000-000000000099
+    topic_id: be26384c-bc36-76d8-833b-b9ca12d5f7de
+    difficulty: 3
+    stem: "A sampling frame is:"
+    options:
+      - { id: a, text: "A list of all units from which the sample is drawn" }
+      - { id: b, text: "The final report" }
+      - { id: c, text: "The questionnaire" }
+      - { id: d, text: "A software package" }
+    correct: a
+    explanation: "The frame lists the units of the target population so that a probability sample can be selected."
+  - id: 5e350000-0015-4000-8000-000000000100
+    topic_id: be26384c-bc36-76d8-833b-b9ca12d5f7de
+    difficulty: 3
+    stem: "In probability proportional to size (PPS) sampling, a unit's chance of selection is:"
+    options:
+      - { id: a, text: "Equal for all units" }
+      - { id: b, text: "Zero for large units" }
+      - { id: c, text: "Fixed by the interviewer" }
+      - { id: d, text: "Proportional to its size measure" }
+    correct: d
+    explanation: "Larger units, such as villages with more households, are given a proportionally higher chance of selection."
+  - id: 5e350000-0015-4000-8000-000000000101
+    topic_id: 14d249f3-cea0-71b3-8e0f-27ee0dc90c49
+    difficulty: 1
+    stem: "In Management: The father of scientific management is:"
+    options:
+      - { id: a, text: "Henri Fayol" }
+      - { id: b, text: "Max Weber" }
+      - { id: c, text: "F. W. Taylor" }
+      - { id: d, text: "Elton Mayo" }
+    correct: c
+    explanation: "Frederick Winslow Taylor developed scientific management to raise efficiency through time and motion study."
+  - id: 5e350000-0015-4000-8000-000000000102
+    topic_id: 14d249f3-cea0-71b3-8e0f-27ee0dc90c49
+    difficulty: 1
+    stem: "The 14 principles of management are associated with:"
+    options:
+      - { id: a, text: "Henri Fayol" }
+      - { id: b, text: "Peter Drucker" }
+      - { id: c, text: "Douglas McGregor" }
+      - { id: d, text: "Michael Porter" }
+    correct: a
+    explanation: "Henri Fayol listed 14 principles in his work on general and industrial management."
+  - id: 5e350000-0015-4000-8000-000000000103
+    topic_id: 14d249f3-cea0-71b3-8e0f-27ee0dc90c49
+    difficulty: 1
+    stem: "Mintzberg grouped managerial roles into interpersonal, informational and:"
+    options:
+      - { id: a, text: "Financial" }
+      - { id: b, text: "Decisional" }
+      - { id: c, text: "Technical" }
+      - { id: d, text: "Legal" }
+    correct: b
+    explanation: "Mintzberg's ten roles fall into interpersonal, informational and decisional groups."
+  - id: 5e350000-0015-4000-8000-000000000104
+    topic_id: 14d249f3-cea0-71b3-8e0f-27ee0dc90c49
+    difficulty: 2
+    stem: "Theory X and Theory Y were proposed by:"
+    options:
+      - { id: a, text: "Maslow" }
+      - { id: b, text: "Herzberg" }
+      - { id: c, text: "Vroom" }
+      - { id: d, text: "McGregor" }
+    correct: d
+    explanation: "Douglas McGregor contrasted two sets of assumptions about workers."
+  - id: 5e350000-0015-4000-8000-000000000105
+    topic_id: 14d249f3-cea0-71b3-8e0f-27ee0dc90c49
+    difficulty: 2
+    stem: "Management by Objectives was popularised by:"
+    options:
+      - { id: a, text: "Peter Drucker" }
+      - { id: b, text: "Frederick Taylor" }
+      - { id: c, text: "Max Weber" }
+      - { id: d, text: "Chester Barnard" }
+    correct: a
+    explanation: "Drucker introduced MBO in The Practice of Management (1954)."
+  - id: 5e350000-0015-4000-8000-000000000106
+    topic_id: 14d249f3-cea0-71b3-8e0f-27ee0dc90c49
+    difficulty: 2
+    stem: "The Hawthorne studies were led by:"
+    options:
+      - { id: a, text: "Henri Fayol" }
+      - { id: b, text: "F. W. Taylor" }
+      - { id: c, text: "Elton Mayo" }
+      - { id: d, text: "Herbert Simon" }
+    correct: c
+    explanation: "Elton Mayo and colleagues found that social factors and attention affected worker output."
+  - id: 5e350000-0015-4000-8000-000000000107
+    topic_id: 14d249f3-cea0-71b3-8e0f-27ee0dc90c49
+    difficulty: 2
+    stem: "The 'ideal bureaucracy' model of organisation is due to:"
+    options:
+      - { id: a, text: "Frederick Taylor" }
+      - { id: b, text: "Max Weber" }
+      - { id: c, text: "Henry Gantt" }
+      - { id: d, text: "Abraham Maslow" }
+    correct: b
+    explanation: "Max Weber described a rule-based, hierarchical structure with a clear division of labour."
+  - id: 5e350000-0015-4000-8000-000000000108
+    topic_id: 14d249f3-cea0-71b3-8e0f-27ee0dc90c49
+    difficulty: 3
+    stem: "Span of control refers to the number of:"
+    options:
+      - { id: a, text: "Departments in a firm" }
+      - { id: b, text: "Levels in the hierarchy" }
+      - { id: c, text: "Products sold" }
+      - { id: d, text: "Subordinates who report directly to one manager" }
+    correct: d
+    explanation: "A wide span means many direct reports, and a narrow span means few."
+  - id: 5e350000-0015-4000-8000-000000000109
+    topic_id: 14d249f3-cea0-71b3-8e0f-27ee0dc90c49
+    difficulty: 3
+    stem: "Fayol's five elements of management are planning, organising, coordinating, controlling and:"
+    options:
+      - { id: a, text: "Staffing" }
+      - { id: b, text: "Budgeting" }
+      - { id: c, text: "Commanding" }
+      - { id: d, text: "Reporting" }
+    correct: c
+    explanation: "Fayol's list is planning, organising, commanding, coordinating and controlling."
+  - id: 5e350000-0015-4000-8000-000000000110
+    topic_id: 14d249f3-cea0-71b3-8e0f-27ee0dc90c49
+    difficulty: 3
+    stem: "Fayol's principle of unity of command means that an employee should:"
+    options:
+      - { id: a, text: "Work in one city only" }
+      - { id: b, text: "Receive orders from only one superior" }
+      - { id: c, text: "Join one trade union" }
+      - { id: d, text: "Have one task for life" }
+    correct: b
+    explanation: "Taking orders from a single boss avoids conflicting instructions."
+  - id: 5e350000-0015-4000-8000-000000000111
+    topic_id: 0a164746-1414-7a69-8085-4243ab0cb3e5
+    difficulty: 1
+    stem: "The hierarchy of needs theory of motivation was given by:"
+    options:
+      - { id: a, text: "Herzberg" }
+      - { id: b, text: "McClelland" }
+      - { id: c, text: "Vroom" }
+      - { id: d, text: "Maslow" }
+    correct: d
+    explanation: "Abraham Maslow arranged needs from physiological up to self-actualisation."
+  - id: 5e350000-0015-4000-8000-000000000112
+    topic_id: 0a164746-1414-7a69-8085-4243ab0cb3e5
+    difficulty: 1
+    stem: "Herzberg's two-factor theory divides job factors into hygiene factors and:"
+    options:
+      - { id: a, text: "Safety factors" }
+      - { id: b, text: "Motivators" }
+      - { id: c, text: "Social factors" }
+      - { id: d, text: "Control factors" }
+    correct: b
+    explanation: "Hygiene factors prevent dissatisfaction, and motivators such as achievement create satisfaction."
+  - id: 5e350000-0015-4000-8000-000000000113
+    topic_id: 0a164746-1414-7a69-8085-4243ab0cb3e5
+    difficulty: 1
+    stem: "Expectancy theory of motivation is associated with:"
+    options:
+      - { id: a, text: "Victor Vroom" }
+      - { id: b, text: "Frederick Taylor" }
+      - { id: c, text: "Kurt Lewin" }
+      - { id: d, text: "Henri Fayol" }
+    correct: a
+    explanation: "Vroom linked motivation to expectancy, instrumentality and valence."
+  - id: 5e350000-0015-4000-8000-000000000114
+    topic_id: 0a164746-1414-7a69-8085-4243ab0cb3e5
+    difficulty: 2
+    stem: "In Tuckman's model, the stage that follows forming is:"
+    options:
+      - { id: a, text: "Performing" }
+      - { id: b, text: "Norming" }
+      - { id: c, text: "Storming" }
+      - { id: d, text: "Adjourning" }
+    correct: c
+    explanation: "The sequence is forming, storming, norming and performing, with adjourning added later."
+  - id: 5e350000-0015-4000-8000-000000000115
+    topic_id: 0a164746-1414-7a69-8085-4243ab0cb3e5
+    difficulty: 2
+    stem: "Adams' equity theory says people compare their:"
+    options:
+      - { id: a, text: "Age with that of their boss" }
+      - { id: b, text: "Status with their family" }
+      - { id: c, text: "Salary with the market only" }
+      - { id: d, text: "Input-outcome ratio with that of others" }
+    correct: d
+    explanation: "Employees feel fairly treated when their ratio of rewards to effort matches that of comparable others."
+  - id: 5e350000-0015-4000-8000-000000000116
+    topic_id: 0a164746-1414-7a69-8085-4243ab0cb3e5
+    difficulty: 2
+    stem: "Judging a person on the basis of one favourable trait is called the:"
+    options:
+      - { id: a, text: "Contrast effect" }
+      - { id: b, text: "Halo effect" }
+      - { id: c, text: "Stereotype" }
+      - { id: d, text: "Projection" }
+    correct: b
+    explanation: "In the halo effect one good trait colours the whole impression."
+  - id: 5e350000-0015-4000-8000-000000000117
+    topic_id: 0a164746-1414-7a69-8085-4243ab0cb3e5
+    difficulty: 2
+    stem: "Which of these is one of the Big Five personality dimensions?"
+    options:
+      - { id: a, text: "Neuroticism" }
+      - { id: b, text: "Introspection" }
+      - { id: c, text: "Authoritarianism" }
+      - { id: d, text: "Machiavellianism" }
+    correct: a
+    explanation: "The Big Five are openness, conscientiousness, extraversion, agreeableness and neuroticism."
+  - id: 5e350000-0015-4000-8000-000000000118
+    topic_id: 0a164746-1414-7a69-8085-4243ab0cb3e5
+    difficulty: 3
+    stem: "Fiedler's contingency model holds that leader effectiveness depends on:"
+    options:
+      - { id: a, text: "Age of the leader" }
+      - { id: b, text: "Company size" }
+      - { id: c, text: "The match between leadership style and situational favourableness" }
+      - { id: d, text: "Union strength" }
+    correct: c
+    explanation: "Fiedler matched task-oriented or relationship-oriented leaders to situations that suit them."
+  - id: 5e350000-0015-4000-8000-000000000119
+    topic_id: 0a164746-1414-7a69-8085-4243ab0cb3e5
+    difficulty: 3
+    stem: "The Blake and Mouton managerial grid plots concern for production against concern for:"
+    options:
+      - { id: a, text: "Profit" }
+      - { id: b, text: "Customers" }
+      - { id: c, text: "Technology" }
+      - { id: d, text: "People" }
+    correct: d
+    explanation: "The grid rates leaders on two axes, concern for production and concern for people."
+  - id: 5e350000-0015-4000-8000-000000000120
+    topic_id: 0a164746-1414-7a69-8085-4243ab0cb3e5
+    difficulty: 3
+    stem: "Locke's goal-setting theory says that performance is highest when goals are:"
+    options:
+      - { id: a, text: "Vague and easy" }
+      - { id: b, text: "Specific and challenging" }
+      - { id: c, text: "Set only by the manager" }
+      - { id: d, text: "Changed daily" }
+    correct: b
+    explanation: "Specific, difficult goals that the person accepts lead to better performance than vague or easy ones."
+  - id: 5e350000-0015-4000-8000-000000000121
+    topic_id: c14fbef3-24e4-755d-84eb-b34a6e430b9a
+    difficulty: 1
+    stem: "A job description lists:"
+    options:
+      - { id: a, text: "The qualifications of the candidate" }
+      - { id: b, text: "The duties and responsibilities of the job" }
+      - { id: c, text: "The salary of every employee" }
+      - { id: d, text: "The firm's profits" }
+    correct: b
+    explanation: "A job description states what the job involves, while a job specification states what the person needs."
+  - id: 5e350000-0015-4000-8000-000000000122
+    topic_id: c14fbef3-24e4-755d-84eb-b34a6e430b9a
+    difficulty: 1
+    stem: "A job specification states:"
+    options:
+      - { id: a, text: "Working hours only" }
+      - { id: b, text: "The company's mission" }
+      - { id: c, text: "The qualifications and skills needed in the job holder" }
+      - { id: d, text: "The firm's competitors" }
+    correct: c
+    explanation: "It describes the education, experience and skills a person needs to do the job."
+  - id: 5e350000-0015-4000-8000-000000000123
+    topic_id: c14fbef3-24e4-755d-84eb-b34a6e430b9a
+    difficulty: 1
+    stem: "The first level of Kirkpatrick's training evaluation model is:"
+    options:
+      - { id: a, text: "Results" }
+      - { id: b, text: "Behaviour" }
+      - { id: c, text: "Learning" }
+      - { id: d, text: "Reaction" }
+    correct: d
+    explanation: "The four levels are reaction, learning, behaviour and results."
+  - id: 5e350000-0015-4000-8000-000000000125
+    topic_id: c14fbef3-24e4-755d-84eb-b34a6e430b9a
+    difficulty: 2
+    stem: "A 360-degree appraisal collects feedback from:"
+    options:
+      - { id: a, text: "The employee's supervisor only" }
+      - { id: b, text: "Peers, subordinates, supervisors and sometimes customers" }
+      - { id: c, text: "The employee's family" }
+      - { id: d, text: "A trade union only" }
+    correct: b
+    explanation: "It uses many raters around the person to give a fuller view of performance."
+  - id: 5e350000-0015-4000-8000-000000000126
+    topic_id: c14fbef3-24e4-755d-84eb-b34a6e430b9a
+    difficulty: 2
+    stem: "The Industrial Disputes Act, 1947 mainly provides for:"
+    options:
+      - { id: a, text: "Income tax" }
+      - { id: b, text: "Registration of companies" }
+      - { id: c, text: "Investigation and settlement of industrial disputes" }
+      - { id: d, text: "Import licences" }
+    correct: c
+    explanation: "The Act sets up machinery such as conciliation, courts and tribunals to resolve disputes."
+  - id: 5e350000-0015-4000-8000-000000000127
+    topic_id: c14fbef3-24e4-755d-84eb-b34a6e430b9a
+    difficulty: 2
+    stem: "The Trade Unions Act, 1926 provides for:"
+    options:
+      - { id: a, text: "Minimum wages" }
+      - { id: b, text: "Factory safety" }
+      - { id: c, text: "Gratuity" }
+      - { id: d, text: "Registration of trade unions" }
+    correct: d
+    explanation: "The Act lays down how trade unions are registered and the rights and liabilities of registered unions."
+  - id: 5e350000-0015-4000-8000-000000000128
+    topic_id: c14fbef3-24e4-755d-84eb-b34a6e430b9a
+    difficulty: 3
+    stem: "Strategic human resource management aims to:"
+    options:
+      - { id: a, text: "Link HR practices to the organisation's business strategy" }
+      - { id: b, text: "Remove all training" }
+      - { id: c, text: "Reduce HR to payroll" }
+      - { id: d, text: "Avoid forecasting of staff needs" }
+    correct: a
+    explanation: "SHRM aligns hiring, training, pay and appraisal with long-term business goals."
+  - id: 5e350000-0015-4000-8000-000000000129
+    topic_id: c14fbef3-24e4-755d-84eb-b34a6e430b9a
+    difficulty: 3
+    stem: "Succession planning is the process of:"
+    options:
+      - { id: a, text: "Selling the business" }
+      - { id: b, text: "Identifying and developing people to fill key future roles" }
+      - { id: c, text: "Retrenching staff" }
+      - { id: d, text: "Setting minimum wages" }
+    correct: b
+    explanation: "It prepares internal candidates in advance for senior and critical positions."
+  - id: 5e350000-0015-4000-8000-000000000130
+    topic_id: c14fbef3-24e4-755d-84eb-b34a6e430b9a
+    difficulty: 3
+    stem: "Which of the following is one of Dave Ulrich's HR roles?"
+    options:
+      - { id: a, text: "Tax auditor" }
+      - { id: b, text: "Product designer" }
+      - { id: c, text: "Change agent" }
+      - { id: d, text: "Sales manager" }
+    correct: c
+    explanation: "Ulrich's roles are strategic partner, administrative expert, employee champion and change agent."
+  - id: 5e350000-0015-4000-8000-000000000131
+    topic_id: 62a0d303-b3a3-7ae7-83e6-6f4904ebc0a6
+    difficulty: 1
+    stem: "In double-entry bookkeeping, every transaction affects:"
+    options:
+      - { id: a, text: "At least two accounts" }
+      - { id: b, text: "Only one account" }
+      - { id: c, text: "Only cash" }
+      - { id: d, text: "Only the profit and loss account" }
+    correct: a
+    explanation: "Each transaction has a debit and an equal credit, so at least two accounts are involved."
+  - id: 5e350000-0015-4000-8000-000000000133
+    topic_id: 62a0d303-b3a3-7ae7-83e6-6f4904ebc0a6
+    difficulty: 1
+    stem: "The going concern concept assumes that a business will:"
+    options:
+      - { id: a, text: "Close next year" }
+      - { id: b, text: "Continue to operate for the foreseeable future" }
+      - { id: c, text: "Be sold at once" }
+      - { id: d, text: "Never make a profit" }
+    correct: b
+    explanation: "Assets and liabilities are recorded assuming the business is not about to be wound up."
+  - id: 5e350000-0015-4000-8000-000000000135
+    topic_id: 62a0d303-b3a3-7ae7-83e6-6f4904ebc0a6
+    difficulty: 2
+    stem: "The matching concept requires that expenses be matched with:"
+    options:
+      - { id: a, text: "The revenues they helped earn in the same period" }
+      - { id: b, text: "Cash balances" }
+      - { id: c, text: "Next year's budget" }
+      - { id: d, text: "Owners' drawings" }
+    correct: a
+    explanation: "Costs are recognised in the period in which the related revenue is recognised."
+  - id: 5e350000-0015-4000-8000-000000000136
+    topic_id: 62a0d303-b3a3-7ae7-83e6-6f4904ebc0a6
+    difficulty: 2
+    stem: "Capital expenditure is spending that:"
+    options:
+      - { id: a, text: "Is entirely written off in the year" }
+      - { id: b, text: "Is made on salaries" }
+      - { id: c, text: "Is paid to shareholders" }
+      - { id: d, text: "Gives benefits for more than one accounting year" }
+    correct: d
+    explanation: "Capital expenditure creates or improves long-lived assets, unlike revenue expenditure."
+  - id: 5e350000-0015-4000-8000-000000000137
+    topic_id: 62a0d303-b3a3-7ae7-83e6-6f4904ebc0a6
+    difficulty: 2
+    stem: "Under the accrual basis, revenue is recorded when it is:"
+    options:
+      - { id: a, text: "Received in cash only" }
+      - { id: b, text: "Earned, whether or not cash is received" }
+      - { id: c, text: "Budgeted" }
+      - { id: d, text: "Taxed" }
+    correct: b
+    explanation: "Accrual accounting records income and expenses when they arise, not when cash moves."
+  - id: 5e350000-0015-4000-8000-000000000138
+    topic_id: 62a0d303-b3a3-7ae7-83e6-6f4904ebc0a6
+    difficulty: 3
+    stem: "A machine costs Rs 1,00,000, has a residual value of Rs 10,000 and a life of 5 years. Annual straight-line depreciation is:"
+    options:
+      - { id: a, text: "Rs 20,000" }
+      - { id: b, text: "Rs 22,000" }
+      - { id: c, text: "Rs 18,000" }
+      - { id: d, text: "Rs 10,000" }
+    correct: c
+    explanation: "Depreciation = (1,00,000 - 10,000) / 5 = Rs 18,000 a year."
+  - id: 5e350000-0015-4000-8000-000000000139
+    topic_id: 62a0d303-b3a3-7ae7-83e6-6f4904ebc0a6
+    difficulty: 3
+    stem: "Indian Accounting Standards are notified by the:"
+    options:
+      - { id: a, text: "Ministry of Corporate Affairs" }
+      - { id: b, text: "Reserve Bank of India" }
+      - { id: c, text: "Election Commission" }
+      - { id: d, text: "Finance Commission" }
+    correct: a
+    explanation: "The Ministry of Corporate Affairs notifies Ind AS on the advice of the National Financial Reporting Authority."
+  - id: 5e350000-0015-4000-8000-000000000140
+    topic_id: 62a0d303-b3a3-7ae7-83e6-6f4904ebc0a6
+    difficulty: 3
+    stem: "A cash flow statement classifies cash flows into operating, investing and:"
+    options:
+      - { id: a, text: "Marketing activities" }
+      - { id: b, text: "Social activities" }
+      - { id: c, text: "Tax activities" }
+      - { id: d, text: "Financing activities" }
+    correct: d
+    explanation: "The three standard heads are operating, investing and financing activities."
+  - id: 5e350000-0015-4000-8000-000000000141
+    topic_id: 59fac872-7f59-7469-8e7d-01cafd2f97a7
+    difficulty: 1
+    stem: "The future value of a present sum PV after n years at interest rate r (compounded yearly) is:"
+    options:
+      - { id: a, text: "PV x r x n" }
+      - { id: b, text: "PV x (1 + r)^n" }
+      - { id: c, text: "PV / (1 + r)^n" }
+      - { id: d, text: "PV + n" }
+    correct: b
+    explanation: "Compounding multiplies the sum by (1 + r) for each year."
+  - id: 5e350000-0015-4000-8000-000000000142
+    topic_id: 59fac872-7f59-7469-8e7d-01cafd2f97a7
+    difficulty: 1
+    stem: "The present value of Rs 1,100 received one year from now, discounted at 10 per cent, is:"
+    options:
+      - { id: a, text: "Rs 1,000" }
+      - { id: b, text: "Rs 990" }
+      - { id: c, text: "Rs 1,210" }
+      - { id: d, text: "Rs 1,100" }
+    correct: a
+    explanation: "Present value is the future amount divided by one plus the rate: 1,100 / 1.10 = Rs 1,000."
+  - id: 5e350000-0015-4000-8000-000000000143
+    topic_id: 59fac872-7f59-7469-8e7d-01cafd2f97a7
+    difficulty: 1
+    stem: "A project with a positive net present value should normally be:"
+    options:
+      - { id: a, text: "Rejected" }
+      - { id: b, text: "Delayed forever" }
+      - { id: c, text: "Accepted" }
+      - { id: d, text: "Sold" }
+    correct: c
+    explanation: "A positive NPV means the project earns more than the required return and adds value."
+  - id: 5e350000-0015-4000-8000-000000000145
+    topic_id: 59fac872-7f59-7469-8e7d-01cafd2f97a7
+    difficulty: 2
+    stem: "The CAPM gives the expected return on a security as:"
+    options:
+      - { id: a, text: "Rm + beta x Rf" }
+      - { id: b, text: "Rf + beta x (Rm - Rf)" }
+      - { id: c, text: "Rf x beta" }
+      - { id: d, text: "Rm - Rf" }
+    correct: b
+    explanation: "Expected return is the risk-free rate plus beta times the market risk premium."
+  - id: 5e350000-0015-4000-8000-000000000146
+    topic_id: 59fac872-7f59-7469-8e7d-01cafd2f97a7
+    difficulty: 2
+    stem: "WACC stands for:"
+    options:
+      - { id: a, text: "Weighted average cost of capital" }
+      - { id: b, text: "Working asset cost of capital" }
+      - { id: c, text: "Wealth and cash control" }
+      - { id: d, text: "Weighted annual cash cycle" }
+    correct: a
+    explanation: "WACC weights the cost of each source of funds by its share in the capital structure."
+  - id: 5e350000-0015-4000-8000-000000000147
+    topic_id: 59fac872-7f59-7469-8e7d-01cafd2f97a7
+    difficulty: 2
+    stem: "Beta measures a security's:"
+    options:
+      - { id: a, text: "Dividend yield" }
+      - { id: b, text: "Face value" }
+      - { id: c, text: "Systematic (market) risk" }
+      - { id: d, text: "Liquidity" }
+    correct: c
+    explanation: "Beta shows how strongly a security's returns move with the market."
+  - id: 5e350000-0015-4000-8000-000000000148
+    topic_id: 59fac872-7f59-7469-8e7d-01cafd2f97a7
+    difficulty: 3
+    stem: "When market interest rates rise, the price of an existing fixed-coupon bond generally:"
+    options:
+      - { id: a, text: "Rises" }
+      - { id: b, text: "Stays unchanged" }
+      - { id: c, text: "Doubles" }
+      - { id: d, text: "Falls" }
+    correct: d
+    explanation: "Bond prices and yields move in opposite directions."
+  - id: 5e350000-0015-4000-8000-000000000149
+    topic_id: 59fac872-7f59-7469-8e7d-01cafd2f97a7
+    difficulty: 3
+    stem: "In Management: The Modigliani-Miller proposition, without taxes, says that the value of a firm is:"
+    options:
+      - { id: a, text: "Raised by borrowing more" }
+      - { id: b, text: "Independent of its capital structure" }
+      - { id: c, text: "Lowered by paying dividends" }
+      - { id: d, text: "Fixed by the stock exchange" }
+    correct: b
+    explanation: "In perfect markets with no taxes, the mix of debt and equity does not change firm value."
+  - id: 5e350000-0015-4000-8000-000000000150
+    topic_id: 59fac872-7f59-7469-8e7d-01cafd2f97a7
+    difficulty: 3
+    stem: "By the Gordon growth model, a share with next-year dividend Rs 5, required return 10 per cent and constant growth 5 per cent is worth:"
+    options:
+      - { id: a, text: "Rs 100" }
+      - { id: b, text: "Rs 50" }
+      - { id: c, text: "Rs 33" }
+      - { id: d, text: "Rs 25" }
+    correct: a
+    explanation: "Price = D1 / (k - g) = 5 / (0.10 - 0.05) = Rs 100."
+  - id: 5e350000-0015-4000-8000-000000000152
+    topic_id: b28024fa-c597-7d4b-81a7-28bd9186e132
+    difficulty: 1
+    stem: "The BCG matrix classifies businesses by market growth and:"
+    options:
+      - { id: a, text: "Number of employees" }
+      - { id: b, text: "Profit margin" }
+      - { id: c, text: "Years in operation" }
+      - { id: d, text: "Relative market share" }
+    correct: d
+    explanation: "The two axes are market growth rate and relative market share."
+  - id: 5e350000-0015-4000-8000-000000000154
+    topic_id: b28024fa-c597-7d4b-81a7-28bd9186e132
+    difficulty: 2
+    stem: "Porter's three generic strategies are cost leadership, differentiation and:"
+    options:
+      - { id: a, text: "Diversification" }
+      - { id: b, text: "Focus" }
+      - { id: c, text: "Divestment" }
+      - { id: d, text: "Integration" }
+    correct: b
+    explanation: "Porter described cost leadership, differentiation and focus as the generic ways to gain advantage."
+  - id: 5e350000-0015-4000-8000-000000000155
+    topic_id: b28024fa-c597-7d4b-81a7-28bd9186e132
+    difficulty: 2
+    stem: "In Ansoff's matrix, selling existing products in existing markets is:"
+    options:
+      - { id: a, text: "Diversification" }
+      - { id: b, text: "Product development" }
+      - { id: c, text: "Market penetration" }
+      - { id: d, text: "Market development" }
+    correct: c
+    explanation: "Market penetration seeks more sales of current products to current customers."
+  - id: 5e350000-0015-4000-8000-000000000156
+    topic_id: b28024fa-c597-7d4b-81a7-28bd9186e132
+    difficulty: 2
+    stem: "The concept of core competence was proposed by:"
+    options:
+      - { id: a, text: "Ansoff and Drucker" }
+      - { id: b, text: "Taylor and Gantt" }
+      - { id: c, text: "Maslow and Herzberg" }
+      - { id: d, text: "Prahalad and Hamel" }
+    correct: d
+    explanation: "C. K. Prahalad and Gary Hamel introduced it in their 1990 article on the core competence of the corporation."
+  - id: 5e350000-0015-4000-8000-000000000157
+    topic_id: b28024fa-c597-7d4b-81a7-28bd9186e132
+    difficulty: 2
+    stem: "Blue Ocean Strategy was written by:"
+    options:
+      - { id: a, text: "Kim and Mauborgne" }
+      - { id: b, text: "Porter and Kotler" }
+      - { id: c, text: "Mintzberg and Fayol" }
+      - { id: d, text: "Collins and Porras" }
+    correct: a
+    explanation: "W. Chan Kim and Renee Mauborgne argued for creating uncontested market space."
+  - id: 5e350000-0015-4000-8000-000000000158
+    topic_id: b28024fa-c597-7d4b-81a7-28bd9186e132
+    difficulty: 3
+    stem: "In Porter's value chain, which is a primary activity?"
+    options:
+      - { id: a, text: "Firm infrastructure" }
+      - { id: b, text: "Operations" }
+      - { id: c, text: "Human resource management" }
+      - { id: d, text: "Technology development" }
+    correct: b
+    explanation: "Primary activities are inbound logistics, operations, outbound logistics, marketing and sales, and service."
+  - id: 5e350000-0015-4000-8000-000000000159
+    topic_id: b28024fa-c597-7d4b-81a7-28bd9186e132
+    difficulty: 3
+    stem: "A 'cash cow' in the BCG matrix has:"
+    options:
+      - { id: a, text: "Low share in a high-growth market" }
+      - { id: b, text: "Low share in a low-growth market" }
+      - { id: c, text: "High share in a low-growth market" }
+      - { id: d, text: "High share in a high-growth market" }
+    correct: c
+    explanation: "Cash cows earn steady cash in mature markets and need little investment."
+  - id: 5e350000-0015-4000-8000-000000000160
+    topic_id: b28024fa-c597-7d4b-81a7-28bd9186e132
+    difficulty: 3
+    stem: "PESTLE analysis is used to study a firm's:"
+    options:
+      - { id: a, text: "Staff payroll" }
+      - { id: b, text: "Inventory levels" }
+      - { id: c, text: "Bank balances" }
+      - { id: d, text: "External macro environment" }
+    correct: d
+    explanation: "PESTLE covers political, economic, social, technological, legal and environmental factors outside the firm."
+  - id: 5e350000-0015-4000-8000-000000000161
+    topic_id: 8182bbaa-ef55-73c9-8351-eb80f9980dd9
+    difficulty: 1
+    stem: "The theory of cognitive dissonance in buying is associated with:"
+    options:
+      - { id: a, text: "Philip Kotler" }
+      - { id: b, text: "Michael Porter" }
+      - { id: c, text: "Abraham Maslow" }
+      - { id: d, text: "Leon Festinger" }
+    correct: d
+    explanation: "Festinger described the discomfort felt when beliefs and actions conflict, such as doubt after a costly purchase."
+  - id: 5e350000-0015-4000-8000-000000000162
+    topic_id: 8182bbaa-ef55-73c9-8351-eb80f9980dd9
+    difficulty: 1
+    stem: "In an organisational buying centre, the member who controls the flow of information is the:"
+    options:
+      - { id: a, text: "User" }
+      - { id: b, text: "Decider" }
+      - { id: c, text: "Gatekeeper" }
+      - { id: d, text: "Buyer" }
+    correct: c
+    explanation: "Gatekeepers, such as secretaries or purchasing staff, decide what information reaches other members."
+  - id: 5e350000-0015-4000-8000-000000000163
+    topic_id: 8182bbaa-ef55-73c9-8351-eb80f9980dd9
+    difficulty: 1
+    stem: "Demand for industrial goods is called derived demand because it depends on:"
+    options:
+      - { id: a, text: "Government orders only" }
+      - { id: b, text: "Demand for the consumer goods they help make" }
+      - { id: c, text: "Interest rates alone" }
+      - { id: d, text: "The weather" }
+    correct: b
+    explanation: "Steel buyers, for example, buy because consumers want cars and appliances."
+  - id: 5e350000-0015-4000-8000-000000000164
+    topic_id: 8182bbaa-ef55-73c9-8351-eb80f9980dd9
+    difficulty: 2
+    stem: "A straight rebuy in industrial buying is:"
+    options:
+      - { id: a, text: "A routine reorder of the same item from the same supplier" }
+      - { id: b, text: "A first-time purchase" }
+      - { id: c, text: "A change of all specifications" }
+      - { id: d, text: "A purchase after a tender for a new product" }
+    correct: a
+    explanation: "Straight rebuys need little new information because the buyer simply repeats an earlier order."
+  - id: 5e350000-0015-4000-8000-000000000165
+    topic_id: 8182bbaa-ef55-73c9-8351-eb80f9980dd9
+    difficulty: 2
+    stem: "The Howard-Sheth model is a model of:"
+    options:
+      - { id: a, text: "Pricing" }
+      - { id: b, text: "Distribution" }
+      - { id: c, text: "Advertising spend" }
+      - { id: d, text: "Buyer behaviour" }
+    correct: d
+    explanation: "John Howard and Jagdish Sheth proposed it to explain how buyers choose among brands."
+  - id: 5e350000-0015-4000-8000-000000000166
+    topic_id: 8182bbaa-ef55-73c9-8351-eb80f9980dd9
+    difficulty: 2
+    stem: "A group whose views a person uses as a guide for their own attitudes and behaviour is a:"
+    options:
+      - { id: a, text: "Target market" }
+      - { id: b, text: "Strategic alliance" }
+      - { id: c, text: "Reference group" }
+      - { id: d, text: "Buying syndicate" }
+    correct: c
+    explanation: "Reference groups, such as family and peers, shape what people buy."
+  - id: 5e350000-0015-4000-8000-000000000167
+    topic_id: 8182bbaa-ef55-73c9-8351-eb80f9980dd9
+    difficulty: 2
+    stem: "In Rogers' diffusion of innovations, 'innovators' make up about what share of adopters?"
+    options:
+      - { id: a, text: "16 per cent" }
+      - { id: b, text: "2.5 per cent" }
+      - { id: c, text: "34 per cent" }
+      - { id: d, text: "50 per cent" }
+    correct: b
+    explanation: "Rogers put innovators at 2.5 per cent, early adopters at 13.5 per cent, and the two majority groups at 34 per cent each."
+  - id: 5e350000-0015-4000-8000-000000000168
+    topic_id: 8182bbaa-ef55-73c9-8351-eb80f9980dd9
+    difficulty: 3
+    stem: "In the AIDA model of persuasion, the stage that follows Interest is:"
+    options:
+      - { id: a, text: "Desire" }
+      - { id: b, text: "Action" }
+      - { id: c, text: "Awareness" }
+      - { id: d, text: "Doubt" }
+    correct: a
+    explanation: "AIDA runs Attention, Interest, Desire, Action."
+  - id: 5e350000-0015-4000-8000-000000000169
+    topic_id: 8182bbaa-ef55-73c9-8351-eb80f9980dd9
+    difficulty: 3
+    stem: "Opinion leaders influence buying by:"
+    options:
+      - { id: a, text: "Setting government prices" }
+      - { id: b, text: "Printing the product labels" }
+      - { id: c, text: "Delivering the goods" }
+      - { id: d, text: "Informally affecting the attitudes and choices of others" }
+    correct: d
+    explanation: "Others in their group follow their advice or example on products they know well."
+  - id: 5e350000-0015-4000-8000-000000000170
+    topic_id: 8182bbaa-ef55-73c9-8351-eb80f9980dd9
+    difficulty: 3
+    stem: "A modified rebuy in industrial buying involves:"
+    options:
+      - { id: a, text: "No review of any kind" }
+      - { id: b, text: "A product the firm has never bought" }
+      - { id: c, text: "Changing specifications, price or suppliers for a regular purchase" }
+      - { id: d, text: "A purchase by a consumer" }
+    correct: c
+    explanation: "A modified rebuy sits between a straight rebuy and a new task, with some re-evaluation."
+  - id: 5e350000-0015-4000-8000-000000000171
+    topic_id: abba67ec-7742-72a7-8a02-e241bc7dbef4
+    difficulty: 1
+    stem: "The median of a data set is:"
+    options:
+      - { id: a, text: "The middle value when the data are arranged in order" }
+      - { id: b, text: "The most frequent value" }
+      - { id: c, text: "The sum of all values" }
+      - { id: d, text: "The difference of the highest and lowest values" }
+    correct: a
+    explanation: "Half the values lie below the median and half above it."
+  - id: 5e350000-0015-4000-8000-000000000172
+    topic_id: abba67ec-7742-72a7-8a02-e241bc7dbef4
+    difficulty: 1
+    stem: "In Management: The arithmetic mean of 2, 4, 6, 8 and 10 is:"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "6" }
+      - { id: c, text: "7" }
+      - { id: d, text: "30" }
+    correct: b
+    explanation: "The arithmetic mean is the sum divided by the count: (2 + 4 + 6 + 8 + 10) / 5 = 30 / 5 = 6."
+  - id: 5e350000-0015-4000-8000-000000000173
+    topic_id: abba67ec-7742-72a7-8a02-e241bc7dbef4
+    difficulty: 1
+    stem: "The square of the standard deviation is the:"
+    options:
+      - { id: a, text: "Mean" }
+      - { id: b, text: "Median" }
+      - { id: c, text: "Range" }
+      - { id: d, text: "Variance" }
+    correct: d
+    explanation: "Variance is the standard deviation squared."
+  - id: 5e350000-0015-4000-8000-000000000174
+    topic_id: abba67ec-7742-72a7-8a02-e241bc7dbef4
+    difficulty: 2
+    stem: "In Management: In a normal distribution, about what share of values lies within one standard deviation of the mean?"
+    options:
+      - { id: a, text: "50 per cent" }
+      - { id: b, text: "95 per cent" }
+      - { id: c, text: "68 per cent" }
+      - { id: d, text: "99.7 per cent" }
+    correct: c
+    explanation: "About 68 per cent lie within one SD, 95 per cent within two and 99.7 per cent within three."
+  - id: 5e350000-0015-4000-8000-000000000175
+    topic_id: abba67ec-7742-72a7-8a02-e241bc7dbef4
+    difficulty: 2
+    stem: "The correlation coefficient always lies between:"
+    options:
+      - { id: a, text: "-1 and +1" }
+      - { id: b, text: "0 and 100" }
+      - { id: c, text: "-10 and +10" }
+      - { id: d, text: "0 and infinity" }
+    correct: a
+    explanation: "A value of -1 is perfect negative and +1 perfect positive correlation."
+  - id: 5e350000-0015-4000-8000-000000000176
+    topic_id: abba67ec-7742-72a7-8a02-e241bc7dbef4
+    difficulty: 2
+    stem: "The coefficient of variation is:"
+    options:
+      - { id: a, text: "Mean divided by standard deviation" }
+      - { id: b, text: "Standard deviation divided by mean, times 100" }
+      - { id: c, text: "Variance times mean" }
+      - { id: d, text: "Range divided by median" }
+    correct: b
+    explanation: "It expresses spread as a percentage of the mean, allowing comparison across data sets."
+  - id: 5e350000-0015-4000-8000-000000000177
+    topic_id: abba67ec-7742-72a7-8a02-e241bc7dbef4
+    difficulty: 2
+    stem: "The Laspeyres price index uses weights from the:"
+    options:
+      - { id: a, text: "Current year quantities" }
+      - { id: b, text: "Average of all years" }
+      - { id: c, text: "Median year" }
+      - { id: d, text: "Base year quantities" }
+    correct: d
+    explanation: "Laspeyres keeps base-year quantities fixed, while Paasche uses current-year quantities."
+  - id: 5e350000-0015-4000-8000-000000000178
+    topic_id: abba67ec-7742-72a7-8a02-e241bc7dbef4
+    difficulty: 3
+    stem: "A t-test for independent samples is used to compare the means of:"
+    options:
+      - { id: a, text: "Three or more groups" }
+      - { id: b, text: "Two ratios" }
+      - { id: c, text: "Two groups" }
+      - { id: d, text: "A mean and a median" }
+    correct: c
+    explanation: "The independent-samples t-test compares the means of two unrelated groups."
+  - id: 5e350000-0015-4000-8000-000000000179
+    topic_id: abba67ec-7742-72a7-8a02-e241bc7dbef4
+    difficulty: 3
+    stem: "The Poisson distribution is used to model:"
+    options:
+      - { id: a, text: "The number of events in a fixed interval of time or space" }
+      - { id: b, text: "Heights of adults" }
+      - { id: c, text: "Time between prices" }
+      - { id: d, text: "Ranks of items" }
+    correct: a
+    explanation: "It describes counts of rare, independent events, such as calls arriving per hour."
+  - id: 5e350000-0015-4000-8000-000000000180
+    topic_id: abba67ec-7742-72a7-8a02-e241bc7dbef4
+    difficulty: 3
+    stem: "Analysis of variance (ANOVA) is used to compare the means of:"
+    options:
+      - { id: a, text: "Exactly two groups" }
+      - { id: b, text: "Three or more groups" }
+      - { id: c, text: "Medians only" }
+      - { id: d, text: "Two proportions" }
+    correct: b
+    explanation: "ANOVA tests whether group means differ by comparing between-group and within-group variance."
+  - id: 5e350000-0015-4000-8000-000000000181
+    topic_id: 8493f191-e654-7a65-8f7e-a3311ac939ca
+    difficulty: 1
+    stem: "The theory of comparative advantage was developed by:"
+    options:
+      - { id: a, text: "Adam Smith" }
+      - { id: b, text: "Karl Marx" }
+      - { id: c, text: "David Ricardo" }
+      - { id: d, text: "John Keynes" }
+    correct: c
+    explanation: "Ricardo showed that countries gain from trade by specialising in goods they produce at lower opportunity cost."
+  - id: 5e350000-0015-4000-8000-000000000182
+    topic_id: 8493f191-e654-7a65-8f7e-a3311ac939ca
+    difficulty: 1
+    stem: "The World Trade Organization was established in:"
+    options:
+      - { id: a, text: "1995" }
+      - { id: b, text: "1947" }
+      - { id: c, text: "1991" }
+      - { id: d, text: "2001" }
+    correct: a
+    explanation: "The WTO began on 1 January 1995 and replaced the GATT as an organisation."
+  - id: 5e350000-0015-4000-8000-000000000183
+    topic_id: 8493f191-e654-7a65-8f7e-a3311ac939ca
+    difficulty: 1
+    stem: "The theory of absolute advantage in trade is associated with:"
+    options:
+      - { id: a, text: "David Ricardo" }
+      - { id: b, text: "Raymond Vernon" }
+      - { id: c, text: "John Dunning" }
+      - { id: d, text: "Adam Smith" }
+    correct: d
+    explanation: "Adam Smith argued that a country should export goods it can make with fewer resources than others."
+  - id: 5e350000-0015-4000-8000-000000000184
+    topic_id: 8493f191-e654-7a65-8f7e-a3311ac939ca
+    difficulty: 2
+    stem: "The international product life cycle theory was put forward by:"
+    options:
+      - { id: a, text: "Michael Porter" }
+      - { id: b, text: "Raymond Vernon" }
+      - { id: c, text: "Geert Hofstede" }
+      - { id: d, text: "Eli Heckscher" }
+    correct: b
+    explanation: "Vernon (1966) said products move through introduction, growth, maturity and decline, with production shifting across countries."
+  - id: 5e350000-0015-4000-8000-000000000185
+    topic_id: 8493f191-e654-7a65-8f7e-a3311ac939ca
+    difficulty: 2
+    stem: "Dunning's eclectic paradigm explains foreign direct investment through:"
+    options:
+      - { id: a, text: "Exchange rates alone" }
+      - { id: b, text: "Tariffs alone" }
+      - { id: c, text: "Ownership, location and internalisation advantages" }
+      - { id: d, text: "Culture and language" }
+    correct: c
+    explanation: "The OLI framework says firms invest abroad when all three kinds of advantage are present."
+  - id: 5e350000-0015-4000-8000-000000000186
+    topic_id: 8493f191-e654-7a65-8f7e-a3311ac939ca
+    difficulty: 2
+    stem: "The Bretton Woods conference of 1944 led to the creation of:"
+    options:
+      - { id: a, text: "The IMF and the World Bank" }
+      - { id: b, text: "The WTO" }
+      - { id: c, text: "The European Union" }
+      - { id: d, text: "OPEC" }
+    correct: a
+    explanation: "The conference set up the International Monetary Fund and the International Bank for Reconstruction and Development."
+  - id: 5e350000-0015-4000-8000-000000000187
+    topic_id: 8493f191-e654-7a65-8f7e-a3311ac939ca
+    difficulty: 2
+    stem: "A tariff is a:"
+    options:
+      - { id: a, text: "Ban on exports" }
+      - { id: b, text: "Subsidy to exporters" }
+      - { id: c, text: "Quota on foreign labour" }
+      - { id: d, text: "Tax on imported goods" }
+    correct: d
+    explanation: "A tariff raises the price of imports to protect domestic producers or earn revenue."
+  - id: 5e350000-0015-4000-8000-000000000188
+    topic_id: 8493f191-e654-7a65-8f7e-a3311ac939ca
+    difficulty: 3
+    stem: "Dumping in international trade means selling goods abroad:"
+    options:
+      - { id: a, text: "At a higher price than at home" }
+      - { id: b, text: "Only in bulk" }
+      - { id: c, text: "At a price below the normal value in the home market or below cost" }
+      - { id: d, text: "Through a state agency" }
+    correct: c
+    explanation: "Dumping can injure producers in the importing country and may attract anti-dumping duties."
+  - id: 5e350000-0015-4000-8000-000000000189
+    topic_id: 8493f191-e654-7a65-8f7e-a3311ac939ca
+    difficulty: 3
+    stem: "The Foreign Exchange Management Act (FEMA) in India was enacted in 1999 and replaced:"
+    options:
+      - { id: a, text: "MRTP Act" }
+      - { id: b, text: "SEBI Act" }
+      - { id: c, text: "Companies Act, 1956" }
+      - { id: d, text: "FERA" }
+    correct: d
+    explanation: "FEMA replaced the stricter Foreign Exchange Regulation Act, 1973."
+  - id: 5e350000-0015-4000-8000-000000000190
+    topic_id: 8493f191-e654-7a65-8f7e-a3311ac939ca
+    difficulty: 3
+    stem: "The Heckscher-Ohlin theory explains trade patterns by differences in:"
+    options:
+      - { id: a, text: "Factor endowments of countries" }
+      - { id: b, text: "National languages" }
+      - { id: c, text: "Currency colours" }
+      - { id: d, text: "Time zones" }
+    correct: a
+    explanation: "A country tends to export goods that use intensively the factor it has in abundance."
+  - id: 5e350000-0015-4000-8000-000000000191
+    topic_id: 9fc61f5e-ec33-7d97-80ec-2bb6a2489d9e
+    difficulty: 1
+    stem: "Which economist stressed innovation as the central function of the entrepreneur?"
+    options:
+      - { id: a, text: "Adam Smith" }
+      - { id: b, text: "Joseph Schumpeter" }
+      - { id: c, text: "John Keynes" }
+      - { id: d, text: "Alfred Marshall" }
+    correct: b
+    explanation: "Schumpeter described the entrepreneur as an innovator who brings new combinations into the economy."
+  - id: 5e350000-0015-4000-8000-000000000192
+    topic_id: 9fc61f5e-ec33-7d97-80ec-2bb6a2489d9e
+    difficulty: 1
+    stem: "McClelland linked entrepreneurial success to a high need for:"
+    options:
+      - { id: a, text: "Security" }
+      - { id: b, text: "Affiliation" }
+      - { id: c, text: "Achievement" }
+      - { id: d, text: "Rest" }
+    correct: c
+    explanation: "David McClelland's n-Ach describes the drive to meet moderately hard goals through one's own effort."
+  - id: 5e350000-0015-4000-8000-000000000193
+    topic_id: 9fc61f5e-ec33-7d97-80ec-2bb6a2489d9e
+    difficulty: 1
+    stem: "An intrapreneur is a person who:"
+    options:
+      - { id: a, text: "Acts in an entrepreneurial way inside an existing organisation" }
+      - { id: b, text: "Starts a business abroad" }
+      - { id: c, text: "Lends money to start-ups" }
+      - { id: d, text: "Audits a firm" }
+    correct: a
+    explanation: "Intrapreneurs drive new ideas and ventures within a company."
+  - id: 5e350000-0015-4000-8000-000000000194
+    topic_id: 9fc61f5e-ec33-7d97-80ec-2bb6a2489d9e
+    difficulty: 2
+    stem: "The Startup India initiative was launched in:"
+    options:
+      - { id: a, text: "2005" }
+      - { id: b, text: "2010" }
+      - { id: c, text: "2014" }
+      - { id: d, text: "2016" }
+    correct: d
+    explanation: "Startup India was launched in January 2016."
+  - id: 5e350000-0015-4000-8000-000000000196
+    topic_id: 9fc61f5e-ec33-7d97-80ec-2bb6a2489d9e
+    difficulty: 2
+    stem: "Venture capital is mainly provided to businesses that are:"
+    options:
+      - { id: a, text: "Old and stable" }
+      - { id: b, text: "Government-owned" }
+      - { id: c, text: "Early-stage with high growth potential and high risk" }
+      - { id: d, text: "In liquidation" }
+    correct: c
+    explanation: "Venture investors take equity in young firms in return for a share of possible high returns."
+  - id: 5e350000-0015-4000-8000-000000000197
+    topic_id: 9fc61f5e-ec33-7d97-80ec-2bb6a2489d9e
+    difficulty: 2
+    stem: "A business incubator mainly:"
+    options:
+      - { id: a, text: "Supports new ventures with space, mentoring and networks" }
+      - { id: b, text: "Collects taxes" }
+      - { id: c, text: "Rates credit" }
+      - { id: d, text: "Audits listed firms" }
+    correct: a
+    explanation: "Incubators help young firms survive their early stages."
+  - id: 5e350000-0015-4000-8000-000000000198
+    topic_id: 9fc61f5e-ec33-7d97-80ec-2bb6a2489d9e
+    difficulty: 3
+    stem: "The Stand-Up India scheme (2016) is aimed at promoting entrepreneurship among:"
+    options:
+      - { id: a, text: "Government officers" }
+      - { id: b, text: "Large corporations" }
+      - { id: c, text: "Foreign investors" }
+      - { id: d, text: "Scheduled Caste, Scheduled Tribe and women entrepreneurs" }
+    correct: d
+    explanation: "It facilitates bank loans for greenfield enterprises set up by SC, ST and women borrowers."
+  - id: 5e350000-0015-4000-8000-000000000199
+    topic_id: 9fc61f5e-ec33-7d97-80ec-2bb6a2489d9e
+    difficulty: 3
+    stem: "Bootstrapping in entrepreneurship means:"
+    options:
+      - { id: a, text: "Relying on venture capital alone" }
+      - { id: b, text: "Starting and growing a business with the founder's own resources and revenue" }
+      - { id: c, text: "Listing on a stock exchange" }
+      - { id: d, text: "Merging with a rival" }
+    correct: b
+    explanation: "Bootstrapped firms avoid outside investors and fund growth from savings and sales."
+  - id: 5e350000-0015-4000-8000-000000000200
+    topic_id: 9fc61f5e-ec33-7d97-80ec-2bb6a2489d9e
+    difficulty: 3
+    stem: "The loan categories under the Pradhan Mantri MUDRA Yojana are:"
+    options:
+      - { id: a, text: "Gold, Silver and Bronze" }
+      - { id: b, text: "Basic, Standard and Premium" }
+      - { id: c, text: "Shishu, Kishor and Tarun" }
+      - { id: d, text: "Micro, Mini and Mega" }
+    correct: c
+    explanation: "MUDRA loans are grouped by stage of the business as Shishu, Kishor and Tarun."

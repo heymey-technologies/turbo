@@ -1,0 +1,728 @@
+set: r25-env-csat-defence-2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  # ---------------------------------------------------------------- CSAT: Basic numeracy (basics)
+  - topic_id: d8f58070-3183-7a96-88e0-52c115fa03ff
+    difficulty: 2
+    stem: "What is the LCM of 12, 18 and 30?"
+    options:
+      - { id: a, text: "90" }
+      - { id: b, text: "120" }
+      - { id: c, text: "180" }
+      - { id: d, text: "360" }
+    correct: c
+    explanation: "12 = 2² × 3, 18 = 2 × 3² and 30 = 2 × 3 × 5. Take the highest power of each prime: 2² × 3² × 5 = 180."
+  - topic_id: d8f58070-3183-7a96-88e0-52c115fa03ff
+    difficulty: 2
+    stem: "What is the HCF of 84 and 126?"
+    options:
+      - { id: a, text: "14" }
+      - { id: b, text: "21" }
+      - { id: c, text: "28" }
+      - { id: d, text: "42" }
+    correct: d
+    explanation: "84 = 2² × 3 × 7 and 126 = 2 × 3² × 7. The common part is 2 × 3 × 7 = 42."
+  - topic_id: d8f58070-3183-7a96-88e0-52c115fa03ff
+    difficulty: 3
+    stem: "The average of five numbers is 20. When one number is removed, the average of the remaining four is 18. Which number was removed?"
+    options:
+      - { id: a, text: "22" }
+      - { id: b, text: "24" }
+      - { id: c, text: "26" }
+      - { id: d, text: "28" }
+    correct: d
+    explanation: "Total of five numbers = 5 × 20 = 100. Total of four = 4 × 18 = 72. The removed number is 100 − 72 = 28."
+  - topic_id: d8f58070-3183-7a96-88e0-52c115fa03ff
+    difficulty: 2
+    stem: "Which of these numbers is divisible by 9?"
+    options:
+      - { id: a, text: "4,527" }
+      - { id: b, text: "3,215" }
+      - { id: c, text: "6,014" }
+      - { id: d, text: "7,342" }
+    correct: a
+    explanation: "A number is divisible by 9 when its digit sum is. 4 + 5 + 2 + 7 = 18, which is divisible by 9. The other digit sums are 11, 11 and 16."
+  - topic_id: d8f58070-3183-7a96-88e0-52c115fa03ff
+    difficulty: 2
+    stem: "₹1,200 is divided between two people in the ratio 3 : 5. What is the larger share?"
+    options:
+      - { id: a, text: "₹450" }
+      - { id: b, text: "₹600" }
+      - { id: c, text: "₹720" }
+      - { id: d, text: "₹750" }
+    correct: d
+    explanation: "There are 3 + 5 = 8 parts, so one part is ₹150. The larger share is 5 × 150 = ₹750."
+  - topic_id: d8f58070-3183-7a96-88e0-52c115fa03ff
+    difficulty: 1
+    stem: "A speed of 72 km/h is equal to how many metres per second?"
+    options:
+      - { id: a, text: "20" }
+      - { id: b, text: "18" }
+      - { id: c, text: "22" }
+      - { id: d, text: "25" }
+    correct: a
+    explanation: "To convert km/h to m/s, multiply by 5/18. 72 × 5/18 = 20 m/s."
+  - topic_id: d8f58070-3183-7a96-88e0-52c115fa03ff
+    difficulty: 2
+    stem: "What is the simple interest on ₹5,000 at 8% per year for 3 years?"
+    options:
+      - { id: a, text: "₹1,000" }
+      - { id: b, text: "₹1,200" }
+      - { id: c, text: "₹1,240" }
+      - { id: d, text: "₹1,400" }
+    correct: b
+    explanation: "Simple interest = P × R × T / 100 = 5,000 × 8 × 3 / 100 = ₹1,200."
+  - topic_id: d8f58070-3183-7a96-88e0-52c115fa03ff
+    difficulty: 3
+    stem: "What is the compound interest on ₹10,000 at 10% per year for 2 years, compounded annually?"
+    options:
+      - { id: a, text: "₹2,000" }
+      - { id: b, text: "₹2,050" }
+      - { id: c, text: "₹2,100" }
+      - { id: d, text: "₹2,200" }
+    correct: c
+    explanation: "After year 1 the amount is ₹11,000; after year 2 it is ₹12,100. Compound interest = 12,100 − 10,000 = ₹2,100."
+  - topic_id: d8f58070-3183-7a96-88e0-52c115fa03ff
+    difficulty: 3
+    stem: "The price of sugar rises by 25%. By what percentage must a family cut its consumption to keep its spending on sugar the same?"
+    options:
+      - { id: a, text: "20%" }
+      - { id: b, text: "25%" }
+      - { id: c, text: "15%" }
+      - { id: d, text: "22.5%" }
+    correct: a
+    explanation: "New price is 1.25 times the old, so consumption must become 1/1.25 = 0.8 of the old. That is a cut of 20%, not 25%."
+  - topic_id: d8f58070-3183-7a96-88e0-52c115fa03ff
+    difficulty: 3
+    stem: "A can finish a job in 12 days and B can finish it in 18 days. Working together, how long will they take?"
+    options:
+      - { id: a, text: "6.5 days" }
+      - { id: b, text: "7.5 days" }
+      - { id: c, text: "7.2 days" }
+      - { id: d, text: "8 days" }
+    correct: c
+    explanation: "Work per day together = 1/12 + 1/18 = 3/36 + 2/36 = 5/36. Time = 36/5 = 7.2 days."
+  - topic_id: d8f58070-3183-7a96-88e0-52c115fa03ff
+    difficulty: 4
+    stem: "What is the unit digit of 7²³?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "3" }
+      - { id: c, text: "7" }
+      - { id: d, text: "9" }
+    correct: b
+    explanation: "Unit digits of powers of 7 repeat in a cycle of four: 7, 9, 3, 1. 23 leaves remainder 3 when divided by 4, so the unit digit is the third in the cycle, 3."
+
+  # ---------------------------------------------------------------- CSAT: Comprehension (basics)
+  - topic_id: 660439a6-2a07-7543-8cf0-734e9e80f088
+    difficulty: 2
+    stem: "Read the passage and answer the question. Passage: Village tanks in many dry districts once stored monsoon rain for the whole year. Families shared the work of removing silt from them before each rainy season. When this shared work stopped, silt built up, the tanks held less water, and wells nearby began to dry up earlier in summer. Question: Which of the following is the most logical inference from the passage?"
+    options:
+      - { id: a, text: "Shared upkeep of the tanks helped keep nearby wells supplied" }
+      - { id: b, text: "Monsoon rainfall in dry districts has fallen over the years" }
+      - { id: c, text: "Wells are a more reliable water source than tanks" }
+      - { id: d, text: "Removing silt from tanks lowers the level of groundwater" }
+    correct: a
+    explanation: "The passage links the end of shared desilting to less stored water and wells drying earlier. It says nothing about rainfall changing, and option d contradicts it."
+  - topic_id: 660439a6-2a07-7543-8cf0-734e9e80f088
+    difficulty: 2
+    stem: "Read the passage and answer the question. Passage: A city library kept its reading hall open until midnight during the examination season. Late-evening visits rose sharply, mostly by students who said their homes were too crowded to study in. After the season ended, late visits fell back to their usual level. Question: What does the passage best suggest?"
+    options:
+      - { id: a, text: "Many students used the library mainly as a quiet place to study for exams" }
+      - { id: b, text: "Students prefer studying in libraries to studying at home at all times" }
+      - { id: c, text: "The library should close earlier now that the season has ended" }
+      - { id: d, text: "Crowded homes are the main cause of poor examination results" }
+    correct: a
+    explanation: "Visits rose only during exams and students gave crowded homes as the reason, so they needed quiet study space. Option b says 'at all times', which the drop after the season rules out."
+  - topic_id: 660439a6-2a07-7543-8cf0-734e9e80f088
+    difficulty: 1
+    stem: "Read the passage and answer the question. Passage: Mangroves grow where rivers meet the sea. Their tangled roots trap mud, slow down waves and shelter young fish. Coastal villages behind healthy mangroves often suffer less damage when cyclones strike. Question: The passage mainly conveys that:"
+    options:
+      - { id: a, text: "Mangroves are useful only to the fishing community" }
+      - { id: b, text: "Cyclones on the coast are becoming stronger each year" }
+      - { id: c, text: "Mangroves protect coasts and support marine life" }
+      - { id: d, text: "Rivers carry too much mud into the sea" }
+    correct: c
+    explanation: "Every sentence points to two benefits: shelter for fish and protection of villages from waves and cyclones. The passage does not discuss cyclone trends."
+  - topic_id: 660439a6-2a07-7543-8cf0-734e9e80f088
+    difficulty: 3
+    stem: "Read the passage and answer the question. Passage: The district office has decided to send examination results to parents by text message instead of printing notices, so that every parent receives the result on the same day. Question: Which assumption does this decision rest on?"
+    options:
+      - { id: a, text: "Parents usually dislike reading printed notices" }
+      - { id: b, text: "Most parents can receive text messages on a phone" }
+      - { id: c, text: "Printing notices is not allowed by the rules" }
+      - { id: d, text: "Results will improve when sent by text message" }
+    correct: b
+    explanation: "The plan works only if parents have phones that receive text messages. Nothing in the decision depends on parents disliking paper or on the rules."
+  - topic_id: 660439a6-2a07-7543-8cf0-734e9e80f088
+    difficulty: 3
+    stem: "Read the passage and answer the question. Passage: Some people treat a high score as proof of learning. But a score records what a student could recall on one morning. Real learning shows when a student can use an idea in a new situation, months later. Question: The author would most likely agree that:"
+    options:
+      - { id: a, text: "Marks in examinations have no value at all" }
+      - { id: b, text: "All examinations should be abolished" }
+      - { id: c, text: "Using an idea later is a better sign of learning than one score" }
+      - { id: d, text: "Students forget everything soon after examinations" }
+    correct: c
+    explanation: "The author contrasts recall on one day with applying ideas later and values the second. The author limits what a score shows but does not call marks worthless or ask to end exams."
+  - topic_id: 660439a6-2a07-7543-8cf0-734e9e80f088
+    difficulty: 1
+    stem: "Read the passage and answer the question. Passage: The new rule was meant to curb the dumping of waste into the canal. Within a year, the water was visibly cleaner. Question: As used in the passage, the word 'curb' most nearly means:"
+    options:
+      - { id: a, text: "Encourage" }
+      - { id: b, text: "Restrain" }
+      - { id: c, text: "Measure" }
+      - { id: d, text: "Record" }
+    correct: b
+    explanation: "The rule aimed to reduce dumping, and the cleaner water confirms it. To curb something is to hold it back or restrain it."
+  - topic_id: 660439a6-2a07-7543-8cf0-734e9e80f088
+    difficulty: 2
+    stem: "Read the passage and answer the question. Passage: Solar pumps let farmers irrigate during the day without buying diesel. However, they cost more to install, and a pump runs only while the sun shines, so farmers often need a storage tank to water their fields in the evening. Question: According to the passage, why might a farmer with a solar pump need a storage tank?"
+    options:
+      - { id: a, text: "To store diesel as a backup fuel" }
+      - { id: b, text: "To keep the solar panels cool" }
+      - { id: c, text: "Because the pump works only in sunlight" }
+      - { id: d, text: "Because canals run dry in the evening" }
+    correct: c
+    explanation: "The passage states that the pump runs only while the sun shines, so water must be stored for evening use."
+  - topic_id: 660439a6-2a07-7543-8cf0-734e9e80f088
+    difficulty: 2
+    stem: "Read the passage and answer the question. Passage: In a hill town, the number of tourists doubles in the summer months. Shops and hotels earn most of their yearly income during these months, but the water supply runs short and the roads become crowded. Question: Which of the following is NOT supported by the passage?"
+    options:
+      - { id: a, text: "Shops and hotels earn most of their income in summer" }
+      - { id: b, text: "The town's water supply runs short in summer" }
+      - { id: c, text: "The town's roads become crowded in summer" }
+      - { id: d, text: "Tourists are causing the hills to lose their forests" }
+    correct: d
+    explanation: "The passage mentions income, water and roads, but says nothing about forests. Options a, b and c restate the passage."
+  - topic_id: 660439a6-2a07-7543-8cf0-734e9e80f088
+    difficulty: 3
+    stem: "Read the passage and answer the question. Passage: A school began serving breakfast to all its students. Over the next term, fewer students arrived late, and teachers reported that fewer children seemed sleepy in the first class. Question: Which is the most reasonable conclusion?"
+    options:
+      - { id: a, text: "Hunger was the only reason students arrived late" }
+      - { id: b, text: "Breakfast seems to have helped punctuality and attention" }
+      - { id: c, text: "Teachers exaggerated the change in their reports" }
+      - { id: d, text: "Students who eat at home pay less attention in class" }
+    correct: b
+    explanation: "Both changes followed the breakfast scheme, so a cautious link is reasonable. Option a goes too far with 'only', and nothing supports c or d."
+  - topic_id: 660439a6-2a07-7543-8cf0-734e9e80f088
+    difficulty: 3
+    stem: "Read the passage and answer the question. Passage: Saving water at home is often discussed, but agriculture uses most of the fresh water drawn in India. Small changes in how crops are watered, such as drip systems, can therefore save far more water than shorter showers. Question: What is the crux of the passage?"
+    options:
+      - { id: a, text: "Households waste the largest share of water in India" }
+      - { id: b, text: "Drip irrigation systems cost too much for farmers" }
+      - { id: c, text: "Every home should cut the length of its showers" }
+      - { id: d, text: "Better irrigation can save more water than home measures" }
+    correct: d
+    explanation: "The passage argues that because farming uses most water, improving irrigation saves more than household steps. Option a contradicts it, and cost is never mentioned."
+  - topic_id: 660439a6-2a07-7543-8cf0-734e9e80f088
+    difficulty: 3
+    stem: "Read the passage and answer the question. Passage: Since a new bridge opened, travel between two towns takes forty minutes instead of two hours. Shopkeepers in the smaller town now expect more customers from the larger town. Question: The shopkeepers are assuming that:"
+    options:
+      - { id: a, text: "Shorter travel time will bring more visitors from the larger town" }
+      - { id: b, text: "The new bridge will be closed for repairs very soon" }
+      - { id: c, text: "Prices in the larger town are about to fall sharply" }
+      - { id: d, text: "The larger town has no shops of its own at present" }
+    correct: a
+    explanation: "Their expectation of more customers depends on people using the quicker route to come and shop. The other options are not needed for that expectation, and b would work against it."
+  - topic_id: 660439a6-2a07-7543-8cf0-734e9e80f088
+    difficulty: 4
+    stem: "Read the passage and answer the question. Passage: A town planted 10,000 trees last year. This summer was cooler than the last. The town council claims that the new trees cooled the town. Question: Which of the following, if true, most weakens the council's claim?"
+    options:
+      - { id: a, text: "Trees planted in towns need regular watering in summer" }
+      - { id: b, text: "The council spent a large part of its budget on planting" }
+      - { id: c, text: "Residents said they liked the new trees along the roads" }
+      - { id: d, text: "Nearby towns that planted no trees also had a cooler summer" }
+    correct: d
+    explanation: "If towns without new trees cooled just as much, something else, such as the regional weather, explains the change. The other options do not touch the cause of the cooling."
+
+  # ---------------------------------------------------------------- CSAT: Logical reasoning and analytical ability (core)
+  - topic_id: 666a3c7b-af02-7d86-8b27-baedeb1ea33c
+    difficulty: 2
+    stem: "Statements: All pens are tools. All tools are useful. Conclusions: I. All pens are useful. II. Some useful things are pens. Which conclusion(s) follow?"
+    options:
+      - { id: a, text: "Only I follows" }
+      - { id: b, text: "Only II follows" }
+      - { id: c, text: "Both I and II follow" }
+      - { id: d, text: "Neither I nor II follows" }
+    correct: c
+    explanation: "Pens sit inside tools, and tools sit inside useful things, so all pens are useful (I). Since pens exist within useful things, some useful things are pens (II)."
+  - topic_id: 666a3c7b-af02-7d86-8b27-baedeb1ea33c
+    difficulty: 3
+    stem: "Statements: Some cats are dogs. No dog is a rat. Conclusions: I. Some cats are not rats. II. No cat is a rat. Which conclusion(s) follow?"
+    options:
+      - { id: a, text: "Only I follows" }
+      - { id: b, text: "Only II follows" }
+      - { id: c, text: "Both I and II follow" }
+      - { id: d, text: "Neither I nor II follows" }
+    correct: a
+    explanation: "The cats that are dogs cannot be rats, so some cats are not rats (I). Other cats may or may not be rats, so II is not certain."
+  - topic_id: 666a3c7b-af02-7d86-8b27-baedeb1ea33c
+    difficulty: 1
+    stem: "What comes next in the series: 2, 6, 12, 20, 30, ?"
+    options:
+      - { id: a, text: "40" }
+      - { id: b, text: "42" }
+      - { id: c, text: "44" }
+      - { id: d, text: "48" }
+    correct: b
+    explanation: "The differences are 4, 6, 8, 10, so the next difference is 12 and 30 + 12 = 42. Each term is also n × (n + 1)."
+  - topic_id: 666a3c7b-af02-7d86-8b27-baedeb1ea33c
+    difficulty: 1
+    stem: "If CAT is written as DBU in a code, how is DOG written in the same code?"
+    options:
+      - { id: a, text: "CNF" }
+      - { id: b, text: "EOH" }
+      - { id: c, text: "FQI" }
+      - { id: d, text: "EPH" }
+    correct: d
+    explanation: "Each letter moves one place forward: C→D, A→B, T→U. So D→E, O→P, G→H, giving EPH."
+  - topic_id: 666a3c7b-af02-7d86-8b27-baedeb1ea33c
+    difficulty: 2
+    stem: "Pointing to a man, Meena says, 'He is the son of my grandfather's only son.' How is the man related to Meena?"
+    options:
+      - { id: a, text: "Cousin" }
+      - { id: b, text: "Uncle" }
+      - { id: c, text: "Brother" }
+      - { id: d, text: "Nephew" }
+    correct: c
+    explanation: "Her grandfather's only son is her father. The son of her father is her brother."
+  - topic_id: 666a3c7b-af02-7d86-8b27-baedeb1ea33c
+    difficulty: 2
+    stem: "A man walks 5 km north, turns right and walks 3 km, then turns right again and walks 5 km. Where is he now with respect to his starting point?"
+    options:
+      - { id: a, text: "3 km east" }
+      - { id: b, text: "3 km west" }
+      - { id: c, text: "5 km north" }
+      - { id: d, text: "8 km east" }
+    correct: a
+    explanation: "North 5 km, right turn means east 3 km, another right turn means south 5 km. The north and south walks cancel, leaving him 3 km east."
+  - topic_id: 666a3c7b-af02-7d86-8b27-baedeb1ea33c
+    difficulty: 4
+    stem: "Five friends P, Q, R, S and T sit in a row facing north. R sits at the left end and T at the right end. Q sits immediately to the right of P. S does not sit next to R. Who sits in the middle?"
+    options:
+      - { id: a, text: "P" }
+      - { id: b, text: "Q" }
+      - { id: c, text: "S" }
+      - { id: d, text: "T" }
+    correct: b
+    explanation: "Seats 2 to 4 hold P, Q and S, with Q just right of P. S cannot be in seat 2 (next to R), so the order is R, P, Q, S, T. Q is in the middle."
+  - topic_id: 666a3c7b-af02-7d86-8b27-baedeb1ea33c
+    difficulty: 3
+    stem: "If it rains, the match is cancelled. The match was not cancelled. Which conclusion is valid?"
+    options:
+      - { id: a, text: "It rained" }
+      - { id: b, text: "It did not rain" }
+      - { id: c, text: "The match was played in the rain" }
+      - { id: d, text: "Nothing can be concluded" }
+    correct: b
+    explanation: "If rain always leads to cancellation, then no cancellation means there was no rain. This is reasoning from the contrapositive."
+  - topic_id: 666a3c7b-af02-7d86-8b27-baedeb1ea33c
+    difficulty: 3
+    stem: "What is the angle between the hour and minute hands of a clock at 3:40?"
+    options:
+      - { id: a, text: "120°" }
+      - { id: b, text: "140°" }
+      - { id: c, text: "150°" }
+      - { id: d, text: "130°" }
+    correct: d
+    explanation: "Angle = |30 × H − 5.5 × M| = |30 × 3 − 5.5 × 40| = |90 − 220| = 130°."
+  - topic_id: 666a3c7b-af02-7d86-8b27-baedeb1ea33c
+    difficulty: 3
+    stem: "1 January of a leap year falls on a Monday. On which day will 1 January of the next year fall?"
+    options:
+      - { id: a, text: "Monday" }
+      - { id: b, text: "Tuesday" }
+      - { id: c, text: "Thursday" }
+      - { id: d, text: "Wednesday" }
+    correct: d
+    explanation: "A leap year has 366 days, which is 52 weeks and 2 extra days. Monday moves forward two days to Wednesday."
+  - topic_id: 666a3c7b-af02-7d86-8b27-baedeb1ea33c
+    difficulty: 2
+    stem: "Find the odd one out: 121, 169, 210, 196"
+    options:
+      - { id: a, text: "121" }
+      - { id: b, text: "169" }
+      - { id: c, text: "210" }
+      - { id: d, text: "196" }
+    correct: c
+    explanation: "121 = 11², 169 = 13² and 196 = 14² are perfect squares. 210 is not."
+  - topic_id: 666a3c7b-af02-7d86-8b27-baedeb1ea33c
+    difficulty: 3
+    stem: "In a group of 60 people, 35 speak Hindi and 30 speak English. Everyone speaks at least one of the two. How many speak both?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "10" }
+      - { id: c, text: "15" }
+      - { id: d, text: "25" }
+    correct: a
+    explanation: "Hindi + English − both = total, so 35 + 30 − both = 60. Both = 5."
+
+  # ---------------------------------------------------------------- CSAT: General mental ability (core)
+  - topic_id: 413b35e0-60ab-7650-8179-9a6b0ffa6a27
+    difficulty: 1
+    stem: "What comes next: 3, 9, 27, 81, ?"
+    options:
+      - { id: a, text: "162" }
+      - { id: b, text: "243" }
+      - { id: c, text: "324" }
+      - { id: d, text: "729" }
+    correct: b
+    explanation: "Each term is three times the previous one, so 81 × 3 = 243."
+  - topic_id: 413b35e0-60ab-7650-8179-9a6b0ffa6a27
+    difficulty: 2
+    stem: "At a meeting, each of 10 people shakes hands once with every other person. How many handshakes take place?"
+    options:
+      - { id: a, text: "45" }
+      - { id: b, text: "50" }
+      - { id: c, text: "90" }
+      - { id: d, text: "100" }
+    correct: a
+    explanation: "Each handshake is a pair of people. The number of pairs from 10 is 10 × 9 / 2 = 45. Counting 10 × 9 = 90 counts every handshake twice."
+  - topic_id: 413b35e0-60ab-7650-8179-9a6b0ffa6a27
+    difficulty: 3
+    stem: "5 machines make 5 items in 5 minutes. How many minutes will 100 machines take to make 100 items?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "5" }
+      - { id: c, text: "20" }
+      - { id: d, text: "100" }
+    correct: b
+    explanation: "Each machine makes one item in 5 minutes. 100 machines working together make 100 items in the same 5 minutes."
+  - topic_id: 413b35e0-60ab-7650-8179-9a6b0ffa6a27
+    difficulty: 3
+    stem: "How many times do the hour hand and the minute hand of a clock coincide in 12 hours?"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "12" }
+      - { id: c, text: "24" }
+      - { id: d, text: "11" }
+    correct: d
+    explanation: "The hands meet about every 65 5/11 minutes, which gives 11 meetings in 12 hours. Between 11 and 1 o'clock they meet only once, at 12."
+  - topic_id: 413b35e0-60ab-7650-8179-9a6b0ffa6a27
+    difficulty: 3
+    stem: "A father is three times as old as his son. After 15 years he will be twice as old as his son. What is the son's present age?"
+    options:
+      - { id: a, text: "10 years" }
+      - { id: b, text: "12 years" }
+      - { id: c, text: "15 years" }
+      - { id: d, text: "18 years" }
+    correct: c
+    explanation: "Let the son be x, so the father is 3x. Then 3x + 15 = 2(x + 15), which gives x = 15. Check: 45 + 15 = 60 = 2 × 30."
+  - topic_id: 413b35e0-60ab-7650-8179-9a6b0ffa6a27
+    difficulty: 4
+    stem: "How many zeros are there at the end of 25! (25 factorial)?"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "5" }
+      - { id: c, text: "7" }
+      - { id: d, text: "6" }
+    correct: d
+    explanation: "Count the factors of 5: 25/5 = 5, and 25/25 = 1 more because 25 has two fives. Total 6, and there are plenty of 2s to pair with them."
+  - topic_id: 413b35e0-60ab-7650-8179-9a6b0ffa6a27
+    difficulty: 3
+    stem: "What is the smallest number greater than 1 that leaves a remainder of 1 when divided by 2, 3, 4, 5 or 6?"
+    options:
+      - { id: a, text: "31" }
+      - { id: b, text: "59" }
+      - { id: c, text: "61" }
+      - { id: d, text: "121" }
+    correct: c
+    explanation: "The LCM of 2, 3, 4, 5 and 6 is 60. Adding the remainder 1 gives 61."
+  - topic_id: 413b35e0-60ab-7650-8179-9a6b0ffa6a27
+    difficulty: 2
+    stem: "What comes next: 2, 5, 11, 23, 47, ?"
+    options:
+      - { id: a, text: "95" }
+      - { id: b, text: "94" }
+      - { id: c, text: "93" }
+      - { id: d, text: "97" }
+    correct: a
+    explanation: "Each term is double the previous one plus 1: 47 × 2 + 1 = 95."
+  - topic_id: 413b35e0-60ab-7650-8179-9a6b0ffa6a27
+    difficulty: 3
+    stem: "How many two-digit numbers are divisible by 7?"
+    options:
+      - { id: a, text: "12" }
+      - { id: b, text: "13" }
+      - { id: c, text: "14" }
+      - { id: d, text: "15" }
+    correct: b
+    explanation: "The two-digit multiples of 7 run from 14 (7 × 2) to 98 (7 × 14). That is 14 − 2 + 1 = 13 numbers."
+  - topic_id: 413b35e0-60ab-7650-8179-9a6b0ffa6a27
+    difficulty: 4
+    stem: "How many digits are used in total to number the pages of a book from page 1 to page 100?"
+    options:
+      - { id: a, text: "189" }
+      - { id: b, text: "190" }
+      - { id: c, text: "192" }
+      - { id: d, text: "200" }
+    correct: c
+    explanation: "Pages 1 to 9 use 9 digits, pages 10 to 99 use 90 × 2 = 180 digits, and page 100 uses 3. Total 9 + 180 + 3 = 192."
+  - topic_id: 413b35e0-60ab-7650-8179-9a6b0ffa6a27
+    difficulty: 2
+    stem: "Today is Wednesday. What day of the week will it be 100 days from today?"
+    options:
+      - { id: a, text: "Friday" }
+      - { id: b, text: "Thursday" }
+      - { id: c, text: "Saturday" }
+      - { id: d, text: "Monday" }
+    correct: a
+    explanation: "100 days is 14 weeks and 2 days. Two days after Wednesday is Friday."
+  - topic_id: 413b35e0-60ab-7650-8179-9a6b0ffa6a27
+    difficulty: 3
+    stem: "A cube painted red on all faces is cut into 27 equal smaller cubes. How many small cubes have exactly two painted faces?"
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "8" }
+      - { id: c, text: "24" }
+      - { id: d, text: "12" }
+    correct: d
+    explanation: "Cubes with two painted faces sit in the middle of each edge. A 3 × 3 × 3 cube has 12 edges with one such cube each, so 12. The 8 corner cubes have three painted faces."
+
+  # ---------------------------------------------------------------- CSAT: Data interpretation (core)
+  - topic_id: 6ae7645b-5f82-7046-8847-a67c8cab1153
+    difficulty: 2
+    stem: "A shop sold the following units of a product in five months: January 120, February 150, March 180, April 90, May 160. What was the average monthly sale?"
+    options:
+      - { id: a, text: "130" }
+      - { id: b, text: "140" }
+      - { id: c, text: "150" }
+      - { id: d, text: "145" }
+    correct: b
+    explanation: "Total = 120 + 150 + 180 + 90 + 160 = 700. Average = 700 / 5 = 140."
+  - topic_id: 6ae7645b-5f82-7046-8847-a67c8cab1153
+    difficulty: 2
+    stem: "A shop sold the following units of a product in five months: January 120, February 150, March 180, April 90, May 160. By what percentage did sales rise from January to March?"
+    options:
+      - { id: a, text: "60%" }
+      - { id: b, text: "40%" }
+      - { id: c, text: "50%" }
+      - { id: d, text: "33.3%" }
+    correct: c
+    explanation: "The rise is 180 − 120 = 60 units on a base of 120. 60/120 × 100 = 50%. Using 180 as the base gives the wrong answer 33.3%."
+  - topic_id: 6ae7645b-5f82-7046-8847-a67c8cab1153
+    difficulty: 3
+    stem: "A shop sold the following units of a product in five months: January 120, February 150, March 180, April 90, May 160. In which month were sales closest to the five-month average?"
+    options:
+      - { id: a, text: "January" }
+      - { id: b, text: "February" }
+      - { id: c, text: "May" }
+      - { id: d, text: "March" }
+    correct: b
+    explanation: "The average is 700 / 5 = 140. February (150) is 10 away; January and May are 20 away, and March is 40 away."
+  - topic_id: 6ae7645b-5f82-7046-8847-a67c8cab1153
+    difficulty: 1
+    stem: "A family's monthly income of ₹40,000 is spent as follows: food 30%, rent 25%, education 15%, transport 10%, savings 20%. How much goes to education and transport together?"
+    options:
+      - { id: a, text: "₹8,000" }
+      - { id: b, text: "₹9,000" }
+      - { id: c, text: "₹12,000" }
+      - { id: d, text: "₹10,000" }
+    correct: d
+    explanation: "Education and transport together are 15% + 10% = 25%. 25% of ₹40,000 is ₹10,000."
+  - topic_id: 6ae7645b-5f82-7046-8847-a67c8cab1153
+    difficulty: 3
+    stem: "A family's monthly income of ₹40,000 is spent as follows: food 30%, rent 25%, education 15%, transport 10%, savings 20%. If rent goes up by ₹2,000, income stays the same and the extra rent comes out of savings, what percentage of income will savings now be?"
+    options:
+      - { id: a, text: "18%" }
+      - { id: b, text: "12%" }
+      - { id: c, text: "10%" }
+      - { id: d, text: "15%" }
+    correct: d
+    explanation: "Savings were 20% of ₹40,000 = ₹8,000. After the cut they are ₹6,000, and 6,000 / 40,000 = 15%."
+  - topic_id: 6ae7645b-5f82-7046-8847-a67c8cab1153
+    difficulty: 2
+    stem: "A family's monthly income of ₹40,000 is spent as follows: food 30%, rent 25%, education 15%, transport 10%, savings 20%. In a pie chart of this data, what is the central angle of the food sector?"
+    options:
+      - { id: a, text: "90°" }
+      - { id: b, text: "100°" }
+      - { id: c, text: "108°" }
+      - { id: d, text: "120°" }
+    correct: c
+    explanation: "A full circle is 360°, so 30% of 360° = 108°."
+  - topic_id: 6ae7645b-5f82-7046-8847-a67c8cab1153
+    difficulty: 3
+    stem: "Results of three schools: School X: 200 appeared, 160 passed. School Y: 250 appeared, 190 passed. School Z: 150 appeared, 126 passed. Which school had the highest pass percentage?"
+    options:
+      - { id: a, text: "School Z" }
+      - { id: b, text: "School Y" }
+      - { id: c, text: "School X" }
+      - { id: d, text: "Schools X and Z equally" }
+    correct: a
+    explanation: "Pass percentages: X = 160/200 = 80%, Y = 190/250 = 76%, Z = 126/150 = 84%. Y has the most passes but not the highest percentage."
+  - topic_id: 6ae7645b-5f82-7046-8847-a67c8cab1153
+    difficulty: 4
+    stem: "Results of three schools: School X: 200 appeared, 160 passed. School Y: 250 appeared, 190 passed. School Z: 150 appeared, 126 passed. What is the overall pass percentage of the three schools taken together (to one decimal place)?"
+    options:
+      - { id: a, text: "78.0%" }
+      - { id: b, text: "79.3%" }
+      - { id: c, text: "80.0%" }
+      - { id: d, text: "81.3%" }
+    correct: b
+    explanation: "Total passed = 160 + 190 + 126 = 476 out of 600 appeared. 476/600 × 100 = 79.3%. Averaging the three percentages (80, 76, 84) gives 80%, which is wrong because the schools differ in size."
+  - topic_id: 6ae7645b-5f82-7046-8847-a67c8cab1153
+    difficulty: 3
+    stem: "Rice production in a district (in lakh tonnes) was 40 in Year 1, 44 in Year 2 and 55 in Year 3. What was the percentage growth from Year 2 to Year 3?"
+    options:
+      - { id: a, text: "20%" }
+      - { id: b, text: "22%" }
+      - { id: c, text: "27.5%" }
+      - { id: d, text: "25%" }
+    correct: d
+    explanation: "Growth = 55 − 44 = 11 on a base of 44. 11/44 × 100 = 25%."
+  - topic_id: 6ae7645b-5f82-7046-8847-a67c8cab1153
+    difficulty: 2
+    stem: "Rice production in a district (in lakh tonnes) was 40 in Year 1, 44 in Year 2 and 55 in Year 3. What is the ratio of Year 1 production to Year 3 production?"
+    options:
+      - { id: a, text: "8 : 11" }
+      - { id: b, text: "4 : 5" }
+      - { id: c, text: "11 : 8" }
+      - { id: d, text: "5 : 6" }
+    correct: a
+    explanation: "40 : 55. Dividing both by 5 gives 8 : 11. Option c reverses the order asked for."
+  - topic_id: 6ae7645b-5f82-7046-8847-a67c8cab1153
+    difficulty: 4
+    stem: "Visitors to a museum (in thousands) in one week: Monday 4, Tuesday 3, Wednesday 5, Thursday 6, Friday 7, Saturday 12, Sunday 15. Roughly what share of the week's visitors came on Saturday and Sunday?"
+    options:
+      - { id: a, text: "About 42%" }
+      - { id: b, text: "About 48%" }
+      - { id: c, text: "About 52%" }
+      - { id: d, text: "About 58%" }
+    correct: c
+    explanation: "Weekly total = 4 + 3 + 5 + 6 + 7 + 12 + 15 = 52 thousand. Weekend = 27 thousand. 27/52 is about 0.52, or 52%."
+  - topic_id: 6ae7645b-5f82-7046-8847-a67c8cab1153
+    difficulty: 4
+    stem: "Visitors to a museum (in thousands) in one week: Monday 4, Tuesday 3, Wednesday 5, Thursday 6, Friday 7, Saturday 12, Sunday 15. On how many days was the number of visitors above the daily average for the week?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "3" }
+      - { id: c, text: "4" }
+      - { id: d, text: "1" }
+    correct: a
+    explanation: "The daily average is 52/7, about 7.4 thousand. Only Saturday (12) and Sunday (15) are above it. Friday (7) is just below, which is the trap."
+
+  # ---------------------------------------------------------------- CSAT: Interpersonal and communication skills (advanced)
+  - topic_id: 0189b861-94ec-73ce-8c9b-648ac70106f1
+    difficulty: 2
+    stem: "Which of the following best describes active listening?"
+    options:
+      - { id: a, text: "Giving full attention, asking questions and summing up what was said" }
+      - { id: b, text: "Planning your own reply while the other person is still talking" }
+      - { id: c, text: "Nodding throughout the talk without asking anything at all" }
+      - { id: d, text: "Interrupting quickly to correct every mistake the speaker makes" }
+    correct: a
+    explanation: "Active listening means attending fully and checking understanding, for example by asking questions and restating the main point. Planning a reply or interrupting means you are not really listening."
+  - topic_id: 0189b861-94ec-73ce-8c9b-648ac70106f1
+    difficulty: 2
+    stem: "A junior colleague has submitted a report. Which piece of feedback is the most constructive?"
+    options:
+      - { id: a, text: "'This report is poor; please try harder next time.'" }
+      - { id: b, text: "'The data section is clear; adding sources for section 2 will make it stronger.'" }
+      - { id: c, text: "'Other people in the team write much better reports than you.'" }
+      - { id: d, text: "'Just redo it; I do not have time to explain what is wrong.'" }
+    correct: b
+    explanation: "Constructive feedback names what works and gives a specific, doable next step. The other options judge the person or give no direction."
+  - topic_id: 0189b861-94ec-73ce-8c9b-648ac70106f1
+    difficulty: 2
+    stem: "A doctor explains a diagnosis to a farmer using medical terms the farmer does not understand. Which barrier to communication is this mainly?"
+    options:
+      - { id: a, text: "Physical barrier" }
+      - { id: b, text: "Emotional barrier" }
+      - { id: c, text: "Semantic (language) barrier" }
+      - { id: d, text: "Organisational barrier" }
+    correct: c
+    explanation: "A semantic barrier arises when words or jargon mean little to the listener. Explaining in everyday language removes it."
+  - topic_id: 0189b861-94ec-73ce-8c9b-648ac70106f1
+    difficulty: 1
+    stem: "Which of the following is an example of non-verbal communication?"
+    options:
+      - { id: a, text: "A written office memo" }
+      - { id: b, text: "A recorded voice message" }
+      - { id: c, text: "A typed chat message" }
+      - { id: d, text: "Eye contact and posture in a meeting" }
+    correct: d
+    explanation: "Non-verbal communication uses no words: body language, gestures, facial expression, eye contact and posture. The other three all use words, written or spoken."
+  - topic_id: 0189b861-94ec-73ce-8c9b-648ac70106f1
+    difficulty: 3
+    stem: "You are a block development officer. Villagers have gathered angrily outside your office because a drinking water scheme is delayed. What should you do first?"
+    options:
+      - { id: a, text: "Ask the police to clear the crowd from the gate" }
+      - { id: b, text: "Meet their representatives, listen, and explain the status and timeline" }
+      - { id: c, text: "Close the office for the day to avoid any trouble" }
+      - { id: d, text: "Tell them the contractor is to blame and it is not your concern" }
+    correct: b
+    explanation: "Listening and giving honest information lowers tension and builds trust. Using force, avoiding them or shifting blame tends to make the anger worse."
+  - topic_id: 0189b861-94ec-73ce-8c9b-648ac70106f1
+    difficulty: 2
+    stem: "In communication, empathy means:"
+    options:
+      - { id: a, text: "Feeling pity for a person in trouble" }
+      - { id: b, text: "Agreeing with whatever the other person says" }
+      - { id: c, text: "Keeping your own views hidden from others" }
+      - { id: d, text: "Understanding a situation from the other person's view" }
+    correct: d
+    explanation: "Empathy is seeing and feeling a situation as the other person does, even if you do not agree with them. Pity (sympathy) looks at them from outside."
+  - topic_id: 0189b861-94ec-73ce-8c9b-648ac70106f1
+    difficulty: 3
+    stem: "A colleague keeps leaving their share of work for you to finish. Which response is assertive, being neither passive nor aggressive?"
+    options:
+      - { id: a, text: "Finish the work quietly and complain about them to others" }
+      - { id: b, text: "Shout at the colleague in front of the whole team" }
+      - { id: c, text: "Calmly say you cannot keep doing it and agree on a fair split" }
+      - { id: d, text: "Stop doing your own work as a protest until it changes" }
+    correct: c
+    explanation: "Assertive communication states your need clearly and respectfully and looks for a solution. Option a is passive, b is aggressive and d is passive-aggressive."
+  - topic_id: 0189b861-94ec-73ce-8c9b-648ac70106f1
+    difficulty: 3
+    stem: "In the communication process, turning an idea into words, symbols or gestures is called:"
+    options:
+      - { id: a, text: "Decoding" }
+      - { id: b, text: "Encoding" }
+      - { id: c, text: "Feedback" }
+      - { id: d, text: "Noise" }
+    correct: b
+    explanation: "The sender encodes the idea into a message; the receiver decodes it to find the meaning. Noise is anything that distorts the message on the way."
+  - topic_id: 0189b861-94ec-73ce-8c9b-648ac70106f1
+    difficulty: 3
+    stem: "Informal communication that spreads through an organisation by word of mouth, outside official channels, is called the:"
+    options:
+      - { id: a, text: "Grapevine" }
+      - { id: b, text: "Chain of command" }
+      - { id: c, text: "Formal channel" }
+      - { id: d, text: "Downward communication" }
+    correct: a
+    explanation: "The grapevine is the informal network of talk among staff. It moves fast but can carry rumours, so managers often share accurate information early."
+  - topic_id: 0189b861-94ec-73ce-8c9b-648ac70106f1
+    difficulty: 3
+    stem: "In a team meeting, a quiet member has useful field data but does not speak. As team leader, what is the best step?"
+    options:
+      - { id: a, text: "Invite them by name to share their field observations and credit them" }
+      - { id: b, text: "Leave them alone, since speaking up is entirely their own choice" }
+      - { id: c, text: "Criticise them after the meeting for not taking part enough" }
+      - { id: d, text: "Present their data yourself without mentioning where it came from" }
+    correct: a
+    explanation: "A direct, friendly invitation gives a quiet member space to contribute, and giving credit encourages them to speak again. The other options waste the input or discourage them."
+  - topic_id: 0189b861-94ec-73ce-8c9b-648ac70106f1
+    difficulty: 4
+    stem: "Two officers disagree about which of two villages should receive a new scheme first. What is the most effective way to settle it?"
+    options:
+      - { id: a, text: "Let the senior officer decide without any discussion" }
+      - { id: b, text: "Settle it by tossing a coin in front of both officers" }
+      - { id: c, text: "Agree on objective criteria such as need and apply them" }
+      - { id: d, text: "Put the scheme on hold until the two officers agree" }
+    correct: c
+    explanation: "Agreed criteria, such as population or level of need, move the debate from opinions to facts and give a decision both sides can accept and explain to the public."
+  - topic_id: 0189b861-94ec-73ce-8c9b-648ac70106f1
+    difficulty: 4
+    stem: "A false rumour that a vaccine causes infertility is spreading in a district. As the district health officer, what is the most effective response?"
+    options:
+      - { id: a, text: "Ignore it, because rumours usually die out on their own" }
+      - { id: b, text: "Order strict punishment for everyone sharing the rumour" }
+      - { id: c, text: "Suspend the vaccination drive until the rumour fades" }
+      - { id: d, text: "Work with trusted local people to share clear facts and answer doubts" }
+    correct: d
+    explanation: "People trust teachers, health workers and local leaders they know. Clear facts from them, with room for questions, counter fear better than silence, punishment or stopping the drive."

@@ -1,0 +1,63 @@
+# r30-tnpsc-5a: official syllabus, one subject per paper (or per shared topic block). Built by scripts/content/build-syllabus-r30.mjs; edit the data modules, not this file.
+# Every subject is its own verifiable unit with source_url, source_title and retrieved_at. Draft until a reviewer checks it against the official document.
+# Subject names: '<Level> · Group <N> · Paper <N> <Title>' (see content/syllabus/README-r29.md). Topic ids are stable hashes of the topic code.
+exam:
+  code: tnpsc-group-5a
+  official_syllabus_url: https://tnpsc.gov.in/English/syllabus.html
+review_status: in_review
+
+subjects:
+  - code: r30-tn-g5a-english
+    name: "TNPSC Group 5A · General English (Degree standard, descriptive)"
+    exam: tnpsc-group-5a
+    level: core
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/English%20Syllabus%20Group%20VA.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services Examination (Group-VA), General English, descriptive, code 390"
+    retrieved_at: "2026-12-04T10:44Z"
+    sources:
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/English%20Syllabus%20Group%20VA.pdf"
+        title: "TNPSC syllabus: Combined Civil Services Examination (Group-VA), General English, descriptive, code 390"
+        retrieved_at: "2026-12-04T10:44Z"
+    notes: "Marks per unit as printed: essay 10, letter 10, precis 15, reading comprehension 10, translation 15, hints development 5, notification 20, grammar 15. General Tamil for Group 5A is a Tamil-script PDF and is not extracted."
+    topics:
+      - id: 563a3e89-6a41-76c5-886f-990e7c98aa11
+        code: r30-tn-g5a-english.u01-essay-writing-300-words
+        name: "Unit I · Essay Writing (300 words)"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/English%20Syllabus%20Group%20VA.pdf"
+      - id: 55ed991e-95c3-78ec-8486-2037bebdbbe4
+        code: r30-tn-g5a-english.u02-letter-writing
+        name: "Unit II · Letter Writing"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/English%20Syllabus%20Group%20VA.pdf"
+      - id: 059b2464-ada1-7caf-8959-b683e336ffac
+        code: r30-tn-g5a-english.u03-precis-writing
+        name: "Unit III · Precis Writing"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/English%20Syllabus%20Group%20VA.pdf"
+      - id: e2b8fd9c-db1b-73ef-8520-7db6aa34bcc6
+        code: r30-tn-g5a-english.u04-reading-comprehension
+        name: "Unit IV · Reading Comprehension"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/English%20Syllabus%20Group%20VA.pdf"
+      - id: b945c2fe-786b-7100-8bb3-ab3fee2c5310
+        code: r30-tn-g5a-english.u05-translation-tamil-to-english-english-to-tamil
+        name: "Unit V · Translation (Tamil to English, English to Tamil)"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/English%20Syllabus%20Group%20VA.pdf"
+      - id: 1152de3d-4870-746e-8d31-a1aefdfb305e
+        code: r30-tn-g5a-english.u06-hints-development
+        name: "Unit VI · Hints Development"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/English%20Syllabus%20Group%20VA.pdf"
+      - id: bcbc2377-b8a0-7a49-844f-caca483dd02d
+        code: r30-tn-g5a-english.u07-notification-announcements-and-circulars
+        name: "Unit VII · Notification, Announcements and Circulars"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/English%20Syllabus%20Group%20VA.pdf"
+      - id: 0a0b8b98-277f-7c65-852c-27b7fd43d049
+        code: r30-tn-g5a-english.u08-grammar-and-sentence-transformation
+        name: "Unit VIII · Grammar and Sentence Transformation"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/English%20Syllabus%20Group%20VA.pdf"
+

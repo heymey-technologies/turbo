@@ -1,0 +1,766 @@
+set: r25-banking-1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  # History and structure of Indian banking
+  - topic_id: 146246ab-6066-7cb6-823a-ba22c2be9c8d
+    difficulty: 1
+    stem: "On which date did the Reserve Bank of India begin its operations?"
+    options:
+      - { id: a, text: "1 April 1935" }
+      - { id: b, text: "1 January 1949" }
+      - { id: c, text: "15 August 1947" }
+      - { id: d, text: "1 July 1955" }
+    correct: a
+    explanation: "The RBI was set up under the RBI Act, 1934 and started work on 1 April 1935. It was nationalised later, on 1 January 1949."
+  - topic_id: 146246ab-6066-7cb6-823a-ba22c2be9c8d
+    difficulty: 2
+    stem: "In which year was the Reserve Bank of India nationalised?"
+    options:
+      - { id: a, text: "1935" }
+      - { id: b, text: "1947" }
+      - { id: c, text: "1949" }
+      - { id: d, text: "1969" }
+    correct: c
+    explanation: "The RBI began as a shareholders' bank in 1935 and was taken over by the Government of India on 1 January 1949. 1969 is the year 14 commercial banks were nationalised."
+  - topic_id: 146246ab-6066-7cb6-823a-ba22c2be9c8d
+    difficulty: 2
+    stem: "The State Bank of India was formed in 1955 by taking over which bank?"
+    options:
+      - { id: a, text: "Bank of Hindustan" }
+      - { id: b, text: "Imperial Bank of India" }
+      - { id: c, text: "Allahabad Bank" }
+      - { id: d, text: "Bank of Bengal" }
+    correct: b
+    explanation: "Under the State Bank of India Act, 1955, the Imperial Bank of India became SBI on 1 July 1955. The Bank of Bengal had already merged into the Imperial Bank in 1921."
+  - topic_id: 146246ab-6066-7cb6-823a-ba22c2be9c8d
+    difficulty: 2
+    stem: "The Imperial Bank of India was formed in 1921 by merging the presidency banks. Which of these was NOT a presidency bank?"
+    options:
+      - { id: a, text: "Bank of Bengal" }
+      - { id: b, text: "Bank of Bombay" }
+      - { id: c, text: "Bank of Madras" }
+      - { id: d, text: "Punjab National Bank" }
+    correct: d
+    explanation: "The three presidency banks were the Banks of Bengal, Bombay and Madras. Punjab National Bank was a separate bank founded in Lahore in 1894."
+  - topic_id: 146246ab-6066-7cb6-823a-ba22c2be9c8d
+    difficulty: 1
+    stem: "How many commercial banks were nationalised on 19 July 1969?"
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "10" }
+      - { id: c, text: "14" }
+      - { id: d, text: "20" }
+    correct: c
+    explanation: "The first round of nationalisation on 19 July 1969 covered 14 large banks. Six more followed in 1980, which is where the tempting total of 20 comes from."
+  - topic_id: 146246ab-6066-7cb6-823a-ba22c2be9c8d
+    difficulty: 2
+    stem: "How many banks were nationalised in the second round of nationalisation on 15 April 1980?"
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "8" }
+      - { id: c, text: "12" }
+      - { id: d, text: "14" }
+    correct: a
+    explanation: "Six banks were nationalised on 15 April 1980. The figure 14 belongs to the first round in 1969."
+  - topic_id: 146246ab-6066-7cb6-823a-ba22c2be9c8d
+    difficulty: 3
+    stem: "Regional Rural Banks were set up in 1975 on the recommendation of which body?"
+    options:
+      - { id: a, text: "Hilton Young Commission" }
+      - { id: b, text: "Gorwala Committee" }
+      - { id: c, text: "Nachiket Mor Committee" }
+      - { id: d, text: "Narasimham Working Group" }
+    correct: d
+    explanation: "The Working Group on Rural Banks chaired by M. Narasimham (1975) proposed RRBs, and the Regional Rural Banks Act followed in 1976. The Hilton Young Commission led to the RBI, and the Gorwala Committee's survey led to SBI."
+  - topic_id: 146246ab-6066-7cb6-823a-ba22c2be9c8d
+    difficulty: 3
+    stem: "How is the share capital of a Regional Rural Bank divided?"
+    options:
+      - { id: a, text: "Central Government 35%, sponsor bank 50%, State Government 15%" }
+      - { id: b, text: "Central Government 50%, sponsor bank 35%, State Government 15%" }
+      - { id: c, text: "Central Government 50%, sponsor bank 15%, State Government 35%" }
+      - { id: d, text: "Central Government 40%, sponsor bank 40%, State Government 20%" }
+    correct: b
+    explanation: "Under the RRB Act, the Central Government holds 50%, the sponsor bank 35% and the State Government 15% of an RRB's share capital."
+  - topic_id: 146246ab-6066-7cb6-823a-ba22c2be9c8d
+    difficulty: 3
+    stem: "A 'scheduled bank' is a bank included in the Second Schedule of which Act?"
+    options:
+      - { id: a, text: "Banking Regulation Act, 1949" }
+      - { id: b, text: "Reserve Bank of India Act, 1934" }
+      - { id: c, text: "Companies Act, 2013" }
+      - { id: d, text: "Negotiable Instruments Act, 1881" }
+    correct: b
+    explanation: "Scheduled banks are listed in the Second Schedule of the RBI Act, 1934. The Banking Regulation Act is the main law for regulating banks, but it does not hold this schedule."
+  - topic_id: 146246ab-6066-7cb6-823a-ba22c2be9c8d
+    difficulty: 2
+    stem: "In which year was NABARD established?"
+    options:
+      - { id: a, text: "1975" }
+      - { id: b, text: "1982" }
+      - { id: c, text: "1969" }
+      - { id: d, text: "1991" }
+    correct: b
+    explanation: "NABARD was set up on 12 July 1982 on the recommendation of the CRAFICARD committee. It took over the agricultural credit work earlier done by the RBI."
+  - topic_id: 146246ab-6066-7cb6-823a-ba22c2be9c8d
+    difficulty: 3
+    stem: "Which committee recommended the creation of payments banks in India?"
+    options:
+      - { id: a, text: "Narasimham Committee" }
+      - { id: b, text: "Tarapore Committee" }
+      - { id: c, text: "Nachiket Mor Committee" }
+      - { id: d, text: "Gorwala Committee" }
+    correct: c
+    explanation: "The RBI committee on financial services for small businesses and low-income households, chaired by Nachiket Mor (2013), proposed payments banks. The RBI issued guidelines for them in 2014."
+  - topic_id: 146246ab-6066-7cb6-823a-ba22c2be9c8d
+    difficulty: 2
+    stem: "Which of these activities is a payments bank NOT allowed to do?"
+    options:
+      - { id: a, text: "Accept savings deposits" }
+      - { id: b, text: "Issue debit cards" }
+      - { id: c, text: "Offer remittance services" }
+      - { id: d, text: "Give loans and advances" }
+    correct: d
+    explanation: "Payments banks can take limited deposits, issue debit cards and send money, but they cannot lend. That is the main difference from a small finance bank."
+  - topic_id: 146246ab-6066-7cb6-823a-ba22c2be9c8d
+    difficulty: 3
+    stem: "The Banking Regulation Act, 1949 was originally passed under which name?"
+    options:
+      - { id: a, text: "Banking Companies Act" }
+      - { id: b, text: "Indian Banking Act" }
+      - { id: c, text: "Bank Licensing Act" }
+      - { id: d, text: "Banking Control Act" }
+    correct: a
+    explanation: "The law was enacted as the Banking Companies Act, 1949 and was renamed the Banking Regulation Act in 1966."
+  - topic_id: 146246ab-6066-7cb6-823a-ba22c2be9c8d
+    difficulty: 3
+    stem: "Punjab National Bank was founded in 1894 in which city?"
+    options:
+      - { id: a, text: "Lahore" }
+      - { id: b, text: "Amritsar" }
+      - { id: c, text: "Delhi" }
+      - { id: d, text: "Shimla" }
+    correct: a
+    explanation: "Punjab National Bank started in Lahore in 1894 and moved its registered office to India after Partition."
+  - topic_id: 146246ab-6066-7cb6-823a-ba22c2be9c8d
+    difficulty: 4
+    stem: "Consider the statements: 1. The RBI's central office was first in Calcutta and was later moved to Bombay. 2. The RBI was set up on the recommendation of the Hilton Young Commission. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: "Both are correct. The Hilton Young Commission (1926) proposed a central bank, and the RBI's central office moved from Calcutta to Bombay in 1937."
+
+  # Banking terms and abbreviations
+  - topic_id: 0cfb27a8-6340-7d2b-8738-8097c1cf888e
+    difficulty: 1
+    stem: "How many characters does an IFSC (Indian Financial System Code) have?"
+    options:
+      - { id: a, text: "9" }
+      - { id: b, text: "10" }
+      - { id: c, text: "11" }
+      - { id: d, text: "12" }
+    correct: c
+    explanation: "IFSC is an 11-character code: four letters for the bank, a zero in the fifth place, and six characters for the branch. The 9-digit code is MICR."
+  - topic_id: 0cfb27a8-6340-7d2b-8738-8097c1cf888e
+    difficulty: 2
+    stem: "The 9 digits of a MICR code on a cheque stand for which three things, in order?"
+    options:
+      - { id: a, text: "City, bank and branch" }
+      - { id: b, text: "State, district and branch" }
+      - { id: c, text: "Bank, account type and branch" }
+      - { id: d, text: "Country, bank and city" }
+    correct: a
+    explanation: "The MICR code is read as 3 digits for the city, 3 for the bank and 3 for the branch."
+  - topic_id: 0cfb27a8-6340-7d2b-8738-8097c1cf888e
+    difficulty: 1
+    stem: "What is the full form of NEFT?"
+    options:
+      - { id: a, text: "National Electronic Fund Transaction" }
+      - { id: b, text: "National Electronic Funds Transfer" }
+      - { id: c, text: "Net Electronic Funds Transfer" }
+      - { id: d, text: "National Easy Funds Transfer" }
+    correct: b
+    explanation: "NEFT stands for National Electronic Funds Transfer, a payment system run by the RBI that settles transfers in batches."
+  - topic_id: 0cfb27a8-6340-7d2b-8738-8097c1cf888e
+    difficulty: 1
+    stem: "In bank balance sheets, what does CASA stand for?"
+    options:
+      - { id: a, text: "Cash and Savings Account" }
+      - { id: b, text: "Credit Account Savings Assets" }
+      - { id: c, text: "Capital Adequacy Standard Asset" }
+      - { id: d, text: "Current Account Savings Account" }
+    correct: d
+    explanation: "CASA means current and savings account deposits. They are a cheap source of funds for banks because they pay little or no interest."
+  - topic_id: 0cfb27a8-6340-7d2b-8738-8097c1cf888e
+    difficulty: 2
+    stem: "SWIFT, used for international bank messages, stands for which of these?"
+    options:
+      - { id: a, text: "Secure Worldwide Interbank Funds Transfer" }
+      - { id: b, text: "System for Wire and International Fund Transfers" }
+      - { id: c, text: "Society for Worldwide Interbank Financial Telecommunication" }
+      - { id: d, text: "Standard Worldwide Interbank Financial Transactions" }
+    correct: c
+    explanation: "SWIFT is the Society for Worldwide Interbank Financial Telecommunication. It carries payment messages between banks; it does not hold or move the money itself."
+  - topic_id: 0cfb27a8-6340-7d2b-8738-8097c1cf888e
+    difficulty: 2
+    stem: "What is the main purpose of KYC (Know Your Customer) norms in banks?"
+    options:
+      - { id: a, text: "To verify the identity and address of customers" }
+      - { id: b, text: "To fix the interest rate on deposits" }
+      - { id: c, text: "To calculate each customer's credit score" }
+      - { id: d, text: "To decide where new branches should open" }
+    correct: a
+    explanation: "KYC checks confirm who the customer is and where they live. This helps banks prevent money laundering and fraud."
+  - topic_id: 0cfb27a8-6340-7d2b-8738-8097c1cf888e
+    difficulty: 2
+    stem: "Under the Cash Reserve Ratio (CRR), where must a bank keep the required cash balance?"
+    options:
+      - { id: a, text: "In its own branch vaults" }
+      - { id: b, text: "With the Reserve Bank of India" }
+      - { id: c, text: "With the State Bank of India" }
+      - { id: d, text: "With the Ministry of Finance" }
+    correct: b
+    explanation: "CRR balances are kept with the RBI. Cash in a bank's own vaults does not count towards CRR; liquid assets the bank holds itself count towards SLR instead."
+  - topic_id: 0cfb27a8-6340-7d2b-8738-8097c1cf888e
+    difficulty: 3
+    stem: "Which of these can a bank use to meet its Statutory Liquidity Ratio (SLR)?"
+    options:
+      - { id: a, text: "Unencumbered government securities" }
+      - { id: b, text: "Loans given to farmers" }
+      - { id: c, text: "Shares of private companies" }
+      - { id: d, text: "Its own office buildings" }
+    correct: a
+    explanation: "SLR is met with liquid assets such as cash, gold and approved government securities that are not pledged elsewhere. Loans, shares and buildings do not qualify."
+  - topic_id: 0cfb27a8-6340-7d2b-8738-8097c1cf888e
+    difficulty: 2
+    stem: "Credit information companies set up under the Credit Information Companies (Regulation) Act, 2005 mainly do what?"
+    options:
+      - { id: a, text: "Lend money to small businesses" }
+      - { id: b, text: "Insure bank deposits" }
+      - { id: c, text: "Print cheque books for banks" }
+      - { id: d, text: "Keep records of borrowers' repayment history" }
+    correct: d
+    explanation: "These companies collect loan and repayment data from lenders and produce credit reports and scores. Banks check them before lending."
+  - topic_id: 0cfb27a8-6340-7d2b-8738-8097c1cf888e
+    difficulty: 2
+    stem: "Under the Negotiable Instruments Act, 1881, a cheque is a bill of exchange drawn on a specified banker and payable in which way?"
+    options:
+      - { id: a, text: "After 30 days of issue" }
+      - { id: b, text: "Only to the bearer" }
+      - { id: c, text: "On demand" }
+      - { id: d, text: "Only after acceptance by the drawee" }
+    correct: c
+    explanation: "Section 6 of the NI Act defines a cheque as a bill of exchange drawn on a specified banker and not expressed to be payable otherwise than on demand. It does not need acceptance."
+  - topic_id: 0cfb27a8-6340-7d2b-8738-8097c1cf888e
+    difficulty: 2
+    stem: "A cheque presented for payment after its validity period has expired is called a what?"
+    options:
+      - { id: a, text: "Post-dated cheque" }
+      - { id: b, text: "Stale cheque" }
+      - { id: c, text: "Mutilated cheque" }
+      - { id: d, text: "Crossed cheque" }
+    correct: b
+    explanation: "A cheque that has outlived its validity period is stale, and the bank will not pay it. A post-dated cheque carries a future date, which is a different case."
+  - topic_id: 0cfb27a8-6340-7d2b-8738-8097c1cf888e
+    difficulty: 3
+    stem: "Dishonour of a cheque for insufficient funds is an offence under which section of the Negotiable Instruments Act, 1881?"
+    options:
+      - { id: a, text: "Section 4" }
+      - { id: b, text: "Section 13" }
+      - { id: c, text: "Section 138" }
+      - { id: d, text: "Section 87" }
+    correct: c
+    explanation: "Section 138 makes dishonour of a cheque for insufficient funds an offence. Section 4 defines a promissory note and Section 13 defines a negotiable instrument."
+  - topic_id: 0cfb27a8-6340-7d2b-8738-8097c1cf888e
+    difficulty: 3
+    stem: "In RTGS (Real Time Gross Settlement), what does 'gross settlement' mean?"
+    options:
+      - { id: a, text: "Each transaction is settled on its own as it happens" }
+      - { id: b, text: "Transactions are netted and settled in hourly batches" }
+      - { id: c, text: "Only transactions above ₹10 lakh are settled" }
+      - { id: d, text: "Payments are settled on the next working day" }
+    correct: a
+    explanation: "Gross settlement means every transfer is settled individually, without netting against other transfers. NEFT, by contrast, settles in batches."
+  - topic_id: 0cfb27a8-6340-7d2b-8738-8097c1cf888e
+    difficulty: 3
+    stem: "What is 'hypothecation' in bank lending?"
+    options:
+      - { id: a, text: "A charge on land where the lender keeps the title deeds" }
+      - { id: b, text: "Handing goods to the lender, who keeps them until repayment" }
+      - { id: c, text: "A guarantee given by a third person for the borrower" }
+      - { id: d, text: "A charge on movable assets that stay with the borrower" }
+    correct: d
+    explanation: "In hypothecation the borrower keeps possession of the movable asset, such as a vehicle or stock, and the bank only has a charge on it. If the lender holds the goods, it is a pledge."
+  - topic_id: 0cfb27a8-6340-7d2b-8738-8097c1cf888e
+    difficulty: 4
+    stem: "The MCLR system, introduced by the RBI in April 2016, replaced which earlier system for pricing bank loans?"
+    options:
+      - { id: a, text: "Benchmark Prime Lending Rate" }
+      - { id: b, text: "Base Rate" }
+      - { id: c, text: "External Benchmark Lending Rate" }
+      - { id: d, text: "Bank Rate" }
+    correct: b
+    explanation: "BPLR was replaced by the Base Rate in 2010, and the Base Rate was replaced by the Marginal Cost of Funds based Lending Rate (MCLR) in April 2016. External benchmarks came later, in 2019."
+
+  # RBI and monetary policy
+  - topic_id: d6d2ad70-5b38-7e8c-8e5a-e141fdc923c7
+    difficulty: 3
+    stem: "Under which section of the RBI Act, 1934 does the RBI have the sole right to issue bank notes in India?"
+    options:
+      - { id: a, text: "Section 17" }
+      - { id: b, text: "Section 22" }
+      - { id: c, text: "Section 24" }
+      - { id: d, text: "Section 42" }
+    correct: b
+    explanation: "Section 22 gives the RBI the sole right to issue bank notes. Section 42 deals with the cash reserve that scheduled banks keep with the RBI."
+  - topic_id: d6d2ad70-5b38-7e8c-8e5a-e141fdc923c7
+    difficulty: 3
+    stem: "Who issues the one-rupee note in India?"
+    options:
+      - { id: a, text: "Reserve Bank of India" }
+      - { id: b, text: "State Bank of India" }
+      - { id: c, text: "Government of India" }
+      - { id: d, text: "Security Printing and Minting Corporation" }
+    correct: c
+    explanation: "The one-rupee note is issued by the Government of India and signed by the Finance Secretary, while all other notes are issued by the RBI. The printing corporation only prints notes; it does not issue them."
+  - topic_id: d6d2ad70-5b38-7e8c-8e5a-e141fdc923c7
+    difficulty: 2
+    stem: "What is the usual effect when the RBI raises the repo rate?"
+    options:
+      - { id: a, text: "Liquidity in the banking system rises" }
+      - { id: b, text: "Borrowing from the RBI becomes costlier for banks" }
+      - { id: c, text: "EMIs on floating-rate loans fall" }
+      - { id: d, text: "The CRR rises automatically" }
+    correct: b
+    explanation: "The repo rate is what banks pay to borrow short term from the RBI. A higher repo rate raises banks' cost of funds, which tends to push loan rates up and slow money supply."
+  - topic_id: d6d2ad70-5b38-7e8c-8e5a-e141fdc923c7
+    difficulty: 2
+    stem: "What is the reverse repo rate?"
+    options:
+      - { id: a, text: "The rate at which banks lend to each other overnight" }
+      - { id: b, text: "The rate banks charge their best borrowers" }
+      - { id: c, text: "The rate at which the RBI lends to banks against securities" }
+      - { id: d, text: "The rate at which the RBI borrows from banks" }
+    correct: d
+    explanation: "Under reverse repo, banks park surplus funds with the RBI and earn this rate. Lending by the RBI to banks against securities is the repo."
+  - topic_id: d6d2ad70-5b38-7e8c-8e5a-e141fdc923c7
+    difficulty: 1
+    stem: "How many members does the Monetary Policy Committee (MPC) of India have?"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "5" }
+      - { id: c, text: "6" }
+      - { id: d, text: "7" }
+    correct: c
+    explanation: "The MPC has six members: three from the RBI, including the Governor, and three appointed by the Central Government."
+  - topic_id: d6d2ad70-5b38-7e8c-8e5a-e141fdc923c7
+    difficulty: 3
+    stem: "What happens if the votes in the Monetary Policy Committee are tied?"
+    options:
+      - { id: a, text: "The RBI Governor casts a second, deciding vote" }
+      - { id: b, text: "The Finance Minister takes the decision" }
+      - { id: c, text: "The decision is put off to the next meeting" }
+      - { id: d, text: "The senior-most Deputy Governor decides" }
+    correct: a
+    explanation: "Under the RBI Act, the Governor chairs the MPC and has a second or casting vote when votes are equal."
+  - topic_id: d6d2ad70-5b38-7e8c-8e5a-e141fdc923c7
+    difficulty: 4
+    stem: "Under Section 45ZA of the RBI Act, who determines the inflation target for monetary policy?"
+    options:
+      - { id: a, text: "The RBI Governor alone" }
+      - { id: b, text: "The Monetary Policy Committee" }
+      - { id: c, text: "The Central Government in consultation with the RBI" }
+      - { id: d, text: "Parliament by a resolution" }
+    correct: c
+    explanation: "Section 45ZA lets the Central Government set the inflation target in consultation with the RBI. The MPC then sets the policy rate to meet that target."
+  - topic_id: d6d2ad70-5b38-7e8c-8e5a-e141fdc923c7
+    difficulty: 2
+    stem: "Which of these is a qualitative (selective) tool of monetary policy?"
+    options:
+      - { id: a, text: "Cash Reserve Ratio" }
+      - { id: b, text: "Open market operations" }
+      - { id: c, text: "Bank rate" }
+      - { id: d, text: "Moral suasion" }
+    correct: d
+    explanation: "Moral suasion, where the RBI persuades banks through advice and letters, targets the direction of credit. CRR, OMOs and the bank rate change the overall quantity of money."
+  - topic_id: d6d2ad70-5b38-7e8c-8e5a-e141fdc923c7
+    difficulty: 3
+    stem: "When the RBI buys government securities from the market through open market operations, what happens?"
+    options:
+      - { id: a, text: "Liquidity is absorbed from banks" }
+      - { id: b, text: "Liquidity is injected into the banking system" }
+      - { id: c, text: "The CRR is raised" }
+      - { id: d, text: "The government's total debt is reduced" }
+    correct: b
+    explanation: "When the RBI buys securities it pays banks money, so liquidity rises. Selling securities does the reverse."
+  - topic_id: d6d2ad70-5b38-7e8c-8e5a-e141fdc923c7
+    difficulty: 4
+    stem: "Under the Marginal Standing Facility (MSF), how can banks borrow overnight from the RBI?"
+    options:
+      - { id: a, text: "By dipping into their SLR securities up to a set limit" }
+      - { id: b, text: "Without any collateral at the reverse repo rate" }
+      - { id: c, text: "By pledging gold held by their customers" }
+      - { id: d, text: "Only on the last working day of a month" }
+    correct: a
+    explanation: "MSF lets banks borrow overnight, at a rate above the repo rate, using government securities even from their SLR holdings up to a limit. It acts as an emergency window."
+  - topic_id: d6d2ad70-5b38-7e8c-8e5a-e141fdc923c7
+    difficulty: 4
+    stem: "Under which provision is the Statutory Liquidity Ratio (SLR) prescribed?"
+    options:
+      - { id: a, text: "Section 42 of the RBI Act, 1934" }
+      - { id: b, text: "Section 138 of the NI Act, 1881" }
+      - { id: c, text: "Section 35A of the Banking Regulation Act, 1949" }
+      - { id: d, text: "Section 24 of the Banking Regulation Act, 1949" }
+    correct: d
+    explanation: "SLR comes from Section 24 of the Banking Regulation Act. Section 42 of the RBI Act is the basis for CRR, which is the usual source of confusion."
+  - topic_id: d6d2ad70-5b38-7e8c-8e5a-e141fdc923c7
+    difficulty: 1
+    stem: "When the RBI gives emergency funds to a sound bank facing a short-term cash crunch, which role is it playing?"
+    options:
+      - { id: a, text: "Lender of last resort" }
+      - { id: b, text: "Banker to the government" }
+      - { id: c, text: "Custodian of foreign exchange" }
+      - { id: d, text: "Issuer of currency" }
+    correct: a
+    explanation: "As lender of last resort, the RBI supplies funds to banks when no one else will, to stop a liquidity problem from spreading."
+  - topic_id: d6d2ad70-5b38-7e8c-8e5a-e141fdc923c7
+    difficulty: 3
+    stem: "Consider the statements: 1. The RBI acts as banker to the Central Government. 2. The RBI manages the public debt of the Central Government. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: "The RBI Act makes the RBI banker to the Central Government and gives it the job of managing the Centre's public debt. It serves state governments by agreement."
+  - topic_id: d6d2ad70-5b38-7e8c-8e5a-e141fdc923c7
+    difficulty: 3
+    stem: "From 2020-21 onwards, the RBI's accounting year runs over which period?"
+    options:
+      - { id: a, text: "April to March" }
+      - { id: b, text: "July to June" }
+      - { id: c, text: "January to December" }
+      - { id: d, text: "October to September" }
+    correct: a
+    explanation: "The RBI earlier followed a July to June year. It moved to April to March from 2020-21 to match the government's financial year."
+  - topic_id: d6d2ad70-5b38-7e8c-8e5a-e141fdc923c7
+    difficulty: 4
+    stem: "What is special about the RBI's Standing Deposit Facility (SDF), introduced in 2022?"
+    options:
+      - { id: a, text: "Banks can borrow from it without collateral" }
+      - { id: b, text: "It is open only to regional rural banks" }
+      - { id: c, text: "It replaced the Cash Reserve Ratio" }
+      - { id: d, text: "It absorbs bank funds without giving collateral" }
+    correct: d
+    explanation: "Under the SDF, banks deposit surplus funds with the RBI and the RBI does not have to give government securities in return. It is a tool to absorb liquidity, not to lend it."
+
+  # Types of accounts and loans
+  - topic_id: d20c3894-5095-732e-89a5-c41a51dd2198
+    difficulty: 1
+    stem: "Which account is meant mainly for businesses with many daily transactions and generally pays no interest?"
+    options:
+      - { id: a, text: "Savings account" }
+      - { id: b, text: "Recurring deposit" }
+      - { id: c, text: "Current account" }
+      - { id: d, text: "Fixed deposit" }
+    correct: c
+    explanation: "Current accounts allow unlimited transactions for traders and firms, and banks do not pay interest on them."
+  - topic_id: d20c3894-5095-732e-89a5-c41a51dd2198
+    difficulty: 2
+    stem: "A term loan becomes a Non-Performing Asset when interest or an instalment stays overdue for more than how long?"
+    options:
+      - { id: a, text: "90 days" }
+      - { id: b, text: "60 days" }
+      - { id: c, text: "180 days" }
+      - { id: d, text: "30 days" }
+    correct: a
+    explanation: "Under RBI norms, a term loan turns NPA when interest or principal remains overdue for more than 90 days."
+  - topic_id: d20c3894-5095-732e-89a5-c41a51dd2198
+    difficulty: 3
+    stem: "Which account lets an NRI keep foreign earnings in Indian rupees, with both principal and interest freely repatriable?"
+    options:
+      - { id: a, text: "NRO account" }
+      - { id: b, text: "NRE account" }
+      - { id: c, text: "FCNR(B) account" }
+      - { id: d, text: "Basic savings account" }
+    correct: b
+    explanation: "An NRE account is held in rupees and is fully repatriable. FCNR(B) is also repatriable but is kept in foreign currency, and NRO is meant for income earned in India."
+  - topic_id: d20c3894-5095-732e-89a5-c41a51dd2198
+    difficulty: 3
+    stem: "In which form can FCNR(B) deposits be held?"
+    options:
+      - { id: a, text: "Savings accounts" }
+      - { id: b, text: "Current accounts" }
+      - { id: c, text: "Overdraft accounts" }
+      - { id: d, text: "Term deposits" }
+    correct: d
+    explanation: "FCNR(B) deposits are foreign currency term deposits only. They cannot be opened as savings or current accounts."
+  - topic_id: d20c3894-5095-732e-89a5-c41a51dd2198
+    difficulty: 3
+    stem: "An NRI wants to deposit the rent he receives from a flat he owns in Chennai. Which account suits this best?"
+    options:
+      - { id: a, text: "NRO account" }
+      - { id: b, text: "NRE account" }
+      - { id: c, text: "FCNR(B) account" }
+      - { id: d, text: "Recurring deposit" }
+    correct: a
+    explanation: "Income earned in India, such as rent, pension or dividends, goes into an NRO account. An NRE account is for money earned abroad."
+  - topic_id: d20c3894-5095-732e-89a5-c41a51dd2198
+    difficulty: 4
+    stem: "Under the RBI's early-warning framework, a loan account with principal or interest overdue for 61 to 90 days is classified as what?"
+    options:
+      - { id: a, text: "SMA-0" }
+      - { id: b, text: "SMA-2" }
+      - { id: c, text: "SMA-1" }
+      - { id: d, text: "Substandard asset" }
+    correct: b
+    explanation: "Special Mention Accounts are SMA-0 for up to 30 days overdue, SMA-1 for 31 to 60 days and SMA-2 for 61 to 90 days. After 90 days the account becomes an NPA."
+  - topic_id: d20c3894-5095-732e-89a5-c41a51dd2198
+    difficulty: 3
+    stem: "A savings account is treated as inoperative if there are no customer-made transactions in it for over how long?"
+    options:
+      - { id: a, text: "6 months" }
+      - { id: b, text: "1 year" }
+      - { id: c, text: "2 years" }
+      - { id: d, text: "5 years" }
+    correct: c
+    explanation: "RBI instructions treat a savings or current account as inoperative or dormant when there has been no customer-induced transaction for over two years."
+  - topic_id: d20c3894-5095-732e-89a5-c41a51dd2198
+    difficulty: 4
+    stem: "Deposits that remain unclaimed for 10 years or more are transferred by banks to which fund?"
+    options:
+      - { id: a, text: "Consolidated Fund of India" }
+      - { id: b, text: "National Small Savings Fund" }
+      - { id: c, text: "Contingency Fund of India" }
+      - { id: d, text: "Depositor Education and Awareness Fund" }
+    correct: d
+    explanation: "Under Section 26A of the Banking Regulation Act, such balances go to the Depositor Education and Awareness (DEA) Fund kept by the RBI. The depositor can still claim the money from the bank later."
+  - topic_id: d20c3894-5095-732e-89a5-c41a51dd2198
+    difficulty: 3
+    stem: "A trader gets a working capital limit secured by hypothecation of his stock. He can draw up to the limit and pays interest only on what he uses. What is this facility?"
+    options:
+      - { id: a, text: "Term loan" }
+      - { id: b, text: "Cash credit" }
+      - { id: c, text: "Reverse mortgage" }
+      - { id: d, text: "Bridge loan" }
+    correct: b
+    explanation: "Cash credit is a running working capital account secured by stock or receivables, with interest charged on the amount actually drawn. A term loan is paid out for a fixed period and repaid in instalments."
+  - topic_id: d20c3894-5095-732e-89a5-c41a51dd2198
+    difficulty: 2
+    stem: "A reverse mortgage loan is designed mainly for whom?"
+    options:
+      - { id: a, text: "Senior citizens who own a house" }
+      - { id: b, text: "Students going abroad for study" }
+      - { id: c, text: "Farmers buying tractors" }
+      - { id: d, text: "Exporters before shipment" }
+    correct: a
+    explanation: "In a reverse mortgage, a senior citizen pledges a house they own and the bank pays them periodic sums. The loan is settled from the house later."
+  - topic_id: d20c3894-5095-732e-89a5-c41a51dd2198
+    difficulty: 3
+    stem: "In which type of charge does the lender take physical possession of the borrower's movable goods?"
+    options:
+      - { id: a, text: "Hypothecation" }
+      - { id: b, text: "Mortgage" }
+      - { id: c, text: "Pledge" }
+      - { id: d, text: "Assignment" }
+    correct: c
+    explanation: "In a pledge the goods are handed over to the lender until the loan is repaid. In hypothecation the borrower keeps them, and a mortgage applies to immovable property."
+  - topic_id: d20c3894-5095-732e-89a5-c41a51dd2198
+    difficulty: 4
+    stem: "Mortgage of immovable property is defined in which law?"
+    options:
+      - { id: a, text: "Indian Contract Act, 1872" }
+      - { id: b, text: "Transfer of Property Act, 1882" }
+      - { id: c, text: "SARFAESI Act, 2002" }
+      - { id: d, text: "Negotiable Instruments Act, 1881" }
+    correct: b
+    explanation: "Section 58 of the Transfer of Property Act, 1882 defines a mortgage and its types. Pledge is defined in the Indian Contract Act."
+  - topic_id: d20c3894-5095-732e-89a5-c41a51dd2198
+    difficulty: 4
+    stem: "What is packing credit?"
+    options:
+      - { id: a, text: "A loan to buy packaging machinery" }
+      - { id: b, text: "Credit given to importers after goods arrive" }
+      - { id: c, text: "A personal loan for house shifting" }
+      - { id: d, text: "Pre-shipment finance given to exporters" }
+    correct: d
+    explanation: "Packing credit is a short-term loan to an exporter before shipment, to buy, process and pack the goods to be exported."
+  - topic_id: d20c3894-5095-732e-89a5-c41a51dd2198
+    difficulty: 3
+    stem: "Under RBI asset classification norms, a loan that has been an NPA for 12 months or less is classified as what?"
+    options:
+      - { id: a, text: "Substandard asset" }
+      - { id: b, text: "Doubtful asset" }
+      - { id: c, text: "Loss asset" }
+      - { id: d, text: "Special mention account" }
+    correct: a
+    explanation: "An NPA is substandard for its first 12 months. It becomes doubtful after staying substandard for 12 months, and a loss asset when it is judged uncollectible."
+  - topic_id: d20c3894-5095-732e-89a5-c41a51dd2198
+    difficulty: 2
+    stem: "A fixed deposit of ₹50,000 earns simple interest at 6% per year for 2 years. What is the maturity amount?"
+    options:
+      - { id: a, text: "₹53,000" }
+      - { id: b, text: "₹56,180" }
+      - { id: c, text: "₹56,000" }
+      - { id: d, text: "₹60,000" }
+    correct: c
+    explanation: "Interest = 50,000 × 6 × 2 ÷ 100 = ₹6,000, so the maturity amount is ₹56,000. ₹56,180 would be the answer with annual compounding."
+
+  # Digital payments
+  - topic_id: b9ce44a1-9869-7476-8fff-6d833ea55af7
+    difficulty: 1
+    stem: "Which organisation developed UPI (Unified Payments Interface)?"
+    options:
+      - { id: a, text: "Reserve Bank of India" }
+      - { id: b, text: "National Payments Corporation of India" }
+      - { id: c, text: "State Bank of India" }
+      - { id: d, text: "Securities and Exchange Board of India" }
+    correct: b
+    explanation: "UPI was built and is run by NPCI. The RBI regulates payment systems but did not build UPI itself."
+  - topic_id: b9ce44a1-9869-7476-8fff-6d833ea55af7
+    difficulty: 4
+    stem: "How is the National Payments Corporation of India (NPCI) set up?"
+    options:
+      - { id: a, text: "As a not-for-profit company promoted by the RBI and IBA" }
+      - { id: b, text: "As a statutory body created by the RBI Act" }
+      - { id: c, text: "As a department of the Ministry of Finance" }
+      - { id: d, text: "As a public sector bank owned by the government" }
+    correct: a
+    explanation: "NPCI was set up in 2008 as a not-for-profit company, promoted by the RBI and the Indian Banks' Association, under the Payment and Settlement Systems Act, 2007."
+  - topic_id: b9ce44a1-9869-7476-8fff-6d833ea55af7
+    difficulty: 3
+    stem: "Which law governs payment systems such as NEFT, RTGS and UPI in India?"
+    options:
+      - { id: a, text: "Information Technology Act, 2000" }
+      - { id: b, text: "Banking Regulation Act, 1949" }
+      - { id: c, text: "Payment and Settlement Systems Act, 2007" }
+      - { id: d, text: "Foreign Exchange Management Act, 1999" }
+    correct: c
+    explanation: "The Payment and Settlement Systems Act, 2007 gives the RBI power to authorise and regulate payment systems."
+  - topic_id: b9ce44a1-9869-7476-8fff-6d833ea55af7
+    difficulty: 2
+    stem: "Which system is meant mainly for large-value transfers and settles each transaction individually in real time?"
+    options:
+      - { id: a, text: "NEFT" }
+      - { id: b, text: "IMPS" }
+      - { id: c, text: "AePS" }
+      - { id: d, text: "RTGS" }
+    correct: d
+    explanation: "RTGS is designed for high-value payments and settles each one on a gross, real-time basis. NEFT settles in half-hourly batches."
+  - topic_id: b9ce44a1-9869-7476-8fff-6d833ea55af7
+    difficulty: 3
+    stem: "How are NEFT transactions settled?"
+    options:
+      - { id: a, text: "In half-hourly batches" }
+      - { id: b, text: "One by one in real time" }
+      - { id: c, text: "Once at the end of each day" }
+      - { id: d, text: "Once a week" }
+    correct: a
+    explanation: "NEFT groups transactions and settles them in half-hourly batches. RTGS is the system that settles one by one."
+  - topic_id: b9ce44a1-9869-7476-8fff-6d833ea55af7
+    difficulty: 3
+    stem: "To withdraw cash through the Aadhaar Enabled Payment System (AePS), what does a customer need?"
+    options:
+      - { id: a, text: "A debit card and its PIN" }
+      - { id: b, text: "A smartphone with a UPI app" }
+      - { id: c, text: "Aadhaar number, bank name and fingerprint" }
+      - { id: d, text: "A cheque book and passbook" }
+    correct: c
+    explanation: "AePS works at micro-ATMs run by business correspondents. The customer gives the Aadhaar number linked to the account, names the bank and confirms with a fingerprint."
+  - topic_id: b9ce44a1-9869-7476-8fff-6d833ea55af7
+    difficulty: 2
+    stem: "What is the *99# service?"
+    options:
+      - { id: a, text: "A toll-free number for complaints to the RBI" }
+      - { id: b, text: "USSD-based mobile banking that works without internet" }
+      - { id: c, text: "A card network for rural customers" }
+      - { id: d, text: "An app for paying highway tolls" }
+    correct: b
+    explanation: "*99# uses USSD, so customers can check balances and send money from a basic phone without mobile data."
+  - topic_id: b9ce44a1-9869-7476-8fff-6d833ea55af7
+    difficulty: 1
+    stem: "In UPI, what does VPA stand for?"
+    options:
+      - { id: a, text: "Verified Payment Account" }
+      - { id: b, text: "Virtual Personal Account" }
+      - { id: c, text: "Valid Payee Authorisation" }
+      - { id: d, text: "Virtual Payment Address" }
+    correct: d
+    explanation: "A Virtual Payment Address (such as name@bank) lets people receive money without sharing their account number and IFSC."
+  - topic_id: b9ce44a1-9869-7476-8fff-6d833ea55af7
+    difficulty: 2
+    stem: "Which technology does FASTag use to pay highway tolls?"
+    options:
+      - { id: a, text: "RFID" }
+      - { id: b, text: "NFC" }
+      - { id: c, text: "Bluetooth" }
+      - { id: d, text: "QR code" }
+    correct: a
+    explanation: "FASTag is a Radio Frequency Identification (RFID) tag stuck on the windscreen. Readers at the toll plaza detect it and deduct the toll."
+  - topic_id: b9ce44a1-9869-7476-8fff-6d833ea55af7
+    difficulty: 1
+    stem: "What is RuPay?"
+    options:
+      - { id: a, text: "A payment wallet run by the RBI" }
+      - { id: b, text: "A foreign card network licensed in India" }
+      - { id: c, text: "India's own card payment network, run by NPCI" }
+      - { id: d, text: "A government savings scheme" }
+    correct: c
+    explanation: "RuPay is the domestic card network launched by NPCI. Its cards are issued by Indian banks."
+  - topic_id: b9ce44a1-9869-7476-8fff-6d833ea55af7
+    difficulty: 3
+    stem: "Which NPCI system lets customers pay bills of many billers, such as electricity and water, through one interoperable platform?"
+    options:
+      - { id: a, text: "Cheque Truncation System" }
+      - { id: b, text: "Bharat Bill Payment System" }
+      - { id: c, text: "Immediate Payment Service" }
+      - { id: d, text: "Aadhaar Enabled Payment System" }
+    correct: b
+    explanation: "The Bharat Bill Payment System connects many billers and payment channels, so a customer can pay different bills from one bank app, agent or website."
+  - topic_id: b9ce44a1-9869-7476-8fff-6d833ea55af7
+    difficulty: 4
+    stem: "Under the Cheque Truncation System (CTS), what happens to the physical cheque?"
+    options:
+      - { id: a, text: "It is couriered to the paying branch" }
+      - { id: b, text: "It is returned to the drawer the same day" }
+      - { id: c, text: "It is destroyed before clearing begins" }
+      - { id: d, text: "It stays with the presenting bank and its image is sent" }
+    correct: d
+    explanation: "In CTS the cheque stops at the presenting bank, and its image and data travel electronically to the paying bank. This cuts clearing time and courier costs."
+  - topic_id: b9ce44a1-9869-7476-8fff-6d833ea55af7
+    difficulty: 3
+    stem: "What is the Merchant Discount Rate (MDR)?"
+    options:
+      - { id: a, text: "A discount a shop gives customers for paying in cash" }
+      - { id: b, text: "A fee charged to a merchant for accepting digital payments" }
+      - { id: c, text: "The interest rate on loans to small shopkeepers" }
+      - { id: d, text: "The tax on goods sold online" }
+    correct: b
+    explanation: "MDR is the charge a merchant pays to the bank or payment provider for each card or digital payment it accepts. It is usually a small percentage of the transaction."
+  - topic_id: b9ce44a1-9869-7476-8fff-6d833ea55af7
+    difficulty: 4
+    stem: "Which description best fits e-RUPI?"
+    options:
+      - { id: a, text: "A new card network for government employees" }
+      - { id: b, text: "A cryptocurrency backed by gold" }
+      - { id: c, text: "A prepaid, purpose-specific voucher sent by SMS or QR code" }
+      - { id: d, text: "A savings account for rural pensioners" }
+    correct: c
+    explanation: "e-RUPI, launched by NPCI in 2021, is a voucher for a set purpose, such as a health service. The beneficiary can redeem it without a bank account or payment app."
+  - topic_id: b9ce44a1-9869-7476-8fff-6d833ea55af7
+    difficulty: 3
+    stem: "Consider the statements: 1. IMPS is available round the clock, including bank holidays. 2. A UPI payment always needs the receiver's bank account number and IFSC. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: "IMPS works 24×7 on all days. UPI can send money using a VPA, mobile number or QR code, so account number and IFSC are not always needed."

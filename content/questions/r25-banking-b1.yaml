@@ -1,0 +1,627 @@
+set: r25-banking-b1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 25d91d92-bfe7-7c77-871f-a3048f1d49df
+    difficulty: 1
+    stem: "The Pradhan Mantri Jan Dhan Yojana (PMJDY), the national mission for financial inclusion, was launched in which year?"
+    options:
+      - { id: a, text: "2010" }
+      - { id: b, text: "2012" }
+      - { id: c, text: "2014" }
+      - { id: d, text: "2016" }
+    correct: c
+    explanation: "PMJDY was launched in August 2014 to give every household access to a bank account, credit, insurance and pension."
+  - topic_id: 25d91d92-bfe7-7c77-871f-a3048f1d49df
+    difficulty: 2
+    stem: "In the term 'JAM trinity' used for direct benefit transfers, what do J, A and M stand for?"
+    options:
+      - { id: a, text: "Jobs, Account, Money" }
+      - { id: b, text: "Jan Dhan, Aadhaar, Mobile" }
+      - { id: c, text: "Jan Dhan, Atal Pension, Mudra" }
+      - { id: d, text: "Jobs, Aadhaar, Mudra" }
+    correct: b
+    explanation: "JAM links Jan Dhan bank accounts, Aadhaar identity and mobile numbers so that subsidies can reach beneficiaries directly."
+  - topic_id: 25d91d92-bfe7-7c77-871f-a3048f1d49df
+    difficulty: 2
+    stem: "A Basic Savings Bank Deposit Account (BSBDA) does NOT require the holder to do which of the following?"
+    options:
+      - { id: a, text: "Complete the KYC formalities" }
+      - { id: b, text: "Be a resident of India" }
+      - { id: c, text: "Give an address" }
+      - { id: d, text: "Maintain a minimum balance" }
+    correct: d
+    explanation: "A BSBDA is a no-frills account with no minimum balance condition, though KYC rules still apply."
+  - topic_id: 25d91d92-bfe7-7c77-871f-a3048f1d49df
+    difficulty: 2
+    stem: "Under the Atal Pension Yojana (APY), a person can join if his or her age is within which range?"
+    options:
+      - { id: a, text: "21 to 60 years" }
+      - { id: b, text: "25 to 45 years" }
+      - { id: c, text: "18 to 40 years" }
+      - { id: d, text: "18 to 50 years" }
+    correct: c
+    explanation: "APY is open to Indian citizens aged 18 to 40, and the fixed pension of Rs 1,000 to Rs 5,000 a month starts at age 60."
+  - topic_id: 25d91d92-bfe7-7c77-871f-a3048f1d49df
+    difficulty: 2
+    stem: "Under the MUDRA scheme, the 'Shishu' category covers loans of what size?"
+    options:
+      - { id: a, text: "Up to Rs 50,000" }
+      - { id: b, text: "Rs 50,001 to Rs 5 lakh" }
+      - { id: c, text: "Rs 5 lakh to Rs 10 lakh" }
+      - { id: d, text: "Above Rs 10 lakh" }
+    correct: a
+    explanation: "Shishu is the smallest MUDRA band, up to Rs 50,000, for very small and new businesses."
+  - topic_id: 25d91d92-bfe7-7c77-871f-a3048f1d49df
+    difficulty: 3
+    stem: "Under MUDRA, loans above Rs 5 lakh and up to Rs 10 lakh fall in which category?"
+    options:
+      - { id: a, text: "Shishu" }
+      - { id: b, text: "Kishore" }
+      - { id: c, text: "Bal" }
+      - { id: d, text: "Tarun" }
+    correct: d
+    explanation: "The three original bands are Shishu (up to Rs 50,000), Kishore (Rs 50,001 to Rs 5 lakh) and Tarun (Rs 5 lakh to Rs 10 lakh)."
+  - topic_id: 25d91d92-bfe7-7c77-871f-a3048f1d49df
+    difficulty: 2
+    stem: "The Pradhan Mantri Suraksha Bima Yojana (PMSBY) provides cover against which risk?"
+    options:
+      - { id: a, text: "Death due to any cause" }
+      - { id: b, text: "Accidental death and disability" }
+      - { id: c, text: "Hospital treatment costs" }
+      - { id: d, text: "Loss of crops" }
+    correct: b
+    explanation: "PMSBY is a low-cost accident insurance scheme; cover against death due to any cause is under PMJJBY."
+  - topic_id: 25d91d92-bfe7-7c77-871f-a3048f1d49df
+    difficulty: 2
+    stem: "The Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) pays a Rs 2 lakh benefit on death due to which cause?"
+    options:
+      - { id: a, text: "Any cause" }
+      - { id: b, text: "Accident only" }
+      - { id: c, text: "Illness only" }
+      - { id: d, text: "Natural calamity only" }
+    correct: a
+    explanation: "PMJJBY is a one-year renewable term life cover that pays Rs 2 lakh whatever the cause of death."
+  - topic_id: 25d91d92-bfe7-7c77-871f-a3048f1d49df
+    difficulty: 3
+    stem: "Stand-Up India supports bank loans for new (greenfield) enterprises set up by whom?"
+    options:
+      - { id: a, text: "Farmers and fishermen" }
+      - { id: b, text: "Government employees" }
+      - { id: c, text: "SC/ST and women entrepreneurs" }
+      - { id: d, text: "Exporters only" }
+    correct: c
+    explanation: "Stand-Up India facilitates loans between Rs 10 lakh and Rs 1 crore for at least one SC/ST borrower and one woman borrower per bank branch."
+  - topic_id: 25d91d92-bfe7-7c77-871f-a3048f1d49df
+    difficulty: 2
+    stem: "What is a Business Correspondent (BC) in Indian banking?"
+    options:
+      - { id: a, text: "A journalist who reports on banks" }
+      - { id: b, text: "An agent who delivers banking services for a bank where there is no branch" }
+      - { id: c, text: "An RBI officer who audits banks" }
+      - { id: d, text: "A bank's legal advisor" }
+    correct: b
+    explanation: "Banks appoint Business Correspondents to take basic banking services to villages and remote places without a branch."
+  - topic_id: 25d91d92-bfe7-7c77-871f-a3048f1d49df
+    difficulty: 3
+    stem: "The SHG-Bank Linkage Programme, which links self-help groups to formal credit, was started by which institution?"
+    options:
+      - { id: a, text: "RBI" }
+      - { id: b, text: "SIDBI" }
+      - { id: c, text: "IRDAI" }
+      - { id: d, text: "NABARD" }
+    correct: d
+    explanation: "NABARD began the SHG-Bank Linkage pilot in 1992, and it grew into one of the largest microfinance programmes in the world."
+  - topic_id: 25d91d92-bfe7-7c77-871f-a3048f1d49df
+    difficulty: 3
+    stem: "A Sukanya Samriddhi Account can be opened in the name of a girl child up to what age?"
+    options:
+      - { id: a, text: "5 years" }
+      - { id: b, text: "14 years" }
+      - { id: c, text: "10 years" }
+      - { id: d, text: "18 years" }
+    correct: c
+    explanation: "The account can be opened by a parent or guardian any time from birth until the girl turns 10."
+  - topic_id: 25d91d92-bfe7-7c77-871f-a3048f1d49df
+    difficulty: 2
+    stem: "The Kisan Credit Card (KCC) scheme mainly gives farmers what?"
+    options:
+      - { id: a, text: "Timely short-term credit for cultivation and related needs" }
+      - { id: b, text: "A fixed monthly pension" }
+      - { id: c, text: "Free fertiliser" }
+      - { id: d, text: "Crop price guarantee" }
+    correct: a
+    explanation: "KCC gives farmers flexible, low-interest short-term credit for seeds, fertiliser and other farm costs."
+  - topic_id: 25d91d92-bfe7-7c77-871f-a3048f1d49df
+    difficulty: 1
+    stem: "Financial inclusion means making which of the following available to all sections of society?"
+    options:
+      - { id: a, text: "Free loans without repayment" }
+      - { id: b, text: "Government jobs" }
+      - { id: c, text: "Tax exemption" }
+      - { id: d, text: "Affordable and timely financial services" }
+    correct: d
+    explanation: "Financial inclusion is access to basic financial services such as accounts, credit, insurance and pension at affordable cost, especially for weaker sections."
+  - topic_id: 25d91d92-bfe7-7c77-871f-a3048f1d49df
+    difficulty: 3
+    stem: "Under the Lead Bank Scheme, what is the role of the lead bank in a district?"
+    options:
+      - { id: a, text: "To print currency for the district" }
+      - { id: b, text: "To coordinate credit planning and banking development in the district" }
+      - { id: c, text: "To regulate all other banks in the district" }
+      - { id: d, text: "To collect taxes for the district" }
+    correct: b
+    explanation: "Each district is assigned to a bank that leads and coordinates the credit plan and financial inclusion work of all banks there."
+  - topic_id: d86f1f51-2829-7883-8d3c-3b4a528fac1f
+    difficulty: 1
+    stem: "Which body regulates and develops the insurance sector in India?"
+    options:
+      - { id: a, text: "IRDAI" }
+      - { id: b, text: "SEBI" }
+      - { id: c, text: "PFRDA" }
+      - { id: d, text: "NABARD" }
+    correct: a
+    explanation: "The Insurance Regulatory and Development Authority of India (IRDAI) regulates insurers. SEBI handles securities and PFRDA handles pensions."
+  - topic_id: d86f1f51-2829-7883-8d3c-3b4a528fac1f
+    difficulty: 1
+    stem: "Which statutory body regulates the securities market in India?"
+    options:
+      - { id: a, text: "RBI" }
+      - { id: b, text: "NABARD" }
+      - { id: c, text: "SEBI" }
+      - { id: d, text: "IRDAI" }
+    correct: c
+    explanation: "The Securities and Exchange Board of India (SEBI) protects investors and regulates stock exchanges, brokers and mutual funds."
+  - topic_id: d86f1f51-2829-7883-8d3c-3b4a528fac1f
+    difficulty: 1
+    stem: "The Sensex is the benchmark share index of which exchange?"
+    options:
+      - { id: a, text: "National Stock Exchange" }
+      - { id: b, text: "Bombay Stock Exchange" }
+      - { id: c, text: "Multi Commodity Exchange" }
+      - { id: d, text: "Calcutta Stock Exchange" }
+    correct: b
+    explanation: "The Sensex is the index of the Bombay Stock Exchange (BSE), based on 30 large companies."
+  - topic_id: d86f1f51-2829-7883-8d3c-3b4a528fac1f
+    difficulty: 1
+    stem: "The Nifty 50 index belongs to which stock exchange?"
+    options:
+      - { id: a, text: "National Stock Exchange" }
+      - { id: b, text: "Bombay Stock Exchange" }
+      - { id: c, text: "Multi Commodity Exchange" }
+      - { id: d, text: "Calcutta Stock Exchange" }
+    correct: a
+    explanation: "Nifty 50 is the flagship index of the National Stock Exchange (NSE) and tracks 50 large companies."
+  - topic_id: d86f1f51-2829-7883-8d3c-3b4a528fac1f
+    difficulty: 2
+    stem: "An Initial Public Offer (IPO) is the first time a company does what?"
+    options:
+      - { id: a, text: "Buys back its own shares" }
+      - { id: b, text: "Pays a dividend to workers" }
+      - { id: c, text: "Lends money to RBI" }
+      - { id: d, text: "Offers its shares to the general public" }
+    correct: d
+    explanation: "In an IPO a company sells shares to the public for the first time and then gets listed on an exchange."
+  - topic_id: d86f1f51-2829-7883-8d3c-3b4a528fac1f
+    difficulty: 2
+    stem: "Trading of already issued securities among investors takes place in which market?"
+    options:
+      - { id: a, text: "Primary market" }
+      - { id: b, text: "Secondary market" }
+      - { id: c, text: "Call money market" }
+      - { id: d, text: "Forex market" }
+    correct: b
+    explanation: "New securities are sold in the primary market. Later trading between investors, such as on the stock exchange, is the secondary market."
+  - topic_id: d86f1f51-2829-7883-8d3c-3b4a528fac1f
+    difficulty: 2
+    stem: "In a Systematic Investment Plan (SIP) of a mutual fund, an investor does what?"
+    options:
+      - { id: a, text: "Invests once and cannot add more" }
+      - { id: b, text: "Gets a guaranteed fixed return" }
+      - { id: c, text: "Invests a fixed amount at regular intervals" }
+      - { id: d, text: "Buys only government securities" }
+    correct: c
+    explanation: "An SIP invests a fixed sum monthly or quarterly. Mutual fund returns are not guaranteed."
+  - topic_id: d86f1f51-2829-7883-8d3c-3b4a528fac1f
+    difficulty: 3
+    stem: "What is reinsurance?"
+    options:
+      - { id: a, text: "Renewing a policy every year" }
+      - { id: b, text: "Insuring two lives in one policy" }
+      - { id: c, text: "Paying the premium in instalments" }
+      - { id: d, text: "An insurer passing part of its risk to another insurer" }
+    correct: d
+    explanation: "Reinsurance lets an insurance company share large risks with another insurer, which reduces its own exposure."
+  - topic_id: d86f1f51-2829-7883-8d3c-3b4a528fac1f
+    difficulty: 1
+    stem: "A 'bull market' in the stock market means that prices are generally what?"
+    options:
+      - { id: a, text: "Falling steadily" }
+      - { id: b, text: "Rising or expected to rise" }
+      - { id: c, text: "Fixed by the government" }
+      - { id: d, text: "Closed for trading" }
+    correct: b
+    explanation: "A bull market is a period of rising prices and investor optimism. A falling market is called a bear market."
+  - topic_id: d86f1f51-2829-7883-8d3c-3b4a528fac1f
+    difficulty: 2
+    stem: "What is a demat account used for?"
+    options:
+      - { id: a, text: "Depositing cash for a fixed period" }
+      - { id: b, text: "Taking a home loan" }
+      - { id: c, text: "Holding shares and securities in electronic form" }
+      - { id: d, text: "Paying income tax" }
+    correct: c
+    explanation: "A dematerialised account holds shares, bonds and units electronically instead of as paper certificates."
+  - topic_id: d86f1f51-2829-7883-8d3c-3b4a528fac1f
+    difficulty: 4
+    stem: "A mutual fund has assets of Rs 120 crore and liabilities of Rs 20 crore, with 10 crore units outstanding. What is its Net Asset Value (NAV) per unit?"
+    options:
+      - { id: a, text: "Rs 10" }
+      - { id: b, text: "Rs 12" }
+      - { id: c, text: "Rs 11" }
+      - { id: d, text: "Rs 14" }
+    correct: a
+    explanation: "NAV = (assets - liabilities) / units = (120 - 20) / 10 = Rs 10. Rs 12 would ignore the liabilities."
+  - topic_id: d86f1f51-2829-7883-8d3c-3b4a528fac1f
+    difficulty: 3
+    stem: "A pure term insurance policy pays the sum assured in which situation?"
+    options:
+      - { id: a, text: "At the end of the term whether the insured lives or not" }
+      - { id: b, text: "Only if the insured dies during the policy term" }
+      - { id: c, text: "Every year as a fixed bonus" }
+      - { id: d, text: "Only if the insured is hospitalised" }
+    correct: b
+    explanation: "Pure term cover pays only on death within the term and has no maturity benefit, so its premium is low."
+  - topic_id: d86f1f51-2829-7883-8d3c-3b4a528fac1f
+    difficulty: 3
+    stem: "Which of the following is a money market instrument?"
+    options:
+      - { id: a, text: "Equity share" }
+      - { id: b, text: "Long-term debenture" }
+      - { id: c, text: "Preference share" }
+      - { id: d, text: "Treasury Bill" }
+    correct: d
+    explanation: "Treasury Bills are short-term government securities with maturity up to one year. Shares and long-term debentures belong to the capital market."
+  - topic_id: d86f1f51-2829-7883-8d3c-3b4a528fac1f
+    difficulty: 3
+    stem: "The money market deals in financial instruments with maturity of up to how long?"
+    options:
+      - { id: a, text: "One year" }
+      - { id: b, text: "Three years" }
+      - { id: c, text: "Five years" }
+      - { id: d, text: "Ten years" }
+    correct: a
+    explanation: "The money market handles short-term funds with maturity up to one year; longer-term securities belong to the capital market."
+  - topic_id: d86f1f51-2829-7883-8d3c-3b4a528fac1f
+    difficulty: 4
+    stem: "In insurance, what does 'insurable interest' mean?"
+    options:
+      - { id: a, text: "The interest rate charged on the premium" }
+      - { id: b, text: "The bonus paid every year" }
+      - { id: c, text: "The policyholder must stand to suffer a financial loss if the insured event happens" }
+      - { id: d, text: "The interest earned on the sum assured" }
+    correct: c
+    explanation: "A valid contract needs insurable interest: you can insure only what you would lose by, for example, your own life or your own property."
+  - topic_id: 95e2fadc-a84c-72cc-85f7-dea70a642d9a
+    difficulty: 1
+    stem: "What is the full form of CPU?"
+    options:
+      - { id: a, text: "Central Program Unit" }
+      - { id: b, text: "Central Processing Unit" }
+      - { id: c, text: "Control Processing Utility" }
+      - { id: d, text: "Computer Personal Unit" }
+    correct: b
+    explanation: "CPU stands for Central Processing Unit, the part that executes instructions."
+  - topic_id: 95e2fadc-a84c-72cc-85f7-dea70a642d9a
+    difficulty: 1
+    stem: "Which part of the CPU carries out arithmetic and logical operations?"
+    options:
+      - { id: a, text: "Control Unit" }
+      - { id: b, text: "Memory Unit" }
+      - { id: c, text: "Arithmetic Logic Unit" }
+      - { id: d, text: "Output Unit" }
+    correct: c
+    explanation: "The ALU does calculations such as addition and comparisons such as greater than. The Control Unit directs the flow of work."
+  - topic_id: 95e2fadc-a84c-72cc-85f7-dea70a642d9a
+    difficulty: 1
+    stem: "Which memory loses its contents when the power is switched off?"
+    options:
+      - { id: a, text: "ROM" }
+      - { id: b, text: "Hard disk" }
+      - { id: c, text: "Flash drive" }
+      - { id: d, text: "RAM" }
+    correct: d
+    explanation: "RAM is volatile memory, so its data disappears without power. ROM, disks and flash drives keep data."
+  - topic_id: 95e2fadc-a84c-72cc-85f7-dea70a642d9a
+    difficulty: 1
+    stem: "How many bits make one byte?"
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "4" }
+      - { id: c, text: "16" }
+      - { id: d, text: "10" }
+    correct: a
+    explanation: "One byte is a group of 8 bits."
+  - topic_id: 95e2fadc-a84c-72cc-85f7-dea70a642d9a
+    difficulty: 2
+    stem: "In computer storage measurement, 1 kilobyte (KB) is equal to how many bytes?"
+    options:
+      - { id: a, text: "1024" }
+      - { id: b, text: "1000000" }
+      - { id: c, text: "512" }
+      - { id: d, text: "100" }
+    correct: a
+    explanation: "Computers count in powers of two, so 1 KB = 2^10 = 1024 bytes."
+  - topic_id: 95e2fadc-a84c-72cc-85f7-dea70a642d9a
+    difficulty: 1
+    stem: "Which of the following is an input device?"
+    options:
+      - { id: a, text: "Printer" }
+      - { id: b, text: "Monitor" }
+      - { id: c, text: "Scanner" }
+      - { id: d, text: "Speaker" }
+    correct: c
+    explanation: "A scanner sends images into the computer, so it is input. Printers, monitors and speakers give output."
+  - topic_id: 95e2fadc-a84c-72cc-85f7-dea70a642d9a
+    difficulty: 2
+    stem: "Which of the following is an output device?"
+    options:
+      - { id: a, text: "Plotter" }
+      - { id: b, text: "Light pen" }
+      - { id: c, text: "Joystick" }
+      - { id: d, text: "Barcode reader" }
+    correct: a
+    explanation: "A plotter draws large drawings on paper from computer data, which is output. The others send data in."
+  - topic_id: 95e2fadc-a84c-72cc-85f7-dea70a642d9a
+    difficulty: 2
+    stem: "Which of these is a secondary (permanent) storage device?"
+    options:
+      - { id: a, text: "RAM" }
+      - { id: b, text: "Hard disk" }
+      - { id: c, text: "Cache memory" }
+      - { id: d, text: "CPU register" }
+    correct: b
+    explanation: "A hard disk keeps data permanently. RAM, cache and registers are fast but temporary primary memory."
+  - topic_id: 95e2fadc-a84c-72cc-85f7-dea70a642d9a
+    difficulty: 2
+    stem: "ROM is mainly used to store which of the following?"
+    options:
+      - { id: a, text: "Temporary results of calculations" }
+      - { id: b, text: "User documents" }
+      - { id: c, text: "Start-up (boot) instructions" }
+      - { id: d, text: "Programs currently running" }
+    correct: c
+    explanation: "ROM is non-volatile and holds the firmware that starts the computer."
+  - topic_id: 95e2fadc-a84c-72cc-85f7-dea70a642d9a
+    difficulty: 3
+    stem: "Cache memory is placed between which two parts of a computer?"
+    options:
+      - { id: a, text: "Hard disk and monitor" }
+      - { id: b, text: "Keyboard and CPU" }
+      - { id: c, text: "RAM and hard disk" }
+      - { id: d, text: "CPU and RAM" }
+    correct: d
+    explanation: "Cache is a small, very fast memory that keeps frequently used data close to the CPU so it does not wait for slower RAM."
+  - topic_id: 95e2fadc-a84c-72cc-85f7-dea70a642d9a
+    difficulty: 2
+    stem: "First-generation computers used which main electronic component?"
+    options:
+      - { id: a, text: "Vacuum tubes" }
+      - { id: b, text: "Transistors" }
+      - { id: c, text: "Integrated circuits" }
+      - { id: d, text: "Microprocessors" }
+    correct: a
+    explanation: "First-generation machines were built with vacuum tubes. Transistors came next."
+  - topic_id: 95e2fadc-a84c-72cc-85f7-dea70a642d9a
+    difficulty: 2
+    stem: "Second-generation computers were based on which technology?"
+    options:
+      - { id: a, text: "Vacuum tubes" }
+      - { id: b, text: "Transistors" }
+      - { id: c, text: "Integrated circuits" }
+      - { id: d, text: "Artificial intelligence" }
+    correct: b
+    explanation: "Transistors replaced vacuum tubes in the second generation, making computers smaller and more reliable."
+  - topic_id: 95e2fadc-a84c-72cc-85f7-dea70a642d9a
+    difficulty: 2
+    stem: "Integrated circuits (ICs) marked which generation of computers?"
+    options:
+      - { id: a, text: "First" }
+      - { id: b, text: "Second" }
+      - { id: c, text: "Third" }
+      - { id: d, text: "Fourth" }
+    correct: c
+    explanation: "The third generation used ICs, which put many transistors on one chip."
+  - topic_id: 95e2fadc-a84c-72cc-85f7-dea70a642d9a
+    difficulty: 2
+    stem: "The microprocessor is associated with which generation of computers?"
+    options:
+      - { id: a, text: "Second" }
+      - { id: b, text: "Third" }
+      - { id: c, text: "Fifth" }
+      - { id: d, text: "Fourth" }
+    correct: d
+    explanation: "The fourth generation put the whole CPU on a single chip called a microprocessor, which made personal computers possible."
+  - topic_id: 95e2fadc-a84c-72cc-85f7-dea70a642d9a
+    difficulty: 3
+    stem: "What is the decimal value of the binary number 1101?"
+    options:
+      - { id: a, text: "12" }
+      - { id: b, text: "13" }
+      - { id: c, text: "14" }
+      - { id: d, text: "15" }
+    correct: b
+    explanation: "1101 = 1x8 + 1x4 + 0x2 + 1x1 = 8 + 4 + 0 + 1 = 13."
+  - topic_id: 95e2fadc-a84c-72cc-85f7-dea70a642d9a
+    difficulty: 3
+    stem: "Which class of computer is the most powerful and is used for tasks such as weather forecasting?"
+    options:
+      - { id: a, text: "Microcomputer" }
+      - { id: b, text: "Minicomputer" }
+      - { id: c, text: "Workstation" }
+      - { id: d, text: "Supercomputer" }
+    correct: d
+    explanation: "Supercomputers perform enormous numbers of calculations per second and are used for weather models and scientific simulation."
+  - topic_id: bf66f33a-cccf-7490-802c-58769610e96b
+    difficulty: 1
+    stem: "Which software manages the hardware of a computer and provides services to other programs?"
+    options:
+      - { id: a, text: "Compiler" }
+      - { id: b, text: "Web browser" }
+      - { id: c, text: "Operating system" }
+      - { id: d, text: "Word processor" }
+    correct: c
+    explanation: "The operating system controls hardware, memory and files and lets applications run."
+  - topic_id: bf66f33a-cccf-7490-802c-58769610e96b
+    difficulty: 2
+    stem: "Linux is best described as which of the following?"
+    options:
+      - { id: a, text: "A word-processing application" }
+      - { id: b, text: "An antivirus program" }
+      - { id: c, text: "A database package" }
+      - { id: d, text: "An open-source operating system" }
+    correct: d
+    explanation: "Linux is a free, open-source operating system whose source code anyone can study and modify."
+  - topic_id: bf66f33a-cccf-7490-802c-58769610e96b
+    difficulty: 2
+    stem: "What is the core part of an operating system that controls hardware and memory called?"
+    options:
+      - { id: a, text: "Kernel" }
+      - { id: b, text: "Shell" }
+      - { id: c, text: "Desktop" }
+      - { id: d, text: "Registry" }
+    correct: a
+    explanation: "The kernel is the heart of the operating system. The shell is the layer users type commands into."
+  - topic_id: bf66f33a-cccf-7490-802c-58769610e96b
+    difficulty: 1
+    stem: "What does GUI stand for?"
+    options:
+      - { id: a, text: "General User Input" }
+      - { id: b, text: "Graphical User Interface" }
+      - { id: c, text: "Global Utility Instruction" }
+      - { id: d, text: "Graphical Unit Index" }
+    correct: b
+    explanation: "A GUI lets users work with windows, icons and menus instead of typing commands."
+  - topic_id: bf66f33a-cccf-7490-802c-58769610e96b
+    difficulty: 2
+    stem: "An operating system that lets several programs appear to run at the same time supports which feature?"
+    options:
+      - { id: a, text: "Spooling only" }
+      - { id: b, text: "Batch processing" }
+      - { id: c, text: "Multitasking" }
+      - { id: d, text: "Compiling" }
+    correct: c
+    explanation: "Multitasking shares the CPU between programs in very small time slices so that they seem to run together."
+  - topic_id: bf66f33a-cccf-7490-802c-58769610e96b
+    difficulty: 1
+    stem: "What is 'booting' a computer?"
+    options:
+      - { id: a, text: "Deleting all files" }
+      - { id: b, text: "Installing a new printer" }
+      - { id: c, text: "Connecting to the internet" }
+      - { id: d, text: "Starting the computer and loading the operating system into memory" }
+    correct: d
+    explanation: "Booting is the start-up process in which the operating system is loaded into memory."
+  - topic_id: bf66f33a-cccf-7490-802c-58769610e96b
+    difficulty: 2
+    stem: "What is a 'warm boot'?"
+    options:
+      - { id: a, text: "Restarting the computer without switching off the power" }
+      - { id: b, text: "Starting a computer after it was switched off" }
+      - { id: c, text: "Running a computer in a hot room" }
+      - { id: d, text: "Booting from a CD only" }
+    correct: a
+    explanation: "A warm boot (restart) reloads the operating system while the power stays on. Starting from power-off is a cold boot."
+  - topic_id: bf66f33a-cccf-7490-802c-58769610e96b
+    difficulty: 2
+    stem: "A file with the extension .exe is normally what kind of file?"
+    options:
+      - { id: a, text: "A picture" }
+      - { id: b, text: "An executable program" }
+      - { id: c, text: "A text document" }
+      - { id: d, text: "A compressed folder" }
+    correct: b
+    explanation: ".exe stands for executable; opening it runs a program on Windows."
+  - topic_id: bf66f33a-cccf-7490-802c-58769610e96b
+    difficulty: 3
+    stem: "Which keyboard shortcut opens Task Manager directly in Windows?"
+    options:
+      - { id: a, text: "Ctrl + Shift + Del" }
+      - { id: b, text: "Alt + Shift + Esc" }
+      - { id: c, text: "Ctrl + Shift + Esc" }
+      - { id: d, text: "Ctrl + Alt + Tab" }
+    correct: c
+    explanation: "Ctrl + Shift + Esc opens Task Manager at once. Ctrl + Alt + Del opens a security screen with Task Manager as one option."
+  - topic_id: bf66f33a-cccf-7490-802c-58769610e96b
+    difficulty: 1
+    stem: "In Windows, files deleted from a folder normally go first to which place?"
+    options:
+      - { id: a, text: "Control Panel" }
+      - { id: b, text: "My Computer" }
+      - { id: c, text: "Start Menu" }
+      - { id: d, text: "Recycle Bin" }
+    correct: d
+    explanation: "Deleted files wait in the Recycle Bin until it is emptied, so they can be restored."
+  - topic_id: bf66f33a-cccf-7490-802c-58769610e96b
+    difficulty: 3
+    stem: "The Android mobile operating system is built on which kernel?"
+    options:
+      - { id: a, text: "Linux" }
+      - { id: b, text: "Windows NT" }
+      - { id: c, text: "DOS" }
+      - { id: d, text: "Mac OS" }
+    correct: a
+    explanation: "Android is based on the Linux kernel."
+  - topic_id: bf66f33a-cccf-7490-802c-58769610e96b
+    difficulty: 3
+    stem: "What is a device driver?"
+    options:
+      - { id: a, text: "A person who delivers computer parts" }
+      - { id: b, text: "Software that lets the operating system communicate with a hardware device" }
+      - { id: c, text: "A cable that connects a printer" }
+      - { id: d, text: "A program that removes viruses" }
+    correct: b
+    explanation: "A driver translates operating system commands into instructions a particular device such as a printer understands."
+  - topic_id: bf66f33a-cccf-7490-802c-58769610e96b
+    difficulty: 4
+    stem: "What is virtual memory?"
+    options:
+      - { id: a, text: "Memory present only in mobile phones" }
+      - { id: b, text: "A second CPU for faster work" }
+      - { id: c, text: "Hard disk space used as an extension of RAM" }
+      - { id: d, text: "Memory stored on the internet only" }
+    correct: c
+    explanation: "When RAM is full, the operating system moves idle data to a part of the disk, letting programs use more memory than the RAM alone."
+  - topic_id: bf66f33a-cccf-7490-802c-58769610e96b
+    difficulty: 2
+    stem: "MS-DOS is an example of which type of interface?"
+    options:
+      - { id: a, text: "Voice interface" }
+      - { id: b, text: "Touch interface" }
+      - { id: c, text: "Graphical interface" }
+      - { id: d, text: "Command-line interface" }
+    correct: d
+    explanation: "In MS-DOS the user types commands at a prompt; there are no icons or windows."
+  - topic_id: bf66f33a-cccf-7490-802c-58769610e96b
+    difficulty: 3
+    stem: "What does BIOS stand for?"
+    options:
+      - { id: a, text: "Binary Internet Operating Service" }
+      - { id: b, text: "Basic Input Output System" }
+      - { id: c, text: "Base Instruction Output Set" }
+      - { id: d, text: "Basic Integrated Operating Software" }
+    correct: b
+    explanation: "BIOS is the firmware that tests hardware at start-up and then hands over to the operating system."
+  - topic_id: bf66f33a-cccf-7490-802c-58769610e96b
+    difficulty: 3
+    stem: "Windows Safe Mode starts the computer with what?"
+    options:
+      - { id: a, text: "Only a minimal set of drivers and services" }
+      - { id: b, text: "All start-up programs and extra drivers" }
+      - { id: c, text: "No keyboard or mouse support" }
+      - { id: d, text: "Only the files on the desktop" }
+    correct: a
+    explanation: "Safe Mode loads only the basics, which helps to find and fix problems caused by a faulty driver or program."

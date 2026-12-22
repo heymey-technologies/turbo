@@ -1,0 +1,168 @@
+# CA Foundation: first five topics of the linear map, one lesson each (R23 draft).
+# Original explanations written for HeyMey in simple English. Reference only: ICAI Foundation syllabus
+# (https://www.icai.org/), the Indian Contract Act, 1872, and standard accounting and maths principles.
+# Nothing copied from coaching material, apps or paid books. Staff verify in Desk; never marked verified here.
+review_status: in_review
+source_citation: "HeyMey original lesson (R23 draft, in review). Syllabus reference: ICAI CA Foundation syllabus, https://www.icai.org/ ; Indian Contract Act, 1872."
+lessons:
+  - topic_id: b236745a-bb2e-7d75-8159-d1893789585c
+    title: Accounting basics and the accounting equation
+    reading_minutes: 4
+    body: |
+      # Accounting basics and the accounting equation
+
+      Accounting records, classifies and summarises money transactions so that owners, lenders and the government can see how a business is doing. Book-keeping is the recording part. Accounting goes further and prepares and explains the results.
+
+      ## The equation that never breaks
+      Everything a business owns (assets) was paid for either by outsiders (liabilities) or by the owner (capital). So:
+
+      Assets = Liabilities + Capital
+
+      Every transaction changes at least two items, and the equation stays equal after each one. This is the dual aspect concept, and double-entry book-keeping is built on it.
+
+      ## Worked example
+      Ravi starts a shop with cash of 50,000.
+      - Assets: cash 50,000. Liabilities: nil. Capital: 50,000.
+
+      He buys goods on credit from Meena for 20,000.
+      - Assets: cash 50,000 + stock 20,000 = 70,000. Liabilities: Meena 20,000. Capital: 50,000. Both sides are 70,000.
+
+      He sells stock costing 5,000 for 8,000 cash.
+      - Cash rises by 8,000, stock falls by 5,000, so assets rise by 3,000 to 73,000. The profit of 3,000 belongs to the owner, so capital becomes 53,000. 73,000 = 20,000 + 53,000.
+
+      He withdraws 2,000 cash for home use (drawings).
+      - Assets fall to 71,000 and capital falls to 51,000. Drawings always reduce capital.
+
+      ## Terms the exam uses
+      Revenue (income) increases capital. Expenses decrease capital. Debtors are people who owe the business money and are assets. Creditors are people the business owes and are liabilities.
+
+      ## Quick check
+      If you know any two of assets, liabilities and capital, you can find the third. Capital = Assets minus Liabilities. Many one-mark questions are just this rearrangement.
+
+  - topic_id: 869e5b03-463c-7a70-86fd-415956a72dd6
+    title: Journal, ledger and trial balance
+    reading_minutes: 4
+    body: |
+      # Journal, ledger and trial balance
+
+      A transaction first goes into the journal, the book of original entry, in date order. Each entry names the account to debit, the account to credit, the amount and a short narration.
+
+      ## Deciding debit and credit
+      The modern approach follows the accounting equation:
+      - An increase in an asset or an expense is a debit.
+      - An increase in a liability, capital or income is a credit.
+      - A decrease is the opposite side.
+
+      The traditional golden rules give the same answer:
+      - Personal account: debit the receiver, credit the giver.
+      - Real account: debit what comes in, credit what goes out.
+      - Nominal account: debit all expenses and losses, credit all incomes and gains.
+
+      ## Worked example
+      Paid rent 6,000 in cash. Rent is an expense (debit) and cash, an asset, goes down (credit).
+
+      Rent A/c Dr 6,000
+      To Cash A/c 6,000
+      (Being rent paid in cash)
+
+      ## Ledger
+      Entries are then posted to the ledger, where each account has its own page. At the end of the period each account is balanced: the side with the larger total gets the balancing figure on the other side.
+
+      ## Trial balance
+      A trial balance lists every ledger balance. If total debits equal total credits, the arithmetic of posting is probably right. It does not prove the books are free of errors. These errors do not disturb the agreement:
+      - errors of omission (a transaction left out completely),
+      - errors of principle (for example, a machine purchase debited to purchases account),
+      - compensating errors (two errors that cancel out),
+      - errors of commission where the amount is posted to the correct side of a wrong account of the same type.
+
+      An entry posted to only one side, or a wrong total, does make the trial balance disagree. A temporary difference can be parked in a suspense account until it is found.
+
+  - topic_id: ec701b6e-a8ae-7673-8aba-0f634f166ec0
+    title: Law of contract
+    reading_minutes: 4
+    body: |
+      # Law of contract
+
+      Contracts in India are governed by the Indian Contract Act, 1872. Section 2(h) defines a contract as an agreement enforceable by law. So every contract is an agreement, but not every agreement is a contract. A promise to meet a friend for dinner is an agreement with no legal effect.
+
+      ## Building blocks (Section 2)
+      - Proposal, 2(a): one person signifies willingness to do or not do something, to get the other's assent.
+      - Acceptance, 2(b): the other person gives assent, and the proposal becomes a promise.
+      - Consideration, 2(d): what the promisor gets in return; it can be past, present or future.
+      - Agreement, 2(e): every promise and every set of promises forming consideration for each other.
+      - Void agreement, 2(g): an agreement not enforceable by law.
+      - Voidable contract, 2(i): enforceable at the option of one party but not the other.
+
+      ## Section 10: what makes an agreement a contract
+      It must be made with the free consent of parties who are competent to contract, for a lawful consideration and a lawful object, and it must not be expressly declared void.
+
+      ## Who is competent (Section 11)
+      A person who has reached the age of majority, is of sound mind and is not disqualified by law. An agreement with a minor is void from the beginning. The Privy Council held this in Mohori Bibee v. Dharmodas Ghose (1903).
+
+      ## Worked example
+      Asha, aged 16, borrows 10,000 from a lender and signs a promise to repay. The lender sues. The court will not enforce the promise, because a minor's agreement is void. Asha cannot be made personally liable on it.
+
+      ## Remember
+      No consideration usually means no contract (Section 25), but Section 25 itself lists exceptions, such as a written and registered promise made out of natural love and affection between near relatives.
+
+  - topic_id: d3468a69-bf3a-75f9-8dfc-d1b71e835c75
+    title: Ratio, proportion, indices and logarithms
+    reading_minutes: 4
+    body: |
+      # Ratio, proportion, indices and logarithms
+
+      ## Ratio
+      A ratio a : b compares two quantities of the same kind. The names CA Foundation asks about:
+      - Inverse ratio of a : b is b : a.
+      - Duplicate ratio is a² : b². Triplicate ratio is a³ : b³.
+      - Sub-duplicate ratio is √a : √b.
+      - Compound ratio of a : b and c : d is ac : bd.
+
+      ## Proportion
+      Four numbers a, b, c, d are in proportion if a : b = c : d, so ad = bc (product of extremes equals product of means).
+      - Fourth proportional to a, b, c is bc / a.
+      - Third proportional to a, b is b² / a.
+      - Mean proportional between a and b is √(ab).
+
+      Worked example: the mean proportional between 4 and 9 is √36 = 6.
+
+      ## Indices
+      For a non-zero base a: aᵐ × aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ, (aᵐ)ⁿ = aᵐⁿ, a⁰ = 1 and a⁻ⁿ = 1 / aⁿ.
+
+      Worked example: 2³ × 2⁻¹ = 2² = 4.
+
+      ## Logarithms
+      If aˣ = n, then logₐ n = x. The base must be positive and not equal to 1.
+      - logₐ (mn) = logₐ m + logₐ n
+      - logₐ (m / n) = logₐ m − logₐ n
+      - logₐ (mⁿ) = n logₐ m
+      - logₐ 1 = 0 and logₐ a = 1
+      - Change of base: logₐ n = log_b n / log_b a
+
+      Worked example: log₂ 32 = 5, because 2⁵ = 32. And log 2 + log 5 = log 10 = 1 in base 10.
+
+  - topic_id: 1c839941-b912-7c2f-8f81-74d59b6fd075
+    title: Nature and scope of business economics
+    reading_minutes: 3
+    body: |
+      # Nature and scope of business economics
+
+      Economics studies how people and societies use scarce resources that have alternative uses to meet unlimited wants. Scarcity forces choice, and every choice has an opportunity cost: the value of the next best alternative given up.
+
+      ## Business economics
+      Business economics (also called managerial economics) applies economic theory to business decisions such as what price to charge, how much to produce, and whether to invest. It is mainly microeconomic, because it looks at the individual firm, but managers also need macroeconomic knowledge of inflation, interest rates and government policy.
+
+      ## Micro and macro
+      Microeconomics studies individual units: a consumer, a firm, the price of one good. Macroeconomics studies the economy as a whole: national income, employment, the general price level.
+
+      ## Positive and normative
+      A positive statement describes what is and can be tested ("Petrol prices rose 5% last year"). A normative statement says what ought to be and carries a value judgement ("Petrol should be cheaper for farmers").
+
+      ## Central problems of every economy
+      What to produce, how to produce, for whom to produce, and how to provide for growth. Economies answer them differently:
+      - Capitalist (market) economy: the price mechanism decides, with private ownership.
+      - Socialist economy: the state plans and owns the main means of production.
+      - Mixed economy: both work together. India follows this model.
+
+      ## Worked example
+      A firm has 10 lakh to spend. It can buy a new machine expected to earn 2 lakh a year, or put the money in a deposit earning 70,000 a year. If it buys the machine, the opportunity cost is the 70,000 interest it gave up.

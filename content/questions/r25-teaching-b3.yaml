@@ -1,0 +1,287 @@
+set: r25-teaching-b3
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: b8442312-ee98-7e19-8a47-b190dab67435
+    difficulty: 1
+    stem: "A 12 V battery is connected across a 4 Ω resistor. The current is"
+    options:
+      - { id: a, text: "3 A" }
+      - { id: b, text: "48 A" }
+      - { id: c, text: "8 A" }
+      - { id: d, text: "0.33 A" }
+    correct: a
+    explanation: "By Ohm's law, I = V/R = 12 ÷ 4 = 3 A."
+  - topic_id: b8442312-ee98-7e19-8a47-b190dab67435
+    difficulty: 2
+    stem: "Two resistors of 10 Ω and 15 Ω are connected in series. The total resistance is"
+    options:
+      - { id: a, text: "6 Ω" }
+      - { id: b, text: "25 Ω" }
+      - { id: c, text: "5 Ω" }
+      - { id: d, text: "150 Ω" }
+    correct: b
+    explanation: "In series, resistances add: 10 + 15 = 25 Ω."
+  - topic_id: b8442312-ee98-7e19-8a47-b190dab67435
+    difficulty: 3
+    stem: "Two resistors of 6 Ω and 3 Ω are connected in parallel. The total resistance is"
+    options:
+      - { id: a, text: "9 Ω" }
+      - { id: b, text: "4.5 Ω" }
+      - { id: c, text: "2 Ω" }
+      - { id: d, text: "18 Ω" }
+    correct: c
+    explanation: "1/R = 1/6 + 1/3 = 1/6 + 2/6 = 3/6, so R = 2 Ω."
+  - topic_id: b8442312-ee98-7e19-8a47-b190dab67435
+    difficulty: 2
+    stem: "Efficiency of a machine is calculated as"
+    options:
+      - { id: a, text: "(output ÷ input) × 100%" }
+      - { id: b, text: "(input ÷ output) × 100%" }
+      - { id: c, text: "output + input" }
+      - { id: d, text: "input − output" }
+    correct: a
+    explanation: "Efficiency is the fraction of input energy converted into useful output, expressed in percent."
+  - topic_id: b8442312-ee98-7e19-8a47-b190dab67435
+    difficulty: 2
+    stem: "Young's modulus is the ratio of"
+    options:
+      - { id: a, text: "strain to stress" }
+      - { id: b, text: "stress to strain" }
+      - { id: c, text: "force to area only" }
+      - { id: d, text: "load to length" }
+    correct: b
+    explanation: "Within the elastic limit, Young's modulus E = stress ÷ longitudinal strain."
+  - topic_id: b8442312-ee98-7e19-8a47-b190dab67435
+    difficulty: 2
+    stem: "Which of the following is a non-ferrous metal?"
+    options:
+      - { id: a, text: "Cast iron" }
+      - { id: b, text: "Mild steel" }
+      - { id: c, text: "Copper" }
+      - { id: d, text: "Wrought iron" }
+    correct: c
+    explanation: "Non-ferrous metals contain no iron as the main element. Copper is one; the others are iron-based."
+  - topic_id: b8442312-ee98-7e19-8a47-b190dab67435
+    difficulty: 3
+    stem: "Bernoulli's principle for a flowing ideal fluid is based on"
+    options:
+      - { id: a, text: "conservation of charge" }
+      - { id: b, text: "conservation of mass number" }
+      - { id: c, text: "law of reflection" }
+      - { id: d, text: "conservation of energy" }
+    correct: d
+    explanation: "It states that the sum of pressure, kinetic and potential energy per unit volume stays constant along a streamline."
+  - topic_id: b8442312-ee98-7e19-8a47-b190dab67435
+    difficulty: 2
+    stem: "The moment of a force about a point is"
+    options:
+      - { id: a, text: "force × perpendicular distance from the point" }
+      - { id: b, text: "force ÷ distance" }
+      - { id: c, text: "force + distance" }
+      - { id: d, text: "force × time" }
+    correct: a
+    explanation: "Moment (torque) = force × perpendicular distance from the line of action to the point."
+  - topic_id: b8442312-ee98-7e19-8a47-b190dab67435
+    difficulty: 2
+    stem: "A semiconductor diode mainly allows current to flow"
+    options:
+      - { id: a, text: "in both directions equally" }
+      - { id: b, text: "in one direction" }
+      - { id: c, text: "only at zero voltage" }
+      - { id: d, text: "only in AC" }
+    correct: b
+    explanation: "A diode conducts when forward-biased and blocks current when reverse-biased."
+  - topic_id: b8442312-ee98-7e19-8a47-b190dab67435
+    difficulty: 2
+    stem: "The binary number for decimal 10 is"
+    options:
+      - { id: a, text: "1001" }
+      - { id: b, text: "1100" }
+      - { id: c, text: "1010" }
+      - { id: d, text: "0110" }
+    correct: c
+    explanation: "10 = 8 + 2, so binary 1010."
+  - topic_id: b8442312-ee98-7e19-8a47-b190dab67435
+    difficulty: 3
+    stem: "Carbon steel is an alloy of"
+    options:
+      - { id: a, text: "copper and tin" }
+      - { id: b, text: "copper and zinc" }
+      - { id: c, text: "aluminium and magnesium" }
+      - { id: d, text: "iron and carbon" }
+    correct: d
+    explanation: "Steel is mainly iron with a small percentage of carbon. Bronze is copper and tin; brass is copper and zinc."
+  - topic_id: b8442312-ee98-7e19-8a47-b190dab67435
+    difficulty: 3
+    stem: "Boyle's law states that, at constant temperature, for a fixed mass of gas"
+    options:
+      - { id: a, text: "pressure × volume is constant" }
+      - { id: b, text: "pressure ÷ volume is constant" }
+      - { id: c, text: "volume ∝ temperature" }
+      - { id: d, text: "pressure ∝ temperature" }
+    correct: a
+    explanation: "At constant temperature, pressure is inversely proportional to volume, so PV = constant."
+  - topic_id: b8442312-ee98-7e19-8a47-b190dab67435
+    difficulty: 2
+    stem: "The SI unit of stress is"
+    options:
+      - { id: a, text: "newton" }
+      - { id: b, text: "pascal (N/m²)" }
+      - { id: c, text: "joule" }
+      - { id: d, text: "watt" }
+    correct: b
+    explanation: "Stress is force per unit area, measured in N/m², called the pascal."
+  - topic_id: b8442312-ee98-7e19-8a47-b190dab67435
+    difficulty: 3
+    stem: "One horsepower is approximately equal to"
+    options:
+      - { id: a, text: "100 watts" }
+      - { id: b, text: "1000 watts" }
+      - { id: c, text: "746 watts" }
+      - { id: d, text: "9.8 watts" }
+    correct: c
+    explanation: "The mechanical horsepower is about 746 W."
+  - topic_id: 69562e24-7b2c-7f10-83b3-5da6d1203287
+    difficulty: 2
+    stem: "Article 21A of the Constitution of India provides for"
+    options:
+      - { id: a, text: "free university education" }
+      - { id: b, text: "equal pay for equal work" }
+      - { id: c, text: "free and compulsory education for children aged 6 to 14" }
+      - { id: d, text: "freedom of religion" }
+    correct: c
+    explanation: "Article 21A, added by the 86th Amendment (2002), makes elementary education a fundamental right for children aged 6 to 14."
+  - topic_id: 69562e24-7b2c-7f10-83b3-5da6d1203287
+    difficulty: 2
+    stem: "The Education Commission of 1964–66 is popularly known as the"
+    options:
+      - { id: a, text: "Mudaliar Commission" }
+      - { id: b, text: "Radhakrishnan Commission" }
+      - { id: c, text: "Hunter Commission" }
+      - { id: d, text: "Kothari Commission" }
+    correct: d
+    explanation: "It was chaired by D. S. Kothari. The Mudaliar Commission looked at secondary education in 1952–53."
+  - topic_id: 69562e24-7b2c-7f10-83b3-5da6d1203287
+    difficulty: 2
+    stem: "The Secondary Education Commission of 1952–53 was headed by"
+    options:
+      - { id: a, text: "A. Lakshmanaswami Mudaliar" }
+      - { id: b, text: "D. S. Kothari" }
+      - { id: c, text: "S. Radhakrishnan" }
+      - { id: d, text: "Ishwarbhai Patel" }
+    correct: a
+    explanation: "It is known as the Mudaliar Commission after its chairman."
+  - topic_id: 69562e24-7b2c-7f10-83b3-5da6d1203287
+    difficulty: 3
+    stem: "In Piaget's theory, fitting new information into an existing scheme is called"
+    options:
+      - { id: a, text: "accommodation" }
+      - { id: b, text: "assimilation" }
+      - { id: c, text: "equilibration" }
+      - { id: d, text: "conservation" }
+    correct: b
+    explanation: "Assimilation uses an existing scheme for new experience. Accommodation changes the scheme when it does not fit."
+  - topic_id: 69562e24-7b2c-7f10-83b3-5da6d1203287
+    difficulty: 3
+    stem: "In Piaget's theory, changing one's scheme to fit new information is called"
+    options:
+      - { id: a, text: "assimilation" }
+      - { id: b, text: "imitation" }
+      - { id: c, text: "accommodation" }
+      - { id: d, text: "egocentrism" }
+    correct: c
+    explanation: "When existing schemes fail, the learner modifies them. This is accommodation."
+  - topic_id: 69562e24-7b2c-7f10-83b3-5da6d1203287
+    difficulty: 2
+    stem: "A student studies a subject because she enjoys it. This is"
+    options:
+      - { id: a, text: "extrinsic motivation" }
+      - { id: b, text: "amotivation" }
+      - { id: c, text: "punishment" }
+      - { id: d, text: "intrinsic motivation" }
+    correct: d
+    explanation: "Intrinsic motivation comes from interest and enjoyment in the activity itself."
+  - topic_id: 69562e24-7b2c-7f10-83b3-5da6d1203287
+    difficulty: 1
+    stem: "The mean of 5, 10 and 15 is"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "15" }
+      - { id: c, text: "5" }
+      - { id: d, text: "30" }
+    correct: a
+    explanation: "The sum is 30, divided by 3 gives 10."
+  - topic_id: 69562e24-7b2c-7f10-83b3-5da6d1203287
+    difficulty: 2
+    stem: "The derivative of x squared (x²) with respect to x is"
+    options:
+      - { id: a, text: "x" }
+      - { id: b, text: "2x" }
+      - { id: c, text: "x²" }
+      - { id: d, text: "2" }
+    correct: b
+    explanation: "By the power rule, d/dx (x²) = 2x."
+  - topic_id: 69562e24-7b2c-7f10-83b3-5da6d1203287
+    difficulty: 3
+    stem: "The reliability of a test refers to"
+    options:
+      - { id: a, text: "whether it is long" }
+      - { id: b, text: "whether it is attractive" }
+      - { id: c, text: "consistency of its results" }
+      - { id: d, text: "its cost" }
+    correct: c
+    explanation: "A reliable test gives similar results when repeated under similar conditions."
+  - topic_id: 69562e24-7b2c-7f10-83b3-5da6d1203287
+    difficulty: 3
+    stem: "The Right of Children to Free and Compulsory Education Act came into force on"
+    options:
+      - { id: a, text: "1 April 2010" }
+      - { id: b, text: "15 August 2009" }
+      - { id: c, text: "26 January 2009" }
+      - { id: d, text: "1 April 2012" }
+    correct: a
+    explanation: "The RTE Act, passed in 2009, came into force on 1 April 2010."
+  - topic_id: 69562e24-7b2c-7f10-83b3-5da6d1203287
+    difficulty: 2
+    stem: "Genes are carried on"
+    options:
+      - { id: a, text: "ribosomes" }
+      - { id: b, text: "chromosomes" }
+      - { id: c, text: "lysosomes" }
+      - { id: d, text: "vacuoles" }
+    correct: b
+    explanation: "Genes are segments of DNA located on chromosomes in the nucleus."
+  - topic_id: 69562e24-7b2c-7f10-83b3-5da6d1203287
+    difficulty: 3
+    stem: "Mahatma Gandhi's scheme of Basic Education, presented at Wardha, was in the year"
+    options:
+      - { id: a, text: "1919" }
+      - { id: b, text: "1950" }
+      - { id: c, text: "1937" }
+      - { id: d, text: "1905" }
+    correct: c
+    explanation: "The Wardha Scheme of Basic Education (Nai Talim) was proposed in 1937."
+  - topic_id: 69562e24-7b2c-7f10-83b3-5da6d1203287
+    difficulty: 3
+    stem: "Bloom's idea of mastery learning holds that"
+    options:
+      - { id: a, text: "only gifted learners can master content" }
+      - { id: b, text: "all learners must learn at the same pace" }
+      - { id: c, text: "tests should be avoided" }
+      - { id: d, text: "most learners can master content given enough time and support" }
+    correct: d
+    explanation: "Mastery learning assumes that with suitable instruction and time, most learners can reach the required level."
+  - topic_id: 69562e24-7b2c-7f10-83b3-5da6d1203287
+    difficulty: 2
+    stem: "Newton's third law says that"
+    options:
+      - { id: a, text: "every action has an equal and opposite reaction" }
+      - { id: b, text: "force equals mass times velocity" }
+      - { id: c, text: "objects fall at the same rate always in air" }
+      - { id: d, text: "energy is destroyed in motion" }
+    correct: a
+    explanation: "When one body exerts a force on another, the second exerts an equal and opposite force on the first."

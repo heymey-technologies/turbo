@@ -1,0 +1,757 @@
+set: r25-state-psc-b-b2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: a4f289da-35e4-7144-8c3b-f56e877161b8
+    difficulty: 1
+    stem: "Hindi belongs to which language family?"
+    options:
+      - { id: a, text: "Dravidian" }
+      - { id: b, text: "Austro-Asiatic" }
+      - { id: c, text: "Sino-Tibetan" }
+      - { id: d, text: "Indo-Aryan" }
+    correct: d
+    explanation: "Hindi descends from Sanskrit and belongs to the Indo-Aryan branch of Indo-European languages."
+  - topic_id: a4f289da-35e4-7144-8c3b-f56e877161b8
+    difficulty: 3
+    stem: "Which of these languages spoken in Bihar is included in the Eighth Schedule?"
+    options:
+      - { id: a, text: "Maithili" }
+      - { id: b, text: "Bhojpuri" }
+      - { id: c, text: "Magahi" }
+      - { id: d, text: "Angika" }
+    correct: a
+    explanation: "Maithili was added to the Eighth Schedule by the 92nd Amendment in 2003."
+  - topic_id: a4f289da-35e4-7144-8c3b-f56e877161b8
+    difficulty: 3
+    stem: "'Rashmirathi', a famous epic poem in Hindi, was written by whom?"
+    options:
+      - { id: a, text: "Maithili Sharan Gupt" }
+      - { id: b, text: "Ramdhari Singh Dinkar" }
+      - { id: c, text: "Mahadevi Verma" }
+      - { id: d, text: "Harivansh Rai Bachchan" }
+    correct: b
+    explanation: "Rashmirathi, on the life of Karna, is by Ramdhari Singh Dinkar."
+  - topic_id: a4f289da-35e4-7144-8c3b-f56e877161b8
+    difficulty: 3
+    stem: "Tatsam words in Hindi are words that are what?"
+    options:
+      - { id: a, text: "Borrowed from English" }
+      - { id: b, text: "Formed from Sanskrit with sound changes" }
+      - { id: c, text: "Borrowed from Sanskrit without change" }
+      - { id: d, text: "Borrowed from Persian" }
+    correct: c
+    explanation: "Tatsam words, such as 'surya' and 'vidya', are taken from Sanskrit in their original form. Sound-changed forms are called tadbhav."
+  - topic_id: a4f289da-35e4-7144-8c3b-f56e877161b8
+    difficulty: 2
+    stem: "The normal word order of a Hindi sentence is what?"
+    options:
+      - { id: a, text: "Subject, verb, object" }
+      - { id: b, text: "Verb, subject, object" }
+      - { id: c, text: "Object, verb, subject" }
+      - { id: d, text: "Subject, object, verb" }
+    correct: d
+    explanation: "Hindi is a subject-object-verb language, for example 'Ram kitab padhta hai' (Ram book reads)."
+  - topic_id: 2235f2ec-68d0-733b-8c11-c4c1c0f5fe67
+    difficulty: 2
+    stem: "Floods in north Bihar are mainly caused by rivers that rise where?"
+    options:
+      - { id: a, text: "The Himalaya and Nepal" }
+      - { id: b, text: "The Western Ghats" }
+      - { id: c, text: "The Aravalli range" }
+      - { id: d, text: "The Eastern Ghats" }
+    correct: a
+    explanation: "Rivers such as the Kosi, Gandak and Bagmati bring heavy monsoon water and silt from the Himalaya and Nepal."
+  - topic_id: 2235f2ec-68d0-733b-8c11-c4c1c0f5fe67
+    difficulty: 3
+    stem: "The arsenic found in groundwater along the Ganga plain is mainly of what origin?"
+    options:
+      - { id: a, text: "Nuclear plants" }
+      - { id: b, text: "Natural, from sediments" }
+      - { id: c, text: "Rainwater" }
+      - { id: d, text: "Sea water" }
+    correct: b
+    explanation: "Arsenic occurs naturally in the Himalayan-derived sediments of the Ganga plain and dissolves into shallow groundwater."
+  - topic_id: 2235f2ec-68d0-733b-8c11-c4c1c0f5fe67
+    difficulty: 2
+    stem: "Literacy rate in the Census is the percentage of literate people in which group?"
+    options:
+      - { id: a, text: "Total population of all ages" }
+      - { id: b, text: "Population aged 15 years and above" }
+      - { id: c, text: "Population aged 7 years and above" }
+      - { id: d, text: "Population aged 18 and above" }
+    correct: c
+    explanation: "The Census counts literacy for persons aged 7 and above who can read and write with understanding."
+  - topic_id: 2235f2ec-68d0-733b-8c11-c4c1c0f5fe67
+    difficulty: 1
+    stem: "How many Sustainable Development Goals are there in the 2030 Agenda?"
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "10" }
+      - { id: c, text: "17" }
+      - { id: d, text: "25" }
+    correct: c
+    explanation: "The UN 2030 Agenda adopted 17 Sustainable Development Goals in 2015."
+  - topic_id: 2235f2ec-68d0-733b-8c11-c4c1c0f5fe67
+    difficulty: 2
+    stem: "Which step helps most to reduce flood damage in a river catchment?"
+    options:
+      - { id: a, text: "Planting trees in the catchment" }
+      - { id: b, text: "Cutting forests" }
+      - { id: c, text: "Draining wetlands" }
+      - { id: d, text: "Building on floodplains" }
+    correct: a
+    explanation: "Trees slow run-off and hold soil, so less water and silt rush into rivers."
+  - topic_id: 7a1de126-8763-75ad-8be4-52ca41a0661a
+    difficulty: 2
+    stem: "Which Bihar site is a UNESCO World Heritage Site?"
+    options:
+      - { id: a, text: "Vikramshila ruins" }
+      - { id: b, text: "Mahabodhi Temple Complex at Bodh Gaya" }
+      - { id: c, text: "Vishnupad Temple" }
+      - { id: d, text: "Golghar in Patna" }
+    correct: b
+    explanation: "The Mahabodhi Temple Complex was inscribed in 2002. Nalanda Mahavihara was added in 2016."
+  - topic_id: 7a1de126-8763-75ad-8be4-52ca41a0661a
+    difficulty: 2
+    stem: "For which ritual is Gaya in Bihar especially known?"
+    options:
+      - { id: a, text: "Rath Yatra" }
+      - { id: b, text: "Kumbh bathing" }
+      - { id: c, text: "Pind daan" }
+      - { id: d, text: "Holi of Braj" }
+    correct: c
+    explanation: "Gaya, near the Vishnupad Temple, is a major place for pind daan, offerings for ancestors."
+  - topic_id: 7a1de126-8763-75ad-8be4-52ca41a0661a
+    difficulty: 1
+    stem: "Chhath Puja is dedicated mainly to which deity?"
+    options:
+      - { id: a, text: "Vishnu" }
+      - { id: b, text: "Durga" }
+      - { id: c, text: "Ganesha" }
+      - { id: d, text: "Surya, the Sun god" }
+    correct: d
+    explanation: "Chhath is a festival of the Sun god, celebrated with offerings at rivers and ponds, especially in Bihar."
+  - topic_id: 7a1de126-8763-75ad-8be4-52ca41a0661a
+    difficulty: 2
+    stem: "Gandhi's Champaran Satyagraha of 1917 was against which problem?"
+    options:
+      - { id: a, text: "Forced indigo cultivation" }
+      - { id: b, text: "Salt tax" }
+      - { id: c, text: "Land revenue in Bardoli" }
+      - { id: d, text: "Mill workers' wages" }
+    correct: a
+    explanation: "Peasants of Champaran were forced to grow indigo under the tinkathia system, and Gandhi took up their cause."
+  - topic_id: 7a1de126-8763-75ad-8be4-52ca41a0661a
+    difficulty: 1
+    stem: "The Kalinga war led Emperor Ashoka to adopt what?"
+    options:
+      - { id: a, text: "Jainism" }
+      - { id: b, text: "Buddhism and dhamma" }
+      - { id: c, text: "Shaivism" }
+      - { id: d, text: "Ajivika faith" }
+    correct: b
+    explanation: "After the bloodshed of Kalinga (about 261 BCE), Ashoka turned to Buddhism and the policy of dhamma."
+  - topic_id: 9aa62a91-6302-7c7c-8a72-873e6f9ead5a
+    difficulty: 1
+    stem: "What is the capital of Rajasthan?"
+    options:
+      - { id: a, text: "Jodhpur" }
+      - { id: b, text: "Udaipur" }
+      - { id: c, text: "Jaipur" }
+      - { id: d, text: "Ajmer" }
+    correct: c
+    explanation: "Jaipur, the Pink City, is the capital."
+  - topic_id: 9aa62a91-6302-7c7c-8a72-873e6f9ead5a
+    difficulty: 1
+    stem: "Which is the largest Indian state by area?"
+    options:
+      - { id: a, text: "Madhya Pradesh" }
+      - { id: b, text: "Maharashtra" }
+      - { id: c, text: "Uttar Pradesh" }
+      - { id: d, text: "Rajasthan" }
+    correct: d
+    explanation: "Rajasthan has the largest area among Indian states."
+  - topic_id: 9aa62a91-6302-7c7c-8a72-873e6f9ead5a
+    difficulty: 1
+    stem: "The Thar Desert mainly occupies which part of Rajasthan?"
+    options:
+      - { id: a, text: "Western" }
+      - { id: b, text: "Eastern" }
+      - { id: c, text: "Southern" }
+      - { id: d, text: "Central" }
+    correct: a
+    explanation: "The Thar lies in western Rajasthan, with Jaisalmer and Bikaner at its heart."
+  - topic_id: 9aa62a91-6302-7c7c-8a72-873e6f9ead5a
+    difficulty: 2
+    stem: "The Aravalli range runs in which general direction?"
+    options:
+      - { id: a, text: "East to west" }
+      - { id: b, text: "Southwest to northeast" }
+      - { id: c, text: "North to south" }
+      - { id: d, text: "Northwest to southeast" }
+    correct: b
+    explanation: "The Aravallis, among the oldest fold mountains, run from Gujarat in the southwest to near Delhi in the northeast."
+  - topic_id: 9aa62a91-6302-7c7c-8a72-873e6f9ead5a
+    difficulty: 3
+    stem: "Rajasthan took its present territorial form on which date?"
+    options:
+      - { id: a, text: "1 November 1956" }
+      - { id: b, text: "30 March 1949" }
+      - { id: c, text: "26 January 1950" }
+      - { id: d, text: "15 August 1947" }
+    correct: a
+    explanation: "Ajmer and parts of Bombay and Madhya Bharat were added under the States Reorganisation Act, giving the present state on 1 November 1956."
+  - topic_id: 68e49372-565a-738c-8961-5ddf6cf739d5
+    difficulty: 2
+    stem: "The Battle of Haldighati (1576) was fought between Maharana Pratap and whose forces?"
+    options:
+      - { id: a, text: "Babur" }
+      - { id: b, text: "Shah Jahan" }
+      - { id: c, text: "Aurangzeb" }
+      - { id: d, text: "Akbar" }
+    correct: d
+    explanation: "Akbar's army, led by Man Singh, fought Maharana Pratap at Haldighati in 1576."
+  - topic_id: 68e49372-565a-738c-8961-5ddf6cf739d5
+    difficulty: 3
+    stem: "Kalibangan, a Harappan site, lies in which district of Rajasthan?"
+    options:
+      - { id: a, text: "Hanumangarh" }
+      - { id: b, text: "Jaisalmer" }
+      - { id: c, text: "Bikaner" }
+      - { id: d, text: "Barmer" }
+    correct: a
+    explanation: "Kalibangan is in Hanumangarh district, on the dried bed of the Ghaggar-Hakra river."
+  - topic_id: 68e49372-565a-738c-8961-5ddf6cf739d5
+    difficulty: 3
+    stem: "Prithviraj Chauhan was defeated by Muhammad of Ghor in which battle?"
+    options:
+      - { id: a, text: "First Battle of Panipat" }
+      - { id: b, text: "Second Battle of Tarain" }
+      - { id: c, text: "First Battle of Tarain" }
+      - { id: d, text: "Battle of Khanwa" }
+    correct: b
+    explanation: "Prithviraj won the first Tarain (1191) but lost the second Battle of Tarain in 1192."
+  - topic_id: 68e49372-565a-738c-8961-5ddf6cf739d5
+    difficulty: 3
+    stem: "The Vijay Stambh at Chittorgarh was built by which ruler?"
+    options:
+      - { id: a, text: "Rana Sanga" }
+      - { id: b, text: "Maharana Pratap" }
+      - { id: c, text: "Rana Kumbha" }
+      - { id: d, text: "Bappa Rawal" }
+    correct: c
+    explanation: "Rana Kumbha of Mewar built the Vijay Stambh in the 15th century to mark his victory."
+  - topic_id: 68e49372-565a-738c-8961-5ddf6cf739d5
+    difficulty: 3
+    stem: "Jaipur was founded in 1727 by which ruler?"
+    options:
+      - { id: a, text: "Man Singh I" }
+      - { id: b, text: "Raja Bharmal" }
+      - { id: c, text: "Maharana Udai Singh" }
+      - { id: d, text: "Sawai Jai Singh II" }
+    correct: d
+    explanation: "Sawai Jai Singh II of Amber founded Jaipur, planned with the help of Vidyadhar Bhattacharya."
+  - topic_id: 046075d8-4dde-7a73-8c12-e7a3ca81768a
+    difficulty: 3
+    stem: "The Luni river of Rajasthan finally drains into which water body?"
+    options:
+      - { id: a, text: "Rann of Kutch" }
+      - { id: b, text: "Arabian Sea" }
+      - { id: c, text: "Bay of Bengal" }
+      - { id: d, text: "Sambhar Lake" }
+    correct: a
+    explanation: "The Luni rises in the Aravallis near Ajmer and ends in the marshes of the Rann of Kutch."
+  - topic_id: 046075d8-4dde-7a73-8c12-e7a3ca81768a
+    difficulty: 2
+    stem: "What is the highest peak of the Aravalli range?"
+    options:
+      - { id: a, text: "Sandakphu" }
+      - { id: b, text: "Guru Shikhar" }
+      - { id: c, text: "Doddabetta" }
+      - { id: d, text: "Dhupgarh" }
+    correct: b
+    explanation: "Guru Shikhar at Mount Abu rises about 1,722 m."
+  - topic_id: 046075d8-4dde-7a73-8c12-e7a3ca81768a
+    difficulty: 2
+    stem: "Sambhar Lake in Rajasthan is best known for what?"
+    options:
+      - { id: a, text: "Fish farming" }
+      - { id: b, text: "Pearl farming" }
+      - { id: c, text: "Salt production" }
+      - { id: d, text: "Hydroelectricity" }
+    correct: c
+    explanation: "Sambhar is India's largest inland salt lake and a major source of salt."
+  - topic_id: 046075d8-4dde-7a73-8c12-e7a3ca81768a
+    difficulty: 3
+    stem: "The Chambal river is a tributary of which river?"
+    options:
+      - { id: a, text: "Ganga" }
+      - { id: b, text: "Narmada" }
+      - { id: c, text: "Sabarmati" }
+      - { id: d, text: "Yamuna" }
+    correct: d
+    explanation: "The Chambal rises in Madhya Pradesh and joins the Yamuna in Uttar Pradesh."
+  - topic_id: 046075d8-4dde-7a73-8c12-e7a3ca81768a
+    difficulty: 3
+    stem: "The Indira Gandhi Canal draws water mainly from which structure?"
+    options:
+      - { id: a, text: "Harike Barrage" }
+      - { id: b, text: "Bhakra Dam" }
+      - { id: c, text: "Hirakud Dam" }
+      - { id: d, text: "Gandhi Sagar Dam" }
+    correct: a
+    explanation: "The canal takes water of the Sutlej and Beas from the Harike Barrage in Punjab to the Thar."
+  - topic_id: 6a7b91f5-e8f7-7278-891f-045d5d529d9b
+    difficulty: 1
+    stem: "Which millet is the main kharif crop of dry Rajasthan?"
+    options:
+      - { id: a, text: "Ragi" }
+      - { id: b, text: "Bajra" }
+      - { id: c, text: "Maize" }
+      - { id: d, text: "Jute" }
+    correct: b
+    explanation: "Bajra grows well in sandy soil with little rain, so it dominates western Rajasthan."
+  - topic_id: 6a7b91f5-e8f7-7278-891f-045d5d529d9b
+    difficulty: 3
+    stem: "The Khetri mines in Jhunjhunu district are known for which mineral?"
+    options:
+      - { id: a, text: "Mica" }
+      - { id: b, text: "Bauxite" }
+      - { id: c, text: "Copper" }
+      - { id: d, text: "Manganese" }
+    correct: c
+    explanation: "Khetri is a historic copper mining centre."
+  - topic_id: 6a7b91f5-e8f7-7278-891f-045d5d529d9b
+    difficulty: 2
+    stem: "Makrana in Rajasthan is famous for which stone?"
+    options:
+      - { id: a, text: "Sandstone" }
+      - { id: b, text: "Granite" }
+      - { id: c, text: "Slate" }
+      - { id: d, text: "Marble" }
+    correct: d
+    explanation: "Makrana, in Nagaur district, supplies white marble, used in the Taj Mahal."
+  - topic_id: 6a7b91f5-e8f7-7278-891f-045d5d529d9b
+    difficulty: 3
+    stem: "Zawar in the Udaipur region is known for mining of which minerals?"
+    options:
+      - { id: a, text: "Zinc and lead" }
+      - { id: b, text: "Iron and coal" }
+      - { id: c, text: "Gold and silver" }
+      - { id: d, text: "Mica and bauxite" }
+    correct: a
+    explanation: "The Zawar mines are among the oldest zinc-lead mines in the world."
+  - topic_id: 6a7b91f5-e8f7-7278-891f-045d5d529d9b
+    difficulty: 1
+    stem: "The famous Pushkar fair, known for camel trading, is held in which district?"
+    options:
+      - { id: a, text: "Bikaner" }
+      - { id: b, text: "Ajmer" }
+      - { id: c, text: "Alwar" }
+      - { id: d, text: "Kota" }
+    correct: b
+    explanation: "Pushkar lies in Ajmer district, and the fair takes place around Kartik Purnima."
+  - topic_id: e55d7d6d-b225-7df8-81e6-f99900b6ffaf
+    difficulty: 2
+    stem: "How many seats are there in the Rajasthan Legislative Assembly?"
+    options:
+      - { id: a, text: "150" }
+      - { id: b, text: "180" }
+      - { id: c, text: "200" }
+      - { id: d, text: "250" }
+    correct: c
+    explanation: "The Rajasthan Vidhan Sabha has 200 members."
+  - topic_id: e55d7d6d-b225-7df8-81e6-f99900b6ffaf
+    difficulty: 2
+    stem: "Which state was the first to introduce Panchayati Raj, at Nagaur in 1959?"
+    options:
+      - { id: a, text: "Gujarat" }
+      - { id: b, text: "Maharashtra" }
+      - { id: c, text: "Andhra Pradesh" }
+      - { id: d, text: "Rajasthan" }
+    correct: d
+    explanation: "Panchayati Raj was inaugurated at Nagaur, Rajasthan, on 2 October 1959."
+  - topic_id: e55d7d6d-b225-7df8-81e6-f99900b6ffaf
+    difficulty: 2
+    stem: "Where is the principal seat of the Rajasthan High Court?"
+    options:
+      - { id: a, text: "Jodhpur" }
+      - { id: b, text: "Jaipur" }
+      - { id: c, text: "Ajmer" }
+      - { id: d, text: "Udaipur" }
+    correct: a
+    explanation: "The principal seat is at Jodhpur, with a bench at Jaipur."
+  - topic_id: e55d7d6d-b225-7df8-81e6-f99900b6ffaf
+    difficulty: 2
+    stem: "The legislature of Rajasthan is of which type?"
+    options:
+      - { id: a, text: "Bicameral" }
+      - { id: b, text: "Unicameral" }
+      - { id: c, text: "Tricameral" }
+      - { id: d, text: "Federal" }
+    correct: b
+    explanation: "Rajasthan has only a Legislative Assembly and no Legislative Council."
+  - topic_id: e55d7d6d-b225-7df8-81e6-f99900b6ffaf
+    difficulty: 3
+    stem: "Which committee recommended the three-tier Panchayati Raj system in 1957?"
+    options:
+      - { id: a, text: "Ashok Mehta Committee" }
+      - { id: b, text: "Sarkaria Commission" }
+      - { id: c, text: "Balwant Rai Mehta Committee" }
+      - { id: d, text: "Santhanam Committee" }
+    correct: c
+    explanation: "The Balwant Rai Mehta Committee proposed village, block and district levels, which Rajasthan adopted first."
+  - topic_id: 6ec3b4a2-ce4f-71aa-8fe3-e8da58c4ec7b
+    difficulty: 2
+    stem: "The Mahatma Gandhi National Rural Employment Guarantee Act was passed in which year?"
+    options:
+      - { id: a, text: "2000" }
+      - { id: b, text: "2005" }
+      - { id: c, text: "2009" }
+      - { id: d, text: "2013" }
+    correct: b
+    explanation: "The Act was passed in 2005 and came into force in 2006."
+  - topic_id: 6ec3b4a2-ce4f-71aa-8fe3-e8da58c4ec7b
+    difficulty: 2
+    stem: "The Public Distribution System is run in what way?"
+    options:
+      - { id: a, text: "Jointly by Centre and States" }
+      - { id: b, text: "Entirely by the Centre" }
+      - { id: c, text: "Entirely by private traders" }
+      - { id: d, text: "Entirely by Panchayats" }
+    correct: a
+    explanation: "The Centre buys and allocates grain, and the State distributes it through fair price shops."
+  - topic_id: 6ec3b4a2-ce4f-71aa-8fe3-e8da58c4ec7b
+    difficulty: 3
+    stem: "Old age pensions for poor households are given under which national programme?"
+    options:
+      - { id: a, text: "National Rural Health Mission" }
+      - { id: b, text: "National Social Assistance Programme" }
+      - { id: c, text: "Sarva Shiksha Abhiyan" }
+      - { id: d, text: "Jawahar Rozgar Yojana" }
+    correct: b
+    explanation: "The NSAP provides old age, widow and disability pensions to people below the poverty line."
+  - topic_id: 6ec3b4a2-ce4f-71aa-8fe3-e8da58c4ec7b
+    difficulty: 1
+    stem: "The Right to Education Act, 2009 provides free and compulsory education for which age group?"
+    options:
+      - { id: a, text: "3 to 10 years" }
+      - { id: b, text: "6 to 14 years" }
+      - { id: c, text: "5 to 16 years" }
+      - { id: d, text: "14 to 18 years" }
+    correct: b
+    explanation: "The RTE Act makes elementary education free and compulsory for children aged 6 to 14."
+  - topic_id: 6ec3b4a2-ce4f-71aa-8fe3-e8da58c4ec7b
+    difficulty: 3
+    stem: "The 'Beti Bachao Beti Padhao' campaign was launched in 2015 from which town?"
+    options:
+      - { id: a, text: "Jaipur" }
+      - { id: b, text: "Lucknow" }
+      - { id: c, text: "Patna" }
+      - { id: d, text: "Panipat" }
+    correct: d
+    explanation: "The campaign was launched at Panipat in Haryana to improve the child sex ratio and girls' education."
+  - topic_id: 9b59353c-12eb-7fdf-8414-b67ed86aa376
+    difficulty: 3
+    stem: "'Prithviraj Raso', an early epic of Rajasthan, is attributed to which poet?"
+    options:
+      - { id: a, text: "Chand Bardai" }
+      - { id: b, text: "Tulsidas" }
+      - { id: c, text: "Surdas" }
+      - { id: d, text: "Bihari" }
+    correct: a
+    explanation: "Chand Bardai, court poet of Prithviraj Chauhan, is traditionally named as its author."
+  - topic_id: 9b59353c-12eb-7fdf-8414-b67ed86aa376
+    difficulty: 3
+    stem: "Which of these languages is NOT included in the Eighth Schedule?"
+    options:
+      - { id: a, text: "Maithili" }
+      - { id: b, text: "Rajasthani" }
+      - { id: c, text: "Dogri" }
+      - { id: d, text: "Santhali" }
+    correct: b
+    explanation: "Rajasthani is a major regional language but is not in the Eighth Schedule. Maithili, Dogri and Santhali are."
+  - topic_id: 9b59353c-12eb-7fdf-8414-b67ed86aa376
+    difficulty: 3
+    stem: "The word 'vidyalaya' (vidya + alaya) is formed by which type of sandhi?"
+    options:
+      - { id: a, text: "Guna sandhi" }
+      - { id: b, text: "Vriddhi sandhi" }
+      - { id: c, text: "Dirgha sandhi" }
+      - { id: d, text: "Visarga sandhi" }
+    correct: c
+    explanation: "Two similar vowels 'a' and 'a' join to form a long 'aa', which is dirgha (lengthening) sandhi."
+  - topic_id: 9b59353c-12eb-7fdf-8414-b67ed86aa376
+    difficulty: 1
+    stem: "How many grammatical genders does Hindi have?"
+    options:
+      - { id: a, text: "Two" }
+      - { id: b, text: "Three" }
+      - { id: c, text: "Four" }
+      - { id: d, text: "One" }
+    correct: a
+    explanation: "Hindi nouns are either masculine or feminine."
+  - topic_id: 9b59353c-12eb-7fdf-8414-b67ed86aa376
+    difficulty: 1
+    stem: "In which direction is Devanagari script written?"
+    options:
+      - { id: a, text: "Left to right" }
+      - { id: b, text: "Right to left" }
+      - { id: c, text: "Top to bottom" }
+      - { id: d, text: "Bottom to top" }
+    correct: a
+    explanation: "Devanagari is written from left to right, with a horizontal line above the letters."
+  - topic_id: bab3bbb7-a6f6-79d7-82c7-72b1261bdfcb
+    difficulty: 2
+    stem: "Desertification means what?"
+    options:
+      - { id: a, text: "Growth of forests in deserts" }
+      - { id: b, text: "Land degrading into desert-like conditions" }
+      - { id: c, text: "Formation of new rivers" }
+      - { id: d, text: "Rise in sea level" }
+    correct: b
+    explanation: "It is the degradation of land in dry regions, caused by climate and human activity."
+  - topic_id: bab3bbb7-a6f6-79d7-82c7-72b1261bdfcb
+    difficulty: 3
+    stem: "Johads in Rajasthan are what?"
+    options:
+      - { id: a, text: "Salt pans" }
+      - { id: b, text: "Camel breeding farms" }
+      - { id: c, text: "Small earthen check dams for rainwater" }
+      - { id: d, text: "Underground temples" }
+    correct: c
+    explanation: "Johads are crescent-shaped earthen dams that collect monsoon run-off and recharge groundwater."
+  - topic_id: bab3bbb7-a6f6-79d7-82c7-72b1261bdfcb
+    difficulty: 2
+    stem: "Why is Rajasthan well suited for solar power?"
+    options:
+      - { id: a, text: "High rainfall and cloud cover" }
+      - { id: b, text: "Dense forest cover" }
+      - { id: c, text: "Many perennial rivers" }
+      - { id: d, text: "High sunshine and large open land" }
+    correct: d
+    explanation: "Clear skies, strong sunlight and plenty of barren land make it ideal for large solar parks."
+  - topic_id: bab3bbb7-a6f6-79d7-82c7-72b1261bdfcb
+    difficulty: 3
+    stem: "What role do the Aravalli hills play for the Thar Desert?"
+    options:
+      - { id: a, text: "They slow its eastward spread" }
+      - { id: b, text: "They create the desert" }
+      - { id: c, text: "They bring snow to it" }
+      - { id: d, text: "They make it larger" }
+    correct: a
+    explanation: "The Aravallis act as a partial barrier against the Thar's expansion to the fertile plains in the east. Mining damages this protection."
+  - topic_id: bab3bbb7-a6f6-79d7-82c7-72b1261bdfcb
+    difficulty: 3
+    stem: "Which tree is the state tree of Rajasthan, protected by the Bishnoi community?"
+    options:
+      - { id: a, text: "Neem" }
+      - { id: b, text: "Khejri" }
+      - { id: c, text: "Banyan" }
+      - { id: d, text: "Peepal" }
+    correct: b
+    explanation: "Khejri (Prosopis cineraria) is the state tree. In 1730 Bishnois of Khejarli died trying to save khejri trees."
+  - topic_id: f26f7a12-a7d6-73bf-8db3-d62549593fff
+    difficulty: 1
+    stem: "Jaipur is popularly known as what?"
+    options:
+      - { id: a, text: "Blue City" }
+      - { id: b, text: "Golden City" }
+      - { id: c, text: "Pink City" }
+      - { id: d, text: "City of Lakes" }
+    correct: c
+    explanation: "Buildings in the old city are painted pink, so Jaipur is called the Pink City."
+  - topic_id: f26f7a12-a7d6-73bf-8db3-d62549593fff
+    difficulty: 2
+    stem: "Ranthambore National Park is located in which district?"
+    options:
+      - { id: a, text: "Alwar" }
+      - { id: b, text: "Bundi" }
+      - { id: c, text: "Jhalawar" }
+      - { id: d, text: "Sawai Madhopur" }
+    correct: d
+    explanation: "Ranthambore is in Sawai Madhopur district and is known for tigers."
+  - topic_id: f26f7a12-a7d6-73bf-8db3-d62549593fff
+    difficulty: 1
+    stem: "Which Rajasthan city is known as the Golden City?"
+    options:
+      - { id: a, text: "Jaisalmer" }
+      - { id: b, text: "Jodhpur" }
+      - { id: c, text: "Bikaner" }
+      - { id: d, text: "Pushkar" }
+    correct: a
+    explanation: "Jaisalmer's yellow sandstone buildings glow golden in the sun."
+  - topic_id: f26f7a12-a7d6-73bf-8db3-d62549593fff
+    difficulty: 2
+    stem: "Keoladeo Ghana National Park, a bird sanctuary, is located at which place?"
+    options:
+      - { id: a, text: "Chittorgarh" }
+      - { id: b, text: "Bharatpur" }
+      - { id: c, text: "Ajmer" }
+      - { id: d, text: "Pali" }
+    correct: b
+    explanation: "Keoladeo at Bharatpur is a UNESCO World Heritage Site famous for migratory birds."
+  - topic_id: f26f7a12-a7d6-73bf-8db3-d62549593fff
+    difficulty: 3
+    stem: "Jantar Mantar in Jaipur, an astronomical observatory, was built by whom?"
+    options:
+      - { id: a, text: "Man Singh I" }
+      - { id: b, text: "Rana Kumbha" }
+      - { id: c, text: "Sawai Jai Singh II" }
+      - { id: d, text: "Maharana Pratap" }
+    correct: c
+    explanation: "Sawai Jai Singh II built this observatory in the 1720s-30s, and it became a World Heritage Site in 2010."
+  - topic_id: c3475f84-069b-7f96-82a4-ee5003b3f675
+    difficulty: 1
+    stem: "What is the capital of West Bengal?"
+    options:
+      - { id: a, text: "Howrah" }
+      - { id: b, text: "Siliguri" }
+      - { id: c, text: "Durgapur" }
+      - { id: d, text: "Kolkata" }
+    correct: d
+    explanation: "Kolkata, on the Hooghly river, is the capital."
+  - topic_id: c3475f84-069b-7f96-82a4-ee5003b3f675
+    difficulty: 2
+    stem: "Which of these states does NOT share a border with West Bengal?"
+    options:
+      - { id: a, text: "Chhattisgarh" }
+      - { id: b, text: "Odisha" }
+      - { id: c, text: "Jharkhand" }
+      - { id: d, text: "Bihar" }
+    correct: a
+    explanation: "West Bengal borders Bihar, Jharkhand, Odisha, Sikkim and Assam, besides Bangladesh, Nepal and Bhutan. Chhattisgarh does not touch it."
+  - topic_id: c3475f84-069b-7f96-82a4-ee5003b3f675
+    difficulty: 3
+    stem: "How many Lok Sabha seats does West Bengal have?"
+    options:
+      - { id: a, text: "34" }
+      - { id: b, text: "38" }
+      - { id: c, text: "40" }
+      - { id: d, text: "42" }
+    correct: d
+    explanation: "West Bengal sends 42 members to the Lok Sabha."
+  - topic_id: c3475f84-069b-7f96-82a4-ee5003b3f675
+    difficulty: 2
+    stem: "The Partition of Bengal in 1905 was carried out by which Viceroy?"
+    options:
+      - { id: a, text: "Lord Dalhousie" }
+      - { id: b, text: "Lord Ripon" }
+      - { id: c, text: "Lord Curzon" }
+      - { id: d, text: "Lord Mayo" }
+    correct: c
+    explanation: "Lord Curzon divided Bengal in 1905, which sparked the Swadeshi movement."
+  - topic_id: c3475f84-069b-7f96-82a4-ee5003b3f675
+    difficulty: 2
+    stem: "Kolkata lies on the bank of which river?"
+    options:
+      - { id: a, text: "Ganga" }
+      - { id: b, text: "Damodar" }
+      - { id: c, text: "Teesta" }
+      - { id: d, text: "Hooghly" }
+    correct: d
+    explanation: "Kolkata stands on the east bank of the Hooghly, a distributary of the Ganga."
+  - topic_id: c4579b4b-9555-739f-86b4-64bb747434d2
+    difficulty: 1
+    stem: "The Battle of Plassey (1757) was fought between the British and which Nawab?"
+    options:
+      - { id: a, text: "Siraj-ud-Daulah" }
+      - { id: b, text: "Mir Qasim" }
+      - { id: c, text: "Shuja-ud-Daulah" }
+      - { id: d, text: "Alivardi Khan" }
+    correct: a
+    explanation: "Robert Clive defeated Siraj-ud-Daulah, Nawab of Bengal, at Plassey."
+  - topic_id: c4579b4b-9555-739f-86b4-64bb747434d2
+    difficulty: 2
+    stem: "Calcutta remained the capital of British India until which year?"
+    options:
+      - { id: a, text: "1857" }
+      - { id: b, text: "1900" }
+      - { id: c, text: "1911" }
+      - { id: d, text: "1947" }
+    correct: c
+    explanation: "The capital was shifted from Calcutta to Delhi in 1911 (announced at the Delhi Durbar)."
+  - topic_id: c4579b4b-9555-739f-86b4-64bb747434d2
+    difficulty: 2
+    stem: "The Swadeshi movement of 1905 was launched against what?"
+    options:
+      - { id: a, text: "Rowlatt Act" }
+      - { id: b, text: "Simon Commission" }
+      - { id: c, text: "Partition of Bengal" }
+      - { id: d, text: "Salt tax" }
+    correct: c
+    explanation: "The Swadeshi and boycott movement grew out of protest against the partition of Bengal."
+  - topic_id: c4579b4b-9555-739f-86b4-64bb747434d2
+    difficulty: 2
+    stem: "Who founded the Ramakrishna Mission in 1897?"
+    options:
+      - { id: a, text: "Dayananda Saraswati" }
+      - { id: b, text: "Raja Ram Mohan Roy" }
+      - { id: c, text: "Keshab Chandra Sen" }
+      - { id: d, text: "Swami Vivekananda" }
+    correct: d
+    explanation: "Swami Vivekananda founded the Mission in memory of his guru Ramakrishna Paramahamsa."
+  - topic_id: c4579b4b-9555-739f-86b4-64bb747434d2
+    difficulty: 3
+    stem: "The Brahmo Samaj was founded in 1828 by whom?"
+    options:
+      - { id: a, text: "Raja Ram Mohan Roy" }
+      - { id: b, text: "Debendranath Tagore" }
+      - { id: c, text: "Ishwar Chandra Vidyasagar" }
+      - { id: d, text: "Dayananda Saraswati" }
+    correct: a
+    explanation: "Raja Ram Mohan Roy started it in Calcutta as the Brahmo Sabha, which became the Brahmo Samaj."
+  - topic_id: 5e73892a-8384-72ac-8d9f-a9b6c827ac2b
+    difficulty: 1
+    stem: "The Sundarbans, a mangrove forest, is part of the delta of which rivers?"
+    options:
+      - { id: a, text: "Godavari-Krishna" }
+      - { id: b, text: "Ganga-Brahmaputra" }
+      - { id: c, text: "Narmada-Tapti" }
+      - { id: d, text: "Indus-Sutlej" }
+    correct: b
+    explanation: "The Sundarbans lie in the delta of the Ganga and Brahmaputra, shared with Bangladesh."
+  - topic_id: 5e73892a-8384-72ac-8d9f-a9b6c827ac2b
+    difficulty: 2
+    stem: "The Hooghly river is what?"
+    options:
+      - { id: a, text: "A tributary of the Brahmaputra" }
+      - { id: b, text: "A tributary of the Mahanadi" }
+      - { id: c, text: "A distributary of the Ganga" }
+      - { id: d, text: "An inland drainage river" }
+    correct: c
+    explanation: "The Hooghly branches off from the Ganga at Farakka-Murshidabad region and flows to the Bay of Bengal."
+  - topic_id: 5e73892a-8384-72ac-8d9f-a9b6c827ac2b
+    difficulty: 1
+    stem: "Darjeeling in West Bengal is famous for which crop?"
+    options:
+      - { id: a, text: "Coffee" }
+      - { id: b, text: "Rubber" }
+      - { id: c, text: "Jute" }
+      - { id: d, text: "Tea" }
+    correct: d
+    explanation: "The cool, rainy slopes of the Darjeeling hills are ideal for tea."
+  - topic_id: 5e73892a-8384-72ac-8d9f-a9b6c827ac2b
+    difficulty: 3
+    stem: "The Farakka Barrage on the Ganga was built mainly to do what?"
+    options:
+      - { id: a, text: "Divert water to the Hooghly" }
+      - { id: b, text: "Generate large power" }
+      - { id: c, text: "Help sea trade" }
+      - { id: d, text: "Store water for Rajasthan" }
+    correct: a
+    explanation: "It diverts part of the Ganga's flow into the Bhagirathi-Hooghly to keep Kolkata port free of silt."
+  - topic_id: 5e73892a-8384-72ac-8d9f-a9b6c827ac2b
+    difficulty: 3
+    stem: "Sandakphu is the highest peak of which state?"
+    options:
+      - { id: a, text: "Sikkim" }
+      - { id: b, text: "West Bengal" }
+      - { id: c, text: "Assam" }
+      - { id: d, text: "Meghalaya" }
+    correct: b
+    explanation: "Sandakphu, about 3,636 m, on the Singalila Ridge is the highest point of West Bengal."

@@ -1,0 +1,1220 @@
+# R33 lit-check questions, batch 06. Original questions written for HeyMey. Shown as "practice set, not official".
+set: r33-batch-06
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R33 draft, in review), written from the official syllabus topic names."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-05
+  exam: ca-inter, cs-executive
+questions:
+  - id: 5e330000-0006-4000-8000-000000000001
+    topic_id: 850a2e09-4f5c-7f52-8a38-871d8fd74788
+    difficulty: 1
+    stem: "What is the main objective of an audit of financial statements?"
+    options:
+      - { id: a, text: "To detect every fraud in the entity" }
+      - { id: b, text: "To enable the auditor to express an opinion on whether the financial statements are prepared, in all material respects, in line with the applicable financial reporting framework" }
+      - { id: c, text: "To prepare the financial statements for the management" }
+      - { id: d, text: "To guarantee that the entity will remain profitable" }
+    correct: b
+    explanation: "An audit ends in an opinion on the financial statements; it does not prepare them or guarantee fraud detection or future profit."
+  - id: 5e330000-0006-4000-8000-000000000002
+    topic_id: 850a2e09-4f5c-7f52-8a38-871d8fd74788
+    difficulty: 2
+    stem: "In an audit, \"reasonable assurance\" means:"
+    options:
+      - { id: a, text: "Absolute assurance that the statements have no misstatement" }
+      - { id: b, text: "No assurance at all" }
+      - { id: c, text: "A high, but not absolute, level of assurance" }
+      - { id: d, text: "Assurance only about the cash balance" }
+    correct: c
+    explanation: "Reasonable assurance is a high level of assurance, but because of inherent limitations it is never absolute."
+  - id: 5e330000-0006-4000-8000-000000000005
+    topic_id: cb3f42e1-4b9b-75af-89fb-5dae77968764
+    difficulty: 2
+    stem: "The overall audit strategy sets which of the following?"
+    options:
+      - { id: a, text: "The scope, timing and direction of the audit" }
+      - { id: b, text: "The amount of audit fees to be charged" }
+      - { id: c, text: "The accounting policies of the entity" }
+      - { id: d, text: "The final audit opinion" }
+    correct: a
+    explanation: "The overall audit strategy sets the scope, timing and direction of the audit and guides the detailed audit plan."
+  - id: 5e330000-0006-4000-8000-000000000006
+    topic_id: cb3f42e1-4b9b-75af-89fb-5dae77968764
+    difficulty: 3
+    stem: "Which statement about audit planning is correct?"
+    options:
+      - { id: a, text: "It is done once, before the audit starts, and never changed" }
+      - { id: b, text: "It is done only after the audit fieldwork ends" }
+      - { id: c, text: "It is the management's duty, not the auditor's" }
+      - { id: d, text: "It is a continual and iterative process, and the plan may be updated as the audit proceeds" }
+    correct: d
+    explanation: "Planning continues through the audit, and the strategy and plan are updated when circumstances change."
+  - id: 5e330000-0006-4000-8000-000000000007
+    topic_id: bd07740e-d867-7f04-8768-53b07f64b2c5
+    difficulty: 1
+    stem: "Audit risk is the combination of which two risks?"
+    options:
+      - { id: a, text: "Business risk and market risk" }
+      - { id: b, text: "Risk of material misstatement and detection risk" }
+      - { id: c, text: "Liquidity risk and credit risk" }
+      - { id: d, text: "Sampling risk and tax risk" }
+    correct: b
+    explanation: "Audit risk depends on the risk of material misstatement (inherent and control risk) and the risk that the auditor fails to detect it (detection risk)."
+  - id: 5e330000-0006-4000-8000-000000000008
+    topic_id: bd07740e-d867-7f04-8768-53b07f64b2c5
+    difficulty: 2
+    stem: "Inherent risk is best described as:"
+    options:
+      - { id: a, text: "The risk that the auditor's procedures miss a misstatement" }
+      - { id: b, text: "The risk that internal control fails to prevent a misstatement" }
+      - { id: c, text: "The susceptibility of an assertion to a material misstatement before considering any related controls" }
+      - { id: d, text: "The risk that the auditor is sued" }
+    correct: c
+    explanation: "Inherent risk is judged before taking account of controls; the other options describe detection risk and control risk."
+  - id: 5e330000-0006-4000-8000-000000000009
+    topic_id: bd07740e-d867-7f04-8768-53b07f64b2c5
+    difficulty: 3
+    stem: "Which of the following is NOT a component of an entity's system of internal control under SA 315?"
+    options:
+      - { id: a, text: "Control environment" }
+      - { id: b, text: "Control activities" }
+      - { id: c, text: "Process to monitor the system of internal control" }
+      - { id: d, text: "Detection risk" }
+    correct: d
+    explanation: "Detection risk is an audit risk component that the auditor controls; it is not part of the entity's internal control."
+  - id: 5e330000-0006-4000-8000-000000000010
+    topic_id: 55ec21ec-3093-7d24-8ac3-5658d20e036a
+    difficulty: 1
+    stem: "Audit evidence obtained from an independent external source is generally:"
+    options:
+      - { id: a, text: "Less reliable than evidence created inside the entity" }
+      - { id: b, text: "More reliable than evidence created inside the entity" }
+      - { id: c, text: "Reliable only if it is oral" }
+      - { id: d, text: "Not acceptable as audit evidence" }
+    correct: b
+    explanation: "Evidence from independent outside sources is generally more reliable than internally generated evidence."
+  - id: 5e330000-0006-4000-8000-000000000011
+    topic_id: 55ec21ec-3093-7d24-8ac3-5658d20e036a
+    difficulty: 2
+    stem: "When the auditor independently carries out a procedure that the entity originally performed as part of its internal control, the audit procedure is called:"
+    options:
+      - { id: a, text: "Observation" }
+      - { id: b, text: "Inquiry" }
+      - { id: c, text: "Inspection" }
+      - { id: d, text: "Reperformance" }
+    correct: d
+    explanation: "Reperformance is the auditor's own independent execution of procedures or controls originally done by the entity."
+  - id: 5e330000-0006-4000-8000-000000000012
+    topic_id: 55ec21ec-3093-7d24-8ac3-5658d20e036a
+    difficulty: 3
+    stem: "In audit evidence, the \"appropriateness\" of evidence is a measure of its:"
+    options:
+      - { id: a, text: "Quantity" }
+      - { id: b, text: "Quality, meaning its relevance and reliability" }
+      - { id: c, text: "Cost of collection" }
+      - { id: d, text: "Age in years" }
+    correct: b
+    explanation: "Sufficiency measures quantity, while appropriateness measures quality, that is relevance and reliability."
+  - id: 5e330000-0006-4000-8000-000000000013
+    topic_id: 478c04a5-bae5-7157-8c80-d1a99eb45bf4
+    difficulty: 1
+    stem: "Vouching in an audit means:"
+    options:
+      - { id: a, text: "Examining documentary evidence that supports the recorded transactions" }
+      - { id: b, text: "Preparing the trial balance" }
+      - { id: c, text: "Appointing the auditor" }
+      - { id: d, text: "Estimating the market price of shares" }
+    correct: a
+    explanation: "Vouching is the checking of recorded transactions against supporting documents such as invoices and receipts."
+  - id: 5e330000-0006-4000-8000-000000000014
+    topic_id: 478c04a5-bae5-7157-8c80-d1a99eb45bf4
+    difficulty: 2
+    stem: "To obtain evidence about the existence of inventory, the auditor should ordinarily:"
+    options:
+      - { id: a, text: "Rely only on the inventory ledger" }
+      - { id: b, text: "Ask the management to certify the quantity" }
+      - { id: c, text: "Attend the physical inventory counting" }
+      - { id: d, text: "Check only the sales invoices" }
+    correct: c
+    explanation: "SA 501 expects the auditor to attend physical counting where inventory is material, to observe its existence and condition."
+  - id: 5e330000-0006-4000-8000-000000000015
+    topic_id: 478c04a5-bae5-7157-8c80-d1a99eb45bf4
+    difficulty: 3
+    stem: "Under AS 2 and Ind AS 2, inventories are valued at:"
+    options:
+      - { id: a, text: "Selling price" }
+      - { id: b, text: "Lower of cost and net realisable value" }
+      - { id: c, text: "Higher of cost and net realisable value" }
+      - { id: d, text: "Replacement cost only" }
+    correct: b
+    explanation: "Inventory is measured at the lower of cost and net realisable value so that assets are not overstated."
+  - id: 5e330000-0006-4000-8000-000000000016
+    topic_id: 8938b550-d2d6-7ce5-8442-07d6f299f957
+    difficulty: 1
+    stem: "The record of audit procedures performed, relevant evidence obtained and conclusions reached is called:"
+    options:
+      - { id: a, text: "Audit documentation" }
+      - { id: b, text: "Management representation" }
+      - { id: c, text: "Engagement letter" }
+      - { id: d, text: "Audit committee minutes" }
+    correct: a
+    explanation: "SA 230 defines audit documentation as this record, commonly called working papers."
+  - id: 5e330000-0006-4000-8000-000000000017
+    topic_id: 8938b550-d2d6-7ce5-8442-07d6f299f957
+    difficulty: 2
+    stem: "Audit working papers are generally the property of:"
+    options:
+      - { id: a, text: "The client company" }
+      - { id: b, text: "The registrar of companies" }
+      - { id: c, text: "The auditor" }
+      - { id: d, text: "The audit committee" }
+    correct: c
+    explanation: "Working papers belong to the auditor, though the auditor must keep them confidential."
+  - id: 5e330000-0006-4000-8000-000000000018
+    topic_id: 8938b550-d2d6-7ce5-8442-07d6f299f957
+    difficulty: 3
+    stem: "Under SA 230, the final audit file should be assembled on a timely basis, normally not more than how many days after the date of the auditor's report?"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "45 days" }
+      - { id: c, text: "90 days" }
+      - { id: d, text: "60 days" }
+    correct: d
+    explanation: "SA 230 sets a limit of 60 days from the date of the auditor's report for assembling the final audit file."
+  - id: 5e330000-0006-4000-8000-000000000019
+    topic_id: d04e898f-526f-70be-8d2d-fb641749a8f7
+    difficulty: 1
+    stem: "Which Standard on Auditing deals with written representations from management?"
+    options:
+      - { id: a, text: "SA 580" }
+      - { id: b, text: "SA 200" }
+      - { id: c, text: "SA 610" }
+      - { id: d, text: "SA 720" }
+    correct: a
+    explanation: "SA 580 covers the written representations the auditor requests from management."
+  - id: 5e330000-0006-4000-8000-000000000020
+    topic_id: d04e898f-526f-70be-8d2d-fb641749a8f7
+    difficulty: 2
+    stem: "Events occurring between the date of the financial statements and the date of the auditor's report are known as:"
+    options:
+      - { id: a, text: "Contingent liabilities" }
+      - { id: b, text: "Subsequent events" }
+      - { id: c, text: "Prior period items" }
+      - { id: d, text: "Extraordinary items" }
+    correct: b
+    explanation: "SA 560 uses \"subsequent events\" for events between the financial statement date and the date of the auditor's report."
+  - id: 5e330000-0006-4000-8000-000000000021
+    topic_id: d04e898f-526f-70be-8d2d-fb641749a8f7
+    difficulty: 3
+    stem: "Management has prepared financial statements on a going concern basis, but the auditor concludes that this basis is inappropriate. What opinion should the auditor express?"
+    options:
+      - { id: a, text: "Unmodified opinion" }
+      - { id: b, text: "Disclaimer of opinion" }
+      - { id: c, text: "Adverse opinion" }
+      - { id: d, text: "Emphasis of Matter with an unmodified opinion" }
+    correct: c
+    explanation: "SA 570 requires an adverse opinion when the going concern basis is used but is inappropriate in the circumstances."
+  - id: 5e330000-0006-4000-8000-000000000022
+    topic_id: 6d031354-5f2f-76bd-82d3-34adc3f96532
+    difficulty: 1
+    stem: "In the auditor's report under SA 700 (Revised), which section comes first?"
+    options:
+      - { id: a, text: "Basis for Opinion" }
+      - { id: b, text: "Opinion" }
+      - { id: c, text: "Key Audit Matters" }
+      - { id: d, text: "Management's responsibility" }
+    correct: b
+    explanation: "SA 700 (Revised) places the Opinion section first, followed by the Basis for Opinion."
+  - id: 5e330000-0006-4000-8000-000000000023
+    topic_id: 6d031354-5f2f-76bd-82d3-34adc3f96532
+    difficulty: 2
+    stem: "The auditor finds a material misstatement that is not pervasive. Which opinion is appropriate?"
+    options:
+      - { id: a, text: "Qualified opinion" }
+      - { id: b, text: "Adverse opinion" }
+      - { id: c, text: "Disclaimer of opinion" }
+      - { id: d, text: "Unmodified opinion" }
+    correct: a
+    explanation: "A material but not pervasive misstatement leads to a qualified opinion (\"except for\")."
+  - id: 5e330000-0006-4000-8000-000000000024
+    topic_id: 6d031354-5f2f-76bd-82d3-34adc3f96532
+    difficulty: 3
+    stem: "The auditor cannot obtain sufficient appropriate evidence, and the possible effects on the financial statements could be both material and pervasive. The auditor should:"
+    options:
+      - { id: a, text: "Issue an adverse opinion" }
+      - { id: b, text: "Issue a qualified opinion" }
+      - { id: c, text: "Issue an unmodified opinion with an Emphasis of Matter" }
+      - { id: d, text: "Disclaim an opinion" }
+    correct: d
+    explanation: "Inability to get evidence with material and pervasive possible effects calls for a disclaimer of opinion."
+  - id: 5e330000-0006-4000-8000-000000000025
+    topic_id: 91c44402-953a-7438-8834-b07a74b05fce
+    difficulty: 1
+    stem: "Under the Companies Act 2013, who appoints the auditor of a Government company?"
+    options:
+      - { id: a, text: "The Comptroller and Auditor General of India" }
+      - { id: b, text: "The Registrar of Companies" }
+      - { id: c, text: "The Securities and Exchange Board of India" }
+      - { id: d, text: "The Reserve Bank of India" }
+    correct: a
+    explanation: "Section 139(5) says the Comptroller and Auditor General appoints the auditor of a Government company."
+  - id: 5e330000-0006-4000-8000-000000000026
+    topic_id: 91c44402-953a-7438-8834-b07a74b05fce
+    difficulty: 2
+    stem: "The first auditor of a company, other than a Government company, is appointed by the Board within how many days of registration of the company?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "60 days" }
+      - { id: c, text: "30 days" }
+      - { id: d, text: "90 days" }
+    correct: c
+    explanation: "Section 139(6) lets the Board appoint the first auditor within 30 days of registration."
+  - id: 5e330000-0006-4000-8000-000000000027
+    topic_id: 91c44402-953a-7438-8834-b07a74b05fce
+    difficulty: 3
+    stem: "The Comptroller and Auditor General appoints the auditor of a Government company within what period from the commencement of the financial year?"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "180 days" }
+      - { id: c, text: "60 days" }
+      - { id: d, text: "270 days" }
+    correct: b
+    explanation: "Section 139(5) provides for appointment by the CAG within 180 days from the commencement of the financial year."
+  - id: 5e330000-0006-4000-8000-000000000028
+    topic_id: 555cd55f-1add-77d8-8938-0fbb5199436e
+    difficulty: 1
+    stem: "Which Act is the main law governing banking companies in India?"
+    options:
+      - { id: a, text: "The Sale of Goods Act, 1930" }
+      - { id: b, text: "The Banking Regulation Act, 1949" }
+      - { id: c, text: "The Partnership Act, 1932" }
+      - { id: d, text: "The Income-tax Act, 1961" }
+    correct: b
+    explanation: "The Banking Regulation Act, 1949 regulates banking companies and prescribes their accounts and audit requirements."
+  - id: 5e330000-0006-4000-8000-000000000029
+    topic_id: 555cd55f-1add-77d8-8938-0fbb5199436e
+    difficulty: 2
+    stem: "The forms of the balance sheet and profit and loss account of a banking company are given in which Schedule of the Banking Regulation Act, 1949?"
+    options:
+      - { id: a, text: "First Schedule" }
+      - { id: b, text: "Second Schedule" }
+      - { id: c, text: "Third Schedule" }
+      - { id: d, text: "Seventh Schedule" }
+    correct: c
+    explanation: "The Third Schedule gives the prescribed forms for a banking company's balance sheet and profit and loss account."
+  - id: 5e330000-0006-4000-8000-000000000030
+    topic_id: 555cd55f-1add-77d8-8938-0fbb5199436e
+    difficulty: 3
+    stem: "Under RBI prudential norms, a term loan is classified as a non-performing asset when interest or instalment remains overdue for more than:"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "60 days" }
+      - { id: c, text: "180 days" }
+      - { id: d, text: "90 days" }
+    correct: d
+    explanation: "An advance becomes a non-performing asset when interest or principal is overdue for more than 90 days."
+  - id: 5e330000-0006-4000-8000-000000000031
+    topic_id: a614b4d8-c490-7291-8869-149bfbdcd215
+    difficulty: 1
+    stem: "Which document records the agreed terms of an audit engagement between the auditor and the client?"
+    options:
+      - { id: a, text: "Engagement letter" }
+      - { id: b, text: "Management representation letter" }
+      - { id: c, text: "Audit report" }
+      - { id: d, text: "Working paper index" }
+    correct: a
+    explanation: "SA 210 requires the terms of engagement to be recorded in an engagement letter or other written agreement."
+  - id: 5e330000-0006-4000-8000-000000000032
+    topic_id: a614b4d8-c490-7291-8869-149bfbdcd215
+    difficulty: 2
+    stem: "Which of the following is NOT a fundamental principle of the Code of Ethics for professional accountants?"
+    options:
+      - { id: a, text: "Integrity" }
+      - { id: b, text: "Objectivity" }
+      - { id: c, text: "Profitability" }
+      - { id: d, text: "Confidentiality" }
+    correct: c
+    explanation: "The fundamental principles are integrity, objectivity, professional competence and due care, confidentiality and professional behaviour."
+  - id: 5e330000-0006-4000-8000-000000000033
+    topic_id: a614b4d8-c490-7291-8869-149bfbdcd215
+    difficulty: 3
+    stem: "An auditor holds shares in the audit client and may be influenced by that financial interest. Which type of threat does this create?"
+    options:
+      - { id: a, text: "Advocacy threat" }
+      - { id: b, text: "Self-interest threat" }
+      - { id: c, text: "Familiarity threat" }
+      - { id: d, text: "Intimidation threat" }
+    correct: b
+    explanation: "A financial interest in the client can affect the auditor's judgment, which is a self-interest threat."
+  - id: 5e330000-0006-4000-8000-000000000034
+    topic_id: 05f7cf88-f7aa-7021-8adc-e1ad15626b33
+    difficulty: 1
+    stem: "In financial management, the widely accepted primary objective of a firm is:"
+    options:
+      - { id: a, text: "Profit maximisation in every single year" }
+      - { id: b, text: "Increasing the number of employees" }
+      - { id: c, text: "Wealth maximisation for shareholders" }
+      - { id: d, text: "Minimising all taxes" }
+    correct: c
+    explanation: "Wealth maximisation looks at long-term value, risk and timing of returns, so it is preferred to simple profit maximisation."
+  - id: 5e330000-0006-4000-8000-000000000035
+    topic_id: 05f7cf88-f7aa-7021-8adc-e1ad15626b33
+    difficulty: 2
+    stem: "A firm has current assets of Rs 3,00,000 and current liabilities of Rs 1,50,000. Its current ratio is:"
+    options:
+      - { id: a, text: "0.5" }
+      - { id: b, text: "1.5" }
+      - { id: c, text: "4.5" }
+      - { id: d, text: "2.0" }
+    correct: d
+    explanation: "Current ratio = current assets / current liabilities = 3,00,000 / 1,50,000 = 2.0."
+  - id: 5e330000-0006-4000-8000-000000000036
+    topic_id: 05f7cf88-f7aa-7021-8adc-e1ad15626b33
+    difficulty: 3
+    stem: "Net profit available to equity shareholders is Rs 60,000 and equity shareholders' funds are Rs 4,00,000. The return on equity is:"
+    options:
+      - { id: a, text: "15%" }
+      - { id: b, text: "6.67%" }
+      - { id: c, text: "12%" }
+      - { id: d, text: "24%" }
+    correct: a
+    explanation: "Return on equity = 60,000 / 4,00,000 x 100 = 15%."
+  - id: 5e330000-0006-4000-8000-000000000037
+    topic_id: 31c1830e-8826-7f64-8e78-63d632f51084
+    difficulty: 1
+    stem: "Which of the following is a source of long-term finance for a company?"
+    options:
+      - { id: a, text: "Trade creditors" }
+      - { id: b, text: "Equity share capital" }
+      - { id: c, text: "Bank overdraft" }
+      - { id: d, text: "Outstanding expenses" }
+    correct: b
+    explanation: "Equity share capital is permanent long-term finance, while the other options are short-term sources."
+  - id: 5e330000-0006-4000-8000-000000000038
+    topic_id: 31c1830e-8826-7f64-8e78-63d632f51084
+    difficulty: 2
+    stem: "A company issues debentures at par with a 10% interest rate. The tax rate is 30%. The after-tax cost of debt is:"
+    options:
+      - { id: a, text: "3%" }
+      - { id: b, text: "10%" }
+      - { id: c, text: "7%" }
+      - { id: d, text: "13%" }
+    correct: c
+    explanation: "After-tax cost of debt = 10% x (1 - 0.30) = 7%."
+  - id: 5e330000-0006-4000-8000-000000000039
+    topic_id: 31c1830e-8826-7f64-8e78-63d632f51084
+    difficulty: 3
+    stem: "A firm's capital is 60% equity costing 15% and 40% debt with an after-tax cost of 5%. Its weighted average cost of capital is:"
+    options:
+      - { id: a, text: "10%" }
+      - { id: b, text: "9%" }
+      - { id: c, text: "20%" }
+      - { id: d, text: "11%" }
+    correct: d
+    explanation: "WACC = 0.60 x 15% + 0.40 x 5% = 9% + 2% = 11%."
+  - id: 5e330000-0006-4000-8000-000000000040
+    topic_id: bcd6230b-b650-7b4a-8f89-46ed04ae627d
+    difficulty: 1
+    stem: "Under the net present value method, a project is accepted when its NPV is:"
+    options:
+      - { id: a, text: "Positive" }
+      - { id: b, text: "Negative" }
+      - { id: c, text: "Equal to the initial outlay" }
+      - { id: d, text: "Less than the discount rate" }
+    correct: a
+    explanation: "A positive NPV means the project earns more than the required rate of return, so it adds value."
+  - id: 5e330000-0006-4000-8000-000000000041
+    topic_id: bcd6230b-b650-7b4a-8f89-46ed04ae627d
+    difficulty: 2
+    stem: "A project costs Rs 90,000 and gives equal annual cash inflows of Rs 30,000. Its payback period is:"
+    options:
+      - { id: a, text: "2 years" }
+      - { id: b, text: "4 years" }
+      - { id: c, text: "3 years" }
+      - { id: d, text: "30 years" }
+    correct: c
+    explanation: "Payback period = 90,000 / 30,000 = 3 years."
+  - id: 5e330000-0006-4000-8000-000000000042
+    topic_id: bcd6230b-b650-7b4a-8f89-46ed04ae627d
+    difficulty: 3
+    stem: "A project has a present value of cash inflows of Rs 1,20,000 and an initial outlay of Rs 1,00,000. Its profitability index is:"
+    options:
+      - { id: a, text: "0.83" }
+      - { id: b, text: "0.20" }
+      - { id: c, text: "2.20" }
+      - { id: d, text: "1.20" }
+    correct: d
+    explanation: "Profitability index = PV of inflows / PV of outflows = 1,20,000 / 1,00,000 = 1.20."
+  - id: 5e330000-0006-4000-8000-000000000043
+    topic_id: 11d5bdd1-84ab-7086-8b49-4a85b7b04d19
+    difficulty: 1
+    stem: "Net working capital is equal to:"
+    options:
+      - { id: a, text: "Current assets minus current liabilities" }
+      - { id: b, text: "Fixed assets minus long-term debt" }
+      - { id: c, text: "Total assets minus total liabilities" }
+      - { id: d, text: "Sales minus cost of goods sold" }
+    correct: a
+    explanation: "Net working capital is the excess of current assets over current liabilities."
+  - id: 5e330000-0006-4000-8000-000000000044
+    topic_id: 11d5bdd1-84ab-7086-8b49-4a85b7b04d19
+    difficulty: 2
+    stem: "A firm holds raw material for 30 days, work-in-progress for 10 days and finished goods for 20 days. It gives 40 days of credit to customers and takes 25 days of credit from suppliers. Its operating cycle is:"
+    options:
+      - { id: a, text: "125 days" }
+      - { id: b, text: "75 days" }
+      - { id: c, text: "100 days" }
+      - { id: d, text: "50 days" }
+    correct: b
+    explanation: "Operating cycle = 30 + 10 + 20 + 40 - 25 = 75 days."
+  - id: 5e330000-0006-4000-8000-000000000045
+    topic_id: 11d5bdd1-84ab-7086-8b49-4a85b7b04d19
+    difficulty: 3
+    stem: "Annual demand is 2,400 units, ordering cost is Rs 50 per order and carrying cost is Rs 6 per unit per year. The economic order quantity is:"
+    options:
+      - { id: a, text: "100 units" }
+      - { id: b, text: "400 units" }
+      - { id: c, text: "150 units" }
+      - { id: d, text: "200 units" }
+    correct: d
+    explanation: "EOQ = square root of (2 x 2,400 x 50 / 6) = square root of 40,000 = 200 units."
+  - id: 5e330000-0006-4000-8000-000000000046
+    topic_id: bca7aa11-de74-76df-88b4-7dbd9ed50e47
+    difficulty: 1
+    stem: "A statement of what an organisation wishes to become or achieve in the long run is called its:"
+    options:
+      - { id: a, text: "Vision" }
+      - { id: b, text: "Budget" }
+      - { id: c, text: "Policy manual" }
+      - { id: d, text: "Balance sheet" }
+    correct: a
+    explanation: "A vision describes the desired future position of the organisation."
+  - id: 5e330000-0006-4000-8000-000000000047
+    topic_id: bca7aa11-de74-76df-88b4-7dbd9ed50e47
+    difficulty: 2
+    stem: "The three levels of strategy in a diversified organisation are:"
+    options:
+      - { id: a, text: "Local, state and national" }
+      - { id: b, text: "Short-term, medium-term and long-term" }
+      - { id: c, text: "Corporate, business and functional" }
+      - { id: d, text: "Financial, legal and technical" }
+    correct: c
+    explanation: "Strategy is usually set at corporate, business (SBU) and functional levels."
+  - id: 5e330000-0006-4000-8000-000000000048
+    topic_id: bca7aa11-de74-76df-88b4-7dbd9ed50e47
+    difficulty: 3
+    stem: "Deciding how resources are shared among the different businesses of a diversified company is a task of which level of strategy?"
+    options:
+      - { id: a, text: "Functional-level" }
+      - { id: b, text: "Operational-level" }
+      - { id: c, text: "Business-level" }
+      - { id: d, text: "Corporate-level" }
+    correct: d
+    explanation: "Corporate-level strategy decides which businesses to be in and how to allocate resources among them."
+  - id: 5e330000-0006-4000-8000-000000000049
+    topic_id: 3354a0b6-bf2e-7840-866e-84b73782e620
+    difficulty: 1
+    stem: "In a PESTEL analysis, the letter \"L\" stands for:"
+    options:
+      - { id: a, text: "Labour" }
+      - { id: b, text: "Legal" }
+      - { id: c, text: "Liquidity" }
+      - { id: d, text: "Logistics" }
+    correct: b
+    explanation: "PESTEL stands for Political, Economic, Social, Technological, Environmental and Legal factors."
+  - id: 5e330000-0006-4000-8000-000000000051
+    topic_id: 3354a0b6-bf2e-7840-866e-84b73782e620
+    difficulty: 3
+    stem: "A shift in consumer attitudes towards healthy eating mainly belongs to which PESTEL factor?"
+    options:
+      - { id: a, text: "Social" }
+      - { id: b, text: "Political" }
+      - { id: c, text: "Technological" }
+      - { id: d, text: "Legal" }
+    correct: a
+    explanation: "Changes in attitudes, lifestyles and values are social factors."
+  - id: 5e330000-0006-4000-8000-000000000052
+    topic_id: 3ecfde67-e8b2-783a-8dce-1e28bcb18e4b
+    difficulty: 1
+    stem: "In a SWOT analysis, which pair is concerned with the internal environment of the organisation?"
+    options:
+      - { id: a, text: "Opportunities and threats" }
+      - { id: b, text: "Strengths and weaknesses" }
+      - { id: c, text: "Strengths and threats" }
+      - { id: d, text: "Weaknesses and opportunities" }
+    correct: b
+    explanation: "Strengths and weaknesses are internal; opportunities and threats come from the external environment."
+  - id: 5e330000-0006-4000-8000-000000000053
+    topic_id: 3ecfde67-e8b2-783a-8dce-1e28bcb18e4b
+    difficulty: 2
+    stem: "In the VRIO framework, the letter \"R\" stands for:"
+    options:
+      - { id: a, text: "Reliable" }
+      - { id: b, text: "Replaceable" }
+      - { id: c, text: "Rare" }
+      - { id: d, text: "Regulated" }
+    correct: c
+    explanation: "VRIO asks whether a resource is Valuable, Rare, costly to Imitate, and supported by the Organisation."
+  - id: 5e330000-0006-4000-8000-000000000055
+    topic_id: 551a0381-c147-7867-87c3-aff8c814678d
+    difficulty: 1
+    stem: "In the Ansoff matrix, selling existing products in existing markets is called:"
+    options:
+      - { id: a, text: "Market penetration" }
+      - { id: b, text: "Product development" }
+      - { id: c, text: "Market development" }
+      - { id: d, text: "Diversification" }
+    correct: a
+    explanation: "Existing products in existing markets is market penetration."
+  - id: 5e330000-0006-4000-8000-000000000056
+    topic_id: 551a0381-c147-7867-87c3-aff8c814678d
+    difficulty: 2
+    stem: "In the BCG matrix, a business with a high market share in a low-growth market is called a:"
+    options:
+      - { id: a, text: "Question mark" }
+      - { id: b, text: "Dog" }
+      - { id: c, text: "Star" }
+      - { id: d, text: "Cash cow" }
+    correct: d
+    explanation: "A cash cow has high share in a mature, slow-growing market and generates more cash than it needs."
+  - id: 5e330000-0006-4000-8000-000000000057
+    topic_id: 551a0381-c147-7867-87c3-aff8c814678d
+    difficulty: 3
+    stem: "A firm offers a product perceived as unique and superior, so it can charge a premium price. Which of Porter's generic strategies is this?"
+    options:
+      - { id: a, text: "Cost leadership" }
+      - { id: b, text: "Differentiation" }
+      - { id: c, text: "Retrenchment" }
+      - { id: d, text: "Liquidation" }
+    correct: b
+    explanation: "Offering unique value that supports a premium price is the differentiation strategy."
+  - id: 5e330000-0006-4000-8000-000000000058
+    topic_id: cd70eabe-4f75-7dfc-89c7-824a9294e4c2
+    difficulty: 1
+    stem: "The Balanced Scorecard was developed by:"
+    options:
+      - { id: a, text: "Michael Porter" }
+      - { id: b, text: "Igor Ansoff" }
+      - { id: c, text: "Kaplan and Norton" }
+      - { id: d, text: "Henry Fayol" }
+    correct: c
+    explanation: "Robert Kaplan and David Norton introduced the Balanced Scorecard."
+  - id: 5e330000-0006-4000-8000-000000000059
+    topic_id: cd70eabe-4f75-7dfc-89c7-824a9294e4c2
+    difficulty: 2
+    stem: "Which of the following is NOT one of the 7S elements of the McKinsey framework?"
+    options:
+      - { id: a, text: "Structure" }
+      - { id: b, text: "Shared values" }
+      - { id: c, text: "Systems" }
+      - { id: d, text: "Surplus" }
+    correct: d
+    explanation: "The 7S elements are strategy, structure, systems, shared values, skills, style and staff."
+  - id: 5e330000-0006-4000-8000-000000000060
+    topic_id: cd70eabe-4f75-7dfc-89c7-824a9294e4c2
+    difficulty: 3
+    stem: "In strategic control, premise control is used to check whether:"
+    options:
+      - { id: a, text: "The assumptions on which the strategy was based are still valid" }
+      - { id: b, text: "The accounts are audited on time" }
+      - { id: c, text: "Employees attend work regularly" }
+      - { id: d, text: "The premises of the company are insured" }
+    correct: a
+    explanation: "Premise control tests the planning assumptions behind a strategy against changing conditions."
+  - id: 5e330000-0006-4000-8000-000000000061
+    topic_id: 9d528c25-ed79-787c-8c20-3b5ca5dc1a2a
+    difficulty: 1
+    stem: "Law that is made by a legislature is called:"
+    options:
+      - { id: a, text: "Customary law" }
+      - { id: b, text: "Statute law" }
+      - { id: c, text: "Case law" }
+      - { id: d, text: "Natural law" }
+    correct: b
+    explanation: "Law enacted by a legislature is statute or enacted law."
+  - id: 5e330000-0006-4000-8000-000000000062
+    topic_id: 9d528c25-ed79-787c-8c20-3b5ca5dc1a2a
+    difficulty: 2
+    stem: "Under the doctrine of stare decisis, a decision of a higher court is:"
+    options:
+      - { id: a, text: "Binding on lower courts" }
+      - { id: b, text: "Only advice for lower courts" }
+      - { id: c, text: "Binding on no court" }
+      - { id: d, text: "Binding only on the same parties in later cases" }
+    correct: a
+    explanation: "Stare decisis means to stand by decided cases, so lower courts follow the rulings of higher courts."
+  - id: 5e330000-0006-4000-8000-000000000063
+    topic_id: 9d528c25-ed79-787c-8c20-3b5ca5dc1a2a
+    difficulty: 3
+    stem: "John Austin, of the analytical school, defined law as:"
+    options:
+      - { id: a, text: "The general will of the people" }
+      - { id: b, text: "A product of social customs only" }
+      - { id: c, text: "A command of the sovereign backed by sanction" }
+      - { id: d, text: "A set of moral duties from God" }
+    correct: c
+    explanation: "Austin's command theory treats law as the command of the sovereign enforced by a sanction."
+  - id: 5e330000-0006-4000-8000-000000000064
+    topic_id: 126a0cbe-0ef8-7bae-8eb3-d2b26bf3266e
+    difficulty: 1
+    stem: "The Constitution of India came into force on:"
+    options:
+      - { id: a, text: "15 August 1947" }
+      - { id: b, text: "26 November 1949" }
+      - { id: c, text: "26 January 1950" }
+      - { id: d, text: "2 October 1950" }
+    correct: c
+    explanation: "It was adopted on 26 November 1949 and came into force on 26 January 1950."
+  - id: 5e330000-0006-4000-8000-000000000065
+    topic_id: 126a0cbe-0ef8-7bae-8eb3-d2b26bf3266e
+    difficulty: 2
+    stem: "Article 21 of the Constitution protects:"
+    options:
+      - { id: a, text: "Freedom of speech" }
+      - { id: b, text: "Protection of life and personal liberty" }
+      - { id: c, text: "Right to property" }
+      - { id: d, text: "Equality before law" }
+    correct: b
+    explanation: "Article 21 says no person shall be deprived of life or personal liberty except by procedure established by law."
+  - id: 5e330000-0006-4000-8000-000000000066
+    topic_id: 126a0cbe-0ef8-7bae-8eb3-d2b26bf3266e
+    difficulty: 3
+    stem: "Which writ literally means \"you may have the body\" and is used against unlawful detention?"
+    options:
+      - { id: a, text: "Mandamus" }
+      - { id: b, text: "Certiorari" }
+      - { id: c, text: "Quo warranto" }
+      - { id: d, text: "Habeas corpus" }
+    correct: d
+    explanation: "Habeas corpus requires the detaining authority to produce the detained person before the court."
+  - id: 5e330000-0006-4000-8000-000000000068
+    topic_id: 31df2e2d-6bd5-7f76-8236-e18bd54984af
+    difficulty: 2
+    stem: "The golden rule of interpretation allows a court to:"
+    options:
+      - { id: a, text: "Ignore the statute completely" }
+      - { id: b, text: "Modify the literal meaning only to the extent needed to avoid an absurd result" }
+      - { id: c, text: "Rewrite the statute freely" }
+      - { id: d, text: "Apply only the title of the Act" }
+    correct: b
+    explanation: "The golden rule departs from the literal meaning just enough to avoid absurdity or inconsistency."
+  - id: 5e330000-0006-4000-8000-000000000069
+    topic_id: 31df2e2d-6bd5-7f76-8236-e18bd54984af
+    difficulty: 3
+    stem: "The mischief rule of interpretation comes from which case?"
+    options:
+      - { id: a, text: "Heydon's case" }
+      - { id: b, text: "Donoghue v Stevenson" }
+      - { id: c, text: "Salomon v Salomon" }
+      - { id: d, text: "Rylands v Fletcher" }
+    correct: a
+    explanation: "Heydon's Case (1584) laid down the mischief rule: find the defect the statute was meant to remedy."
+  - id: 5e330000-0006-4000-8000-000000000070
+    topic_id: 90dcf838-4156-7eb4-87d0-526356a09e75
+    difficulty: 1
+    stem: "Administrative law mainly deals with:"
+    options:
+      - { id: a, text: "Private disputes about contracts only" }
+      - { id: b, text: "Rules for company accounts" }
+      - { id: c, text: "Criminal punishments only" }
+      - { id: d, text: "The powers, duties and procedures of administrative authorities" }
+    correct: d
+    explanation: "Administrative law regulates how public authorities use their powers and how those powers are controlled."
+  - id: 5e330000-0006-4000-8000-000000000071
+    topic_id: 90dcf838-4156-7eb4-87d0-526356a09e75
+    difficulty: 2
+    stem: "The natural justice rule \"audi alteram partem\" means:"
+    options:
+      - { id: a, text: "No one should be a judge in his own cause" }
+      - { id: b, text: "Hear the other side" }
+      - { id: c, text: "Let the buyer beware" }
+      - { id: d, text: "The thing speaks for itself" }
+    correct: b
+    explanation: "Audi alteram partem means that a person must be given a fair chance to be heard before an adverse decision."
+  - id: 5e330000-0006-4000-8000-000000000072
+    topic_id: 90dcf838-4156-7eb4-87d0-526356a09e75
+    difficulty: 3
+    stem: "The rule against bias is expressed by the maxim:"
+    options:
+      - { id: a, text: "Audi alteram partem" }
+      - { id: b, text: "Ubi jus ibi remedium" }
+      - { id: c, text: "Nemo judex in causa sua" }
+      - { id: d, text: "Res ipsa loquitur" }
+    correct: c
+    explanation: "Nemo judex in causa sua means no one should be a judge in his own cause."
+  - id: 5e330000-0006-4000-8000-000000000073
+    topic_id: f6acc28f-cdf1-7279-8527-a6ae8aebcd69
+    difficulty: 1
+    stem: "A tort is a:"
+    options:
+      - { id: a, text: "Breach of a criminal statute only" }
+      - { id: b, text: "Civil wrong for which the usual remedy is damages" }
+      - { id: c, text: "Type of contract" }
+      - { id: d, text: "Kind of tax" }
+    correct: b
+    explanation: "A tort is a civil wrong, apart from breach of contract or trust, remedied mainly by damages."
+  - id: 5e330000-0006-4000-8000-000000000074
+    topic_id: f6acc28f-cdf1-7279-8527-a6ae8aebcd69
+    difficulty: 2
+    stem: "The case of Donoghue v Stevenson (1932) is a landmark for which tort?"
+    options:
+      - { id: a, text: "Defamation" }
+      - { id: b, text: "Trespass to land" }
+      - { id: c, text: "Negligence" }
+      - { id: d, text: "Nuisance" }
+    correct: c
+    explanation: "It established the duty of care owed to one's neighbour, the foundation of the modern law of negligence."
+  - id: 5e330000-0006-4000-8000-000000000075
+    topic_id: f6acc28f-cdf1-7279-8527-a6ae8aebcd69
+    difficulty: 3
+    stem: "The rule in Rylands v Fletcher deals with liability for:"
+    options:
+      - { id: a, text: "Defamatory statements" }
+      - { id: b, text: "Negligent medical treatment" }
+      - { id: c, text: "Malicious prosecution" }
+      - { id: d, text: "Escape of a dangerous thing brought on to land" }
+    correct: d
+    explanation: "The rule imposes strict liability on a person who keeps a dangerous thing on his land that escapes and causes damage."
+  - id: 5e330000-0006-4000-8000-000000000076
+    topic_id: e3b8a80e-73b0-7bcf-866c-295a7b0cde35
+    difficulty: 1
+    stem: "Which Act governs civil court procedure in India?"
+    options:
+      - { id: a, text: "The Code of Civil Procedure, 1908" }
+      - { id: b, text: "The Limitation Act, 1963" }
+      - { id: c, text: "The Indian Contract Act, 1872" }
+      - { id: d, text: "The Companies Act, 2013" }
+    correct: a
+    explanation: "The Code of Civil Procedure, 1908 lays down the procedure for civil suits."
+  - id: 5e330000-0006-4000-8000-000000000077
+    topic_id: e3b8a80e-73b0-7bcf-866c-295a7b0cde35
+    difficulty: 2
+    stem: "Section 11 of the Code of Civil Procedure deals with:"
+    options:
+      - { id: a, text: "Stay of suits" }
+      - { id: b, text: "Res judicata" }
+      - { id: c, text: "Set-off" }
+      - { id: d, text: "Interest" }
+    correct: b
+    explanation: "Section 11 is the rule of res judicata, which bars a court from trying a matter already decided between the same parties."
+  - id: 5e330000-0006-4000-8000-000000000078
+    topic_id: e3b8a80e-73b0-7bcf-866c-295a7b0cde35
+    difficulty: 3
+    stem: "A later suit is stayed because the same matter is directly and substantially in issue in an earlier instituted suit between the same parties. This is governed by:"
+    options:
+      - { id: a, text: "Section 9" }
+      - { id: b, text: "Section 11" }
+      - { id: c, text: "Section 10" }
+      - { id: d, text: "Section 80" }
+    correct: c
+    explanation: "Section 10 (res sub judice) stays the later suit while the earlier one is pending."
+  - id: 5e330000-0006-4000-8000-000000000079
+    topic_id: e1a3cf32-b46f-7b09-8fe5-5bf93e099ed8
+    difficulty: 1
+    stem: "Which law replaced the Indian Penal Code, 1860?"
+    options:
+      - { id: a, text: "Bharatiya Nagarik Suraksha Sanhita, 2023" }
+      - { id: b, text: "Bharatiya Sakshya Adhiniyam, 2023" }
+      - { id: c, text: "Bharatiya Nyaya Sanhita, 2023" }
+      - { id: d, text: "Code of Criminal Procedure, 1973" }
+    correct: c
+    explanation: "The Bharatiya Nyaya Sanhita, 2023 replaced the Indian Penal Code from 1 July 2024."
+  - id: 5e330000-0006-4000-8000-000000000080
+    topic_id: e1a3cf32-b46f-7b09-8fe5-5bf93e099ed8
+    difficulty: 2
+    stem: "Which law replaced the Code of Criminal Procedure, 1973?"
+    options:
+      - { id: a, text: "Bharatiya Nagarik Suraksha Sanhita, 2023" }
+      - { id: b, text: "Bharatiya Nyaya Sanhita, 2023" }
+      - { id: c, text: "Bharatiya Sakshya Adhiniyam, 2023" }
+      - { id: d, text: "Indian Penal Code, 1860" }
+    correct: a
+    explanation: "The Bharatiya Nagarik Suraksha Sanhita, 2023 replaced the CrPC from 1 July 2024."
+  - id: 5e330000-0006-4000-8000-000000000081
+    topic_id: e1a3cf32-b46f-7b09-8fe5-5bf93e099ed8
+    difficulty: 3
+    stem: "In criminal procedure, a cognizable offence is one for which the police can:"
+    options:
+      - { id: a, text: "Never investigate" }
+      - { id: b, text: "Investigate only on a private complaint" }
+      - { id: c, text: "Only warn the accused" }
+      - { id: d, text: "Arrest generally without a warrant" }
+    correct: d
+    explanation: "For a cognizable offence the police may generally arrest without a warrant and start investigation without a magistrate's order."
+  - id: 5e330000-0006-4000-8000-000000000082
+    topic_id: b40dcd03-ead4-7d73-8a73-2a41e563af8a
+    difficulty: 1
+    stem: "Which law replaced the Indian Evidence Act, 1872?"
+    options:
+      - { id: a, text: "Bharatiya Sakshya Adhiniyam, 2023" }
+      - { id: b, text: "Bharatiya Nyaya Sanhita, 2023" }
+      - { id: c, text: "Bharatiya Nagarik Suraksha Sanhita, 2023" }
+      - { id: d, text: "Information Technology Act, 2000" }
+    correct: a
+    explanation: "The Bharatiya Sakshya Adhiniyam, 2023 replaced the Indian Evidence Act from 1 July 2024."
+  - id: 5e330000-0006-4000-8000-000000000083
+    topic_id: b40dcd03-ead4-7d73-8a73-2a41e563af8a
+    difficulty: 2
+    stem: "Which of the following facts need not be proved in court?"
+    options:
+      - { id: a, text: "Facts disputed by a party" }
+      - { id: b, text: "Facts of which the court takes judicial notice" }
+      - { id: c, text: "Facts known only to one witness" }
+      - { id: d, text: "Facts found only in hearsay" }
+    correct: b
+    explanation: "Facts that the court must judicially notice are accepted without formal proof."
+  - id: 5e330000-0006-4000-8000-000000000084
+    topic_id: b40dcd03-ead4-7d73-8a73-2a41e563af8a
+    difficulty: 3
+    stem: "Primary evidence of a document means:"
+    options:
+      - { id: a, text: "An oral account of its contents" }
+      - { id: b, text: "A photocopy kept by a third party" }
+      - { id: c, text: "The document itself produced for inspection by the court" }
+      - { id: d, text: "A summary prepared by a lawyer" }
+    correct: c
+    explanation: "Primary evidence is the original document produced before the court."
+  - id: 5e330000-0006-4000-8000-000000000085
+    topic_id: a2cf97c2-ac40-7d6e-8e09-940c82773273
+    difficulty: 1
+    stem: "The law of limitation in India is mainly contained in:"
+    options:
+      - { id: a, text: "The Limitation Act, 1963" }
+      - { id: b, text: "The Contract Act, 1872" }
+      - { id: c, text: "The Transfer of Property Act, 1882" }
+      - { id: d, text: "The Arbitration Act, 1940" }
+    correct: a
+    explanation: "The Limitation Act, 1963 sets the time limits within which suits, appeals and applications must be filed."
+  - id: 5e330000-0006-4000-8000-000000000086
+    topic_id: a2cf97c2-ac40-7d6e-8e09-940c82773273
+    difficulty: 2
+    stem: "The limitation period for a suit for possession of immovable property is generally:"
+    options:
+      - { id: a, text: "1 year" }
+      - { id: b, text: "3 years" }
+      - { id: c, text: "30 years" }
+      - { id: d, text: "12 years" }
+    correct: d
+    explanation: "A suit for possession of immovable property based on title or possession generally has a 12-year limit."
+  - id: 5e330000-0006-4000-8000-000000000087
+    topic_id: a2cf97c2-ac40-7d6e-8e09-940c82773273
+    difficulty: 3
+    stem: "Section 5 of the Limitation Act, which allows condonation of delay on sufficient cause, does NOT apply to:"
+    options:
+      - { id: a, text: "Appeals" }
+      - { id: b, text: "Suits" }
+      - { id: c, text: "Applications" }
+      - { id: d, text: "Revision petitions filed as applications" }
+    correct: b
+    explanation: "Section 5 covers appeals and applications but cannot be used to extend the period for filing a suit."
+  - id: 5e330000-0006-4000-8000-000000000088
+    topic_id: 4a71db41-9dc2-72cc-89eb-b48cf0e80d77
+    difficulty: 1
+    stem: "Under the Arbitration and Conciliation Act, 1996, an arbitration agreement must be:"
+    options:
+      - { id: a, text: "Oral" }
+      - { id: b, text: "Made before a magistrate" }
+      - { id: c, text: "In writing" }
+      - { id: d, text: "Registered with the Supreme Court" }
+    correct: c
+    explanation: "Section 7 requires an arbitration agreement to be in writing."
+  - id: 5e330000-0006-4000-8000-000000000089
+    topic_id: 4a71db41-9dc2-72cc-89eb-b48cf0e80d77
+    difficulty: 2
+    stem: "Under Section 10 of the Arbitration and Conciliation Act, 1996, the number of arbitrators:"
+    options:
+      - { id: a, text: "Must be even" }
+      - { id: b, text: "Shall not be an even number" }
+      - { id: c, text: "Must be exactly five" }
+      - { id: d, text: "Must always be two" }
+    correct: b
+    explanation: "Parties may fix the number of arbitrators, but it shall not be an even number."
+  - id: 5e330000-0006-4000-8000-000000000090
+    topic_id: 4a71db41-9dc2-72cc-89eb-b48cf0e80d77
+    difficulty: 3
+    stem: "Under Section 29A, an arbitral tribunal must make its award within what period from the completion of pleadings, extendable by six months with the consent of the parties?"
+    options:
+      - { id: a, text: "3 months" }
+      - { id: b, text: "6 months" }
+      - { id: c, text: "24 months" }
+      - { id: d, text: "12 months" }
+    correct: d
+    explanation: "Section 29A sets 12 months from the completion of pleadings, with a possible extension of up to six months by consent."
+  - id: 5e330000-0006-4000-8000-000000000091
+    topic_id: abd32973-35e0-72d9-886f-7063b7bba57d
+    difficulty: 1
+    stem: "The Right to Information Act was enacted in which year?"
+    options:
+      - { id: a, text: "2005" }
+      - { id: b, text: "1995" }
+      - { id: c, text: "2013" }
+      - { id: d, text: "2019" }
+    correct: a
+    explanation: "The Right to Information Act, 2005 was enacted in 2005 and came fully into force on 12 October 2005."
+  - id: 5e330000-0006-4000-8000-000000000092
+    topic_id: abd32973-35e0-72d9-886f-7063b7bba57d
+    difficulty: 2
+    stem: "Under the RTI Act, the Public Information Officer should normally supply information within:"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "30 days" }
+      - { id: c, text: "90 days" }
+      - { id: d, text: "6 months" }
+    correct: b
+    explanation: "Section 7 requires a reply within 30 days of receiving the request."
+  - id: 5e330000-0006-4000-8000-000000000093
+    topic_id: abd32973-35e0-72d9-886f-7063b7bba57d
+    difficulty: 3
+    stem: "Where the information sought concerns the life or liberty of a person, the RTI Act requires it to be provided within:"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "15 days" }
+      - { id: c, text: "48 hours" }
+      - { id: d, text: "5 days" }
+    correct: c
+    explanation: "The proviso to Section 7(1) requires information concerning life or liberty to be given within 48 hours."
+  - id: 5e330000-0006-4000-8000-000000000094
+    topic_id: adc33b0e-fdf1-7855-8187-38b086f3c750
+    difficulty: 1
+    stem: "The Information Technology Act, 2000 gives legal recognition to:"
+    options:
+      - { id: a, text: "Only paper documents" }
+      - { id: b, text: "Only oral contracts" }
+      - { id: c, text: "Only foreign currency" }
+      - { id: d, text: "Electronic records and digital signatures" }
+    correct: d
+    explanation: "The Act provides legal recognition for electronic records and digital signatures."
+  - id: 5e330000-0006-4000-8000-000000000095
+    topic_id: adc33b0e-fdf1-7855-8187-38b086f3c750
+    difficulty: 2
+    stem: "A digital signature under the IT Act is created using:"
+    options:
+      - { id: a, text: "A scanned image of a handwritten signature" }
+      - { id: b, text: "An asymmetric crypto system and a hash function" }
+      - { id: c, text: "A typed name at the end of an email" }
+      - { id: d, text: "A fingerprint on paper" }
+    correct: b
+    explanation: "The Act defines authentication by an asymmetric crypto system and hash function, using a private and public key pair."
+  - id: 5e330000-0006-4000-8000-000000000096
+    topic_id: adc33b0e-fdf1-7855-8187-38b086f3c750
+    difficulty: 3
+    stem: "Section 66C of the IT Act punishes:"
+    options:
+      - { id: a, text: "Identity theft, such as fraudulent use of another person's password or electronic signature" }
+      - { id: b, text: "Publishing weather data" }
+      - { id: c, text: "Delay in filing income tax returns" }
+      - { id: d, text: "Late payment of GST" }
+    correct: a
+    explanation: "Section 66C deals with identity theft, including dishonest use of another person's electronic signature, password or unique identification feature."
+  - id: 5e330000-0006-4000-8000-000000000099
+    topic_id: bf71848b-4792-7c2a-8445-fbf8eb8adb9f
+    difficulty: 3
+    stem: "When consent to an agreement is obtained by coercion, the contract is:"
+    options:
+      - { id: a, text: "Void" }
+      - { id: b, text: "Illegal" }
+      - { id: c, text: "Valid and binding on both" }
+      - { id: d, text: "Voidable at the option of the party whose consent was so obtained" }
+    correct: d
+    explanation: "Section 19 makes a contract caused by coercion voidable at the option of the party whose consent was not free."
+  - id: 5e330000-0006-4000-8000-000000000100
+    topic_id: f3e71eb8-5cd0-79f9-8de7-8224cd470eb9
+    difficulty: 1
+    stem: "Which instrument contains an unconditional undertaking by its maker to pay a certain sum of money?"
+    options:
+      - { id: a, text: "Promissory note" }
+      - { id: b, text: "Bill of exchange" }
+      - { id: c, text: "Cheque" }
+      - { id: d, text: "Bill of lading" }
+    correct: a
+    explanation: "A promissory note has the maker's own unconditional promise to pay; a bill of exchange contains an order to pay."
+  - id: 5e330000-0006-4000-8000-000000000101
+    topic_id: f3e71eb8-5cd0-79f9-8de7-8224cd470eb9
+    difficulty: 2
+    stem: "A cheque is a bill of exchange that is:"
+    options:
+      - { id: a, text: "Drawn on a specified banker and payable on demand" }
+      - { id: b, text: "Payable only after three months" }
+      - { id: c, text: "Drawn on any person and payable on a fixed date" }
+      - { id: d, text: "Issued by the government only" }
+    correct: a
+    explanation: "Section 6 defines a cheque as a bill of exchange drawn on a specified banker and payable on demand."
+  - id: 5e330000-0006-4000-8000-000000000102
+    topic_id: f3e71eb8-5cd0-79f9-8de7-8224cd470eb9
+    difficulty: 3
+    stem: "After a cheque is dishonoured and a demand notice is received, the drawer must pay within how many days to avoid prosecution under Section 138?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "30 days" }
+      - { id: c, text: "15 days" }
+      - { id: d, text: "60 days" }
+    correct: c
+    explanation: "Section 138 gives the drawer 15 days from receipt of the notice to make the payment."
+  - id: 5e330000-0006-4000-8000-000000000103
+    topic_id: e206305d-d6c8-734e-82d6-bd2c2a1c63ac
+    difficulty: 1
+    stem: "The case of Salomon v Salomon & Co. Ltd established that a company is:"
+    options:
+      - { id: a, text: "The same as its shareholders" }
+      - { id: b, text: "A partnership in disguise" }
+      - { id: c, text: "A branch of the government" }
+      - { id: d, text: "A separate legal person from its members" }
+    correct: d
+    explanation: "Salomon's case confirmed that a registered company has its own legal personality, distinct from its members."
+  - id: 5e330000-0006-4000-8000-000000000104
+    topic_id: e206305d-d6c8-734e-82d6-bd2c2a1c63ac
+    difficulty: 2
+    stem: "Courts may lift the corporate veil when the company is used for:"
+    options:
+      - { id: a, text: "Fraud or improper conduct" }
+      - { id: b, text: "Earning a profit" }
+      - { id: c, text: "Paying dividends" }
+      - { id: d, text: "Holding its annual general meeting" }
+    correct: a
+    explanation: "The veil is lifted to look at the real persons behind the company when it is used to commit fraud or evade legal duties."
+  - id: 5e330000-0006-4000-8000-000000000105
+    topic_id: e206305d-d6c8-734e-82d6-bd2c2a1c63ac
+    difficulty: 3
+    stem: "The minimum number of members needed to form a public company is:"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "7" }
+      - { id: c, text: "50" }
+      - { id: d, text: "200" }
+    correct: b
+    explanation: "A public company needs at least seven members; a private company needs two and a One Person Company needs one."
+  - id: 5e330000-0006-4000-8000-000000000106
+    topic_id: 051dd4aa-0b57-75d1-8436-f2e6d72ab914
+    difficulty: 1
+    stem: "The maximum number of members in a private company (excluding certain employees) is:"
+    options:
+      - { id: a, text: "50" }
+      - { id: b, text: "100" }
+      - { id: c, text: "200" }
+      - { id: d, text: "500" }
+    correct: c
+    explanation: "Section 2(68) limits a private company to 200 members, not counting present or past employee members."
+  - id: 5e330000-0006-4000-8000-000000000107
+    topic_id: 051dd4aa-0b57-75d1-8436-f2e6d72ab914
+    difficulty: 2
+    stem: "A company formed under Section 8 of the Companies Act, 2013 is formed to promote:"
+    options:
+      - { id: a, text: "Maximum dividends for members" }
+      - { id: b, text: "Charity, commerce, art, science or similar objects, applying profits to those objects" }
+      - { id: c, text: "Only foreign trade" }
+      - { id: d, text: "Only government business" }
+    correct: b
+    explanation: "A Section 8 company promotes such objects and applies its profits to them rather than paying dividends to members."
+  - id: 5e330000-0006-4000-8000-000000000108
+    topic_id: 051dd4aa-0b57-75d1-8436-f2e6d72ab914
+    difficulty: 3
+    stem: "What is the minimum number of directors required in a public company?"
+    options:
+      - { id: a, text: "One" }
+      - { id: b, text: "Two" }
+      - { id: c, text: "Three" }
+      - { id: d, text: "Seven" }
+    correct: c
+    explanation: "Section 149 requires at least three directors in a public company, two in a private company and one in a One Person Company."
+  - id: 5e330000-0006-4000-8000-000000000109
+    topic_id: 5e5ab523-c27b-7f26-8acd-3475adca10c9
+    difficulty: 1
+    stem: "The Articles of Association of a company contain:"
+    options:
+      - { id: a, text: "Rules for the internal management of the company" }
+      - { id: b, text: "The audit report" }
+      - { id: c, text: "The list of creditors" }
+      - { id: d, text: "The income tax return" }
+    correct: a
+    explanation: "Articles are the company's internal rules, while the memorandum sets out its constitution and objects."
+  - id: 5e330000-0006-4000-8000-000000000110
+    topic_id: 5e5ab523-c27b-7f26-8acd-3475adca10c9
+    difficulty: 2
+    stem: "Under Section 14 of the Companies Act, 2013, the Articles can be altered by passing a:"
+    options:
+      - { id: a, text: "Board resolution only" }
+      - { id: b, text: "Special resolution" }
+      - { id: c, text: "Notice to the auditor" }
+      - { id: d, text: "Resolution by the Registrar" }
+    correct: b
+    explanation: "A company may alter its Articles by a special resolution of its members."
+  - id: 5e330000-0006-4000-8000-000000000111
+    topic_id: 5e5ab523-c27b-7f26-8acd-3475adca10c9
+    difficulty: 3
+    stem: "Under the doctrine of ultra vires, an act of the company that goes beyond the objects in its memorandum is:"
+    options:
+      - { id: a, text: "Valid if the directors agree" }
+      - { id: b, text: "Valid if it makes a profit" }
+      - { id: c, text: "Voidable by the Registrar" }
+      - { id: d, text: "Void and cannot be ratified by the members" }
+    correct: d
+    explanation: "As in Ashbury Railway Carriage v Riche, an act outside the memorandum is void and cannot be validated even by unanimous consent."
+  - id: 5e330000-0006-4000-8000-000000000112
+    topic_id: 8252bd2e-6d44-7259-86d6-5dc7a63da3eb
+    difficulty: 1
+    stem: "Under Section 43 of the Companies Act, 2013, the share capital of a company limited by shares is of which two kinds?"
+    options:
+      - { id: a, text: "Authorised and issued" }
+      - { id: b, text: "Equity and preference" }
+      - { id: c, text: "Fixed and floating" }
+      - { id: d, text: "Public and private" }
+    correct: b
+    explanation: "Section 43 recognises equity share capital and preference share capital."
+  - id: 5e330000-0006-4000-8000-000000000113
+    topic_id: 8252bd2e-6d44-7259-86d6-5dc7a63da3eb
+    difficulty: 2
+    stem: "Under Section 55, a company limited by shares cannot issue:"
+    options:
+      - { id: a, text: "Redeemable preference shares" }
+      - { id: b, text: "Equity shares" }
+      - { id: c, text: "Irredeemable preference shares" }
+      - { id: d, text: "Shares at a premium" }
+    correct: c
+    explanation: "Section 55 bars irredeemable preference shares; they must be redeemable within a period of not more than 20 years."
+  - id: 5e330000-0006-4000-8000-000000000114
+    topic_id: 8252bd2e-6d44-7259-86d6-5dc7a63da3eb
+    difficulty: 3
+    stem: "Under Section 68, a company's buy-back of its own shares in a financial year is generally limited to what share of its total paid-up capital and free reserves?"
+    options:
+      - { id: a, text: "10%" }
+      - { id: b, text: "50%" }
+      - { id: c, text: "75%" }
+      - { id: d, text: "25%" }
+    correct: d
+    explanation: "Section 68 caps a buy-back at 25% of the total paid-up capital and free reserves."
+  - id: 5e330000-0006-4000-8000-000000000115
+    topic_id: bd9e6b2b-2271-7e93-8b33-35e4257caa8d
+    difficulty: 1
+    stem: "Subscribers to the memorandum of a company become its members:"
+    options:
+      - { id: a, text: "Only after paying tax" }
+      - { id: b, text: "Only after the first dividend" }
+      - { id: c, text: "On registration of the company" }
+      - { id: d, text: "Only after the first general meeting" }
+    correct: c
+    explanation: "Subscribers to the memorandum are deemed members of the company once it is registered."
+  - id: 5e330000-0006-4000-8000-000000000116
+    topic_id: bd9e6b2b-2271-7e93-8b33-35e4257caa8d
+    difficulty: 2
+    stem: "In a company limited by shares, the liability of a member is limited to:"
+    options:
+      - { id: a, text: "The unpaid amount on the shares he holds" }
+      - { id: b, text: "The whole of his personal property" }
+      - { id: c, text: "The total debts of the company" }
+      - { id: d, text: "Nothing at all in any case" }
+    correct: a
+    explanation: "A member of a company limited by shares is liable only for the amount unpaid on his shares."
+  - id: 5e330000-0006-4000-8000-000000000117
+    topic_id: bd9e6b2b-2271-7e93-8b33-35e4257caa8d
+    difficulty: 3
+    stem: "Which section of the Companies Act, 2013 requires a company to keep a register of members?"
+    options:
+      - { id: a, text: "Section 2" }
+      - { id: b, text: "Section 43" }
+      - { id: c, text: "Section 139" }
+      - { id: d, text: "Section 88" }
+    correct: d
+    explanation: "Section 88 requires every company to maintain a register of members, among other registers."

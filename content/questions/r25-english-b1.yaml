@@ -1,0 +1,697 @@
+set: r25-english-b1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 1
+    stem: "She prefers tea THAN coffee. Choose the best replacement for the capitalised word."
+    options:
+      - { id: a, text: "to" }
+      - { id: b, text: "than (no improvement)" }
+      - { id: c, text: "over" }
+      - { id: d, text: "from" }
+    correct: a
+    explanation: "The verb 'prefer' is followed by 'to', not 'than'."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 2
+    stem: "Neither of the two boys ARE present today. Replace the capitalised word."
+    options:
+      - { id: a, text: "were" }
+      - { id: b, text: "is" }
+      - { id: c, text: "have been" }
+      - { id: d, text: "are being" }
+    correct: b
+    explanation: "'Neither' is singular, so it takes 'is'."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 3
+    stem: "Each of the students WERE given a prize. Replace the capitalised word."
+    options:
+      - { id: a, text: "were being" }
+      - { id: b, text: "have been" }
+      - { id: c, text: "was" }
+      - { id: d, text: "are" }
+    correct: c
+    explanation: "'Each' is singular and the sentence is in the past, so 'was' is correct."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 3
+    stem: "I have been living here SINCE five years. Replace the capitalised word."
+    options:
+      - { id: a, text: "from" }
+      - { id: b, text: "at" }
+      - { id: c, text: "since (no improvement)" }
+      - { id: d, text: "for" }
+    correct: d
+    explanation: "'For' is used with a period of time (five years); 'since' is used with a point in time."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 4
+    stem: "Hardly had he reached the station THAN the train left. Replace the capitalised word."
+    options:
+      - { id: a, text: "when" }
+      - { id: b, text: "than" }
+      - { id: c, text: "then" }
+      - { id: d, text: "while" }
+    correct: a
+    explanation: "'Hardly' is followed by 'when'; 'no sooner' is followed by 'than'."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 2
+    stem: "She is good IN mathematics. Replace the capitalised word."
+    options:
+      - { id: a, text: "on" }
+      - { id: b, text: "at" }
+      - { id: c, text: "with" }
+      - { id: d, text: "for" }
+    correct: b
+    explanation: "The correct collocation is 'good at' a subject."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 3
+    stem: "The furniture in the room ARE old. Replace the capitalised word."
+    options:
+      - { id: a, text: "were" }
+      - { id: b, text: "have" }
+      - { id: c, text: "is" }
+      - { id: d, text: "are being" }
+    correct: c
+    explanation: "'Furniture' is an uncountable noun and takes a singular verb."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 3
+    stem: "If I WOULD HAVE known, I would have helped. Replace the capitalised words."
+    options:
+      - { id: a, text: "have" }
+      - { id: b, text: "would" }
+      - { id: c, text: "will have" }
+      - { id: d, text: "had" }
+    correct: d
+    explanation: "In a third-conditional sentence the 'if' clause uses the past perfect: 'If I had known'."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 5
+    stem: "He is the TALLER boy in the class. Replace the capitalised word."
+    options:
+      - { id: a, text: "tallest" }
+      - { id: b, text: "more tall" }
+      - { id: c, text: "most taller" }
+      - { id: d, text: "taller (no improvement)" }
+    correct: a
+    explanation: "When one is compared with the whole class, the superlative 'tallest' is used."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 2
+    stem: "I look forward to MEET you soon. Replace the capitalised word."
+    options:
+      - { id: a, text: "meet (no improvement)" }
+      - { id: b, text: "meeting" }
+      - { id: c, text: "have met" }
+      - { id: d, text: "be meeting" }
+    correct: b
+    explanation: "In 'look forward to', the 'to' is a preposition, so a gerund (meeting) follows."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 3
+    stem: "Mathematics ARE my favourite subject. Replace the capitalised word."
+    options:
+      - { id: a, text: "were" }
+      - { id: b, text: "have been" }
+      - { id: c, text: "is" }
+      - { id: d, text: "are being" }
+    correct: c
+    explanation: "Names of subjects ending in -ics, like mathematics, take a singular verb."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 3
+    stem: "She gave me AN ADVICE. Replace the capitalised words."
+    options:
+      - { id: a, text: "an advices" }
+      - { id: b, text: "some advises" }
+      - { id: c, text: "advices" }
+      - { id: d, text: "a piece of advice" }
+    correct: d
+    explanation: "'Advice' is uncountable; we say 'a piece of advice' or 'some advice'."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 4
+    stem: "The teacher as well as the students WERE present. Replace the capitalised word."
+    options:
+      - { id: a, text: "was" }
+      - { id: b, text: "are" }
+      - { id: c, text: "have" }
+      - { id: d, text: "were being" }
+    correct: a
+    explanation: "With 'as well as', the verb agrees with the first subject, 'the teacher', which is singular."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 3
+    stem: "I AM KNOWING him for ten years. Replace the capitalised words."
+    options:
+      - { id: a, text: "know" }
+      - { id: b, text: "have known" }
+      - { id: c, text: "was knowing" }
+      - { id: d, text: "had been knowing" }
+    correct: b
+    explanation: "'Know' is not used in continuous tenses, and 'for ten years' needs the present perfect: 'have known'."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 2
+    stem: "No sooner did he open the door THEN the dog barked. Replace the capitalised word."
+    options:
+      - { id: a, text: "when" }
+      - { id: b, text: "while" }
+      - { id: c, text: "than" }
+      - { id: d, text: "that" }
+    correct: c
+    explanation: "'No sooner' is followed by 'than'."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 3
+    stem: "She is superior THAN her colleagues. Replace the capitalised word."
+    options:
+      - { id: a, text: "from" }
+      - { id: b, text: "over" }
+      - { id: c, text: "against" }
+      - { id: d, text: "to" }
+    correct: d
+    explanation: "'Superior' is followed by 'to', not 'than'."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 4
+    stem: "One of my friends LIVE in Chennai. Replace the capitalised word."
+    options:
+      - { id: a, text: "lives" }
+      - { id: b, text: "living" }
+      - { id: c, text: "have lived" }
+      - { id: d, text: "are living" }
+    correct: a
+    explanation: "The subject is 'One', which is singular, so the verb is 'lives'."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 3
+    stem: "He enjoys TO SWIM in the river. Replace the capitalised words."
+    options:
+      - { id: a, text: "to swimming" }
+      - { id: b, text: "swimming" }
+      - { id: c, text: "swum" }
+      - { id: d, text: "to have swum" }
+    correct: b
+    explanation: "'Enjoy' is followed by a gerund: 'enjoys swimming'."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 3
+    stem: "I wish I WAS a bird. Replace the capitalised word."
+    options:
+      - { id: a, text: "am" }
+      - { id: b, text: "will be" }
+      - { id: c, text: "were" }
+      - { id: d, text: "have been" }
+    correct: c
+    explanation: "After 'wish', an unreal present situation uses 'were' for all persons."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 2
+    stem: "She asked me where DID I LIVE. Replace the capitalised words."
+    options:
+      - { id: a, text: "do I live" }
+      - { id: b, text: "had I lived" }
+      - { id: c, text: "I did live" }
+      - { id: d, text: "I lived" }
+    correct: d
+    explanation: "In reported questions the normal word order is used with no 'did': 'where I lived'."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 3
+    stem: "Unless you DON'T WORK hard, you will fail. Replace the capitalised words."
+    options:
+      - { id: a, text: "work" }
+      - { id: b, text: "do not work" }
+      - { id: c, text: "will not work" }
+      - { id: d, text: "did not work" }
+    correct: a
+    explanation: "'Unless' already means 'if not', so the verb after it must be positive: 'Unless you work hard'."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 5
+    stem: "The police HAS arrested the thief. Replace the capitalised word."
+    options:
+      - { id: a, text: "is" }
+      - { id: b, text: "have" }
+      - { id: c, text: "was" }
+      - { id: d, text: "had been" }
+    correct: b
+    explanation: "'Police' is a plural collective noun and takes a plural verb."
+  - topic_id: 49e3715e-0393-7538-8dd2-14fa69b95ac9
+    difficulty: 3
+    stem: "Neither the manager nor the clerks WAS present. Replace the capitalised word."
+    options:
+      - { id: a, text: "is" }
+      - { id: b, text: "has" }
+      - { id: c, text: "were" }
+      - { id: d, text: "was being" }
+    correct: c
+    explanation: "With 'neither...nor', the verb agrees with the nearer subject, 'clerks', which is plural."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 1
+    stem: "Choose the correct passive form of: The cat chased the mouse."
+    options:
+      - { id: a, text: "The mouse was chased by the cat." }
+      - { id: b, text: "The mouse is chased by the cat." }
+      - { id: c, text: "The mouse has been chased by the cat." }
+      - { id: d, text: "The mouse was being chased by the cat." }
+    correct: a
+    explanation: "Simple past active becomes 'was/were + past participle' in the passive."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 2
+    stem: "Choose the correct passive form of: She writes a letter."
+    options:
+      - { id: a, text: "A letter was written by her." }
+      - { id: b, text: "A letter is written by her." }
+      - { id: c, text: "A letter has been written by her." }
+      - { id: d, text: "A letter is being written by her." }
+    correct: b
+    explanation: "Simple present becomes 'is/are + past participle'."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 3
+    stem: "Choose the correct passive form of: They are building a bridge."
+    options:
+      - { id: a, text: "A bridge is built by them." }
+      - { id: b, text: "A bridge was being built by them." }
+      - { id: c, text: "A bridge is being built by them." }
+      - { id: d, text: "A bridge has been built by them." }
+    correct: c
+    explanation: "Present continuous becomes 'is/are being + past participle'."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 3
+    stem: "Choose the correct passive form of: He has finished the work."
+    options:
+      - { id: a, text: "The work was finished by him." }
+      - { id: b, text: "The work is finished by him." }
+      - { id: c, text: "The work had been finished by him." }
+      - { id: d, text: "The work has been finished by him." }
+    correct: d
+    explanation: "Present perfect becomes 'has/have been + past participle'."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 4
+    stem: "Choose the correct passive form of: Who wrote this poem?"
+    options:
+      - { id: a, text: "By whom was this poem written?" }
+      - { id: b, text: "By whom is this poem written?" }
+      - { id: c, text: "Whom was this poem written by?" }
+      - { id: d, text: "By whom has this poem been written?" }
+    correct: a
+    explanation: "Simple past question: 'By whom was ... written?'"
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 2
+    stem: "Choose the correct passive form of: She will sing a song."
+    options:
+      - { id: a, text: "A song would be sung by her." }
+      - { id: b, text: "A song will be sung by her." }
+      - { id: c, text: "A song will have been sung by her." }
+      - { id: d, text: "A song will be sing by her." }
+    correct: b
+    explanation: "Simple future becomes 'will be + past participle'; the past participle of 'sing' is 'sung'."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 3
+    stem: "Choose the correct passive form of: The teacher was praising the student."
+    options:
+      - { id: a, text: "The student was praised by the teacher." }
+      - { id: b, text: "The student is being praised by the teacher." }
+      - { id: c, text: "The student was being praised by the teacher." }
+      - { id: d, text: "The student had been praised by the teacher." }
+    correct: c
+    explanation: "Past continuous becomes 'was/were being + past participle'."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 3
+    stem: "Choose the correct passive form of: Somebody has stolen my bicycle."
+    options:
+      - { id: a, text: "My bicycle was stolen." }
+      - { id: b, text: "My bicycle is stolen." }
+      - { id: c, text: "My bicycle had been stolen." }
+      - { id: d, text: "My bicycle has been stolen." }
+    correct: d
+    explanation: "Present perfect is kept as 'has been + past participle'; the doer 'somebody' is dropped."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 5
+    stem: "Choose the correct passive form of: Everyone loves her."
+    options:
+      - { id: a, text: "She is loved by everyone." }
+      - { id: b, text: "She was loved by everyone." }
+      - { id: c, text: "She has been loved by everyone." }
+      - { id: d, text: "She is being loved by everyone." }
+    correct: a
+    explanation: "Simple present: 'is + past participle'; the object 'her' becomes the subject 'She'."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 2
+    stem: "Which of these is the active form of: The window was broken by the boy."
+    options:
+      - { id: a, text: "The boy has broken the window." }
+      - { id: b, text: "The boy broke the window." }
+      - { id: c, text: "The boy breaks the window." }
+      - { id: d, text: "The boy was breaking the window." }
+    correct: b
+    explanation: "Simple past passive turns back into simple past active."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 3
+    stem: "Which of these is the active form of: The thief was caught by the police."
+    options:
+      - { id: a, text: "The police catch the thief." }
+      - { id: b, text: "The police have caught the thief." }
+      - { id: c, text: "The police caught the thief." }
+      - { id: d, text: "The police were catching the thief." }
+    correct: c
+    explanation: "The passive 'was caught' is simple past, so the active is 'caught'."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 3
+    stem: "Choose the correct passive form of: He gave me a book. (Begin with 'I')"
+    options:
+      - { id: a, text: "I am given a book by him." }
+      - { id: b, text: "I was gave a book by him." }
+      - { id: c, text: "I had been given a book by him." }
+      - { id: d, text: "I was given a book by him." }
+    correct: d
+    explanation: "Simple past: 'was given'; the past participle of 'give' is 'given'."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 4
+    stem: "Choose the correct passive form of: You must obey the rules."
+    options:
+      - { id: a, text: "The rules must be obeyed by you." }
+      - { id: b, text: "The rules must have been obeyed by you." }
+      - { id: c, text: "The rules must be obeying by you." }
+      - { id: d, text: "The rules should be obeyed by you." }
+    correct: a
+    explanation: "With a modal verb: 'modal + be + past participle'. The modal 'must' stays unchanged."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 3
+    stem: "Choose the correct passive form of: Why did you break the glass?"
+    options:
+      - { id: a, text: "Why is the glass broken by you?" }
+      - { id: b, text: "Why was the glass broken by you?" }
+      - { id: c, text: "Why has the glass been broken by you?" }
+      - { id: d, text: "Why did the glass break by you?" }
+    correct: b
+    explanation: "Simple past question: 'Why was ... broken?'"
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 2
+    stem: "Choose the correct passive form of: Is he writing a letter?"
+    options:
+      - { id: a, text: "Is a letter written by him?" }
+      - { id: b, text: "Was a letter being written by him?" }
+      - { id: c, text: "Is a letter being written by him?" }
+      - { id: d, text: "Has a letter been written by him?" }
+    correct: c
+    explanation: "Present continuous question: 'Is ... being + past participle?'"
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 3
+    stem: "Which of these sentences is in the passive voice?"
+    options:
+      - { id: a, text: "India won the match." }
+      - { id: b, text: "The captain led the team." }
+      - { id: c, text: "The crowd cheered loudly." }
+      - { id: d, text: "The trophy was awarded to the winners." }
+    correct: d
+    explanation: "Only 'was awarded' has the form 'was + past participle', so the subject receives the action."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 4
+    stem: "Choose the correct passive form of: The officer ordered him to leave."
+    options:
+      - { id: a, text: "He was ordered by the officer to leave." }
+      - { id: b, text: "He is ordered by the officer to leave." }
+      - { id: c, text: "He was ordering by the officer to leave." }
+      - { id: d, text: "He had been ordered by the officer to leave." }
+    correct: a
+    explanation: "Simple past: 'was ordered'; 'him' becomes the subject 'He'."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 3
+    stem: "Choose the correct passive form of: People speak English all over the world."
+    options:
+      - { id: a, text: "English was spoken all over the world by people." }
+      - { id: b, text: "English is spoken all over the world by people." }
+      - { id: c, text: "English has been spoken all over the world by people." }
+      - { id: d, text: "English is being spoken all over the world by people." }
+    correct: b
+    explanation: "Simple present: 'is spoken'; the past participle of 'speak' is 'spoken'."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 3
+    stem: "Choose the correct passive form of: Has she cooked the meal?"
+    options:
+      - { id: a, text: "Was the meal cooked by her?" }
+      - { id: b, text: "Is the meal cooked by her?" }
+      - { id: c, text: "Has the meal been cooked by her?" }
+      - { id: d, text: "Had the meal been cooked by her?" }
+    correct: c
+    explanation: "Present perfect question: 'Has ... been + past participle?'"
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 2
+    stem: "Choose the correct passive form of: The manager will announce the results tomorrow."
+    options:
+      - { id: a, text: "The results would be announced by the manager tomorrow." }
+      - { id: b, text: "The results will have been announced by the manager tomorrow." }
+      - { id: c, text: "The results are announced by the manager tomorrow." }
+      - { id: d, text: "The results will be announced by the manager tomorrow." }
+    correct: d
+    explanation: "Simple future: 'will be + past participle'."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 3
+    stem: "Choose the correct passive form of: Nobody can solve this problem."
+    options:
+      - { id: a, text: "This problem cannot be solved by anybody." }
+      - { id: b, text: "This problem could not be solved by anybody." }
+      - { id: c, text: "This problem cannot be solving by anybody." }
+      - { id: d, text: "This problem can not solved by anybody." }
+    correct: a
+    explanation: "A negative subject 'nobody' becomes 'not ... by anybody'; the modal 'can' gives 'cannot be solved'."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 5
+    stem: "Choose the correct passive form of: Rina is painting a picture."
+    options:
+      - { id: a, text: "A picture was being painted by Rina." }
+      - { id: b, text: "A picture is being painted by Rina." }
+      - { id: c, text: "A picture is painted by Rina." }
+      - { id: d, text: "A picture has been painted by Rina." }
+    correct: b
+    explanation: "Present continuous: 'is being + past participle'."
+  - topic_id: f9550ea9-442a-7853-8d78-7c24eded03fb
+    difficulty: 3
+    stem: "Choose the correct passive form of: Do you know him?"
+    options:
+      - { id: a, text: "Is he knowing to you?" }
+      - { id: b, text: "Was he known to you?" }
+      - { id: c, text: "Is he known to you?" }
+      - { id: d, text: "Has he been known by you?" }
+    correct: c
+    explanation: "Simple present question: 'Is ... known?'; 'known to' is the usual phrase."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 1
+    stem: "Change into indirect speech: He said, 'I am happy.'"
+    options:
+      - { id: a, text: "He said that he was happy." }
+      - { id: b, text: "He said that I was happy." }
+      - { id: c, text: "He said that he had been happy." }
+      - { id: d, text: "He said that he will be happy." }
+    correct: a
+    explanation: "Reporting verb in the past: present tense 'am' changes to 'was', and 'I' changes to 'he'."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 2
+    stem: "Change into indirect speech: She said to me, 'Where do you live?'"
+    options:
+      - { id: a, text: "She asked me where did I live." }
+      - { id: b, text: "She asked me where I lived." }
+      - { id: c, text: "She asked me where you lived." }
+      - { id: d, text: "She told me where I lived." }
+    correct: b
+    explanation: "A wh-question is reported with 'asked', normal word order and past tense."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 3
+    stem: "Change into indirect speech: The teacher said, 'The earth moves round the sun.'"
+    options:
+      - { id: a, text: "The teacher said that the earth was moving round the sun." }
+      - { id: b, text: "The teacher said that the earth had moved round the sun." }
+      - { id: c, text: "The teacher said that the earth moves round the sun." }
+      - { id: d, text: "The teacher told that the earth moved round the sun." }
+    correct: c
+    explanation: "A universal truth keeps its present tense in indirect speech."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 3
+    stem: "Change into indirect speech: He said to her, 'Please help me.'"
+    options:
+      - { id: a, text: "He told her to help me." }
+      - { id: b, text: "He requested her to help me." }
+      - { id: c, text: "He ordered her that she help him." }
+      - { id: d, text: "He requested her to help him." }
+    correct: d
+    explanation: "'Please' signals a request, and 'me' (the speaker) becomes 'him'."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 4
+    stem: "Change into indirect speech: Ravi said, 'I will go tomorrow.'"
+    options:
+      - { id: a, text: "Ravi said that he would go the next day." }
+      - { id: b, text: "Ravi said that he will go tomorrow." }
+      - { id: c, text: "Ravi said that he would go tomorrow." }
+      - { id: d, text: "Ravi said that he had gone the next day." }
+    correct: a
+    explanation: "'Will' becomes 'would' and 'tomorrow' becomes 'the next day'."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 2
+    stem: "Change into indirect speech: She said, 'Alas! I have failed.'"
+    options:
+      - { id: a, text: "She said that alas she has failed." }
+      - { id: b, text: "She exclaimed with sorrow that she had failed." }
+      - { id: c, text: "She exclaimed with joy that she had failed." }
+      - { id: d, text: "She said with sorrow that I had failed." }
+    correct: b
+    explanation: "'Alas' shows sorrow; present perfect 'have failed' becomes past perfect 'had failed'."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 3
+    stem: "Change into indirect speech: Mother said to me, 'Do not go out.'"
+    options:
+      - { id: a, text: "Mother told me do not go out." }
+      - { id: b, text: "Mother told me that not to go out." }
+      - { id: c, text: "Mother told me not to go out." }
+      - { id: d, text: "Mother asked me to not going out." }
+    correct: c
+    explanation: "A negative command is reported with 'told/ordered + object + not to + verb'."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 3
+    stem: "Change into indirect speech: I said to him, 'Are you coming?'"
+    options:
+      - { id: a, text: "I asked him that he was coming." }
+      - { id: b, text: "I asked him was he coming." }
+      - { id: c, text: "I asked him if was he coming." }
+      - { id: d, text: "I asked him if he was coming." }
+    correct: d
+    explanation: "A yes/no question is reported with 'if' or 'whether' and normal word order."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 5
+    stem: "Which is the correct direct speech of: He told me that he was busy then."
+    options:
+      - { id: a, text: "He said to me, 'I am busy now.'" }
+      - { id: b, text: "He said to me, 'I was busy then.'" }
+      - { id: c, text: "He said to me, 'He is busy now.'" }
+      - { id: d, text: "He said to me, 'You are busy now.'" }
+    correct: a
+    explanation: "'Was' goes back to 'am' and 'then' goes back to 'now'; 'he' becomes 'I'."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 2
+    stem: "Change into indirect speech: She said, 'Let us go for a walk.'"
+    options:
+      - { id: a, text: "She said that let us go for a walk." }
+      - { id: b, text: "She suggested that they should go for a walk." }
+      - { id: c, text: "She ordered that they went for a walk." }
+      - { id: d, text: "She said that we went for a walk." }
+    correct: b
+    explanation: "'Let us' expresses a suggestion and is reported with 'suggested that ... should'."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 3
+    stem: "Change into indirect speech: He said, 'I have been waiting since morning.'"
+    options:
+      - { id: a, text: "He said that he has been waiting since morning." }
+      - { id: b, text: "He said that he was waiting since morning." }
+      - { id: c, text: "He said that he had been waiting since morning." }
+      - { id: d, text: "He said that he would wait since morning." }
+    correct: c
+    explanation: "Present perfect continuous becomes past perfect continuous."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 3
+    stem: "Change into indirect speech: The judge said to the thief, 'Why did you steal?'"
+    options:
+      - { id: a, text: "The judge asked the thief why did he steal." }
+      - { id: b, text: "The judge asked the thief why you had stolen." }
+      - { id: c, text: "The judge asked the thief that why he had stolen." }
+      - { id: d, text: "The judge asked the thief why he had stolen." }
+    correct: d
+    explanation: "A past question becomes past perfect in reporting, with 'you' changed to 'he'."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 4
+    stem: "Change into indirect speech: She said, 'I saw him yesterday.'"
+    options:
+      - { id: a, text: "She said that she had seen him the day before." }
+      - { id: b, text: "She said that she saw him yesterday." }
+      - { id: c, text: "She said that she has seen him the day before." }
+      - { id: d, text: "She said that she had seen him the next day." }
+    correct: a
+    explanation: "Simple past becomes past perfect and 'yesterday' becomes 'the day before'."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 3
+    stem: "Change into indirect speech: He said to them, 'Don't make noise.'"
+    options:
+      - { id: a, text: "He told them don't make noise." }
+      - { id: b, text: "He told them not to make noise." }
+      - { id: c, text: "He told them that they do not make noise." }
+      - { id: d, text: "He asked them did not make noise." }
+    correct: b
+    explanation: "A negative command uses 'not to' + verb."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 2
+    stem: "Change into indirect speech: Mohan said, 'My brother is ill.'"
+    options:
+      - { id: a, text: "Mohan said that my brother was ill." }
+      - { id: b, text: "Mohan said that his brother is being ill." }
+      - { id: c, text: "Mohan said that his brother was ill." }
+      - { id: d, text: "Mohan said that his brother had been ill." }
+    correct: c
+    explanation: "'My' becomes 'his' and 'is' becomes 'was'."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 3
+    stem: "Change into indirect speech: The old woman said to the boy, 'May God bless you!'"
+    options:
+      - { id: a, text: "The old woman said that God may bless you." }
+      - { id: b, text: "The old woman told the boy God bless him." }
+      - { id: c, text: "The old woman said that God blessed the boy." }
+      - { id: d, text: "The old woman prayed that God might bless the boy." }
+    correct: d
+    explanation: "A wish or blessing is reported with 'prayed/wished that ... might'."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 4
+    stem: "Change into indirect speech: He said, 'I shall be late today.'"
+    options:
+      - { id: a, text: "He said that he would be late that day." }
+      - { id: b, text: "He said that he should be late today." }
+      - { id: c, text: "He said that he will be late that day." }
+      - { id: d, text: "He said that he had been late that day." }
+    correct: a
+    explanation: "'Shall' becomes 'would' and 'today' becomes 'that day'."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 3
+    stem: "Change into indirect speech: She said to him, 'Do you know her?'"
+    options:
+      - { id: a, text: "She asked him if he knows her." }
+      - { id: b, text: "She asked him if he knew her." }
+      - { id: c, text: "She asked him whether did he know her." }
+      - { id: d, text: "She asked him that he knew her." }
+    correct: b
+    explanation: "Yes/no question: 'asked + if' and past tense 'knew'."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 3
+    stem: "Change into indirect speech: The teacher said, 'Students, listen carefully.'"
+    options:
+      - { id: a, text: "The teacher told the students listen carefully." }
+      - { id: b, text: "The teacher told that students to listen carefully." }
+      - { id: c, text: "The teacher told the students to listen carefully." }
+      - { id: d, text: "The teacher said the students are to listen carefully." }
+    correct: c
+    explanation: "An order is reported with 'told + object + to + verb'."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 2
+    stem: "Change into indirect speech: He said to me, 'Where is the station?'"
+    options:
+      - { id: a, text: "He told me where the station was." }
+      - { id: b, text: "He asked me where is the station." }
+      - { id: c, text: "He asked me that where the station was." }
+      - { id: d, text: "He asked me where the station was." }
+    correct: d
+    explanation: "A wh-question is reported with 'asked' and statement word order."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 3
+    stem: "Change into indirect speech: Meena said, 'I can't do this.'"
+    options:
+      - { id: a, text: "Meena said that she could not do that." }
+      - { id: b, text: "Meena said that she can not do this." }
+      - { id: c, text: "Meena said that I could not do that." }
+      - { id: d, text: "Meena said that she had not done that." }
+    correct: a
+    explanation: "'Can' becomes 'could' and 'this' becomes 'that'."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 5
+    stem: "Change into indirect speech: They said, 'We are winning.'"
+    options:
+      - { id: a, text: "They said that we were winning." }
+      - { id: b, text: "They said that they were winning." }
+      - { id: c, text: "They said that they are winning." }
+      - { id: d, text: "They said that they had been winning." }
+    correct: b
+    explanation: "'We' becomes 'they' and the present continuous 'are winning' becomes 'were winning'."
+  - topic_id: e4dd87d0-f7c5-7216-8533-2acba1ca04bb
+    difficulty: 3
+    stem: "Change into indirect speech: Father said to me, 'You have done well.'"
+    options:
+      - { id: a, text: "Father told me that you had done well." }
+      - { id: b, text: "Father told me that I have done well." }
+      - { id: c, text: "Father told me that I had done well." }
+      - { id: d, text: "Father told me that you did well." }
+    correct: c
+    explanation: "'You' (the listener) becomes 'I' and the present perfect becomes past perfect."

@@ -1,0 +1,670 @@
+set: r25-ca-final-b1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: ca54baee-b74b-78e1-811d-784d6c17835f
+    difficulty: 1
+    stem: "A bank loan account is classified as a non-performing asset when interest or an instalment remains overdue for more than how many days?"
+    options:
+      - { id: a, text: "60 days" }
+      - { id: b, text: "90 days" }
+      - { id: c, text: "120 days" }
+      - { id: d, text: "180 days" }
+    correct: b
+    explanation: "Under the RBI prudential norms, a term loan becomes an NPA when interest or principal is overdue for more than 90 days."
+  - topic_id: ca54baee-b74b-78e1-811d-784d6c17835f
+    difficulty: 2
+    stem: "Under Section 30 of the Banking Regulation Act, 1949, the appointment of a statutory auditor of a banking company needs the prior approval of which body?"
+    options:
+      - { id: a, text: "SEBI" }
+      - { id: b, text: "Ministry of Corporate Affairs" }
+      - { id: c, text: "ICAI" }
+      - { id: d, text: "Reserve Bank of India" }
+    correct: d
+    explanation: "Section 30 requires the previous approval of the Reserve Bank of India for the appointment or removal of a banking company's auditor."
+  - topic_id: ca54baee-b74b-78e1-811d-784d6c17835f
+    difficulty: 2
+    stem: "Under Section 139(5) of the Companies Act, 2013, the first auditor of a government company is appointed by whom?"
+    options:
+      - { id: a, text: "The Comptroller and Auditor General of India" }
+      - { id: b, text: "The Board of Directors of the company" }
+      - { id: c, text: "The Central Government directly" }
+      - { id: d, text: "The shareholders at the first general meeting" }
+    correct: a
+    explanation: "For a government company, the Comptroller and Auditor General appoints the auditor, within 180 days of the start of the financial year."
+  - topic_id: ca54baee-b74b-78e1-811d-784d6c17835f
+    difficulty: 2
+    stem: "Which Article of the Constitution of India provides for the Comptroller and Auditor General of India?"
+    options:
+      - { id: a, text: "Article 124" }
+      - { id: b, text: "Article 148" }
+      - { id: c, text: "Article 280" }
+      - { id: d, text: "Article 324" }
+    correct: b
+    explanation: "Article 148 creates the office of the CAG. Article 124 deals with the Supreme Court, 280 with the Finance Commission and 324 with the Election Commission."
+  - topic_id: ca54baee-b74b-78e1-811d-784d6c17835f
+    difficulty: 3
+    stem: "Under Section 143(6)(a) of the Companies Act, 2013, the Comptroller and Auditor General may do which of the following in respect of a government company's accounts?"
+    options:
+      - { id: a, text: "Appoint the internal auditor of the company" }
+      - { id: b, text: "Approve the dividend proposed by the Board" }
+      - { id: c, text: "Conduct a supplementary or test audit after the statutory auditor's report" }
+      - { id: d, text: "Replace the statutory auditor during the year without reason" }
+    correct: c
+    explanation: "Within 60 days of receiving the audit report, the CAG may conduct a supplementary audit or a test audit of the accounts of a government company."
+  - topic_id: ca54baee-b74b-78e1-811d-784d6c17835f
+    difficulty: 2
+    stem: "Section 2(45) of the Companies Act, 2013 treats a company as a government company if the Central or State Governments hold at least what share of its paid-up share capital?"
+    options:
+      - { id: a, text: "26%" }
+      - { id: b, text: "49%" }
+      - { id: c, text: "51%" }
+      - { id: d, text: "75%" }
+    correct: c
+    explanation: "A government company is one in which not less than 51% of the paid-up share capital is held by governments, and it includes a subsidiary of such a company."
+  - topic_id: ca54baee-b74b-78e1-811d-784d6c17835f
+    difficulty: 3
+    stem: "Under the RBI prudential norms, how is income on a non-performing asset normally recognised?"
+    options:
+      - { id: a, text: "On an accrual basis at the contractual rate" }
+      - { id: b, text: "On a cash basis, only when actually received" }
+      - { id: c, text: "On a straight-line basis over the loan tenure" }
+      - { id: d, text: "On a mark-to-market basis at each quarter end" }
+    correct: b
+    explanation: "Income from an NPA is not recognised on accrual. It is booked only when actually received, and interest already accrued is reversed."
+  - topic_id: ca54baee-b74b-78e1-811d-784d6c17835f
+    difficulty: 3
+    stem: "An asset has remained in the substandard category for 12 months. How is it classified next under the RBI norms?"
+    options:
+      - { id: a, text: "Standard asset" }
+      - { id: b, text: "Special mention account" }
+      - { id: c, text: "Loss asset" }
+      - { id: d, text: "Doubtful asset" }
+    correct: d
+    explanation: "An asset that has stayed substandard for 12 months becomes doubtful. A loss asset is one identified as uncollectable."
+  - topic_id: ca54baee-b74b-78e1-811d-784d6c17835f
+    difficulty: 3
+    stem: "A cash credit account is treated as 'out of order' when the outstanding balance stays continuously above the sanctioned limit or drawing power for how long?"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "60 days" }
+      - { id: c, text: "90 days" }
+      - { id: d, text: "365 days" }
+    correct: c
+    explanation: "A cash credit or overdraft account is out of order if the balance remains continuously above the limit or drawing power for 90 days. It is then an NPA."
+  - topic_id: ca54baee-b74b-78e1-811d-784d6c17835f
+    difficulty: 2
+    stem: "Which Form in the Third Schedule to the Banking Regulation Act, 1949 is prescribed for the balance sheet of a banking company?"
+    options:
+      - { id: a, text: "Form A" }
+      - { id: b, text: "Form B" }
+      - { id: c, text: "Form C" }
+      - { id: d, text: "Form D" }
+    correct: a
+    explanation: "Form A is the balance sheet and Form B is the profit and loss account of a banking company."
+  - topic_id: ca54baee-b74b-78e1-811d-784d6c17835f
+    difficulty: 3
+    stem: "The main purpose of a concurrent audit in a bank branch is to:"
+    options:
+      - { id: a, text: "Check transactions close to the time they occur, so errors are caught early" }
+      - { id: b, text: "Replace the statutory audit at year end" }
+      - { id: c, text: "Approve the loans sanctioned by the Board" }
+      - { id: d, text: "Value the bank's investments at the end of the year" }
+    correct: a
+    explanation: "A concurrent audit examines transactions on a continuing, near real-time basis. It supports internal control but does not replace the statutory audit."
+  - topic_id: ca54baee-b74b-78e1-811d-784d6c17835f
+    difficulty: 2
+    stem: "Under Section 29 of the Banking Regulation Act, 1949, a banking company prepares its balance sheet and profit and loss account as on which date every year?"
+    options:
+      - { id: a, text: "30 June" }
+      - { id: b, text: "30 September" }
+      - { id: c, text: "31 December" }
+      - { id: d, text: "31 March" }
+    correct: d
+    explanation: "Section 29 requires the accounts to be prepared as on 31 March, the last working day of the financial year."
+  - topic_id: ca54baee-b74b-78e1-811d-784d6c17835f
+    difficulty: 2
+    stem: "How many major commercial banks were nationalised by the Government of India in July 1969?"
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "14" }
+      - { id: c, text: "20" }
+      - { id: d, text: "27" }
+    correct: b
+    explanation: "Fourteen major scheduled commercial banks were nationalised in 1969. Six more followed in 1980."
+  - topic_id: ca54baee-b74b-78e1-811d-784d6c17835f
+    difficulty: 3
+    stem: "A Long Form Audit Report (LFAR) prepared by the statutory auditor of a bank is addressed mainly to:"
+    options:
+      - { id: a, text: "Shareholders at the annual general meeting" }
+      - { id: b, text: "The bank's management and Board, with copies to the regulator as required" }
+      - { id: c, text: "The borrowers whose accounts were examined" }
+      - { id: d, text: "The Registrar of Companies only" }
+    correct: b
+    explanation: "The LFAR gives detailed observations on matters such as advances, controls and compliance. It is submitted to the bank's management and Board, in addition to the main audit report."
+  - topic_id: ca54baee-b74b-78e1-811d-784d6c17835f
+    difficulty: 4
+    stem: "A bank auditor finds that a borrower's account, though regularly serviced, has a stock statement unsubmitted for several months, so drawing power cannot be determined. What is the right audit concern?"
+    options:
+      - { id: a, text: "No concern, since interest is being paid" }
+      - { id: b, text: "The account may need to be treated as out of order if the balance exceeds the last determined drawing power for 90 days" }
+      - { id: c, text: "The account must be written off immediately" }
+      - { id: d, text: "The auditor must stop the audit of that branch" }
+    correct: b
+    explanation: "Without valid drawing power the outstanding is tested against the last determined power or sanctioned limit. If it stays above this for 90 days, the account is out of order and an NPA."
+  - topic_id: ca54baee-b74b-78e1-811d-784d6c17835f
+    difficulty: 4
+    stem: "Under Section 143(5) of the Companies Act, 2013, for a government company, the auditor appointed by the CAG must:"
+    options:
+      - { id: a, text: "Report only to the Board, never to the CAG" }
+      - { id: b, text: "Conduct the audit as per the directions of the CAG and send a copy of the audit report to the CAG" }
+      - { id: c, text: "Submit the audit report to the Registrar of Companies instead of the members" }
+      - { id: d, text: "Skip verification of the internal controls" }
+    correct: b
+    explanation: "Section 143(5) lets the CAG give directions on how the audit is conducted. The auditor follows them and sends a report on the action taken to the CAG."
+  - topic_id: ca54baee-b74b-78e1-811d-784d6c17835f
+    difficulty: 3
+    stem: "Which of the following is a loss asset under the RBI classification?"
+    options:
+      - { id: a, text: "An asset overdue for 100 days and well secured" }
+      - { id: b, text: "An asset identified by the bank, auditors or RBI inspection as uncollectable" }
+      - { id: c, text: "An asset overdue for 45 days" }
+      - { id: d, text: "A standard asset with a recent rating downgrade" }
+    correct: b
+    explanation: "A loss asset is one the bank, its auditors or the RBI inspectors have identified as uncollectable, though it may not be written off."
+
+  - topic_id: 0a469b97-49e6-723c-84ad-af31d46fec9a
+    difficulty: 1
+    stem: "Which Standard on Auditing deals with the overall objectives of the independent auditor and the conduct of an audit in accordance with SAs?"
+    options:
+      - { id: a, text: "SA 200" }
+      - { id: b, text: "SA 230" }
+      - { id: c, text: "SA 300" }
+      - { id: d, text: "SA 700" }
+    correct: a
+    explanation: "SA 200 sets out the overall objectives of the auditor. SA 230 is documentation, SA 300 planning and SA 700 forming an opinion."
+  - topic_id: 0a469b97-49e6-723c-84ad-af31d46fec9a
+    difficulty: 2
+    stem: "SA 230 deals with which of the following?"
+    options:
+      - { id: a, text: "Audit documentation" }
+      - { id: b, text: "Audit evidence" }
+      - { id: c, text: "Written representations" }
+      - { id: d, text: "Materiality" }
+    correct: a
+    explanation: "SA 230 is Audit Documentation. Audit evidence is SA 500, representations SA 580 and materiality SA 320."
+  - topic_id: 0a469b97-49e6-723c-84ad-af31d46fec9a
+    difficulty: 2
+    stem: "Which SA addresses the auditor's responsibilities relating to fraud in an audit of financial statements?"
+    options:
+      - { id: a, text: "SA 250" }
+      - { id: b, text: "SA 240" }
+      - { id: c, text: "SA 260" }
+      - { id: d, text: "SA 265" }
+    correct: b
+    explanation: "SA 240 covers the auditor's responsibilities relating to fraud. SA 250 deals with laws and regulations."
+  - topic_id: 0a469b97-49e6-723c-84ad-af31d46fec9a
+    difficulty: 2
+    stem: "SA 320 is concerned with:"
+    options:
+      - { id: a, text: "Sampling in audit" }
+      - { id: b, text: "Audit risk assessment" }
+      - { id: c, text: "Materiality in planning and performing an audit" }
+      - { id: d, text: "Analytical procedures" }
+    correct: c
+    explanation: "SA 320 is Materiality in Planning and Performing an Audit. Sampling is SA 530 and analytical procedures SA 520."
+  - topic_id: 0a469b97-49e6-723c-84ad-af31d46fec9a
+    difficulty: 2
+    stem: "Which SA deals with going concern?"
+    options:
+      - { id: a, text: "SA 560" }
+      - { id: b, text: "SA 550" }
+      - { id: c, text: "SA 580" }
+      - { id: d, text: "SA 570" }
+    correct: d
+    explanation: "SA 570 deals with the auditor's responsibilities on the going concern basis. SA 560 is subsequent events and SA 550 related parties."
+  - topic_id: 0a469b97-49e6-723c-84ad-af31d46fec9a
+    difficulty: 3
+    stem: "Communication of key audit matters in the auditor's report is required by which SA?"
+    options:
+      - { id: a, text: "SA 701" }
+      - { id: b, text: "SA 705" }
+      - { id: c, text: "SA 706" }
+      - { id: d, text: "SA 720" }
+    correct: a
+    explanation: "SA 701 covers key audit matters. SA 705 is modifications to the opinion and SA 706 is emphasis of matter and other matter paragraphs."
+  - topic_id: 0a469b97-49e6-723c-84ad-af31d46fec9a
+    difficulty: 3
+    stem: "An auditor is unable to obtain sufficient appropriate evidence and the possible effects are material and pervasive. Under SA 705 the auditor should issue:"
+    options:
+      - { id: a, text: "A qualified opinion" }
+      - { id: b, text: "An unmodified opinion with an emphasis of matter" }
+      - { id: c, text: "A disclaimer of opinion" }
+      - { id: d, text: "An adverse opinion" }
+    correct: c
+    explanation: "A limitation on scope that is both material and pervasive leads to a disclaimer of opinion. An adverse opinion is for pervasive misstatements."
+  - topic_id: 0a469b97-49e6-723c-84ad-af31d46fec9a
+    difficulty: 3
+    stem: "Misstatements are material and pervasive, and the financial statements do not give a true and fair view. The auditor issues:"
+    options:
+      - { id: a, text: "A disclaimer of opinion" }
+      - { id: b, text: "A qualified opinion" }
+      - { id: c, text: "An adverse opinion" }
+      - { id: d, text: "An unmodified opinion" }
+    correct: c
+    explanation: "When misstatements are both material and pervasive, SA 705 requires an adverse opinion."
+  - topic_id: 0a469b97-49e6-723c-84ad-af31d46fec9a
+    difficulty: 3
+    stem: "Which SA covers communication with those charged with governance?"
+    options:
+      - { id: a, text: "SA 260" }
+      - { id: b, text: "SA 265" }
+      - { id: c, text: "SA 210" }
+      - { id: d, text: "SA 220" }
+    correct: a
+    explanation: "SA 260 deals with communication with those charged with governance. SA 265 covers communicating deficiencies in internal control."
+  - topic_id: 0a469b97-49e6-723c-84ad-af31d46fec9a
+    difficulty: 2
+    stem: "SA 500 deals with:"
+    options:
+      - { id: a, text: "External confirmations" }
+      - { id: b, text: "Audit evidence" }
+      - { id: c, text: "Audit sampling" }
+      - { id: d, text: "Audit documentation" }
+    correct: b
+    explanation: "SA 500 is Audit Evidence. External confirmations are SA 505."
+  - topic_id: 0a469b97-49e6-723c-84ad-af31d46fec9a
+    difficulty: 3
+    stem: "Which SA deals with the audit of group financial statements, including the work of component auditors?"
+    options:
+      - { id: a, text: "SA 610" }
+      - { id: b, text: "SA 620" }
+      - { id: c, text: "SA 299" }
+      - { id: d, text: "SA 600" }
+    correct: d
+    explanation: "SA 600 covers special considerations for group audits and component auditors. SA 299 is joint audit and SA 610 uses the work of internal auditors."
+  - topic_id: 0a469b97-49e6-723c-84ad-af31d46fec9a
+    difficulty: 4
+    stem: "Which pair correctly matches the SA with its subject?"
+    options:
+      - { id: a, text: "SA 315 and responses to assessed risks" }
+      - { id: b, text: "SA 330 and identifying and assessing risks of material misstatement" }
+      - { id: c, text: "SA 315 and identifying and assessing risks of material misstatement" }
+      - { id: d, text: "SA 450 and subsequent events" }
+    correct: c
+    explanation: "SA 315 covers identifying and assessing risks of material misstatement; SA 330 covers the auditor's responses to assessed risks. SA 560 is subsequent events."
+  - topic_id: 0a469b97-49e6-723c-84ad-af31d46fec9a
+    difficulty: 3
+    stem: "SA 520 concerns which audit procedure?"
+    options:
+      - { id: a, text: "Analytical procedures" }
+      - { id: b, text: "Inventory counting" }
+      - { id: c, text: "Test of controls" }
+      - { id: d, text: "Management representations" }
+    correct: a
+    explanation: "SA 520 is Analytical Procedures. Inventory attendance is covered in SA 501 and representations in SA 580."
+  - topic_id: 0a469b97-49e6-723c-84ad-af31d46fec9a
+    difficulty: 4
+    stem: "Which SA requires the auditor to obtain written representations from management?"
+    options:
+      - { id: a, text: "SA 505" }
+      - { id: b, text: "SA 580" }
+      - { id: c, text: "SA 550" }
+      - { id: d, text: "SA 510" }
+    correct: b
+    explanation: "SA 580 deals with written representations. SA 505 covers external confirmations and SA 510 initial audit engagements and opening balances."
+  - topic_id: 0a469b97-49e6-723c-84ad-af31d46fec9a
+    difficulty: 4
+    stem: "An auditor wishes to highlight a matter already properly disclosed that is fundamental to users' understanding, without modifying the opinion. Which paragraph is used?"
+    options:
+      - { id: a, text: "Basis for qualified opinion" }
+      - { id: b, text: "Emphasis of matter paragraph under SA 706" }
+      - { id: c, text: "Disclaimer paragraph under SA 705" }
+      - { id: d, text: "Going concern uncertainty under SA 570 only" }
+    correct: b
+    explanation: "An emphasis of matter paragraph refers to a matter properly presented or disclosed that is fundamental to users' understanding. The opinion remains unmodified."
+  - topic_id: 0a469b97-49e6-723c-84ad-af31d46fec9a
+    difficulty: 4
+    stem: "SA 550 requires the auditor to pay particular attention to which of the following?"
+    options:
+      - { id: a, text: "Related party relationships and transactions" }
+      - { id: b, text: "Estimation techniques only" }
+      - { id: c, text: "Seasonal variations in sales" }
+      - { id: d, text: "The firm's own network arrangements" }
+    correct: a
+    explanation: "SA 550 is Related Parties. The auditor assesses the risk of material misstatement from related party relationships and transactions, including undisclosed ones."
+  - topic_id: 0a469b97-49e6-723c-84ad-af31d46fec9a
+    difficulty: 2
+    stem: "Which SA deals with agreeing the terms of an audit engagement?"
+    options:
+      - { id: a, text: "SA 210" }
+      - { id: b, text: "SA 220" }
+      - { id: c, text: "SA 230" }
+      - { id: d, text: "SA 240" }
+    correct: a
+    explanation: "SA 210 is Agreeing the Terms of Audit Engagements. SA 220 is quality control for an audit."
+
+  - topic_id: bba8d07f-f2f3-7b6c-8d96-d225aee59a40
+    difficulty: 1
+    stem: "Under Section 115JB, minimum alternate tax on a company is computed at what rate on its book profit (before surcharge and cess)?"
+    options:
+      - { id: a, text: "9%" }
+      - { id: b, text: "12%" }
+      - { id: c, text: "15%" }
+      - { id: d, text: "18.5%" }
+    correct: c
+    explanation: "MAT under Section 115JB is 15% of book profit. The 18.5% rate applies to non-corporates under Section 115JC."
+  - topic_id: bba8d07f-f2f3-7b6c-8d96-d225aee59a40
+    difficulty: 2
+    stem: "Under Section 40(b), interest paid by a firm to a working partner is deductible only up to what simple rate per annum?"
+    options:
+      - { id: a, text: "9%" }
+      - { id: b, text: "10%" }
+      - { id: c, text: "12%" }
+      - { id: d, text: "15%" }
+    correct: c
+    explanation: "Interest on capital or loan to a partner is allowed up to 12% simple interest per annum, if the partnership deed authorises it."
+  - topic_id: bba8d07f-f2f3-7b6c-8d96-d225aee59a40
+    difficulty: 3
+    stem: "A firm has book profit of ₹10,00,000 and the deed authorises remuneration to working partners. The maximum deductible remuneration under Section 40(b) is:"
+    options:
+      - { id: a, text: "₹6,00,000" }
+      - { id: b, text: "₹5,10,000" }
+      - { id: c, text: "₹6,90,000" }
+      - { id: d, text: "₹7,00,000" }
+    correct: c
+    explanation: "First ₹3,00,000 at 90% = ₹2,70,000. Balance ₹7,00,000 at 60% = ₹4,20,000. Total = ₹6,90,000."
+  - topic_id: bba8d07f-f2f3-7b6c-8d96-d225aee59a40
+    difficulty: 3
+    stem: "A firm has book profit of ₹8,00,000 and the deed authorises remuneration to partners. The maximum remuneration deductible under Section 40(b) is:"
+    options:
+      - { id: a, text: "₹5,00,000" }
+      - { id: b, text: "₹4,80,000" }
+      - { id: c, text: "₹5,70,000" }
+      - { id: d, text: "₹6,00,000" }
+    correct: c
+    explanation: "First ₹3,00,000 at 90% = ₹2,70,000. Balance ₹5,00,000 at 60% = ₹3,00,000. Total = ₹5,70,000."
+  - topic_id: bba8d07f-f2f3-7b6c-8d96-d225aee59a40
+    difficulty: 3
+    stem: "For a firm with a book loss, the minimum remuneration deductible to working partners under Section 40(b) is:"
+    options:
+      - { id: a, text: "Nil" }
+      - { id: b, text: "₹1,00,000" }
+      - { id: c, text: "₹3,00,000" }
+      - { id: d, text: "₹1,50,000" }
+    correct: d
+    explanation: "Where the book profit is a loss or below ₹1,50,000, remuneration up to ₹1,50,000 or 90% of book profit, whichever is more, is allowed."
+  - topic_id: bba8d07f-f2f3-7b6c-8d96-d225aee59a40
+    difficulty: 2
+    stem: "A partner's share in the total income of a firm that has been assessed to tax is:"
+    options:
+      - { id: a, text: "Fully taxable in the partner's hands" }
+      - { id: b, text: "Exempt under Section 10(2A)" }
+      - { id: c, text: "Taxable as capital gains" }
+      - { id: d, text: "Taxable at 30% flat" }
+    correct: b
+    explanation: "Section 10(2A) exempts the partner's share in the firm's total income, since the firm has already paid tax on it."
+  - topic_id: bba8d07f-f2f3-7b6c-8d96-d225aee59a40
+    difficulty: 3
+    stem: "Remuneration and interest received by a working partner from the firm are taxable as:"
+    options:
+      - { id: a, text: "Salary" }
+      - { id: b, text: "Income from other sources" }
+      - { id: c, text: "Profits and gains of business or profession" }
+      - { id: d, text: "Capital gains" }
+    correct: c
+    explanation: "Section 28(v) treats salary, bonus, commission or interest received by a partner from the firm as business income, to the extent allowed to the firm."
+  - topic_id: bba8d07f-f2f3-7b6c-8d96-d225aee59a40
+    difficulty: 3
+    stem: "Under Section 79, carry forward of business loss of a closely held company is restricted when:"
+    options:
+      - { id: a, text: "The company changes its registered office" }
+      - { id: b, text: "Shares carrying more than 49% of the voting power on the last day of the loss year are no longer held by the same persons on the last day of the year of set-off" }
+      - { id: c, text: "The company changes its auditor" }
+      - { id: d, text: "The company pays a dividend" }
+    correct: b
+    explanation: "Section 79 allows the set-off only if persons holding at least 51% of voting power at the end of the loss year still hold it at the end of the set-off year. A change of more than 49% blocks it."
+  - topic_id: bba8d07f-f2f3-7b6c-8d96-d225aee59a40
+    difficulty: 4
+    stem: "Section 2(22)(e) treats which of the following as deemed dividend?"
+    options:
+      - { id: a, text: "Any loan by a closely held company to its shareholder holding at least 10% of voting power, to the extent of accumulated profits" }
+      - { id: b, text: "A loan from a bank to a company" }
+      - { id: c, text: "Salary paid to a director" }
+      - { id: d, text: "Any dividend declared at the annual general meeting" }
+    correct: a
+    explanation: "Loans or advances by a closely held company to a shareholder with at least 10% voting power are deemed dividend to the extent of accumulated profits."
+  - topic_id: bba8d07f-f2f3-7b6c-8d96-d225aee59a40
+    difficulty: 3
+    stem: "For how many assessment years can MAT credit under Section 115JAA be carried forward?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "10" }
+      - { id: c, text: "15" }
+      - { id: d, text: "Indefinitely" }
+    correct: c
+    explanation: "MAT credit can be carried forward for 15 assessment years immediately following the year in which the credit arose."
+  - topic_id: bba8d07f-f2f3-7b6c-8d96-d225aee59a40
+    difficulty: 2
+    stem: "Which basic condition must a partnership satisfy to be assessed as a firm for tax under Section 184?"
+    options:
+      - { id: a, text: "It must have at least ten partners" }
+      - { id: b, text: "It must be evidenced by an instrument in writing specifying the shares of the partners" }
+      - { id: c, text: "It must be registered with the Registrar of Firms" }
+      - { id: d, text: "Its turnover must exceed ₹1 crore" }
+    correct: b
+    explanation: "Section 184 requires a written partnership deed that states the partners' profit shares. Registration with the Registrar is not mandatory for tax."
+  - topic_id: bba8d07f-f2f3-7b6c-8d96-d225aee59a40
+    difficulty: 3
+    stem: "The alternate minimum tax under Section 115JC applies to non-corporate assessees at what rate on adjusted total income?"
+    options:
+      - { id: a, text: "15%" }
+      - { id: b, text: "18.5%" }
+      - { id: c, text: "22%" }
+      - { id: d, text: "30%" }
+    correct: b
+    explanation: "AMT is 18.5% of adjusted total income where regular tax is less than AMT. MAT for companies is 15%."
+  - topic_id: bba8d07f-f2f3-7b6c-8d96-d225aee59a40
+    difficulty: 4
+    stem: "A firm's partner remuneration of ₹4,00,000 is paid but the partnership deed does not authorise it. How much is deductible to the firm?"
+    options:
+      - { id: a, text: "₹4,00,000" }
+      - { id: b, text: "₹2,70,000" }
+      - { id: c, text: "₹1,50,000" }
+      - { id: d, text: "Nil" }
+    correct: d
+    explanation: "Under Section 40(b), remuneration is deductible only if authorised by the deed and in accordance with its terms. Without authorisation, nothing is allowed."
+  - topic_id: bba8d07f-f2f3-7b6c-8d96-d225aee59a40
+    difficulty: 4
+    stem: "Book profit under Section 115JB is the net profit as shown in the statement of profit and loss prepared under:"
+    options:
+      - { id: a, text: "Schedule III of the Companies Act, 2013, subject to the prescribed adjustments" }
+      - { id: b, text: "Section 28 of the Income-tax Act" }
+      - { id: c, text: "The Banking Regulation Act" }
+      - { id: d, text: "Section 145A of the Income-tax Act" }
+    correct: a
+    explanation: "Book profit starts from the profit and loss account prepared per Part II of Schedule III of the Companies Act, 2013, and then adds or reduces the items listed in Section 115JB."
+  - topic_id: bba8d07f-f2f3-7b6c-8d96-d225aee59a40
+    difficulty: 4
+    stem: "A firm has book profit of ₹3,00,000. The maximum remuneration to partners allowed is:"
+    options:
+      - { id: a, text: "₹1,80,000" }
+      - { id: b, text: "₹2,70,000" }
+      - { id: c, text: "₹3,00,000" }
+      - { id: d, text: "₹1,50,000" }
+    correct: b
+    explanation: "On a book profit of ₹3,00,000 the allowance is 90% of ₹3,00,000 = ₹2,70,000."
+  - topic_id: bba8d07f-f2f3-7b6c-8d96-d225aee59a40
+    difficulty: 2
+    stem: "How is unabsorbed depreciation of a firm treated under Section 32(2)?"
+    options:
+      - { id: a, text: "It can be carried forward indefinitely and set off against any head of income except salary" }
+      - { id: b, text: "It lapses after eight assessment years" }
+      - { id: c, text: "It can be set off only against business income of the same year" }
+      - { id: d, text: "It cannot be carried forward" }
+    correct: a
+    explanation: "Unabsorbed depreciation under Section 32(2) carries forward without a time limit and can be set off against any income except salary."
+
+  - topic_id: 51cc4984-fb2a-7305-8b6d-b72930435128
+    difficulty: 1
+    stem: "Under which Section of the Income-tax Act, 1961, must income from an international transaction be computed having regard to the arm's length price?"
+    options:
+      - { id: a, text: "Section 80" }
+      - { id: b, text: "Section 92" }
+      - { id: c, text: "Section 115JB" }
+      - { id: d, text: "Section 139" }
+    correct: b
+    explanation: "Section 92 requires income from international transactions between associated enterprises to be computed at arm's length price."
+  - topic_id: 51cc4984-fb2a-7305-8b6d-b72930435128
+    difficulty: 2
+    stem: "How many methods for determining the arm's length price are prescribed under Section 92C, including the 'other method'?"
+    options:
+      - { id: a, text: "Three" }
+      - { id: b, text: "Four" }
+      - { id: c, text: "Five" }
+      - { id: d, text: "Six" }
+    correct: d
+    explanation: "The six methods are CUP, resale price, cost plus, profit split, transactional net margin and the prescribed other method."
+  - topic_id: 51cc4984-fb2a-7305-8b6d-b72930435128
+    difficulty: 2
+    stem: "Under Section 92A, two enterprises are associated if one holds, directly or indirectly, at least what share of the voting power in the other?"
+    options:
+      - { id: a, text: "10%" }
+      - { id: b, text: "26%" }
+      - { id: c, text: "51%" }
+      - { id: d, text: "74%" }
+    correct: b
+    explanation: "Holding shares carrying at least 26% of voting power makes the enterprises associated."
+  - topic_id: 51cc4984-fb2a-7305-8b6d-b72930435128
+    difficulty: 3
+    stem: "Which method compares the price charged in a transaction with the price charged between unrelated parties in comparable transactions?"
+    options:
+      - { id: a, text: "Comparable uncontrolled price method" }
+      - { id: b, text: "Transactional net margin method" }
+      - { id: c, text: "Profit split method" }
+      - { id: d, text: "Cost plus method" }
+    correct: a
+    explanation: "The CUP method compares the price directly with the price in comparable uncontrolled transactions."
+  - topic_id: 51cc4984-fb2a-7305-8b6d-b72930435128
+    difficulty: 3
+    stem: "The accountant's report on international transactions must be obtained under Section 92E and filed in which Form?"
+    options:
+      - { id: a, text: "Form 3CD" }
+      - { id: b, text: "Form 3CEB" }
+      - { id: c, text: "Form 26AS" }
+      - { id: d, text: "Form 15CB" }
+    correct: b
+    explanation: "Form 3CEB is the report from a chartered accountant on international transactions and specified domestic transactions."
+  - topic_id: 51cc4984-fb2a-7305-8b6d-b72930435128
+    difficulty: 3
+    stem: "Under Section 6, an individual who is a citizen of India visiting India is resident if he stays in India for at least how many days in the relevant previous year?"
+    options:
+      - { id: a, text: "90 days" }
+      - { id: b, text: "120 days" }
+      - { id: c, text: "182 days" }
+      - { id: d, text: "240 days" }
+    correct: c
+    explanation: "An individual who stays in India for 182 days or more in the previous year is resident under the first test."
+  - topic_id: 51cc4984-fb2a-7305-8b6d-b72930435128
+    difficulty: 3
+    stem: "Section 90 of the Income-tax Act relates to:"
+    options:
+      - { id: a, text: "Agreements with foreign countries or specified territories to avoid double taxation" }
+      - { id: b, text: "Advance ruling on tax" }
+      - { id: c, text: "Search and seizure" }
+      - { id: d, text: "Tax on the income of non-residents only" }
+    correct: a
+    explanation: "Section 90 empowers the Central Government to enter into double taxation avoidance agreements."
+  - topic_id: 51cc4984-fb2a-7305-8b6d-b72930435128
+    difficulty: 4
+    stem: "A foreign company is resident in India for a year if:"
+    options:
+      - { id: a, text: "Its shares are listed on an Indian exchange" }
+      - { id: b, text: "It has an Indian subsidiary" }
+      - { id: c, text: "Its place of effective management in that year is in India" }
+      - { id: d, text: "It earns any income in India" }
+    correct: c
+    explanation: "Under Section 6(3), a company is resident if it is an Indian company or if its place of effective management is in India."
+  - topic_id: 51cc4984-fb2a-7305-8b6d-b72930435128
+    difficulty: 4
+    stem: "General Anti-Avoidance Rules apply to arrangements that are impermissible avoidance arrangements. These rules are in which Chapter?"
+    options:
+      - { id: a, text: "Chapter X" }
+      - { id: b, text: "Chapter X-A" }
+      - { id: c, text: "Chapter XII" }
+      - { id: d, text: "Chapter VI-A" }
+    correct: b
+    explanation: "GAAR is in Chapter X-A (Sections 95 to 102). Chapter X deals with transfer pricing and special anti-avoidance."
+  - topic_id: 51cc4984-fb2a-7305-8b6d-b72930435128
+    difficulty: 3
+    stem: "An agreement with the CBDT that fixes the arm's length price method for future years is called:"
+    options:
+      - { id: a, text: "Safe harbour rule" }
+      - { id: b, text: "Advance pricing agreement" }
+      - { id: c, text: "Advance ruling" }
+      - { id: d, text: "Mutual settlement" }
+    correct: b
+    explanation: "Section 92CC provides for an advance pricing agreement between the taxpayer and the CBDT for determining the arm's length price."
+  - topic_id: 51cc4984-fb2a-7305-8b6d-b72930435128
+    difficulty: 4
+    stem: "Under Section 92C(2), if there is more than one arm's length price from the most appropriate method, the price taken is:"
+    options:
+      - { id: a, text: "The highest price" }
+      - { id: b, text: "The arithmetic mean of the prices; the transfer price is accepted if within the tolerance band" }
+      - { id: c, text: "The lowest price" }
+      - { id: d, text: "A price fixed by the taxpayer" }
+    correct: b
+    explanation: "Where more than one price is found, the arithmetic mean is taken, and the transfer price is accepted if the variation from it is within the notified tolerance."
+  - topic_id: 51cc4984-fb2a-7305-8b6d-b72930435128
+    difficulty: 4
+    stem: "Under the Income-tax Act, relief for taxes paid in a country with which India has no treaty is allowed under:"
+    options:
+      - { id: a, text: "Section 90" }
+      - { id: b, text: "Section 90A" }
+      - { id: c, text: "Section 91" }
+      - { id: d, text: "Section 89" }
+    correct: c
+    explanation: "Section 91 gives unilateral relief for foreign tax where there is no agreement under Section 90 or 90A."
+  - topic_id: 51cc4984-fb2a-7305-8b6d-b72930435128
+    difficulty: 3
+    stem: "Under the resale price method, the arm's length price is found by:"
+    options:
+      - { id: a, text: "Adding a gross profit margin to the cost of production" }
+      - { id: b, text: "Splitting combined profits between the associated enterprises" }
+      - { id: c, text: "Comparing net profit margins to sales" }
+      - { id: d, text: "Reducing the resale price by a normal gross profit margin and adjusting for costs" }
+    correct: d
+    explanation: "The resale price method starts from the price at which goods are resold to an unrelated party, then deducts a normal gross profit margin and other costs."
+  - topic_id: 51cc4984-fb2a-7305-8b6d-b72930435128
+    difficulty: 4
+    stem: "Under the cost plus method, the arm's length price is:"
+    options:
+      - { id: a, text: "Direct and indirect costs of production plus a normal gross profit mark-up" }
+      - { id: b, text: "Resale price minus a margin" }
+      - { id: c, text: "Net margin divided by turnover" }
+      - { id: d, text: "The market price on a stock exchange" }
+    correct: a
+    explanation: "Under the cost plus method, costs incurred by the supplier are increased by a normal gross profit mark-up earned in comparable uncontrolled transactions."
+  - topic_id: 51cc4984-fb2a-7305-8b6d-b72930435128
+    difficulty: 3
+    stem: "A Section 92 adjustment can arise on a transaction between:"
+    options:
+      - { id: a, text: "Two unrelated Indian residents" }
+      - { id: b, text: "Two associated enterprises, at least one of whom is a non-resident" }
+      - { id: c, text: "A taxpayer and the tax department" }
+      - { id: d, text: "Two partners of the same firm" }
+    correct: b
+    explanation: "An international transaction is between two or more associated enterprises, at least one of them being non-resident."
+  - topic_id: 51cc4984-fb2a-7305-8b6d-b72930435128
+    difficulty: 2
+    stem: "Which Section deals with the definition of 'associated enterprise'?"
+    options:
+      - { id: a, text: "Section 92A" }
+      - { id: b, text: "Section 92B" }
+      - { id: c, text: "Section 92C" }
+      - { id: d, text: "Section 92D" }
+    correct: a
+    explanation: "Section 92A defines associated enterprises, 92B international transaction, 92C computation of arm's length price and 92D maintenance of information."

@@ -1,0 +1,1032 @@
+# TNPSC Group 2 and 2A questions, batch 06 (Unit IV science and technology, Unit V parliamentary committees), written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md).
+# Original HeyMey questions, not copied from any previous-year paper. Shown as "practice set, not official" until verified.
+set: fx-g2-06
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original questions written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md) from the government sources cited in content/lessons/fx-g2-06.yaml. Not taken from any previous-year paper. In review."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-16
+  exam: tnpsc-group-2
+questions:
+  # ---------------------------------------------------------------------------
+  # Topic 1: Biotechnology: recombinant DNA, DNA fingerprinting, PCR, ELISA, monoclonal antibodies, animal cell culture and stem cells
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-6601-4000-8000-000000000001
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 1
+    stem: "Which enzyme joins two DNA fragments together in recombinant DNA technology?"
+    options:
+      - { id: a, text: "Helicase" }
+      - { id: b, text: "DNA ligase" }
+      - { id: c, text: "Restriction endonuclease" }
+      - { id: d, text: "Taq polymerase" }
+    correct: b
+    explanation: >-
+      DNA ligase seals the sugar-phosphate backbone and so joins fragments, which is why it is called the
+      molecular glue. Restriction endonuclease does the opposite job, cutting DNA at specific sequences. Taq
+      polymerase builds new DNA strands in PCR, and helicase unwinds the double helix during natural
+      replication. A quick memory aid is that the scissors cut and the glue joins.
+
+  # style: direct fact
+  - id: 6a140000-6601-4000-8000-000000000002
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 1
+    stem: "The heat-stable DNA polymerase used in PCR is obtained from which organism?"
+    options:
+      - { id: a, text: "Escherichia coli" }
+      - { id: b, text: "Thermus aquaticus" }
+      - { id: c, text: "Bacillus thuringiensis" }
+      - { id: d, text: "Agrobacterium tumefaciens" }
+    correct: b
+    explanation: >-
+      Taq polymerase comes from Thermus aquaticus, a bacterium that lives in hot springs, so its enzyme is not
+      destroyed by the high temperature of the denaturation step. E. coli is the usual host for cloning.
+      Bacillus thuringiensis supplies the Bt toxin gene used in crop plants, and Agrobacterium tumefaciens is
+      used as a vector to transfer genes into plants.
+
+  # style: direct fact
+  - id: 6a140000-6601-4000-8000-000000000003
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 1
+    stem: "Which method of DNA fingerprinting was developed by Alec Jeffreys?"
+    options:
+      - { id: a, text: "Culture of continuous cell lines" }
+      - { id: b, text: "Analysis of variable number tandem repeats" }
+      - { id: c, text: "Fusion of myeloma and B cells" }
+      - { id: d, text: "Insertion of plasmids into yeast" }
+    correct: b
+    explanation: >-
+      Jeffreys introduced DNA fingerprinting in the mid 1980s using variable stretches of repeated DNA (VNTRs)
+      that differ between people. Cell line culture, hybridoma fusion and plasmid insertion are other
+      biotechnology methods that have different aims. Hybridoma fusion, in particular, belongs to Kohler and
+      Milstein, who produced monoclonal antibodies by fusing B cells with myeloma cells.
+
+  # style: direct fact
+  - id: 6a140000-6601-4000-8000-000000000004
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 1
+    stem: "Cells that can renew themselves and give rise to specialised cell types are called:"
+    options:
+      - { id: a, text: "Antigens" }
+      - { id: b, text: "Stem cells" }
+      - { id: c, text: "Plasmids" }
+      - { id: d, text: "Primers" }
+    correct: b
+    explanation: >-
+      Stem cells are defined by two properties, self-renewal and the ability to differentiate into specialised
+      cells. Plasmids are circular DNA molecules in bacteria, antigens are molecules that provoke an immune
+      response, and primers are short DNA pieces that start copying in PCR. Only stem cells combine renewal
+      with the capacity to become many cell types.
+
+  # style: direct fact
+  - id: 6a140000-6601-4000-8000-000000000005
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 1
+    stem: "In PCR, the step in which the double-stranded DNA is separated by heat is called:"
+    options:
+      - { id: a, text: "Extension" }
+      - { id: b, text: "Denaturation" }
+      - { id: c, text: "Annealing" }
+      - { id: d, text: "Ligation" }
+    correct: b
+    explanation: >-
+      Denaturation, at about 94 degrees Celsius, breaks the hydrogen bonds and separates the two strands.
+      Annealing is the cooler step in which primers attach to the single strands, and extension is the step at
+      around 72 degrees in which the polymerase builds the new strands. Ligation is joining of fragments and
+      is not a PCR step.
+
+  # style: direct fact
+  - id: 6a140000-6601-4000-8000-000000000006
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 2
+    stem: "Which technique is used to produce monoclonal antibodies?"
+    options:
+      - { id: a, text: "Tissue grafting" }
+      - { id: b, text: "Gel electrophoresis" }
+      - { id: c, text: "Polymerase chain reaction" }
+      - { id: d, text: "Hybridoma technology" }
+    correct: d
+    explanation: >-
+      Hybridoma technology fuses antibody-producing B cells with myeloma cells to create immortal cells that
+      each make one antibody type, giving monoclonal antibodies. Gel electrophoresis separates DNA fragments
+      by size, grafting joins tissues, and PCR copies DNA. Only the hybridoma method creates a continuously
+      producing clone of antibody-making cells, which is what monoclonal means.
+
+  # style: statement
+  - id: 6a140000-6601-4000-8000-000000000007
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 2
+    stem: "Consider the statements about PCR. 1. It needs two primers. 2. Each cycle roughly doubles the number of target copies. Which is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both statements are correct. Two primers, one for each end of the target segment, are needed to start
+      synthesis, and every cycle of denaturation, annealing and extension doubles the target, giving about 2
+      to the power n copies after n cycles. This is why a trace sample can be amplified enough to analyse.
+      Options a and b would each drop one correct statement.
+
+  # style: statement
+  - id: 6a140000-6601-4000-8000-000000000008
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 2
+    stem: "Consider the statements. 1. Restriction enzymes cut DNA at specific recognition sequences. 2. DNA ligase cuts DNA at specific recognition sequences. Which is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Only statement 1 is correct. Restriction enzymes recognise short specific sequences and cut there. DNA
+      ligase does the reverse and joins fragments, so statement 2 swaps the two enzymes. This swap is the
+      single commonest trap in questions on recombinant DNA, so fix it in memory: scissors cut, glue joins.
+
+  # style: direct fact
+  - id: 6a140000-6601-4000-8000-000000000009
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 2
+    stem: "Which of these can be used as evidence to settle a disputed paternity case?"
+    options:
+      - { id: a, text: "ELISA for malaria" }
+      - { id: b, text: "DNA fingerprinting" }
+      - { id: c, text: "PCR for plant disease" }
+      - { id: d, text: "Blood glucose test" }
+    correct: b
+    explanation: >-
+      DNA fingerprinting works because half of a child's repeat bands come from the mother and half from the
+      father, so a child's pattern can be matched to the true father. ELISA for malaria and PCR for plant
+      disease are diagnostic and cannot show parentage, and a blood glucose test measures sugar. Parentage is
+      a classic forensic use of the method.
+
+  # style: statement
+  - id: 6a140000-6601-4000-8000-000000000010
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 2
+    stem: "Consider the statements. 1. Embryonic stem cells are pluripotent. 2. Induced pluripotent stem cells are made from the early embryo. Which is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is correct, because embryonic stem cells can form almost any cell type. Statement 2 is
+      wrong: induced pluripotent stem cells are made by reprogramming ordinary adult cells such as skin cells,
+      which is exactly why they avoid the ethical objection to using embryos. Mixing up where iPSCs come from
+      is a frequent error.
+
+  # style: match the following
+  - id: 6a140000-6601-4000-8000-000000000011
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 2
+    stem: "Match: A. Taq polymerase; B. Hybridoma; C. Vector; D. Primer. With: 1. carries a gene into a host; 2. starts DNA synthesis in PCR; 3. produces monoclonal antibodies; 4. heat-stable enzyme."
+    options:
+      - { id: a, text: "A-4, B-3, C-1, D-2" }
+      - { id: b, text: "A-3, B-4, C-2, D-1" }
+      - { id: c, text: "A-4, B-1, C-3, D-2" }
+      - { id: d, text: "A-2, B-3, C-1, D-4" }
+    correct: a
+    explanation: >-
+      Taq polymerase is the heat-stable enzyme (4), the hybridoma is the hybrid cell line that produces
+      monoclonal antibodies (3), a vector carries a gene into a host (1), and a primer starts synthesis in PCR
+      (2). That gives A-4, B-3, C-1, D-2. Each of the other options places at least one tool beside the wrong
+      role, for instance giving the primer the vector's job.
+
+  # style: direct fact
+  - id: 6a140000-6601-4000-8000-000000000012
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 2
+    stem: "Which of the following cell types is used in the hybridoma method together with a B lymphocyte?"
+    options:
+      - { id: a, text: "Neuron" }
+      - { id: b, text: "Guard cell" }
+      - { id: c, text: "Red blood cell" }
+      - { id: d, text: "Myeloma cell" }
+    correct: d
+    explanation: >-
+      The B lymphocyte makes antibody but cannot live long in culture, while the myeloma cell is cancerous and
+      divides without limit. Their fusion gives a hybrid that does both. Red blood cells in mammals have no
+      nucleus, neurons do not divide readily, and guard cells are plant cells, so none of these can serve as
+      the immortal partner.
+
+  # style: statement
+  - id: 6a140000-6601-4000-8000-000000000013
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 3
+    stem: "Consider the statements about a continuous cell line. 1. It can be grown for many generations. 2. It often originates from a tumour. Which is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both are correct. A continuous cell line has escaped the normal limit on the number of divisions, and
+      this often happens in cells taken from tumours. Primary cultures, by contrast, made directly from
+      tissue, survive only for a limited number of divisions. Knowing this difference helps with questions on
+      why cancer-derived lines are widely used in laboratories.
+
+  # style: direct fact
+  - id: 6a140000-6601-4000-8000-000000000014
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 3
+    stem: "The first step in obtaining a recombinant DNA molecule is to:"
+    options:
+      - { id: a, text: "Grow the host in a bioreactor" }
+      - { id: b, text: "Label the protein with a dye" }
+      - { id: c, text: "Test the product on animals" }
+      - { id: d, text: "Cut the vector and gene with the same restriction enzyme" }
+    correct: d
+    explanation: >-
+      The same restriction enzyme is used on the gene source and the vector so that the cut ends are
+      complementary and can be joined by ligase. Growing the host in a bioreactor and testing the product come
+      later, and dye labelling is not part of the construction. Using one enzyme for both is what makes the
+      sticky ends fit.
+
+  # style: assertion and reason
+  - id: 6a140000-6601-4000-8000-000000000015
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 3
+    stem: "Assertion (A): Taq polymerase is preferred in PCR. Reason (R): It is stable at the high temperature of the denaturation step. Which is correct?"
+    options:
+      - { id: a, text: "Both A and R are true and R explains A" }
+      - { id: b, text: "Both A and R are true but R does not explain A" }
+      - { id: c, text: "A is true but R is false" }
+      - { id: d, text: "A is false but R is true" }
+    correct: a
+    explanation: >-
+      Both statements are true and the reason is the explanation. PCR cycles repeatedly through about 94
+      degrees Celsius, which would destroy an ordinary enzyme, but Taq polymerase, from a hot-spring
+      bacterium, survives and so need not be added again after every cycle. The reason is therefore the direct
+      cause of the preference.
+
+  # style: direct fact
+  - id: 6a140000-6601-4000-8000-000000000016
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 3
+    stem: "Which of these is an example of an adult stem cell treatment that is well established?"
+    options:
+      - { id: a, text: "Growing a new heart from skin" }
+      - { id: b, text: "Replacing a limb" }
+      - { id: c, text: "Bone marrow transplant for some blood cancers" }
+      - { id: d, text: "Reversing ageing" }
+    correct: c
+    explanation: >-
+      Haematopoietic stem cells in bone marrow have been used for decades to treat some leukaemias and other
+      blood disorders. The other options are not established treatments. Growing complete organs and reversing
+      ageing remain at best research goals. When asked for an established use, choose the blood and marrow
+      example rather than a futuristic claim.
+
+  # style: statement
+  - id: 6a140000-6601-4000-8000-000000000017
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 3
+    stem: "Consider the statements about ELISA. 1. It uses an enzyme-linked antibody. 2. The signal is a colour change. 3. It requires the amplification of DNA. Which are correct?"
+    options:
+      - { id: a, text: "1 and 2 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1 and 3 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: a
+    explanation: >-
+      Statements 1 and 2 are correct. ELISA relies on an antibody linked to an enzyme that turns a substrate
+      coloured. Statement 3 is wrong, because ELISA detects proteins and does not amplify DNA; DNA
+      amplification is what PCR does. Confusing the two tests is a common trap because both are used in
+      infectious disease diagnosis.
+
+  # style: application
+  - id: 6a140000-6601-4000-8000-000000000018
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 3
+    stem: "A PCR begins with 3 copies of the target. How many copies are expected after 5 cycles, assuming perfect doubling?"
+    options:
+      - { id: a, text: "15" }
+      - { id: b, text: "30" }
+      - { id: c, text: "96" }
+      - { id: d, text: "243" }
+    correct: c
+    explanation: >-
+      Each cycle doubles the number, so after 5 cycles there are 3 times 2 to the power 5. Since 2 to the
+      power 5 is 32, the count is 3 x 32 = 96. Option a adds 3 five times and option b multiplies by 10
+      instead of 32. Option d treats the growth as tripling, 3 to the power 5, which is not how PCR works.
+
+  # style: chronology
+  - id: 6a140000-6601-4000-8000-000000000019
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 3
+    stem: "Arrange in the order of development: 1. Hybridoma technology; 2. DNA fingerprinting; 3. Commercial recombinant insulin."
+    options:
+      - { id: a, text: "1, 2, 3" }
+      - { id: b, text: "1, 3, 2" }
+      - { id: c, text: "3, 1, 2" }
+      - { id: d, text: "2, 3, 1" }
+    correct: b
+    explanation: >-
+      Hybridoma technology came in 1975, commercial recombinant insulin reached the market in 1982, and DNA
+      fingerprinting was developed in 1984 to 1985. The correct order by date is therefore hybridoma, insulin
+      and fingerprinting, which is option b. The years are approximate as stated in standard textbooks, so a
+      reviewer should confirm them against the Class 12 text.
+
+  # style: application
+  - id: 6a140000-6601-4000-8000-000000000020
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 3
+    stem: "A researcher wants a large supply of one particular antibody that reacts only with a single site on a cancer antigen. Which approach is best?"
+    options:
+      - { id: a, text: "Hybridoma production of a monoclonal antibody" }
+      - { id: b, text: "Raising antibodies in several rabbits and pooling the serum" }
+      - { id: c, text: "Applying PCR to the serum" }
+      - { id: d, text: "Growing the antigen in culture" }
+    correct: a
+    explanation: >-
+      A monoclonal antibody, from a single hybridoma clone, binds one site only and can be produced in
+      unlimited quantity. Pooled serum from rabbits gives polyclonal antibodies that react with many sites and
+      vary from batch to batch. Growing the antigen would not give antibodies, and PCR copies nucleic acids,
+      not antibodies.
+
+  # style: application
+  - id: 6a140000-6601-4000-8000-000000000021
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 3
+    stem: "A hospital uses a kit in which an enzyme changes the colour of a substrate when an antibody binds an antigen in a blood sample. The test is based on:"
+    options:
+      - { id: a, text: "ELISA" }
+      - { id: b, text: "PCR" }
+      - { id: c, text: "Karyotyping" }
+      - { id: d, text: "Hybridisation of RNA" }
+    correct: a
+    explanation: >-
+      A colour change produced by an enzyme-linked antibody binding to an antigen is the defining feature of
+      ELISA. PCR copies DNA and gives no colour change from an enzyme, karyotyping studies chromosome images,
+      and RNA hybridisation uses nucleic acid probes. Recognising the principle from a short description is a
+      frequent form of the question.
+
+  # style: statement
+  - id: 6a140000-6601-4000-8000-000000000022
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 4
+    stem: "Consider the statements. 1. Primary cell cultures have a limited lifespan. 2. Animal cell culture is used to produce vaccines. 3. Animal cell culture needs no growth medium. Which are correct?"
+    options:
+      - { id: a, text: "1 and 2 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1 and 3 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: a
+    explanation: >-
+      Statements 1 and 2 are correct. Primary cultures taken directly from tissue stop dividing after a
+      limited number of generations, and cultured cells are used to make several vaccines. Statement 3 is
+      false, because cultured cells need a medium with nutrients, growth factors and the right temperature and
+      gas conditions. Always read for absolute words such as no.
+
+  # style: application
+  - id: 6a140000-6601-4000-8000-000000000023
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 4
+    stem: "A family seeks a way to confirm that a child belongs to the claimed parents after a hospital mix-up. Which evidence is most reliable?"
+    options:
+      - { id: a, text: "Comparing height at age five" }
+      - { id: b, text: "Comparing blood glucose levels" }
+      - { id: c, text: "Comparing eye colour" }
+      - { id: d, text: "DNA fingerprinting of child and parents" }
+    correct: d
+    explanation: >-
+      DNA fingerprinting compares inherited repeat patterns, and each band in the child must be present in one
+      of the parents, so a mismatch rules out the relationship and a match supports it strongly. Eye colour
+      and height are influenced by many genes and the environment, and blood glucose has nothing to do with
+      heredity. The scenario describes a classic forensic and legal use.
+
+  # style: odd one out / which is not
+  - id: 6a140000-6601-4000-8000-000000000024
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 4
+    stem: "Which of the following is NOT a type of stem cell source?"
+    options:
+      - { id: a, text: "Mature red blood cells of a human" }
+      - { id: b, text: "Early embryo" }
+      - { id: c, text: "Bone marrow" }
+      - { id: d, text: "Reprogrammed adult cells" }
+    correct: a
+    explanation: >-
+      Human mature red blood cells have no nucleus and cannot renew themselves or divide, so they are not a
+      source of stem cells. Early embryos give embryonic stem cells, bone marrow gives adult stem cells and
+      reprogrammed adult cells give induced pluripotent stem cells. The key is to remember that a stem cell
+      needs the ability to divide and to differentiate.
+
+  # style: application
+  - id: 6a140000-6601-4000-8000-000000000025
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 4
+    stem: "A clinic advertises an expensive stem cell injection that it says cures many unrelated diseases and has no published trial data. What is the best response in line with the national guidance?"
+    options:
+      - { id: a, text: "Assume it is safe because it is natural" }
+      - { id: b, text: "Accept it because stem cells cure all diseases" }
+      - { id: c, text: "Treat it as unproven and ask for approval and trial evidence" }
+      - { id: d, text: "Pay quickly to avoid a price rise" }
+    correct: c
+    explanation: >-
+      Clinical use of stem cells outside approved trials and established indications is not endorsed under the
+      national guidelines issued by the Indian Council of Medical Research, and claims of a universal cure
+      should be questioned. Stem cell therapy is established only for a few conditions such as certain blood
+      disorders. Natural origin does not guarantee safety, and urgency in selling is a warning sign.
+
+  # style: assertion and reason
+  - id: 6a140000-6601-4000-8000-000000000026
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 4
+    stem: "Assertion (A): A single successful transformed bacterial colony can be grown into a large number of identical cells. Reason (R): Bacteria divide by binary fission, producing genetically identical cells. Which is correct?"
+    options:
+      - { id: a, text: "Both A and R are true and R explains A" }
+      - { id: b, text: "Both A and R are true but R does not explain A" }
+      - { id: c, text: "A is true but R is false" }
+      - { id: d, text: "A is false but R is true" }
+    correct: a
+    explanation: >-
+      After a plasmid has entered one cell, that cell divides by binary fission and the daughter cells carry
+      the same plasmid, producing a clone that can be scaled up in a fermenter. The reason therefore explains
+      the assertion. This clonal growth is also why one transformed cell is enough to start a production
+      culture, provided the plasmid is stably kept.
+
+  # style: application
+  - id: 6a140000-6601-4000-8000-000000000027
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 4
+    stem: "In a cloning experiment, only cells that took up the plasmid carrying an antibiotic-resistance marker survive on a medium with that antibiotic. This step is called:"
+    options:
+      - { id: a, text: "Denaturation" }
+      - { id: b, text: "Hybridoma fusion" }
+      - { id: c, text: "Selection of transformants" }
+      - { id: d, text: "Primer annealing" }
+    correct: c
+    explanation: >-
+      Adding the antibiotic to the medium kills the cells without the plasmid, so that only cells with the
+      resistance marker, the transformants, grow. Denaturation and primer annealing are PCR steps, and
+      hybridoma fusion belongs to antibody production. The marker gene is added to the vector precisely so
+      that this selection is possible.
+
+  # style: application
+  - id: 6a140000-6601-4000-8000-000000000028
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 5
+    stem: "A PCR graph shows copies doubling each cycle but levelling off after about 35 cycles. Which is the most likely reason?"
+    options:
+      - { id: a, text: "The sample cools to room temperature" }
+      - { id: b, text: "Primers and nucleotides run out and the enzyme loses activity" }
+      - { id: c, text: "The DNA turns into protein" }
+      - { id: d, text: "Primers become longer" }
+    correct: b
+    explanation: >-
+      In practice the exponential rise cannot continue for ever, because primers and nucleotides are used up
+      and the polymerase gradually loses activity, so the reaction reaches a plateau. DNA does not become
+      protein in the tube, primers do not lengthen on their own, and the machine keeps cycling the
+      temperature. This is why protocols usually stop at a few dozen cycles.
+
+  # style: assertion and reason
+  - id: 6a140000-6601-4000-8000-000000000029
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 5
+    stem: "Assertion (A): Induced pluripotent stem cells avoid some ethical objections that apply to embryonic stem cells. Reason (R): They are produced by reprogramming adult body cells and do not need an embryo. Which is correct?"
+    options:
+      - { id: a, text: "Both A and R are true and R explains A" }
+      - { id: b, text: "Both A and R are true but R does not explain A" }
+      - { id: c, text: "A is true but R is false" }
+      - { id: d, text: "A is false but R is true" }
+    correct: a
+    explanation: >-
+      Because iPSCs are made from adult cells such as skin cells that have been reprogrammed, no embryo needs
+      to be destroyed, and this explains why they sidestep the principal objection. They still raise other
+      concerns, such as safety and tumour risk, so they do not remove every issue. For a mains answer, state
+      both the advantage and the remaining concerns.
+
+  # style: application
+  - id: 6a140000-6601-4000-8000-000000000030
+    topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    difficulty: 5
+    stem: "A firm wants to compare ELISA and PCR for an early infection screen. Which statement is the most accurate comparison?"
+    options:
+      - { id: a, text: "PCR detects genetic material, while ELISA detects antigens or antibodies" }
+      - { id: b, text: "Both detect only antibodies" }
+      - { id: c, text: "ELISA detects genetic material, while PCR detects proteins" }
+      - { id: d, text: "Neither can be used for infections" }
+    correct: a
+    explanation: >-
+      PCR amplifies and so detects the pathogen's nucleic acid, which allows early detection even before
+      antibodies form, whereas ELISA detects antigens or the antibodies the body has made. The other options
+      reverse or deny this. Both tests are used in infection diagnosis, so option d is wrong. This is the
+      standard distinction to use in a comparison table in a mains answer.
+
+  # ---------------------------------------------------------------------------
+  # Topic 2: Applications of GIS
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-6602-4000-8000-000000000001
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 1
+    stem: "Which of the following best defines a GIS?"
+    options:
+      - { id: a, text: "A satellite that photographs clouds" }
+      - { id: b, text: "A system to capture, store, analyse and display data linked to locations" }
+      - { id: c, text: "A device that only gives the position of a receiver" }
+      - { id: d, text: "A printed atlas of political maps" }
+    correct: b
+    explanation: >-
+      A geographic information system links where something is with facts about it, storing the data in layers
+      so that it can be analysed and mapped. A device that only gives a receiver's position describes GPS, and
+      a satellite that takes pictures is a remote sensing platform. A printed atlas is a fixed set of maps and
+      cannot be queried or combined, so it is not a GIS.
+
+  # style: direct fact
+  - id: 6a140000-6602-4000-8000-000000000002
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 1
+    stem: "In GIS, a river is usually shown as which type of vector feature?"
+    options:
+      - { id: a, text: "Pixel" }
+      - { id: b, text: "Point" }
+      - { id: c, text: "Line" }
+      - { id: d, text: "Polygon" }
+    correct: c
+    explanation: >-
+      A river is long and narrow and is normally drawn as a line in a vector layer. Points represent single
+      locations such as wells, polygons represent areas such as lakes or district boundaries, and a pixel is
+      the cell of a raster grid and not a vector feature. At a very large scale a wide river can be shown as a
+      polygon instead.
+
+  # style: direct fact
+  - id: 6a140000-6602-4000-8000-000000000003
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 1
+    stem: "Which Indian organisation runs the Bhuvan geoportal?"
+    options:
+      - { id: a, text: "Reserve Bank of India" }
+      - { id: b, text: "Central Water Commission" }
+      - { id: c, text: "Indian Space Research Organisation" }
+      - { id: d, text: "Election Commission of India" }
+    correct: c
+    explanation: >-
+      Bhuvan is the geoportal of the Indian Space Research Organisation, offering satellite images and
+      thematic maps. The Reserve Bank regulates money and banks, the Election Commission conducts elections,
+      and the Central Water Commission deals with water resources, though it also uses satellite data. Linking
+      each public platform with its parent body is a regular exam item.
+
+  # style: direct fact
+  - id: 6a140000-6602-4000-8000-000000000004
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 1
+    stem: "A satellite image is stored as a grid of cells with values. This type of data is called:"
+    options:
+      - { id: a, text: "Network data" }
+      - { id: b, text: "Raster data" }
+      - { id: c, text: "Vector data" }
+      - { id: d, text: "Attribute table" }
+    correct: b
+    explanation: >-
+      Raster data divide the surface into a regular grid of cells, each holding a value such as brightness, so
+      a satellite image is the standard example. Vector data use points, lines and polygons, an attribute
+      table holds descriptive facts about features, and network data describe connected lines such as roads
+      for route finding.
+
+  # style: direct fact
+  - id: 6a140000-6602-4000-8000-000000000005
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 1
+    stem: "The process of recording information about the earth from a distance, usually from satellites, is called:"
+    options:
+      - { id: a, text: "Levelling" }
+      - { id: b, text: "Remote sensing" }
+      - { id: c, text: "Triangulation" }
+      - { id: d, text: "Surveying by chain" }
+    correct: b
+    explanation: >-
+      Remote sensing records reflected or emitted energy from the earth without physical contact, mostly
+      through sensors on satellites or aircraft. Chain surveying, levelling and triangulation are ground
+      survey methods used to measure distances, heights and positions directly in the field. Remote sensing
+      supplies the images that are then analysed in a GIS.
+
+  # style: direct fact
+  - id: 6a140000-6602-4000-8000-000000000006
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 2
+    stem: "The Indian regional navigation satellite system is called:"
+    options:
+      - { id: a, text: "Aryabhata" }
+      - { id: b, text: "Insat-1" }
+      - { id: c, text: "NavIC" }
+      - { id: d, text: "Cartosat-1 only" }
+    correct: c
+    explanation: >-
+      NavIC, the Navigation with Indian Constellation, is India's regional navigation satellite system, run by
+      the Indian Space Research Organisation. Aryabhata was India's first satellite, launched in 1975. The
+      Insat series is for communication and weather, and the Cartosat series gives high-resolution mapping
+      images, not positioning signals. NavIC offers positioning over India and a region around it.
+
+  # style: direct fact
+  - id: 6a140000-6602-4000-8000-000000000007
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 2
+    stem: "Which GIS operation creates a zone of a fixed distance around a feature?"
+    options:
+      - { id: a, text: "Buffer" }
+      - { id: b, text: "Query" }
+      - { id: c, text: "Overlay" }
+      - { id: d, text: "Digitising" }
+    correct: a
+    explanation: >-
+      A buffer draws a zone at a given distance around a point, line or polygon, such as 200 metres around a
+      lake. Overlay combines two or more layers, a query selects features that meet a condition, and
+      digitising converts paper map features into digital form. The buffer is the tool for setback zones and
+      protected strips.
+
+  # style: statement
+  - id: 6a140000-6602-4000-8000-000000000008
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 2
+    stem: "Consider the statements. 1. GPS and GIS are the same system. 2. Remote sensing is one source of data for a GIS. Which is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      Only statement 2 is correct. Remote sensing provides images that feed into a GIS. GPS and GIS are
+      different, because GPS finds a position using satellite signals, while a GIS stores and analyses many
+      kinds of place-linked data. Treating the two as the same is the commonest confusion in this topic.
+
+  # style: statement
+  - id: 6a140000-6602-4000-8000-000000000009
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 2
+    stem: "Consider the statements. 1. Higher spatial resolution means smaller cells and more detail. 2. A raster pixel always covers one square kilometre. Which is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is correct, because resolution is the ground size of a cell, so smaller cells reveal finer
+      detail. Statement 2 is false, since pixel size varies a great deal, from under a metre in
+      high-resolution images to hundreds of metres in coarse weather images. The word always in a statement is
+      a signal to check carefully.
+
+  # style: application
+  - id: 6a140000-6602-4000-8000-000000000010
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 2
+    stem: "A planner wants to find all houses within 500 m of a river that floods often. Which sequence of GIS operations should be used?"
+    options:
+      - { id: a, text: "Digitise the houses only" }
+      - { id: b, text: "Reproject the river into a raster" }
+      - { id: c, text: "Buffer the river, then overlay with the house layer" }
+      - { id: d, text: "Print the map and measure by hand" }
+    correct: c
+    explanation: >-
+      The planner first builds a 500 m buffer around the river line and then overlays that zone on the layer
+      of houses to select those inside it. Digitising only the houses does not relate them to the river,
+      reprojection does not answer the proximity question, and measuring by hand is slow and error-prone for
+      many houses. This pairing of buffer and overlay is the textbook method.
+
+  # style: application
+  - id: 6a140000-6602-4000-8000-000000000011
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 2
+    stem: "A satellite image has a pixel size of 20 m by 20 m. What ground area does one pixel represent?"
+    options:
+      - { id: a, text: "40 square metres" }
+      - { id: b, text: "200 square metres" }
+      - { id: c, text: "400 square metres" }
+      - { id: d, text: "2,000 square metres" }
+    correct: c
+    explanation: >-
+      The area of a square pixel is its side squared, so 20 x 20 = 400 square metres. Option 40 adds the
+      sides, 200 multiplies the side by 10 and 2,000 is unrelated to the data. A smaller side would give a
+      smaller pixel area, and so finer detail. Always compute the area as side times side for a square cell.
+
+  # style: match the following
+  - id: 6a140000-6602-4000-8000-000000000012
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 2
+    stem: "Match: A. Network analysis; B. Overlay; C. Buffer; D. Query. With: 1. shortest route for an ambulance; 2. combining flood zones and settlements; 3. a zone around a pond; 4. selecting wells with high salinity."
+    options:
+      - { id: a, text: "A-1, B-2, C-3, D-4" }
+      - { id: b, text: "A-2, B-1, C-4, D-3" }
+      - { id: c, text: "A-1, B-3, C-2, D-4" }
+      - { id: d, text: "A-4, B-2, C-3, D-1" }
+    correct: a
+    explanation: >-
+      Network analysis finds routes (1), overlay combines layers such as flood zones and settlements (2), a
+      buffer creates a zone around a feature such as a pond (3) and a query selects features by a condition
+      such as high salinity (4). The correct key is A-1, B-2, C-3, D-4. Every other key gives one operation
+      the job of another.
+
+  # style: direct fact
+  - id: 6a140000-6602-4000-8000-000000000013
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 3
+    stem: "Why must all layers in a GIS share the same coordinate system?"
+    options:
+      - { id: a, text: "So that features line up correctly" }
+      - { id: b, text: "So that the file size becomes zero" }
+      - { id: c, text: "So that the layers become rasters" }
+      - { id: d, text: "So that the map prints in colour" }
+    correct: a
+    explanation: >-
+      Layers recorded in different coordinate systems or projections will sit in the wrong places relative to
+      each other, so overlay results would be wrong. Colour printing, file size and the vector or raster form
+      of the data have no connection with the coordinate system. A common first step in any project is to
+      bring all layers to one system.
+
+  # style: application
+  - id: 6a140000-6602-4000-8000-000000000014
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 3
+    stem: "A state wants to identify the most suitable site for a new hospital by looking at population, roads and existing hospitals together. This is best done by:"
+    options:
+      - { id: a, text: "Taking a single aerial photograph" }
+      - { id: b, text: "Measuring the state by chain" }
+      - { id: c, text: "Using only an attribute table of names" }
+      - { id: d, text: "Overlay and network analysis of several layers" }
+    correct: d
+    explanation: >-
+      Choosing a site depends on several factors, which in a GIS are separate layers that can be overlaid,
+      while network analysis measures travel times by road. A chain survey, one photograph or a table of names
+      alone cannot combine and compare these factors. Multi-criteria siting is a standard example of GIS in
+      planning.
+
+  # style: assertion and reason
+  - id: 6a140000-6602-4000-8000-000000000015
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 3
+    stem: "Assertion (A): GIS is useful for disaster management. Reason (R): It can combine hazard, population and road layers to plan relief and evacuation. Which is correct?"
+    options:
+      - { id: a, text: "Both A and R are true and R explains A" }
+      - { id: b, text: "Both A and R are true but R does not explain A" }
+      - { id: c, text: "A is true but R is false" }
+      - { id: d, text: "A is false but R is true" }
+    correct: a
+    explanation: >-
+      Both are true and the reason is what makes the assertion hold. A GIS can show which settlements lie in a
+      flood or cyclone zone and which roads stay open, so agencies can plan evacuation and relief. Without the
+      ability to combine layers, a map would only show where hazards are and not who is exposed.
+
+  # style: application
+  - id: 6a140000-6602-4000-8000-000000000016
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 3
+    stem: "Remote sensing images are used to estimate the area under a crop in a district. The main advantage over a field survey of every plot is:"
+    options:
+      - { id: a, text: "No need for any ground checking" }
+      - { id: b, text: "Complete freedom from any errors" }
+      - { id: c, text: "No need for any software" }
+      - { id: d, text: "Speed and wide coverage at lower cost" }
+    correct: d
+    explanation: >-
+      Satellite images cover large areas quickly and repeatedly, which makes area estimation faster and often
+      cheaper than visiting every plot. They are not free of error, and some ground checking is still needed
+      to confirm what each pattern represents. Processing the images also requires software. The advantage is
+      therefore speed and coverage and not perfection.
+
+  # style: statement
+  - id: 6a140000-6602-4000-8000-000000000017
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 3
+    stem: "Consider the statements. 1. Vector data represent features as points, lines and polygons. 2. Raster data are stored as a grid of cells. 3. A raster layer cannot represent elevation. Which are correct?"
+    options:
+      - { id: a, text: "1 and 2 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1 and 3 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: a
+    explanation: >-
+      Statements 1 and 2 are correct. Statement 3 is false, because raster grids are the usual way to store
+      continuous surfaces such as elevation, where each cell holds a height value. These digital elevation
+      models are used to compute slope and watersheds. Remember that continuous surfaces suit rasters and
+      discrete objects suit vectors.
+
+  # style: application
+  - id: 6a140000-6602-4000-8000-000000000018
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 3
+    stem: "A student overlays a land-use layer in one coordinate system on a village layer in another, and the roads appear shifted. The likely reason is:"
+    options:
+      - { id: a, text: "The pixel size is too small" }
+      - { id: b, text: "The layers do not share a coordinate system or projection" }
+      - { id: c, text: "The roads were deleted" }
+      - { id: d, text: "The attribute table is too long" }
+    correct: b
+    explanation: >-
+      A shift between layers is the typical sign of mismatched coordinate systems or projections, which place
+      the same location at different positions on the map. Deleted roads would not appear at all, and a small
+      pixel size or a long attribute table does not displace features. The remedy is to reproject the layers
+      into one common system before overlay.
+
+  # style: odd one out / which is not
+  - id: 6a140000-6602-4000-8000-000000000019
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 3
+    stem: "Which of the following is NOT a direct application of GIS?"
+    options:
+      - { id: a, text: "Planning bus routes" }
+      - { id: b, text: "Writing a poem about a river" }
+      - { id: c, text: "Mapping flood-prone areas" }
+      - { id: d, text: "Siting a new school" }
+    correct: b
+    explanation: >-
+      Flood maps, route planning and siting of facilities are standard GIS work that use spatial data and
+      analysis. Writing a poem may be inspired by a river but uses no spatial data analysis, so it is the odd
+      one out. The question tests whether you know that GIS is about analysing data tied to locations.
+
+  # style: application
+  - id: 6a140000-6602-4000-8000-000000000020
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 3
+    stem: "An urban department notes that built-up area in a city grew when it compared satellite images from 2005 and 2020. This use of GIS is called:"
+    options:
+      - { id: a, text: "Network routing" }
+      - { id: b, text: "Digitising a legend" }
+      - { id: c, text: "Change detection" }
+      - { id: d, text: "Buffering a point" }
+    correct: c
+    explanation: >-
+      Comparing images of the same place from different dates to find what changed is called change detection,
+      and it is a core use of remote sensing with GIS for urban growth, forest loss and coastal change.
+      Digitising a legend, routing along a network and buffering a point are different operations that do not
+      compare dates. The two images need to be matched in coordinates and, ideally, in season.
+
+  # style: application
+  - id: 6a140000-6602-4000-8000-000000000021
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 3
+    stem: "A coastal district wants to know how far the shoreline has moved in 15 years. Which data would be most suitable?"
+    options:
+      - { id: a, text: "The district's annual budget" }
+      - { id: b, text: "A list of fishermen's names" }
+      - { id: c, text: "A single road map" }
+      - { id: d, text: "Satellite images from the start and end of the period" }
+    correct: d
+    explanation: >-
+      Satellite images of the same coast from the two dates show the shoreline position, and overlaying the
+      shoreline from each date measures the movement. A list of names, a road map or a budget does not record
+      the position of the shore. Time series of images are the standard source for coastal change studies.
+
+  # style: assertion and reason
+  - id: 6a140000-6602-4000-8000-000000000022
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 4
+    stem: "Assertion (A): Detailed location data in a GIS may need access controls. Reason (R): It can reveal the position of individuals or sensitive installations. Which is correct?"
+    options:
+      - { id: a, text: "Both A and R are true and R explains A" }
+      - { id: b, text: "Both A and R are true but R does not explain A" }
+      - { id: c, text: "A is true but R is false" }
+      - { id: d, text: "A is false but R is true" }
+    correct: a
+    explanation: >-
+      Fine-grained location data can show where a person lives or where a sensitive site stands, which raises
+      privacy and security concerns, so access controls and anonymising are sensible. The reason is the direct
+      explanation of the assertion. In an answer on limits of GIS, privacy and security deserve a mention
+      alongside data quality and cost.
+
+  # style: application
+  - id: 6a140000-6602-4000-8000-000000000023
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 4
+    stem: "A raster has cells of 30 m by 30 m. A field covers 18 cells. What is its area in hectares? (1 hectare = 10,000 square metres)"
+    options:
+      - { id: a, text: "0.54 hectare" }
+      - { id: b, text: "1.62 hectares" }
+      - { id: c, text: "5.4 hectares" }
+      - { id: d, text: "16.2 hectares" }
+    correct: b
+    explanation: >-
+      One cell covers 30 x 30 = 900 square metres, so 18 cells cover 18 x 900 = 16,200 square metres. Dividing
+      by 10,000 gives 1.62 hectares. The value 0.54 treats a cell as 300 square metres, 5.4 hectares and 16.2
+      hectares move the decimal point wrongly. Always convert the area per cell first, then multiply by the
+      number of cells.
+
+  # style: application
+  - id: 6a140000-6602-4000-8000-000000000024
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 4
+    stem: "A watershed study needs slope and the direction of water flow across land. Which layer is most useful?"
+    options:
+      - { id: a, text: "A map of postal codes" }
+      - { id: b, text: "A layer of shop names" }
+      - { id: c, text: "A digital elevation model" }
+      - { id: d, text: "A list of tax payers" }
+    correct: c
+    explanation: >-
+      A digital elevation model is a raster of ground heights from which slope, flow direction and watershed
+      boundaries can be computed. Tax lists, postal codes and shop names carry no information on terrain.
+      Surface analysis from elevation data is one of the core uses of GIS in water resources and soil
+      conservation.
+
+  # style: application
+  - id: 6a140000-6602-4000-8000-000000000025
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 4
+    stem: "A department finds that its satellite images show cloud over a flood area for many days. Which approach can still supply flood extent information?"
+    options:
+      - { id: a, text: "Use a paper map from a decade ago" }
+      - { id: b, text: "Ignore the area" }
+      - { id: c, text: "Use radar imaging that can see through cloud" }
+      - { id: d, text: "Wait until the cloud is not there for a year" }
+    correct: c
+    explanation: >-
+      Radar sensors send their own microwave signal and can record the surface through cloud and in darkness,
+      so they are widely used for flood mapping. Waiting a year, ignoring the area or relying on an old paper
+      map gives no timely information. Knowing that optical sensors are blocked by cloud, while radar is not,
+      is a useful fact for answers on disasters.
+
+  # style: assertion and reason
+  - id: 6a140000-6602-4000-8000-000000000026
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 4
+    stem: "Assertion (A): Raster data suit continuous surfaces such as temperature or elevation. Reason (R): A grid of cells can hold a value for every location. Which is correct?"
+    options:
+      - { id: a, text: "Both A and R are true and R explains A" }
+      - { id: b, text: "Both A and R are true but R does not explain A" }
+      - { id: c, text: "A is true but R is false" }
+      - { id: d, text: "A is false but R is true" }
+    correct: a
+    explanation: >-
+      Continuous phenomena vary smoothly over space and have a value at every point, so a grid that stores a
+      value in each cell represents them well. The reason is the explanation of the assertion. Discrete
+      objects such as a well or a road are better stored as vector features, which is the usual rule for
+      choosing between the two models.
+
+  # style: application
+  - id: 6a140000-6602-4000-8000-000000000027
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 4
+    stem: "A GIS has a map of 40 villages with their literacy rates, and the department wants to show villages below 60 per cent in red. Which GIS function is used?"
+    options:
+      - { id: a, text: "Raster resampling" }
+      - { id: b, text: "Query on the attribute table and symbolise the result" }
+      - { id: c, text: "Buffering each village" }
+      - { id: d, text: "Network routing" }
+    correct: b
+    explanation: >-
+      The department would select the villages whose literacy attribute is below 60 and then style them in
+      red, which is an attribute query followed by symbology. Buffering draws distance zones, resampling
+      changes the cell size of rasters and network routing finds paths, none of which selects features by a
+      value. Thematic mapping of a numeric attribute is a very common GIS task.
+
+  # style: application
+  - id: 6a140000-6602-4000-8000-000000000028
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 5
+    stem: "A map layer of ambulance stations is combined with a road network to find the fastest route from an accident site to the nearest hospital. This is an example of:"
+    options:
+      - { id: a, text: "Buffer overlay on points only" }
+      - { id: b, text: "Georeferencing a scanned map" }
+      - { id: c, text: "Network analysis" }
+      - { id: d, text: "Raster classification" }
+    correct: c
+    explanation: >-
+      Finding a route along connected roads, with the cost measured as travel time or distance, is network
+      analysis. Raster classification groups cells into classes, and georeferencing assigns coordinates to a
+      scanned map, which are separate tasks. A buffer alone gives a circle on the map and does not follow
+      roads, so it would misjudge the real travel distance.
+
+  # style: statement
+  - id: 6a140000-6602-4000-8000-000000000029
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 5
+    stem: "Consider the statements on limits of GIS. 1. Data may be outdated. 2. Skilled staff and training are needed. 3. GIS removes the need for local knowledge. Which are correct?"
+    options:
+      - { id: a, text: "1 and 2 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1 and 3 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: a
+    explanation: >-
+      Statements 1 and 2 are correct limits: data can age quickly and people need training to use the tools.
+      Statement 3 is wrong, since local knowledge is needed to check data, interpret results and decide what
+      to do, and a map cannot replace it. Good answers on governance use of GIS mention the need to combine
+      technology with field experience.
+
+  # style: application
+  - id: 6a140000-6602-4000-8000-000000000030
+    topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    difficulty: 5
+    stem: "A planner compares two layers: soil type (polygons) and rainfall (raster). Which process lets her find rainfall values for each soil polygon?"
+    options:
+      - { id: a, text: "Zonal statistics, summarising the raster within each polygon" }
+      - { id: b, text: "Converting the soil layer to text only" }
+      - { id: c, text: "Printing both layers on separate sheets" }
+      - { id: d, text: "Deleting the polygons" }
+    correct: a
+    explanation: >-
+      Zonal statistics calculate summaries such as the mean value of a raster within each polygon, so the
+      average rainfall for each soil type can be found. Deleting the polygons or turning them into text
+      removes the spatial link, and printing separately forces visual comparison without numbers. The method
+      is a useful example of combining raster and vector data.
+

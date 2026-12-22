@@ -1,0 +1,894 @@
+# r29-tnpsc: official syllabus, one subject per paper (or per shared topic block). Built by scripts/content/build-syllabus-r29.mjs; edit the data modules, not this file.
+# Every subject is its own verifiable unit with source_url, source_title and retrieved_at. Draft until a reviewer checks it against the official document.
+# Subject names: '<Level> · Group <N> · Paper <N> <Title>' (see content/syllabus/README-r29.md). Topic ids are stable hashes of the topic code.
+exam:
+  code: tnpsc-group-1
+  official_syllabus_url: https://tnpsc.gov.in/English/syllabus.html
+review_status: in_review
+
+subjects:
+  - code: r29-tn-common-pre-gs
+    name: "TNPSC Common · Prelims · Part A General Studies (Degree standard)"
+    exam: tnpsc-group-1
+    shared_with: [tnpsc-group-2, tnpsc-group-2a]
+    level: core
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services (Preliminary) Examination I, Group I Services, code 497"
+    retrieved_at: "2026-12-04T05:13:30Z"
+    sources:
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+        title: "TNPSC syllabus: Combined Civil Services (Preliminary) Examination I, Group I Services, code 497"
+        retrieved_at: "2026-12-04T05:13:30Z"
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/495_Group%20II%20and%20IIA%20prelims.pdf"
+        title: "TNPSC syllabus: Combined Civil Services (Preliminary) Examination, Group II and IIA Services, code 495"
+        retrieved_at: "2026-12-04T05:13:35Z"
+    notes: "Group 1 prelims carries 175 General Studies questions; Group 2 and 2A carry 75. The unit content is the same, so each topic is written once."
+    topics:
+      - id: a0d2c0bc-fd57-7ffe-80d2-47b1be72fd50
+        code: r29-tn-common-pre-gs.scientific-knowledge-scientific-temper-and-the-power
+        name: "Unit I General Science · Scientific knowledge, scientific temper and the power of reasoning"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 17e0923d-9d02-713a-8424-61d39b3c5f29
+        code: r29-tn-common-pre-gs.nature-of-the-universe-general-scientific-laws-mecha
+        name: "Unit I General Science · Nature of the universe, general scientific laws, mechanics, properties of matter, force, motion and energy"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 509b4e4a-3039-7123-845d-bf90b2b2291b
+        code: r29-tn-common-pre-gs.everyday-applications-of-mechanics-electricity-magne
+        name: "Unit I General Science · Everyday applications of mechanics, electricity, magnetism, light, sound, heat, nuclear physics, laser, electronics and communications"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 620fb9fb-bdfc-7b09-8b9e-8a6c5f91bd61
+        code: r29-tn-common-pre-gs.elements-and-compounds-acids-bases-salts-petroleum-p
+        name: "Unit I General Science · Elements and compounds, acids, bases, salts, petroleum products, fertilizers and pesticides"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: e05fc12f-26e2-7cf4-816b-0679185d65b3
+        code: r29-tn-common-pre-gs.life-science-classification-of-living-organisms-evol
+        name: "Unit I General Science · Life science: classification of living organisms, evolution, genetics, physiology, nutrition, health, hygiene and human diseases"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: f1f07c06-73ca-7425-8fb2-b4a9b34ed73b
+        code: r29-tn-common-pre-gs.environment-and-ecology
+        name: "Unit I General Science · Environment and ecology"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 23d69c82-0577-7a16-8026-f17fafe6a0f7
+        code: r29-tn-common-pre-gs.latest-inventions-in-science-and-technology-current
+        name: "Unit I General Science · Latest inventions in science and technology; current affairs in science"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 63b993c6-704c-7e17-848d-790619a39e49
+        code: r29-tn-common-pre-gs.location-physical-features-and-drainage-of-india
+        name: "Unit II Geography of India · Location, physical features and drainage of India"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: c4aea1d3-b71c-7fe1-8265-0c83ad1cff9d
+        code: r29-tn-common-pre-gs.monsoon-rainfall-weather-and-climate
+        name: "Unit II Geography of India · Monsoon, rainfall, weather and climate"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 179389b3-dcfa-78ab-8613-029ccafc9079
+        code: r29-tn-common-pre-gs.water-resources-and-rivers-of-india
+        name: "Unit II Geography of India · Water resources and rivers of India"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: b4db0978-1bc1-71d7-85e1-6fdbc8b4bfe2
+        code: r29-tn-common-pre-gs.soil-minerals-natural-resources-forest-and-wildlife
+        name: "Unit II Geography of India · Soil, minerals, natural resources, forest and wildlife"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: c07e78e7-317e-7ca3-84f8-e1cdc90d08cd
+        code: r29-tn-common-pre-gs.agricultural-pattern-transport-and-communication
+        name: "Unit II Geography of India · Agricultural pattern, transport and communication"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: d62b7202-d161-70b0-8488-5bb576a9945d
+        code: r29-tn-common-pre-gs.social-geography-population-density-and-distribution
+        name: "Unit II Geography of India · Social geography: population density and distribution, racial and linguistic groups, major tribes"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 3c808d9c-76fa-7557-88d3-b5779afe070b
+        code: r29-tn-common-pre-gs.natural-calamities-disaster-management-environmental
+        name: "Unit II Geography of India · Natural calamities, disaster management, environmental pollution, climate change and green energy"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 74a093c8-9cd4-78c3-8737-033ca6f89598
+        code: r29-tn-common-pre-gs.geographical-landmarks-current-affairs-in-geography
+        name: "Unit II Geography of India · Geographical landmarks; current affairs in geography"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: a0f967b8-37cf-7c68-82f6-56a5dc94082b
+        code: r29-tn-common-pre-gs.indus-valley-civilization-guptas-delhi-sultans-mugha
+        name: "Unit III History, Culture of India and Indian National Movement · Indus Valley Civilization, Guptas, Delhi Sultans, Mughals, Marathas, Vijayanagaram and Bahmani kingdoms, South Indian history"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: b26e323e-97b7-7d09-8ad6-ce4088a7be72
+        code: r29-tn-common-pre-gs.change-and-continuity-in-the-socio-cultural-history
+        name: "Unit III History, Culture of India and Indian National Movement · Change and continuity in the socio-cultural history of India"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 9d28b3fd-5561-7cdd-89ab-02f7e7a80346
+        code: r29-tn-common-pre-gs.national-renaissance-early-uprisings-against-british
+        name: "Unit III History, Culture of India and Indian National Movement · National renaissance, early uprisings against British rule and the Indian National Congress"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: f106c008-1db5-78da-80db-6577a5539042
+        code: r29-tn-common-pre-gs.emergence-of-leaders-and-the-freedom-movement
+        name: "Unit III History, Culture of India and Indian National Movement · Emergence of leaders and the freedom movement"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 5154dc95-be08-70bd-8826-a3cf7605e748
+        code: r29-tn-common-pre-gs.modes-of-agitation-growth-of-satyagraha-and-militant
+        name: "Unit III History, Culture of India and Indian National Movement · Modes of agitation: growth of Satyagraha and militant movements; communalism and partition"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 8d40e864-308a-737e-8693-f5d2f513443a
+        code: r29-tn-common-pre-gs.characteristics-of-indian-culture-unity-in-diversity
+        name: "Unit III History, Culture of India and Indian National Movement · Characteristics of Indian culture, unity in diversity, India as a secular state and social harmony"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 83c87ecb-2190-7b12-80ff-49fea01e3867
+        code: r29-tn-common-pre-gs.prominent-personalities-in-arts-science-literature-a
+        name: "Unit III History, Culture of India and Indian National Movement · Prominent personalities in arts, science, literature and philosophy"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 895129f4-d1f0-79af-86f6-03e12b24adda
+        code: r29-tn-common-pre-gs.national-symbols-eminent-personalities-and-places-in
+        name: "Unit III History, Culture of India and Indian National Movement · National symbols, eminent personalities and places in the news, sports, books and authors; current affairs"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 51099fc3-a76b-7cfb-881f-ca794a942b02
+        code: r29-tn-common-pre-gs.constitution-of-india-preamble-and-salient-features
+        name: "Unit IV Indian Polity · Constitution of India: Preamble and salient features"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 92d629b6-1cdc-760b-8eb5-6b009d467a2d
+        code: r29-tn-common-pre-gs.union-state-and-union-territory-citizenship
+        name: "Unit IV Indian Polity · Union, State and Union Territory; citizenship"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: d0be41d2-3acd-727a-87c6-1027e7e707b8
+        code: r29-tn-common-pre-gs.fundamental-rights-fundamental-duties-and-directive
+        name: "Unit IV Indian Polity · Fundamental Rights, Fundamental Duties and Directive Principles of State Policy"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 9142f2fb-9c97-7236-84c3-a81b293b6576
+        code: r29-tn-common-pre-gs.union-and-state-executive-and-legislature
+        name: "Unit IV Indian Polity · Union and State executive and legislature"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: b417e4a4-15ff-72da-83c2-5b1674093cab
+        code: r29-tn-common-pre-gs.local-governments-and-panchayat-raj
+        name: "Unit IV Indian Polity · Local governments and Panchayat Raj"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: c62e8472-0067-7f28-8722-3e6ad4a0eb3e
+        code: r29-tn-common-pre-gs.federalism-and-centre-state-relations
+        name: "Unit IV Indian Polity · Federalism and Centre-State relations"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 023e572c-d6d0-7a55-8a75-99ec6acd4468
+        code: r29-tn-common-pre-gs.elections-and-the-judiciary-in-india-rule-of-law
+        name: "Unit IV Indian Polity · Elections and the judiciary in India; rule of law"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: a2fd8809-94e5-72c3-84d5-1881c84ef85a
+        code: r29-tn-common-pre-gs.corruption-in-public-life-anti-corruption-measures-l
+        name: "Unit IV Indian Polity · Corruption in public life, anti-corruption measures, Lokpal and Lok Ayukta"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 5f394d06-4943-70a7-843a-b8f329ec8101
+        code: r29-tn-common-pre-gs.right-to-information-empowerment-of-women-consumer-p
+        name: "Unit IV Indian Polity · Right to Information, empowerment of women, consumer protection forums and the human rights charter"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 3c9936f0-a3e0-7490-8df6-5637f0f3a95e
+        code: r29-tn-common-pre-gs.political-parties-and-the-political-system-in-india
+        name: "Unit IV Indian Polity · Political parties and the political system in India; current affairs"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 7e88c8a3-1c3e-7df3-8daf-9fc275788d9d
+        code: r29-tn-common-pre-gs.nature-of-the-indian-economy-planning-models-plannin
+        name: "Unit V Indian Economy and Development Administration in Tamil Nadu · Nature of the Indian economy; planning models, Planning Commission and NITI Aayog"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 1dc960c3-6496-76d4-8551-748fb5cdf46f
+        code: r29-tn-common-pre-gs.sources-of-revenue-reserve-bank-of-india-fiscal-and
+        name: "Unit V Indian Economy and Development Administration in Tamil Nadu · Sources of revenue, Reserve Bank of India, fiscal and monetary policy, Finance Commission, resource sharing and GST"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 98a90092-1e17-75c2-8eba-d37fa4adf342
+        code: r29-tn-common-pre-gs.structure-of-the-economy-employment-generation-land
+        name: "Unit V Indian Economy and Development Administration in Tamil Nadu · Structure of the economy, employment generation, land reforms, agriculture and science and technology in agriculture"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: a9e5f8bd-e8e7-7aed-8930-f1ba4940340d
+        code: r29-tn-common-pre-gs.industrial-growth-and-rural-welfare-programmes-socia
+        name: "Unit V Indian Economy and Development Administration in Tamil Nadu · Industrial growth and rural welfare programmes; social problems: population, education, health, employment, poverty"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 6f3876cd-ed7c-72d8-87b7-ed6ec4fa5bd9
+        code: r29-tn-common-pre-gs.human-development-indicators-in-tamil-nadu-and-a-com
+        name: "Unit V Indian Economy and Development Administration in Tamil Nadu · Human development indicators in Tamil Nadu and a comparison across the country"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: fc6f0edb-081d-7705-8737-1089bbc845ec
+        code: r29-tn-common-pre-gs.social-reform-movements-and-the-socio-economic-devel
+        name: "Unit V Indian Economy and Development Administration in Tamil Nadu · Social reform movements and the socio-economic development of Tamil Nadu"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: ac10c205-6809-7e7d-8327-fb9c497a4362
+        code: r29-tn-common-pre-gs.political-parties-welfare-schemes-reservation-policy
+        name: "Unit V Indian Economy and Development Administration in Tamil Nadu · Political parties, welfare schemes, reservation policy and access to social resources"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 9b872c74-575d-7bd5-8ac3-1545800a4d06
+        code: r29-tn-common-pre-gs.economic-trends-in-tamil-nadu-education-and-health-s
+        name: "Unit V Indian Economy and Development Administration in Tamil Nadu · Economic trends in Tamil Nadu; education and health systems in Tamil Nadu"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: d6d9d7e7-d156-7988-8242-6808388d658d
+        code: r29-tn-common-pre-gs.geography-of-tamil-nadu-and-its-impact-on-economic-g
+        name: "Unit V Indian Economy and Development Administration in Tamil Nadu · Geography of Tamil Nadu and its impact on economic growth; achievements of Tamil Nadu"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 239f8f95-2831-7dd1-82be-882c1c059dc2
+        code: r29-tn-common-pre-gs.e-governance-public-awareness-general-administration
+        name: "Unit V Indian Economy and Development Administration in Tamil Nadu · e-Governance, public awareness, general administration and problems in public delivery systems; current socio-economic issues"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 4dce8eb9-d2e9-7d92-8863-2a9ebbc560a3
+        code: r29-tn-common-pre-gs.history-of-tamil-society-archaeological-discoveries
+        name: "Unit VI History, Culture, Heritage and Socio-Political Movements in Tamil Nadu · History of Tamil society, archaeological discoveries and Tamil literature from the Sangam age to contemporary times"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 2832d2c8-2947-72f6-8556-638d3f4bdf41
+        code: r29-tn-common-pre-gs.thirukkural-secular-literature-universal-values-rele
+        name: "Unit VI History, Culture, Heritage and Socio-Political Movements in Tamil Nadu · Thirukkural: secular literature, universal values, relevance and philosophical content"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 97c0e017-8cb2-7bb2-8a3d-795037c07f44
+        code: r29-tn-common-pre-gs.role-of-tamil-nadu-in-the-freedom-struggle-early-agi
+        name: "Unit VI History, Culture, Heritage and Socio-Political Movements in Tamil Nadu · Role of Tamil Nadu in the freedom struggle: early agitations and the role of women"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 833630b0-d396-75d4-8d33-a1a2ac30ea0b
+        code: r29-tn-common-pre-gs.socio-political-movements-of-the-19th-and-20th-centu
+        name: "Unit VI History, Culture, Heritage and Socio-Political Movements in Tamil Nadu · Socio-political movements of the 19th and 20th centuries: Justice Party, Rationalism, Self-Respect and Dravidian movements"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: fc80f1cc-b65b-7472-83f2-7053e00a0fe2
+        code: r29-tn-common-pre-gs.contributions-of-thanthai-periyar-and-perarignar-ann
+        name: "Unit VI History, Culture, Heritage and Socio-Political Movements in Tamil Nadu · Contributions of Thanthai Periyar and Perarignar Anna"
+        level: core
+        shared_with: [tnpsc-group-2, tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+
+  - code: r29-tn-common-pre-aptitude
+    name: "TNPSC Common · Prelims · Part B Aptitude and Mental Ability (SSLC standard)"
+    exam: tnpsc-group-1
+    shared_with: [tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4]
+    level: basics
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services (Preliminary) Examination I, Group I Services, code 497"
+    retrieved_at: "2026-12-04T05:13:30Z"
+    sources:
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+        title: "TNPSC syllabus: Combined Civil Services (Preliminary) Examination I, Group I Services, code 497"
+        retrieved_at: "2026-12-04T05:13:30Z"
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/495_Group%20II%20and%20IIA%20prelims.pdf"
+        title: "TNPSC syllabus: Combined Civil Services (Preliminary) Examination, Group II and IIA Services, code 495"
+        retrieved_at: "2026-12-04T05:13:35Z"
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+        title: "TNPSC syllabus: Combined Civil Services Examination IV, Group IV Services (single paper), code 496"
+        retrieved_at: "2026-12-04T05:13:43Z"
+    topics:
+      - id: 1f0649f5-7838-70f4-8a69-785bfa491def
+        code: r29-tn-common-pre-aptitude.simplification
+        name: "Unit I Aptitude · Simplification"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 9b707e95-3152-7621-8d52-ce93048751b2
+        code: r29-tn-common-pre-aptitude.percentage
+        name: "Unit I Aptitude · Percentage"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 81a9cd9a-138d-7a38-8aef-0a88597de8ec
+        code: r29-tn-common-pre-aptitude.highest-common-factor-and-lowest-common-multiple
+        name: "Unit I Aptitude · Highest Common Factor and Lowest Common Multiple"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 287d2142-a7b9-7703-87cd-c757810aa45f
+        code: r29-tn-common-pre-aptitude.ratio-and-proportion
+        name: "Unit I Aptitude · Ratio and Proportion"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: a7f21a9c-b310-743a-830c-7b1b68632e5b
+        code: r29-tn-common-pre-aptitude.simple-interest
+        name: "Unit I Aptitude · Simple Interest"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 74c77852-9aec-7fa9-8750-809178e2be06
+        code: r29-tn-common-pre-aptitude.compound-interest
+        name: "Unit I Aptitude · Compound Interest"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: d82ed3f0-a49d-7ac2-8c44-4fef44a21a6c
+        code: r29-tn-common-pre-aptitude.area
+        name: "Unit I Aptitude · Area"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 535b727d-c344-739c-8ca9-bc8085677230
+        code: r29-tn-common-pre-aptitude.volume
+        name: "Unit I Aptitude · Volume"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 53ebb4c2-0a60-7e7c-8fe0-25e4c6cf47b7
+        code: r29-tn-common-pre-aptitude.time-and-work
+        name: "Unit I Aptitude · Time and Work"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 6823ae94-ce23-716f-817a-a11a8c918a8c
+        code: r29-tn-common-pre-aptitude.logical-reasoning
+        name: "Unit II Reasoning · Logical Reasoning"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 4c01650e-fc36-7e87-8e52-51c7d40c16ed
+        code: r29-tn-common-pre-aptitude.puzzles
+        name: "Unit II Reasoning · Puzzles"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 5e6887cd-652a-7ac1-8099-db3b49eb597e
+        code: r29-tn-common-pre-aptitude.dice
+        name: "Unit II Reasoning · Dice"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 1c01533b-a56b-72be-8b5b-f3929f8c5380
+        code: r29-tn-common-pre-aptitude.visual-reasoning
+        name: "Unit II Reasoning · Visual Reasoning"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: 43e55aa6-7bd3-7c2c-8efb-f29c5f7cb7ef
+        code: r29-tn-common-pre-aptitude.alpha-numeric-reasoning
+        name: "Unit II Reasoning · Alpha-numeric Reasoning"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+      - id: ba36c42f-d621-771f-8eb7-242b830eb3c5
+        code: r29-tn-common-pre-aptitude.number-series
+        name: "Unit II Reasoning · Number Series"
+        level: basics
+        shared_with: [tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/497_group%201%20preliminary%20syllabus.pdf"
+
+  - code: r29-tn-common-pre-english
+    name: "TNPSC Common · Prelims · Part C General English (SSLC standard)"
+    exam: tnpsc-group-2
+    shared_with: [tnpsc-group-2a]
+    level: basics
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/495_Group%20II%20and%20IIA%20prelims.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services (Preliminary) Examination, Group II and IIA Services, code 495"
+    retrieved_at: "2026-12-04T05:13:35Z"
+    sources:
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/495_Group%20II%20and%20IIA%20prelims.pdf"
+        title: "TNPSC syllabus: Combined Civil Services (Preliminary) Examination, Group II and IIA Services, code 495"
+        retrieved_at: "2026-12-04T05:13:35Z"
+    notes: "The General Tamil alternative for Part C is listed in MISSING.md (the official PDF text is not machine readable)."
+    topics:
+      - id: af568766-164f-798c-8ac1-702de515192e
+        code: r29-tn-common-pre-english.u01-grammar
+        name: "Unit I · Grammar"
+        level: basics
+        shared_with: [tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/495_Group%20II%20and%20IIA%20prelims.pdf"
+      - id: 20602525-cdb7-7600-8aff-1c8e4abe6ccc
+        code: r29-tn-common-pre-english.u02-vocabulary
+        name: "Unit II · Vocabulary"
+        level: basics
+        shared_with: [tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/495_Group%20II%20and%20IIA%20prelims.pdf"
+      - id: f4e475fb-f462-76d2-849c-a98afb6ee39e
+        code: r29-tn-common-pre-english.u03-writing-skills
+        name: "Unit III · Writing Skills"
+        level: basics
+        shared_with: [tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/495_Group%20II%20and%20IIA%20prelims.pdf"
+      - id: 79d128ea-f7c6-79ce-8d64-86850b6b943a
+        code: r29-tn-common-pre-english.u04-technical-terms
+        name: "Unit IV · Technical Terms"
+        level: basics
+        shared_with: [tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/495_Group%20II%20and%20IIA%20prelims.pdf"
+      - id: f01ce25a-99c7-73e6-8255-8456da4778d9
+        code: r29-tn-common-pre-english.u05-reading-comprehension
+        name: "Unit V · Reading Comprehension"
+        level: basics
+        shared_with: [tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/495_Group%20II%20and%20IIA%20prelims.pdf"
+      - id: ec0f9aee-5408-7dcb-841c-84a6abf854d7
+        code: r29-tn-common-pre-english.u06-translation
+        name: "Unit VI · Translation"
+        level: basics
+        shared_with: [tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/495_Group%20II%20and%20IIA%20prelims.pdf"
+      - id: f9a10520-a632-74c8-82f2-7349d049a1ba
+        code: r29-tn-common-pre-english.u07-literary-works-sslc-textbooks
+        name: "Unit VII · Literary Works (SSLC textbooks)"
+        level: basics
+        shared_with: [tnpsc-group-2a]
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/495_Group%20II%20and%20IIA%20prelims.pdf"
+
+  - code: r29-tn-g1-mains-p2
+    name: "TNPSC Group 1 · Mains · Paper 2 General Studies I (Degree standard)"
+    exam: tnpsc-group-1
+    level: core
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/498_group%201%20mains%20syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services (Main) Examination I, Group I Services, code 498"
+    retrieved_at: "2026-12-04T05:13:32Z"
+    sources:
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/498_group%201%20mains%20syllabus.pdf"
+        title: "TNPSC syllabus: Combined Civil Services (Main) Examination I, Group I Services, code 498"
+        retrieved_at: "2026-12-04T05:13:32Z"
+    notes: "Paper 1 (Tamil Eligibility Test) is qualifying and is listed in MISSING.md."
+    topics:
+      - id: f7bf5dd3-fabf-7c64-80f3-c211012c6dfe
+        code: r29-tn-g1-mains-p2.u01-modern-history-of-india-and-indian-culture
+        name: "Unit I · Modern History of India and Indian Culture"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/498_group%201%20mains%20syllabus.pdf"
+      - id: 7e7412ed-4a78-7b2f-8650-72e535039799
+        code: r29-tn-g1-mains-p2.u02-social-issues-in-india-and-tamil-nadu
+        name: "Unit II · Social Issues in India and Tamil Nadu"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/498_group%201%20mains%20syllabus.pdf"
+      - id: f453bee0-97b5-71c6-81dc-7ef9cd3552bd
+        code: r29-tn-g1-mains-p2.u03-ethics-and-integrity
+        name: "Unit III · Ethics and Integrity"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/498_group%201%20mains%20syllabus.pdf"
+
+  - code: r29-tn-g1-mains-p3
+    name: "TNPSC Group 1 · Mains · Paper 3 General Studies II (Degree standard)"
+    exam: tnpsc-group-1
+    level: core
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/498_group%201%20mains%20syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services (Main) Examination I, Group I Services, code 498"
+    retrieved_at: "2026-12-04T05:13:32Z"
+    sources:
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/498_group%201%20mains%20syllabus.pdf"
+        title: "TNPSC syllabus: Combined Civil Services (Main) Examination I, Group I Services, code 498"
+        retrieved_at: "2026-12-04T05:13:32Z"
+    topics:
+      - id: dea170c7-7014-7fce-89c2-9ee0aee04272
+        code: r29-tn-g1-mains-p3.u01-indian-polity-and-emerging-political-trends-across-t
+        name: "Unit I · Indian Polity and Emerging Political Trends across the World affecting India"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/498_group%201%20mains%20syllabus.pdf"
+      - id: 972c6c85-2ffb-7019-89e5-bd1eaabc909f
+        code: r29-tn-g1-mains-p3.u02-role-and-impact-of-science-and-technology-in-the-dev
+        name: "Unit II · Role and Impact of Science and Technology in the Development of India"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/498_group%201%20mains%20syllabus.pdf"
+      - id: 32dce7eb-3425-7838-873a-9699c4bd8c42
+        code: r29-tn-g1-mains-p3.u03-tamil-society-culture-and-heritage
+        name: "Unit III · Tamil Society, Culture and Heritage"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/498_group%201%20mains%20syllabus.pdf"
+
+  - code: r29-tn-g1-mains-p4
+    name: "TNPSC Group 1 · Mains · Paper 4 General Studies III (Degree standard)"
+    exam: tnpsc-group-1
+    level: core
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/498_group%201%20mains%20syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services (Main) Examination I, Group I Services, code 498"
+    retrieved_at: "2026-12-04T05:13:32Z"
+    sources:
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/498_group%201%20mains%20syllabus.pdf"
+        title: "TNPSC syllabus: Combined Civil Services (Main) Examination I, Group I Services, code 498"
+        retrieved_at: "2026-12-04T05:13:32Z"
+    topics:
+      - id: fa79ccec-720d-7896-87e4-48017edd76ef
+        code: r29-tn-g1-mains-p4.u01-general-geography-and-geography-of-india-with-specia
+        name: "Unit I · General Geography and Geography of India with Special Reference to Tamil Nadu"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/498_group%201%20mains%20syllabus.pdf"
+      - id: e6eee61c-c185-78c0-840a-11148b06ff58
+        code: r29-tn-g1-mains-p4.u02-environment-biodiversity-and-disaster-management
+        name: "Unit II · Environment, Biodiversity and Disaster Management"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/498_group%201%20mains%20syllabus.pdf"
+      - id: 749af451-e4fe-7703-8dbc-9c6a8c006592
+        code: r29-tn-g1-mains-p4.u03-indian-economy-current-economic-trends-and-impact-of
+        name: "Unit III · Indian Economy: Current Economic Trends and Impact of Global Economy on India"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/498_group%201%20mains%20syllabus.pdf"
+
+  - code: r29-tn-g2-mains-gs
+    name: "TNPSC Group 2 · Mains · General Studies (Degree standard)"
+    exam: tnpsc-group-2
+    level: core
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/469_Group%20II%20mains.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services (Main) Examination, Group II Services, code 469"
+    retrieved_at: "2026-12-04T05:13:37Z"
+    sources:
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/469_Group%20II%20mains.pdf"
+        title: "TNPSC syllabus: Combined Civil Services (Main) Examination, Group II Services, code 469"
+        retrieved_at: "2026-12-04T05:13:37Z"
+    topics:
+      - id: ba65c001-e44f-7ba4-840c-f143186145ea
+        code: r29-tn-g2-mains-gs.u01-modern-history-of-india-with-specific-reference-to-t
+        name: "Unit I · Modern History of India with specific reference to Tamil Nadu"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/469_Group%20II%20mains.pdf"
+      - id: a88dd639-c48d-7a76-82a5-34ab0a654a5a
+        code: r29-tn-g2-mains-gs.u02-tamil-society-culture-and-heritage
+        name: "Unit II · Tamil Society, Culture and Heritage"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/469_Group%20II%20mains.pdf"
+      - id: 093a4b22-0929-748c-8ef7-5d8f8d47b16d
+        code: r29-tn-g2-mains-gs.u03-social-issues-in-india-with-specific-reference-to-ta
+        name: "Unit III · Social Issues in India with specific reference to Tamil Nadu"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/469_Group%20II%20mains.pdf"
+      - id: 691cb79f-1302-7407-8a40-b7fd1858a4a9
+        code: r29-tn-g2-mains-gs.u04-science-and-technology-in-development
+        name: "Unit IV · Science and Technology in Development"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/469_Group%20II%20mains.pdf"
+      - id: 8cee08e0-73b6-77b9-88ca-c226b67e4c6a
+        code: r29-tn-g2-mains-gs.u05-constitution-polity-and-governance-in-india-with-spe
+        name: "Unit V · Constitution, Polity and Governance in India with specific reference to Tamil Nadu"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/469_Group%20II%20mains.pdf"
+      - id: c3626830-74c5-71d0-8671-933e10b707e3
+        code: r29-tn-g2-mains-gs.u06-geography-of-india-environment-biodiversity-and-disa
+        name: "Unit VI · Geography of India, Environment, Biodiversity and Disaster Management in India with specific reference to Tamil Nadu"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/469_Group%20II%20mains.pdf"
+      - id: 63185c5c-9088-712a-825c-4ae67b255f4a
+        code: r29-tn-g2-mains-gs.u07-indian-economy-with-specific-reference-to-tamil-nadu
+        name: "Unit VII · Indian Economy with specific reference to Tamil Nadu"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/469_Group%20II%20mains.pdf"
+
+  - code: r29-tn-g2a-mains-gs
+    name: "TNPSC Group 2A · Mains · Part A General Studies (Degree standard)"
+    exam: tnpsc-group-2a
+    level: core
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services (Main) Examination, Group IIA Services, code 583"
+    retrieved_at: "2026-12-04T05:13:40Z"
+    sources:
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+        title: "TNPSC syllabus: Combined Civil Services (Main) Examination, Group IIA Services, code 583"
+        retrieved_at: "2026-12-04T05:13:40Z"
+    topics:
+      - id: b0fd625e-8f78-71b0-8b60-2dde97b65765
+        code: r29-tn-g2a-mains-gs.u01-modern-history-of-tamil-nadu-tamil-society-culture-a
+        name: "Unit I · Modern History of Tamil Nadu, Tamil Society, Culture and Heritage"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 00c3f165-7f9b-71d8-85e6-bf8709312d52
+        code: r29-tn-g2a-mains-gs.u02-administration-of-states-with-reference-to-tamil-nad
+        name: "Unit II · Administration of States with reference to Tamil Nadu"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: fc9bc6de-995c-7911-8f01-c518d76c7fe0
+        code: r29-tn-g2a-mains-gs.u03-science-and-technology-in-development
+        name: "Unit III · Science and Technology in Development"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: c52bb4ad-8a01-720f-856a-9cba74233314
+        code: r29-tn-g2a-mains-gs.u04-tamil-nadu-economy-and-social-issues-in-tamil-nadu
+        name: "Unit IV · Tamil Nadu Economy and Social Issues in Tamil Nadu"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 61dba49c-60fe-704a-8f90-c2c5ad23d7ac
+        code: r29-tn-g2a-mains-gs.u05-geography-of-tamil-nadu-environment-biodiversity-and
+        name: "Unit V · Geography of Tamil Nadu, Environment, Biodiversity and Disaster Management in Tamil Nadu"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+
+  - code: r29-tn-g2a-mains-reasoning
+    name: "TNPSC Group 2A · Mains · Part B General Intelligence and Reasoning (SSLC standard)"
+    exam: tnpsc-group-2a
+    level: basics
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services (Main) Examination, Group IIA Services, code 583"
+    retrieved_at: "2026-12-04T05:13:40Z"
+    sources:
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+        title: "TNPSC syllabus: Combined Civil Services (Main) Examination, Group IIA Services, code 583"
+        retrieved_at: "2026-12-04T05:13:40Z"
+    topics:
+      - id: 04291990-d754-7684-8740-383bdb855ee6
+        code: r29-tn-g2a-mains-reasoning.t01-analogy
+        name: "Topic 1 · Analogy"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 6a3c671c-2383-796e-81d6-a87c51a83751
+        code: r29-tn-g2a-mains-reasoning.t02-classification
+        name: "Topic 2 · Classification"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: a2d73160-c6ed-7079-8f8b-18a6a33cbac6
+        code: r29-tn-g2a-mains-reasoning.t03-coding-and-decoding
+        name: "Topic 3 · Coding and Decoding"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 0d082bda-0b74-7b9a-80aa-1a832bc1fcee
+        code: r29-tn-g2a-mains-reasoning.t04-relationship-concepts
+        name: "Topic 4 · Relationship Concepts"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 2916b22f-aedf-748c-8813-b77e653fe1e2
+        code: r29-tn-g2a-mains-reasoning.t05-puzzles
+        name: "Topic 5 · Puzzles"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: ce3fc0df-2597-7d10-8173-5a26786c3bc1
+        code: r29-tn-g2a-mains-reasoning.t06-dice
+        name: "Topic 6 · Dice"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 7136d276-2074-7782-834b-1839aa6d3fa4
+        code: r29-tn-g2a-mains-reasoning.t07-direction-and-distance
+        name: "Topic 7 · Direction and Distance"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 8bcfeb1b-dcf0-77bf-8c45-a1d178a4807e
+        code: r29-tn-g2a-mains-reasoning.t08-logical-venn-diagrams
+        name: "Topic 8 · Logical Venn Diagrams"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 01b54bef-d3b4-7bea-825d-0e44d1092915
+        code: r29-tn-g2a-mains-reasoning.t09-alpha-numeric-reasoning
+        name: "Topic 9 · Alpha-numeric Reasoning"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: f589b289-ab49-7ba1-8193-402db14f792f
+        code: r29-tn-g2a-mains-reasoning.t10-arithmetical-reasoning
+        name: "Topic 10 · Arithmetical Reasoning"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: f0c4e143-0adc-725d-8dca-4f06b0295d69
+        code: r29-tn-g2a-mains-reasoning.t11-verification-of-truth-of-the-statement
+        name: "Topic 11 · Verification of Truth of the Statement"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 9e13501b-534f-7709-8f9b-006687e6bcaf
+        code: r29-tn-g2a-mains-reasoning.t12-similarities-and-differences
+        name: "Topic 12 · Similarities and Differences"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: b81b0cb9-a3e0-774c-8ea9-d78078ffb86f
+        code: r29-tn-g2a-mains-reasoning.t13-calendar
+        name: "Topic 13 · Calendar"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 41116407-3744-76c5-8eb7-194f56151cdd
+        code: r29-tn-g2a-mains-reasoning.t14-permutation-and-combination
+        name: "Topic 14 · Permutation and Combination"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 281d79d0-6b2a-7a0f-82e3-59120d61c286
+        code: r29-tn-g2a-mains-reasoning.t15-inserting-the-missing-characters
+        name: "Topic 15 · Inserting the Missing Characters"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 1973ba80-8cc4-7d98-8316-b97e067e2a31
+        code: r29-tn-g2a-mains-reasoning.t16-logical-reasoning
+        name: "Topic 16 · Logical Reasoning"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 39ca616d-1ffe-76f3-84e9-bcbb54fc11c7
+        code: r29-tn-g2a-mains-reasoning.t17-figural-series
+        name: "Topic 17 · Figural Series"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 590b5083-79af-7e5b-8055-657790c9bc9a
+        code: r29-tn-g2a-mains-reasoning.t18-numerical-operations
+        name: "Topic 18 · Numerical Operations"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 53bc46c0-4da2-7cfa-800a-02f83a34daec
+        code: r29-tn-g2a-mains-reasoning.t19-symbolic-operations
+        name: "Topic 19 · Symbolic Operations"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 9aee3691-885a-75d6-8805-ba214b483818
+        code: r29-tn-g2a-mains-reasoning.t20-word-building
+        name: "Topic 20 · Word Building"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: da63b4a6-96ee-7b32-8061-eb224b940eec
+        code: r29-tn-g2a-mains-reasoning.t21-statement-and-conclusion
+        name: "Topic 21 · Statement and Conclusion"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+        code: r29-tn-g2a-mains-reasoning.t22-address-matching
+        name: "Topic 22 · Address Matching"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: d103d160-a6aa-73fc-8792-93be51dfbd88
+        code: r29-tn-g2a-mains-reasoning.t23-mirror-images
+        name: "Topic 23 · Mirror Images"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 11970bba-c9ac-78b7-8d33-6b45c0192a1a
+        code: r29-tn-g2a-mains-reasoning.t24-embedded-figures
+        name: "Topic 24 · Embedded Figures"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 075669f5-35e7-784b-8206-759fb69f54c9
+        code: r29-tn-g2a-mains-reasoning.t25-visual-reasoning
+        name: "Topic 25 · Visual Reasoning"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: 5f653f9a-869d-724a-848f-eb5825e8c778
+        code: r29-tn-g2a-mains-reasoning.t26-figural-classification
+        name: "Topic 26 · Figural Classification"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+      - id: b25d6a52-d7a8-796d-81c9-065f2e14547b
+        code: r29-tn-g2a-mains-reasoning.t27-square-completion
+        name: "Topic 27 · Square Completion"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/CCSE_Gr_IIA_583_Mains_Syllabus.pdf"
+
+  - code: r29-tn-g4-gs
+    name: "TNPSC Group 4 · Part A General Studies (SSLC standard)"
+    exam: tnpsc-group-4
+    level: basics
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services Examination IV, Group IV Services (single paper), code 496"
+    retrieved_at: "2026-12-04T05:13:43Z"
+    sources:
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+        title: "TNPSC syllabus: Combined Civil Services Examination IV, Group IV Services (single paper), code 496"
+        retrieved_at: "2026-12-04T05:13:43Z"
+    notes: "Group 4 is one single paper (General Studies 75, Aptitude and Mental Ability 25, Tamil Eligibility-cum-Scoring Test 100). Posts such as Village Administrative Officer are recruited through this examination; TNPSC publishes no separate VAO syllabus."
+    topics:
+      - id: 3cf40396-fe82-74e7-85ac-015c6df05db1
+        code: r29-tn-g4-gs.u01-general-science
+        name: "Unit I · General Science"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+      - id: df331b54-e37f-74dc-82fd-7b02cade860a
+        code: r29-tn-g4-gs.u02-geography
+        name: "Unit II · Geography"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+      - id: 56295c3e-be89-738e-8e3e-26583e109159
+        code: r29-tn-g4-gs.u03-history-culture-of-india-and-indian-national-movemen
+        name: "Unit III · History, Culture of India and Indian National Movement"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+      - id: 5e6e1ea3-3bb8-7f63-855a-b7cbcbb1e5e1
+        code: r29-tn-g4-gs.u04-indian-polity
+        name: "Unit IV · Indian Polity"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+      - id: 3b34d26d-e374-7c30-8ede-1d3d792a2c12
+        code: r29-tn-g4-gs.u05-indian-economy-and-development-administration-in-tam
+        name: "Unit V · Indian Economy and Development Administration in Tamil Nadu"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+      - id: 8caefdb7-5588-7053-85e7-da28ad42f905
+        code: r29-tn-g4-gs.u06-history-culture-heritage-and-socio-political-movemen
+        name: "Unit VI · History, Culture, Heritage and Socio-Political Movements of Tamil Nadu"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+
+  - code: r29-tn-g4-tamil
+    name: "TNPSC Group 4 · Part C Tamil Eligibility-cum-Scoring Test (SSLC standard)"
+    exam: tnpsc-group-4
+    level: basics
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+    source_title: "TNPSC syllabus: Combined Civil Services Examination IV, Group IV Services (single paper), code 496"
+    retrieved_at: "2026-12-04T05:13:43Z"
+    sources:
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+        title: "TNPSC syllabus: Combined Civil Services Examination IV, Group IV Services (single paper), code 496"
+        retrieved_at: "2026-12-04T05:13:43Z"
+    notes: "Tamil Language paper. Unit titles are given in English; the Tamil-script detail is in the official PDF."
+    topics:
+      - id: 240d78ad-c459-72ae-8333-698f3309dcca
+        code: r29-tn-g4-tamil.u01-grammar
+        name: "Unit I · Grammar"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+      - id: 9c78c780-66d9-75c1-858c-377994800c95
+        code: r29-tn-g4-tamil.u02-vocabulary
+        name: "Unit II · Vocabulary"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+      - id: b03ed0ae-734a-745a-89b8-19d742852ada
+        code: r29-tn-g4-tamil.u03-writing-skills
+        name: "Unit III · Writing Skills"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+      - id: 8eef898a-9bf7-7935-85fd-e27695fa5c52
+        code: r29-tn-g4-tamil.u04-technical-and-arts-terms
+        name: "Unit IV · Technical and Arts Terms"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+      - id: 10b51c1c-721a-70ec-819c-eca56e00a87b
+        code: r29-tn-g4-tamil.u05-reading-comprehension
+        name: "Unit V · Reading Comprehension"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+      - id: 3bc877d0-1fa2-7bf6-8cdf-a2bcc2859554
+        code: r29-tn-g4-tamil.u06-simple-translation
+        name: "Unit VI · Simple Translation"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+      - id: 7a81ab96-894b-7f15-8ad5-a6da2e2905b7
+        code: r29-tn-g4-tamil.u07-literature-tamil-scholars-and-service-to-tamil-inclu
+        name: "Unit VII · Literature, Tamil Scholars and Service to Tamil (including Thirukkural)"
+        level: basics
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/496_Group%20IV%20Syllabus.pdf"
+

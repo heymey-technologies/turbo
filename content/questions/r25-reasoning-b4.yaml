@@ -1,0 +1,707 @@
+set: r25-reasoning-b4
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 010b2ffd-ca5a-7330-8467-83c37c550f80
+    difficulty: 2
+    stem: "An arrow points up. In each step it turns 90° clockwise. Which way does it point after 3 steps?"
+    options:
+      - { id: a, text: "Left" }
+      - { id: b, text: "Right" }
+      - { id: c, text: "Down" }
+      - { id: d, text: "Up" }
+    correct: a
+    explanation: "Up → right (step 1) → down (step 2) → left (step 3)."
+  - topic_id: 010b2ffd-ca5a-7330-8467-83c37c550f80
+    difficulty: 1
+    stem: "How many lines of symmetry does a square have?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "4" }
+      - { id: c, text: "6" }
+      - { id: d, text: "8" }
+    correct: b
+    explanation: "A square has 2 lines through the midpoints of opposite sides and 2 along the diagonals, so 4."
+  - topic_id: 010b2ffd-ca5a-7330-8467-83c37c550f80
+    difficulty: 1
+    stem: "How many lines of symmetry does an equilateral triangle have?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "2" }
+      - { id: c, text: "3" }
+      - { id: d, text: "6" }
+    correct: c
+    explanation: "Each line runs from a vertex to the midpoint of the opposite side. There are three vertices, so 3 lines."
+  - topic_id: 010b2ffd-ca5a-7330-8467-83c37c550f80
+    difficulty: 2
+    stem: "How many lines of symmetry does a rectangle that is not a square have?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "3" }
+      - { id: c, text: "4" }
+      - { id: d, text: "2" }
+    correct: d
+    explanation: "Only the two lines through the midpoints of opposite sides work. The diagonals do not."
+  - topic_id: 010b2ffd-ca5a-7330-8467-83c37c550f80
+    difficulty: 1
+    stem: "How many lines of symmetry does a circle have?"
+    options:
+      - { id: a, text: "Infinitely many" }
+      - { id: b, text: "1" }
+      - { id: c, text: "4" }
+      - { id: d, text: "8" }
+    correct: a
+    explanation: "Every line through the centre of a circle divides it into two matching halves, and there are infinitely many such lines."
+  - topic_id: 010b2ffd-ca5a-7330-8467-83c37c550f80
+    difficulty: 2
+    stem: "A series of shapes goes triangle, square, pentagon, and so on. How many sides does the next shape have?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "6" }
+      - { id: c, text: "7" }
+      - { id: d, text: "8" }
+    correct: b
+    explanation: "The shapes have 3, 4, 5 sides. Each has one side more than the one before, so the next has 6 sides (a hexagon)."
+  - topic_id: 010b2ffd-ca5a-7330-8467-83c37c550f80
+    difficulty: 3
+    stem: "An arrow points right (east). In each step it turns 45° anticlockwise. Which way does it point after 2 steps?"
+    options:
+      - { id: a, text: "North-west" }
+      - { id: b, text: "South" }
+      - { id: c, text: "North-east" }
+      - { id: d, text: "Up (north)" }
+    correct: d
+    explanation: "East → north-east after one step → north after the second step."
+  - topic_id: 010b2ffd-ca5a-7330-8467-83c37c550f80
+    difficulty: 3
+    stem: "A dot starts at the top-left corner of a square and moves one corner clockwise in each step. Where is it after 3 steps?"
+    options:
+      - { id: a, text: "Top-right" }
+      - { id: b, text: "Bottom-right" }
+      - { id: c, text: "Top-left" }
+      - { id: d, text: "Bottom-left" }
+    correct: d
+    explanation: "Top-left → top-right → bottom-right → bottom-left."
+  - topic_id: 010b2ffd-ca5a-7330-8467-83c37c550f80
+    difficulty: 2
+    stem: "How many lines of symmetry does a regular hexagon have?"
+    options:
+      - { id: a, text: "3" }
+      - { id: b, text: "6" }
+      - { id: c, text: "9" }
+      - { id: d, text: "12" }
+    correct: b
+    explanation: "A regular polygon with n sides has n lines of symmetry. For a hexagon n = 6."
+  - topic_id: 010b2ffd-ca5a-7330-8467-83c37c550f80
+    difficulty: 3
+    stem: "Which of these capital letters looks the same when turned upside down (rotated by 180°)?"
+    options:
+      - { id: a, text: "B" }
+      - { id: b, text: "F" }
+      - { id: c, text: "N" }
+      - { id: d, text: "R" }
+    correct: c
+    explanation: "N has half-turn symmetry, so it looks unchanged after a 180° rotation. B, F and R look different."
+  - topic_id: 010b2ffd-ca5a-7330-8467-83c37c550f80
+    difficulty: 2
+    stem: "Figure 1 has 1 dot, figure 2 has 3 dots, figure 3 has 5 dots and figure 4 has 7 dots. How many dots does figure 6 have?"
+    options:
+      - { id: a, text: "9" }
+      - { id: b, text: "10" }
+      - { id: c, text: "11" }
+      - { id: d, text: "13" }
+    correct: c
+    explanation: "Each figure has 2 dots more than the one before. Figure 5 has 9 dots and figure 6 has 11."
+  - topic_id: 010b2ffd-ca5a-7330-8467-83c37c550f80
+    difficulty: 1
+    stem: "How many vertices (corners) does a cube have?"
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "8" }
+      - { id: c, text: "10" }
+      - { id: d, text: "12" }
+    correct: b
+    explanation: "A cube has 4 corners on top and 4 on the bottom, making 8."
+  - topic_id: 010b2ffd-ca5a-7330-8467-83c37c550f80
+    difficulty: 3
+    stem: "In a series of squares, figure 1 has 1/2 shaded, figure 2 has 1/4 shaded and figure 3 has 1/8 shaded. What fraction is shaded in figure 5?"
+    options:
+      - { id: a, text: "1/10" }
+      - { id: b, text: "1/16" }
+      - { id: c, text: "1/32" }
+      - { id: d, text: "1/64" }
+    correct: c
+    explanation: "The shaded part halves each time: 1/2, 1/4, 1/8, 1/16, 1/32. Figure 5 has 1/32."
+  - topic_id: 010b2ffd-ca5a-7330-8467-83c37c550f80
+    difficulty: 4
+    stem: "A lowercase letter b is turned upside down by a 180° rotation in its own plane. Which letter does it look like now?"
+    options:
+      - { id: a, text: "d" }
+      - { id: b, text: "p" }
+      - { id: c, text: "q" }
+      - { id: d, text: "b" }
+    correct: c
+    explanation: "A half-turn moves the stem from the left to the right and the bowl from the bottom to the top. That is the shape of q. The letters d and p come from a mirror flip, not a rotation."
+  - topic_id: 0006d7c5-ec89-79f2-8d45-f8756abdcaad
+    difficulty: 2
+    stem: "Which letter is the 5th to the left of J in the English alphabet?"
+    options:
+      - { id: a, text: "E" }
+      - { id: b, text: "F" }
+      - { id: c, text: "D" }
+      - { id: d, text: "O" }
+    correct: a
+    explanation: "J is the 10th letter. Five places to the left is the 5th letter, which is E."
+  - topic_id: 0006d7c5-ec89-79f2-8d45-f8756abdcaad
+    difficulty: 2
+    stem: "How many letters lie between D and K in the English alphabet?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "6" }
+      - { id: c, text: "7" }
+      - { id: d, text: "8" }
+    correct: b
+    explanation: "The letters between them are E, F, G, H, I and J, which is 6 letters."
+  - topic_id: 0006d7c5-ec89-79f2-8d45-f8756abdcaad
+    difficulty: 2
+    stem: "Which letter is the 8th from the right end of the English alphabet?"
+    options:
+      - { id: a, text: "R" }
+      - { id: b, text: "T" }
+      - { id: c, text: "S" }
+      - { id: d, text: "Q" }
+    correct: c
+    explanation: "The 8th from the right is the (26 − 8 + 1) = 19th letter from the left, which is S."
+  - topic_id: 0006d7c5-ec89-79f2-8d45-f8756abdcaad
+    difficulty: 2
+    stem: "If the letters of the word PLANET are arranged in alphabetical order, which letter is third from the left?"
+    options:
+      - { id: a, text: "A" }
+      - { id: b, text: "E" }
+      - { id: c, text: "N" }
+      - { id: d, text: "L" }
+    correct: d
+    explanation: "In alphabetical order the letters are A, E, L, N, P, T. The third is L."
+  - topic_id: 0006d7c5-ec89-79f2-8d45-f8756abdcaad
+    difficulty: 3
+    stem: "In the number 5 8 3 7 2 9 4 6 1, how many odd digits are immediately followed by an even digit?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "3" }
+      - { id: c, text: "4" }
+      - { id: d, text: "5" }
+    correct: b
+    explanation: "The pairs are 5–8, 7–2 and 9–4, each an odd digit followed by an even one. The odd digits 3 and 1 are not followed by an even digit."
+  - topic_id: 0006d7c5-ec89-79f2-8d45-f8756abdcaad
+    difficulty: 2
+    stem: "If the digits of 8 3 5 2 6 9 4 are arranged in ascending order, which digit is in the 4th place from the left?"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "6" }
+      - { id: c, text: "5" }
+      - { id: d, text: "3" }
+    correct: c
+    explanation: "The ascending order is 2, 3, 4, 5, 6, 8, 9. The 4th digit is 5."
+  - topic_id: 0006d7c5-ec89-79f2-8d45-f8756abdcaad
+    difficulty: 2
+    stem: "If the word SPRING is written in reverse order, which letter is third from the left?"
+    options:
+      - { id: a, text: "R" }
+      - { id: b, text: "N" }
+      - { id: c, text: "G" }
+      - { id: d, text: "I" }
+    correct: d
+    explanation: "Reversed, the word is GNIRPS. The third letter from the left is I."
+  - topic_id: 0006d7c5-ec89-79f2-8d45-f8756abdcaad
+    difficulty: 2
+    stem: "What is the difference between the alphabet positions of the first and last letters of the word MIND?"
+    options:
+      - { id: a, text: "9" }
+      - { id: b, text: "8" }
+      - { id: c, text: "10" }
+      - { id: d, text: "11" }
+    correct: a
+    explanation: "M is the 13th letter and D is the 4th. The difference is 13 − 4 = 9."
+  - topic_id: 0006d7c5-ec89-79f2-8d45-f8756abdcaad
+    difficulty: 3
+    stem: "In the number 3 4 7 8 9 2 3, how many digits are exactly one more than the digit immediately before them?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "3" }
+      - { id: c, text: "4" }
+      - { id: d, text: "5" }
+    correct: c
+    explanation: "The digits 4 (after 3), 8 (after 7), 9 (after 8) and 3 (after 2) each follow a digit one less than themselves. That is 4 digits."
+  - topic_id: 0006d7c5-ec89-79f2-8d45-f8756abdcaad
+    difficulty: 3
+    stem: "How many different letters in the word MISSISSIPPI appear more than once?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "4" }
+      - { id: c, text: "1" }
+      - { id: d, text: "3" }
+    correct: d
+    explanation: "I appears 4 times, S appears 4 times and P appears 2 times. M appears only once. So 3 different letters repeat."
+  - topic_id: 0006d7c5-ec89-79f2-8d45-f8756abdcaad
+    difficulty: 3
+    stem: "Which letter is the 4th to the right of the letter that is 6th from the left end of the English alphabet?"
+    options:
+      - { id: a, text: "J" }
+      - { id: b, text: "I" }
+      - { id: c, text: "K" }
+      - { id: d, text: "H" }
+    correct: a
+    explanation: "The 6th letter is F. Four places to its right is the 10th letter, J."
+  - topic_id: 0006d7c5-ec89-79f2-8d45-f8756abdcaad
+    difficulty: 3
+    stem: "Which letter lies exactly halfway between B and N in the English alphabet?"
+    options:
+      - { id: a, text: "G" }
+      - { id: b, text: "H" }
+      - { id: c, text: "I" }
+      - { id: d, text: "F" }
+    correct: b
+    explanation: "B is the 2nd letter and N is the 14th. The middle position is (2 + 14) ÷ 2 = 8, which is H."
+  - topic_id: 0006d7c5-ec89-79f2-8d45-f8756abdcaad
+    difficulty: 4
+    stem: "Using each of the digits 4, 3, 8 and 6 once, the largest and the smallest 4-digit numbers are formed. What is their difference?"
+    options:
+      - { id: a, text: "5175" }
+      - { id: b, text: "5085" }
+      - { id: c, text: "5265" }
+      - { id: d, text: "4995" }
+    correct: a
+    explanation: "The largest number is 8643 and the smallest is 3468. The difference is 8643 − 3468 = 5175."
+  - topic_id: 0006d7c5-ec89-79f2-8d45-f8756abdcaad
+    difficulty: 4
+    stem: "In the word ELEPHANT, how many letters stay in the same position when the letters are arranged in alphabetical order?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "3" }
+      - { id: c, text: "2" }
+      - { id: d, text: "0" }
+    correct: c
+    explanation: "Alphabetical order is A E E H L N P T. Comparing with E L E P H A N T, the 3rd letter (E) and the 8th letter (T) are unchanged. The other positions differ."
+  - topic_id: 125b6ad2-4d70-7805-8e99-c699975417a7
+    difficulty: 1
+    stem: "Five people A, B, C, D and E sit in a row. A is at the extreme left and B sits next to A. E is at the extreme right and D sits next to E. Who sits in the middle?"
+    options:
+      - { id: a, text: "B" }
+      - { id: b, text: "D" }
+      - { id: c, text: "C" }
+      - { id: d, text: "A" }
+    correct: c
+    explanation: "The order from the left is A, B, C, D, E. C is in the middle."
+  - topic_id: 125b6ad2-4d70-7805-8e99-c699975417a7
+    difficulty: 2
+    stem: "Five friends sit in a row facing north. T is at the extreme left, S is at the extreme right, R sits next to T, and Q sits to the right of P. Who sits in the middle?"
+    options:
+      - { id: a, text: "P" }
+      - { id: b, text: "Q" }
+      - { id: c, text: "R" }
+      - { id: d, text: "S" }
+    correct: a
+    explanation: "T is first and R is second. P and Q fill the third and fourth places, with Q to the right of P. The order is T, R, P, Q, S, so P is in the middle."
+  - topic_id: 125b6ad2-4d70-7805-8e99-c699975417a7
+    difficulty: 2
+    stem: "Six people sit around a circular table facing the centre. Seen from above, going clockwise, they sit in the order A, B, C, D, E, F. Who sits opposite C?"
+    options:
+      - { id: a, text: "E" }
+      - { id: b, text: "D" }
+      - { id: c, text: "A" }
+      - { id: d, text: "F" }
+    correct: d
+    explanation: "With six people, the opposite seat is 3 places away. From C: D, E, then F. So F is opposite C."
+  - topic_id: 125b6ad2-4d70-7805-8e99-c699975417a7
+    difficulty: 3
+    stem: "Eight people P, Q, R, S, T, U, V and W sit around a circular table facing the centre, in this clockwise order with equal gaps. Who sits opposite R?"
+    options:
+      - { id: a, text: "U" }
+      - { id: b, text: "W" }
+      - { id: c, text: "T" }
+      - { id: d, text: "V" }
+    correct: d
+    explanation: "With eight equally spaced seats, the opposite seat is 4 places away. From R: S, T, U, then V."
+  - topic_id: 125b6ad2-4d70-7805-8e99-c699975417a7
+    difficulty: 2
+    stem: "In a row of 7 people, X is 3rd from the left and Y is 2nd from the right. How many people sit between X and Y?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "3" }
+      - { id: c, text: "2" }
+      - { id: d, text: "4" }
+    correct: c
+    explanation: "Y is 7 − 2 + 1 = 6th from the left. The people between the 3rd and 6th places are the 4th and 5th, which is 2 people."
+  - topic_id: 125b6ad2-4d70-7805-8e99-c699975417a7
+    difficulty: 3
+    stem: "Five people live on five floors numbered 1 (lowest) to 5 (top). A lives on the 4th floor. B lives above A. C lives immediately below A. E lives on the 1st floor. D lives below C. Who lives on the 2nd floor?"
+    options:
+      - { id: a, text: "C" }
+      - { id: b, text: "B" }
+      - { id: c, text: "E" }
+      - { id: d, text: "D" }
+    correct: d
+    explanation: "B lives on the 5th floor, A on the 4th and C on the 3rd. E is on the 1st, so D, who is below C, lives on the 2nd."
+  - topic_id: 125b6ad2-4d70-7805-8e99-c699975417a7
+    difficulty: 3
+    stem: "Five people sit around a circular table facing the centre. A sits between B and C, and D sits between C and E. Who are the two neighbours of E?"
+    options:
+      - { id: a, text: "D and B" }
+      - { id: b, text: "A and C" }
+      - { id: c, text: "B and C" }
+      - { id: d, text: "A and D" }
+    correct: a
+    explanation: "A sits between B and C, so the order is B, A, C. D is between C and E, so the order continues C, D, E, and E is next to B again. E's neighbours are D and B."
+  - topic_id: 125b6ad2-4d70-7805-8e99-c699975417a7
+    difficulty: 3
+    stem: "Five people sit in a row facing north. E is at the extreme left, D sits immediately right of E, B is at the extreme right, and A sits immediately left of B. Who sits immediately left of A?"
+    options:
+      - { id: a, text: "D" }
+      - { id: b, text: "C" }
+      - { id: c, text: "E" }
+      - { id: d, text: "B" }
+    correct: b
+    explanation: "The order from the left is E, D, then an empty seat, then A, B. The only person left is C, so C sits in the third seat, immediately left of A."
+  - topic_id: 125b6ad2-4d70-7805-8e99-c699975417a7
+    difficulty: 3
+    stem: "P and Q sit facing each other. P faces north. Towards which direction is Q's right hand?"
+    options:
+      - { id: a, text: "East" }
+      - { id: b, text: "North" }
+      - { id: c, text: "South" }
+      - { id: d, text: "West" }
+    correct: d
+    explanation: "Q faces P, so Q faces south. A person facing south has the west on their right-hand side."
+  - topic_id: 125b6ad2-4d70-7805-8e99-c699975417a7
+    difficulty: 4
+    stem: "Six people sit around a circular table facing the centre. Going clockwise, seen from above, they sit in the order A, B, C, D, E, F. Who sits immediately to the right of C?"
+    options:
+      - { id: a, text: "D" }
+      - { id: b, text: "A" }
+      - { id: c, text: "E" }
+      - { id: d, text: "B" }
+    correct: d
+    explanation: "A person facing the centre has the anticlockwise neighbour on the right and the clockwise neighbour on the left. The anticlockwise neighbour of C is B."
+  - topic_id: 125b6ad2-4d70-7805-8e99-c699975417a7
+    difficulty: 3
+    stem: "In a row of 10 people, Rahul is 4th from the left and Sunil is 5th from the right. How many people sit between them?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "2" }
+      - { id: c, text: "0" }
+      - { id: d, text: "3" }
+    correct: a
+    explanation: "Sunil is 10 − 5 + 1 = 6th from the left. Between the 4th and 6th places there is only the 5th person."
+  - topic_id: 125b6ad2-4d70-7805-8e99-c699975417a7
+    difficulty: 3
+    stem: "Four friends A, B, C and D sit in a row facing north. A and B do not sit at the ends. A sits to the left of B, C sits to the left of A, and D sits to the right of B. Who sits at the extreme right?"
+    options:
+      - { id: a, text: "A" }
+      - { id: b, text: "B" }
+      - { id: c, text: "C" }
+      - { id: d, text: "D" }
+    correct: d
+    explanation: "A and B are in the middle seats with A on the left, so the order is C, A, B, D. D sits at the extreme right."
+  - topic_id: 125b6ad2-4d70-7805-8e99-c699975417a7
+    difficulty: 2
+    stem: "Nine people stand in a line and P stands exactly in the middle. How many people stand to the right of P?"
+    options:
+      - { id: a, text: "3" }
+      - { id: b, text: "5" }
+      - { id: c, text: "4" }
+      - { id: d, text: "8" }
+    correct: c
+    explanation: "P is the 5th person. The other 8 people are split equally, 4 on each side."
+  - topic_id: 125b6ad2-4d70-7805-8e99-c699975417a7
+    difficulty: 3
+    stem: "Eight people sit at equal gaps around a circular table. A and B sit directly opposite each other. How many people sit between A and B on one side?"
+    options:
+      - { id: a, text: "3" }
+      - { id: b, text: "4" }
+      - { id: c, text: "2" }
+      - { id: d, text: "1" }
+    correct: a
+    explanation: "Opposite seats split the circle into two equal arcs. The other 6 people sit 3 on each side."
+  - topic_id: 49d60712-16b1-7a2c-815f-13b082b9da73
+    difficulty: 1
+    stem: "Amit is older than Bala. Chitra is younger than Bala. Who is the oldest of the three?"
+    options:
+      - { id: a, text: "Amit" }
+      - { id: b, text: "Bala" }
+      - { id: c, text: "Chitra" }
+      - { id: d, text: "Cannot be found" }
+    correct: a
+    explanation: "The order is Amit > Bala > Chitra, so Amit is the oldest."
+  - topic_id: 49d60712-16b1-7a2c-815f-13b082b9da73
+    difficulty: 2
+    stem: "Ravi had 12 pens. All but 5 of them were lost. How many pens does he have left?"
+    options:
+      - { id: a, text: "7" }
+      - { id: b, text: "5" }
+      - { id: c, text: "12" }
+      - { id: d, text: "0" }
+    correct: b
+    explanation: "\"All but 5\" means every pen except 5 was lost, so the 5 pens remain."
+  - topic_id: 49d60712-16b1-7a2c-815f-13b082b9da73
+    difficulty: 3
+    stem: "A father is 3 times as old as his son. After 12 years he will be twice as old as his son. What is the son's present age?"
+    options:
+      - { id: a, text: "10 years" }
+      - { id: b, text: "15 years" }
+      - { id: c, text: "12 years" }
+      - { id: d, text: "18 years" }
+    correct: c
+    explanation: "Let the son be s. Then 3s + 12 = 2(s + 12), so 3s + 12 = 2s + 24 and s = 12. The father is 36 now, and after 12 years they are 48 and 24."
+  - topic_id: 49d60712-16b1-7a2c-815f-13b082b9da73
+    difficulty: 2
+    stem: "Today is Tuesday. Which day will it be after 100 days?"
+    options:
+      - { id: a, text: "Wednesday" }
+      - { id: b, text: "Friday" }
+      - { id: c, text: "Saturday" }
+      - { id: d, text: "Thursday" }
+    correct: d
+    explanation: "100 = 14 × 7 + 2, so only 2 days count beyond full weeks. Tuesday plus 2 days is Thursday."
+  - topic_id: 49d60712-16b1-7a2c-815f-13b082b9da73
+    difficulty: 3
+    stem: "A clock takes 5 seconds to strike 6 at 6 o'clock. How long will it take to strike 12 at 12 o'clock?"
+    options:
+      - { id: a, text: "11 seconds" }
+      - { id: b, text: "10 seconds" }
+      - { id: c, text: "12 seconds" }
+      - { id: d, text: "9 seconds" }
+    correct: a
+    explanation: "6 strikes have 5 gaps, so each gap is 1 second. 12 strikes have 11 gaps, so the time is 11 seconds."
+  - topic_id: 49d60712-16b1-7a2c-815f-13b082b9da73
+    difficulty: 2
+    stem: "A and B together have ₹100. A has ₹20 more than B. How much does B have?"
+    options:
+      - { id: a, text: "₹50" }
+      - { id: b, text: "₹40" }
+      - { id: c, text: "₹60" }
+      - { id: d, text: "₹30" }
+    correct: b
+    explanation: "Let B have x. Then x + (x + 20) = 100, so 2x = 80 and x = 40. B has ₹40 and A has ₹60."
+  - topic_id: 49d60712-16b1-7a2c-815f-13b082b9da73
+    difficulty: 3
+    stem: "Box A is heavier than box B. Box C is lighter than box B. Box D is heavier than box A. Box E is lighter than box C. Which box is the lightest?"
+    options:
+      - { id: a, text: "C" }
+      - { id: b, text: "B" }
+      - { id: c, text: "E" }
+      - { id: d, text: "A" }
+    correct: c
+    explanation: "The order from heaviest is D > A > B > C > E. Box E is the lightest."
+  - topic_id: 49d60712-16b1-7a2c-815f-13b082b9da73
+    difficulty: 3
+    stem: "Ria, Sam and Tara are a doctor, a pilot and a teacher, not necessarily in that order. Ria is not a doctor. Sam is neither a doctor nor a pilot. Who is the pilot?"
+    options:
+      - { id: a, text: "Ria" }
+      - { id: b, text: "Sam" }
+      - { id: c, text: "Tara" }
+      - { id: d, text: "Cannot be found" }
+    correct: a
+    explanation: "Sam is neither doctor nor pilot, so Sam is the teacher. Ria is not a doctor, so Ria is the pilot and Tara is the doctor."
+  - topic_id: 49d60712-16b1-7a2c-815f-13b082b9da73
+    difficulty: 2
+    stem: "A man has 5 daughters. Each daughter has exactly one brother. How many children does the man have?"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "5" }
+      - { id: c, text: "6" }
+      - { id: d, text: "7" }
+    correct: c
+    explanation: "All five sisters share the same single brother. So there are 5 daughters and 1 son, which is 6 children."
+  - topic_id: 49d60712-16b1-7a2c-815f-13b082b9da73
+    difficulty: 4
+    stem: "A bag has 3 red, 4 blue and 5 green balls. What is the smallest number of balls that must be drawn without looking to be sure of getting at least one ball of each colour?"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "9" }
+      - { id: c, text: "11" }
+      - { id: d, text: "12" }
+    correct: a
+    explanation: "In the worst case you draw all 5 green and all 4 blue balls first, which is 9 balls. The 10th ball must be red."
+  - topic_id: 49d60712-16b1-7a2c-815f-13b082b9da73
+    difficulty: 3
+    stem: "A rope 30 m long is cut into pieces of 5 m each. How many cuts are needed?"
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "4" }
+      - { id: c, text: "7" }
+      - { id: d, text: "5" }
+    correct: d
+    explanation: "30 ÷ 5 = 6 pieces. The last cut produces two pieces, so the number of cuts is one less than the number of pieces: 5."
+  - topic_id: 49d60712-16b1-7a2c-815f-13b082b9da73
+    difficulty: 3
+    stem: "Six people meet and each person shakes hands once with every other person. How many handshakes take place?"
+    options:
+      - { id: a, text: "15" }
+      - { id: b, text: "12" }
+      - { id: c, text: "30" }
+      - { id: d, text: "36" }
+    correct: a
+    explanation: "Each handshake is a pair of people: 6 × 5 ÷ 2 = 15."
+  - topic_id: 49d60712-16b1-7a2c-815f-13b082b9da73
+    difficulty: 3
+    stem: "In a month of 31 days, the 1st falls on a Monday. How many Sundays does the month have?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "4" }
+      - { id: c, text: "3" }
+      - { id: d, text: "6" }
+    correct: b
+    explanation: "The first Sunday is the 7th. The others are the 14th, 21st and 28th. The next would be the 35th, which is beyond 31, so there are 4 Sundays."
+  - topic_id: 49d60712-16b1-7a2c-815f-13b082b9da73
+    difficulty: 4
+    stem: "Among 8 coins that look identical, one is slightly heavier. Using only a two-pan balance, what is the smallest number of weighings that is certain to find the heavy coin?"
+    options:
+      - { id: a, text: "3" }
+      - { id: b, text: "2" }
+      - { id: c, text: "4" }
+      - { id: d, text: "1" }
+    correct: b
+    explanation: "Weigh 3 coins against 3. If the pans are level, the heavy coin is among the 2 left aside and one more weighing finds it. If one pan is heavier, weigh 2 of its 3 coins against each other to find it. Either way 2 weighings are enough."
+  - topic_id: 35e368a4-5541-7a27-83a9-f41cbed633e9
+    difficulty: 2
+    stem: "Given P > Q, Q ≥ R and R > S, which of the following is definitely true?"
+    options:
+      - { id: a, text: "P > S" }
+      - { id: b, text: "R > P" }
+      - { id: c, text: "S > Q" }
+      - { id: d, text: "Q > P" }
+    correct: a
+    explanation: "Chaining gives P > Q ≥ R > S, so P is greater than S. The other options go against the chain."
+  - topic_id: 35e368a4-5541-7a27-83a9-f41cbed633e9
+    difficulty: 2
+    stem: "Given A ≥ B and B > C, which of the following is definitely true?"
+    options:
+      - { id: a, text: "C > A" }
+      - { id: b, text: "A > C" }
+      - { id: c, text: "A = C" }
+      - { id: d, text: "B > A" }
+    correct: b
+    explanation: "A ≥ B > C means A is at least B, and B is strictly more than C. So A > C."
+  - topic_id: 35e368a4-5541-7a27-83a9-f41cbed633e9
+    difficulty: 2
+    stem: "Given X < Y and Y = Z, which of the following is definitely true?"
+    options:
+      - { id: a, text: "X > Z" }
+      - { id: b, text: "X = Z" }
+      - { id: c, text: "X < Z" }
+      - { id: d, text: "Z < X" }
+    correct: c
+    explanation: "Y and Z are equal, so X < Y means X < Z."
+  - topic_id: 35e368a4-5541-7a27-83a9-f41cbed633e9
+    difficulty: 3
+    stem: "In a code, 'P © Q' means P > Q, 'P % Q' means P < Q and 'P @ Q' means P = Q. Given A © B and B @ C, which relation is definitely true?"
+    options:
+      - { id: a, text: "A % C" }
+      - { id: b, text: "A @ C" }
+      - { id: c, text: "C © A" }
+      - { id: d, text: "A © C" }
+    correct: d
+    explanation: "A © B means A > B and B @ C means B = C. So A > C, which is written A © C."
+  - topic_id: 35e368a4-5541-7a27-83a9-f41cbed633e9
+    difficulty: 2
+    stem: "Given A < B, B ≤ C and C < D, which of the following is definitely true?"
+    options:
+      - { id: a, text: "A < D" }
+      - { id: b, text: "A > D" }
+      - { id: c, text: "A = D" }
+      - { id: d, text: "D ≤ A" }
+    correct: a
+    explanation: "Chaining gives A < B ≤ C < D, so A is less than D."
+  - topic_id: 35e368a4-5541-7a27-83a9-f41cbed633e9
+    difficulty: 3
+    stem: "Given P ≥ Q and Q ≥ R, which of the following is definitely true?"
+    options:
+      - { id: a, text: "P > R" }
+      - { id: b, text: "P ≥ R" }
+      - { id: c, text: "R > P" }
+      - { id: d, text: "P = R" }
+    correct: b
+    explanation: "Both relations allow equality, so P ≥ Q ≥ R gives only P ≥ R. P > R is not certain because all three could be equal."
+  - topic_id: 35e368a4-5541-7a27-83a9-f41cbed633e9
+    difficulty: 3
+    stem: "Given A > B = C ≥ D, which of the following is definitely true?"
+    options:
+      - { id: a, text: "D > A" }
+      - { id: b, text: "B < D" }
+      - { id: c, text: "A > D" }
+      - { id: d, text: "C > A" }
+    correct: c
+    explanation: "A > B = C ≥ D gives A > D. The other options contradict the chain."
+  - topic_id: 35e368a4-5541-7a27-83a9-f41cbed633e9
+    difficulty: 2
+    stem: "Given X > Y and Z < Y, which of the following is definitely true?"
+    options:
+      - { id: a, text: "Z > X" }
+      - { id: b, text: "X = Z" }
+      - { id: c, text: "Y < Z" }
+      - { id: d, text: "X > Z" }
+    correct: d
+    explanation: "Z < Y < X, so X is greater than Z."
+  - topic_id: 35e368a4-5541-7a27-83a9-f41cbed633e9
+    difficulty: 3
+    stem: "What is the smallest integer x that satisfies 5x + 3 > 18?"
+    options:
+      - { id: a, text: "3" }
+      - { id: b, text: "4" }
+      - { id: c, text: "5" }
+      - { id: d, text: "2" }
+    correct: b
+    explanation: "5x > 15, so x > 3. The smallest integer greater than 3 is 4."
+  - topic_id: 35e368a4-5541-7a27-83a9-f41cbed633e9
+    difficulty: 3
+    stem: "What is the largest integer x that satisfies 3x − 4 ≤ 11?"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "6" }
+      - { id: c, text: "5" }
+      - { id: d, text: "7" }
+    correct: c
+    explanation: "3x ≤ 15, so x ≤ 5. The largest integer is 5."
+  - topic_id: 35e368a4-5541-7a27-83a9-f41cbed633e9
+    difficulty: 4
+    stem: "How many integers x satisfy both 2x − 5 < 3 and x ≥ −1?"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "6" }
+      - { id: c, text: "3" }
+      - { id: d, text: "5" }
+    correct: d
+    explanation: "2x < 8 gives x < 4. Together with x ≥ −1 the integers are −1, 0, 1, 2 and 3, which is 5 values."
+  - topic_id: 35e368a4-5541-7a27-83a9-f41cbed633e9
+    difficulty: 3
+    stem: "Given A > B, C > B and D < B, which of the following is definitely true?"
+    options:
+      - { id: a, text: "A > D" }
+      - { id: b, text: "A > C" }
+      - { id: c, text: "C > A" }
+      - { id: d, text: "D > C" }
+    correct: a
+    explanation: "A > B > D gives A > D. The relation between A and C is not fixed, and D is below C."
+  - topic_id: 35e368a4-5541-7a27-83a9-f41cbed633e9
+    difficulty: 4
+    stem: "If a > b and c < 0, which of the following is definitely true?"
+    options:
+      - { id: a, text: "ac > bc" }
+      - { id: b, text: "ac < bc" }
+      - { id: c, text: "ac = bc" }
+      - { id: d, text: "a + c < b + c" }
+    correct: b
+    explanation: "Multiplying both sides of an inequality by a negative number reverses its direction. So a > b gives ac < bc. Adding c keeps the direction, so the last option is false."
+  - topic_id: 35e368a4-5541-7a27-83a9-f41cbed633e9
+    difficulty: 4
+    stem: "How many positive integers x satisfy x² < 25?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "4" }
+      - { id: c, text: "3" }
+      - { id: d, text: "9" }
+    correct: b
+    explanation: "x² < 25 means x < 5 for positive x. The positive integers are 1, 2, 3 and 4, so there are 4."

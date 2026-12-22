@@ -1,0 +1,38 @@
+{
+  "name": "exams",
+  "summary": "Exams, notifications, eligibility rules, vacancies, cutoffs.",
+  "owns": [
+    "ExamFamily",
+    "Exam",
+    "ExamStage",
+    "Paper",
+    "PaperSection",
+    "MarkingScheme",
+    "ExamAttemptCycle",
+    "EligibilityRule",
+    "UserExamChoice",
+    "ExamWatchChange",
+    "ExamAlert",
+    "Vacancy",
+    "Cutoff",
+    "ExamAlertDraft"
+  ],
+  "responsibilities": [
+    "Eligibility engine (age relaxations, qualification, community, PSTM)",
+    "exam pages",
+    "Exam Alerts source data (human-checked)",
+    "changedetection webhook intake",
+    "Exam-agnostic catalogue: family -> exam -> stage -> paper -> section, versioned marking schemes, attempt cycles (ADR-0013)"
+  ],
+  "dependsOn": [
+    "syllabus",
+    "audit"
+  ],
+  "publishes": [
+    "exams.notification_published",
+    "exams.date_changed"
+  ],
+  "buildWeek": 1,
+  "coverageTarget": 70,
+  "founderApprovalRequired": true
+}

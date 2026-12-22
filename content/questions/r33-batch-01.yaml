@@ -1,0 +1,1264 @@
+# R33 lit-check questions, batch 01. Original questions written for HeyMey. Shown as "practice set, not official".
+set: r33-batch-01
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R33 draft, in review), written from the official syllabus topic names."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-05
+  exam: cma, tnpsc-group-4, upsc-cse, ca-final
+questions:
+  - id: 5e330000-0001-4000-8000-000000000001
+    topic_id: 809280b2-d5f2-7860-8d1f-e50ad76bd087
+    difficulty: 1
+    stem: "Under the Indian Contract Act, 1872, an agreement that is enforceable by law is called a:"
+    options:
+      - { id: a, text: "Proposal" }
+      - { id: b, text: "Contract" }
+      - { id: c, text: "Promise" }
+      - { id: d, text: "Consideration" }
+    correct: b
+    explanation: "Section 2(h) of the Act defines a contract as an agreement enforceable by law."
+  - id: 5e330000-0001-4000-8000-000000000002
+    topic_id: 809280b2-d5f2-7860-8d1f-e50ad76bd087
+    difficulty: 2
+    stem: "Which of the following makes a party's consent NOT free under the Indian Contract Act, 1872?"
+    options:
+      - { id: a, text: "Coercion" }
+      - { id: b, text: "A lawful offer" }
+      - { id: c, text: "Proper acceptance" }
+      - { id: d, text: "Lawful consideration" }
+    correct: a
+    explanation: "Consent is not free when it is caused by coercion, undue influence, fraud, misrepresentation or mistake."
+  - id: 5e330000-0001-4000-8000-000000000005
+    topic_id: b8d6e7c3-7c00-77d0-866f-55d2ae984ffd
+    difficulty: 2
+    stem: "The rule 'debit the receiver, credit the giver' applies to which type of account?"
+    options:
+      - { id: a, text: "Real account" }
+      - { id: b, text: "Nominal account" }
+      - { id: c, text: "Valuation account" }
+      - { id: d, text: "Personal account" }
+    correct: d
+    explanation: "The traditional rule for personal accounts is to debit the receiver and credit the giver."
+  - id: 5e330000-0001-4000-8000-000000000006
+    topic_id: b8d6e7c3-7c00-77d0-866f-55d2ae984ffd
+    difficulty: 3
+    stem: "Opening stock is 40,000, purchases are 3,00,000, closing stock is 60,000 and sales are 5,00,000. The gross profit is:"
+    options:
+      - { id: a, text: "2,00,000" }
+      - { id: b, text: "2,20,000" }
+      - { id: c, text: "1,80,000" }
+      - { id: d, text: "2,40,000" }
+    correct: b
+    explanation: "Cost of goods sold = 40,000 + 3,00,000 - 60,000 = 2,80,000, so gross profit = 5,00,000 - 2,80,000 = 2,20,000."
+  - id: 5e330000-0001-4000-8000-000000000007
+    topic_id: 9fe935af-1be8-7416-8fa6-baf5f9fbc05c
+    difficulty: 1
+    stem: "The arithmetic mean of 2, 4, 6, 8 and 10 is:"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "6" }
+      - { id: c, text: "7" }
+      - { id: d, text: "30" }
+    correct: b
+    explanation: "The sum is 30 and there are 5 values, so the mean is 30 / 5 = 6."
+  - id: 5e330000-0001-4000-8000-000000000008
+    topic_id: 9fe935af-1be8-7416-8fa6-baf5f9fbc05c
+    difficulty: 2
+    stem: "The median of the data 7, 3, 9, 1, 5 is:"
+    options:
+      - { id: a, text: "3" }
+      - { id: b, text: "7" }
+      - { id: c, text: "5" }
+      - { id: d, text: "9" }
+    correct: c
+    explanation: "Arranged in order the data is 1, 3, 5, 7, 9, and the middle value is 5."
+  - id: 5e330000-0001-4000-8000-000000000009
+    topic_id: 9fe935af-1be8-7416-8fa6-baf5f9fbc05c
+    difficulty: 3
+    stem: "The compound interest on 10,000 at 10% per annum for 2 years, compounded yearly, is:"
+    options:
+      - { id: a, text: "2,000" }
+      - { id: b, text: "2,200" }
+      - { id: c, text: "1,100" }
+      - { id: d, text: "2,100" }
+    correct: d
+    explanation: "The amount is 10,000 x 1.1 x 1.1 = 12,100, so the interest is 12,100 - 10,000 = 2,100."
+  - id: 5e330000-0001-4000-8000-000000000010
+    topic_id: dd836d98-6fc1-718e-8c53-7849f4d4be71
+    difficulty: 1
+    stem: "According to the law of demand, when the price of a good rises and other things stay the same, the quantity demanded:"
+    options:
+      - { id: a, text: "Rises" }
+      - { id: b, text: "Falls" }
+      - { id: c, text: "Remains constant" }
+      - { id: d, text: "Becomes infinite" }
+    correct: b
+    explanation: "The law of demand states an inverse relationship between price and quantity demanded."
+  - id: 5e330000-0001-4000-8000-000000000011
+    topic_id: dd836d98-6fc1-718e-8c53-7849f4d4be71
+    difficulty: 2
+    stem: "If the percentage change in quantity demanded is greater than the percentage change in price, demand is said to be:"
+    options:
+      - { id: a, text: "Elastic" }
+      - { id: b, text: "Inelastic" }
+      - { id: c, text: "Unitary elastic" }
+      - { id: d, text: "Perfectly inelastic" }
+    correct: a
+    explanation: "Price elasticity greater than 1 means quantity responds more than proportionately, which is called elastic demand."
+  - id: 5e330000-0001-4000-8000-000000000012
+    topic_id: dd836d98-6fc1-718e-8c53-7849f4d4be71
+    difficulty: 3
+    stem: "In Fayol's principles of management, 'unity of command' means that an employee should:"
+    options:
+      - { id: a, text: "Work under a single department head for life" }
+      - { id: b, text: "Be paid the same as every colleague" }
+      - { id: c, text: "Receive orders from only one superior" }
+      - { id: d, text: "Follow the same working method as everyone else" }
+    correct: c
+    explanation: "Unity of command means each employee takes orders from one superior only, which avoids conflicting instructions."
+  - id: 5e330000-0001-4000-8000-000000000013
+    topic_id: 9686ac9e-54c8-7ded-8dab-e9709f0f6ad7
+    difficulty: 1
+    stem: "Under the Sale of Goods Act, 1930, goods identified and agreed upon at the time the contract of sale is made are called:"
+    options:
+      - { id: a, text: "Future goods" }
+      - { id: b, text: "Specific goods" }
+      - { id: c, text: "Generic goods" }
+      - { id: d, text: "Contingent goods" }
+    correct: b
+    explanation: "The Act defines specific goods as goods identified and agreed upon at the time the contract of sale is made."
+  - id: 5e330000-0001-4000-8000-000000000014
+    topic_id: 9686ac9e-54c8-7ded-8dab-e9709f0f6ad7
+    difficulty: 2
+    stem: "Under the Companies Act, 2013, the minimum number of members needed to form a public company is:"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "5" }
+      - { id: c, text: "3" }
+      - { id: d, text: "7" }
+    correct: d
+    explanation: "A public company needs at least seven members, while a private company needs at least two."
+  - id: 5e330000-0001-4000-8000-000000000015
+    topic_id: 9686ac9e-54c8-7ded-8dab-e9709f0f6ad7
+    difficulty: 3
+    stem: "Which of the following is NOT a negotiable instrument under the Negotiable Instruments Act, 1881?"
+    options:
+      - { id: a, text: "Promissory note" }
+      - { id: b, text: "Insurance policy" }
+      - { id: c, text: "Bill of exchange" }
+      - { id: d, text: "Cheque" }
+    correct: b
+    explanation: "The Act covers promissory notes, bills of exchange and cheques; an insurance policy is not one of them."
+  - id: 5e330000-0001-4000-8000-000000000016
+    topic_id: ee6b6359-b433-764e-8db6-058fbc023664
+    difficulty: 1
+    stem: "Depreciation is best described as:"
+    options:
+      - { id: a, text: "The rise in the market value of an asset" }
+      - { id: b, text: "Cash kept aside to replace an asset" }
+      - { id: c, text: "The systematic allocation of the depreciable cost of an asset over its useful life" }
+      - { id: d, text: "The cost of repairing an asset" }
+    correct: c
+    explanation: "Depreciation spreads the cost of a tangible asset, less residual value, over the years it is used."
+  - id: 5e330000-0001-4000-8000-000000000017
+    topic_id: ee6b6359-b433-764e-8db6-058fbc023664
+    difficulty: 2
+    stem: "Under Indian accounting standards, inventories are generally valued at:"
+    options:
+      - { id: a, text: "The lower of cost and net realisable value" }
+      - { id: b, text: "Selling price" }
+      - { id: c, text: "The higher of cost and net realisable value" }
+      - { id: d, text: "Replacement cost" }
+    correct: a
+    explanation: "Inventories are measured at the lower of cost and net realisable value so that assets are not overstated."
+  - id: 5e330000-0001-4000-8000-000000000018
+    topic_id: ee6b6359-b433-764e-8db6-058fbc023664
+    difficulty: 3
+    stem: "The cash book shows a bank balance of 50,000 (debit). A cheque of 5,000 issued by the firm has not yet been presented to the bank. The balance as per the pass book is:"
+    options:
+      - { id: a, text: "45,000" }
+      - { id: b, text: "50,000" }
+      - { id: c, text: "5,000" }
+      - { id: d, text: "55,000" }
+    correct: d
+    explanation: "The bank has not yet deducted the unpresented cheque, so the pass book balance is higher: 50,000 + 5,000 = 55,000."
+  - id: 5e330000-0001-4000-8000-000000000019
+    topic_id: c1c0345e-cc5e-7157-8b91-2156d0c5c77e
+    difficulty: 1
+    stem: "GST was introduced in India with effect from:"
+    options:
+      - { id: a, text: "1 April 2016" }
+      - { id: b, text: "1 July 2017" }
+      - { id: c, text: "1 January 2018" }
+      - { id: d, text: "1 April 2017" }
+    correct: b
+    explanation: "The Goods and Services Tax came into force on 1 July 2017."
+  - id: 5e330000-0001-4000-8000-000000000020
+    topic_id: c1c0345e-cc5e-7157-8b91-2156d0c5c77e
+    difficulty: 2
+    stem: "Under the Income-tax Act, 1961, the year in which the income of the previous year is assessed is called the:"
+    options:
+      - { id: a, text: "Previous year" }
+      - { id: b, text: "Block year" }
+      - { id: c, text: "Assessment year" }
+      - { id: d, text: "Calendar year" }
+    correct: c
+    explanation: "Income earned in the previous year is taxed in the following assessment year."
+  - id: 5e330000-0001-4000-8000-000000000021
+    topic_id: c1c0345e-cc5e-7157-8b91-2156d0c5c77e
+    difficulty: 3
+    stem: "Which GST levy applies to the inter-state supply of goods?"
+    options:
+      - { id: a, text: "IGST" }
+      - { id: b, text: "CGST" }
+      - { id: c, text: "SGST" }
+      - { id: d, text: "Customs duty" }
+    correct: a
+    explanation: "Inter-state supplies attract the Integrated GST, while intra-state supplies attract CGST and SGST."
+  - id: 5e330000-0001-4000-8000-000000000022
+    topic_id: 7105699a-ac43-7c18-88eb-71c4ec3d4b01
+    difficulty: 1
+    stem: "For a furniture maker, which of the following is an indirect cost of making a table?"
+    options:
+      - { id: a, text: "Wood used in the table" }
+      - { id: b, text: "Wages of the carpenter who makes the table" }
+      - { id: c, text: "Rent of the factory building" }
+      - { id: d, text: "Polish used only on that table" }
+    correct: c
+    explanation: "Factory rent cannot be traced to a single table, so it is an indirect cost (overhead)."
+  - id: 5e330000-0001-4000-8000-000000000023
+    topic_id: 7105699a-ac43-7c18-88eb-71c4ec3d4b01
+    difficulty: 2
+    stem: "When production rises within the relevant range, fixed cost per unit:"
+    options:
+      - { id: a, text: "Rises" }
+      - { id: b, text: "Stays the same" }
+      - { id: c, text: "Becomes zero" }
+      - { id: d, text: "Falls" }
+    correct: d
+    explanation: "Total fixed cost stays the same, so it is spread over more units and the cost per unit falls."
+  - id: 5e330000-0001-4000-8000-000000000024
+    topic_id: 7105699a-ac43-7c18-88eb-71c4ec3d4b01
+    difficulty: 3
+    stem: "Under the FIFO method of pricing material issues, materials are issued at the cost of:"
+    options:
+      - { id: a, text: "The oldest lot still in stock" }
+      - { id: b, text: "The most recent purchase" }
+      - { id: c, text: "The simple average of all lots" }
+      - { id: d, text: "The current market price" }
+    correct: a
+    explanation: "FIFO means first in, first out, so issues are priced at the cost of the earliest lot that remains."
+  - id: 5e330000-0001-4000-8000-000000000025
+    topic_id: e789c128-eca1-7a25-8176-1e748c77599b
+    difficulty: 1
+    stem: "In a SWOT analysis, which of the following is an external factor?"
+    options:
+      - { id: a, text: "Strengths" }
+      - { id: b, text: "Opportunities" }
+      - { id: c, text: "Weaknesses" }
+      - { id: d, text: "Brand reputation" }
+    correct: b
+    explanation: "Strengths and weaknesses are internal, while opportunities and threats come from the external environment."
+  - id: 5e330000-0001-4000-8000-000000000026
+    topic_id: e789c128-eca1-7a25-8176-1e748c77599b
+    difficulty: 2
+    stem: "Which of the following is one of Porter's five forces?"
+    options:
+      - { id: a, text: "Employee turnover" }
+      - { id: b, text: "Product pricing policy" }
+      - { id: c, text: "Bargaining power of buyers" }
+      - { id: d, text: "Quality of top management" }
+    correct: c
+    explanation: "Porter's five forces include the bargaining power of buyers, along with suppliers, new entrants, substitutes and rivalry."
+  - id: 5e330000-0001-4000-8000-000000000027
+    topic_id: e789c128-eca1-7a25-8176-1e748c77599b
+    difficulty: 3
+    stem: "Annual demand is 1,600 units, ordering cost is 50 per order and carrying cost is 4 per unit per year. The economic order quantity is:"
+    options:
+      - { id: a, text: "100 units" }
+      - { id: b, text: "400 units" }
+      - { id: c, text: "800 units" }
+      - { id: d, text: "200 units" }
+    correct: d
+    explanation: "EOQ = square root of (2 x 1,600 x 50 / 4) = square root of 40,000 = 200 units."
+  - id: 5e330000-0001-4000-8000-000000000028
+    topic_id: 2f9cacaf-feb3-71bb-86d5-23d6531fbbac
+    difficulty: 1
+    stem: "Auditing is best described as:"
+    options:
+      - { id: a, text: "Preparing the final accounts" }
+      - { id: b, text: "An independent examination of financial statements to express an opinion on them" }
+      - { id: c, text: "Recording daily transactions" }
+      - { id: d, text: "Computing income tax" }
+    correct: b
+    explanation: "An audit is an independent check of the books and statements, ending in an opinion."
+  - id: 5e330000-0001-4000-8000-000000000029
+    topic_id: 2f9cacaf-feb3-71bb-86d5-23d6531fbbac
+    difficulty: 2
+    stem: "Vouching in auditing means:"
+    options:
+      - { id: a, text: "Examining the documentary evidence that supports entries in the books" }
+      - { id: b, text: "Counting the physical stock" }
+      - { id: c, text: "Valuing goodwill" }
+      - { id: d, text: "Appointing the auditor" }
+    correct: a
+    explanation: "Vouching checks entries against supporting documents such as invoices and receipts."
+  - id: 5e330000-0001-4000-8000-000000000030
+    topic_id: 2f9cacaf-feb3-71bb-86d5-23d6531fbbac
+    difficulty: 3
+    stem: "A company issues 5,000 shares of face value 10 each at 12 per share. The amount credited to the securities premium account is:"
+    options:
+      - { id: a, text: "60,000" }
+      - { id: b, text: "10,000" }
+      - { id: c, text: "2,000" }
+      - { id: d, text: "50,000" }
+    correct: b
+    explanation: "The premium is 12 - 10 = 2 per share, and 5,000 x 2 = 10,000."
+  - id: 5e330000-0001-4000-8000-000000000031
+    topic_id: fe97fad1-58f3-7e2c-8f53-06e54aada826
+    difficulty: 1
+    stem: "Descriptive analytics mainly answers which question?"
+    options:
+      - { id: a, text: "What will happen next?" }
+      - { id: b, text: "Which action is best?" }
+      - { id: c, text: "Who is responsible?" }
+      - { id: d, text: "What happened?" }
+    correct: d
+    explanation: "Descriptive analytics summarises past data to show what has happened."
+  - id: 5e330000-0001-4000-8000-000000000032
+    topic_id: fe97fad1-58f3-7e2c-8f53-06e54aada826
+    difficulty: 2
+    stem: "The primary goal of financial management in a company is generally taken to be:"
+    options:
+      - { id: a, text: "Maximising sales" }
+      - { id: b, text: "Increasing the number of staff" }
+      - { id: c, text: "Maximising shareholders' wealth" }
+      - { id: d, text: "Minimising dividends" }
+    correct: c
+    explanation: "Wealth maximisation takes account of risk and the timing of returns, so it is the accepted goal."
+  - id: 5e330000-0001-4000-8000-000000000033
+    topic_id: fe97fad1-58f3-7e2c-8f53-06e54aada826
+    difficulty: 3
+    stem: "The present value of 1,100 receivable after one year, at a discount rate of 10% per annum, is:"
+    options:
+      - { id: a, text: "1,000" }
+      - { id: b, text: "990" }
+      - { id: c, text: "1,210" }
+      - { id: d, text: "1,100" }
+    correct: a
+    explanation: "Present value = 1,100 / 1.10 = 1,000."
+  - id: 5e330000-0001-4000-8000-000000000034
+    topic_id: 5f689693-d940-72ac-8b82-6a948546360d
+    difficulty: 1
+    stem: "Contribution is equal to:"
+    options:
+      - { id: a, text: "Sales minus fixed cost" }
+      - { id: b, text: "Sales minus total cost" }
+      - { id: c, text: "Sales minus variable cost" }
+      - { id: d, text: "Variable cost minus fixed cost" }
+    correct: c
+    explanation: "Contribution is what remains from sales after meeting variable costs, and it goes towards fixed costs and profit."
+  - id: 5e330000-0001-4000-8000-000000000035
+    topic_id: 5f689693-d940-72ac-8b82-6a948546360d
+    difficulty: 2
+    stem: "A budget that is designed to change with the level of activity actually reached is called a:"
+    options:
+      - { id: a, text: "Fixed budget" }
+      - { id: b, text: "Cash budget" }
+      - { id: c, text: "Master budget" }
+      - { id: d, text: "Flexible budget" }
+    correct: d
+    explanation: "A flexible budget is recast for the actual activity level, unlike a fixed budget."
+  - id: 5e330000-0001-4000-8000-000000000036
+    topic_id: 5f689693-d940-72ac-8b82-6a948546360d
+    difficulty: 3
+    stem: "Fixed costs are 60,000 and the profit-volume ratio is 40%. The break-even sales are:"
+    options:
+      - { id: a, text: "24,000" }
+      - { id: b, text: "1,50,000" }
+      - { id: c, text: "1,00,000" }
+      - { id: d, text: "2,40,000" }
+    correct: b
+    explanation: "Break-even sales = fixed cost / P/V ratio = 60,000 / 0.40 = 1,50,000."
+  - id: 5e330000-0001-4000-8000-000000000037
+    topic_id: 51d5b8d8-a38b-7756-855e-14e0b61d71dd
+    difficulty: 1
+    stem: "How many members does a One Person Company under the Companies Act, 2013 have?"
+    options:
+      - { id: a, text: "One" }
+      - { id: b, text: "Two" }
+      - { id: c, text: "Three" }
+      - { id: d, text: "Seven" }
+    correct: a
+    explanation: "A One Person Company has a single member, who is its sole owner."
+  - id: 5e330000-0001-4000-8000-000000000038
+    topic_id: 51d5b8d8-a38b-7756-855e-14e0b61d71dd
+    difficulty: 2
+    stem: "Which body was set up under the Competition Act, 2002 to prevent practices that harm competition in India?"
+    options:
+      - { id: a, text: "SEBI" }
+      - { id: b, text: "RBI" }
+      - { id: c, text: "Competition Commission of India" }
+      - { id: d, text: "NCLAT" }
+    correct: c
+    explanation: "The Competition Commission of India is the regulator established under the Competition Act, 2002."
+  - id: 5e330000-0001-4000-8000-000000000039
+    topic_id: 51d5b8d8-a38b-7756-855e-14e0b61d71dd
+    difficulty: 3
+    stem: "Under the Insolvency and Bankruptcy Code, 2016, the adjudicating authority for corporate persons is the:"
+    options:
+      - { id: a, text: "High Court" }
+      - { id: b, text: "Debt Recovery Tribunal" }
+      - { id: c, text: "Securities Appellate Tribunal" }
+      - { id: d, text: "National Company Law Tribunal" }
+    correct: d
+    explanation: "The NCLT handles corporate insolvency, while the Debt Recovery Tribunal handles individuals and partnership firms."
+  - id: 5e330000-0001-4000-8000-000000000040
+    topic_id: 725a3fe2-ecd3-7480-86d6-df0eea3c034a
+    difficulty: 1
+    stem: "As a basic capital budgeting rule, a project should be accepted if its net present value is:"
+    options:
+      - { id: a, text: "Negative" }
+      - { id: b, text: "Positive" }
+      - { id: c, text: "Less than the initial outlay" }
+      - { id: d, text: "Not calculated" }
+    correct: b
+    explanation: "A positive NPV means the project earns more than the required rate of return."
+  - id: 5e330000-0001-4000-8000-000000000041
+    topic_id: 725a3fe2-ecd3-7480-86d6-df0eea3c034a
+    difficulty: 2
+    stem: "Diversifying a portfolio mainly reduces:"
+    options:
+      - { id: a, text: "Systematic risk" }
+      - { id: b, text: "Inflation" }
+      - { id: c, text: "The risk of the whole economy" }
+      - { id: d, text: "Unsystematic risk" }
+    correct: d
+    explanation: "Company-specific (unsystematic) risk averages out across many securities, while market-wide risk remains."
+  - id: 5e330000-0001-4000-8000-000000000042
+    topic_id: 725a3fe2-ecd3-7480-86d6-df0eea3c034a
+    difficulty: 3
+    stem: "The risk-free rate is 6%, the market return is 12% and the beta of a share is 1.5. The expected return by CAPM is:"
+    options:
+      - { id: a, text: "18%" }
+      - { id: b, text: "12%" }
+      - { id: c, text: "15%" }
+      - { id: d, text: "9%" }
+    correct: c
+    explanation: "Expected return = 6% + 1.5 x (12% - 6%) = 15%."
+  - id: 5e330000-0001-4000-8000-000000000043
+    topic_id: f659ae4b-a952-7f40-84ae-56f080682239
+    difficulty: 1
+    stem: "Which of the following is a head of income under the Income-tax Act, 1961?"
+    options:
+      - { id: a, text: "Wealth tax" }
+      - { id: b, text: "Income from house property" }
+      - { id: c, text: "Sales tax" }
+      - { id: d, text: "Customs duty" }
+    correct: b
+    explanation: "The heads of income are salaries, house property, business or profession, capital gains and other sources."
+  - id: 5e330000-0001-4000-8000-000000000044
+    topic_id: f659ae4b-a952-7f40-84ae-56f080682239
+    difficulty: 2
+    stem: "The main purpose of a Double Taxation Avoidance Agreement is to:"
+    options:
+      - { id: a, text: "Prevent the same income from being taxed in two countries" }
+      - { id: b, text: "Raise tax rates on foreign firms" }
+      - { id: c, text: "Stop foreign investment" }
+      - { id: d, text: "Exempt all income earned abroad" }
+    correct: a
+    explanation: "A DTAA allocates taxing rights between two countries so the same income is not taxed twice."
+  - id: 5e330000-0001-4000-8000-000000000045
+    topic_id: f659ae4b-a952-7f40-84ae-56f080682239
+    difficulty: 3
+    stem: "In transfer pricing, the arm's length price is the price that:"
+    options:
+      - { id: a, text: "The parent company decides" }
+      - { id: b, text: "Equals the cost of production" }
+      - { id: c, text: "Would apply in a comparable transaction between unrelated parties" }
+      - { id: d, text: "Is the lowest price in the market" }
+    correct: c
+    explanation: "The arm's length price is the price unrelated parties would agree in similar conditions."
+  - id: 5e330000-0001-4000-8000-000000000046
+    topic_id: 5512ec09-6c2d-78a2-8baa-7cb92f952fe1
+    difficulty: 1
+    stem: "Activity-based costing assigns overhead costs to products using:"
+    options:
+      - { id: a, text: "The selling price of each product" }
+      - { id: b, text: "Direct labour hours alone" }
+      - { id: c, text: "The number of employees" }
+      - { id: d, text: "Cost drivers linked to activities" }
+    correct: d
+    explanation: "ABC traces overhead to activities and then to products through the cost drivers of those activities."
+  - id: 5e330000-0001-4000-8000-000000000047
+    topic_id: 5512ec09-6c2d-78a2-8baa-7cb92f952fe1
+    difficulty: 2
+    stem: "A product's expected selling price is 500 and the desired profit is 100 per unit. Under target costing, the target cost is:"
+    options:
+      - { id: a, text: "600" }
+      - { id: b, text: "400" }
+      - { id: c, text: "500" }
+      - { id: d, text: "100" }
+    correct: b
+    explanation: "Target cost = target selling price - desired profit = 500 - 100 = 400."
+  - id: 5e330000-0001-4000-8000-000000000048
+    topic_id: 5512ec09-6c2d-78a2-8baa-7cb92f952fe1
+    difficulty: 3
+    stem: "Which of the following is NOT one of the four perspectives of the Balanced Scorecard?"
+    options:
+      - { id: a, text: "Statutory compliance" }
+      - { id: b, text: "Customer" }
+      - { id: c, text: "Financial" }
+      - { id: d, text: "Learning and growth" }
+    correct: a
+    explanation: "The four perspectives are financial, customer, internal business process, and learning and growth."
+  - id: 5e330000-0001-4000-8000-000000000049
+    topic_id: 798b3e14-1e68-75b5-8f95-93957436e6c4
+    difficulty: 1
+    stem: "A cost audit is mainly the verification of:"
+    options:
+      - { id: a, text: "Share transfers" }
+      - { id: b, text: "Bank statements" }
+      - { id: c, text: "Cost records and cost accounts" }
+      - { id: d, text: "Income tax returns" }
+    correct: c
+    explanation: "Cost audit checks whether cost records and cost accounts are accurate and follow the prescribed rules."
+  - id: 5e330000-0001-4000-8000-000000000050
+    topic_id: 798b3e14-1e68-75b5-8f95-93957436e6c4
+    difficulty: 2
+    stem: "Which section of the Companies Act, 2013 deals with the maintenance of cost records and cost audit?"
+    options:
+      - { id: a, text: "Section 134" }
+      - { id: b, text: "Section 139" }
+      - { id: c, text: "Section 177" }
+      - { id: d, text: "Section 148" }
+    correct: d
+    explanation: "Section 148 covers cost records and cost audit; Section 139 deals with appointment of statutory auditors."
+  - id: 5e330000-0001-4000-8000-000000000051
+    topic_id: 798b3e14-1e68-75b5-8f95-93957436e6c4
+    difficulty: 3
+    stem: "A cost auditor appointed under the Companies Act, 2013 must be:"
+    options:
+      - { id: a, text: "A director of the company" }
+      - { id: b, text: "A Cost Accountant in practice" }
+      - { id: c, text: "An officer of the company's cost department" }
+      - { id: d, text: "Any shareholder of the company" }
+    correct: b
+    explanation: "Section 148 requires the cost auditor to be a Cost Accountant in practice."
+  - id: 5e330000-0001-4000-8000-000000000053
+    topic_id: 6c745914-9b1a-7377-8b95-76702b8df142
+    difficulty: 2
+    stem: "Input tax credit under GST allows a registered person to:"
+    options:
+      - { id: a, text: "Set off the GST paid on eligible inputs against the GST payable on outputs" }
+      - { id: b, text: "Claim a refund of income tax" }
+      - { id: c, text: "Avoid registration" }
+      - { id: d, text: "Pay GST only at the year end" }
+    correct: a
+    explanation: "Input tax credit reduces output GST liability by the tax already paid on eligible purchases."
+  - id: 5e330000-0001-4000-8000-000000000054
+    topic_id: 6c745914-9b1a-7377-8b95-76702b8df142
+    difficulty: 3
+    stem: "A trader's output GST for a month is 18,000 and the eligible input tax credit is 12,000. The GST payable in cash is:"
+    options:
+      - { id: a, text: "30,000" }
+      - { id: b, text: "12,000" }
+      - { id: c, text: "18,000" }
+      - { id: d, text: "6,000" }
+    correct: d
+    explanation: "Cash payable = output tax - input tax credit = 18,000 - 12,000 = 6,000."
+  - id: 5e330000-0001-4000-8000-000000000055
+    topic_id: 7cc291b1-0bb4-7b8b-8ddb-8c4bb78609b4
+    difficulty: 1
+    stem: "ICMAI stands for:"
+    options:
+      - { id: a, text: "Indian Cost and Management Accountants Institute" }
+      - { id: b, text: "Institute of Company Accountants of India" }
+      - { id: c, text: "Institute of Cost Accountants of India" }
+      - { id: d, text: "Indian Council of Management Auditors" }
+    correct: c
+    explanation: "ICMAI is the Institute of Cost Accountants of India, which conducts the CMA course."
+  - id: 5e330000-0001-4000-8000-000000000056
+    topic_id: 7cc291b1-0bb4-7b8b-8ddb-8c4bb78609b4
+    difficulty: 2
+    stem: "The three levels of the CMA course, in order, are:"
+    options:
+      - { id: a, text: "Foundation, Intermediate, Final" }
+      - { id: b, text: "Intermediate, Foundation, Final" }
+      - { id: c, text: "Foundation, Final, Intermediate" }
+      - { id: d, text: "Final, Intermediate, Foundation" }
+    correct: a
+    explanation: "A student moves from Foundation to Intermediate and then to Final."
+  - id: 5e330000-0001-4000-8000-000000000057
+    topic_id: 7cc291b1-0bb4-7b8b-8ddb-8c4bb78609b4
+    difficulty: 3
+    stem: "Direct material is 40,000, direct labour is 20,000, direct expenses are 5,000 and factory overheads are 10,000. The factory cost is:"
+    options:
+      - { id: a, text: "65,000" }
+      - { id: b, text: "70,000" }
+      - { id: c, text: "85,000" }
+      - { id: d, text: "75,000" }
+    correct: d
+    explanation: "Prime cost is 65,000; adding factory overheads of 10,000 gives a factory cost of 75,000."
+  - id: 5e330000-0001-4000-8000-000000000058
+    topic_id: 6572cc14-a9dd-72f0-8e16-be3aca5ba5d8
+    difficulty: 1
+    stem: "தமிழில் உயிர் எழுத்துகள் எத்தனை?"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "12" }
+      - { id: c, text: "18" }
+      - { id: d, text: "216" }
+    correct: b
+    explanation: "அ முதல் ஔ வரை தமிழில் 12 உயிர் எழுத்துகள் உள்ளன."
+  - id: 5e330000-0001-4000-8000-000000000059
+    topic_id: 6572cc14-a9dd-72f0-8e16-be3aca5ba5d8
+    difficulty: 2
+    stem: "தமிழில் மெய் எழுத்துகள் எத்தனை?"
+    options:
+      - { id: a, text: "18" }
+      - { id: b, text: "12" }
+      - { id: c, text: "216" }
+      - { id: d, text: "247" }
+    correct: a
+    explanation: "க் முதல் ன் வரை தமிழில் 18 மெய் எழுத்துகள் உள்ளன."
+  - id: 5e330000-0001-4000-8000-000000000060
+    topic_id: 6572cc14-a9dd-72f0-8e16-be3aca5ba5d8
+    difficulty: 3
+    stem: "தமிழில் உயிர்மெய் எழுத்துகள் எத்தனை?"
+    options:
+      - { id: a, text: "18" }
+      - { id: b, text: "12" }
+      - { id: c, text: "247" }
+      - { id: d, text: "216" }
+    correct: d
+    explanation: "18 மெய் எழுத்துகளும் 12 உயிர் எழுத்துகளும் சேர்ந்து 18 x 12 = 216 உயிர்மெய் எழுத்துகள் உருவாகின்றன."
+  - id: 5e330000-0001-4000-8000-000000000061
+    topic_id: 28e0c334-24a0-740d-8e6d-e46b05e60b59
+    difficulty: 1
+    stem: "தமிழ் இலக்கணம் எத்தனை வகைப்படும்?"
+    options:
+      - { id: a, text: "மூன்று" }
+      - { id: b, text: "நான்கு" }
+      - { id: c, text: "ஐந்து" }
+      - { id: d, text: "ஆறு" }
+    correct: c
+    explanation: "எழுத்து, சொல், பொருள், யாப்பு, அணி என இலக்கணம் ஐந்து வகைப்படும்."
+  - id: 5e330000-0001-4000-8000-000000000062
+    topic_id: 28e0c334-24a0-740d-8e6d-e46b05e60b59
+    difficulty: 2
+    stem: "திணை எத்தனை வகைப்படும்?"
+    options:
+      - { id: a, text: "இரண்டு" }
+      - { id: b, text: "மூன்று" }
+      - { id: c, text: "ஐந்து" }
+      - { id: d, text: "ஏழு" }
+    correct: a
+    explanation: "திணை உயர்திணை, அஃறிணை என இரண்டு வகைப்படும்."
+  - id: 5e330000-0001-4000-8000-000000000063
+    topic_id: 28e0c334-24a0-740d-8e6d-e46b05e60b59
+    difficulty: 3
+    stem: "'மாணவர்கள் வந்தனர்' என்னும் தொடரில் அமைந்துள்ள பால் எது?"
+    options:
+      - { id: a, text: "ஆண்பால்" }
+      - { id: b, text: "பலர்பால்" }
+      - { id: c, text: "ஒன்றன்பால்" }
+      - { id: d, text: "பலவின்பால்" }
+    correct: b
+    explanation: "மாணவர்கள் என்பது உயர்திணையில் பலரைக் குறிப்பதால் அது பலர்பால் ஆகும்."
+  - id: 5e330000-0001-4000-8000-000000000064
+    topic_id: c7b4725b-56fc-7b97-8323-4ec5e95e8615
+    difficulty: 1
+    stem: "திருக்குறளின் ஆசிரியர் யார்?"
+    options:
+      - { id: a, text: "இளங்கோவடிகள்" }
+      - { id: b, text: "கம்பர்" }
+      - { id: c, text: "திருவள்ளுவர்" }
+      - { id: d, text: "ஔவையார்" }
+    correct: c
+    explanation: "திருக்குறளை இயற்றியவர் திருவள்ளுவர். இளங்கோவடிகள் சிலப்பதிகாரத்தையும், கம்பர் கம்பராமாயணத்தையும் இயற்றியவர்கள்."
+  - id: 5e330000-0001-4000-8000-000000000065
+    topic_id: c7b4725b-56fc-7b97-8323-4ec5e95e8615
+    difficulty: 2
+    stem: "திருக்குறளில் உள்ள அதிகாரங்களின் எண்ணிக்கை எத்தனை?"
+    options:
+      - { id: a, text: "100" }
+      - { id: b, text: "108" }
+      - { id: c, text: "1330" }
+      - { id: d, text: "133" }
+    correct: d
+    explanation: "திருக்குறள் 133 அதிகாரங்களையும் 1330 குறள்களையும் கொண்டது."
+  - id: 5e330000-0001-4000-8000-000000000066
+    topic_id: c7b4725b-56fc-7b97-8323-4ec5e95e8615
+    difficulty: 3
+    stem: "மணிமேகலைக் காப்பியத்தை இயற்றியவர் யார்?"
+    options:
+      - { id: a, text: "சீத்தலைச் சாத்தனார்" }
+      - { id: b, text: "இளங்கோவடிகள்" }
+      - { id: c, text: "கம்பர்" }
+      - { id: d, text: "சேக்கிழார்" }
+    correct: a
+    explanation: "மணிமேகலையை இயற்றியவர் சீத்தலைச் சாத்தனார்; சிலப்பதிகாரத்தை இயற்றியவர் இளங்கோவடிகள்."
+  - id: 5e330000-0001-4000-8000-000000000067
+    topic_id: 4653d907-5c4b-789a-880b-4cdfdcab4c39
+    difficulty: 1
+    stem: "'தமிழ்த் தாத்தா' என்று போற்றப்படுபவர் யார்?"
+    options:
+      - { id: a, text: "பாரதியார்" }
+      - { id: b, text: "உ.வே. சாமிநாதையர்" }
+      - { id: c, text: "பாரதிதாசன்" }
+      - { id: d, text: "திரு.வி.க." }
+    correct: b
+    explanation: "பழைய தமிழ் நூல்களைத் தேடித் தொகுத்து வெளியிட்ட உ.வே. சாமிநாதையர் தமிழ்த் தாத்தா எனப் போற்றப்படுகிறார்."
+  - id: 5e330000-0001-4000-8000-000000000068
+    topic_id: 4653d907-5c4b-789a-880b-4cdfdcab4c39
+    difficulty: 2
+    stem: "'பாஞ்சாலி சபதம்' என்னும் நூலை இயற்றியவர் யார்?"
+    options:
+      - { id: a, text: "பாரதிதாசன்" }
+      - { id: b, text: "கண்ணதாசன்" }
+      - { id: c, text: "பாரதியார்" }
+      - { id: d, text: "வாணிதாசன்" }
+    correct: c
+    explanation: "பாஞ்சாலி சபதம் சுப்பிரமணிய பாரதியார் இயற்றிய நூல்."
+  - id: 5e330000-0001-4000-8000-000000000069
+    topic_id: 4653d907-5c4b-789a-880b-4cdfdcab4c39
+    difficulty: 3
+    stem: "'தேம்பாவணி' என்னும் காப்பியத்தை இயற்றியவர் யார்?"
+    options:
+      - { id: a, text: "உமறுப்புலவர்" }
+      - { id: b, text: "கம்பர்" }
+      - { id: c, text: "சேக்கிழார்" }
+      - { id: d, text: "வீரமாமுனிவர்" }
+    correct: d
+    explanation: "தேம்பாவணியை இயற்றியவர் வீரமாமுனிவர் (கான்ஸ்டான்டின் ஜோசப் பெஸ்கி)."
+  - id: 5e330000-0001-4000-8000-000000000070
+    topic_id: 2e2085a1-ec05-760c-893d-cd7067c14d53
+    difficulty: 1
+    stem: "திருக்குறள் எந்தப் பாவகையில் அமைந்துள்ளது?"
+    options:
+      - { id: a, text: "குறள் வெண்பா" }
+      - { id: b, text: "ஆசிரியப்பா" }
+      - { id: c, text: "கலிப்பா" }
+      - { id: d, text: "வஞ்சிப்பா" }
+    correct: a
+    explanation: "திருக்குறள் இரண்டு அடிகளால் ஆன குறள் வெண்பாவால் அமைந்தது."
+  - id: 5e330000-0001-4000-8000-000000000071
+    topic_id: 2e2085a1-ec05-760c-893d-cd7067c14d53
+    difficulty: 2
+    stem: "ஔவையார் இயற்றிய நூல் எது?"
+    options:
+      - { id: a, text: "திருக்குறள்" }
+      - { id: b, text: "ஆத்திசூடி" }
+      - { id: c, text: "நாலடியார்" }
+      - { id: d, text: "பழமொழி நானூறு" }
+    correct: b
+    explanation: "ஆத்திசூடி, கொன்றை வேந்தன் ஆகியவை ஔவையார் இயற்றிய நூல்கள்."
+  - id: 5e330000-0001-4000-8000-000000000072
+    topic_id: 2e2085a1-ec05-760c-893d-cd7067c14d53
+    difficulty: 3
+    stem: "எட்டுத்தொகை நூல்களுள் ஒன்று எது?"
+    options:
+      - { id: a, text: "சிலப்பதிகாரம்" }
+      - { id: b, text: "மணிமேகலை" }
+      - { id: c, text: "புறநானூறு" }
+      - { id: d, text: "திருமுருகாற்றுப்படை" }
+    correct: c
+    explanation: "புறநானூறு எட்டுத்தொகையில் ஒன்று; திருமுருகாற்றுப்படை பத்துப்பாட்டைச் சேர்ந்தது."
+  - id: 5e330000-0001-4000-8000-000000000073
+    topic_id: c15fc90f-bc15-7bb2-8262-1b191f147a26
+    difficulty: 1
+    stem: "A well-structured Mains answer is usually organised as:"
+    options:
+      - { id: a, text: "Conclusion only" }
+      - { id: b, text: "Body only" }
+      - { id: c, text: "Conclusion, then introduction" }
+      - { id: d, text: "Introduction, body, conclusion" }
+    correct: d
+    explanation: "A short introduction, a body with points, and a brief conclusion make the answer easy to follow."
+  - id: 5e330000-0001-4000-8000-000000000074
+    topic_id: c15fc90f-bc15-7bb2-8262-1b191f147a26
+    difficulty: 2
+    stem: "If a question asks you to 'critically examine' an issue, you should:"
+    options:
+      - { id: a, text: "Weigh strengths and weaknesses and reach a reasoned conclusion" }
+      - { id: b, text: "List only the faults" }
+      - { id: c, text: "List only the merits" }
+      - { id: d, text: "Only define the term" }
+    correct: a
+    explanation: "'Critically' calls for a balanced assessment of both sides, followed by your own view."
+  - id: 5e330000-0001-4000-8000-000000000075
+    topic_id: c15fc90f-bc15-7bb2-8262-1b191f147a26
+    difficulty: 3
+    stem: "In recent UPSC Civil Services Mains General Studies papers, a 15-mark question has a word limit of about:"
+    options:
+      - { id: a, text: "100 words" }
+      - { id: b, text: "250 words" }
+      - { id: c, text: "150 words" }
+      - { id: d, text: "500 words" }
+    correct: b
+    explanation: "Papers suggest about 150 words for 10 marks and about 250 words for 15 marks."
+  - id: 5e330000-0001-4000-8000-000000000076
+    topic_id: 8322e01a-ea5f-791c-868f-92553b9212a8
+    difficulty: 1
+    stem: "In India, the Census is normally conducted once every:"
+    options:
+      - { id: a, text: "5 years" }
+      - { id: b, text: "7 years" }
+      - { id: c, text: "10 years" }
+      - { id: d, text: "15 years" }
+    correct: c
+    explanation: "India's Census is a decennial exercise, held every ten years."
+  - id: 5e330000-0001-4000-8000-000000000077
+    topic_id: 8322e01a-ea5f-791c-868f-92553b9212a8
+    difficulty: 2
+    stem: "The term 'Sanskritisation' was popularised by:"
+    options:
+      - { id: a, text: "M. N. Srinivas" }
+      - { id: b, text: "B. R. Ambedkar" }
+      - { id: c, text: "G. S. Ghurye" }
+      - { id: d, text: "Irawati Karve" }
+    correct: a
+    explanation: "M. N. Srinivas used the term for the process by which lower groups adopt the customs of higher castes."
+  - id: 5e330000-0001-4000-8000-000000000078
+    topic_id: 8322e01a-ea5f-791c-868f-92553b9212a8
+    difficulty: 3
+    stem: "Which Article of the Indian Constitution abolishes untouchability?"
+    options:
+      - { id: a, text: "Article 14" }
+      - { id: b, text: "Article 15" }
+      - { id: c, text: "Article 21" }
+      - { id: d, text: "Article 17" }
+    correct: d
+    explanation: "Article 17 abolishes untouchability and forbids its practice in any form."
+  - id: 5e330000-0001-4000-8000-000000000079
+    topic_id: 6f99f472-5446-7a04-8300-7ad5e3fb43d0
+    difficulty: 1
+    stem: "The Right to Information Act was enacted in:"
+    options:
+      - { id: a, text: "2000" }
+      - { id: b, text: "2005" }
+      - { id: c, text: "2010" }
+      - { id: d, text: "2013" }
+    correct: b
+    explanation: "The Right to Information Act was passed in 2005."
+  - id: 5e330000-0001-4000-8000-000000000080
+    topic_id: 6f99f472-5446-7a04-8300-7ad5e3fb43d0
+    difficulty: 2
+    stem: "MGNREGA guarantees how many days of wage employment in a year to a rural household whose adult members volunteer for unskilled manual work?"
+    options:
+      - { id: a, text: "50" }
+      - { id: b, text: "150" }
+      - { id: c, text: "100" }
+      - { id: d, text: "200" }
+    correct: c
+    explanation: "The Act guarantees at least 100 days of wage employment per rural household in a financial year."
+  - id: 5e330000-0001-4000-8000-000000000081
+    topic_id: 6f99f472-5446-7a04-8300-7ad5e3fb43d0
+    difficulty: 3
+    stem: "The 73rd Constitutional Amendment Act gave constitutional status to:"
+    options:
+      - { id: a, text: "Municipalities" }
+      - { id: b, text: "Cooperative societies" }
+      - { id: c, text: "The Finance Commission" }
+      - { id: d, text: "Panchayati Raj institutions" }
+    correct: d
+    explanation: "The 73rd Amendment added Part IX on panchayats, while the 74th Amendment covers municipalities."
+  - id: 5e330000-0001-4000-8000-000000000082
+    topic_id: 5dfe47b9-b3c4-7b66-8c9a-4256eafc49eb
+    difficulty: 1
+    stem: "The headquarters of the United Nations is in:"
+    options:
+      - { id: a, text: "Geneva" }
+      - { id: b, text: "New York" }
+      - { id: c, text: "Paris" }
+      - { id: d, text: "Vienna" }
+    correct: b
+    explanation: "The UN headquarters stands in New York City."
+  - id: 5e330000-0001-4000-8000-000000000083
+    topic_id: 5dfe47b9-b3c4-7b66-8c9a-4256eafc49eb
+    difficulty: 2
+    stem: "The SAARC Secretariat is located in:"
+    options:
+      - { id: a, text: "Kathmandu" }
+      - { id: b, text: "Dhaka" }
+      - { id: c, text: "Colombo" }
+      - { id: d, text: "Islamabad" }
+    correct: a
+    explanation: "The SAARC Secretariat was set up in Kathmandu, Nepal, in 1987."
+  - id: 5e330000-0001-4000-8000-000000000084
+    topic_id: 5dfe47b9-b3c4-7b66-8c9a-4256eafc49eb
+    difficulty: 3
+    stem: "The Quad (Quadrilateral Security Dialogue) groups India with which three countries?"
+    options:
+      - { id: a, text: "USA, UK and Japan" }
+      - { id: b, text: "Russia, Japan and Australia" }
+      - { id: c, text: "China, Japan and USA" }
+      - { id: d, text: "USA, Japan and Australia" }
+    correct: d
+    explanation: "The Quad consists of India, the United States, Japan and Australia."
+  - id: 5e330000-0001-4000-8000-000000000085
+    topic_id: 2752158c-bae1-73c1-878e-e06d441b255a
+    difficulty: 1
+    stem: "The Disaster Management Act was passed in:"
+    options:
+      - { id: a, text: "2001" }
+      - { id: b, text: "2015" }
+      - { id: c, text: "2005" }
+      - { id: d, text: "1995" }
+    correct: c
+    explanation: "India's Disaster Management Act was enacted in 2005."
+  - id: 5e330000-0001-4000-8000-000000000086
+    topic_id: 2752158c-bae1-73c1-878e-e06d441b255a
+    difficulty: 2
+    stem: "The National Disaster Management Authority is headed by the:"
+    options:
+      - { id: a, text: "Home Minister" }
+      - { id: b, text: "President" }
+      - { id: c, text: "Defence Minister" }
+      - { id: d, text: "Prime Minister" }
+    correct: d
+    explanation: "Under the Disaster Management Act, 2005 the Prime Minister is the chairperson of the NDMA."
+  - id: 5e330000-0001-4000-8000-000000000087
+    topic_id: 2752158c-bae1-73c1-878e-e06d441b255a
+    difficulty: 3
+    stem: "The Sendai Framework for Disaster Risk Reduction covers the period:"
+    options:
+      - { id: a, text: "2005 to 2015" }
+      - { id: b, text: "2015 to 2030" }
+      - { id: c, text: "2010 to 2020" }
+      - { id: d, text: "2020 to 2040" }
+    correct: b
+    explanation: "The Sendai Framework was adopted in 2015 and runs until 2030."
+  - id: 5e330000-0001-4000-8000-000000000088
+    topic_id: a9672b84-c243-7d7f-89c5-1a707f28d725
+    difficulty: 1
+    stem: "In public service, integrity mainly means:"
+    options:
+      - { id: a, text: "Acting honestly and consistently with one's moral values" }
+      - { id: b, text: "Obeying every order without question" }
+      - { id: c, text: "Being liked by colleagues" }
+      - { id: d, text: "Avoiding all decisions" }
+    correct: a
+    explanation: "Integrity is the match between a person's values, words and actions, together with honesty."
+  - id: 5e330000-0001-4000-8000-000000000089
+    topic_id: a9672b84-c243-7d7f-89c5-1a707f28d725
+    difficulty: 2
+    stem: "The concept of emotional intelligence was popularised by:"
+    options:
+      - { id: a, text: "Ivan Pavlov" }
+      - { id: b, text: "Max Weber" }
+      - { id: c, text: "Daniel Goleman" }
+      - { id: d, text: "Sigmund Freud" }
+    correct: c
+    explanation: "Daniel Goleman's 1995 book brought emotional intelligence to a wide audience."
+  - id: 5e330000-0001-4000-8000-000000000090
+    topic_id: a9672b84-c243-7d7f-89c5-1a707f28d725
+    difficulty: 3
+    stem: "Which of the following is among the Seven Principles of Public Life (Nolan Principles)?"
+    options:
+      - { id: a, text: "Popularity" }
+      - { id: b, text: "Secrecy" }
+      - { id: c, text: "Profitability" }
+      - { id: d, text: "Objectivity" }
+    correct: d
+    explanation: "The seven principles are selflessness, integrity, objectivity, accountability, openness, honesty and leadership."
+  - id: 5e330000-0001-4000-8000-000000000091
+    topic_id: d1cbf577-9975-7f6c-87af-6a3412d65506
+    difficulty: 1
+    stem: "In an essay, the central idea is normally stated in the:"
+    options:
+      - { id: a, text: "Footnote" }
+      - { id: b, text: "Introduction" }
+      - { id: c, text: "Last line only" }
+      - { id: d, text: "Title page" }
+    correct: b
+    explanation: "The introduction tells the reader what the essay is about and the line it will take."
+  - id: 5e330000-0001-4000-8000-000000000092
+    topic_id: d1cbf577-9975-7f6c-87af-6a3412d65506
+    difficulty: 2
+    stem: "In the UPSC Civil Services Mains Essay paper, a candidate has to write:"
+    options:
+      - { id: a, text: "One essay" }
+      - { id: b, text: "Four essays" }
+      - { id: c, text: "Two essays, one from each of two sections" }
+      - { id: d, text: "Three essays" }
+    correct: c
+    explanation: "The paper has Section A and Section B, and the candidate writes one essay from each."
+  - id: 5e330000-0001-4000-8000-000000000093
+    topic_id: d1cbf577-9975-7f6c-87af-6a3412d65506
+    difficulty: 3
+    stem: "The suggested word limit for each essay in UPSC Civil Services Mains is about:"
+    options:
+      - { id: a, text: "1000 to 1200 words" }
+      - { id: b, text: "250 to 300 words" }
+      - { id: c, text: "500 to 600 words" }
+      - { id: d, text: "2000 to 2500 words" }
+    correct: a
+    explanation: "The instructions on the paper ask for essays of about 1000 to 1200 words."
+  - id: 5e330000-0001-4000-8000-000000000094
+    topic_id: 62406405-6e34-7ebe-8acc-f7a22fea19fd
+    difficulty: 1
+    stem: "How many optional subject papers does a UPSC Civil Services Mains candidate write?"
+    options:
+      - { id: a, text: "One" }
+      - { id: b, text: "Three" }
+      - { id: c, text: "Two" }
+      - { id: d, text: "Four" }
+    correct: c
+    explanation: "The optional subject has two papers, Paper I and Paper II."
+  - id: 5e330000-0001-4000-8000-000000000095
+    topic_id: 62406405-6e34-7ebe-8acc-f7a22fea19fd
+    difficulty: 2
+    stem: "Each optional subject paper in UPSC Civil Services Mains carries:"
+    options:
+      - { id: a, text: "100 marks" }
+      - { id: b, text: "150 marks" }
+      - { id: c, text: "200 marks" }
+      - { id: d, text: "250 marks" }
+    correct: d
+    explanation: "Each of the two optional papers is of 250 marks, so the optional is worth 500 marks."
+  - id: 5e330000-0001-4000-8000-000000000096
+    topic_id: 62406405-6e34-7ebe-8acc-f7a22fea19fd
+    difficulty: 3
+    stem: "The written part of the UPSC Civil Services Mains examination (before the interview) totals:"
+    options:
+      - { id: a, text: "1500 marks" }
+      - { id: b, text: "1750 marks" }
+      - { id: c, text: "2025 marks" }
+      - { id: d, text: "1200 marks" }
+    correct: b
+    explanation: "The nine papers total 1750 marks; adding the 275-mark interview gives 2025."
+  - id: 5e330000-0001-4000-8000-000000000097
+    topic_id: 521adaaa-016d-77ee-84bf-04e85624e640
+    difficulty: 1
+    stem: "A question that begins with 'Enumerate' expects you to:"
+    options:
+      - { id: a, text: "List the points one by one" }
+      - { id: b, text: "Compare two things" }
+      - { id: c, text: "Tell a personal story" }
+      - { id: d, text: "Draw a diagram only" }
+    correct: a
+    explanation: "'Enumerate' asks for a clear list of the relevant points."
+  - id: 5e330000-0001-4000-8000-000000000098
+    topic_id: 521adaaa-016d-77ee-84bf-04e85624e640
+    difficulty: 2
+    stem: "When a question asks you to 'compare', you should:"
+    options:
+      - { id: a, text: "Predict the future" }
+      - { id: b, text: "Give only a definition" }
+      - { id: c, text: "Show the similarities and differences" }
+      - { id: d, text: "Describe only one side" }
+    correct: c
+    explanation: "To compare is to bring out both likenesses and differences."
+  - id: 5e330000-0001-4000-8000-000000000099
+    topic_id: 521adaaa-016d-77ee-84bf-04e85624e640
+    difficulty: 3
+    stem: "Each UPSC Civil Services Mains paper lasts:"
+    options:
+      - { id: a, text: "2 hours" }
+      - { id: b, text: "1 hour" }
+      - { id: c, text: "4 hours" }
+      - { id: d, text: "3 hours" }
+    correct: d
+    explanation: "Each Mains paper is a three-hour paper."
+  - id: 5e330000-0001-4000-8000-000000000100
+    topic_id: dbd1b63a-9967-703c-87a1-1ea5eb3acdc2
+    difficulty: 1
+    stem: "In India, Ind AS are notified by the:"
+    options:
+      - { id: a, text: "RBI" }
+      - { id: b, text: "Ministry of Corporate Affairs" }
+      - { id: c, text: "Income Tax Department" }
+      - { id: d, text: "NITI Aayog" }
+    correct: b
+    explanation: "Ind AS are notified by the Ministry of Corporate Affairs under the Companies (Indian Accounting Standards) Rules, 2015."
+  - id: 5e330000-0001-4000-8000-000000000101
+    topic_id: dbd1b63a-9967-703c-87a1-1ea5eb3acdc2
+    difficulty: 2
+    stem: "Which of the following is a component of a complete set of financial statements under Ind AS 1?"
+    options:
+      - { id: a, text: "Directors' report" }
+      - { id: b, text: "Auditor's report" }
+      - { id: c, text: "Statement of changes in equity" }
+      - { id: d, text: "Corporate governance report" }
+    correct: c
+    explanation: "Ind AS 1 lists the balance sheet, statement of profit and loss, statement of changes in equity, statement of cash flows and notes."
+  - id: 5e330000-0001-4000-8000-000000000102
+    topic_id: dbd1b63a-9967-703c-87a1-1ea5eb3acdc2
+    difficulty: 3
+    stem: "Which Ind AS deals with the Statement of Cash Flows?"
+    options:
+      - { id: a, text: "Ind AS 1" }
+      - { id: b, text: "Ind AS 2" }
+      - { id: c, text: "Ind AS 16" }
+      - { id: d, text: "Ind AS 7" }
+    correct: d
+    explanation: "Ind AS 7 is the standard on Statement of Cash Flows."
+  - id: 5e330000-0001-4000-8000-000000000103
+    topic_id: db0db704-22a4-7eb2-80bb-72adffa0664e
+    difficulty: 1
+    stem: "Which of the following is a fundamental qualitative characteristic of useful financial information in the Conceptual Framework?"
+    options:
+      - { id: a, text: "Comparability" }
+      - { id: b, text: "Relevance" }
+      - { id: c, text: "Timeliness" }
+      - { id: d, text: "Verifiability" }
+    correct: b
+    explanation: "The two fundamental characteristics are relevance and faithful representation."
+  - id: 5e330000-0001-4000-8000-000000000104
+    topic_id: db0db704-22a4-7eb2-80bb-72adffa0664e
+    difficulty: 2
+    stem: "Under the Conceptual Framework, an asset is:"
+    options:
+      - { id: a, text: "Any cash payment made" }
+      - { id: b, text: "Any item that is owned physically" }
+      - { id: c, text: "A present economic resource controlled by the entity as a result of past events" }
+      - { id: d, text: "Any future expected profit" }
+    correct: c
+    explanation: "The framework defines an asset as a present economic resource controlled by the entity as a result of past events."
+  - id: 5e330000-0001-4000-8000-000000000105
+    topic_id: db0db704-22a4-7eb2-80bb-72adffa0664e
+    difficulty: 3
+    stem: "Which of the following is an enhancing qualitative characteristic?"
+    options:
+      - { id: a, text: "Verifiability" }
+      - { id: b, text: "Relevance" }
+      - { id: c, text: "Faithful representation" }
+      - { id: d, text: "Going concern" }
+    correct: a
+    explanation: "The enhancing characteristics are comparability, verifiability, timeliness and understandability."
+  - id: 5e330000-0001-4000-8000-000000000106
+    topic_id: 8516e744-e41c-780c-8efa-5312fecbb5c2
+    difficulty: 1
+    stem: "Ind AS 2 requires inventories to be measured at:"
+    options:
+      - { id: a, text: "Selling price" }
+      - { id: b, text: "The higher of cost and net realisable value" }
+      - { id: c, text: "Current replacement cost" }
+      - { id: d, text: "The lower of cost and net realisable value" }
+    correct: d
+    explanation: "Ind AS 2 measures inventories at the lower of cost and net realisable value."
+  - id: 5e330000-0001-4000-8000-000000000107
+    topic_id: 8516e744-e41c-780c-8efa-5312fecbb5c2
+    difficulty: 2
+    stem: "Which Ind AS deals with Revenue from Contracts with Customers?"
+    options:
+      - { id: a, text: "Ind AS 115" }
+      - { id: b, text: "Ind AS 116" }
+      - { id: c, text: "Ind AS 109" }
+      - { id: d, text: "Ind AS 37" }
+    correct: a
+    explanation: "Ind AS 115 covers revenue from contracts with customers; Ind AS 116 covers leases."
+  - id: 5e330000-0001-4000-8000-000000000108
+    topic_id: 8516e744-e41c-780c-8efa-5312fecbb5c2
+    difficulty: 3
+    stem: "Under Ind AS 36, the recoverable amount of an asset is the:"
+    options:
+      - { id: a, text: "Lower of fair value less costs of disposal and value in use" }
+      - { id: b, text: "Higher of fair value less costs of disposal and value in use" }
+      - { id: c, text: "Original cost" }
+      - { id: d, text: "Net book value" }
+    correct: b
+    explanation: "Ind AS 36 defines recoverable amount as the higher of fair value less costs of disposal and value in use."
+  - id: 5e330000-0001-4000-8000-000000000109
+    topic_id: 182a505a-c0bc-787d-8f98-b7a2709537a3
+    difficulty: 1
+    stem: "Which Ind AS deals with Consolidated Financial Statements?"
+    options:
+      - { id: a, text: "Ind AS 27" }
+      - { id: b, text: "Ind AS 28" }
+      - { id: c, text: "Ind AS 110" }
+      - { id: d, text: "Ind AS 103" }
+    correct: c
+    explanation: "Ind AS 110 sets out when and how a parent prepares consolidated financial statements."
+  - id: 5e330000-0001-4000-8000-000000000110
+    topic_id: 182a505a-c0bc-787d-8f98-b7a2709537a3
+    difficulty: 2
+    stem: "Under Ind AS 28, an investor is presumed to have significant influence if it holds at least what share of the voting power of the investee?"
+    options:
+      - { id: a, text: "10%" }
+      - { id: b, text: "51%" }
+      - { id: c, text: "75%" }
+      - { id: d, text: "20%" }
+    correct: d
+    explanation: "Holding 20% or more of the voting power presumes significant influence unless shown otherwise."
+  - id: 5e330000-0001-4000-8000-000000000111
+    topic_id: 182a505a-c0bc-787d-8f98-b7a2709537a3
+    difficulty: 3
+    stem: "Under Ind AS 103, business combinations other than those under common control are accounted for using the:"
+    options:
+      - { id: a, text: "Acquisition method" }
+      - { id: b, text: "Pooling of interests method" }
+      - { id: c, text: "Equity method" }
+      - { id: d, text: "Cost method" }
+    correct: a
+    explanation: "Ind AS 103 requires the acquisition method, while common control combinations use the pooling of interests method."
+  - id: 5e330000-0001-4000-8000-000000000112
+    topic_id: 3b25542d-a0c5-74ea-8a80-2e8b793c6308
+    difficulty: 1
+    stem: "Ind AS 101 deals with:"
+    options:
+      - { id: a, text: "Inventories" }
+      - { id: b, text: "Leases" }
+      - { id: c, text: "First-time Adoption of Indian Accounting Standards" }
+      - { id: d, text: "Presentation of Financial Statements" }
+    correct: c
+    explanation: "Ind AS 101 is the standard on first-time adoption of Ind AS."
+  - id: 5e330000-0001-4000-8000-000000000113
+    topic_id: 3b25542d-a0c5-74ea-8a80-2e8b793c6308
+    difficulty: 2
+    stem: "The date of transition to Ind AS is the:"
+    options:
+      - { id: a, text: "Date of incorporation of the company" }
+      - { id: b, text: "End of the first Ind AS reporting period" }
+      - { id: c, text: "Date on which the auditor signs the report" }
+      - { id: d, text: "Beginning of the earliest period for which full comparative information is presented under Ind AS" }
+    correct: d
+    explanation: "Ind AS 101 defines the date of transition as the start of the earliest comparative period presented."
+  - id: 5e330000-0001-4000-8000-000000000114
+    topic_id: 3b25542d-a0c5-74ea-8a80-2e8b793c6308
+    difficulty: 3
+    stem: "Adjustments arising from moving from previous GAAP to Ind AS at the date of transition are generally recognised directly in:"
+    options:
+      - { id: a, text: "Retained earnings or another category of equity" }
+      - { id: b, text: "Profit or loss of the first Ind AS year" }
+      - { id: c, text: "Share capital" }
+      - { id: d, text: "Revenue" }
+    correct: a
+    explanation: "Ind AS 101 requires such adjustments to go to retained earnings or another appropriate category of equity."
+  - id: 5e330000-0001-4000-8000-000000000115
+    topic_id: 7942f846-3fde-7dbf-8c77-6bf976162aa4
+    difficulty: 1
+    stem: "The current ratio is calculated as:"
+    options:
+      - { id: a, text: "Current liabilities / current assets" }
+      - { id: b, text: "Net profit / sales" }
+      - { id: c, text: "Current assets / current liabilities" }
+      - { id: d, text: "Total debt / equity" }
+    correct: c
+    explanation: "The current ratio compares current assets with current liabilities to test short-term liquidity."
+  - id: 5e330000-0001-4000-8000-000000000116
+    topic_id: 7942f846-3fde-7dbf-8c77-6bf976162aa4
+    difficulty: 2
+    stem: "A firm earns a net profit of 20,000 on revenue of 2,00,000. Its net profit margin is:"
+    options:
+      - { id: a, text: "1%" }
+      - { id: b, text: "20%" }
+      - { id: c, text: "100%" }
+      - { id: d, text: "10%" }
+    correct: d
+    explanation: "Net profit margin = 20,000 / 2,00,000 x 100 = 10%."
+  - id: 5e330000-0001-4000-8000-000000000117
+    topic_id: 7942f846-3fde-7dbf-8c77-6bf976162aa4
+    difficulty: 3
+    stem: "EBIT is 90,000 and interest expense is 30,000. The interest coverage ratio is:"
+    options:
+      - { id: a, text: "3 times" }
+      - { id: b, text: "2 times" }
+      - { id: c, text: "0.33 times" }
+      - { id: d, text: "1.5 times" }
+    correct: a
+    explanation: "Interest coverage = EBIT / interest = 90,000 / 30,000 = 3 times."

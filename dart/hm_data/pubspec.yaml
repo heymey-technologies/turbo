@@ -1,0 +1,26 @@
+name: hm_data
+description: "Drift (SQLite) database, offline outbox + sync engine (§39), repositories, content packs."
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.9.0
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  hm_api:
+    path: ../hm_api
+  hm_core:
+    path: ../hm_core
+  crypto: ^3.0.7
+  drift: ^2.34.3
+  flutter_riverpod: ^3.4.3
+  http: ^1.6.0
+  path_provider: ^2.1.6
+  uuid: ^4.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter

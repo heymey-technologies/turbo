@@ -1,0 +1,817 @@
+# r29-ssc: official syllabus, one subject per paper (or per shared topic block). Built by scripts/content/build-syllabus-r29.mjs; edit the data modules, not this file.
+# Every subject is its own verifiable unit with source_url, source_title and retrieved_at. Draft until a reviewer checks it against the official document.
+# Subject names: '<Level> · Group <N> · Paper <N> <Title>' (see content/syllabus/README-r29.md). Topic ids are stable hashes of the topic code.
+exam:
+  code: ssc-cgl
+  official_syllabus_url: https://ssc.gov.in/for-candidates/scheme-of-examination
+review_status: in_review
+
+subjects:
+  - code: r29-ssc-common-quant
+    name: "SSC Common · Quantitative Aptitude and Mathematical Abilities (CGL and CHSL)"
+    exam: ssc-cgl
+    shared_with: [ssc-chsl]
+    level: core
+    source_url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+    source_title: "SSC Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11)"
+    retrieved_at: "2026-12-04T05:15:10Z"
+    sources:
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+        title: "SSC Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11)"
+        retrieved_at: "2026-12-04T05:15:10Z"
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2025.pdf"
+        title: "SSC Notice of Combined Higher Secondary (10+2) Level Examination 2025, indicative syllabus (Tier-I 13.9, Tier-II 13.10)"
+        retrieved_at: "2026-12-04T05:15:25Z"
+    topics:
+      - id: 52c3a202-48ee-7b66-806e-5121021a85cc
+        code: r29-ssc-common-quant.number-systems-whole-numbers-decimals-fractions-and
+        name: "Number Systems: whole numbers, decimals, fractions and relationships between numbers"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 5dc6e1fd-1b82-7b58-8a56-2f44dc8cac5d
+        code: r29-ssc-common-quant.percentages
+        name: "Percentages"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 5fc135c6-c498-7041-875f-c521ecaf5776
+        code: r29-ssc-common-quant.ratio-and-proportion
+        name: "Ratio and Proportion"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 8796c502-119b-7e2b-81bc-115206a323e3
+        code: r29-ssc-common-quant.square-roots-and-averages
+        name: "Square Roots and Averages"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: d7126a16-1dfa-7293-8253-0eedd545156f
+        code: r29-ssc-common-quant.interest-simple-and-compound
+        name: "Interest: simple and compound"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: fac26620-2985-7883-8792-ce157b8df936
+        code: r29-ssc-common-quant.profit-loss-and-discount
+        name: "Profit, Loss and Discount"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 5253dea6-24df-767d-80fc-1d4e977c7267
+        code: r29-ssc-common-quant.partnership-business
+        name: "Partnership Business"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: c82dc91e-2fec-77df-8d08-8f6d50dcb861
+        code: r29-ssc-common-quant.mixture-and-alligation
+        name: "Mixture and Alligation"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 1cd6a851-251c-7719-807a-5eb2eeacab6b
+        code: r29-ssc-common-quant.time-and-distance
+        name: "Time and Distance"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: fd21d2f3-1aa9-7edf-83ec-9fdef71408b8
+        code: r29-ssc-common-quant.time-and-work
+        name: "Time and Work"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: a7cb2f97-8085-7c02-8025-a357f3889279
+        code: r29-ssc-common-quant.algebra-basic-identities-elementary-surds-graphs-of
+        name: "Algebra: basic identities, elementary surds, graphs of linear equations"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: b44b4a67-dc9b-7b04-8d01-46a5b37a446e
+        code: r29-ssc-common-quant.geometry-triangles-and-their-centres-congruence-and
+        name: "Geometry: triangles and their centres, congruence and similarity, circles, chords and tangents"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: e18966a9-40fe-7a2b-8441-e62b62df8748
+        code: r29-ssc-common-quant.mensuration-triangle-quadrilaterals-regular-polygons
+        name: "Mensuration: triangle, quadrilaterals, regular polygons, circle, prism, cone, cylinder, sphere, hemisphere, pyramid"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 9750119d-6b17-719c-888a-5c0f89db66f4
+        code: r29-ssc-common-quant.trigonometry-ratios-complementary-angles-heights-and
+        name: "Trigonometry: ratios, complementary angles, heights and distances, standard identities"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 9e94ec3c-1256-7ffd-8f61-1d2a4fbda511
+        code: r29-ssc-common-quant.statistical-charts-histogram-frequency-polygon-bar-d
+        name: "Statistical Charts: histogram, frequency polygon, bar diagram, pie chart"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 117665e9-773a-7ec6-80be-82b5c608fd32
+        code: r29-ssc-common-quant.statistics-and-probability-tier-2-measures-of-centra
+        name: "Statistics and Probability (Tier 2): measures of central tendency, standard deviation, simple probability"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+
+  - code: r29-ssc-common-reasoning
+    name: "SSC Common · General Intelligence and Reasoning (CGL and CHSL)"
+    exam: ssc-cgl
+    shared_with: [ssc-chsl]
+    level: core
+    source_url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+    source_title: "SSC Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11)"
+    retrieved_at: "2026-12-04T05:15:10Z"
+    sources:
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+        title: "SSC Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11)"
+        retrieved_at: "2026-12-04T05:15:10Z"
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2025.pdf"
+        title: "SSC Notice of Combined Higher Secondary (10+2) Level Examination 2025, indicative syllabus (Tier-I 13.9, Tier-II 13.10)"
+        retrieved_at: "2026-12-04T05:15:25Z"
+    topics:
+      - id: 96180bf2-1b4d-7407-85c6-6cc91d0f2cdb
+        code: r29-ssc-common-reasoning.analogies-semantic-symbolic-or-number-figural
+        name: "Analogies: semantic, symbolic or number, figural"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 2437e749-1c49-74b5-8415-0a2b952e9751
+        code: r29-ssc-common-reasoning.classification-semantic-symbolic-or-number-figural
+        name: "Classification: semantic, symbolic or number, figural"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 5f1c8603-09fa-79d7-8969-5c7bc856907a
+        code: r29-ssc-common-reasoning.series-semantic-number-figural
+        name: "Series: semantic, number, figural"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 4fc499e2-2f02-7871-8858-73e25c4e4038
+        code: r29-ssc-common-reasoning.coding-and-decoding
+        name: "Coding and Decoding"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 3cb1afb2-94c9-7633-8336-7b1824a4d4a6
+        code: r29-ssc-common-reasoning.numerical-and-symbolic-operations
+        name: "Numerical and Symbolic Operations"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: b3f876da-b692-71b4-8be9-5b8482772a0d
+        code: r29-ssc-common-reasoning.venn-diagrams-and-drawing-inferences
+        name: "Venn Diagrams and Drawing Inferences"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: d242d2db-bc80-7bcf-8501-85b5b1b6c813
+        code: r29-ssc-common-reasoning.space-orientation-and-space-visualization
+        name: "Space Orientation and Space Visualization"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 9f1e3020-71df-777c-8173-591b780a4422
+        code: r29-ssc-common-reasoning.punched-hole-pattern-folding-and-unfolding-figural-p
+        name: "Punched Hole, Pattern Folding and Unfolding, Figural Pattern Completion"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: bb3d7133-0509-7145-8b06-7c4bbdb9b4b4
+        code: r29-ssc-common-reasoning.embedded-figures
+        name: "Embedded Figures"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 5f549d91-3092-77f8-89fd-07ce9e39bbcc
+        code: r29-ssc-common-reasoning.word-building
+        name: "Word Building"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: f7358ca9-42c2-7bfb-832f-eed278342654
+        code: r29-ssc-common-reasoning.problem-solving-trends-and-critical-thinking
+        name: "Problem Solving, Trends and Critical Thinking"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: eba12d86-e5c2-7dc5-8c61-79339f5831df
+        code: r29-ssc-common-reasoning.emotional-intelligence-and-social-intelligence
+        name: "Emotional Intelligence and Social Intelligence"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+
+  - code: r29-ssc-common-english
+    name: "SSC Common · English Language and Comprehension (CGL and CHSL)"
+    exam: ssc-cgl
+    shared_with: [ssc-chsl]
+    level: core
+    source_url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+    source_title: "SSC Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11)"
+    retrieved_at: "2026-12-04T05:15:10Z"
+    sources:
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+        title: "SSC Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11)"
+        retrieved_at: "2026-12-04T05:15:10Z"
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2025.pdf"
+        title: "SSC Notice of Combined Higher Secondary (10+2) Level Examination 2025, indicative syllabus (Tier-I 13.9, Tier-II 13.10)"
+        retrieved_at: "2026-12-04T05:15:25Z"
+    topics:
+      - id: 728f7388-72bd-7222-81ed-e728d2614b21
+        code: r29-ssc-common-english.spot-the-error
+        name: "Spot the Error"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: f335b0b7-89f3-773e-8dd8-2e3b45976f4e
+        code: r29-ssc-common-english.fill-in-the-blanks
+        name: "Fill in the Blanks"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 151bc0ee-ac59-7a73-82b4-79503dff2b98
+        code: r29-ssc-common-english.synonyms-and-homonyms
+        name: "Synonyms and Homonyms"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 1cd3b428-43bd-7119-8bfd-74cc4bf8500f
+        code: r29-ssc-common-english.antonyms
+        name: "Antonyms"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 1f69fa42-67b6-769a-8a1e-76697fabc239
+        code: r29-ssc-common-english.spellings-and-detecting-mis-spelt-words
+        name: "Spellings and Detecting Mis-spelt Words"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 4fc68a34-43bf-73d5-819d-e978744a67c3
+        code: r29-ssc-common-english.idioms-and-phrases
+        name: "Idioms and Phrases"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 17ca1aa4-f565-7257-84c2-3556b4bd088b
+        code: r29-ssc-common-english.one-word-substitution
+        name: "One Word Substitution"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 44059117-a552-72f2-8be4-52886bd8fc71
+        code: r29-ssc-common-english.improvement-of-sentences
+        name: "Improvement of Sentences"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 5d52b78c-9c5d-7a83-81db-3694e05f39fc
+        code: r29-ssc-common-english.active-and-passive-voice-of-verbs
+        name: "Active and Passive Voice of Verbs"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 35f1cd3d-b24c-782e-8c58-76776b3024bb
+        code: r29-ssc-common-english.conversion-into-direct-and-indirect-narration
+        name: "Conversion into Direct and Indirect Narration"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 4d0262f4-ff91-7f53-8bad-38974e7ded78
+        code: r29-ssc-common-english.shuffling-of-sentence-parts-and-of-sentences-in-a-pa
+        name: "Shuffling of Sentence Parts and of Sentences in a Passage"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: de7bbe1f-147d-7b2b-8cbd-0f8905866407
+        code: r29-ssc-common-english.cloze-passage
+        name: "Cloze Passage"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 7a935c34-9fa0-7193-8438-0d9d10a14595
+        code: r29-ssc-common-english.comprehension-passage
+        name: "Comprehension Passage"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+
+  - code: r29-ssc-common-ga
+    name: "SSC Common · General Awareness (CGL and CHSL)"
+    exam: ssc-cgl
+    shared_with: [ssc-chsl]
+    level: core
+    source_url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+    source_title: "SSC Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11)"
+    retrieved_at: "2026-12-04T05:15:10Z"
+    sources:
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+        title: "SSC Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11)"
+        retrieved_at: "2026-12-04T05:15:10Z"
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2025.pdf"
+        title: "SSC Notice of Combined Higher Secondary (10+2) Level Examination 2025, indicative syllabus (Tier-I 13.9, Tier-II 13.10)"
+        retrieved_at: "2026-12-04T05:15:25Z"
+    topics:
+      - id: 6bc455fd-c435-7c95-8037-2d055ee90052
+        code: r29-ssc-common-ga.current-events
+        name: "Current Events"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 2ebf5cb9-8fc6-7a19-81d1-c32dd93916b2
+        code: r29-ssc-common-ga.everyday-observation-and-experience-in-their-scienti
+        name: "Everyday Observation and Experience in their Scientific Aspect"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 3e4719b4-1fa6-7168-8507-c953b08700a9
+        code: r29-ssc-common-ga.india-and-neighbouring-countries-history-and-culture
+        name: "India and Neighbouring Countries: History and Culture"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: b95d9fcc-a8ba-7560-817f-3f6bf47d0f70
+        code: r29-ssc-common-ga.india-and-neighbouring-countries-geography
+        name: "India and Neighbouring Countries: Geography"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 941e5862-dd0a-70f0-86aa-8f986dc03ac3
+        code: r29-ssc-common-ga.india-and-neighbouring-countries-economic-scene-and
+        name: "India and Neighbouring Countries: Economic Scene and General Policy"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 73156914-fca7-7426-848b-aa3189126a2d
+        code: r29-ssc-common-ga.india-and-neighbouring-countries-scientific-research
+        name: "India and Neighbouring Countries: Scientific Research"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+
+  - code: r29-ssc-common-computer
+    name: "SSC Common · Computer Knowledge (CGL and CHSL, Tier 2)"
+    exam: ssc-cgl
+    shared_with: [ssc-chsl]
+    level: core
+    source_url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+    source_title: "SSC Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11)"
+    retrieved_at: "2026-12-04T05:15:10Z"
+    sources:
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+        title: "SSC Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11)"
+        retrieved_at: "2026-12-04T05:15:10Z"
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2025.pdf"
+        title: "SSC Notice of Combined Higher Secondary (10+2) Level Examination 2025, indicative syllabus (Tier-I 13.9, Tier-II 13.10)"
+        retrieved_at: "2026-12-04T05:15:25Z"
+    topics:
+      - id: b051837c-9d47-7eb5-8004-0268416cbbe8
+        code: r29-ssc-common-computer.computer-basics-cpu-input-and-output-devices-memory
+        name: "Computer Basics: CPU, input and output devices, memory, backup devices, ports, Windows Explorer, keyboard shortcuts"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: faebeed7-664d-70c1-8e12-ba3e3ff498fb
+        code: r29-ssc-common-computer.software-windows-operating-system-ms-word-ms-excel-p
+        name: "Software: Windows operating system, MS Word, MS Excel, PowerPoint"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: a3311e94-cb4a-71da-812f-a987567eaec9
+        code: r29-ssc-common-computer.working-with-the-internet-and-e-mail-browsing-search
+        name: "Working with the Internet and E-mail: browsing, searching, downloading, uploading, e-banking"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: c915e9aa-63b2-73b3-8d0e-1f20b143f30f
+        code: r29-ssc-common-computer.basics-of-networking-and-cyber-security
+        name: "Basics of Networking and Cyber Security"
+        level: core
+        shared_with: [ssc-chsl]
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+
+  - code: r29-ssc-cgl-t2-stats
+    name: "SSC CGL · Tier 2 · Paper 2 Statistics (JSO and Statistical Investigator posts)"
+    exam: ssc-cgl
+    level: advanced
+    source_url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+    source_title: "SSC Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11)"
+    retrieved_at: "2026-12-04T05:15:10Z"
+    sources:
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+        title: "SSC Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11)"
+        retrieved_at: "2026-12-04T05:15:10Z"
+    topics:
+      - id: ecafe14a-6da9-70d4-898b-ea86ba0f04e7
+        code: r29-ssc-cgl-t2-stats.t01-collection-classification-and-presentation-of-statis
+        name: "Topic 1 · Collection, Classification and Presentation of Statistical Data"
+        level: advanced
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 26c5ca43-e899-775a-8779-5e7ca7bf936b
+        code: r29-ssc-cgl-t2-stats.t02-measures-of-central-tendency
+        name: "Topic 2 · Measures of Central Tendency"
+        level: advanced
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: a45b9053-f893-7967-8304-4213aadf8375
+        code: r29-ssc-cgl-t2-stats.t03-measures-of-dispersion
+        name: "Topic 3 · Measures of Dispersion"
+        level: advanced
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: e8b011a3-1cd4-7b34-8d1c-b8ce2632548f
+        code: r29-ssc-cgl-t2-stats.t04-moments-skewness-and-kurtosis
+        name: "Topic 4 · Moments, Skewness and Kurtosis"
+        level: advanced
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 0231dc7a-b7ad-769e-8a7f-6dfe09790714
+        code: r29-ssc-cgl-t2-stats.t05-correlation-and-regression
+        name: "Topic 5 · Correlation and Regression"
+        level: advanced
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: 565dba28-b036-7d92-8538-e6fa0e7dc790
+        code: r29-ssc-cgl-t2-stats.t06-probability-theory
+        name: "Topic 6 · Probability Theory"
+        level: advanced
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: d6321a2b-cd5a-7205-84b8-9e1d0c7ede5a
+        code: r29-ssc-cgl-t2-stats.t07-random-variable-and-probability-distributions
+        name: "Topic 7 · Random Variable and Probability Distributions"
+        level: advanced
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: f3f46a76-0c0b-73d8-8912-067e663f57ec
+        code: r29-ssc-cgl-t2-stats.t08-sampling-theory
+        name: "Topic 8 · Sampling Theory"
+        level: advanced
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: f2a5bec3-316a-7a54-8843-e390c971512d
+        code: r29-ssc-cgl-t2-stats.t09-statistical-inference
+        name: "Topic 9 · Statistical Inference"
+        level: advanced
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: ba0d0128-a4eb-71cb-8fda-01a3742ea61b
+        code: r29-ssc-cgl-t2-stats.t10-analysis-of-variance
+        name: "Topic 10 · Analysis of Variance"
+        level: advanced
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: c28ec9a0-6556-7844-8262-b05ee1c186c7
+        code: r29-ssc-cgl-t2-stats.t11-time-series-analysis
+        name: "Topic 11 · Time Series Analysis"
+        level: advanced
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - id: d63f5676-c20e-7ce4-8c56-a6db50ed6e18
+        code: r29-ssc-cgl-t2-stats.t12-index-numbers
+        name: "Topic 12 · Index Numbers"
+        level: advanced
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+
+  - code: r29-ssc-mts-numerical
+    name: "SSC MTS · Numerical and Mathematical Ability"
+    exam: ssc-mts
+    level: basics
+    source_url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+    source_title: "SSC Notice of Multi Tasking (Non-Technical) Staff and Havaldar Examination 2025, indicative syllabus (14.6)"
+    retrieved_at: "2026-12-04T05:15:42Z"
+    sources:
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+        title: "SSC Notice of Multi Tasking (Non-Technical) Staff and Havaldar Examination 2025, indicative syllabus (14.6)"
+        retrieved_at: "2026-12-04T05:15:42Z"
+    topics:
+      - id: e057beb3-5dd1-7ba3-80ed-52a92062ed32
+        code: r29-ssc-mts-numerical.integers-and-whole-numbers-lcm-and-hcf
+        name: "Integers and Whole Numbers, LCM and HCF"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: de5422c2-64d8-70fd-8d59-043bd87c50e7
+        code: r29-ssc-mts-numerical.decimals-and-fractions-relationship-between-numbers
+        name: "Decimals and Fractions, Relationship between Numbers"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: 0455a618-ae34-74e0-837a-3888681ac15b
+        code: r29-ssc-mts-numerical.fundamental-arithmetic-operations-and-bodmas
+        name: "Fundamental Arithmetic Operations and BODMAS"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: f1eeb0af-b09d-7751-848d-ba6b33011aaa
+        code: r29-ssc-mts-numerical.percentage-ratio-and-proportion-direct-and-inverse-p
+        name: "Percentage, Ratio and Proportion, Direct and Inverse Proportion"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: f0f753d2-1eef-71ab-8e18-1bae68d6d5c8
+        code: r29-ssc-mts-numerical.work-and-time-distance-and-time
+        name: "Work and Time, Distance and Time"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: 23da62e7-f5d9-73c5-81aa-823dcb29dd95
+        code: r29-ssc-mts-numerical.averages-simple-interest-profit-and-loss-discount
+        name: "Averages, Simple Interest, Profit and Loss, Discount"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: ff1bdc43-509f-7da0-8201-f0325dcf784e
+        code: r29-ssc-mts-numerical.area-and-perimeter-of-basic-geometric-figures-lines
+        name: "Area and Perimeter of Basic Geometric Figures, Lines and Angles"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: d9f12d45-ad86-7374-8210-088cbd0b41a3
+        code: r29-ssc-mts-numerical.interpretation-of-simple-graphs-and-data-squares-and
+        name: "Interpretation of Simple Graphs and Data, Squares and Square Roots"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+
+  - code: r29-ssc-mts-reasoning
+    name: "SSC MTS · Reasoning Ability and Problem Solving"
+    exam: ssc-mts
+    level: basics
+    source_url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+    source_title: "SSC Notice of Multi Tasking (Non-Technical) Staff and Havaldar Examination 2025, indicative syllabus (14.6)"
+    retrieved_at: "2026-12-04T05:15:42Z"
+    sources:
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+        title: "SSC Notice of Multi Tasking (Non-Technical) Staff and Havaldar Examination 2025, indicative syllabus (14.6)"
+        retrieved_at: "2026-12-04T05:15:42Z"
+    topics:
+      - id: a75f892b-056c-7023-831e-da4050403c4a
+        code: r29-ssc-mts-reasoning.alpha-numeric-series
+        name: "Alpha-numeric Series"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: 992c85b5-b578-7538-8be9-068f62e7ed5b
+        code: r29-ssc-mts-reasoning.coding-and-decoding
+        name: "Coding and Decoding"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: bd5ceaea-46e3-7749-83ad-df5f7087543c
+        code: r29-ssc-mts-reasoning.analogy
+        name: "Analogy"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: 4ebb2e3d-e517-7e7d-8bb8-a21a505615a4
+        code: r29-ssc-mts-reasoning.following-directions
+        name: "Following Directions"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: cacce5b5-fc63-78b3-8973-c822fc6ee873
+        code: r29-ssc-mts-reasoning.similarities-and-differences
+        name: "Similarities and Differences"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: a23648a0-0153-7dc1-81f4-81526db40418
+        code: r29-ssc-mts-reasoning.jumbling
+        name: "Jumbling"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: 742c79dc-90a6-72b3-845b-dca9e4b85266
+        code: r29-ssc-mts-reasoning.problem-solving-and-analysis
+        name: "Problem Solving and Analysis"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: c5bebd10-0c5f-77a7-8443-e504641dee84
+        code: r29-ssc-mts-reasoning.non-verbal-reasoning-based-on-diagrams
+        name: "Non-verbal Reasoning based on Diagrams"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: e07aa265-e974-7312-8b8e-91122c0aa1b6
+        code: r29-ssc-mts-reasoning.age-calculations-calendar-and-clock
+        name: "Age Calculations, Calendar and Clock"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+
+  - code: r29-ssc-mts-ga
+    name: "SSC MTS · General Awareness (up to 10th standard)"
+    exam: ssc-mts
+    level: basics
+    source_url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+    source_title: "SSC Notice of Multi Tasking (Non-Technical) Staff and Havaldar Examination 2025, indicative syllabus (14.6)"
+    retrieved_at: "2026-12-04T05:15:42Z"
+    sources:
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+        title: "SSC Notice of Multi Tasking (Non-Technical) Staff and Havaldar Examination 2025, indicative syllabus (14.6)"
+        retrieved_at: "2026-12-04T05:15:42Z"
+    topics:
+      - id: ba6bd883-4061-761a-8aae-be9631844c9f
+        code: r29-ssc-mts-ga.social-studies-history
+        name: "Social Studies: History"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: 0a81f988-ae61-7cc4-8f7e-f86e3f9baaea
+        code: r29-ssc-mts-ga.social-studies-geography
+        name: "Social Studies: Geography"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: 8612429e-35e7-720a-8c40-82db40c9199e
+        code: r29-ssc-mts-ga.social-studies-art-and-culture
+        name: "Social Studies: Art and Culture"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: 15e91f95-b9cd-728e-87d6-addb776dfab3
+        code: r29-ssc-mts-ga.social-studies-civics
+        name: "Social Studies: Civics"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: 06b47e30-a86d-7d75-8cb8-80a098073328
+        code: r29-ssc-mts-ga.social-studies-economics
+        name: "Social Studies: Economics"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: ba790631-7bfc-75ec-825f-fe9eee1e8a6e
+        code: r29-ssc-mts-ga.general-science
+        name: "General Science"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: d2dce69f-9afd-7445-82db-abff74b27bee
+        code: r29-ssc-mts-ga.environmental-studies
+        name: "Environmental Studies"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+
+  - code: r29-ssc-mts-english
+    name: "SSC MTS · English Language and Comprehension"
+    exam: ssc-mts
+    level: basics
+    source_url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+    source_title: "SSC Notice of Multi Tasking (Non-Technical) Staff and Havaldar Examination 2025, indicative syllabus (14.6)"
+    retrieved_at: "2026-12-04T05:15:42Z"
+    sources:
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+        title: "SSC Notice of Multi Tasking (Non-Technical) Staff and Havaldar Examination 2025, indicative syllabus (14.6)"
+        retrieved_at: "2026-12-04T05:15:42Z"
+    topics:
+      - id: 33f8532d-ed51-78bc-8c4b-887c1c36b05b
+        code: r29-ssc-mts-english.vocabulary
+        name: "Vocabulary"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: ed3982b9-af2d-75c5-84c6-dd64e9b4db15
+        code: r29-ssc-mts-english.grammar-and-sentence-structure
+        name: "Grammar and Sentence Structure"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: 86000b5b-5d3e-745e-82e7-56440374cfa5
+        code: r29-ssc-mts-english.synonyms-and-antonyms-and-their-correct-usage
+        name: "Synonyms and Antonyms and their Correct Usage"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+      - id: 78d655f8-b077-7ba6-880b-5db40b7c5eb3
+        code: r29-ssc-mts-english.comprehension-of-a-simple-paragraph
+        name: "Comprehension of a Simple Paragraph"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf"
+
+  - code: r29-ssc-gd-reasoning
+    name: "SSC GD · General Intelligence and Reasoning"
+    exam: ssc-gd
+    level: basics
+    source_url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+    source_title: "SSC Notice of Constable (GD) in CAPFs, SSF, Rifleman (GD) in Assam Rifles Examination 2026, indicative syllabus (12.1.11)"
+    retrieved_at: "2026-12-04T05:15:47Z"
+    sources:
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+        title: "SSC Notice of Constable (GD) in CAPFs, SSF, Rifleman (GD) in Assam Rifles Examination 2026, indicative syllabus (12.1.11)"
+        retrieved_at: "2026-12-04T05:15:47Z"
+    topics:
+      - id: 123bfbce-8a60-7511-882d-785b2766257a
+        code: r29-ssc-gd-reasoning.analogies-and-similarities-and-differences
+        name: "Analogies and Similarities and Differences"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+      - id: 8777461b-5dc1-7eff-8ff5-39681484bc4a
+        code: r29-ssc-gd-reasoning.spatial-visualization-and-spatial-orientation
+        name: "Spatial Visualization and Spatial Orientation"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+      - id: 4b32ab04-b60f-73ae-858e-6755a9f3682f
+        code: r29-ssc-gd-reasoning.visual-memory-discrimination-and-observation
+        name: "Visual Memory, Discrimination and Observation"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+      - id: bf410416-6b9f-74cb-8986-9bd1ca85625c
+        code: r29-ssc-gd-reasoning.relationship-concepts
+        name: "Relationship Concepts"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+      - id: 6d721e6d-085e-7616-875c-143f80f1a2bb
+        code: r29-ssc-gd-reasoning.arithmetical-reasoning-and-figural-classification
+        name: "Arithmetical Reasoning and Figural Classification"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+      - id: 531726d1-121c-7ace-8b8c-4b10af40df46
+        code: r29-ssc-gd-reasoning.arithmetic-number-series-and-non-verbal-series
+        name: "Arithmetic Number Series and Non-verbal Series"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+      - id: 49bccf00-6131-76bf-859d-d4cc7ed042b5
+        code: r29-ssc-gd-reasoning.coding-and-decoding
+        name: "Coding and Decoding"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+
+  - code: r29-ssc-gd-gk
+    name: "SSC GD · General Knowledge and General Awareness"
+    exam: ssc-gd
+    level: basics
+    source_url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+    source_title: "SSC Notice of Constable (GD) in CAPFs, SSF, Rifleman (GD) in Assam Rifles Examination 2026, indicative syllabus (12.1.11)"
+    retrieved_at: "2026-12-04T05:15:47Z"
+    sources:
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+        title: "SSC Notice of Constable (GD) in CAPFs, SSF, Rifleman (GD) in Assam Rifles Examination 2026, indicative syllabus (12.1.11)"
+        retrieved_at: "2026-12-04T05:15:47Z"
+    topics:
+      - id: 4101eed7-b666-729c-8d49-2ccc84ba39b4
+        code: r29-ssc-gd-gk.current-events-and-everyday-science
+        name: "Current Events and Everyday Science"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+      - id: c17e9231-a36f-7379-8f8e-3a9019bbd961
+        code: r29-ssc-gd-gk.india-and-neighbours-sports
+        name: "India and Neighbours: Sports"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+      - id: 3513078c-16ea-7407-81d2-291eccb07a30
+        code: r29-ssc-gd-gk.india-and-neighbours-history-and-culture
+        name: "India and Neighbours: History and Culture"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+      - id: 879ad3dc-c3e0-7f7f-8eb2-6181ed94a73e
+        code: r29-ssc-gd-gk.india-and-neighbours-geography-and-economic-scene
+        name: "India and Neighbours: Geography and Economic Scene"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+      - id: 5a2824c8-385d-7c46-8d99-1b691274eb04
+        code: r29-ssc-gd-gk.general-polity-and-indian-constitution
+        name: "General Polity and Indian Constitution"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+      - id: e31f45d9-4622-771c-8fd2-506372f24f84
+        code: r29-ssc-gd-gk.scientific-research
+        name: "Scientific Research"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+
+  - code: r29-ssc-gd-maths
+    name: "SSC GD · Elementary Mathematics"
+    exam: ssc-gd
+    level: basics
+    source_url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+    source_title: "SSC Notice of Constable (GD) in CAPFs, SSF, Rifleman (GD) in Assam Rifles Examination 2026, indicative syllabus (12.1.11)"
+    retrieved_at: "2026-12-04T05:15:47Z"
+    sources:
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+        title: "SSC Notice of Constable (GD) in CAPFs, SSF, Rifleman (GD) in Assam Rifles Examination 2026, indicative syllabus (12.1.11)"
+        retrieved_at: "2026-12-04T05:15:47Z"
+    topics:
+      - id: a100c187-31f3-7373-8974-778d62ad303f
+        code: r29-ssc-gd-maths.number-systems-whole-numbers-decimals-fractions
+        name: "Number Systems, Whole Numbers, Decimals, Fractions"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+      - id: 199f7540-285d-7b1f-82a1-aafcae5f01ad
+        code: r29-ssc-gd-maths.fundamental-arithmetical-operations
+        name: "Fundamental Arithmetical Operations"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+      - id: 32c383a6-8107-7af2-8df1-1bb199e8e270
+        code: r29-ssc-gd-maths.percentages-ratio-and-proportion-averages
+        name: "Percentages, Ratio and Proportion, Averages"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+      - id: 394b1074-2ee8-74df-81a3-9f3d9feef1a7
+        code: r29-ssc-gd-maths.interest-profit-and-loss-discount
+        name: "Interest, Profit and Loss, Discount"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+      - id: a0218463-602b-71cd-8d99-9311524e577b
+        code: r29-ssc-gd-maths.mensuration
+        name: "Mensuration"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+      - id: a676e1b9-8394-7e9d-8712-1ce6aed4e91d
+        code: r29-ssc-gd-maths.time-and-distance-time-and-work
+        name: "Time and Distance, Time and Work"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+
+  - code: r29-ssc-gd-language
+    name: "SSC GD · English or Hindi Comprehension"
+    exam: ssc-gd
+    level: basics
+    source_url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+    source_title: "SSC Notice of Constable (GD) in CAPFs, SSF, Rifleman (GD) in Assam Rifles Examination 2026, indicative syllabus (12.1.11)"
+    retrieved_at: "2026-12-04T05:15:47Z"
+    sources:
+      - url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+        title: "SSC Notice of Constable (GD) in CAPFs, SSF, Rifleman (GD) in Assam Rifles Examination 2026, indicative syllabus (12.1.11)"
+        retrieved_at: "2026-12-04T05:15:47Z"
+    topics:
+      - id: 954f630d-3dbb-7064-8aa5-19551c9dea8f
+        code: r29-ssc-gd-language.basic-english-or-hindi-comprehension
+        name: "Basic English or Hindi Comprehension"
+        level: basics
+        source: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf"
+

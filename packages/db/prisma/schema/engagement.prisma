@@ -1,0 +1,41 @@
+// Tables owned by the `engagement` module. No other module may query these (blueprint §34.8).
+
+/// Nudge text, editable by staff. key matches the planner's signal (nudge.recall_due ...). trigger is the internal state
+/// the nudge answers (behind | curious | motivated | uncertain | lonely | bored). Empty table = code defaults.
+model NotifyTemplate {
+  key       String   @id
+  trigger   String
+  category  String // study | exam | social
+  title     String
+  body      String
+  active    Boolean  @default(true)
+  updatedBy String?  @db.Uuid
+  updatedAt DateTime @default(now()) @updatedAt
+}
+
+/// Per-learner signals learned from real activity (refreshed daily). Minors: no learned hours or session habits.
+model EngagementProfile {
+  userId                  String    @id @db.Uuid
+  /// IST minute for the daily nudge; null = default time.
+  notifyMinute            Int?
+  preferredSessionMinutes Int?
+  activeHours             Int[]
+  weakTopicIds            String[]  @db.Uuid
+  favouriteSubjectIds     String[]  @db.Uuid
+  lastActiveAt            DateTime?
+  minor                   Boolean   @default(false)
+  updatedAt               DateTime
+
+  @@index([notifyMinute, lastActiveAt])
+}
+
+/// Milestones and daily surprise rolls (kind surprise, points 0 = no bonus that day). One row per (user, code).
+model Milestone {
+  userId String   @db.Uuid
+  code   String
+  kind   String // milestone | surprise
+  points Int      @default(0)
+  at     DateTime
+
+  @@id([userId, code])
+}

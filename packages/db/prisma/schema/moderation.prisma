@@ -1,0 +1,71 @@
+// Tables owned by the `moderation` module. No other module may query these (blueprint §34.8).
+// BOLT-0129: report queue, sanctions and appeals. AI may pre-sort later; a human always decides.
+
+/// One case per reported item. Reports from different people on the same item join the same case.
+model ModerationCase {
+  id            String    @id @default(uuid(7)) @db.Uuid
+  targetKind    String // chat_message | help_request | profile
+  targetId      String
+  targetUserId  String?   @db.Uuid // author of the reported item
+  snapshot      String // the reported text as the owning module saw it
+  context       Json? // up to 2 messages before and after, from the owning module
+  squadName     String?
+  status        String    @default("waiting") // waiting | actioned | dismissed
+  autoFlagged   Boolean   @default(false)
+  reporterCount Int       @default(0)
+  action        String? // dismiss | hide | warn | mute_24h | mute_7d | remove_from_squad | suspend
+  reasonShown   String?
+  internalNote  String?
+  decidedBy     String?   @db.Uuid
+  decidedAt     DateTime?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  reports CaseReport[]
+
+  @@unique([targetKind, targetId])
+  @@index([status, autoFlagged, createdAt])
+  @@index([targetUserId])
+}
+
+model CaseReport {
+  id         String   @id @default(uuid(7)) @db.Uuid
+  caseId     String   @db.Uuid
+  reporterId String?  @db.Uuid // null = automatic filter
+  reason     String // harassment | spam | hate | self_harm | cheating | other
+  note       String?
+  createdAt  DateTime @default(now())
+
+  case ModerationCase @relation(fields: [caseId], references: [id])
+
+  @@unique([caseId, reporterId])
+}
+
+model Sanction {
+  id        String    @id @default(uuid(7)) @db.Uuid
+  userId    String    @db.Uuid
+  kind      String // warn | mute | remove_from_squad | suspend
+  reason    String
+  until     DateTime?
+  caseId    String?   @db.Uuid
+  createdBy String?   @db.Uuid
+  createdAt DateTime  @default(now())
+  liftedAt  DateTime?
+  liftedBy  String?   @db.Uuid
+
+  @@index([userId, createdAt])
+}
+
+model Appeal {
+  id         String    @id @default(uuid(7)) @db.Uuid
+  sanctionId String    @unique @db.Uuid
+  userId     String    @db.Uuid
+  message    String
+  status     String    @default("open") // open | upheld | overturned
+  decidedBy  String?   @db.Uuid
+  decidedAt  DateTime?
+  note       String?
+  createdAt  DateTime  @default(now())
+
+  @@index([status, createdAt])
+}

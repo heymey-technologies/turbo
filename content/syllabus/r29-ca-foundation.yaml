@@ -1,0 +1,291 @@
+# r29-ca-foundation: official syllabus, one subject per paper (or per shared topic block). Built by scripts/content/build-syllabus-r29.mjs; edit the data modules, not this file.
+# Every subject is its own verifiable unit with source_url, source_title and retrieved_at. Draft until a reviewer checks it against the official document.
+# Subject names: '<Level> · Group <N> · Paper <N> <Title>' (see content/syllabus/README-r29.md). Topic ids are stable hashes of the topic code.
+exam:
+  code: ca-foundation
+  official_syllabus_url: https://www.icai.org/post/syllabus-nset-fnd
+review_status: in_review
+
+subjects:
+  - code: r29-ca-fnd-p1
+    name: "CA Foundation · Paper 1 Accounting"
+    exam: ca-foundation
+    level: basics
+    source_url: "https://resource.cdn.icai.org/92167bos-aps5079-fnd-p1.pdf"
+    source_title: "ICAI Prospectus, new scheme of education and training: Foundation Course Paper 1 Accounting (100 marks)"
+    retrieved_at: "2026-12-04T05:07:49Z"
+    sources:
+      - url: "https://resource.cdn.icai.org/92167bos-aps5079-fnd-p1.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Foundation Course Paper 1 Accounting (100 marks)"
+        retrieved_at: "2026-12-04T05:07:49Z"
+    topics:
+      - id: b79ff25e-46a8-7ace-830a-4acd964441bd
+        code: r29-ca-fnd-p1.c01-theoretical-framework
+        name: "Chapter 1 · Theoretical Framework"
+        level: basics
+        source: "https://resource.cdn.icai.org/92167bos-aps5079-fnd-p1.pdf"
+      - id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+        code: r29-ca-fnd-p1.c02-accounting-process
+        name: "Chapter 2 · Accounting Process"
+        level: basics
+        source: "https://resource.cdn.icai.org/92167bos-aps5079-fnd-p1.pdf"
+      - id: d5619800-5147-73ae-8a8b-fdc98385525d
+        code: r29-ca-fnd-p1.c03-bank-reconciliation-statement
+        name: "Chapter 3 · Bank Reconciliation Statement"
+        level: basics
+        source: "https://resource.cdn.icai.org/92167bos-aps5079-fnd-p1.pdf"
+      - id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+        code: r29-ca-fnd-p1.c04-inventories
+        name: "Chapter 4 · Inventories"
+        level: basics
+        source: "https://resource.cdn.icai.org/92167bos-aps5079-fnd-p1.pdf"
+      - id: d666929b-1511-72a3-80be-8d8ca907649d
+        code: r29-ca-fnd-p1.c05-depreciation-and-amortisation
+        name: "Chapter 5 · Depreciation and Amortisation"
+        level: basics
+        source: "https://resource.cdn.icai.org/92167bos-aps5079-fnd-p1.pdf"
+      - id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+        code: r29-ca-fnd-p1.c06-bills-of-exchange-and-promissory-notes
+        name: "Chapter 6 · Bills of Exchange and Promissory Notes"
+        level: basics
+        source: "https://resource.cdn.icai.org/92167bos-aps5079-fnd-p1.pdf"
+      - id: 80790a36-3ccb-7a32-8f7d-b2fb9b9c4bb1
+        code: r29-ca-fnd-p1.c07-preparation-of-final-accounts-of-sole-proprietors
+        name: "Chapter 7 · Preparation of Final Accounts of Sole Proprietors"
+        level: basics
+        source: "https://resource.cdn.icai.org/92167bos-aps5079-fnd-p1.pdf"
+      - id: 0635349e-53a1-73f1-8dff-b3053beffcb9
+        code: r29-ca-fnd-p1.c08-financial-statements-of-not-for-profit-organisations
+        name: "Chapter 8 · Financial Statements of Not-for-Profit Organisations"
+        level: basics
+        source: "https://resource.cdn.icai.org/92167bos-aps5079-fnd-p1.pdf"
+      - id: 10c69e13-98ff-7625-87ef-a8208dfa6b5c
+        code: r29-ca-fnd-p1.c09-accounts-from-incomplete-records
+        name: "Chapter 9 · Accounts from Incomplete Records"
+        level: basics
+        source: "https://resource.cdn.icai.org/92167bos-aps5079-fnd-p1.pdf"
+      - id: 7498a790-9452-7f2d-8fd2-d08e8f51dc44
+        code: r29-ca-fnd-p1.c10-partnership-and-llp-accounts
+        name: "Chapter 10 · Partnership and LLP Accounts"
+        level: basics
+        source: "https://resource.cdn.icai.org/92167bos-aps5079-fnd-p1.pdf"
+      - id: 7da82796-57ad-78f1-8ae5-54e3b64ba389
+        code: r29-ca-fnd-p1.c11-company-accounts
+        name: "Chapter 11 · Company Accounts"
+        level: basics
+        source: "https://resource.cdn.icai.org/92167bos-aps5079-fnd-p1.pdf"
+
+  - code: r29-ca-fnd-p2
+    name: "CA Foundation · Paper 2 Business Laws"
+    exam: ca-foundation
+    level: basics
+    source_url: "https://resource.cdn.icai.org/92168bos-aps5079-fnd-p2.pdf"
+    source_title: "ICAI Prospectus, new scheme of education and training: Foundation Course Paper 2 Business Laws (100 marks)"
+    retrieved_at: "2026-12-04T05:07:52Z"
+    sources:
+      - url: "https://resource.cdn.icai.org/92168bos-aps5079-fnd-p2.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Foundation Course Paper 2 Business Laws (100 marks)"
+        retrieved_at: "2026-12-04T05:07:52Z"
+    topics:
+      - id: 7125d7c9-e523-7c85-83df-e6c10bf13585
+        code: r29-ca-fnd-p2.c01-indian-regulatory-framework
+        name: "Chapter 1 · Indian Regulatory Framework"
+        level: basics
+        source: "https://resource.cdn.icai.org/92168bos-aps5079-fnd-p2.pdf"
+      - id: 7c68e99b-0050-74d7-8ec7-4325757bc893
+        code: r29-ca-fnd-p2.c02-the-indian-contract-act-1872
+        name: "Chapter 2 · The Indian Contract Act, 1872"
+        level: basics
+        source: "https://resource.cdn.icai.org/92168bos-aps5079-fnd-p2.pdf"
+      - id: 5edf686f-0c56-7d0f-810a-1a5865aea5d2
+        code: r29-ca-fnd-p2.c03-the-sale-of-goods-act-1930
+        name: "Chapter 3 · The Sale of Goods Act, 1930"
+        level: basics
+        source: "https://resource.cdn.icai.org/92168bos-aps5079-fnd-p2.pdf"
+      - id: 4fbf6dea-e696-764d-8773-f82c7af8f070
+        code: r29-ca-fnd-p2.c04-the-indian-partnership-act-1932
+        name: "Chapter 4 · The Indian Partnership Act, 1932"
+        level: basics
+        source: "https://resource.cdn.icai.org/92168bos-aps5079-fnd-p2.pdf"
+      - id: 5f6d9809-58a8-7742-8302-c59dff4c5ac5
+        code: r29-ca-fnd-p2.c05-the-limited-liability-partnership-act-2008
+        name: "Chapter 5 · The Limited Liability Partnership Act, 2008"
+        level: basics
+        source: "https://resource.cdn.icai.org/92168bos-aps5079-fnd-p2.pdf"
+      - id: 25ac5336-1b00-7f63-8365-f6e7caadd949
+        code: r29-ca-fnd-p2.c06-the-companies-act-2013
+        name: "Chapter 6 · The Companies Act, 2013"
+        level: basics
+        source: "https://resource.cdn.icai.org/92168bos-aps5079-fnd-p2.pdf"
+      - id: b4830c0b-30bb-7630-8778-97f5897869a8
+        code: r29-ca-fnd-p2.c07-the-negotiable-instruments-act-1881
+        name: "Chapter 7 · The Negotiable Instruments Act, 1881"
+        level: basics
+        source: "https://resource.cdn.icai.org/92168bos-aps5079-fnd-p2.pdf"
+
+  - code: r29-ca-fnd-p3
+    name: "CA Foundation · Paper 3 Quantitative Aptitude"
+    exam: ca-foundation
+    level: basics
+    source_url: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+    source_title: "ICAI Prospectus, new scheme of education and training: Foundation Course Paper 3 Quantitative Aptitude (100 marks)"
+    retrieved_at: "2026-12-04T05:07:55Z"
+    sources:
+      - url: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Foundation Course Paper 3 Quantitative Aptitude (100 marks)"
+        retrieved_at: "2026-12-04T05:07:55Z"
+    topics:
+      - id: cbf9af69-978d-7135-8f76-dd414be26242
+        code: r29-ca-fnd-p3.c01-ratio-and-proportion-indices-and-logarithms
+        name: "Part A Business Mathematics · Chapter 1 · Ratio and Proportion, Indices and Logarithms"
+        level: basics
+        source: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+      - id: 30488aaa-246f-75d0-805b-401d2fa44230
+        code: r29-ca-fnd-p3.c02-equations
+        name: "Part A Business Mathematics · Chapter 2 · Equations"
+        level: basics
+        source: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+      - id: be4152fd-39eb-75c3-8a04-4f2354b8de84
+        code: r29-ca-fnd-p3.c03-linear-inequalities
+        name: "Part A Business Mathematics · Chapter 3 · Linear Inequalities"
+        level: basics
+        source: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+      - id: 86e82ed1-c275-715d-84d0-678903e6ace5
+        code: r29-ca-fnd-p3.c04-mathematics-of-finance
+        name: "Part A Business Mathematics · Chapter 4 · Mathematics of Finance"
+        level: basics
+        source: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+      - id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+        code: r29-ca-fnd-p3.c05-permutations-and-combinations
+        name: "Part A Business Mathematics · Chapter 5 · Permutations and Combinations"
+        level: basics
+        source: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+      - id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+        code: r29-ca-fnd-p3.c06-sequence-and-series
+        name: "Part A Business Mathematics · Chapter 6 · Sequence and Series"
+        level: basics
+        source: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+      - id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+        code: r29-ca-fnd-p3.c07-sets-relations-and-functions-basics-of-limits-and-co
+        name: "Part A Business Mathematics · Chapter 7 · Sets, Relations and Functions; Basics of Limits and Continuity"
+        level: basics
+        source: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+      - id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+        code: r29-ca-fnd-p3.c08-basic-applications-of-differential-and-integral-calc
+        name: "Part A Business Mathematics · Chapter 8 · Basic Applications of Differential and Integral Calculus in Business and Economics"
+        level: basics
+        source: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+      - id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+        code: r29-ca-fnd-p3.c09-number-series-coding-and-decoding-and-odd-man-out
+        name: "Part B Logical Reasoning · Chapter 9 · Number Series, Coding and Decoding and Odd Man Out"
+        level: basics
+        source: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+      - id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+        code: r29-ca-fnd-p3.c10-direction-tests
+        name: "Part B Logical Reasoning · Chapter 10 · Direction Tests"
+        level: basics
+        source: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+      - id: f09abef5-b889-78f4-87b0-712367bc8d5b
+        code: r29-ca-fnd-p3.c11-seating-arrangements
+        name: "Part B Logical Reasoning · Chapter 11 · Seating Arrangements"
+        level: basics
+        source: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+      - id: 5f6ff374-416a-7081-80e3-522c797e7388
+        code: r29-ca-fnd-p3.c12-blood-relations
+        name: "Part B Logical Reasoning · Chapter 12 · Blood Relations"
+        level: basics
+        source: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+      - id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+        code: r29-ca-fnd-p3.c13-statistical-representation-of-data-and-sampling
+        name: "Part C Statistics · Chapter 13 · Statistical Representation of Data and Sampling"
+        level: basics
+        source: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+      - id: bf8e91e7-e849-773b-8647-526c5bb4d29b
+        code: r29-ca-fnd-p3.c14-measures-of-central-tendency-and-dispersion
+        name: "Part C Statistics · Chapter 14 · Measures of Central Tendency and Dispersion"
+        level: basics
+        source: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+      - id: ae3022bd-dfa0-7da0-8dcc-c524a0643754
+        code: r29-ca-fnd-p3.c15-probability
+        name: "Part C Statistics · Chapter 15 · Probability"
+        level: basics
+        source: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+      - id: 891264ba-df73-78a7-86e2-5b00ae383dcb
+        code: r29-ca-fnd-p3.c16-theoretical-distributions
+        name: "Part C Statistics · Chapter 16 · Theoretical Distributions"
+        level: basics
+        source: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+      - id: a5701ee4-2acb-761b-8bed-b77c81e6909e
+        code: r29-ca-fnd-p3.c17-correlation-and-regression
+        name: "Part C Statistics · Chapter 17 · Correlation and Regression"
+        level: basics
+        source: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+      - id: 435d6966-86b1-74dc-81e5-baac791377d2
+        code: r29-ca-fnd-p3.c18-index-numbers
+        name: "Part C Statistics · Chapter 18 · Index Numbers"
+        level: basics
+        source: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+
+  - code: r29-ca-fnd-p4
+    name: "CA Foundation · Paper 4 Business Economics"
+    exam: ca-foundation
+    level: basics
+    source_url: "https://resource.cdn.icai.org/92170bos-aps5079-fnd-p4.pdf"
+    source_title: "ICAI Prospectus, new scheme of education and training: Foundation Course Paper 4 Business Economics (100 marks)"
+    retrieved_at: "2026-12-04T05:07:58Z"
+    sources:
+      - url: "https://resource.cdn.icai.org/92170bos-aps5079-fnd-p4.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Foundation Course Paper 4 Business Economics (100 marks)"
+        retrieved_at: "2026-12-04T05:07:58Z"
+    topics:
+      - id: cccf8bb2-fffc-7fa8-847c-d74f044646f2
+        code: r29-ca-fnd-p4.c01-introduction-to-business-economics
+        name: "Chapter 1 · Introduction to Business Economics"
+        level: basics
+        source: "https://resource.cdn.icai.org/92170bos-aps5079-fnd-p4.pdf"
+      - id: b0cc1d72-c7f3-7d65-8f84-02fbe238f3b6
+        code: r29-ca-fnd-p4.c02-theory-of-demand-and-supply
+        name: "Chapter 2 · Theory of Demand and Supply"
+        level: basics
+        source: "https://resource.cdn.icai.org/92170bos-aps5079-fnd-p4.pdf"
+      - id: 5449a300-77e5-7010-8655-17392ad8bbfd
+        code: r29-ca-fnd-p4.c03-theory-of-production-and-cost
+        name: "Chapter 3 · Theory of Production and Cost"
+        level: basics
+        source: "https://resource.cdn.icai.org/92170bos-aps5079-fnd-p4.pdf"
+      - id: b104f5fd-f102-73a1-84b0-58a4e84ad71d
+        code: r29-ca-fnd-p4.c04-price-determination-in-different-markets
+        name: "Chapter 4 · Price Determination in Different Markets"
+        level: basics
+        source: "https://resource.cdn.icai.org/92170bos-aps5079-fnd-p4.pdf"
+      - id: d958ee9d-d15c-7d1a-8867-bff73c5fa0bf
+        code: r29-ca-fnd-p4.c05-determination-of-national-income
+        name: "Chapter 5 · Determination of National Income"
+        level: basics
+        source: "https://resource.cdn.icai.org/92170bos-aps5079-fnd-p4.pdf"
+      - id: 58d7016c-1d1f-78b7-8417-03454d844a7b
+        code: r29-ca-fnd-p4.c06-business-cycles
+        name: "Chapter 6 · Business Cycles"
+        level: basics
+        source: "https://resource.cdn.icai.org/92170bos-aps5079-fnd-p4.pdf"
+      - id: 2fb9ef84-da47-7f6a-87db-0ba3fbc9a82b
+        code: r29-ca-fnd-p4.c07-public-finance
+        name: "Chapter 7 · Public Finance"
+        level: basics
+        source: "https://resource.cdn.icai.org/92170bos-aps5079-fnd-p4.pdf"
+      - id: e7b2289f-5aab-7071-89c0-d8e1b90cf107
+        code: r29-ca-fnd-p4.c08-money-market
+        name: "Chapter 8 · Money Market"
+        level: basics
+        source: "https://resource.cdn.icai.org/92170bos-aps5079-fnd-p4.pdf"
+      - id: 29af2a8b-0d78-795f-8bdc-1d95540c7120
+        code: r29-ca-fnd-p4.c09-international-trade
+        name: "Chapter 9 · International Trade"
+        level: basics
+        source: "https://resource.cdn.icai.org/92170bos-aps5079-fnd-p4.pdf"
+      - id: 96591be6-061a-72bc-89b3-41df438d339c
+        code: r29-ca-fnd-p4.c10-indian-economy
+        name: "Chapter 10 · Indian Economy"
+        level: basics
+        source: "https://resource.cdn.icai.org/92170bos-aps5079-fnd-p4.pdf"
+

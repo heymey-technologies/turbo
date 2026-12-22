@@ -1,0 +1,787 @@
+set: r25-ca-inter-b1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 334cf5b6-84be-766e-8f4c-80e1cec1c6e8
+    difficulty: 1
+    stem: "A firm has current assets of ₹4,00,000 and current liabilities of ₹2,50,000. Its current ratio is:"
+    options:
+      - { id: a, text: "1.25 : 1" }
+      - { id: b, text: "1.60 : 1" }
+      - { id: c, text: "0.63 : 1" }
+      - { id: d, text: "2.00 : 1" }
+    correct: b
+    explanation: "Current ratio = current assets ÷ current liabilities = 4,00,000 ÷ 2,50,000 = 1.6 : 1."
+  - topic_id: 334cf5b6-84be-766e-8f4c-80e1cec1c6e8
+    difficulty: 2
+    stem: "Current assets are ₹5,00,000, of which inventory is ₹2,00,000. Current liabilities are ₹3,00,000 (no bank overdraft). The quick ratio is:"
+    options:
+      - { id: a, text: "1.67 : 1" }
+      - { id: b, text: "0.67 : 1" }
+      - { id: c, text: "1.00 : 1" }
+      - { id: d, text: "0.50 : 1" }
+    correct: c
+    explanation: "Quick assets = 5,00,000 − 2,00,000 = 3,00,000. Quick ratio = 3,00,000 ÷ 3,00,000 = 1 : 1. The 1.67 option wrongly uses total current assets."
+  - topic_id: 334cf5b6-84be-766e-8f4c-80e1cec1c6e8
+    difficulty: 2
+    stem: "Long-term debt is ₹6,00,000 and shareholders' equity is ₹4,00,000. The debt-equity ratio is:"
+    options:
+      - { id: a, text: "1.5 : 1" }
+      - { id: b, text: "0.67 : 1" }
+      - { id: c, text: "2.5 : 1" }
+      - { id: d, text: "0.60 : 1" }
+    correct: a
+    explanation: "Debt-equity ratio = long-term debt ÷ shareholders' equity = 6,00,000 ÷ 4,00,000 = 1.5 : 1."
+  - topic_id: 334cf5b6-84be-766e-8f4c-80e1cec1c6e8
+    difficulty: 2
+    stem: "EBIT is ₹12,00,000 and interest on debt is ₹3,00,000. The interest coverage ratio is:"
+    options:
+      - { id: a, text: "3 times" }
+      - { id: b, text: "5 times" }
+      - { id: c, text: "3.5 times" }
+      - { id: d, text: "4 times" }
+    correct: d
+    explanation: "Interest coverage = EBIT ÷ interest = 12,00,000 ÷ 3,00,000 = 4 times."
+  - topic_id: 334cf5b6-84be-766e-8f4c-80e1cec1c6e8
+    difficulty: 3
+    stem: "Contribution is ₹6,00,000 and fixed costs are ₹2,00,000. The degree of operating leverage is:"
+    options:
+      - { id: a, text: "3.0" }
+      - { id: b, text: "1.5" }
+      - { id: c, text: "0.67" }
+      - { id: d, text: "1.33" }
+    correct: b
+    explanation: "EBIT = 6,00,000 − 2,00,000 = 4,00,000. DOL = contribution ÷ EBIT = 6,00,000 ÷ 4,00,000 = 1.5."
+  - topic_id: 334cf5b6-84be-766e-8f4c-80e1cec1c6e8
+    difficulty: 3
+    stem: "EBIT is ₹4,00,000 and interest is ₹1,00,000. The degree of financial leverage is:"
+    options:
+      - { id: a, text: "1.25" }
+      - { id: b, text: "4.00" }
+      - { id: c, text: "1.33" }
+      - { id: d, text: "0.75" }
+    correct: c
+    explanation: "EBT = 4,00,000 − 1,00,000 = 3,00,000. DFL = EBIT ÷ EBT = 4,00,000 ÷ 3,00,000 = 1.33."
+  - topic_id: 334cf5b6-84be-766e-8f4c-80e1cec1c6e8
+    difficulty: 3
+    stem: "A company has a degree of operating leverage of 1.5 and a degree of financial leverage of 2. Its degree of combined leverage is:"
+    options:
+      - { id: a, text: "0.75" }
+      - { id: b, text: "3.5" }
+      - { id: c, text: "2.0" }
+      - { id: d, text: "3.0" }
+    correct: d
+    explanation: "Combined leverage = DOL × DFL = 1.5 × 2 = 3.0. The two are multiplied, not added."
+  - topic_id: 334cf5b6-84be-766e-8f4c-80e1cec1c6e8
+    difficulty: 3
+    stem: "Cost of goods sold is ₹12,00,000; opening inventory is ₹1,00,000 and closing inventory is ₹2,00,000. The inventory turnover ratio is:"
+    options:
+      - { id: a, text: "8 times" }
+      - { id: b, text: "6 times" }
+      - { id: c, text: "12 times" }
+      - { id: d, text: "4 times" }
+    correct: a
+    explanation: "Average inventory = (1,00,000 + 2,00,000) ÷ 2 = 1,50,000. Turnover = 12,00,000 ÷ 1,50,000 = 8 times."
+  - topic_id: 334cf5b6-84be-766e-8f4c-80e1cec1c6e8
+    difficulty: 4
+    stem: "Credit sales are ₹7,30,000 and average debtors are ₹1,00,000. Taking a year as 365 days, the average collection period is:"
+    options:
+      - { id: a, text: "73 days" }
+      - { id: b, text: "40 days" }
+      - { id: c, text: "50 days" }
+      - { id: d, text: "60 days" }
+    correct: c
+    explanation: "Debtors turnover = 7,30,000 ÷ 1,00,000 = 7.3 times. Collection period = 365 ÷ 7.3 = 50 days."
+  - topic_id: 334cf5b6-84be-766e-8f4c-80e1cec1c6e8
+    difficulty: 1
+    stem: "Net profit is ₹90,000 and net sales are ₹6,00,000. The net profit margin is:"
+    options:
+      - { id: a, text: "6.67%" }
+      - { id: b, text: "15%" }
+      - { id: c, text: "9%" }
+      - { id: d, text: "12%" }
+    correct: b
+    explanation: "Net profit margin = net profit ÷ sales × 100 = 90,000 ÷ 6,00,000 × 100 = 15%."
+  - topic_id: 334cf5b6-84be-766e-8f4c-80e1cec1c6e8
+    difficulty: 2
+    stem: "Profit after tax is ₹2,40,000 and equity shareholders' funds are ₹12,00,000. The return on equity is:"
+    options:
+      - { id: a, text: "20%" }
+      - { id: b, text: "5%" }
+      - { id: c, text: "10%" }
+      - { id: d, text: "25%" }
+    correct: a
+    explanation: "ROE = profit after tax ÷ equity shareholders' funds × 100 = 2,40,000 ÷ 12,00,000 × 100 = 20%."
+  - topic_id: 334cf5b6-84be-766e-8f4c-80e1cec1c6e8
+    difficulty: 4
+    stem: "Two firms sell the same product. Firm X has a larger share of fixed costs in its total cost than Firm Y. For a given fall in sales, which statement is correct?"
+    options:
+      - { id: a, text: "Firm Y's EBIT will fall by a larger percentage" }
+      - { id: b, text: "Both firms' EBIT will fall by the same percentage" }
+      - { id: c, text: "Firm X has lower operating leverage than Firm Y" }
+      - { id: d, text: "Firm X's EBIT will fall by a larger percentage" }
+    correct: d
+    explanation: "Higher fixed costs mean higher operating leverage, so a change in sales causes a bigger percentage change in EBIT. Firm X is therefore hit harder."
+  - topic_id: 5ba45613-7ee3-7c63-8027-b5da3f514102
+    difficulty: 1
+    stem: "A project costs ₹5,00,000 and gives an even annual cash inflow of ₹1,25,000. The payback period is:"
+    options:
+      - { id: a, text: "5 years" }
+      - { id: b, text: "3 years" }
+      - { id: c, text: "4 years" }
+      - { id: d, text: "2.5 years" }
+    correct: c
+    explanation: "Payback = initial investment ÷ annual cash inflow = 5,00,000 ÷ 1,25,000 = 4 years."
+  - topic_id: 5ba45613-7ee3-7c63-8027-b5da3f514102
+    difficulty: 3
+    stem: "A project needs ₹1,00,000 now and returns ₹60,000 at the end of each of years 1 and 2. At 10%, the PV factors are 0.909 and 0.826. The NPV is:"
+    options:
+      - { id: a, text: "₹20,000" }
+      - { id: b, text: "₹4,100" }
+      - { id: c, text: "₹(4,100)" }
+      - { id: d, text: "₹1,04,100" }
+    correct: b
+    explanation: "PV of inflows = 60,000 × 0.909 + 60,000 × 0.826 = 54,540 + 49,560 = 1,04,100. NPV = 1,04,100 − 1,00,000 = ₹4,100."
+  - topic_id: 5ba45613-7ee3-7c63-8027-b5da3f514102
+    difficulty: 3
+    stem: "Risk-free return is 6%, market return is 12% and the equity beta is 1.5. By CAPM, the cost of equity is:"
+    options:
+      - { id: a, text: "18%" }
+      - { id: b, text: "12%" }
+      - { id: c, text: "15%" }
+      - { id: d, text: "9%" }
+    correct: c
+    explanation: "Ke = Rf + β × (Rm − Rf) = 6 + 1.5 × (12 − 6) = 6 + 9 = 15%."
+  - topic_id: 5ba45613-7ee3-7c63-8027-b5da3f514102
+    difficulty: 2
+    stem: "A company issues debentures with 10% interest. The tax rate is 30%. The after-tax cost of debt is:"
+    options:
+      - { id: a, text: "7%" }
+      - { id: b, text: "10%" }
+      - { id: c, text: "3%" }
+      - { id: d, text: "13%" }
+    correct: a
+    explanation: "After-tax cost of debt = interest rate × (1 − tax rate) = 10% × 0.70 = 7%, because interest is tax deductible."
+  - topic_id: 5ba45613-7ee3-7c63-8027-b5da3f514102
+    difficulty: 2
+    stem: "Irredeemable 9% preference shares are issued at par with no issue cost. The cost of preference capital is:"
+    options:
+      - { id: a, text: "6.3%" }
+      - { id: b, text: "9%" }
+      - { id: c, text: "11.7%" }
+      - { id: d, text: "1%" }
+    correct: b
+    explanation: "Preference dividend is not tax deductible, so no tax adjustment is made. Kp = dividend ÷ price = 9 ÷ 100 = 9%."
+  - topic_id: 5ba45613-7ee3-7c63-8027-b5da3f514102
+    difficulty: 3
+    stem: "Equity is 60% of capital at a cost of 15%, and debt is 40% at an after-tax cost of 5%. The WACC is:"
+    options:
+      - { id: a, text: "10%" }
+      - { id: b, text: "20%" }
+      - { id: c, text: "11%" }
+      - { id: d, text: "9%" }
+    correct: c
+    explanation: "WACC = 0.60 × 15% + 0.40 × 5% = 9% + 2% = 11%."
+  - topic_id: 5ba45613-7ee3-7c63-8027-b5da3f514102
+    difficulty: 2
+    stem: "Present value of cash inflows is ₹1,20,000 and the initial outlay is ₹1,00,000. The profitability index is:"
+    options:
+      - { id: a, text: "0.83" }
+      - { id: b, text: "0.20" }
+      - { id: c, text: "1.20" }
+      - { id: d, text: "1.00" }
+    correct: c
+    explanation: "Profitability index = PV of inflows ÷ initial outlay = 1,20,000 ÷ 1,00,000 = 1.20. A value above 1 means accept."
+  - topic_id: 5ba45613-7ee3-7c63-8027-b5da3f514102
+    difficulty: 3
+    stem: "For an independent conventional project, the IRR rule says accept the project when:"
+    options:
+      - { id: a, text: "IRR is higher than the cost of capital" }
+      - { id: b, text: "IRR is lower than the cost of capital" }
+      - { id: c, text: "IRR is exactly zero" }
+      - { id: d, text: "The payback period is more than the life of the project" }
+    correct: a
+    explanation: "IRR is the rate that makes NPV zero. If it exceeds the required return (cost of capital), NPV at the cost of capital is positive."
+  - topic_id: 5ba45613-7ee3-7c63-8027-b5da3f514102
+    difficulty: 2
+    stem: "A project has an initial investment of ₹4,00,000 and an average annual profit after depreciation of ₹60,000. The ARR on initial investment is:"
+    options:
+      - { id: a, text: "20%" }
+      - { id: b, text: "12%" }
+      - { id: c, text: "10%" }
+      - { id: d, text: "15%" }
+    correct: d
+    explanation: "ARR = average annual profit ÷ initial investment × 100 = 60,000 ÷ 4,00,000 × 100 = 15%."
+  - topic_id: 5ba45613-7ee3-7c63-8027-b5da3f514102
+    difficulty: 4
+    stem: "A share's current price is ₹100, the expected dividend next year is ₹5 and dividends are expected to grow at 6% for ever. By the dividend growth model, the cost of equity is:"
+    options:
+      - { id: a, text: "11%" }
+      - { id: b, text: "5%" }
+      - { id: c, text: "6%" }
+      - { id: d, text: "10.3%" }
+    correct: a
+    explanation: "Ke = D1 ÷ P0 + g = 5 ÷ 100 + 0.06 = 0.05 + 0.06 = 11%."
+  - topic_id: 5ba45613-7ee3-7c63-8027-b5da3f514102
+    difficulty: 4
+    stem: "Compared with the simple payback period of the same project at a positive discount rate (all inflows positive), the discounted payback period is:"
+    options:
+      - { id: a, text: "Always shorter" }
+      - { id: b, text: "Never shorter" }
+      - { id: c, text: "Always exactly equal" }
+      - { id: d, text: "Unrelated to it" }
+    correct: b
+    explanation: "Discounting reduces each inflow, so it takes at least as long to recover the outlay. Discounted payback is therefore equal to or longer than simple payback."
+  - topic_id: 69e2a72e-9673-73ab-85b2-17899fa33e62
+    difficulty: 2
+    stem: "Under Ind AS 110, which of the following is NOT one of the elements of control of an investee?"
+    options:
+      - { id: a, text: "Power over the investee" }
+      - { id: b, text: "Exposure to variable returns from the investee" }
+      - { id: c, text: "Ability to use power to affect the investor's returns" }
+      - { id: d, text: "Holding more than 50% of the paid-up capital" }
+    correct: d
+    explanation: "Control rests on power, exposure to variable returns, and the link between them. A majority holding is common evidence but is not itself an element, and control can exist without it."
+  - topic_id: 69e2a72e-9673-73ab-85b2-17899fa33e62
+    difficulty: 3
+    stem: "H Ltd acquired 100% of S Ltd for ₹10,00,000. At acquisition, S Ltd's net assets (share capital plus reserves) were ₹8,00,000. The amount on consolidation is:"
+    options:
+      - { id: a, text: "Capital reserve ₹2,00,000" }
+      - { id: b, text: "Goodwill ₹18,00,000" }
+      - { id: c, text: "No goodwill or reserve" }
+      - { id: d, text: "Goodwill ₹2,00,000" }
+    correct: d
+    explanation: "Cost of investment 10,00,000 exceeds the parent's share of net assets 8,00,000, so the excess of 2,00,000 is goodwill."
+  - topic_id: 69e2a72e-9673-73ab-85b2-17899fa33e62
+    difficulty: 3
+    stem: "H Ltd holds 80% of S Ltd. Net assets of S Ltd at the date of acquisition were ₹5,00,000. The non-controlling interest in those net assets at that date is:"
+    options:
+      - { id: a, text: "₹4,00,000" }
+      - { id: b, text: "₹1,00,000" }
+      - { id: c, text: "₹2,00,000" }
+      - { id: d, text: "₹5,00,000" }
+    correct: b
+    explanation: "Non-controlling interest holds the remaining 20%: 20% × 5,00,000 = ₹1,00,000."
+  - topic_id: 69e2a72e-9673-73ab-85b2-17899fa33e62
+    difficulty: 4
+    stem: "S Ltd sold goods costing ₹80,000 to its parent H Ltd for ₹1,00,000. All the goods are still in H Ltd's closing stock. In the consolidated balance sheet, the group's inventory should be:"
+    options:
+      - { id: a, text: "Shown at ₹1,00,000" }
+      - { id: b, text: "Reduced by ₹80,000" }
+      - { id: c, text: "Shown at ₹80,000" }
+      - { id: d, text: "Shown at ₹1,20,000" }
+    correct: c
+    explanation: "From the group's view the goods cost ₹80,000. The unrealised profit of ₹20,000 is eliminated, so inventory is carried at ₹80,000."
+  - topic_id: 69e2a72e-9673-73ab-85b2-17899fa33e62
+    difficulty: 1
+    stem: "Consolidated financial statements present the parent and its subsidiaries as:"
+    options:
+      - { id: a, text: "Separate unrelated entities" }
+      - { id: b, text: "A partnership of companies" }
+      - { id: c, text: "A single economic entity" }
+      - { id: d, text: "The parent's branches only" }
+    correct: c
+    explanation: "Consolidated statements show the assets, liabilities, income and cash flows of the group as if it were one economic entity."
+  - topic_id: 69e2a72e-9673-73ab-85b2-17899fa33e62
+    difficulty: 3
+    stem: "When a subsidiary's reporting date differs from the parent's, the difference between the reporting dates for consolidation should not be more than:"
+    options:
+      - { id: a, text: "One month" }
+      - { id: b, text: "Six months" }
+      - { id: c, text: "Twelve months" }
+      - { id: d, text: "Three months" }
+    correct: d
+    explanation: "Both Ind AS 110 and AS 21 allow different reporting dates only if the gap is not more than three months, with adjustments for significant transactions in between."
+  - topic_id: 69e2a72e-9673-73ab-85b2-17899fa33e62
+    difficulty: 3
+    stem: "H Ltd holds 75% of S Ltd. S Ltd's reserves at the date of acquisition were ₹4,00,000. The parent's share of these pre-acquisition reserves, used in computing goodwill, is:"
+    options:
+      - { id: a, text: "₹3,00,000" }
+      - { id: b, text: "₹1,00,000" }
+      - { id: c, text: "₹4,00,000" }
+      - { id: d, text: "Nil, as pre-acquisition reserves are ignored" }
+    correct: a
+    explanation: "Pre-acquisition reserves belong to the owners at that time. The parent's 75% share is 3,00,000 and forms part of net assets acquired; the other 1,00,000 goes to non-controlling interest."
+  - topic_id: 69e2a72e-9673-73ab-85b2-17899fa33e62
+    difficulty: 3
+    stem: "S Ltd earned post-acquisition profit of ₹2,00,000. H Ltd holds 60% of S Ltd. The share of non-controlling interest in this profit is:"
+    options:
+      - { id: a, text: "₹1,20,000" }
+      - { id: b, text: "₹2,00,000" }
+      - { id: c, text: "₹80,000" }
+      - { id: d, text: "₹40,000" }
+    correct: c
+    explanation: "Non-controlling interest holds 40%: 40% × 2,00,000 = ₹80,000. The parent's share is ₹1,20,000."
+  - topic_id: 69e2a72e-9673-73ab-85b2-17899fa33e62
+    difficulty: 2
+    stem: "H Ltd owes S Ltd ₹50,000 for goods supplied. On consolidation, this inter-company balance is dealt with by:"
+    options:
+      - { id: a, text: "Reducing both creditors and debtors by ₹50,000" }
+      - { id: b, text: "Reducing only creditors" }
+      - { id: c, text: "Leaving both unchanged" }
+      - { id: d, text: "Adding ₹50,000 to goodwill" }
+    correct: a
+    explanation: "A debt within the group is neither an asset nor a liability of the group as a whole, so the debtor and creditor balances are eliminated together."
+  - topic_id: 69e2a72e-9673-73ab-85b2-17899fa33e62
+    difficulty: 2
+    stem: "In consolidated financial statements under Ind AS 110, non-controlling interest is presented:"
+    options:
+      - { id: a, text: "Within equity, separately from the owners of the parent" }
+      - { id: b, text: "As a long-term liability" }
+      - { id: c, text: "As a current liability" }
+      - { id: d, text: "Deducted from goodwill" }
+    correct: a
+    explanation: "Ind AS 110 requires non-controlling interests to be shown in equity but separately from the equity of the parent's owners."
+  - topic_id: 69e2a72e-9673-73ab-85b2-17899fa33e62
+    difficulty: 4
+    stem: "H Ltd bought 80% of S Ltd for ₹12,00,000 when S Ltd's net assets were ₹12,00,000. Goodwill on consolidation is:"
+    options:
+      - { id: a, text: "Nil" }
+      - { id: b, text: "₹2,40,000" }
+      - { id: c, text: "₹1,20,000" }
+      - { id: d, text: "₹12,00,000" }
+    correct: b
+    explanation: "Parent's share of net assets = 80% × 12,00,000 = 9,60,000. Goodwill = cost 12,00,000 − 9,60,000 = ₹2,40,000 (partial goodwill method)."
+  - topic_id: 69e2a72e-9673-73ab-85b2-17899fa33e62
+    difficulty: 4
+    stem: "S Ltd pays a dividend to its parent H Ltd, which records it as dividend income. In the consolidated statement of profit and loss, this dividend income is:"
+    options:
+      - { id: a, text: "Shown as other income" }
+      - { id: b, text: "Eliminated as an intra-group transaction" }
+      - { id: c, text: "Added to goodwill" }
+      - { id: d, text: "Shown as a reduction in expenses" }
+    correct: b
+    explanation: "A dividend within the group is a transfer of group money from one pocket to another. It is eliminated against the subsidiary's dividend declared."
+  - topic_id: 9ca8118f-13f4-7331-863e-5b147cdd1f43
+    difficulty: 2
+    stem: "Mr A transfers his house property to his wife without adequate consideration. The rent from it is taxed in the hands of:"
+    options:
+      - { id: a, text: "Mr A, the transferor" }
+      - { id: b, text: "His wife, the owner" }
+      - { id: c, text: "Both equally" }
+      - { id: d, text: "Neither, it is exempt" }
+    correct: a
+    explanation: "Under section 64(1)(iv), income from an asset transferred to the spouse without adequate consideration is clubbed with the income of the transferor."
+  - topic_id: 9ca8118f-13f4-7331-863e-5b147cdd1f43
+    difficulty: 2
+    stem: "Income of a minor child (other than certain exempt cases) is clubbed with the income of the parent:"
+    options:
+      - { id: a, text: "With the lower income" }
+      - { id: b, text: "With the father always" }
+      - { id: c, text: "With the mother always" }
+      - { id: d, text: "Whose total income, before clubbing, is greater" }
+    correct: d
+    explanation: "Under section 64(1A), where the parents' marriage subsists, the child's income is clubbed with the parent having the greater total income."
+  - topic_id: 9ca8118f-13f4-7331-863e-5b147cdd1f43
+    difficulty: 3
+    stem: "A short-term capital loss can be set off against:"
+    options:
+      - { id: a, text: "Short-term capital gain only" }
+      - { id: b, text: "Business income" }
+      - { id: c, text: "Both short-term and long-term capital gains" }
+      - { id: d, text: "Income from other sources" }
+    correct: c
+    explanation: "Short-term capital loss is more flexible than long-term capital loss. It can be set off against either short-term or long-term capital gains."
+  - topic_id: 9ca8118f-13f4-7331-863e-5b147cdd1f43
+    difficulty: 3
+    stem: "In a year, the set-off of loss from house property against income from other heads is limited to:"
+    options:
+      - { id: a, text: "₹50,000" }
+      - { id: b, text: "₹1,50,000" }
+      - { id: c, text: "No limit" }
+      - { id: d, text: "₹2,00,000" }
+    correct: d
+    explanation: "Section 71(3A) limits inter-head set-off of house property loss to ₹2,00,000 a year. The rest is carried forward."
+  - topic_id: 9ca8118f-13f4-7331-863e-5b147cdd1f43
+    difficulty: 3
+    stem: "A loss under the head 'Income from house property' that cannot be fully set off can be carried forward for:"
+    options:
+      - { id: a, text: "4 assessment years" }
+      - { id: b, text: "8 assessment years" }
+      - { id: c, text: "An indefinite period" }
+      - { id: d, text: "2 assessment years" }
+    correct: b
+    explanation: "Unabsorbed house property loss is carried forward for up to 8 assessment years, and can be set off only against house property income."
+  - topic_id: 9ca8118f-13f4-7331-863e-5b147cdd1f43
+    difficulty: 3
+    stem: "A loss from a speculative business that is not set off in the year can be carried forward for a maximum of:"
+    options:
+      - { id: a, text: "8 assessment years" }
+      - { id: b, text: "An indefinite period" }
+      - { id: c, text: "2 assessment years" }
+      - { id: d, text: "4 assessment years" }
+    correct: d
+    explanation: "Speculation business loss is carried forward for 4 assessment years and can be set off only against income from speculation business."
+  - topic_id: 9ca8118f-13f4-7331-863e-5b147cdd1f43
+    difficulty: 2
+    stem: "Under the old tax regime, the combined ceiling of deductions under sections 80C, 80CCC and 80CCD(1) is:"
+    options:
+      - { id: a, text: "₹1,50,000" }
+      - { id: b, text: "₹2,50,000" }
+      - { id: c, text: "₹1,00,000" }
+      - { id: d, text: "₹75,000" }
+    correct: a
+    explanation: "Section 80CCE caps the total of these deductions at ₹1,50,000."
+  - topic_id: 9ca8118f-13f4-7331-863e-5b147cdd1f43
+    difficulty: 4
+    stem: "Under section 80TTA, an individual (not a senior citizen) can claim a deduction for savings bank interest up to:"
+    options:
+      - { id: a, text: "₹5,000" }
+      - { id: b, text: "₹25,000" }
+      - { id: c, text: "₹10,000" }
+      - { id: d, text: "₹50,000" }
+    correct: c
+    explanation: "Section 80TTA allows a deduction of the lower of the savings account interest or ₹10,000. Senior citizens claim under section 80TTB instead."
+  - topic_id: 9ca8118f-13f4-7331-863e-5b147cdd1f43
+    difficulty: 4
+    stem: "A taxpayer has a loss from agriculture, which is exempt from tax. This loss:"
+    options:
+      - { id: a, text: "Can be set off against salary income" }
+      - { id: b, text: "Can be set off against business income" }
+      - { id: c, text: "Cannot be set off against taxable income" }
+      - { id: d, text: "Reduces tax directly as a rebate" }
+    correct: c
+    explanation: "A loss from a source whose income is exempt cannot be set off against taxable income, because the matching income itself is not taxed."
+  - topic_id: 9ca8118f-13f4-7331-863e-5b147cdd1f43
+    difficulty: 3
+    stem: "Father-in-law transfers shares to his daughter-in-law without adequate consideration. The dividend she earns is clubbed in the hands of:"
+    options:
+      - { id: a, text: "The daughter-in-law" }
+      - { id: b, text: "Her husband" }
+      - { id: c, text: "The father-in-law, the transferor" }
+      - { id: d, text: "Not clubbed with anyone" }
+    correct: c
+    explanation: "Section 64(1)(vi) clubs income from assets transferred without adequate consideration to a son's wife with the income of the transferor."
+  - topic_id: 9ca8118f-13f4-7331-863e-5b147cdd1f43
+    difficulty: 4
+    stem: "Unabsorbed depreciation not set off in the year can be carried forward:"
+    options:
+      - { id: a, text: "For 4 years only" }
+      - { id: b, text: "For 8 years only" }
+      - { id: c, text: "Only against business income" }
+      - { id: d, text: "Indefinitely, and set off against any head except salary" }
+    correct: d
+    explanation: "Under section 32(2), unabsorbed depreciation is treated as current-year depreciation of the next year, with no time limit. It can be set off against any income other than salary."
+  - topic_id: 91c21238-232e-7fa9-86d3-2589e635897d
+    difficulty: 3
+    stem: "Standard price is ₹10 per kg. Actual purchase and use is 110 kg at ₹9.50 per kg. The material price variance is:"
+    options:
+      - { id: a, text: "₹55 Adverse" }
+      - { id: b, text: "₹55 Favourable" }
+      - { id: c, text: "₹100 Adverse" }
+      - { id: d, text: "₹50 Favourable" }
+    correct: b
+    explanation: "MPV = (SP − AP) × AQ = (10 − 9.5) × 110 = ₹55. Actual price is lower, so it is favourable."
+  - topic_id: 91c21238-232e-7fa9-86d3-2589e635897d
+    difficulty: 3
+    stem: "Standard material per unit is 5 kg at ₹20. For 400 units actual output, 2,100 kg were used at ₹21 per kg. The material usage variance is:"
+    options:
+      - { id: a, text: "₹2,100 Adverse" }
+      - { id: b, text: "₹2,000 Favourable" }
+      - { id: c, text: "₹2,000 Adverse" }
+      - { id: d, text: "₹4,100 Adverse" }
+    correct: c
+    explanation: "Standard quantity = 400 × 5 = 2,000 kg. Usage variance = (SQ − AQ) × SP = (2,000 − 2,100) × 20 = ₹2,000 Adverse."
+  - topic_id: 91c21238-232e-7fa9-86d3-2589e635897d
+    difficulty: 3
+    stem: "Standard labour rate is ₹50 per hour. Workers were paid for 800 hours at ₹52 per hour. The labour rate variance is:"
+    options:
+      - { id: a, text: "₹1,600 Adverse" }
+      - { id: b, text: "₹1,600 Favourable" }
+      - { id: c, text: "₹2,000 Adverse" }
+      - { id: d, text: "₹400 Adverse" }
+    correct: a
+    explanation: "Rate variance = (SR − AR) × actual hours paid = (50 − 52) × 800 = ₹1,600 Adverse."
+  - topic_id: 91c21238-232e-7fa9-86d3-2589e635897d
+    difficulty: 3
+    stem: "Standard hours for actual output are 900, actual hours worked are 950, and the standard rate is ₹40 per hour. The labour efficiency variance is:"
+    options:
+      - { id: a, text: "₹2,000 Favourable" }
+      - { id: b, text: "₹3,600 Adverse" }
+      - { id: c, text: "₹2,000 Adverse" }
+      - { id: d, text: "₹38,000 Adverse" }
+    correct: c
+    explanation: "Efficiency variance = (standard hours − actual hours worked) × SR = (900 − 950) × 40 = ₹2,000 Adverse."
+  - topic_id: 91c21238-232e-7fa9-86d3-2589e635897d
+    difficulty: 2
+    stem: "20 hours were lost as idle time and the standard wage rate is ₹30 per hour. The idle time variance is:"
+    options:
+      - { id: a, text: "₹600 Favourable" }
+      - { id: b, text: "₹600 Adverse" }
+      - { id: c, text: "₹30 Adverse" }
+      - { id: d, text: "Nil" }
+    correct: b
+    explanation: "Idle time variance = idle hours × standard rate = 20 × 30 = ₹600. It is always adverse because idle hours are paid but produce nothing."
+  - topic_id: 91c21238-232e-7fa9-86d3-2589e635897d
+    difficulty: 4
+    stem: "Budgeted output is 1,000 units and standard fixed overhead is ₹5 per unit. Actual output is 900 units. The fixed overhead volume variance is:"
+    options:
+      - { id: a, text: "₹500 Favourable" }
+      - { id: b, text: "₹5,000 Adverse" }
+      - { id: c, text: "₹4,500 Adverse" }
+      - { id: d, text: "₹500 Adverse" }
+    correct: d
+    explanation: "Absorbed overhead = 900 × 5 = 4,500; budgeted = 1,000 × 5 = 5,000. Volume variance = 4,500 − 5,000 = ₹500 Adverse."
+  - topic_id: 91c21238-232e-7fa9-86d3-2589e635897d
+    difficulty: 3
+    stem: "Standard selling price is ₹50 per unit. 500 units were sold at ₹48 each. The sales price variance is:"
+    options:
+      - { id: a, text: "₹1,000 Adverse" }
+      - { id: b, text: "₹1,000 Favourable" }
+      - { id: c, text: "₹2 Adverse" }
+      - { id: d, text: "₹24,000 Adverse" }
+    correct: a
+    explanation: "Sales price variance = (actual price − standard price) × actual units = (48 − 50) × 500 = ₹1,000 Adverse."
+  - topic_id: 91c21238-232e-7fa9-86d3-2589e635897d
+    difficulty: 1
+    stem: "A flexible budget is a budget that:"
+    options:
+      - { id: a, text: "Is never revised during the year" }
+      - { id: b, text: "Is prepared for one level of activity only" }
+      - { id: c, text: "Is prepared only for cash" }
+      - { id: d, text: "Is adjusted to the actual level of activity" }
+    correct: d
+    explanation: "A flexible budget recasts costs for different levels of activity, separating fixed and variable costs, so actual results can be compared fairly."
+  - topic_id: 91c21238-232e-7fa9-86d3-2589e635897d
+    difficulty: 2
+    stem: "In zero-based budgeting, each activity's budget is:"
+    options:
+      - { id: a, text: "Last year's figure plus a fixed percentage" }
+      - { id: b, text: "Built from zero and justified afresh" }
+      - { id: c, text: "Fixed at zero for support departments" }
+      - { id: d, text: "Taken from the industry average" }
+    correct: b
+    explanation: "Zero-based budgeting ignores past spending as a starting point. Every activity must be justified and ranked before funds are given."
+  - topic_id: 91c21238-232e-7fa9-86d3-2589e635897d
+    difficulty: 2
+    stem: "The principal (key) budget factor is:"
+    options:
+      - { id: a, text: "The factor that limits the organisation's activities" }
+      - { id: b, text: "The largest item of expense" }
+      - { id: c, text: "Only the sales price" }
+      - { id: d, text: "The factor with no effect on other budgets" }
+    correct: a
+    explanation: "The key factor, such as scarce raw material, labour or demand, limits output or sales, so the other budgets are prepared around it."
+  - topic_id: 91c21238-232e-7fa9-86d3-2589e635897d
+    difficulty: 3
+    stem: "An ideal standard is a standard that assumes:"
+    options:
+      - { id: a, text: "Normal wastage and idle time" }
+      - { id: b, text: "Last year's actual results" }
+      - { id: c, text: "Perfect conditions with no wastage, idle time or breakdown" }
+      - { id: d, text: "Average of the industry" }
+    correct: c
+    explanation: "An ideal standard is based on the best possible efficiency. It is hard to reach, so it is used for targets rather than budgets."
+  - topic_id: 91c21238-232e-7fa9-86d3-2589e635897d
+    difficulty: 2
+    stem: "Which of the following is excluded when preparing a cash budget?"
+    options:
+      - { id: a, text: "Payment to suppliers" }
+      - { id: b, text: "Wages paid" }
+      - { id: c, text: "Receipts from debtors" }
+      - { id: d, text: "Depreciation" }
+    correct: d
+    explanation: "Depreciation is a non-cash expense. It reduces profit but no cash leaves the business, so a cash budget leaves it out."
+  - topic_id: 76dcce3b-8231-7998-83b3-12826daf1a72
+    difficulty: 2
+    stem: "In the BCG matrix, a business with a high relative market share in a low-growth market is called a:"
+    options:
+      - { id: a, text: "Cash cow" }
+      - { id: b, text: "Star" }
+      - { id: c, text: "Question mark" }
+      - { id: d, text: "Dog" }
+    correct: a
+    explanation: "A cash cow has a strong share in a mature market, so it earns more cash than it needs to reinvest."
+  - topic_id: 76dcce3b-8231-7998-83b3-12826daf1a72
+    difficulty: 2
+    stem: "In the BCG matrix, a business with a low relative market share in a high-growth market is called a:"
+    options:
+      - { id: a, text: "Dog" }
+      - { id: b, text: "Question mark" }
+      - { id: c, text: "Cash cow" }
+      - { id: d, text: "Star" }
+    correct: b
+    explanation: "A question mark needs heavy investment to grow its share. It may become a star or turn into a dog."
+  - topic_id: 76dcce3b-8231-7998-83b3-12826daf1a72
+    difficulty: 1
+    stem: "In a SWOT analysis, strengths and weaknesses refer to:"
+    options:
+      - { id: a, text: "Factors outside the organisation" }
+      - { id: b, text: "Government policy only" }
+      - { id: c, text: "Competitors' features" }
+      - { id: d, text: "Factors inside the organisation" }
+    correct: d
+    explanation: "Strengths and weaknesses are internal; opportunities and threats come from the external environment."
+  - topic_id: 76dcce3b-8231-7998-83b3-12826daf1a72
+    difficulty: 3
+    stem: "In the Ansoff matrix, selling existing products in new markets is called:"
+    options:
+      - { id: a, text: "Market penetration" }
+      - { id: b, text: "Product development" }
+      - { id: c, text: "Market development" }
+      - { id: d, text: "Diversification" }
+    correct: c
+    explanation: "Existing product plus new market is market development. Penetration is existing product, existing market; diversification is new product, new market."
+  - topic_id: 76dcce3b-8231-7998-83b3-12826daf1a72
+    difficulty: 3
+    stem: "In the Ansoff matrix, launching new products in new markets is called:"
+    options:
+      - { id: a, text: "Diversification" }
+      - { id: b, text: "Market development" }
+      - { id: c, text: "Product development" }
+      - { id: d, text: "Market penetration" }
+    correct: a
+    explanation: "New products in new markets carries the highest risk and is called diversification."
+  - topic_id: 76dcce3b-8231-7998-83b3-12826daf1a72
+    difficulty: 2
+    stem: "Which of the following is NOT one of Porter's generic strategies?"
+    options:
+      - { id: a, text: "Cost leadership" }
+      - { id: b, text: "Differentiation" }
+      - { id: c, text: "Focus" }
+      - { id: d, text: "Diversification" }
+    correct: d
+    explanation: "Porter's generic strategies are cost leadership, differentiation and focus. Diversification is a growth strategy."
+  - topic_id: 76dcce3b-8231-7998-83b3-12826daf1a72
+    difficulty: 2
+    stem: "A statement of what an organisation aspires to become in the future is its:"
+    options:
+      - { id: a, text: "Mission" }
+      - { id: b, text: "Vision" }
+      - { id: c, text: "Policy" }
+      - { id: d, text: "Budget" }
+    correct: b
+    explanation: "A vision describes the desired future position. A mission describes the present purpose and scope of the business."
+  - topic_id: 76dcce3b-8231-7998-83b3-12826daf1a72
+    difficulty: 3
+    stem: "Decisions about which businesses the group should be in are taken at the:"
+    options:
+      - { id: a, text: "Functional level" }
+      - { id: b, text: "Operational level only" }
+      - { id: c, text: "Corporate level" }
+      - { id: d, text: "Department level" }
+    correct: c
+    explanation: "Corporate level strategy decides the scope of the portfolio: which businesses to enter, keep or exit. Business level strategy deals with competing in one business."
+  - topic_id: 76dcce3b-8231-7998-83b3-12826daf1a72
+    difficulty: 3
+    stem: "A car maker acquires a company that manufactures its tyres. This is an example of:"
+    options:
+      - { id: a, text: "Forward vertical integration" }
+      - { id: b, text: "Backward vertical integration" }
+      - { id: c, text: "Horizontal integration" }
+      - { id: d, text: "Divestment" }
+    correct: b
+    explanation: "Moving back to control a supplier of inputs is backward integration. Forward integration would be taking over distributors or retailers."
+  - topic_id: 76dcce3b-8231-7998-83b3-12826daf1a72
+    difficulty: 3
+    stem: "In Porter's value chain, which of these is a primary activity?"
+    options:
+      - { id: a, text: "Human resource management" }
+      - { id: b, text: "Procurement" }
+      - { id: c, text: "Technology development" }
+      - { id: d, text: "Operations" }
+    correct: d
+    explanation: "Primary activities are inbound logistics, operations, outbound logistics, marketing and sales, and service. The other three are support activities."
+  - topic_id: 76dcce3b-8231-7998-83b3-12826daf1a72
+    difficulty: 4
+    stem: "Turnaround, divestment and liquidation are all types of:"
+    options:
+      - { id: a, text: "Expansion strategies" }
+      - { id: b, text: "Stability strategies" }
+      - { id: c, text: "Retrenchment strategies" }
+      - { id: d, text: "Generic strategies" }
+    correct: c
+    explanation: "Retrenchment strategies reduce the scale or scope of a business: turnaround to fix it, divestment to sell part of it, liquidation to close it."
+  - topic_id: f314128e-56d9-76ea-8a1a-34ab3caec598
+    difficulty: 2
+    stem: "Under the accounting standard on inventories, inventory is valued at:"
+    options:
+      - { id: a, text: "Lower of cost and net realisable value" }
+      - { id: b, text: "Higher of cost and net realisable value" }
+      - { id: c, text: "Selling price always" }
+      - { id: d, text: "Replacement cost always" }
+    correct: a
+    explanation: "Inventories are measured at the lower of cost and net realisable value, so losses are recognised early and gains are not."
+  - topic_id: f314128e-56d9-76ea-8a1a-34ab3caec598
+    difficulty: 2
+    stem: "Under the Companies Act, 2013, the minimum number of directors in a public company is:"
+    options:
+      - { id: a, text: "Two" }
+      - { id: b, text: "Three" }
+      - { id: c, text: "Five" }
+      - { id: d, text: "Seven" }
+    correct: b
+    explanation: "Section 149 requires at least three directors in a public company, two in a private company and one in a one person company."
+  - topic_id: f314128e-56d9-76ea-8a1a-34ab3caec598
+    difficulty: 2
+    stem: "Under the Indian Contract Act, 1872, an agreement with a minor is:"
+    options:
+      - { id: a, text: "Valid" }
+      - { id: b, text: "Voidable at the minor's option" }
+      - { id: c, text: "Void ab initio" }
+      - { id: d, text: "Valid if the other party is an adult" }
+    correct: c
+    explanation: "A minor is not competent to contract, and the Privy Council in Mohori Bibee's case held that such an agreement is void from the beginning."
+  - topic_id: f314128e-56d9-76ea-8a1a-34ab3caec598
+    difficulty: 3
+    stem: "After a cheque is returned unpaid, the payee must send a demand notice to the drawer within how many days of receiving information of dishonour (Section 138, Negotiable Instruments Act)?"
+    options:
+      - { id: a, text: "15 days" }
+      - { id: b, text: "30 days" }
+      - { id: c, text: "45 days" }
+      - { id: d, text: "60 days" }
+    correct: b
+    explanation: "The payee must give written notice demanding payment within 30 days of receiving information from the bank about the dishonour."
+  - topic_id: f314128e-56d9-76ea-8a1a-34ab3caec598
+    difficulty: 2
+    stem: "Which of the following taxes was subsumed in GST?"
+    options:
+      - { id: a, text: "Basic customs duty" }
+      - { id: b, text: "Income tax" }
+      - { id: c, text: "Stamp duty" }
+      - { id: d, text: "Service tax" }
+    correct: d
+    explanation: "Service tax, along with central excise duty and VAT, was subsumed in GST. Customs duty, income tax and stamp duty were not."
+  - topic_id: f314128e-56d9-76ea-8a1a-34ab3caec598
+    difficulty: 2
+    stem: "Under the Income-tax Act, an individual who stays in India for 182 days or more in the previous year satisfies the:"
+    options:
+      - { id: a, text: "Basic condition for being a resident" }
+      - { id: b, text: "Condition for being a non-resident only" }
+      - { id: c, text: "Condition for being not ordinarily resident only" }
+      - { id: d, text: "Condition for exemption from tax" }
+    correct: a
+    explanation: "Stay of 182 days or more in the previous year is one of the basic conditions in section 6(1) for residence in India."
+  - topic_id: f314128e-56d9-76ea-8a1a-34ab3caec598
+    difficulty: 2
+    stem: "Direct materials are ₹40,000, direct wages ₹25,000, direct expenses ₹5,000 and factory overheads ₹12,000. The prime cost is:"
+    options:
+      - { id: a, text: "₹82,000" }
+      - { id: b, text: "₹65,000" }
+      - { id: c, text: "₹70,000" }
+      - { id: d, text: "₹77,000" }
+    correct: c
+    explanation: "Prime cost = direct materials + direct labour + direct expenses = 40,000 + 25,000 + 5,000 = ₹70,000. Overheads are not included."
+  - topic_id: f314128e-56d9-76ea-8a1a-34ab3caec598
+    difficulty: 3
+    stem: "Which kind of audit evidence is generally the most reliable?"
+    options:
+      - { id: a, text: "Oral statement from management" }
+      - { id: b, text: "Evidence obtained directly by the auditor, such as inspection or observation" }
+      - { id: c, text: "Photocopy of a document" }
+      - { id: d, text: "Internally prepared notes of the client" }
+    correct: b
+    explanation: "Evidence the auditor obtains directly is more reliable than evidence obtained indirectly or by enquiry alone."
+  - topic_id: f314128e-56d9-76ea-8a1a-34ab3caec598
+    difficulty: 2
+    stem: "₹1,000 is invested at 10% compound interest, compounded annually. The amount after 2 years is:"
+    options:
+      - { id: a, text: "₹1,200" }
+      - { id: b, text: "₹1,100" }
+      - { id: c, text: "₹1,331" }
+      - { id: d, text: "₹1,210" }
+    correct: d
+    explanation: "Year 1: 1,000 × 1.1 = 1,100. Year 2: 1,100 × 1.1 = 1,210."

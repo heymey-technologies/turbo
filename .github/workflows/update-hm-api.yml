@@ -1,0 +1,35 @@
+# Regenerates the Dart API client (dart/hm_api) and the OpenAPI file from the contract on a CI runner that has Docker,
+# and commits the result back. Push a branch named codegen/<anything> to run it (or start it by hand on a feature
+# branch, never on main). CI's "hm_api drift" step fails when the committed client is stale; this fixes it.
+name: update-hm-api
+
+on:
+  push:
+    branches: ["codegen/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  codegen:
+    if: github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
+        with: { node-version: 24, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - name: Regenerate OpenAPI and hm_api
+        run: |
+          pnpm --filter @heymey/contracts codegen
+          node tools/dart-api-codegen.mjs
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A dart/hm_api packages/contracts/openapi
+          git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
+          git commit -m "chore(api): regenerate hm_api from the contract"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

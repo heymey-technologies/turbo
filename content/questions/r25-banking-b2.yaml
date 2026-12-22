@@ -1,0 +1,607 @@
+set: r25-banking-b2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 83b98903-216a-7cf6-8833-79f82626f98a
+    difficulty: 1
+    stem: "Which keyboard shortcut cuts the selected text in MS Word?"
+    options:
+      - { id: a, text: "Ctrl + X" }
+      - { id: b, text: "Ctrl + C" }
+      - { id: c, text: "Ctrl + V" }
+      - { id: d, text: "Ctrl + Z" }
+    correct: a
+    explanation: "Ctrl + X cuts, Ctrl + C copies, Ctrl + V pastes and Ctrl + Z undoes."
+  - topic_id: 83b98903-216a-7cf6-8833-79f82626f98a
+    difficulty: 1
+    stem: "The shortcut Ctrl + Z is used to do what?"
+    options:
+      - { id: a, text: "Redo the last action" }
+      - { id: b, text: "Undo the last action" }
+      - { id: c, text: "Save the file" }
+      - { id: d, text: "Print the file" }
+    correct: b
+    explanation: "Ctrl + Z undoes the last action. Ctrl + Y repeats (redoes) it."
+  - topic_id: 83b98903-216a-7cf6-8833-79f82626f98a
+    difficulty: 1
+    stem: "In MS Word, Ctrl + A does what?"
+    options:
+      - { id: a, text: "Opens a new document" }
+      - { id: b, text: "Aligns text to the right" }
+      - { id: c, text: "Selects the entire document" }
+      - { id: d, text: "Adds a table" }
+    correct: c
+    explanation: "Ctrl + A selects all the content of the document."
+  - topic_id: 83b98903-216a-7cf6-8833-79f82626f98a
+    difficulty: 1
+    stem: "Which shortcut makes the selected text bold?"
+    options:
+      - { id: a, text: "Ctrl + U" }
+      - { id: b, text: "Ctrl + I" }
+      - { id: c, text: "Ctrl + L" }
+      - { id: d, text: "Ctrl + B" }
+    correct: d
+    explanation: "Ctrl + B is bold, Ctrl + I is italic and Ctrl + U is underline."
+  - topic_id: 83b98903-216a-7cf6-8833-79f82626f98a
+    difficulty: 2
+    stem: "Every formula in MS Excel must begin with which symbol?"
+    options:
+      - { id: a, text: "#" }
+      - { id: b, text: "@" }
+      - { id: c, text: "=" }
+      - { id: d, text: "&" }
+    correct: c
+    explanation: "Excel treats an entry as a formula only if it starts with the equals sign."
+  - topic_id: 83b98903-216a-7cf6-8833-79f82626f98a
+    difficulty: 2
+    stem: "Cells A1, A2 and A3 contain 4, 6 and 10. What does =SUM(A1:A3) return?"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "20" }
+      - { id: c, text: "14" }
+      - { id: d, text: "24" }
+    correct: b
+    explanation: "A1:A3 is the range of three cells, and 4 + 6 + 10 = 20."
+  - topic_id: 83b98903-216a-7cf6-8833-79f82626f98a
+    difficulty: 2
+    stem: "Cells B1 to B4 contain 10, 20, 30 and 40. What does =AVERAGE(B1:B4) return?"
+    options:
+      - { id: a, text: "25" }
+      - { id: b, text: "30" }
+      - { id: c, text: "20" }
+      - { id: d, text: "100" }
+    correct: a
+    explanation: "The sum is 100 and there are 4 values, so the average is 100 / 4 = 25."
+  - topic_id: 83b98903-216a-7cf6-8833-79f82626f98a
+    difficulty: 2
+    stem: "What does =MAX(5, 18, 7, 12) return in Excel?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "7" }
+      - { id: c, text: "12" }
+      - { id: d, text: "18" }
+    correct: d
+    explanation: "MAX returns the largest value, which is 18."
+  - topic_id: 83b98903-216a-7cf6-8833-79f82626f98a
+    difficulty: 1
+    stem: "In a spreadsheet, the intersection of a row and a column is called what?"
+    options:
+      - { id: a, text: "Sheet" }
+      - { id: b, text: "Range" }
+      - { id: c, text: "Cell" }
+      - { id: d, text: "Workbook" }
+    correct: c
+    explanation: "A cell is where one row meets one column, for example B3."
+  - topic_id: 83b98903-216a-7cf6-8833-79f82626f98a
+    difficulty: 2
+    stem: "What is the default file extension of a document saved in MS Word 2007 and later?"
+    options:
+      - { id: a, text: ".docx" }
+      - { id: b, text: ".xlsx" }
+      - { id: c, text: ".pptx" }
+      - { id: d, text: ".txt" }
+    correct: a
+    explanation: "Word documents use .docx, Excel workbooks use .xlsx and PowerPoint files use .pptx."
+  - topic_id: 83b98903-216a-7cf6-8833-79f82626f98a
+    difficulty: 2
+    stem: "Which function key starts a slide show from the first slide in MS PowerPoint?"
+    options:
+      - { id: a, text: "F1" }
+      - { id: b, text: "F2" }
+      - { id: c, text: "F12" }
+      - { id: d, text: "F5" }
+    correct: d
+    explanation: "F5 starts the slide show from the beginning. Shift + F5 starts it from the current slide."
+  - topic_id: 83b98903-216a-7cf6-8833-79f82626f98a
+    difficulty: 2
+    stem: "What is the default file extension of an Excel workbook from Excel 2007 onwards?"
+    options:
+      - { id: a, text: ".docx" }
+      - { id: b, text: ".xlsx" }
+      - { id: c, text: ".ppt" }
+      - { id: d, text: ".exe" }
+    correct: b
+    explanation: "Excel workbooks are saved as .xlsx."
+  - topic_id: 83b98903-216a-7cf6-8833-79f82626f98a
+    difficulty: 3
+    stem: "What is Mail Merge in MS Word used for?"
+    options:
+      - { id: a, text: "Merging two email accounts" }
+      - { id: b, text: "Sending files over the internet" }
+      - { id: c, text: "Making personalised copies of one letter for many recipients" }
+      - { id: d, text: "Joining two tables into one" }
+    correct: c
+    explanation: "Mail Merge combines a main letter with a list of names and addresses to produce a personalised letter for each person."
+  - topic_id: 83b98903-216a-7cf6-8833-79f82626f98a
+    difficulty: 2
+    stem: "Where would you normally place text or a page number that must repeat on every page of a Word document?"
+    options:
+      - { id: a, text: "In the status bar" }
+      - { id: b, text: "In the ruler" }
+      - { id: c, text: "In the title bar" }
+      - { id: d, text: "In the header or footer" }
+    correct: d
+    explanation: "Content placed in the header or footer repeats on each page automatically."
+  - topic_id: 83b98903-216a-7cf6-8833-79f82626f98a
+    difficulty: 4
+    stem: "Cells A1 to A5 contain 3, the text 'abc', 7, an empty cell and 9. What does =COUNT(A1:A5) return?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "3" }
+      - { id: c, text: "4" }
+      - { id: d, text: "5" }
+    correct: b
+    explanation: "COUNT counts only cells holding numbers: 3, 7 and 9. Text and empty cells are ignored."
+  - topic_id: 83b98903-216a-7cf6-8833-79f82626f98a
+    difficulty: 3
+    stem: "In Excel, what does the reference $A$1 represent?"
+    options:
+      - { id: a, text: "An absolute reference that does not change when copied" }
+      - { id: b, text: "A relative reference that changes when copied" }
+      - { id: c, text: "A reference to another workbook" }
+      - { id: d, text: "A reference to a whole column" }
+    correct: a
+    explanation: "The dollar signs lock both the column and the row, so the reference stays on A1 when the formula is copied."
+  - topic_id: c07b7593-c78c-774b-8a4e-fd6a30af087d
+    difficulty: 2
+    stem: "Who invented the World Wide Web?"
+    options:
+      - { id: a, text: "Bill Gates" }
+      - { id: b, text: "Tim Berners-Lee" }
+      - { id: c, text: "Steve Jobs" }
+      - { id: d, text: "Alan Turing" }
+    correct: b
+    explanation: "Tim Berners-Lee invented the World Wide Web around 1989 to 1991 while working at CERN."
+  - topic_id: c07b7593-c78c-774b-8a4e-fd6a30af087d
+    difficulty: 1
+    stem: "What is the full form of HTTP?"
+    options:
+      - { id: a, text: "HyperText Transmission Process" }
+      - { id: b, text: "High Transfer Text Protocol" }
+      - { id: c, text: "HyperText Transfer Protocol" }
+      - { id: d, text: "Hyper Terminal Transfer Program" }
+    correct: c
+    explanation: "HTTP is the protocol that web browsers use to fetch web pages."
+  - topic_id: c07b7593-c78c-774b-8a4e-fd6a30af087d
+    difficulty: 1
+    stem: "In HTTPS, the letter 'S' stands for what?"
+    options:
+      - { id: a, text: "Speed" }
+      - { id: b, text: "Server" }
+      - { id: c, text: "Standard" }
+      - { id: d, text: "Secure" }
+    correct: d
+    explanation: "HTTPS is HTTP with encryption, so data between browser and website is protected."
+  - topic_id: c07b7593-c78c-774b-8a4e-fd6a30af087d
+    difficulty: 2
+    stem: "An IPv4 address is how many bits long?"
+    options:
+      - { id: a, text: "32" }
+      - { id: b, text: "64" }
+      - { id: c, text: "128" }
+      - { id: d, text: "256" }
+    correct: a
+    explanation: "IPv4 uses 32 bits, usually written as four numbers from 0 to 255, such as 192.168.1.1."
+  - topic_id: c07b7593-c78c-774b-8a4e-fd6a30af087d
+    difficulty: 2
+    stem: "An IPv6 address is how many bits long?"
+    options:
+      - { id: a, text: "64" }
+      - { id: b, text: "128" }
+      - { id: c, text: "32" }
+      - { id: d, text: "256" }
+    correct: b
+    explanation: "IPv6 uses 128 bits, which gives a far larger number of addresses than IPv4."
+  - topic_id: c07b7593-c78c-774b-8a4e-fd6a30af087d
+    difficulty: 2
+    stem: "What does the Domain Name System (DNS) do?"
+    options:
+      - { id: a, text: "Blocks harmful websites" }
+      - { id: b, text: "Speeds up the modem" }
+      - { id: c, text: "Translates website names into IP addresses" }
+      - { id: d, text: "Stores emails of a user" }
+    correct: c
+    explanation: "DNS works like a phone book: it turns a name such as example.com into the numeric IP address computers use."
+  - topic_id: c07b7593-c78c-774b-8a4e-fd6a30af087d
+    difficulty: 1
+    stem: "A Local Area Network (LAN) is a network that covers what?"
+    options:
+      - { id: a, text: "The whole world" }
+      - { id: b, text: "A whole country" }
+      - { id: c, text: "A group of cities" }
+      - { id: d, text: "A small area such as an office or a building" }
+    correct: d
+    explanation: "A LAN connects computers within a limited place such as a bank branch or a school."
+  - topic_id: c07b7593-c78c-774b-8a4e-fd6a30af087d
+    difficulty: 2
+    stem: "The internet is an example of which type of network?"
+    options:
+      - { id: a, text: "WAN" }
+      - { id: b, text: "LAN" }
+      - { id: c, text: "PAN" }
+      - { id: d, text: "Bus network" }
+    correct: a
+    explanation: "A Wide Area Network spans large areas, and the internet is the largest WAN."
+  - topic_id: c07b7593-c78c-774b-8a4e-fd6a30af087d
+    difficulty: 2
+    stem: "What is the main job of a router?"
+    options:
+      - { id: a, text: "To store web pages" }
+      - { id: b, text: "To connect different networks and forward data between them" }
+      - { id: c, text: "To print documents" }
+      - { id: d, text: "To scan viruses" }
+    correct: b
+    explanation: "A router reads the destination address and sends data packets towards the right network."
+  - topic_id: c07b7593-c78c-774b-8a4e-fd6a30af087d
+    difficulty: 3
+    stem: "A modem is used to do what?"
+    options:
+      - { id: a, text: "Display images on a screen" }
+      - { id: b, text: "Store large files" }
+      - { id: c, text: "Convert signals between digital and analog form for transmission over a line" }
+      - { id: d, text: "Increase the RAM" }
+    correct: c
+    explanation: "Modem means modulator-demodulator; it converts a computer's digital signals into a form a telephone or cable line can carry, and back."
+  - topic_id: c07b7593-c78c-774b-8a4e-fd6a30af087d
+    difficulty: 2
+    stem: "In a star topology, how are the devices connected?"
+    options:
+      - { id: a, text: "In a closed ring" }
+      - { id: b, text: "On a single shared cable" }
+      - { id: c, text: "Each to every other device" }
+      - { id: d, text: "All to a central hub or switch" }
+    correct: d
+    explanation: "In a star network every device has its own link to a central device, so one failed cable affects only one device."
+  - topic_id: c07b7593-c78c-774b-8a4e-fd6a30af087d
+    difficulty: 2
+    stem: "SMTP is the protocol mainly used for which task?"
+    options:
+      - { id: a, text: "Sending email" }
+      - { id: b, text: "Downloading web pages" }
+      - { id: c, text: "Playing videos" }
+      - { id: d, text: "Securing a website" }
+    correct: a
+    explanation: "SMTP (Simple Mail Transfer Protocol) carries outgoing email between mail servers."
+  - topic_id: c07b7593-c78c-774b-8a4e-fd6a30af087d
+    difficulty: 2
+    stem: "FTP is used for which purpose?"
+    options:
+      - { id: a, text: "Sending email" }
+      - { id: b, text: "Transferring files between computers" }
+      - { id: c, text: "Browsing web pages" }
+      - { id: d, text: "Translating web addresses" }
+    correct: b
+    explanation: "FTP stands for File Transfer Protocol."
+  - topic_id: c07b7593-c78c-774b-8a4e-fd6a30af087d
+    difficulty: 2
+    stem: "In an email, what is special about recipients placed in the Bcc field?"
+    options:
+      - { id: a, text: "They receive the mail first" }
+      - { id: b, text: "They can reply only to the sender" }
+      - { id: c, text: "Other recipients cannot see their addresses" }
+      - { id: d, text: "They receive no attachments" }
+    correct: c
+    explanation: "Bcc means blind carbon copy: the addresses are hidden from the other recipients."
+  - topic_id: c07b7593-c78c-774b-8a4e-fd6a30af087d
+    difficulty: 1
+    stem: "What is an ISP?"
+    options:
+      - { id: a, text: "A type of virus" }
+      - { id: b, text: "A web browser" }
+      - { id: c, text: "A social media site" }
+      - { id: d, text: "A company that provides internet access" }
+    correct: d
+    explanation: "An Internet Service Provider sells internet connections to homes and businesses."
+  - topic_id: c07b7593-c78c-774b-8a4e-fd6a30af087d
+    difficulty: 3
+    stem: "A MAC address is what?"
+    options:
+      - { id: a, text: "A hardware address that identifies a network interface card" }
+      - { id: b, text: "The address of a website" }
+      - { id: c, text: "An email address" }
+      - { id: d, text: "A password for Wi-Fi" }
+    correct: a
+    explanation: "A MAC address is assigned to the network card by its maker and identifies the device on a local network. It is not related to Apple Mac computers."
+  - topic_id: 4e723b5e-da53-7db1-88d0-f702e8658f2f
+    difficulty: 1
+    stem: "What is a computer virus?"
+    options:
+      - { id: a, text: "A faulty keyboard" }
+      - { id: b, text: "A harmful program that attaches itself to files and spreads when they are run" }
+      - { id: c, text: "A type of antivirus" }
+      - { id: d, text: "A slow internet connection" }
+    correct: b
+    explanation: "A virus needs a host file or program and spreads when that file is opened or run."
+  - topic_id: 4e723b5e-da53-7db1-88d0-f702e8658f2f
+    difficulty: 1
+    stem: "The term 'malware' is short for what?"
+    options:
+      - { id: a, text: "Malicious software" }
+      - { id: b, text: "Mail software" }
+      - { id: c, text: "Manual hardware" }
+      - { id: d, text: "Main software" }
+    correct: a
+    explanation: "Malware covers viruses, worms, trojans, spyware and ransomware."
+  - topic_id: 4e723b5e-da53-7db1-88d0-f702e8658f2f
+    difficulty: 2
+    stem: "What is phishing?"
+    options:
+      - { id: a, text: "Fixing a damaged hard disk" }
+      - { id: b, text: "Backing up data to the cloud" }
+      - { id: c, text: "Tricking people with fake messages or sites into revealing passwords or card details" }
+      - { id: d, text: "Sending too many requests to a server" }
+    correct: c
+    explanation: "Phishing uses messages that look genuine to steal sensitive information."
+  - topic_id: 4e723b5e-da53-7db1-88d0-f702e8658f2f
+    difficulty: 2
+    stem: "What does a firewall do?"
+    options:
+      - { id: a, text: "Cools the processor" }
+      - { id: b, text: "Repairs corrupted files" }
+      - { id: c, text: "Speeds up downloads" }
+      - { id: d, text: "Monitors and filters network traffic by security rules" }
+    correct: d
+    explanation: "A firewall allows or blocks incoming and outgoing network traffic according to rules."
+  - topic_id: 4e723b5e-da53-7db1-88d0-f702e8658f2f
+    difficulty: 1
+    stem: "What is the main purpose of antivirus software?"
+    options:
+      - { id: a, text: "To detect and remove malware" }
+      - { id: b, text: "To increase internet speed" }
+      - { id: c, text: "To create backups of emails" }
+      - { id: d, text: "To edit photographs" }
+    correct: a
+    explanation: "Antivirus scans files and programs and removes or quarantines malicious ones. It must be kept updated."
+  - topic_id: 4e723b5e-da53-7db1-88d0-f702e8658f2f
+    difficulty: 2
+    stem: "What does encryption do to data?"
+    options:
+      - { id: a, text: "Deletes it permanently" }
+      - { id: b, text: "Converts it into a coded form that only authorised parties can read" }
+      - { id: c, text: "Compresses it to save space" }
+      - { id: d, text: "Copies it to another disk" }
+    correct: b
+    explanation: "Encryption scrambles data with a key, so that stolen data is unreadable without the key."
+  - topic_id: 4e723b5e-da53-7db1-88d0-f702e8658f2f
+    difficulty: 2
+    stem: "What does ransomware do?"
+    options:
+      - { id: a, text: "Records keystrokes silently" }
+      - { id: b, text: "Shows unwanted advertisements" }
+      - { id: c, text: "Locks or encrypts files and demands payment to restore access" }
+      - { id: d, text: "Slows down a network on purpose" }
+    correct: c
+    explanation: "Ransomware holds files hostage. Regular offline backups are the best protection."
+  - topic_id: 4e723b5e-da53-7db1-88d0-f702e8658f2f
+    difficulty: 3
+    stem: "A Trojan horse in computing is a program that does what?"
+    options:
+      - { id: a, text: "Copies itself across a network on its own" }
+      - { id: b, text: "Only displays advertisements" }
+      - { id: c, text: "Repairs damaged files" }
+      - { id: d, text: "Looks like a useful program but carries harmful code" }
+    correct: d
+    explanation: "A Trojan tricks the user into installing it by appearing genuine. Unlike a worm, it does not spread by itself."
+  - topic_id: 4e723b5e-da53-7db1-88d0-f702e8658f2f
+    difficulty: 3
+    stem: "How does a computer worm differ from a virus?"
+    options:
+      - { id: a, text: "It spreads by itself over a network without needing a host file" }
+      - { id: b, text: "It spreads only through pen drives" }
+      - { id: c, text: "It is harmless" }
+      - { id: d, text: "It works only on mobile phones" }
+    correct: a
+    explanation: "A worm is self-replicating and travels across networks on its own; a virus needs a host file to be run."
+  - topic_id: 4e723b5e-da53-7db1-88d0-f702e8658f2f
+    difficulty: 2
+    stem: "What is spyware?"
+    options:
+      - { id: a, text: "Software that speeds up the computer" }
+      - { id: b, text: "Software that secretly collects a user's information" }
+      - { id: c, text: "Software that blocks pop-ups" }
+      - { id: d, text: "Software used to design websites" }
+    correct: b
+    explanation: "Spyware hides on a device and sends information such as browsing habits or passwords to someone else."
+  - topic_id: 4e723b5e-da53-7db1-88d0-f702e8658f2f
+    difficulty: 3
+    stem: "Two-factor authentication needs which of the following?"
+    options:
+      - { id: a, text: "Two passwords of the same kind" }
+      - { id: b, text: "Two different user names" }
+      - { id: c, text: "Two different kinds of proof, such as a password and a one-time code" }
+      - { id: d, text: "Two separate computers" }
+    correct: c
+    explanation: "Combining something you know (password) with something you have (phone code) makes an account harder to break into."
+  - topic_id: 4e723b5e-da53-7db1-88d0-f702e8658f2f
+    difficulty: 2
+    stem: "Which password is the strongest?"
+    options:
+      - { id: a, text: "password123" }
+      - { id: b, text: "your own birth date" }
+      - { id: c, text: "your name with the year" }
+      - { id: d, text: "A long mix of letters, digits and symbols unrelated to you" }
+    correct: d
+    explanation: "Long, random combinations are hard to guess; personal details and common words are easy to guess."
+  - topic_id: 4e723b5e-da53-7db1-88d0-f702e8658f2f
+    difficulty: 4
+    stem: "In a Denial-of-Service (DoS) attack, what does the attacker do?"
+    options:
+      - { id: a, text: "Floods a server with requests so genuine users cannot use it" }
+      - { id: b, text: "Steals the encryption key" }
+      - { id: c, text: "Changes the user's password" }
+      - { id: d, text: "Installs a keylogger" }
+    correct: a
+    explanation: "A DoS attack overloads a service with traffic or requests so that it cannot serve real users."
+  - topic_id: 4e723b5e-da53-7db1-88d0-f702e8658f2f
+    difficulty: 3
+    stem: "What is a digital signature used for?"
+    options:
+      - { id: a, text: "To make a document look attractive" }
+      - { id: b, text: "To verify who sent a message and that it was not changed" }
+      - { id: c, text: "To compress an email" }
+      - { id: d, text: "To hide the sender's name" }
+    correct: b
+    explanation: "A digital signature proves the sender's identity and that the content is unaltered."
+  - topic_id: 4e723b5e-da53-7db1-88d0-f702e8658f2f
+    difficulty: 3
+    stem: "What is vishing?"
+    options:
+      - { id: a, text: "Phishing by SMS" }
+      - { id: b, text: "A virus that spreads by Wi-Fi" }
+      - { id: c, text: "Phishing carried out through a voice call" }
+      - { id: d, text: "A type of firewall" }
+    correct: c
+    explanation: "Vishing (voice phishing) is a phone call in which a fraudster pretends to be from a bank to get details. SMS phishing is called smishing."
+  - topic_id: 4e723b5e-da53-7db1-88d0-f702e8658f2f
+    difficulty: 2
+    stem: "A caller says he is from your bank and asks for the OTP sent to your phone. What should you do?"
+    options:
+      - { id: a, text: "Give it, because he is from the bank" }
+      - { id: b, text: "Give only the first three digits" }
+      - { id: c, text: "Ask him to send an email first, then share it" }
+      - { id: d, text: "Refuse, never share the OTP, and report the call to your bank" }
+    correct: d
+    explanation: "A bank never asks for an OTP, PIN or password. Sharing it lets a fraudster take money from your account."
+  - topic_id: b79f7cfd-a644-79a8-8dc9-bc56e57377d6
+    difficulty: 1
+    stem: "What is the main purpose of the introduction of an essay?"
+    options:
+      - { id: a, text: "To present the topic and hint at the central idea" }
+      - { id: b, text: "To list all the facts in detail" }
+      - { id: c, text: "To end the discussion" }
+      - { id: d, text: "To quote many figures" }
+    correct: a
+    explanation: "A good introduction draws the reader in and prepares them for the main argument."
+  - topic_id: b79f7cfd-a644-79a8-8dc9-bc56e57377d6
+    difficulty: 2
+    stem: "A good conclusion of an essay should do what?"
+    options:
+      - { id: a, text: "Start a completely new argument" }
+      - { id: b, text: "Sum up the main points and end with a closing thought" }
+      - { id: c, text: "Repeat the introduction word for word" }
+      - { id: d, text: "Apologise for the length" }
+    correct: b
+    explanation: "A conclusion pulls the arguments together. Adding a new argument at the end confuses the reader."
+  - topic_id: b79f7cfd-a644-79a8-8dc9-bc56e57377d6
+    difficulty: 1
+    stem: "Each paragraph in the body of an essay should ideally contain what?"
+    options:
+      - { id: a, text: "Many unrelated ideas" }
+      - { id: b, text: "Only one sentence" }
+      - { id: c, text: "One main idea with supporting points" }
+      - { id: d, text: "Only quotations" }
+    correct: c
+    explanation: "One idea per paragraph, supported by facts or examples, keeps the essay clear."
+  - topic_id: b79f7cfd-a644-79a8-8dc9-bc56e57377d6
+    difficulty: 2
+    stem: "What does 'coherence' mean in writing?"
+    options:
+      - { id: a, text: "Using difficult vocabulary" }
+      - { id: b, text: "Writing very long sentences" }
+      - { id: c, text: "Using many quotations" }
+      - { id: d, text: "Ideas that are connected logically and flow smoothly" }
+    correct: d
+    explanation: "A coherent essay moves from one idea to the next in a logical order, helped by linking words."
+  - topic_id: b79f7cfd-a644-79a8-8dc9-bc56e57377d6
+    difficulty: 3
+    stem: "Which is the best opening sentence for a formal essay on financial literacy?"
+    options:
+      - { id: a, text: "Financial literacy, the ability to manage money wisely, shapes both household security and national growth." }
+      - { id: b, text: "I will now write an essay on financial literacy for you." }
+      - { id: c, text: "Everyone knows about money, so there is nothing to say." }
+      - { id: d, text: "Money, money, money, we all want it all the time." }
+    correct: a
+    explanation: "It defines the topic and states its importance. The others are casual, announce the essay, or dismiss the topic."
+  - topic_id: b79f7cfd-a644-79a8-8dc9-bc56e57377d6
+    difficulty: 3
+    stem: "Choose the best linking phrase: 'The bank reduced its loan interest rates. ___, more people applied for loans.'"
+    options:
+      - { id: a, text: "In contrast" }
+      - { id: b, text: "As a result" }
+      - { id: c, text: "Nevertheless" }
+      - { id: d, text: "On the other hand" }
+    correct: b
+    explanation: "The second sentence is a consequence of the first, so 'As a result' fits. The other phrases show contrast."
+  - topic_id: b79f7cfd-a644-79a8-8dc9-bc56e57377d6
+    difficulty: 2
+    stem: "Choose the best linking word: 'Online banking is quick; ___, it needs a good internet connection.'"
+    options:
+      - { id: a, text: "Therefore" }
+      - { id: b, text: "Moreover" }
+      - { id: c, text: "However" }
+      - { id: d, text: "Similarly" }
+    correct: c
+    explanation: "The second part gives a limitation, which contrasts with 'quick', so 'However' is correct."
+  - topic_id: b79f7cfd-a644-79a8-8dc9-bc56e57377d6
+    difficulty: 2
+    stem: "Which tone is most suitable for an essay in a bank exam?"
+    options:
+      - { id: a, text: "Slang and humorous" }
+      - { id: b, text: "Angry and emotional" }
+      - { id: c, text: "Casual and chatty" }
+      - { id: d, text: "Formal, balanced and objective" }
+    correct: d
+    explanation: "Examiners expect a formal, fair and fact-based style."
+  - topic_id: b79f7cfd-a644-79a8-8dc9-bc56e57377d6
+    difficulty: 3
+    stem: "When writing on a debated issue, a balanced essay should do what?"
+    options:
+      - { id: a, text: "Present both sides before reaching a reasoned conclusion" }
+      - { id: b, text: "Present only one side strongly" }
+      - { id: c, text: "Avoid giving any conclusion" }
+      - { id: d, text: "Attack people who hold the other view" }
+    correct: a
+    explanation: "Showing both viewpoints and then giving a reasoned stand shows maturity of thought."
+  - topic_id: b79f7cfd-a644-79a8-8dc9-bc56e57377d6
+    difficulty: 2
+    stem: "What is the role of a thesis statement in an essay?"
+    options:
+      - { id: a, text: "It lists the references" }
+      - { id: b, text: "It states the central argument or position of the essay" }
+      - { id: c, text: "It thanks the reader" }
+      - { id: d, text: "It ends the essay" }
+    correct: b
+    explanation: "The thesis is the main point that every paragraph then supports."
+  - topic_id: b79f7cfd-a644-79a8-8dc9-bc56e57377d6
+    difficulty: 1
+    stem: "What is the correct basic order of parts in an essay?"
+    options:
+      - { id: a, text: "Conclusion, body, introduction" }
+      - { id: b, text: "Body, introduction, conclusion" }
+      - { id: c, text: "Introduction, body, conclusion" }
+      - { id: d, text: "Introduction, conclusion, body" }
+    correct: c
+    explanation: "An essay opens with an introduction, develops its points in the body and closes with a conclusion."
+  - topic_id: b79f7cfd-a644-79a8-8dc9-bc56e57377d6
+    difficulty: 3
+    stem: "In an essay on unemployment, which of these supports an argument best?"
+    options:
+      - { id: a, text: "A strong opinion with no reason" }
+      - { id: b, text: "A long story about an unrelated topic" }
+      - { id: c, text: "A repeated slogan" }
+      - { id: d, text: "A relevant fact or example followed by reasoning" }
+    correct: d
+    explanation: "Arguments become convincing when evidence is linked to the point by clear reasoning."

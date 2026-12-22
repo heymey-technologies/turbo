@@ -1,0 +1,799 @@
+# TNPSC Group 2A mains reasoning, batch 09, written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md).
+# Original HeyMey questions, not copied from any previous-year paper. Shown as "practice set, not official" until verified.
+set: fx-g2r-09
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original questions written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md) from the government sources cited in content/lessons/fx-g2r-09.yaml. Not taken from any previous-year paper. In review."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-16
+  exam: tnpsc-group-2a
+questions:
+  # ---------------------------------------------------------------------------
+  # Topic 21: Statement and Conclusion
+  # ---------------------------------------------------------------------------
+
+  # style: direct
+  - id: 6a140000-8901-4000-8000-000000000001
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 1
+    stem: "In statement and conclusion questions, when is a conclusion accepted?"
+    options:
+      - { id: a, text: "Only when it follows definitely from the given statements alone" }
+      - { id: b, text: "When it agrees with common belief" }
+      - { id: c, text: "When it is true in the real world" }
+      - { id: d, text: "When it is probably true" }
+    correct: a
+    explanation: "A conclusion is accepted only if it is forced by the statements given, whatever the real world says. Popular belief, outside facts and mere probability are not allowed to decide the answer. Treat the statements as the whole universe, even if one of them looks false in daily life. Then ask whether the conclusion must be true in every case where the statements are true. If it only might be true, it does not follow, and you reject it."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000002
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 1
+    stem: "Statement: All pens are books. Conclusion: Some books are pens. Does the conclusion follow?"
+    options:
+      - { id: a, text: "No, because all books must be pens" }
+      - { id: b, text: "No, because pens and books are different" }
+      - { id: c, text: "Yes, because no book is left out" }
+      - { id: d, text: "Yes, an 'All A are B' statement allows 'Some B are A'" }
+    correct: d
+    explanation: "The statement 'All pens are books' places the whole class of pens inside books. If every pen is a book, then at least some books are pens, since pens exist in this question. This step is called conversion of a universal affirmative into a particular affirmative. The other options either claim that all books are pens, which is not given, or deny the overlap that the statement creates. So the conclusion follows."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000003
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 1
+    stem: "Statement: Some doctors are teachers. Conclusion: Some teachers are doctors. Does the conclusion follow?"
+    options:
+      - { id: a, text: "No, because the order of terms matters here" }
+      - { id: b, text: "No, because all doctors are not teachers" }
+      - { id: c, text: "Yes, because 'Some A are B' can be reversed" }
+      - { id: d, text: "Yes, because every teacher is a doctor" }
+    correct: c
+    explanation: "'Some A are B' means the two classes overlap. An overlap is shared, so the same people are both doctors and teachers, and 'Some teachers are doctors' is true in exactly the same cases. A particular affirmative converts simply. The option about all doctors not being teachers is true but irrelevant, and the last option claims far more than the statement says. The conclusion follows."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000004
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 1
+    stem: "Statement: No cat is a dog. Conclusion: No dog is a cat. Does the conclusion follow?"
+    options:
+      - { id: a, text: "No, because some dogs may be cats" }
+      - { id: b, text: "Yes, because a universal negative can be reversed" }
+      - { id: c, text: "No, because the statement is about cats only" }
+      - { id: d, text: "Yes, because all dogs are animals" }
+    correct: b
+    explanation: "'No A is B' means the two classes have nothing in common. That is a symmetric relation: if no cat is a dog, then no dog is a cat. A universal negative converts simply. The second option contradicts the statement itself, the third ignores that the relation works both ways, and the fourth brings in outside information that cannot decide the answer. The conclusion follows definitely."
+
+  # style: concept
+  - id: 6a140000-8901-4000-8000-000000000005
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 1
+    stem: "Which pair of statement forms can be reversed (converted) without changing the meaning?"
+    options:
+      - { id: a, text: "'Some A are B' and 'No A is B'" }
+      - { id: b, text: "'All A are B' and 'Some A are B'" }
+      - { id: c, text: "'All A are B' and 'No A is B'" }
+      - { id: d, text: "'Some A are not B' and 'All A are B'" }
+    correct: a
+    explanation: "'Some A are B' and 'No A is B' are symmetric: both describe an overlap or a total separation, which looks the same from either side. 'All A are B' cannot be reversed to 'All B are A'; it only gives 'Some B are A'. 'Some A are not B' cannot be reversed at all, because the leftover members of A say nothing about B. So only the second pair converts simply."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000006
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 2
+    stem: "Statements: All roses are flowers. All flowers are plants. Conclusions: I. All roses are plants. II. Some plants are roses. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Both conclusions follow" }
+      - { id: c, text: "Neither conclusion follows" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: b
+    explanation: "Chain the statements: roses sit inside flowers, and flowers sit inside plants, so roses sit inside plants. That makes conclusion I true. Because roses exist and are all plants, at least some plants are roses, by conversion of a universal affirmative, which makes conclusion II true. Both follow from the two statements without any outside knowledge. Always check each conclusion separately, because one may follow while the other does not."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000007
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 2
+    stem: "Statements: Some pencils are erasers. All erasers are bags. Conclusions: I. Some pencils are bags. II. All bags are erasers. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Only conclusion II follows" }
+      - { id: c, text: "Both conclusions follow" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: a
+    explanation: "Some pencils are erasers, and every eraser is a bag, so those same pencils are bags. Conclusion I follows. Conclusion II reverses 'All erasers are bags' into 'All bags are erasers', which is a wrong conversion: erasers form only a part of bags. There may be bags that are not erasers, so II does not follow. Only conclusion I is correct. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000008
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 2
+    stem: "Statements: No bus is a train. All trains are vehicles. Conclusions: I. No bus is a vehicle. II. Some vehicles are trains. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Only conclusion II follows" }
+      - { id: c, text: "Both conclusions follow" }
+      - { id: d, text: "Neither conclusion follows" }
+    correct: b
+    explanation: "All trains are vehicles, so at least some vehicles are trains; conclusion II follows by conversion. The statement 'No bus is a train' says nothing about buses and vehicles in general; a bus can still be a vehicle through another route. Conclusion I even clashes with ordinary sense, but the strict reason is that the statements never connect buses to the vehicle class as an exclusion. Only conclusion II follows."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000009
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 2
+    stem: "Statements: The company pays a bonus only to employees with full attendance in the year. Conclusions: I. An employee who missed a day will not get the bonus. II. Every employee with full attendance will get the bonus. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Both conclusions follow" }
+      - { id: c, text: "Neither conclusion follows" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: a
+    explanation: "'Only to employees with full attendance' makes full attendance a necessary condition for the bonus. So someone who missed a day cannot receive it, and conclusion I follows. The condition is not said to be sufficient: full attendance may be required, yet other conditions may also apply. So conclusion II, which promises the bonus to every such employee, does not follow. Only conclusion I follows."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000010
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 2
+    stem: "Statements: Some dogs are pets. Some pets are birds. Conclusions: I. Some dogs are birds. II. Some birds are dogs. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Both conclusions follow" }
+      - { id: c, text: "Neither conclusion follows" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: c
+    explanation: "Two 'some' statements do not give a conclusion, because the dogs that are pets may be completely different from the pets that are birds. The overlaps need not meet. Conclusion I tries to link dogs and birds directly, and conclusion II simply reverses the same unproven link, so both fail. The statements are not complementary either, so the either-or case does not apply. Neither conclusion follows."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000011
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 2
+    stem: "Statements: All fans are machines. Some machines are toys. Conclusions: I. Some fans are toys. II. Some toys are machines. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Only conclusion II follows" }
+      - { id: c, text: "Both conclusions follow" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: b
+    explanation: "'Some machines are toys' converts simply to 'Some toys are machines', so conclusion II follows. For conclusion I, the machines that are toys may not be the machines that are fans. Fans are only a part of machines, and the toy part could sit outside them. Without a guaranteed overlap, 'Some fans are toys' is only possible, not certain. Only conclusion II follows."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000012
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 2
+    stem: "Statements: No book is a pen. All pens are tools. Conclusions: I. No book is a tool. II. Some tools are not books. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Only conclusion II follows" }
+      - { id: c, text: "Both conclusions follow" }
+      - { id: d, text: "Neither conclusion follows" }
+    correct: b
+    explanation: "Pens are tools, and no pen is a book, so the pens are tools that are not books. That gives 'Some tools are not books', so conclusion II follows. Conclusion I overreaches: books could be tools through some other route, and the statements only keep books away from pens. A universal negative about books is not given. Only conclusion II follows. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000013
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 3
+    stem: "Statements: All lions are animals. All tigers are animals. Conclusions: I. Some lions are tigers. II. No lion is a tiger. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion II follows" }
+      - { id: b, text: "Both conclusions follow" }
+      - { id: c, text: "Neither conclusion follows" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: d
+    explanation: "Both statements place lions and tigers inside animals, but they do not relate lions and tigers to each other. So neither 'Some lions are tigers' nor 'No lion is a tiger' follows on its own. However, the two conclusions are complementary: 'Some A are B' and 'No A is B' cannot both be false, so exactly one must be true. Whenever neither follows alone but the pair covers every possibility, the answer is either I or II."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000014
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 3
+    stem: "Statements: Some tablets are drugs. All drugs are chemicals. No chemical is food. Conclusions: I. Some tablets are not food. II. No drug is food. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Both conclusions follow" }
+      - { id: c, text: "Neither conclusion follows" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: b
+    explanation: "Some tablets are drugs, drugs are chemicals, and no chemical is food. So those tablets that are drugs are chemicals and therefore not food, which gives conclusion I. Also, every drug is a chemical and no chemical is food, so no drug is food, which gives conclusion II. Chain forward through the statements and keep track of what the negative statement shuts out. Both follow."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000015
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 3
+    stem: "Statements: No bird is a fish. Some fish are swimmers. Conclusions: I. Some swimmers are birds. II. No swimmer is a bird. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Only conclusion II follows" }
+      - { id: c, text: "Neither conclusion follows" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: d
+    explanation: "The fish that are swimmers are not birds, but there may be other swimmers, such as certain animals, that are birds or not. The statements do not decide whether any swimmer is a bird, so neither conclusion follows alone. Yet 'Some swimmers are birds' and 'No swimmer is a bird' are a contradictory pair, so one of them has to be true. When the pair share the same subject and predicate and neither can be proved, the answer is either I or II."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000016
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 3
+    stem: "Statements: All members of the library are readers. Meena is not a reader. Conclusions: I. Meena is not a member of the library. II. Meena is a reader. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Only conclusion II follows" }
+      - { id: c, text: "Both conclusions follow" }
+      - { id: d, text: "Neither conclusion follows" }
+    correct: a
+    explanation: "If every member is a reader, anyone who is not a reader cannot be a member. This is the logical form 'if member then reader', so 'not reader' gives 'not member'. Conclusion I follows. Conclusion II simply contradicts the second statement, which says Meena is not a reader. Only conclusion I follows. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000017
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 3
+    stem: "Statements: Only trained pilots can fly this aircraft. Anil is flying it. Conclusions: I. Anil is a trained pilot. II. Every trained pilot can fly this aircraft. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Both conclusions follow" }
+      - { id: c, text: "Neither conclusion follows" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: a
+    explanation: "The word 'only' makes training a necessary condition for flying this aircraft. Anil is flying it, so he must be a trained pilot, and conclusion I follows. The reverse, that every trained pilot is able to fly this particular aircraft, is not stated: a pilot may be trained on other types. So conclusion II does not follow. Only conclusion I follows. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000018
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 3
+    stem: "Statements: All planets are bodies. Some bodies are stars. Conclusions: I. Some planets are stars. II. Some stars are bodies. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Only conclusion II follows" }
+      - { id: c, text: "Neither conclusion follows" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: b
+    explanation: "'Some bodies are stars' converts simply to 'Some stars are bodies', so II follows. The bodies that are stars may not be the bodies that are planets, since planets are only one part of bodies. So conclusion I is only a possibility. In the usual diagram, the star circle can overlap the body circle outside the planet circle. Only conclusion II follows."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000019
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 3
+    stem: "Statements: Some roads are streets. No street is a lane. Conclusions: I. Some roads are not lanes. II. No road is a lane. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Only conclusion II follows" }
+      - { id: c, text: "Both conclusions follow" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: a
+    explanation: "The roads that are streets cannot be lanes, because no street is a lane. So at least some roads are not lanes, and conclusion I follows. Conclusion II says that no road at all is a lane. Other roads, which are not streets, may still be lanes, so that universal claim is not guaranteed. Only conclusion I follows. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000020
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 3
+    stem: "Statements: Every ticket holder gets a seat. Priya holds a ticket. Rahul has no seat. Conclusions: I. Priya gets a seat. II. Rahul holds a ticket. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Only conclusion II follows" }
+      - { id: c, text: "Both conclusions follow" }
+      - { id: d, text: "Neither conclusion follows" }
+    correct: a
+    explanation: "The first two statements give Priya a seat by direct application of the rule. For Rahul, the rule runs from ticket to seat. He has no seat, so he cannot hold a ticket, since a holder would have been given one. Conclusion II is therefore false. Only conclusion I follows. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000021
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 3
+    stem: "Statements: Some artists are poets. No poet is a farmer. Conclusions: I. Some artists are not farmers. II. Some artists are farmers. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Both conclusions follow" }
+      - { id: c, text: "Neither conclusion follows" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: a
+    explanation: "The artists who are poets cannot be farmers, because no poet is a farmer. So at least some artists are not farmers, and conclusion I follows. Conclusion II says that some artists are farmers. Artists outside the poet group might be farmers, but the statements never say so, and the part we know about is shut out. So II is only a possibility, not a certainty. Only conclusion I follows."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000022
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 4
+    stem: "Statements: All taxis are cars. No car is a cycle. Some vehicles are cycles. Conclusions: I. Some vehicles are not taxis. II. No taxi is a cycle. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Both conclusions follow" }
+      - { id: c, text: "Neither conclusion follows" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: b
+    explanation: "Taxis are cars and no car is a cycle, so no taxi is a cycle, giving conclusion II. The vehicles that are cycles cannot be taxis, because every taxi is a car and cars are never cycles. So some vehicles are not taxis, giving conclusion I. A four-step chain like this is best drawn as three circles: taxis inside cars, cycles outside cars, and the vehicle circle overlapping cycles. Both conclusions follow."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000023
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 4
+    stem: "Statements: Some nurses are women. Some women are teachers. All teachers are graduates. Conclusions: I. Some women are graduates. II. Some nurses are graduates. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Only conclusion II follows" }
+      - { id: c, text: "Both conclusions follow" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: a
+    explanation: "Some women are teachers and all teachers are graduates, so those women are graduates; conclusion I follows. The nurses who are women need not be the women who are teachers, so a link from nurses to graduates is not guaranteed. Conclusion II fails because it depends on joining two separate 'some' overlaps. Only conclusion I follows. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000024
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 4
+    stem: "Statements: Some fruits are sweet. Conclusions: I. All fruits are sweet. II. Some fruits are not sweet. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Only conclusion II follows" }
+      - { id: c, text: "Both conclusions follow" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: d
+    explanation: "The statement says that at least some fruits are sweet. This leaves two possibilities open: all fruits are sweet, or some fruits are not. So neither conclusion is forced. The two conclusions are contradictory to each other ('All A are B' against 'Some A are not B'), so exactly one of them is true. The pair covers every case, hence either I or II follows."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000025
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 4
+    stem: "Statements: No poet is a lawyer. Some lawyers are judges. All judges are citizens. Conclusions: I. Some citizens are not poets. II. Some judges are not poets. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion II follows" }
+      - { id: b, text: "Both conclusions follow" }
+      - { id: c, text: "Neither conclusion follows" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: b
+    explanation: "Some lawyers are judges, and no lawyer is a poet, so those judges are not poets; conclusion II follows. Those same judges are citizens, because all judges are citizens, and they are not poets, so some citizens are not poets; conclusion I follows. Tracking the overlapping group through each statement in turn shows both. Both conclusions follow. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000026
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 4
+    stem: "Statements: All metals expand on heating. Wood is not a metal. Conclusions: I. Wood does not expand on heating. II. Some substances that expand on heating are metals. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Only conclusion II follows" }
+      - { id: c, text: "Neither conclusion follows" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: b
+    explanation: "From 'All metals expand on heating' we get that some expanding substances are metals, by conversion, so II follows. Conclusion I commits the error of denying the antecedent: knowing that metals expand tells nothing about substances that are not metals, and wood may or may not expand. Do not use real-world knowledge about wood either. Only conclusion II follows. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000027
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 4
+    stem: "Statements: Some shirts are not cotton. All cotton is fabric. Conclusions: I. Some shirts are not fabric. II. Some fabric is not a shirt. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Only conclusion II follows" }
+      - { id: c, text: "Neither conclusion follows" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: c
+    explanation: "The shirts that are not cotton may well be made of another fabric such as silk, so 'Some shirts are not fabric' is not forced. Conclusion II would need a guaranteed fabric outside the shirt class, but nothing here says that cotton is not a shirt material, nor that other fabrics exist. A negative particular statement gives little to chain from. Neither conclusion follows."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000028
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 5
+    stem: "Statements: All clerks are staff. Some staff are drivers. No driver is a manager. All managers are officers. Conclusions: I. Some staff are not managers. II. Some officers are not drivers. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Only conclusion II follows" }
+      - { id: c, text: "Both conclusions follow" }
+      - { id: d, text: "Neither conclusion follows" }
+    correct: c
+    explanation: "Some staff are drivers and no driver is a manager, so those staff are not managers; conclusion I follows. All managers are officers and no driver is a manager, so the managers are officers who are not drivers; conclusion II follows. In a longer chain, pick the statement that touches each conclusion's end terms and ignore the rest. Both conclusions follow. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000029
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 5
+    stem: "Statements: All teachers are readers. Some readers are writers. Conclusions: I. All teachers are writers. II. No teacher is a writer. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion II follows" }
+      - { id: b, text: "Both conclusions follow" }
+      - { id: c, text: "Neither conclusion follows" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: c
+    explanation: "Some readers are writers, but the writers among readers may lie outside the teachers. So 'All teachers are writers' is not forced, and 'No teacher is a writer' is not forced either. These two are contrary, not contradictory: both can be false when only some teachers are writers. So the either-or rule does not apply here. Neither conclusion follows. This is a common trap when both conclusions mention the same terms."
+
+  # style: statement
+  - id: 6a140000-8901-4000-8000-000000000030
+    topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    difficulty: 5
+    stem: "Statements: Some artists are dancers. No dancer is a chef. All cooks are chefs. Conclusions: I. Some artists are not cooks. II. Some cooks are artists. Which option is correct?"
+    options:
+      - { id: a, text: "Only conclusion I follows" }
+      - { id: b, text: "Only conclusion II follows" }
+      - { id: c, text: "Neither conclusion follows" }
+      - { id: d, text: "Either conclusion I or conclusion II follows" }
+    correct: a
+    explanation: "The artists who are dancers are not chefs, and cooks are all chefs, so those artists are not cooks; conclusion I follows. For conclusion II, nothing links cooks to artists, since cooks are inside chefs and dancers stay outside chefs. An artist could be a cook only through a different overlap that the statements do not mention. Only conclusion I follows. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # ---------------------------------------------------------------------------
+  # Topic 22: Address Matching
+  # ---------------------------------------------------------------------------
+
+  # style: concept
+  - id: 6a140000-8902-4000-8000-000000000001
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 1
+    stem: "What is the best first step when comparing two long addresses for a match?"
+    options:
+      - { id: a, text: "Read both once and guess" }
+      - { id: b, text: "Compare them field by field in a fixed order" }
+      - { id: c, text: "Compare only the PIN code" }
+      - { id: d, text: "Compare only the first word" }
+    correct: b
+    explanation: "Address matching is a checking task, so a fixed routine beats a quick guess. Compare house number, street, area, city and PIN code in the same order every time, and stop as soon as you find one difference if the question asks only whether the pair is identical. Reading once and guessing misses swapped digits, and checking only one part misses differences in the others. A steady order gives both speed and accuracy."
+
+  # style: direct
+  - id: 6a140000-8902-4000-8000-000000000002
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 1
+    stem: "In an address, what does the abbreviation 'Rd.' usually stand for?"
+    options:
+      - { id: a, text: "Road" }
+      - { id: b, text: "Region" }
+      - { id: c, text: "Ridge" }
+      - { id: d, text: "Row" }
+    correct: a
+    explanation: "'Rd.' is the standard short form of Road in postal addresses, just as 'St.' stands for Street and 'Opp.' for Opposite. Knowing these short forms helps you decide whether a short and a long form of the same address really match. The other options are not used as the usual short form of Rd. in postal practice. In a matching question, read the instructions to see whether abbreviations count as a match."
+
+  # style: direct
+  - id: 6a140000-8902-4000-8000-000000000003
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 1
+    stem: "How many digits does a PIN code in India have?"
+    options:
+      - { id: a, text: "Four" }
+      - { id: b, text: "Five" }
+      - { id: c, text: "Eight" }
+      - { id: d, text: "Six" }
+    correct: d
+    explanation: "India Post uses a six-digit Postal Index Number. The first digit gives the postal zone, the next digits narrow it down to a sub-region and a sorting district, and the last three digits identify the delivery post office. A PIN with fewer or more than six digits is therefore a quick sign of a typing error. In matching questions, count the digits first, since that catches many mistakes at once."
+
+  # style: concept
+  - id: 6a140000-8902-4000-8000-000000000004
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 1
+    stem: "Compare these two addresses. A: 45, Nehru Street, Madurai 625001. B: 45, Nehru Street, Madurai 625001. What is the result?"
+    options:
+      - { id: a, text: "They differ in house number" }
+      - { id: b, text: "They differ in street name" }
+      - { id: c, text: "They are identical" }
+      - { id: d, text: "They differ in PIN code" }
+    correct: c
+    explanation: "Check the fields in order. House number 45 and 45 are equal. Nehru Street and Nehru Street are equal. Madurai and Madurai are equal. The PIN codes 625001 and 625001 match digit for digit. No field differs, so the addresses are identical. When two addresses match, do not look for a difference that is not there. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: concept
+  - id: 6a140000-8902-4000-8000-000000000005
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 1
+    stem: "A: 27, Rose Lane, Erode 638001. B: 27, Rose Lane, Erode 638010. In which part do they differ?"
+    options:
+      - { id: a, text: "House number only" }
+      - { id: b, text: "PIN code only" }
+      - { id: c, text: "Street name only" }
+      - { id: d, text: "City name only" }
+    correct: b
+    explanation: "The house number 27, the street Rose Lane and the city Erode are the same in both. The PIN codes are 638001 and 638010: the first four digits agree, and the last two digits are swapped. So the only difference is in the PIN code. Swapped adjacent digits are one of the most common kinds of mismatch in these questions. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: concept
+  - id: 6a140000-8902-4000-8000-000000000006
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 2
+    stem: "A: 12-B, Anna Salai, Chennai 600002. B: 12-D, Anna Salai, Chennai 600002. In how many fields do the addresses differ?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "0" }
+      - { id: c, text: "2" }
+      - { id: d, text: "3" }
+    correct: a
+    explanation: "Compare field by field. The house number differs: 12-B against 12-D. The street Anna Salai, the city Chennai and the PIN 600002 are the same in both. That makes exactly one difference, in the house number. A small letter change inside a number counts as a difference in that field, even though most of the number agrees. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: calculation
+  - id: 6a140000-8902-4000-8000-000000000007
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 2
+    stem: "Pairs: (1) 8/21, Mill Road, Salem 636001 and 8/21, Mill Road, Salem 636001. (2) 5, Lake View, Vellore 632001 and 5, Lake View, Vellore 632011. (3) 17, Temple Street, Trichy 620002 and 17, Temple Street, Trichy 620002. How many pairs are identical?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "3" }
+      - { id: c, text: "0" }
+      - { id: d, text: "2" }
+    correct: d
+    explanation: "Pair 1 matches in every field. Pair 2 differs in the PIN code: 632001 against 632011. Pair 3 matches in every field. So pairs 1 and 3 are identical and pair 2 is not. The count of identical pairs is 2. Working through each pair separately and keeping a running tally avoids losing track. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: direct
+  - id: 6a140000-8902-4000-8000-000000000008
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 2
+    stem: "In an address such as 'Opp. Bus Stand, Main Road', what does 'Opp.' mean?"
+    options:
+      - { id: a, text: "Opportunity" }
+      - { id: b, text: "Upper" }
+      - { id: c, text: "Opposite" }
+      - { id: d, text: "Open" }
+    correct: c
+    explanation: "'Opp.' is the usual abbreviation for Opposite when it describes a landmark, so the place is across from the bus stand. Other common ones are 'Nr.' for Near and 'Dist.' for District. In matching tasks, treat a standard abbreviation and its full form as the same only if the question says so, and be ready to expand it when asked. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: concept
+  - id: 6a140000-8902-4000-8000-000000000009
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 2
+    stem: "Which address is exactly the same as '33, Green Park, Tirunelveli 627001'?"
+    options:
+      - { id: a, text: "33, Green Park, Tirunelveli 627010" }
+      - { id: b, text: "33, Green Park, Tirunelveli 627001" }
+      - { id: c, text: "38, Green Park, Tirunelveli 627001" }
+      - { id: d, text: "33, Green Park, Tirunelveli 672001" }
+    correct: b
+    explanation: "Check each option against the model. The first has PIN 627010, so the last two digits are swapped. The second has house number 38 in place of 33. The fourth has PIN 672001, where the middle digits 27 become 72. Only the third repeats every field exactly. The wrong options are built on single-digit changes, so each needs a careful look. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: concept
+  - id: 6a140000-8902-4000-8000-000000000010
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 2
+    stem: "Which pair of PIN codes differs only because two neighbouring digits are swapped?"
+    options:
+      - { id: a, text: "600017 and 600071" }
+      - { id: b, text: "600017 and 600018" }
+      - { id: c, text: "600017 and 601017" }
+      - { id: d, text: "600017 and 600117" }
+    correct: a
+    explanation: "Compare the digits. 600017 and 600071 agree in the first four digits and the last two, 17 and 71, are swapped, so this is a transposition. 600018 changes the last digit. 601017 changes the third digit from 0 to 1. 600117 changes the fourth digit from 0 to 1. Only the first pair is a pure swap of neighbours. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: concept
+  - id: 6a140000-8902-4000-8000-000000000011
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 2
+    stem: "Which order lists the parts of a postal address from the smallest unit to the largest in the usual way?"
+    options:
+      - { id: a, text: "City, house number, PIN code, street" }
+      - { id: b, text: "PIN code, city, street, house number" }
+      - { id: c, text: "Street, PIN code, house number, locality" }
+      - { id: d, text: "House number, street, locality, city, PIN code" }
+    correct: d
+    explanation: "A postal address narrows from the exact door to the wider area: house number, street, locality, then city, and the PIN code written last to help the sorting office. The other options mix large and small units without a pattern. Knowing the standard order lets you scan two addresses in step and compare like with like. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: calculation
+  - id: 6a140000-8902-4000-8000-000000000012
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 2
+    stem: "Pairs: (1) 9, Hill View, Ooty 643001 and 9, Hill View, Ooty 643001. (2) 14, Bay Road, Nagercoil 629001 and 14, Bay Road, Nagercoil 629001. (3) 3A, Rail Colony, Hosur 635109 and 3A, Rail Colony, Hosur 635190. (4) 62, Park Avenue, Karur 639001 and 62, Park Avenue, Karur 639001. How many pairs do NOT match?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "3" }
+      - { id: c, text: "1" }
+      - { id: d, text: "0" }
+    correct: c
+    explanation: "Pairs 1, 2 and 4 are identical field for field. In pair 3 the PIN codes 635109 and 635190 differ in the last two digits, which are swapped. So only one pair fails to match. Read the question for the word NOT before counting: the matching pairs are three, but the answer asked for is the mismatching ones. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: concept
+  - id: 6a140000-8902-4000-8000-000000000013
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 3
+    stem: "A: No. 4/112, Subash Nagar, 2nd Cross, Thanjavur 613001. B: No. 4/121, Subash Nagar, 2nd Cross, Thanjavur 613001. Which part differs?"
+    options:
+      - { id: a, text: "Locality" }
+      - { id: b, text: "House number" }
+      - { id: c, text: "Cross road" }
+      - { id: d, text: "PIN code" }
+    correct: b
+    explanation: "The locality Subash Nagar, the cross 2nd Cross and the PIN 613001 are the same. The house numbers are 4/112 and 4/121, which differ in the last two digits. A number made of two parts, such as 4/112, must be read in full, because a swapped pair of digits at the end changes the door. The mismatch is in the house number only."
+
+  # style: concept
+  - id: 6a140000-8902-4000-8000-000000000014
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 3
+    stem: "A: Flat 7C, Sri Lakshmi Apartments, Kamaraj Road, Coimbatore 641001. B: Flat 7C, Sri Lakshmi Apartment, Kamaraj Road, Coimbatore 641001. How many differences are there?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "0" }
+      - { id: c, text: "2" }
+      - { id: d, text: "3" }
+    correct: a
+    explanation: "Compare each field. Flat 7C is the same. The building name differs by one letter: Apartments in A and Apartment in B. Kamaraj Road, Coimbatore and 641001 are the same. So there is one difference, in the building name. A missing plural 's' is easy to overlook when reading quickly, so read word endings carefully. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: calculation
+  - id: 6a140000-8902-4000-8000-000000000015
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 3
+    stem: "Pairs: (1) 21 Mettu Street Dindigul 624001 and 21 Mettu Street Dindigul 624001. (2) 105 Bharathi Nagar Theni 625531 and 105 Bharathi Nagar Theni 625531. (3) 66 Anna Nagar Karaikudi 630001 and 66 Anna Nagar Karaikkudi 630001. (4) 7 Fort Road Vellore 632004 and 7 Fort Road Vellore 632004. (5) 90 Kovil Street Namakkal 637001 and 09 Kovil Street Namakkal 637001. How many pairs are identical?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "4" }
+      - { id: c, text: "5" }
+      - { id: d, text: "3" }
+    correct: d
+    explanation: "Pairs 1, 2 and 4 are identical. Pair 3 differs in the city spelling, Karaikudi and Karaikkudi, where an extra k appears. Pair 5 differs in the house number, 90 against 09. So the identical pairs number three. Spelling differences count as mismatches, so every letter of a name must be checked. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: concept
+  - id: 6a140000-8902-4000-8000-000000000016
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 3
+    stem: "Four addresses are given. a) 18, River Road, Kumbakonam 612001. b) 18, River Road, Kumbakonam 612001. c) 18, River Road, Kumbakonam 612101. d) 18, River Road, Kumbakonam 612001. Which one differs from the other three?"
+    options:
+      - { id: a, text: "Option c" }
+      - { id: b, text: "Option a" }
+      - { id: c, text: "Option b" }
+      - { id: d, text: "Option d" }
+    correct: a
+    explanation: "Options a, b and d are the same in every field. Option c has the PIN 612101, whose fourth digit is 1 in place of 0. That makes c the odd one out. In odd-one-out items, scan the PIN code last digit by digit, because that is where a single changed digit usually hides. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: match
+  - id: 6a140000-8902-4000-8000-000000000017
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 3
+    stem: "Which expansion matches 'Opp. Govt. Hr. Sec. School, Main Rd., Perambalur 621212'?"
+    options:
+      - { id: a, text: "Opposite Government High School, Main Road, Perambalur 621212" }
+      - { id: b, text: "Opposite Government Higher Secondary School, Main Road, Perambalur 621212" }
+      - { id: c, text: "Near Government Higher Secondary School, Main Road, Perambalur 621212" }
+      - { id: d, text: "Opposite Government Higher Secondary School, Main Road, Ariyalur 621212" }
+    correct: b
+    explanation: "Expand each abbreviation in turn: Opp. is Opposite, Govt. is Government, Hr. Sec. is Higher Secondary, Rd. is Road. The second option drops 'Higher Secondary' for 'High', the third changes Opposite to Near, and the fourth changes the town to Ariyalur. Only the first agrees in every word, so it is the correct expansion. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: concept
+  - id: 6a140000-8902-4000-8000-000000000018
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 3
+    stem: "The record shows 5/9, Lake Road, Ariyalur 621704. Which option is an exact copy of it?"
+    options:
+      - { id: a, text: "5/9, Lake Road, Ariyalur 621704" }
+      - { id: b, text: "5/9, Lake Road, Ariyalur 621740" }
+      - { id: c, text: "9/5, Lake Road, Ariyalur 621704" }
+      - { id: d, text: "5/9, Lake Rd, Perambalur 621704" }
+    correct: a
+    explanation: "Test each option. The second has PIN 621740, with the last two digits swapped. The third has the house number reversed to 9/5. The fourth shortens the road and changes the town to Perambalur. Only the first agrees in house number, road, town and PIN. The distractors each change exactly one thing, so check every field. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: calculation
+  - id: 6a140000-8902-4000-8000-000000000019
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 3
+    stem: "Compare the PINs 605602 and 605206 position by position. In how many positions do the digits differ?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "3" }
+      - { id: c, text: "4" }
+      - { id: d, text: "2" }
+    correct: d
+    explanation: "Write the digits in columns. 605602 reads 6, 0, 5, 6, 0, 2 and 605206 reads 6, 0, 5, 2, 0, 6. The first three digits match, the fourth differs (6 against 2), the fifth matches, and the sixth differs (2 against 6). That gives two differing positions. Position-wise counting is the right method when the question asks how many places differ."
+
+  # style: concept
+  - id: 6a140000-8902-4000-8000-000000000020
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 3
+    stem: "The record is '37-A, Gandhi Nagar, Cuddalore 607001'. The typed entry is '37-A Gandhi Nagar Cuddalore 607001' with the commas missing. If punctuation is to be ignored, what is the result?"
+    options:
+      - { id: a, text: "They differ in house number" }
+      - { id: b, text: "They differ in locality" }
+      - { id: c, text: "They match" }
+      - { id: d, text: "They differ in PIN code" }
+    correct: c
+    explanation: "Ignoring punctuation, both entries read 37-A, Gandhi Nagar, Cuddalore and 607001. The house number, locality, town and PIN are identical, and only the commas are missing. So the entries match. Always read what the question says about punctuation, capital letters and abbreviations before deciding whether such small changes matter. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: calculation
+  - id: 6a140000-8902-4000-8000-000000000021
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 3
+    stem: "Pairs: (1) 4 Mill Rd Tiruppur 641601 and 4 Mill Rd Tiruppur 641601. (2) 12 Fort St Salem 636001 and 12 Fort St Erode 636001. (3) 30 Lake Rd Karur 639002 and 30 Lake Rd Karur 639003. (4) 8 Gandhi St Theni 625531 and 8 Gandhi St Dindigul 625531. In how many pairs do the addresses differ only in the city name?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "2" }
+      - { id: c, text: "3" }
+      - { id: d, text: "4" }
+    correct: b
+    explanation: "Pair 1 has no difference. Pair 2 differs only in the city: Salem and Erode. Pair 3 differs only in the PIN, 639002 against 639003, so it does not count. Pair 4 differs only in the city: Theni and Dindigul. So two pairs differ only in the city name. Count only the pairs that meet the exact condition. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: concept
+  - id: 6a140000-8902-4000-8000-000000000022
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 4
+    stem: "A: Flat 12, Sivagami Illam, Thiruvalluvar Salai, Tiruchirappalli 620017. B: Flat 12, Sivakami Illam, Thiruvalluvar Salai, Tiruchirappalli 620017. In which field do they differ?"
+    options:
+      - { id: a, text: "House name" }
+      - { id: b, text: "Flat number" }
+      - { id: c, text: "Street name" }
+      - { id: d, text: "City name" }
+    correct: a
+    explanation: "The flat number 12, the street Thiruvalluvar Salai, the city Tiruchirappalli and the PIN 620017 agree. The house names differ by one letter: Sivagami against Sivakami. A single letter inside a long name is easy to miss, so run your eye letter by letter on long names, not just at the beginning and end. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: calculation
+  - id: 6a140000-8902-4000-8000-000000000023
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 4
+    stem: "Pairs: (1) 15, Rose St, Erode 638001 and 51, Rose St, Erode 638001. (2) 23, Bell Rd, Hosur 635109 and 32, Bell Rd, Hosur 635190. (3) 6, Hill St, Ooty 643001 and 6, Hill St, Ooty 643001. (4) 77, Mill Rd, Karur 639001 and 77, Mill St, Karur 639002. In how many pairs do the addresses differ in two or more fields?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "3" }
+      - { id: c, text: "4" }
+      - { id: d, text: "2" }
+    correct: d
+    explanation: "Count the differing fields in each pair. Pair 1 differs only in the house number (15 against 51). Pair 2 differs in the house number (23 against 32) and in the PIN (635109 against 635190), so two fields. Pair 3 has none. Pair 4 differs in Rd against St and in the PIN (639001 against 639002), so two fields. Pairs 2 and 4 have two or more differing fields, which makes two pairs."
+
+  # style: concept
+  - id: 6a140000-8902-4000-8000-000000000024
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 4
+    stem: "Which address shares exactly three of its four fields (house number, street, city, PIN) with '9, Sea View Road, Cuddalore 607001'?"
+    options:
+      - { id: a, text: "9, Sea View Road, Chidambaram 608001" }
+      - { id: b, text: "19, Sea View Street, Cuddalore 607001" }
+      - { id: c, text: "9, Sea View Road, Cuddalore 607002" }
+      - { id: d, text: "9, Sea View Road, Cuddalore 607001" }
+    correct: c
+    explanation: "Count the matching fields for each option. The first agrees in house number, street and city, and only the PIN differs, which gives three matches. The second keeps house number and street but changes the city and PIN, so two matches. The third changes house number and street, so two matches. The fourth is identical, so four matches. Only the first has exactly three."
+
+  # style: concept
+  - id: 6a140000-8902-4000-8000-000000000025
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 4
+    stem: "Two addresses have the PIN codes 625001 and 625531. What does the shared start '625' tell you?"
+    options:
+      - { id: a, text: "They have the same delivery post office" }
+      - { id: b, text: "They lie in the same sorting district" }
+      - { id: c, text: "They are on the same street" }
+      - { id: d, text: "They have the same house number" }
+    correct: b
+    explanation: "In the six-digit PIN, the first digit shows the postal zone, the first two digits the sub-region, and the first three digits the sorting district. The last three digits identify the delivery post office. Because the first three digits are the same, both addresses belong to the same sorting district, but the different last three digits show different delivery post offices. The PIN says nothing about the street or the house number."
+
+  # style: calculation
+  - id: 6a140000-8902-4000-8000-000000000026
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 4
+    stem: "A clerk checks address pairs at the rate of 8 pairs per minute for 20 minutes and wrongly marks 5 percent of all pairs. How many pairs does the clerk mark correctly?"
+    options:
+      - { id: a, text: "152" }
+      - { id: b, text: "160" }
+      - { id: c, text: "148" }
+      - { id: d, text: "155" }
+    correct: a
+    explanation: "Total pairs checked = 8 x 20 = 160. Wrongly marked pairs = 5 percent of 160 = 8. Correctly marked pairs = 160 - 8 = 152. You can also work it as 95 percent of 160, which is 0.95 x 160 = 152. Both routes agree, so a quick check of the final answer is possible. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: calculation
+  - id: 6a140000-8902-4000-8000-000000000027
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 4
+    stem: "Pairs: (1) 1/45 Periyar Nagar Tirupattur 635601 and 1/45 Periyar Nagar Tirupattur 635601. (2) 2/16 Raja Street Kovilpatti 628501 and 2/61 Raja Street Kovilpatti 628501. (3) 118 Water Tank Road Nagapattinam 611001 and 118 Water Tank Road Nagapattinam 611001. (4) 54 Cauvery Street Mayiladuthurai 609001 and 54 Kaveri Street Mayiladuthurai 609001. (5) 207 West Car Street Pudukkottai 622001 and 207 West Car Street Pudukkottai 622001. (6) 11 Anna Salai Tindivanam 604001 and 11 Anna Salai Tindivanam 604001. How many pairs are identical?"
+    options:
+      - { id: a, text: "3" }
+      - { id: b, text: "5" }
+      - { id: c, text: "6" }
+      - { id: d, text: "4" }
+    correct: d
+    explanation: "Pair 1 matches. Pair 2 differs in the house number, 2/16 against 2/61. Pair 3 matches. Pair 4 differs in the street name, Cauvery against Kaveri. Pair 5 matches. Pair 6 matches. The identical pairs are 1, 3, 5 and 6, which makes four. Longer lists tempt you to rush, so tick each pair off as you go. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: concept
+  - id: 6a140000-8902-4000-8000-000000000028
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 5
+    stem: "Which option shows a pair with exactly two mismatching fields, one in the house number and one in the PIN code?"
+    options:
+      - { id: a, text: "28 Raja St Vellore 632001 and 28 Raja St Vellore 632010" }
+      - { id: b, text: "28 Raja St Vellore 632001 and 82 Raja St Vellore 632001" }
+      - { id: c, text: "28 Raja St Vellore 632001 and 82 Raja St Vellore 632010" }
+      - { id: d, text: "28 Raja St Vellore 632001 and 82 Raja St Gudiyatham 632001" }
+    correct: c
+    explanation: "Test each option against both conditions. The first changes the house number (28 to 82) and the PIN (632001 to 632010), so it fits. The second changes only the PIN. The third changes only the house number. The fourth changes the house number and the city, not the PIN. Only the first has one mismatch in each of the two named fields."
+
+  # style: calculation
+  - id: 6a140000-8902-4000-8000-000000000029
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 5
+    stem: "A form shows 'D-31, Kamarajar Salai, Tiruvannamalai, 606601' and the register shows 'D-13, Kamarajar Salai, Tiruvannamalai, 606610'. Ignoring commas, spaces and hyphens, a clerk compares the two strings character by character. How many characters differ?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "4" }
+      - { id: c, text: "3" }
+      - { id: d, text: "6" }
+    correct: b
+    explanation: "Remove punctuation: the form reads D31KamarajarSalaiTiruvannamalai606601 and the register reads D13KamarajarSalaiTiruvannamalai606610. In the door number, 31 against 13 differs in both places, giving 2 differences. The words in the middle are identical. In the PIN, 606601 against 606610 differs in the last two places, giving 2 more. In total 2 + 2 = 4 characters differ. Recheck the result against the rule once more before moving on, because one small slip in reading changes the answer."
+
+  # style: concept
+  - id: 6a140000-8902-4000-8000-000000000030
+    topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    difficulty: 5
+    stem: "Address A and address B match in three of four fields. Address B and address C match in three of four fields. What is the least number of fields in which A and C must match?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "0" }
+      - { id: c, text: "1" }
+      - { id: d, text: "3" }
+    correct: a
+    explanation: "A and B differ in at most one field, and B and C differ in at most one field. Any field where A differs from C must be a field where A differs from B or where B differs from C, so A and C differ in at most two fields. With four fields, they match in at least 4 - 2 = 2 fields. The minimum is therefore 2, reached when the two differing fields are different ones."
+

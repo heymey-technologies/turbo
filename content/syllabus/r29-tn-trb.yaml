@@ -1,0 +1,208 @@
+# r29-tn-trb: official syllabus, one subject per paper (or per shared topic block). Built by scripts/content/build-syllabus-r29.mjs; edit the data modules, not this file.
+# Every subject is its own verifiable unit with source_url, source_title and retrieved_at. Draft until a reviewer checks it against the official document.
+# Subject names: '<Level> · Group <N> · Paper <N> <Title>' (see content/syllabus/README-r29.md). Topic ids are stable hashes of the topic code.
+exam:
+  code: tn-tet
+  official_syllabus_url: https://trb.tn.gov.in/syllabus1.php?language=LG-1&status=Active
+review_status: in_review
+
+subjects:
+  - code: r29-tntet-p1-cdp
+    name: "TN TET · Paper 1 · Child Development and Pedagogy (Classes 1 to 5)"
+    exam: tn-tet
+    level: core
+    source_url: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+    source_title: "TRB Tamil Nadu Teacher Eligibility Test, detailed syllabus for Paper I (Classes 1-5)"
+    retrieved_at: "2026-12-04T05:18:48Z"
+    sources:
+      - url: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+        title: "TRB Tamil Nadu Teacher Eligibility Test, detailed syllabus for Paper I (Classes 1-5)"
+        retrieved_at: "2026-12-04T05:18:48Z"
+    topics:
+      - id: b47bbebf-dcf0-7aba-8760-227c119f774d
+        code: r29-tntet-p1-cdp.u01-children-s-profile-at-the-start-of-primary-education
+        name: "Part A Child Development · Unit I · Children's profile at the start of primary education: physical and cognitive"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+      - id: 24c316e5-a5b7-7e2f-8508-1ccef68828d5
+        code: r29-tntet-p1-cdp.u02-children-s-profile-at-the-start-of-primary-education
+        name: "Part A Child Development · Unit II · Children's profile at the start of primary education: social and emotional"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+      - id: 68f1ce0d-ca40-75f6-8216-9c823e105dd5
+        code: r29-tntet-p1-cdp.u03-physical-and-intellectual-development-during-primary
+        name: "Part A Child Development · Unit III · Physical and intellectual development during primary school years (6 to 10)"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+      - id: 04b65209-83f4-71b1-8a9e-bb2acb15a596
+        code: r29-tntet-p1-cdp.u04-social-and-emotional-development-during-primary-scho
+        name: "Part A Child Development · Unit IV · Social and emotional development during primary school years (6 to 10)"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+      - id: 80b267f7-1e39-7dff-88aa-293aab6cd764
+        code: r29-tntet-p1-cdp.u05-moral-development-during-primary-school-years-6-to-1
+        name: "Part A Child Development · Unit V · Moral development during primary school years (6 to 10)"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+      - id: 895d7698-3444-729b-8a32-bb4ca03812e1
+        code: r29-tntet-p1-cdp.u01-learning
+        name: "Part B Learning · Unit I · Learning"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+      - id: 5b0d95ae-d863-7fc3-873f-688319105947
+        code: r29-tntet-p1-cdp.u02-types-levels-and-approaches-to-learning
+        name: "Part B Learning · Unit II · Types, levels and approaches to learning"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+      - id: b26679d9-eb62-76c9-867f-d82ce64b6c76
+        code: r29-tntet-p1-cdp.u03-concepts-and-constructs
+        name: "Part B Learning · Unit III · Concepts and constructs"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+      - id: a3240dc3-0f8f-7b90-8e19-e3042aa51c29
+        code: r29-tntet-p1-cdp.u04-factors-contributing-to-learning
+        name: "Part B Learning · Unit IV · Factors contributing to learning"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+      - id: 8a7a747f-c920-74e1-8102-9fec924ba694
+        code: r29-tntet-p1-cdp.u05-constructivist-approach-to-learning
+        name: "Part B Learning · Unit V · Constructivist approach to learning"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+      - id: d65c7172-5c06-7687-8bb8-cd2752a1385e
+        code: r29-tntet-p1-cdp.u06-learning-and-knowledge
+        name: "Part B Learning · Unit VI · Learning and knowledge"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+
+  - code: r29-tntet-p1-subjects
+    name: "TN TET · Paper 1 · Language I, Language II (English), Mathematics and Environmental Studies (Classes 1 to 5)"
+    exam: tn-tet
+    level: core
+    source_url: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+    source_title: "TRB Tamil Nadu Teacher Eligibility Test, detailed syllabus for Paper I (Classes 1-5)"
+    retrieved_at: "2026-12-04T05:18:48Z"
+    sources:
+      - url: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+        title: "TRB Tamil Nadu Teacher Eligibility Test, detailed syllabus for Paper I (Classes 1-5)"
+        retrieved_at: "2026-12-04T05:18:48Z"
+    notes: "Listed at subject level; the official PDF holds the class-wise detail (Language I pp. 4-16, English pp. 17-68, Mathematics pp. 69-87, Environmental Studies pp. 88-101)."
+    topics:
+      - id: a2c5d224-ef8f-734a-8e23-ab482e6884e5
+        code: r29-tntet-p1-subjects.language-i-tamil-or-telugu-malayalam-kannada-urdu-cl
+        name: "Language I: Tamil (or Telugu, Malayalam, Kannada, Urdu), Classes 4 and 5"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+      - id: 4e720d7e-fff3-78b7-8557-ac964e682a59
+        code: r29-tntet-p1-subjects.language-ii-english
+        name: "Language II: English"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+      - id: cdfb06a4-d87f-7ee4-8c82-5e3646ef37a2
+        code: r29-tntet-p1-subjects.mathematics-classes-1-to-5
+        name: "Mathematics: Classes 1 to 5"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+      - id: fffb05e5-838e-73ce-80cc-d9c4cb99e978
+        code: r29-tntet-p1-subjects.environmental-studies-classes-1-to-5-environmental-s
+        name: "Environmental Studies: Classes 1 to 5 (Environmental Science, Classes 1 and 2; Science, Class 3)"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/3161601139TET%20PAPER-I%20Syllabus.pdf"
+
+  - code: r29-tntet-p2-cdp
+    name: "TN TET · Paper 2 · Child Development and Pedagogy (Classes 6 to 8)"
+    exam: tn-tet
+    level: core
+    source_url: "https://trb.tn.gov.in/admin/pdf/2476896235TET%20PAPER-II%20SYLLABUS.pdf"
+    source_title: "TRB Tamil Nadu Teacher Eligibility Test, detailed syllabus for Paper II (Classes 6-8)"
+    retrieved_at: "2026-12-04T05:18:54Z"
+    sources:
+      - url: "https://trb.tn.gov.in/admin/pdf/2476896235TET%20PAPER-II%20SYLLABUS.pdf"
+        title: "TRB Tamil Nadu Teacher Eligibility Test, detailed syllabus for Paper II (Classes 6-8)"
+        retrieved_at: "2026-12-04T05:18:54Z"
+    topics:
+      - id: c39e0202-dd28-7521-8051-f05cbaf47404
+        code: r29-tntet-p2-cdp.u01-growth-and-development-of-the-child
+        name: "Unit I · Growth and development of the child"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/2476896235TET%20PAPER-II%20SYLLABUS.pdf"
+      - id: b0c81e2e-e6ac-70a1-8b83-0eeb5b9522bf
+        code: r29-tntet-p2-cdp.u02-theories-of-child-development
+        name: "Unit II · Theories of child development"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/2476896235TET%20PAPER-II%20SYLLABUS.pdf"
+      - id: fa0b0099-a6a0-7d44-8e94-745fc8009998
+        code: r29-tntet-p2-cdp.u03-attention-perception-and-memory
+        name: "Unit III · Attention, perception and memory"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/2476896235TET%20PAPER-II%20SYLLABUS.pdf"
+      - id: e4c6d4a1-be1d-7fae-84b5-5645e1fa1ac0
+        code: r29-tntet-p2-cdp.u04-motivation-and-learning
+        name: "Unit IV · Motivation and learning"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/2476896235TET%20PAPER-II%20SYLLABUS.pdf"
+      - id: b012f742-fddb-7347-85c5-7de6a72312dc
+        code: r29-tntet-p2-cdp.u05-intelligence-and-creativity
+        name: "Unit V · Intelligence and creativity"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/2476896235TET%20PAPER-II%20SYLLABUS.pdf"
+      - id: 0bce4a10-efb9-7ca1-80c3-8719828bab60
+        code: r29-tntet-p2-cdp.u06-personality
+        name: "Unit VI · Personality"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/2476896235TET%20PAPER-II%20SYLLABUS.pdf"
+      - id: 4ade3ce9-5d31-790f-8c24-445694b11bb4
+        code: r29-tntet-p2-cdp.u07-socializing-agents-of-child-development
+        name: "Unit VII · Socializing agents of child development"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/2476896235TET%20PAPER-II%20SYLLABUS.pdf"
+      - id: ae608014-cb75-7acb-8675-b7458f062189
+        code: r29-tntet-p2-cdp.u08-pedagogical-concerns-part-i
+        name: "Unit VIII · Pedagogical concerns, part I"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/2476896235TET%20PAPER-II%20SYLLABUS.pdf"
+      - id: ab84c3d5-17f8-7a00-8d19-e454d6ecd18e
+        code: r29-tntet-p2-cdp.u09-pedagogical-concerns-part-ii
+        name: "Unit IX · Pedagogical concerns, part II"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/2476896235TET%20PAPER-II%20SYLLABUS.pdf"
+      - id: 58dd30e6-dd54-79ff-85b4-33fd07b1e0e0
+        code: r29-tntet-p2-cdp.u10-pedagogical-concerns-part-iii
+        name: "Unit X · Pedagogical concerns, part III"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/2476896235TET%20PAPER-II%20SYLLABUS.pdf"
+
+  - code: r29-tntet-p2-subjects
+    name: "TN TET · Paper 2 · Language I, Language II (English), Mathematics and Science, Social Science (Classes 6 to 8)"
+    exam: tn-tet
+    level: core
+    source_url: "https://trb.tn.gov.in/admin/pdf/2476896235TET%20PAPER-II%20SYLLABUS.pdf"
+    source_title: "TRB Tamil Nadu Teacher Eligibility Test, detailed syllabus for Paper II (Classes 6-8)"
+    retrieved_at: "2026-12-04T05:18:54Z"
+    sources:
+      - url: "https://trb.tn.gov.in/admin/pdf/2476896235TET%20PAPER-II%20SYLLABUS.pdf"
+        title: "TRB Tamil Nadu Teacher Eligibility Test, detailed syllabus for Paper II (Classes 6-8)"
+        retrieved_at: "2026-12-04T05:18:54Z"
+    notes: "Listed at subject level; the official PDF holds the class-wise detail. A candidate answers Mathematics and Science or Social Science (60 questions)."
+    topics:
+      - id: 1e056e38-1d2c-77ae-8e7c-97ad945cc809
+        code: r29-tntet-p2-subjects.language-i-tamil-or-telugu-malayalam-kannada-urdu-cl
+        name: "Language I: Tamil (or Telugu, Malayalam, Kannada, Urdu), Classes 6 to 8"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/2476896235TET%20PAPER-II%20SYLLABUS.pdf"
+      - id: 9b896ac0-d251-7078-84de-72044427483d
+        code: r29-tntet-p2-subjects.language-ii-english-classes-6-to-8
+        name: "Language II: English, Classes 6 to 8"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/2476896235TET%20PAPER-II%20SYLLABUS.pdf"
+      - id: 4c9d370a-558a-7957-8011-a9bc8843d9f6
+        code: r29-tntet-p2-subjects.mathematics-and-science-classes-6-to-8
+        name: "Mathematics and Science, Classes 6 to 8"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/2476896235TET%20PAPER-II%20SYLLABUS.pdf"
+      - id: 1d9c0b81-2035-7e7c-88c0-79f884bcd584
+        code: r29-tntet-p2-subjects.social-science-classes-6-to-8
+        name: "Social Science, Classes 6 to 8"
+        level: core
+        source: "https://trb.tn.gov.in/admin/pdf/2476896235TET%20PAPER-II%20SYLLABUS.pdf"
+

@@ -1,0 +1,265 @@
+# TNPSC Group 2 and 2A mains lessons, General Studies Unit IV (science and technology) and Unit V (polity), batch 06.
+# Written to the focus-exam lesson standard (docs/content/FOCUS_EXAMS.md). Mains topics: degree level with answer-writing guidance. In review.
+review_status: in_review
+source_citation: "HeyMey original lesson written to the focus-exam lesson standard from the government sources in each lesson's references. In review, not yet verified."
+lessons:
+  - topic_id: 05c47c78-4112-7423-8f24-3f8fc3d43055
+    title: "Biotechnology: recombinant DNA, DNA fingerprinting, PCR, ELISA, monoclonal antibodies, animal cell culture and stem cells"
+    reading_minutes: 12
+    references:
+      - "Samacheer Kalvi, Class 12 Biology (Botany and Zoology), chapters on principles and processes of biotechnology, applications of biotechnology and human health, Government of Tamil Nadu"
+      - "NCERT, Class 12 Biology, chapters on Biotechnology: Principles and Processes and Biotechnology and its Applications, National Council of Educational Research and Training"
+      - "Department of Biotechnology, Ministry of Science and Technology, Government of India, public notes on biotechnology programmes and regulation"
+      - "Indian Council of Medical Research, National Guidelines for Stem Cell Research, Government of India"
+    body: |
+      # Biotechnology: recombinant DNA, DNA fingerprinting, PCR, ELISA, monoclonal antibodies, animal cell culture and stem cells
+
+      ## What this topic covers
+
+      This is a Group 2 and 2A mains topic in the General Studies unit on science and technology. It asks you to explain the main tools of modern biotechnology, how each works in outline, and where each is used in health, agriculture, forensics and law. Mains answers are descriptive, so the lesson ends with a structure for writing them. Prelims-style objective questions on the same ideas are practised in the question set.
+
+      ## Core ideas
+
+      ### Recombinant DNA technology
+
+      Recombinant DNA technology joins DNA from two different sources into one molecule and puts it into a host cell, where it is copied and, if wanted, expressed as a protein. The usual steps are:
+
+      1. **Isolate** the gene of interest and the vector DNA.
+      2. **Cut** both with the same restriction enzyme. Restriction enzymes are molecular scissors that cut DNA at specific short sequences, often leaving short single-stranded "sticky" ends.
+      3. **Join** the pieces using **DNA ligase**, the molecular glue.
+      4. **Transfer** the recombinant DNA into a host such as the bacterium *E. coli* or yeast (transformation).
+      5. **Select** the cells that took up the DNA, usually with a marker gene such as antibiotic resistance, and **grow** them in a bioreactor.
+
+      A **vector** carries the gene into the host. Plasmids (small circular DNA in bacteria) are the common vector, and they need an origin of replication, a selectable marker and cloning sites. Human insulin made in bacteria is the standard example of a product: the two chains of insulin were produced separately in *E. coli* in the first commercial process and then joined.
+
+      ### Polymerase chain reaction (PCR)
+
+      PCR makes millions of copies of a chosen DNA segment from a tiny sample in a few hours. It needs the template DNA, two short **primers** that mark the start and end of the target, the four nucleotides and a heat-stable DNA polymerase (**Taq polymerase**, from the bacterium *Thermus aquaticus*). Each cycle has three steps:
+
+      - **Denaturation** at about 94 degrees Celsius splits the double strand.
+      - **Annealing** at a lower temperature, roughly 50 to 65 degrees, lets primers bind.
+      - **Extension** at about 72 degrees lets the polymerase build new strands.
+
+      Each cycle doubles the target, so after n cycles there are about 2 to the power n copies. PCR is used to detect infections early, for diagnosis of genetic disease, in forensics and in research.
+
+      ### DNA fingerprinting
+
+      DNA fingerprinting compares the pattern of highly variable stretches of DNA, such as **VNTRs** (variable number tandem repeats) or short tandem repeats, between samples. Alec Jeffreys developed the method in 1984 to 1985. Everyone except identical twins has a different pattern; half of a child's bands come from each parent. Uses include crime investigation, settling paternity and identifying disaster victims. In India the Centre for DNA Fingerprinting and Diagnostics at Hyderabad is the national institute working in this field.
+
+      ### ELISA
+
+      ELISA (enzyme-linked immunosorbent assay) detects an antigen or an antibody in a sample using an antibody linked to an enzyme. When the enzyme meets its substrate, a colour appears, and the strength of colour shows how much is present. It is used to screen for infections such as HIV, hepatitis and dengue. A positive ELISA screening result for HIV is normally confirmed with another test.
+
+      ### Monoclonal antibodies
+
+      Antibodies made by one clone of cells all recognise the same single site on an antigen. Kohler and Milstein developed the **hybridoma** method in 1975. A mouse is immunised, its antibody-producing B cells are fused with myeloma (cancer) cells, and the hybrid cells that make the wanted antibody are cloned and grown. Uses: diagnostic kits, blood-group typing, targeting cancer drugs, and treating some autoimmune diseases and infections.
+
+      ### Animal cell culture
+
+      Animal cells are grown outside the body in a sterile medium that supplies nutrients, growth factors and a controlled gas mixture and temperature (about 37 degrees). A **primary culture** is made straight from tissue and has a limited life; a **cell line** can be grown for many generations, and a **continuous cell line** is immortal, often because it came from a tumour. Cell culture is used to make vaccines and therapeutic proteins, to test drugs and to study cells without using animals.
+
+      ### Stem cells
+
+      Stem cells can renew themselves and become specialised cells. **Embryonic stem cells** come from the early embryo and are pluripotent (they can form almost any cell type). **Adult (tissue) stem cells**, for example in bone marrow, are usually limited to a few cell types. **Induced pluripotent stem cells (iPSCs)** are made by reprogramming ordinary adult cells, which avoids using embryos. Bone marrow (haematopoietic) stem cell transplant is a long-established treatment for some blood cancers. Research on human embryonic stem cells in India is governed by national ethical guidelines issued by the Indian Council of Medical Research.
+
+      ## Tables
+
+      | Tool | What it does | Key enzyme or item | Typical use |
+      |---|---|---|---|
+      | Recombinant DNA | Joins DNA from two sources | Restriction enzyme, ligase, vector | Insulin, vaccines |
+      | PCR | Copies a DNA segment | Taq polymerase, primers | Early diagnosis, forensics |
+      | DNA fingerprinting | Compares repeat patterns | VNTR or STR markers | Crime, paternity |
+      | ELISA | Detects antigen or antibody | Enzyme-linked antibody | Screening infections |
+      | Monoclonal antibody | One antibody type in bulk | Hybridoma | Diagnosis, therapy |
+      | Cell culture | Grows cells in vitro | Culture medium | Vaccines, drug testing |
+
+      ## Tamil Nadu angle
+
+      The Tamil Nadu Government supports biotechnology through its science and technology bodies, and the state has many university and research departments in this area. For an answer, mention that the Government of India regulates genetically modified organisms through the Genetic Engineering Appraisal Committee under the Ministry of Environment, Forest and Climate Change, and that clinical use of stem cells is limited by ICMR guidance. Do not quote a specific local project unless you have read its official notice.
+
+      ## Worked examples
+
+      ### Sample 1: how many copies
+
+      A PCR starts with one copy of the target. How many copies after 10 cycles?
+
+      **Working.** Each cycle doubles the number, so the count is 2 to the power 10, which is 1,024. After 20 cycles the figure would exceed one million (2 to the power 20 is 1,048,576).
+
+      ### Sample 2: choose the tool
+
+      A forensic laboratory has a single hair root from a crime scene. Which two techniques are most useful, and why?
+
+      **Answer.** PCR to copy the tiny amount of DNA, and DNA fingerprinting to compare its repeat pattern with that of a suspect.
+
+      ### Sample 3: matching
+
+      Match A. Ligase, B. Taq polymerase, C. Restriction enzyme with 1. cuts DNA at specific sequences, 2. joins DNA fragments, 3. works at high temperature in PCR.
+
+      **Answer.** A-2, B-3, C-1.
+
+      ### Sample 4: a mains answer skeleton
+
+      Question: "Discuss the applications and ethical concerns of stem cell technology." A good structure is: definition and types (2 lines); applications (blood disorders, tissue repair, research, drug testing); ethical concerns (use of embryos, consent, unproven clinics); regulatory position (ICMR guidelines); a balanced closing line.
+
+      ## Common traps
+
+      - Restriction enzymes cut; ligase joins. Do not swap them.
+      - Taq polymerase is heat-stable; ordinary polymerase would be destroyed in the denaturation step.
+      - Monoclonal means one clone of cells, not one animal.
+      - iPSCs are made from adult cells, not from embryos.
+      - ELISA gives a colour change through an enzyme, not through radioactivity.
+      - Identical twins share the same fingerprint pattern, because they share the same DNA.
+
+      ## How it is asked
+
+      - Define and explain one tool, with one use (2 to 5 marks).
+      - Compare two tools in a table (for example ELISA and PCR).
+      - Discuss applications and ethical issues of stem cells or recombinant DNA.
+      - Objective statement questions in prelims-style practice.
+
+      ## Quick revision
+
+      - Recombinant DNA: cut with restriction enzyme, join with ligase, put in host, select, grow.
+      - PCR: denature, anneal, extend; Taq polymerase; 2 to the power n copies.
+      - DNA fingerprinting: VNTR or STR patterns; Jeffreys; unique except identical twins.
+      - ELISA: enzyme-linked antibody, colour signal, screening.
+      - Monoclonal antibodies: hybridoma, Kohler and Milstein, 1975.
+      - Cell culture: primary culture, cell line, continuous line.
+      - Stem cells: embryonic, adult, induced pluripotent.
+
+      ## Exam tip
+
+      > **Exam tip:** In a mains answer, give each technique in three parts, namely what it is, how it works in one sentence, and one named application, then add one ethical or regulatory line. That keeps the answer short and complete.
+  - topic_id: 96eace98-fc47-775e-8122-863c10c5e829
+    title: "Applications of GIS"
+    reading_minutes: 11
+    references:
+      - "Samacheer Kalvi, Class 12 Geography and Class 11 Geography, chapters on remote sensing and geographic information systems, Government of Tamil Nadu"
+      - "NCERT, Class 12 Practical Work in Geography, chapter on spatial information technology, National Council of Educational Research and Training"
+      - "Indian Space Research Organisation, public notes on remote sensing, the Bhuvan geoportal and the IRS satellite series, Department of Space, Government of India"
+      - "Survey of India, Department of Science and Technology, Government of India, notes on mapping and geospatial data"
+      - "Tamil Nadu Remote Sensing and GIS programmes, Government of Tamil Nadu, public departmental notes"
+    body: |
+      # Applications of GIS
+
+      ## What this topic covers
+
+      A geographic information system (GIS) stores, analyses and displays data tied to places on the earth. This lesson explains what a GIS is made of, how it works with remote sensing and the Global Positioning System, and where it is applied: planning, agriculture, disaster management, water and the environment, health and transport. It maps to Unit IV of the Group 2 and 2A mains General Studies paper. Mains answers expect examples, so the lesson ends with a way to write them.
+
+      ## Core ideas
+
+      ### What a GIS is
+
+      A GIS is a computer system that links **where** something is with **what** it is. Data are arranged in **layers**, for example roads, rivers, soil, rainfall and village boundaries, all placed on one map frame so that they can be compared and combined. The main parts are:
+
+      - **Hardware and software** to store and process data.
+      - **Data**, which are the heart of the system.
+      - **People** who ask questions and interpret the results.
+      - **Methods**, the rules and procedures for the analysis.
+
+      ### Two kinds of spatial data
+
+      - **Vector data** describe features as **points** (a well, a hospital), **lines** (a road, a canal) and **polygons** (a lake, a district boundary).
+      - **Raster data** divide the surface into a grid of cells, each with a value, as in a satellite image or a map of elevation. The cell size is the **resolution**.
+
+      Each feature in a vector layer has an **attribute table**: a row of facts such as name, population or crop.
+
+      ### How data enter a GIS
+
+      Data come from field surveys, existing maps (which can be digitised), GPS receivers and satellite or aerial images through **remote sensing**. Remote sensing records energy reflected or emitted from the earth without touching it, using sensors on satellites such as the Indian Remote Sensing (IRS) series. GPS, or in India the NavIC system, gives the position of a point. A GIS needs all layers to share one **coordinate system** and **projection**, or they will not line up.
+
+      ### Core analyses
+
+      - **Overlay** combines layers, for example flood zones over settlements, to find what lies in both.
+      - **Buffer** draws a zone at a set distance around a feature, such as 500 metres around a river.
+      - **Network analysis** finds the shortest or fastest route, used for ambulances and delivery.
+      - **Query** selects features that meet a condition, such as all wells with high salinity.
+      - **Surface analysis** uses elevation to compute slope, watersheds and viewsheds.
+
+      ### Applications
+
+      1. **Urban and regional planning:** land-use maps, siting of schools and hospitals, and tracking growth of cities.
+      2. **Agriculture:** soil and crop mapping, estimating the area under a crop and spotting crop stress from satellite indices.
+      3. **Water resources:** watershed management, groundwater mapping and flood-prone area mapping.
+      4. **Disaster management:** hazard maps for floods, cyclones and landslides; evacuation routes; damage assessment after an event.
+      5. **Environment and forests:** monitoring forest cover, mangroves, wetlands and coastal change.
+      6. **Health:** mapping the spread of diseases and the reach of health facilities.
+      7. **Transport and utilities:** route planning, and the management of power, water and sewer networks.
+      8. **Governance:** property and land records, and public dashboards that show scheme coverage.
+
+      ### Official platforms in India
+
+      The Indian Space Research Organisation runs the **Bhuvan** geoportal, which offers satellite imagery and thematic maps to the public. The **Survey of India** produces the national topographic maps. Many state departments, including Tamil Nadu, use GIS for planning and for disaster management.
+
+      ### Limits and concerns
+
+      - **Data quality:** old, coarse or wrong data give wrong answers, and results are only as good as the layers.
+      - **Cost and skills:** software, training and updating cost money.
+      - **Privacy and security:** detailed location data can reveal individuals or sensitive sites, so access rules matter.
+      - **Digital divide:** places with weak data or connectivity benefit less.
+
+      ## Tables
+
+      | Term | Meaning | Example |
+      |---|---|---|
+      | Layer | One theme of data | Rainfall, roads |
+      | Vector | Points, lines, polygons | Well, canal, lake |
+      | Raster | Grid of cells | Satellite image |
+      | Attribute | Facts about a feature | Village population |
+      | Overlay | Combine layers | Floods over houses |
+      | Buffer | Zone at a distance | 500 m around a river |
+
+      ## Tamil Nadu angle
+
+      Tamil Nadu has a long coast and a history of cyclones and floods, so mapping of flood-prone and coastal areas is a natural use of GIS. The state's disaster management and water departments use maps and satellite data, and the Bhuvan portal can be used by anyone to view imagery. In an answer, name a use that fits the state, such as coastal zone mapping, tank (eri) restoration or flood planning for the Chennai region, but do not state project figures unless you have read the official document.
+
+      ## Worked examples
+
+      ### Sample 1: a buffer problem
+
+      A district plans to keep a 100 m strip along a river free of new houses. Which two GIS operations help find the houses affected?
+
+      **Answer.** First create a 100 m **buffer** around the river line. Then **overlay** the buffer on the layer of buildings to select those that fall inside.
+
+      ### Sample 2: pixel size
+
+      A satellite image has a pixel size of 30 m by 30 m. What ground area does one pixel cover, and how many pixels cover 1 square kilometre?
+
+      **Working.** One pixel covers 30 x 30 = 900 square metres. One square kilometre is 1,000,000 square metres, and 1,000,000 / 900 is about 1,111 pixels.
+
+      ### Sample 3: choose the data type
+
+      Which data type suits (a) a rainfall map made from satellite estimates, and (b) the boundary of a taluk? **Answer.** (a) Raster, because the surface is divided into cells with values. (b) Vector polygon, because a boundary is a closed shape.
+
+      ### Sample 4: a mains answer skeleton
+
+      Question: "Explain how GIS can improve disaster management." Structure: define GIS (1 line); before a disaster (hazard maps, vulnerable populations, shelter siting); during (real-time maps, routes for relief); after (damage assessment, rebuilding plans); limits (data quality, updating); a balanced conclusion.
+
+      ## Common traps
+
+      - GIS is not the same as GPS. GPS gives a position; GIS stores, analyses and displays data about many positions.
+      - Remote sensing is a way to collect data. GIS is the system that manages and analyses it.
+      - Raster data are grids; vector data are points, lines and polygons.
+      - A higher resolution means smaller cells and more detail, not larger cells.
+      - Layers must share a coordinate system, or they do not align.
+      - Bhuvan is run by ISRO; topographic maps come from the Survey of India.
+
+      ## How it is asked
+
+      - Define GIS and list its components (2 to 5 marks).
+      - Explain applications in a named field such as agriculture or disasters (10 marks).
+      - Compare GIS with remote sensing or GPS.
+      - Discuss benefits and limits of GIS in governance.
+
+      ## Quick revision
+
+      - GIS = layers of place-linked data plus tools to analyse them.
+      - Vector: points, lines, polygons. Raster: grid cells.
+      - Overlay, buffer, network analysis, query.
+      - Data sources: surveys, maps, GPS, remote sensing.
+      - Bhuvan (ISRO), Survey of India, NavIC.
+      - Uses: planning, farming, water, disasters, environment, health, transport.
+
+      ## Exam tip
+
+      > **Exam tip:** Always give a field, a GIS operation and an outcome in one line, for example "overlaying flood zones on settlements to find who needs evacuation". Examiners reward specific, linked examples.

@@ -1,0 +1,170 @@
+set: r25-tnpsc-english-3
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  # Prose and drama (SSLC textbook lessons)
+  - topic_id: 3324ac00-0198-7e5d-8afd-13c12c18ca83
+    difficulty: 2
+    stem: "Who wrote the short story \"His First Flight\"?"
+    options:
+      - { id: a, text: "Liam O'Flaherty" }
+      - { id: b, text: "James Thurber" }
+      - { id: c, text: "Alphonse Daudet" }
+      - { id: d, text: "O. Henry" }
+    correct: a
+    explanation: "\"His First Flight\" is by the Irish writer Liam O'Flaherty. It tells of a young seagull who is afraid to make his first flight."
+  - topic_id: 3324ac00-0198-7e5d-8afd-13c12c18ca83
+    difficulty: 3
+    stem: "In \"His First Flight\", what finally makes the young seagull fly?"
+    options:
+      - { id: a, text: "his brothers push him off the ledge" }
+      - { id: b, text: "a strong wind lifts him off the ledge" }
+      - { id: c, text: "hunger, as his mother holds out a fish just beyond his reach" }
+      - { id: d, text: "his father carries him on his back" }
+    correct: c
+    explanation: "Starving, the seagull sees his mother fly towards him with a piece of fish and stop just out of reach. He dives at the food and, as he falls, his wings spread and he flies."
+  - topic_id: 3324ac00-0198-7e5d-8afd-13c12c18ca83
+    difficulty: 2
+    stem: "\"The Last Lesson\" was written by:"
+    options:
+      - { id: a, text: "Leo Tolstoy" }
+      - { id: b, text: "Anton Chekhov" }
+      - { id: c, text: "Guy de Maupassant" }
+      - { id: d, text: "Alphonse Daudet" }
+    correct: d
+    explanation: "\"The Last Lesson\" is by the French writer Alphonse Daudet. It is set in Alsace after the Franco-Prussian War of 1870 to 1871."
+  - topic_id: 3324ac00-0198-7e5d-8afd-13c12c18ca83
+    difficulty: 3
+    stem: "In \"The Last Lesson\", why is it the last French lesson at M. Hamel's school?"
+    options:
+      - { id: a, text: "the school is being shut for repairs" }
+      - { id: b, text: "an order has come that only German will be taught in the schools of Alsace and Lorraine" }
+      - { id: c, text: "M. Hamel is moving to teach in Paris" }
+      - { id: d, text: "the students have finished their final exams" }
+    correct: b
+    explanation: "An order from Berlin says that only German is to be taught in the schools of Alsace and Lorraine. M. Hamel's French lesson that day is therefore his last."
+  - topic_id: 3324ac00-0198-7e5d-8afd-13c12c18ca83
+    difficulty: 3
+    stem: "\"The Night the Ghost Got In\" is a humorous story by:"
+    options:
+      - { id: a, text: "Mark Twain" }
+      - { id: b, text: "James Thurber" }
+      - { id: c, text: "P. G. Wodehouse" }
+      - { id: d, text: "Stephen Leacock" }
+    correct: b
+    explanation: "\"The Night the Ghost Got In\" is by the American humorist James Thurber. Footsteps heard one night set off a chain of comic confusion in his family's house."
+  - topic_id: 3324ac00-0198-7e5d-8afd-13c12c18ca83
+    difficulty: 3
+    stem: "In Shakespeare's play \"The Tempest\", Prospero is the rightful Duke of:"
+    options:
+      - { id: a, text: "Milan" }
+      - { id: b, text: "Naples" }
+      - { id: c, text: "Venice" }
+      - { id: d, text: "Verona" }
+    correct: a
+    explanation: "Prospero was Duke of Milan until his brother Antonio took his place and set him adrift with his daughter Miranda. Alonso is the King of Naples."
+  - topic_id: 3324ac00-0198-7e5d-8afd-13c12c18ca83
+    difficulty: 4
+    stem: "In \"The Tempest\", who is the airy spirit who serves Prospero?"
+    options:
+      - { id: a, text: "Caliban" }
+      - { id: b, text: "Ferdinand" }
+      - { id: c, text: "Ariel" }
+      - { id: d, text: "Gonzalo" }
+    correct: c
+    explanation: "Ariel is the spirit who carries out Prospero's magic, including the storm. Caliban also serves Prospero, but he is a creature of the island, not a spirit."
+  - topic_id: 3324ac00-0198-7e5d-8afd-13c12c18ca83
+    difficulty: 4
+    stem: "In Arthur Conan Doyle's \"The Dying Detective\", Sherlock Holmes pretends to be dying in order to:"
+    options:
+      - { id: a, text: "avoid meeting Dr. Watson" }
+      - { id: b, text: "rest after a long and tiring case" }
+      - { id: c, text: "escape from his landlady" }
+      - { id: d, text: "make the criminal Culverton Smith confess" }
+    correct: d
+    explanation: "Holmes fakes a deadly illness so that Culverton Smith, who tried to infect him, will come and boast about his crime. Smith confesses within earshot of a hidden witness and is arrested."
+
+  # TNPSC General English practice
+  - topic_id: e9a3b261-238e-7a0a-8c62-2fb5bc3f2254
+    difficulty: 2
+    stem: "Who wrote \"Gitanjali\" and received the Nobel Prize in Literature in 1913?"
+    options:
+      - { id: a, text: "Sri Aurobindo" }
+      - { id: b, text: "Rabindranath Tagore" }
+      - { id: c, text: "Mulk Raj Anand" }
+      - { id: d, text: "R. K. Narayan" }
+    correct: b
+    explanation: "Rabindranath Tagore won the Nobel Prize in Literature in 1913, largely for the English \"Gitanjali\" (Song Offerings). He was the first non-European to win it."
+  - topic_id: e9a3b261-238e-7a0a-8c62-2fb5bc3f2254
+    difficulty: 2
+    stem: "\"Malgudi Days\" is a collection of short stories by:"
+    options:
+      - { id: a, text: "Raja Rao" }
+      - { id: b, text: "Ruskin Bond" }
+      - { id: c, text: "Kamala Das" }
+      - { id: d, text: "R. K. Narayan" }
+    correct: d
+    explanation: "R. K. Narayan set many of his stories and novels in Malgudi, a small town he invented in South India. \"Malgudi Days\" collects some of these stories."
+  - topic_id: e9a3b261-238e-7a0a-8c62-2fb5bc3f2254
+    difficulty: 3
+    stem: "Who wrote the novel \"Untouchable\" (1935)?"
+    options:
+      - { id: a, text: "Mulk Raj Anand" }
+      - { id: b, text: "Raja Rao" }
+      - { id: c, text: "Khushwant Singh" }
+      - { id: d, text: "Anita Desai" }
+    correct: a
+    explanation: "\"Untouchable\" by Mulk Raj Anand follows one day in the life of Bakha, a young sweeper. Raja Rao is known for \"Kanthapura\"."
+  - topic_id: e9a3b261-238e-7a0a-8c62-2fb5bc3f2254
+    difficulty: 3
+    stem: "\"Wings of Fire\" is the autobiography of:"
+    options:
+      - { id: a, text: "Jawaharlal Nehru" }
+      - { id: b, text: "Mahatma Gandhi" }
+      - { id: c, text: "A. P. J. Abdul Kalam" }
+      - { id: d, text: "C. V. Raman" }
+    correct: c
+    explanation: "\"Wings of Fire\" is the autobiography of A. P. J. Abdul Kalam, written with Arun Tiwari. Gandhi's autobiography is \"The Story of My Experiments with Truth\"."
+  - topic_id: e9a3b261-238e-7a0a-8c62-2fb5bc3f2254
+    difficulty: 3
+    stem: "Who wrote \"The Discovery of India\"?"
+    options:
+      - { id: a, text: "Mahatma Gandhi" }
+      - { id: b, text: "B. R. Ambedkar" }
+      - { id: c, text: "Sardar Vallabhbhai Patel" }
+      - { id: d, text: "Jawaharlal Nehru" }
+    correct: d
+    explanation: "Jawaharlal Nehru wrote \"The Discovery of India\" while imprisoned in Ahmednagar Fort during the Quit India period."
+  - topic_id: e9a3b261-238e-7a0a-8c62-2fb5bc3f2254
+    difficulty: 3
+    stem: "\"Paradise Lost\" is an epic poem by:"
+    options:
+      - { id: a, text: "Geoffrey Chaucer" }
+      - { id: b, text: "John Milton" }
+      - { id: c, text: "Alexander Pope" }
+      - { id: d, text: "William Blake" }
+    correct: b
+    explanation: "John Milton wrote \"Paradise Lost\", an epic in blank verse about the fall of Adam and Eve. Chaucer is known for \"The Canterbury Tales\"."
+  - topic_id: e9a3b261-238e-7a0a-8c62-2fb5bc3f2254
+    difficulty: 4
+    stem: "\"The Golden Threshold\" (1905), a collection of poems, was written by:"
+    options:
+      - { id: a, text: "Toru Dutt" }
+      - { id: b, text: "Kamala Das" }
+      - { id: c, text: "Sarojini Naidu" }
+      - { id: d, text: "Rabindranath Tagore" }
+    correct: c
+    explanation: "\"The Golden Threshold\" was Sarojini Naidu's first collection of poems. She was called the Nightingale of India for her poetry."
+  - topic_id: e9a3b261-238e-7a0a-8c62-2fb5bc3f2254
+    difficulty: 4
+    stem: "Which novel by Charles Dickens begins with the words \"It was the best of times, it was the worst of times\"?"
+    options:
+      - { id: a, text: "A Tale of Two Cities" }
+      - { id: b, text: "Oliver Twist" }
+      - { id: c, text: "Great Expectations" }
+      - { id: d, text: "David Copperfield" }
+    correct: a
+    explanation: "\"A Tale of Two Cities\" opens with these words. The two cities are London and Paris, at the time of the French Revolution."

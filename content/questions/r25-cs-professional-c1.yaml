@@ -1,0 +1,457 @@
+set: r25-cs-professional-c1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 2
+    stem: "Which of the following can itself file an application to start its own corporate insolvency resolution process under the IBC?"
+    options:
+      - { id: a, text: "The corporate debtor, as a corporate applicant under Section 10" }
+      - { id: b, text: "The Registrar of Companies on its own motion" }
+      - { id: c, text: "A trade union of a rival company" }
+      - { id: d, text: "The statutory auditor of the debtor" }
+    correct: a
+    explanation: "Section 10 lets a corporate applicant, which includes the corporate debtor, apply when it has defaulted."
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 3
+    stem: "Which section of the IBC deals with an application by a financial creditor to start the corporate insolvency resolution process?"
+    options:
+      - { id: a, text: "Section 9" }
+      - { id: b, text: "Section 7" }
+      - { id: c, text: "Section 10" }
+      - { id: d, text: "Section 12" }
+    correct: b
+    explanation: "Section 7 covers financial creditors, Section 9 operational creditors and Section 10 corporate applicants."
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 3
+    stem: "Under Section 12A of the IBC, withdrawal of an admitted insolvency application needs the approval of what voting share of the Committee of Creditors?"
+    options:
+      - { id: a, text: "Fifty one per cent" }
+      - { id: b, text: "Sixty six per cent" }
+      - { id: c, text: "Ninety per cent" }
+      - { id: d, text: "Seventy five per cent" }
+    correct: c
+    explanation: "Section 12A requires ninety per cent of the voting share, higher than the sixty six per cent needed for a resolution plan."
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 4
+    stem: "Which of these is an avoidance transaction dealt with under Section 45 of the IBC?"
+    options:
+      - { id: a, text: "A wrongful trading claim" }
+      - { id: b, text: "An extortionate credit transaction" }
+      - { id: c, text: "A preferential transaction" }
+      - { id: d, text: "An undervalued transaction" }
+    correct: d
+    explanation: "Section 45 covers undervalued transactions. Preference is Section 43, extortionate credit Section 50 and wrongful trading Section 66."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 2
+    stem: "A student choosing the elective paper in a professional course should mainly understand that the elective is meant to do what?"
+    options:
+      - { id: a, text: "Build deeper knowledge in one chosen specialised area" }
+      - { id: b, text: "Replace all the compulsory papers of the module" }
+      - { id: c, text: "Remove the need for any practical training" }
+      - { id: d, text: "Grant a licence to practise as an advocate" }
+    correct: a
+    explanation: "An elective adds depth in one specialised area and does not replace other course requirements."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 2
+    stem: "Under the Information Technology Act, 2000, which section gives legal recognition to electronic records?"
+    options:
+      - { id: a, text: "Section 43" }
+      - { id: b, text: "Section 4" }
+      - { id: c, text: "Section 66" }
+      - { id: d, text: "Section 79" }
+    correct: b
+    explanation: "Section 4 gives legal recognition to electronic records; Section 79 deals with intermediary liability."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 3
+    stem: "Section 79 of the Information Technology Act, 2000 mainly provides what?"
+    options:
+      - { id: a, text: "Punishment for cyber terrorism" }
+      - { id: b, text: "Recognition of digital signatures in government offices" }
+      - { id: c, text: "Conditional exemption of intermediaries from liability for third party information" }
+      - { id: d, text: "Compensation for damage to a computer system" }
+    correct: c
+    explanation: "Section 79 is the safe harbour for intermediaries who meet its conditions."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 3
+    stem: "Which section of the Arbitration and Conciliation Act, 1996 deals with setting aside a domestic arbitral award?"
+    options:
+      - { id: a, text: "Section 8" }
+      - { id: b, text: "Section 11" }
+      - { id: c, text: "Section 17" }
+      - { id: d, text: "Section 34" }
+    correct: d
+    explanation: "Section 34 sets out the limited grounds for setting aside an award."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 3
+    stem: "Under Section 8 of the Arbitration and Conciliation Act, 1996, a judicial authority faced with a matter covered by an arbitration agreement should ordinarily do what on a timely application?"
+    options:
+      - { id: a, text: "Refer the parties to arbitration" }
+      - { id: b, text: "Decide the dispute itself on merits" }
+      - { id: c, text: "Transfer the case to a High Court" }
+      - { id: d, text: "Dismiss the claim as time barred" }
+    correct: a
+    explanation: "Section 8 requires reference to arbitration unless prima facie no valid agreement exists."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 2
+    stem: "Under the Right to Information Act, 2005, within what period must a Public Information Officer ordinarily respond to a request?"
+    options:
+      - { id: a, text: "15 days" }
+      - { id: b, text: "30 days" }
+      - { id: c, text: "45 days" }
+      - { id: d, text: "90 days" }
+    correct: b
+    explanation: "Section 7 gives thirty days, and 48 hours where life or liberty is involved."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 3
+    stem: "The principle of natural justice expressed as audi alteram partem means what?"
+    options:
+      - { id: a, text: "No one should judge his own cause" }
+      - { id: b, text: "Delay defeats the rights of a party" }
+      - { id: c, text: "No one should be condemned unheard" }
+      - { id: d, text: "The buyer must beware of defects" }
+    correct: c
+    explanation: "Audi alteram partem is the right to a hearing; the rule against bias is nemo judex in causa sua."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 3
+    stem: "Under Section 135 of the Companies Act, 2013, a qualifying company must spend at least what share of its average net profits of the three preceding financial years on CSR?"
+    options:
+      - { id: a, text: "One per cent" }
+      - { id: b, text: "Three per cent" }
+      - { id: c, text: "Five per cent" }
+      - { id: d, text: "Two per cent" }
+    correct: d
+    explanation: "Section 135(5) fixes the minimum at two per cent of average net profits."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 3
+    stem: "Which committee must every listed company constitute under Section 178(5) of the Companies Act, 2013 when it has more than one thousand security holders?"
+    options:
+      - { id: a, text: "Stakeholders Relationship Committee" }
+      - { id: b, text: "Audit Committee" }
+      - { id: c, text: "Risk Management Committee" }
+      - { id: d, text: "Corporate Social Responsibility Committee" }
+    correct: a
+    explanation: "Section 178(5) requires a Stakeholders Relationship Committee for more than one thousand holders in a financial year."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 3
+    stem: "Section 149(4) of the Companies Act, 2013 requires every listed public company to have independent directors forming at least what part of the Board?"
+    options:
+      - { id: a, text: "One half" }
+      - { id: b, text: "One third" }
+      - { id: c, text: "One fourth" }
+      - { id: d, text: "Two thirds" }
+    correct: b
+    explanation: "The Act sets a floor of one third of the total number of directors for listed public companies."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 2
+    stem: "Under Section 203 of the Companies Act, 2013, which of the following is a key managerial personnel?"
+    options:
+      - { id: a, text: "Statutory auditor" }
+      - { id: b, text: "Registered valuer" }
+      - { id: c, text: "Company secretary" }
+      - { id: d, text: "Debenture trustee" }
+    correct: c
+    explanation: "The company secretary is among the whole-time key managerial personnel; auditors and valuers are not."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 4
+    stem: "Under Section 188 of the Companies Act, 2013, which transaction is covered as a related party transaction?"
+    options:
+      - { id: a, text: "Payment of income tax to the government" }
+      - { id: b, text: "Purchase of stamps from a post office" }
+      - { id: c, text: "Filing of the annual return with the Registrar" }
+      - { id: d, text: "Sale, purchase or supply of goods with a related party" }
+    correct: d
+    explanation: "Section 188(1) lists contracts with related parties, including sale, purchase or supply of goods."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 3
+    stem: "A Secretarial Audit Report under Section 204 of the Companies Act, 2013 is given in which form?"
+    options:
+      - { id: a, text: "Form MR-3" }
+      - { id: b, text: "Form MGT-7" }
+      - { id: c, text: "Form AOC-4" }
+      - { id: d, text: "Form DIR-12" }
+    correct: a
+    explanation: "Form MR-3 is the secretarial audit report; MGT-7 is the annual return and AOC-4 files financial statements."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 3
+    stem: "Under the Limitation Act, 1963, what is the general limitation period for a suit for recovery of money lent?"
+    options:
+      - { id: a, text: "One year" }
+      - { id: b, text: "Three years" }
+      - { id: c, text: "Six years" }
+      - { id: d, text: "Twelve years" }
+    correct: b
+    explanation: "Suits on money lent carry a three year period; twelve years applies to suits for possession based on title."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 4
+    stem: "Under the SARFAESI Act, 2002, a secured creditor gives the borrower a notice under Section 13(2) allowing how many days to discharge the liability?"
+    options:
+      - { id: a, text: "15 days" }
+      - { id: b, text: "30 days" }
+      - { id: c, text: "60 days" }
+      - { id: d, text: "90 days" }
+    correct: c
+    explanation: "Section 13(2) gives sixty days before the creditor may take measures under Section 13(4)."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 3
+    stem: "An appeal against an order of the Securities Appellate Tribunal lies to which court on a question of law?"
+    options:
+      - { id: a, text: "High Court of Delhi" }
+      - { id: b, text: "District Court" }
+      - { id: c, text: "National Company Law Tribunal" }
+      - { id: d, text: "Supreme Court" }
+    correct: d
+    explanation: "Section 15Z of the SEBI Act provides an appeal to the Supreme Court on questions of law."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 4
+    stem: "Under the Prevention of Money-laundering Act, 2002, which section defines the offence of money-laundering?"
+    options:
+      - { id: a, text: "Section 3" }
+      - { id: b, text: "Section 5" }
+      - { id: c, text: "Section 12" }
+      - { id: d, text: "Section 45" }
+    correct: a
+    explanation: "Section 3 defines the offence; Section 5 is attachment, Section 12 record duties and Section 45 bail conditions."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 3
+    stem: "Which of the following is a duty of a director under Section 166 of the Companies Act, 2013?"
+    options:
+      - { id: a, text: "To guarantee a dividend to members every year" }
+      - { id: b, text: "To act in good faith to promote the objects of the company" }
+      - { id: c, text: "To personally audit the books of account" }
+      - { id: d, text: "To hold a minimum number of shares in the company" }
+    correct: b
+    explanation: "Section 166(2) requires good faith in promoting the objects for the benefit of members and others."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 4
+    stem: "The doctrine that lets a court look behind the separate personality of a company to the persons who control it is called what?"
+    options:
+      - { id: a, text: "Indoor management" }
+      - { id: b, text: "Constructive notice" }
+      - { id: c, text: "Lifting the corporate veil" }
+      - { id: d, text: "Ultra vires" }
+    correct: c
+    explanation: "Courts lift the veil in cases such as fraud or evasion of law."
+  - topic_id: ee0275e4-be5e-7d40-81fa-90feb890907f
+    difficulty: 4
+    stem: "The doctrine of indoor management mainly protects whom?"
+    options:
+      - { id: a, text: "Directors who exceed their authority" }
+      - { id: b, text: "The Registrar of Companies" }
+      - { id: c, text: "Promoters before incorporation" }
+      - { id: d, text: "Outsiders dealing with a company in good faith" }
+    correct: d
+    explanation: "Under the Turquand rule, outsiders may assume internal procedures were followed."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 3
+    stem: "The UNCITRAL Model Law on Cross-Border Insolvency calls a proceeding in the State where the debtor has the centre of its main interests what?"
+    options:
+      - { id: a, text: "Foreign main proceeding" }
+      - { id: b, text: "Foreign non-main proceeding" }
+      - { id: c, text: "Ancillary winding up" }
+      - { id: d, text: "Summary proceeding" }
+    correct: a
+    explanation: "A proceeding at the centre of main interests is a foreign main proceeding; one at a mere establishment is non-main."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 4
+    stem: "Under Sections 234 and 235 of the IBC, the Central Government may enforce the Code abroad mainly through which means?"
+    options:
+      - { id: a, text: "Direct seizure of assets by the liquidator" }
+      - { id: b, text: "Agreements with foreign countries and letters of request" }
+      - { id: c, text: "A resolution passed by the Committee of Creditors" }
+      - { id: d, text: "A notification issued by the Registrar of Companies" }
+    correct: b
+    explanation: "Section 234 allows bilateral agreements and Section 235 allows letters of request to the foreign country."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 2
+    stem: "How many days of clear notice are ordinarily required for a general meeting under Section 101 of the Companies Act, 2013?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "14 days" }
+      - { id: c, text: "21 days" }
+      - { id: d, text: "30 days" }
+    correct: c
+    explanation: "Section 101 requires not less than twenty one clear days, subject to shorter notice by consent."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 3
+    stem: "What is the quorum for a Board meeting under Section 174 of the Companies Act, 2013?"
+    options:
+      - { id: a, text: "One half of total strength or three directors, whichever is higher" }
+      - { id: b, text: "One fourth of total strength or two directors, whichever is lower" }
+      - { id: c, text: "Two thirds of total strength or four directors, whichever is higher" }
+      - { id: d, text: "One third of total strength or two directors, whichever is higher" }
+    correct: d
+    explanation: "Section 174(1) fixes one third of total strength or two directors, whichever is higher."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 2
+    stem: "What is the maximum gap permitted between two consecutive Board meetings of an ordinary company under Section 173?"
+    options:
+      - { id: a, text: "120 days" }
+      - { id: b, text: "90 days" }
+      - { id: c, text: "150 days" }
+      - { id: d, text: "180 days" }
+    correct: a
+    explanation: "At least four meetings a year are needed with not more than 120 days between two."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 3
+    stem: "A special resolution is passed when the votes cast in favour are at least how many times the votes cast against?"
+    options:
+      - { id: a, text: "Two times" }
+      - { id: b, text: "Three times" }
+      - { id: c, text: "Four times" }
+      - { id: d, text: "One and a half times" }
+    correct: b
+    explanation: "Section 114(2) requires votes in favour to be not less than three times the votes against."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 2
+    stem: "Which document defines the scope of a company's objects?"
+    options:
+      - { id: a, text: "Articles of association" }
+      - { id: b, text: "Annual return" }
+      - { id: c, text: "Memorandum of association" }
+      - { id: d, text: "Statutory register of members" }
+    correct: c
+    explanation: "The memorandum states the objects; the articles govern internal management."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 3
+    stem: "The first auditor of a non-government company is appointed by the Board within how many days of registration?"
+    options:
+      - { id: a, text: "15 days" }
+      - { id: b, text: "60 days" }
+      - { id: c, text: "90 days" }
+      - { id: d, text: "30 days" }
+    correct: d
+    explanation: "Section 139(6) gives the Board thirty days from registration."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 3
+    stem: "Under Section 96 of the Companies Act, 2013, the first annual general meeting must be held within what period from the close of the first financial year?"
+    options:
+      - { id: a, text: "Nine months" }
+      - { id: b, text: "Three months" }
+      - { id: c, text: "Six months" }
+      - { id: d, text: "Twelve months" }
+    correct: a
+    explanation: "The first AGM has nine months; later AGMs have six months."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 3
+    stem: "Charges created by a company are ordinarily to be registered with the Registrar within how many days of creation, before any extension?"
+    options:
+      - { id: a, text: "15 days" }
+      - { id: b, text: "30 days" }
+      - { id: c, text: "45 days" }
+      - { id: d, text: "120 days" }
+    correct: b
+    explanation: "Section 77 gives thirty days, with further time only as the section allows on additional fees."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 4
+    stem: "Under Section 124 of the Companies Act, 2013, unpaid dividend in the Unpaid Dividend Account moves to the Investor Education and Protection Fund after how long?"
+    options:
+      - { id: a, text: "Three years" }
+      - { id: b, text: "Five years" }
+      - { id: c, text: "Seven years" }
+      - { id: d, text: "Ten years" }
+    correct: c
+    explanation: "Amounts unclaimed for seven years are transferred to the Fund."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 3
+    stem: "What is the maximum number of members of a private company under Section 2(68), excluding employee members as provided?"
+    options:
+      - { id: a, text: "50" }
+      - { id: b, text: "100" }
+      - { id: c, text: "500" }
+      - { id: d, text: "200" }
+    correct: d
+    explanation: "The limit for a private company is two hundred members."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 2
+    stem: "What is the minimum number of directors required for a public company under Section 149(1)?"
+    options:
+      - { id: a, text: "Three" }
+      - { id: b, text: "One" }
+      - { id: c, text: "Two" }
+      - { id: d, text: "Seven" }
+    correct: a
+    explanation: "A public company needs three directors, a private company two and a One Person Company one."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 3
+    stem: "Under Section 165, the maximum number of companies in which a person may be a director at the same time is what?"
+    options:
+      - { id: a, text: "Ten" }
+      - { id: b, text: "Twenty" }
+      - { id: c, text: "Fifteen" }
+      - { id: d, text: "Twenty five" }
+    correct: b
+    explanation: "The overall limit is twenty, of which public companies cannot exceed ten."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 3
+    stem: "Under Section 42 of the Companies Act, 2013, a private placement offer may be made to not more than how many persons in a financial year, as prescribed, excluding the permitted categories?"
+    options:
+      - { id: a, text: "50" }
+      - { id: b, text: "100" }
+      - { id: c, text: "200" }
+      - { id: d, text: "500" }
+    correct: c
+    explanation: "The prescribed ceiling is two hundred persons, excluding qualified institutional buyers and employee stock options."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 4
+    stem: "Under Section 68 of the Companies Act, 2013, the debt to capital and free reserves ratio after a buy-back must ordinarily not exceed what?"
+    options:
+      - { id: a, text: "1:1" }
+      - { id: b, text: "3:1" }
+      - { id: c, text: "4:1" }
+      - { id: d, text: "2:1" }
+    correct: d
+    explanation: "Secured and unsecured debt must not exceed twice the paid-up capital and free reserves."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 3
+    stem: "Under Section 53 of the Companies Act, 2013, which issue of shares is generally prohibited?"
+    options:
+      - { id: a, text: "Issue of shares at a discount" }
+      - { id: b, text: "Issue of shares at a premium" }
+      - { id: c, text: "Issue of bonus shares" }
+      - { id: d, text: "Issue of sweat equity shares" }
+    correct: a
+    explanation: "Section 53 bars issue at a discount, with sweat equity and certain debt conversions treated separately."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 4
+    stem: "Under Section 139(2), an individual auditor of a listed company cannot be appointed for more than what term?"
+    options:
+      - { id: a, text: "Two terms of five consecutive years" }
+      - { id: b, text: "One term of five consecutive years" }
+      - { id: c, text: "One term of three consecutive years" }
+      - { id: d, text: "Three terms of three consecutive years" }
+    correct: b
+    explanation: "An individual gets one term of five years, and an audit firm two such terms."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 3
+    stem: "Class action applications by members or depositors are provided for under which section of the Companies Act, 2013?"
+    options:
+      - { id: a, text: "Section 213" }
+      - { id: b, text: "Section 230" }
+      - { id: c, text: "Section 245" }
+      - { id: d, text: "Section 271" }
+    correct: c
+    explanation: "Section 245 provides for class actions; Section 230 deals with compromises and arrangements."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 4
+    stem: "A scheme of compromise under Section 230 must be approved by a majority representing what part in value of the creditors or members voting?"
+    options:
+      - { id: a, text: "One half" }
+      - { id: b, text: "Two thirds" }
+      - { id: c, text: "Nine tenths" }
+      - { id: d, text: "Three fourths" }
+    correct: d
+    explanation: "Section 230(6) requires a majority representing three fourths in value."
+  - topic_id: dc81a6d1-4afe-770d-85a2-d64bfeb2f7a8
+    difficulty: 3
+    stem: "Under Section 117 of the Companies Act, 2013, a copy of a special resolution is ordinarily filed with the Registrar within how many days of its passing?"
+    options:
+      - { id: a, text: "15 days" }
+      - { id: b, text: "7 days" }
+      - { id: c, text: "30 days" }
+      - { id: d, text: "60 days" }
+    correct: c
+    explanation: "Section 117(1) requires filing within thirty days of passing the resolution."

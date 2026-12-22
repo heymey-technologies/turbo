@@ -1,0 +1,470 @@
+# r29-ca-final: official syllabus, one subject per paper (or per shared topic block). Built by scripts/content/build-syllabus-r29.mjs; edit the data modules, not this file.
+# Every subject is its own verifiable unit with source_url, source_title and retrieved_at. Draft until a reviewer checks it against the official document.
+# Subject names: '<Level> · Group <N> · Paper <N> <Title>' (see content/syllabus/README-r29.md). Topic ids are stable hashes of the topic code.
+exam:
+  code: ca-final
+  official_syllabus_url: https://www.icai.org/post/syllabus-nset-final
+review_status: in_review
+
+subjects:
+  - code: r29-ca-fin-g1-p1
+    name: "CA Final · Group 1 · Paper 1 Financial Reporting"
+    exam: ca-final
+    level: advanced
+    source_url: "https://resource.cdn.icai.org/92183bos-aps5087-final-p1.pdf"
+    source_title: "ICAI Prospectus, new scheme of education and training: Final Course Paper 1 Financial Reporting (100 marks)"
+    retrieved_at: "2026-12-04T05:06:39Z"
+    sources:
+      - url: "https://resource.cdn.icai.org/92183bos-aps5087-final-p1.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Final Course Paper 1 Financial Reporting (100 marks)"
+        retrieved_at: "2026-12-04T05:06:39Z"
+    topics:
+      - id: dbd1b63a-9967-703c-87a1-1ea5eb3acdc2
+        code: r29-ca-fin-g1-p1.c01-introduction-to-general-purpose-financial-statements
+        name: "Chapter 1 · Introduction to General Purpose Financial Statements as per Ind AS"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92183bos-aps5087-final-p1.pdf"
+      - id: db0db704-22a4-7eb2-80bb-72adffa0664e
+        code: r29-ca-fin-g1-p1.c02-conceptual-framework-for-financial-reporting-under-i
+        name: "Chapter 2 · Conceptual Framework for Financial Reporting under Ind AS"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92183bos-aps5087-final-p1.pdf"
+      - id: 8516e744-e41c-780c-8efa-5312fecbb5c2
+        code: r29-ca-fin-g1-p1.c03-application-of-ind-as-with-reference-to-general-purp
+        name: "Chapter 3 · Application of Ind AS with reference to General Purpose Financial Statements"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92183bos-aps5087-final-p1.pdf"
+      - id: 182a505a-c0bc-787d-8f98-b7a2709537a3
+        code: r29-ca-fin-g1-p1.c04-ind-as-on-group-accounting
+        name: "Chapter 4 · Ind AS on Group Accounting"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92183bos-aps5087-final-p1.pdf"
+      - id: 3b25542d-a0c5-74ea-8a80-2e8b793c6308
+        code: r29-ca-fin-g1-p1.c05-first-time-adoption-of-indian-accounting-standards-i
+        name: "Chapter 5 · First-time Adoption of Indian Accounting Standards (Ind AS 101)"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92183bos-aps5087-final-p1.pdf"
+      - id: 7942f846-3fde-7dbf-8c77-6bf976162aa4
+        code: r29-ca-fin-g1-p1.c06-analysis-of-financial-statements-as-per-ind-as
+        name: "Chapter 6 · Analysis of Financial Statements (as per Ind AS)"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92183bos-aps5087-final-p1.pdf"
+      - id: 409c46a4-78b3-74ab-84cf-536389f48a40
+        code: r29-ca-fin-g1-p1.c07-ethics-with-accounting-concepts
+        name: "Chapter 7 · Ethics with Accounting Concepts"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92183bos-aps5087-final-p1.pdf"
+      - id: c74d5469-12d6-74f6-8e80-eba47afa2e50
+        code: r29-ca-fin-g1-p1.c08-technology-and-accounting
+        name: "Chapter 8 · Technology and Accounting"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92183bos-aps5087-final-p1.pdf"
+
+  - code: r29-ca-fin-g1-p2
+    name: "CA Final · Group 1 · Paper 2 Advanced Financial Management"
+    exam: ca-final
+    level: advanced
+    source_url: "https://resource.cdn.icai.org/92184bos-aps5087-final-p2.pdf"
+    source_title: "ICAI Prospectus, new scheme of education and training: Final Course Paper 2 Advanced Financial Management (100 marks)"
+    retrieved_at: "2026-12-04T05:06:42Z"
+    sources:
+      - url: "https://resource.cdn.icai.org/92184bos-aps5087-final-p2.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Final Course Paper 2 Advanced Financial Management (100 marks)"
+        retrieved_at: "2026-12-04T05:06:42Z"
+    topics:
+      - id: 10eece3a-afdc-714e-8965-f251b4c0d015
+        code: r29-ca-fin-g1-p2.c01-financial-policy-and-corporate-strategy
+        name: "Chapter 1 · Financial Policy and Corporate Strategy"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92184bos-aps5087-final-p2.pdf"
+      - id: 2ef542af-1e74-7540-8337-b0fd75b37f64
+        code: r29-ca-fin-g1-p2.c02-risk-management
+        name: "Chapter 2 · Risk Management"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92184bos-aps5087-final-p2.pdf"
+      - id: 21de2c27-a75e-7a59-8a6a-26ddb4d45c9a
+        code: r29-ca-fin-g1-p2.c03-advanced-capital-budgeting-decisions
+        name: "Chapter 3 · Advanced Capital Budgeting Decisions"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92184bos-aps5087-final-p2.pdf"
+      - id: 1d3d9a44-5056-71c9-86ea-4e92f1249a8a
+        code: r29-ca-fin-g1-p2.c04-security-analysis
+        name: "Chapter 4 · Security Analysis"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92184bos-aps5087-final-p2.pdf"
+      - id: 9b021cb3-2a19-7ae8-8c75-f2d1400bb4e4
+        code: r29-ca-fin-g1-p2.c05-security-valuation
+        name: "Chapter 5 · Security Valuation"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92184bos-aps5087-final-p2.pdf"
+      - id: 06f21d06-4ee5-74a4-87d1-270fcf3e9b50
+        code: r29-ca-fin-g1-p2.c06-portfolio-management
+        name: "Chapter 6 · Portfolio Management"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92184bos-aps5087-final-p2.pdf"
+      - id: be8fa2fb-4ed1-7b8c-8ea4-7a4285f3a31b
+        code: r29-ca-fin-g1-p2.c07-securitization
+        name: "Chapter 7 · Securitization"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92184bos-aps5087-final-p2.pdf"
+      - id: 24ae60f4-8053-7a99-816e-6a4c6b908344
+        code: r29-ca-fin-g1-p2.c08-mutual-funds
+        name: "Chapter 8 · Mutual Funds"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92184bos-aps5087-final-p2.pdf"
+      - id: e3db1fea-08fa-77f7-8551-0397e9984b1b
+        code: r29-ca-fin-g1-p2.c09-derivatives-analysis-and-valuation
+        name: "Chapter 9 · Derivatives Analysis and Valuation"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92184bos-aps5087-final-p2.pdf"
+      - id: f58fa15a-5789-749c-8017-4811bb8bcf8c
+        code: r29-ca-fin-g1-p2.c10-foreign-exchange-exposure-and-risk-management
+        name: "Chapter 10 · Foreign Exchange Exposure and Risk Management"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92184bos-aps5087-final-p2.pdf"
+      - id: 8746c58a-d392-7561-86f2-a27f9c874aad
+        code: r29-ca-fin-g1-p2.c11-international-financial-management
+        name: "Chapter 11 · International Financial Management"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92184bos-aps5087-final-p2.pdf"
+      - id: 4126418a-4ee3-7281-89d5-964113b019fb
+        code: r29-ca-fin-g1-p2.c12-interest-rate-risk-management
+        name: "Chapter 12 · Interest Rate Risk Management"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92184bos-aps5087-final-p2.pdf"
+      - id: 6fcc3546-021e-7b69-8276-25dcb27adb67
+        code: r29-ca-fin-g1-p2.c13-business-valuation
+        name: "Chapter 13 · Business Valuation"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92184bos-aps5087-final-p2.pdf"
+      - id: 088d9044-ab24-75a0-8d31-d52c68f96900
+        code: r29-ca-fin-g1-p2.c14-mergers-acquisitions-and-corporate-restructuring
+        name: "Chapter 14 · Mergers, Acquisitions and Corporate Restructuring"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92184bos-aps5087-final-p2.pdf"
+      - id: 34269bd2-54a1-7cc4-8e00-17881c7fc682
+        code: r29-ca-fin-g1-p2.c15-startup-finance
+        name: "Chapter 15 · Startup Finance"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92184bos-aps5087-final-p2.pdf"
+
+  - code: r29-ca-fin-g1-p3
+    name: "CA Final · Group 1 · Paper 3 Advanced Auditing, Assurance and Professional Ethics"
+    exam: ca-final
+    level: advanced
+    source_url: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+    source_title: "ICAI Prospectus, new scheme of education and training: Final Course Paper 3 Advanced Auditing, Assurance and Professional Ethics (100 marks)"
+    retrieved_at: "2026-12-04T05:06:45Z"
+    sources:
+      - url: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Final Course Paper 3 Advanced Auditing, Assurance and Professional Ethics (100 marks)"
+        retrieved_at: "2026-12-04T05:06:45Z"
+    topics:
+      - id: 4be5b9be-fc53-75b9-8dee-631be7ac48be
+        code: r29-ca-fin-g1-p3.c01-quality-control
+        name: "Chapter 1 · Quality Control"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+      - id: 61b23e0a-dc5a-76a0-8cd0-d76e53c3d5ac
+        code: r29-ca-fin-g1-p3.c02-general-auditing-principles-and-auditor-s-responsibi
+        name: "Chapter 2 · General Auditing Principles and Auditor's Responsibilities"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+      - id: 651935ab-99f3-7af5-8e0c-ec69af2dd02d
+        code: r29-ca-fin-g1-p3.c03-audit-planning-strategy-and-execution
+        name: "Chapter 3 · Audit Planning, Strategy and Execution"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+      - id: b1e7c1c4-c17a-7a79-8690-558f68d326fc
+        code: r29-ca-fin-g1-p3.c04-materiality-risk-assessment-and-internal-control
+        name: "Chapter 4 · Materiality, Risk Assessment and Internal Control"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+      - id: e64e1227-7ebf-7dc7-8975-6267a972c0df
+        code: r29-ca-fin-g1-p3.c05-audit-evidence
+        name: "Chapter 5 · Audit Evidence"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+      - id: c5b0440c-fe02-7f67-8175-80e06ddb231f
+        code: r29-ca-fin-g1-p3.c06-completion-and-review
+        name: "Chapter 6 · Completion and Review"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+      - id: f9b804c8-e1da-7df3-89b2-5c0ce1aa25ae
+        code: r29-ca-fin-g1-p3.c07-reporting
+        name: "Chapter 7 · Reporting"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+      - id: 624a11e8-6ff8-71ca-82f7-4ad136f7a6f9
+        code: r29-ca-fin-g1-p3.c08-specialized-areas
+        name: "Chapter 8 · Specialized Areas"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+      - id: a1001b49-6ca4-765c-8300-72e19a85acec
+        code: r29-ca-fin-g1-p3.c09-audit-related-services
+        name: "Chapter 9 · Audit-related Services"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+      - id: 19c9f26f-efe0-7dca-8381-0109b5d28dc6
+        code: r29-ca-fin-g1-p3.c10-review-of-financial-information
+        name: "Chapter 10 · Review of Financial Information"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+      - id: 59b499c7-374f-765e-81c2-f2afbbe76c85
+        code: r29-ca-fin-g1-p3.c11-prospective-financial-information-and-other-assuranc
+        name: "Chapter 11 · Prospective Financial Information and Other Assurance Services"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+      - id: 1086d8c6-0211-770e-8562-de90f5878c66
+        code: r29-ca-fin-g1-p3.c12-digital-auditing-and-assurance
+        name: "Chapter 12 · Digital Auditing and Assurance"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+      - id: 73f38fbb-607d-780d-836f-772f2aa1109d
+        code: r29-ca-fin-g1-p3.c13-group-audits
+        name: "Chapter 13 · Group Audits"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+      - id: e338c157-6bed-7465-87f2-172a4bffeb05
+        code: r29-ca-fin-g1-p3.c14-special-features-of-audit-of-banks-and-non-banking-f
+        name: "Chapter 14 · Special Features of Audit of Banks and Non-Banking Financial Companies"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+      - id: d4be5528-8223-7bf0-88c2-7a982e6423f6
+        code: r29-ca-fin-g1-p3.c15-overview-of-audit-of-public-sector-undertakings
+        name: "Chapter 15 · Overview of Audit of Public Sector Undertakings"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+      - id: 834619bc-2fe8-7273-83b3-0144b76f592e
+        code: r29-ca-fin-g1-p3.c16-internal-audit
+        name: "Chapter 16 · Internal Audit"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+      - id: 7a4b4864-3f23-7383-8e6b-46e47dd61dc8
+        code: r29-ca-fin-g1-p3.c17-due-diligence-investigation-and-forensic-accounting
+        name: "Chapter 17 · Due Diligence, Investigation and Forensic Accounting"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+      - id: 852600db-1339-7992-876f-0d834964e735
+        code: r29-ca-fin-g1-p3.c18-emerging-areas-sustainable-development-goals-and-env
+        name: "Chapter 18 · Emerging Areas: Sustainable Development Goals and Environment, Social and Governance"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+      - id: f783d378-3445-7738-836d-3781b81a93fb
+        code: r29-ca-fin-g1-p3.c19-professional-ethics-and-liabilities-of-auditors
+        name: "Chapter 19 · Professional Ethics and Liabilities of Auditors"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92185bos-aps5087-final-p3.pdf"
+
+  - code: r29-ca-fin-g2-p4
+    name: "CA Final · Group 2 · Paper 4 Direct Tax Laws and International Taxation"
+    exam: ca-final
+    level: advanced
+    source_url: "https://resource.cdn.icai.org/92186bos-aps5087-final-p4.pdf"
+    source_title: "ICAI Prospectus, new scheme of education and training: Final Course Paper 4 Direct Tax Laws and International Taxation (100 marks)"
+    retrieved_at: "2026-12-04T05:06:47Z"
+    sources:
+      - url: "https://resource.cdn.icai.org/92186bos-aps5087-final-p4.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Final Course Paper 4 Direct Tax Laws and International Taxation (100 marks)"
+        retrieved_at: "2026-12-04T05:06:47Z"
+    topics:
+      - id: 6d8ec59c-c072-73f6-802e-f06d7febd7ec
+        code: r29-ca-fin-g2-p4.comprehensive-computation-of-income-tax-liability-of
+        name: "Comprehensive Computation of Income-tax Liability of Companies and Other Entities; Tax Planning"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92186bos-aps5087-final-p4.pdf"
+      - id: 381f83ea-ca64-728b-8991-29a0a949dd6b
+        code: r29-ca-fin-g2-p4.special-provisions-for-charitable-and-religious-trus
+        name: "Special Provisions for Charitable and Religious Trusts, Political Parties, Business Trusts, Securitisation Trusts and Funds"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92186bos-aps5087-final-p4.pdf"
+      - id: 8f15a93c-943d-77eb-8e9f-4d7d8768c730
+        code: r29-ca-fin-g2-p4.anti-avoidance-provisions
+        name: "Anti-avoidance Provisions"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92186bos-aps5087-final-p4.pdf"
+      - id: 2ec860a0-83ab-72e1-80ef-d8cfda769038
+        code: r29-ca-fin-g2-p4.tax-challenges-of-digitalisation
+        name: "Tax Challenges of Digitalisation"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92186bos-aps5087-final-p4.pdf"
+      - id: 4659d969-88e5-7cef-8175-10b3156b7ffd
+        code: r29-ca-fin-g2-p4.deduction-collection-and-recovery-of-tax
+        name: "Deduction, Collection and Recovery of Tax"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92186bos-aps5087-final-p4.pdf"
+      - id: e4715935-9c53-7766-83bf-df33818b7d22
+        code: r29-ca-fin-g2-p4.income-tax-authorities
+        name: "Income-tax Authorities"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92186bos-aps5087-final-p4.pdf"
+      - id: f970c732-bece-72ff-8602-5bf09045091a
+        code: r29-ca-fin-g2-p4.assessment-procedures
+        name: "Assessment Procedures"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92186bos-aps5087-final-p4.pdf"
+      - id: 3ffc4b7b-ef0a-719f-85c3-527f79473f1f
+        code: r29-ca-fin-g2-p4.appeals-revision-and-dispute-resolution
+        name: "Appeals, Revision and Dispute Resolution"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92186bos-aps5087-final-p4.pdf"
+      - id: 8a2921fd-a3d5-7508-803b-b943a78a19bf
+        code: r29-ca-fin-g2-p4.counteracting-unethical-tax-practices-undisclosed-in
+        name: "Counteracting Unethical Tax Practices: Undisclosed Income, Penalties, Offences and Prosecution"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92186bos-aps5087-final-p4.pdf"
+      - id: 29562567-662e-7b17-8482-5e5efc5b255a
+        code: r29-ca-fin-g2-p4.miscellaneous-provisions
+        name: "Miscellaneous Provisions"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92186bos-aps5087-final-p4.pdf"
+      - id: 712ae7dc-5691-72d9-8b59-1c0325a1a61d
+        code: r29-ca-fin-g2-p4.tax-audit
+        name: "Tax Audit"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92186bos-aps5087-final-p4.pdf"
+      - id: a5b9c851-e16e-7dcb-8670-8b7b32351f9b
+        code: r29-ca-fin-g2-p4.taxation-of-cross-border-transactions-and-non-reside
+        name: "Taxation of Cross-border Transactions and Non-resident Taxation"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92186bos-aps5087-final-p4.pdf"
+      - id: 7a38fda5-0803-72d5-8a0d-af9db0a8c0cd
+        code: r29-ca-fin-g2-p4.other-aspects-of-international-taxation-oecd-and-un
+        name: "Other Aspects of International Taxation: OECD and UN Model Conventions, Fundamentals of BEPS"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92186bos-aps5087-final-p4.pdf"
+
+  - code: r29-ca-fin-g2-p5
+    name: "CA Final · Group 2 · Paper 5 Indirect Tax Laws"
+    exam: ca-final
+    level: advanced
+    source_url: "https://resource.cdn.icai.org/92187bos-aps5087-final-p5a.pdf"
+    source_title: "ICAI Prospectus, new scheme of education and training: Final Course Paper 5 Part I Goods and Services Tax (80 marks)"
+    retrieved_at: "2026-12-04T05:06:50Z"
+    sources:
+      - url: "https://resource.cdn.icai.org/92187bos-aps5087-final-p5a.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Final Course Paper 5 Part I Goods and Services Tax (80 marks)"
+        retrieved_at: "2026-12-04T05:06:50Z"
+      - url: "https://resource.cdn.icai.org/92188bos-aps5087-final-p5b.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Final Course Paper 5 Part II Customs and FTP (20 marks)"
+        retrieved_at: "2026-12-04T05:06:53Z"
+    topics:
+      - id: f5643d8b-5e0e-7ade-8d93-375f0f20fc8f
+        code: r29-ca-fin-g2-p5.levy-and-collection-of-cgst-and-igst-supply-charge-o
+        name: "Part I Goods and Services Tax · Levy and Collection of CGST and IGST: Supply, Charge of Tax, Classification, Exemption, Place, Time and Value of Supply, Input Tax Credit"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92187bos-aps5087-final-p5a.pdf"
+      - id: 1854b46e-44eb-7eed-81f2-678ae814687b
+        code: r29-ca-fin-g2-p5.procedures-under-gst-registration-invoices-e-way-bil
+        name: "Part I Goods and Services Tax · Procedures under GST: Registration, Invoices, E-way Bill, Accounts, Returns, Payment of Tax"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92187bos-aps5087-final-p5a.pdf"
+      - id: b24766bc-6297-7724-8d09-62d63d18f26a
+        code: r29-ca-fin-g2-p5.refunds
+        name: "Part I Goods and Services Tax · Refunds"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92187bos-aps5087-final-p5a.pdf"
+      - id: a25533ef-3a3c-7efa-82ef-3574296ac8f6
+        code: r29-ca-fin-g2-p5.job-work
+        name: "Part I Goods and Services Tax · Job Work"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92187bos-aps5087-final-p5a.pdf"
+      - id: ca92e842-323b-7a93-8d01-61de6537a387
+        code: r29-ca-fin-g2-p5.liability-to-pay-in-certain-cases
+        name: "Part I Goods and Services Tax · Liability to Pay in Certain Cases"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92187bos-aps5087-final-p5a.pdf"
+      - id: 128a5919-9fb3-7de5-8ace-2ffbc2e62d38
+        code: r29-ca-fin-g2-p5.administration-of-gst-assessment-and-audit
+        name: "Part I Goods and Services Tax · Administration of GST; Assessment and Audit"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92187bos-aps5087-final-p5a.pdf"
+      - id: 88d8d1d9-1cdc-7a38-8b04-28b5af176885
+        code: r29-ca-fin-g2-p5.inspection-search-seizure-and-arrest
+        name: "Part I Goods and Services Tax · Inspection, Search, Seizure and Arrest"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92187bos-aps5087-final-p5a.pdf"
+      - id: 7f2559a2-0c32-7498-8a9d-f0b5fbb6ef83
+        code: r29-ca-fin-g2-p5.demand-and-recovery-offences-and-penalties
+        name: "Part I Goods and Services Tax · Demand and Recovery; Offences and Penalties"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92187bos-aps5087-final-p5a.pdf"
+      - id: 33ef5b60-1fb6-7fc5-8fe4-f42fcfb609d8
+        code: r29-ca-fin-g2-p5.appeals-and-revision
+        name: "Part I Goods and Services Tax · Appeals and Revision"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92187bos-aps5087-final-p5a.pdf"
+      - id: f9f25ae4-d5e4-7c19-8ea0-6d2ad8c101ed
+        code: r29-ca-fin-g2-p5.advance-ruling
+        name: "Part I Goods and Services Tax · Advance Ruling"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92187bos-aps5087-final-p5a.pdf"
+      - id: 274a1860-103b-7331-80ec-6e4ebc816c34
+        code: r29-ca-fin-g2-p5.ethics-under-gst
+        name: "Part I Goods and Services Tax · Ethics under GST"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92187bos-aps5087-final-p5a.pdf"
+      - id: c64fb0e3-a95f-7190-8078-7c2ec18889a9
+        code: r29-ca-fin-g2-p5.other-provisions-of-the-cgst-and-igst-acts
+        name: "Part I Goods and Services Tax · Other Provisions of the CGST and IGST Acts"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92187bos-aps5087-final-p5a.pdf"
+      - id: 08d57ac3-3d7e-75e4-8db0-7da9609e2c60
+        code: r29-ca-fin-g2-p5.c01-customs-law-customs-act-1962-and-customs-tariff-act
+        name: "Part II Customs and FTP · Chapter 1 · Customs Law: Customs Act, 1962 and Customs Tariff Act, 1975"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92187bos-aps5087-final-p5a.pdf"
+      - id: 12a15c9a-be27-78a6-8a8b-a4e33f00746c
+        code: r29-ca-fin-g2-p5.c02-foreign-trade-policy
+        name: "Part II Customs and FTP · Chapter 2 · Foreign Trade Policy"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92187bos-aps5087-final-p5a.pdf"
+
+  - code: r29-ca-fin-g2-p6
+    name: "CA Final · Group 2 · Paper 6 Integrated Business Solutions"
+    exam: ca-final
+    level: advanced
+    source_url: "https://resource.cdn.icai.org/92189bos-aps5087-final-p6.pdf"
+    source_title: "ICAI Prospectus, new scheme of education and training: Final Course Paper 6 Integrated Business Solutions, multidisciplinary case study with strategic management (100 marks)"
+    retrieved_at: "2026-12-04T05:06:56Z"
+    sources:
+      - url: "https://resource.cdn.icai.org/92189bos-aps5087-final-p6.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Final Course Paper 6 Integrated Business Solutions, multidisciplinary case study with strategic management (100 marks)"
+        retrieved_at: "2026-12-04T05:06:56Z"
+    topics:
+      - id: aa9f778f-6ac5-79d0-8c12-67ee3fbde6da
+        code: r29-ca-fin-g2-p6.s01-financial-reporting-integrated-case-study
+        name: "Subject 1 · Financial Reporting (integrated case study)"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92189bos-aps5087-final-p6.pdf"
+      - id: 75e55e06-1d09-7f4c-8df4-828e2cc4e01c
+        code: r29-ca-fin-g2-p6.s02-advanced-financial-management-integrated-case-study
+        name: "Subject 2 · Advanced Financial Management (integrated case study)"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92189bos-aps5087-final-p6.pdf"
+      - id: 49ccb303-b176-7fe7-8563-281af7d0ab31
+        code: r29-ca-fin-g2-p6.s03-advanced-auditing-assurance-and-professional-ethics
+        name: "Subject 3 · Advanced Auditing, Assurance and Professional Ethics (integrated case study)"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92189bos-aps5087-final-p6.pdf"
+      - id: 550999ba-8790-72db-806c-73c677c623e9
+        code: r29-ca-fin-g2-p6.s04-direct-tax-laws-and-international-taxation-integrate
+        name: "Subject 4 · Direct Tax Laws and International Taxation (integrated case study)"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92189bos-aps5087-final-p6.pdf"
+      - id: 2f295f20-a1cc-7c59-89f8-f3834bf7add2
+        code: r29-ca-fin-g2-p6.s05-indirect-tax-laws-integrated-case-study
+        name: "Subject 5 · Indirect Tax Laws (integrated case study)"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92189bos-aps5087-final-p6.pdf"
+      - id: cbe0c7ce-6d3d-7645-83bb-33e6fb1b3bd0
+        code: r29-ca-fin-g2-p6.s06-corporate-and-economic-laws-integrated-case-study
+        name: "Subject 6 · Corporate and Economic Laws (integrated case study)"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92189bos-aps5087-final-p6.pdf"
+      - id: c26eb7c5-8de1-7dcd-84f0-912df8837cfe
+        code: r29-ca-fin-g2-p6.s07-strategic-cost-and-performance-management-integrated
+        name: "Subject 7 · Strategic Cost and Performance Management (integrated case study)"
+        level: advanced
+        source: "https://resource.cdn.icai.org/92189bos-aps5087-final-p6.pdf"
+

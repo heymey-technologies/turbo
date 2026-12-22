@@ -1,0 +1,670 @@
+set: r25-ca-final-b2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 2fab0bd6-534f-7a61-877e-19a8af8bc174
+    difficulty: 2
+    stem: "Under Section 15 of the CGST Act, the value of a supply is the transaction value when:"
+    options:
+      - { id: a, text: "The supplier and recipient are not related and the price is the sole consideration" }
+      - { id: b, text: "The goods are exported" }
+      - { id: c, text: "The supply is made by a government department" }
+      - { id: d, text: "The recipient pays in cash" }
+    correct: a
+    explanation: "Transaction value applies where the price actually paid or payable is the sole consideration and the parties are unrelated."
+  - topic_id: 2fab0bd6-534f-7a61-877e-19a8af8bc174
+    difficulty: 3
+    stem: "Interest or late fee charged by a supplier for delayed payment of consideration is, for GST valuation:"
+    options:
+      - { id: a, text: "Excluded from the value of supply" }
+      - { id: b, text: "Included in the value of supply" }
+      - { id: c, text: "Taxed only if it exceeds ₹10,000" }
+      - { id: d, text: "Allowed as a deduction from the value" }
+    correct: b
+    explanation: "Section 15(2)(d) includes interest, late fee and penalty for delayed payment in the value of supply."
+  - topic_id: 2fab0bd6-534f-7a61-877e-19a8af8bc174
+    difficulty: 3
+    stem: "A discount given after the supply is excluded from the value of supply only if:"
+    options:
+      - { id: a, text: "It is given by cheque" }
+      - { id: b, text: "It is more than 10% of the price" }
+      - { id: c, text: "It is paid within a year" }
+      - { id: d, text: "It was agreed before or at the time of supply, is linked to specific invoices and ITC is reversed by the recipient" }
+    correct: d
+    explanation: "Section 15(3)(b) allows a post-supply discount if an agreement exists before or at the time of supply, it is linked to invoices, and the recipient reverses the proportionate input tax credit."
+  - topic_id: 2fab0bd6-534f-7a61-877e-19a8af8bc174
+    difficulty: 2
+    stem: "Under Section 54 of the CGST Act, an application for refund must be made within what period from the relevant date?"
+    options:
+      - { id: a, text: "Six months" }
+      - { id: b, text: "One year" }
+      - { id: c, text: "Two years" }
+      - { id: d, text: "Three years" }
+    correct: c
+    explanation: "Section 54(1) allows a claim within two years from the relevant date."
+  - topic_id: 2fab0bd6-534f-7a61-877e-19a8af8bc174
+    difficulty: 3
+    stem: "Under Section 54(14), no refund is granted if the amount is less than:"
+    options:
+      - { id: a, text: "₹100" }
+      - { id: b, text: "₹500" }
+      - { id: c, text: "₹1,000" }
+      - { id: d, text: "₹10,000" }
+    correct: c
+    explanation: "A refund of less than ₹1,000 in any case is not granted."
+  - topic_id: 2fab0bd6-534f-7a61-877e-19a8af8bc174
+    difficulty: 3
+    stem: "Interest becomes payable on a delayed GST refund if it is not paid within how many days from the date of receipt of the complete application?"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "45 days" }
+      - { id: c, text: "60 days" }
+      - { id: d, text: "90 days" }
+    correct: c
+    explanation: "Under Section 56, interest is payable if the refund is not granted within 60 days of receiving the application."
+  - topic_id: 2fab0bd6-534f-7a61-877e-19a8af8bc174
+    difficulty: 2
+    stem: "Under the IGST Act, the place of supply of imported goods is the:"
+    options:
+      - { id: a, text: "Location of the supplier abroad" }
+      - { id: b, text: "Port of shipment" }
+      - { id: c, text: "Location of the importer" }
+      - { id: d, text: "Location of the customs office" }
+    correct: c
+    explanation: "Section 11 of the IGST Act makes the importer's location the place of supply for goods imported into India."
+  - topic_id: 2fab0bd6-534f-7a61-877e-19a8af8bc174
+    difficulty: 3
+    stem: "The place of supply of services directly connected with immovable property, such as a hotel stay or architect services, is:"
+    options:
+      - { id: a, text: "The location of the service provider" }
+      - { id: b, text: "The location of the immovable property" }
+      - { id: c, text: "The location of the recipient's head office" }
+      - { id: d, text: "The place where payment is made" }
+    correct: b
+    explanation: "Under Section 12(3) of the IGST Act, the place of supply is where the immovable property is located."
+  - topic_id: 2fab0bd6-534f-7a61-877e-19a8af8bc174
+    difficulty: 3
+    stem: "Which of the following is a zero-rated supply under Section 16 of the IGST Act?"
+    options:
+      - { id: a, text: "Sale of goods within a State" }
+      - { id: b, text: "Supply of exempt goods" }
+      - { id: c, text: "Supply of services to a local customer" }
+      - { id: d, text: "Supply of goods to a Special Economic Zone developer or unit" }
+    correct: d
+    explanation: "Export of goods or services and supply to an SEZ developer or unit are zero-rated."
+  - topic_id: 2fab0bd6-534f-7a61-877e-19a8af8bc174
+    difficulty: 4
+    stem: "Under the CGST Rules, if the value of a supply cannot be found by the earlier valuation methods, the cost method values it at:"
+    options:
+      - { id: a, text: "100% of cost of production or manufacture" }
+      - { id: b, text: "110% of cost of production or manufacture" }
+      - { id: c, text: "120% of cost of production or manufacture" }
+      - { id: d, text: "90% of the price of like goods" }
+    correct: b
+    explanation: "Rule 30 of the CGST Rules provides 110% of the cost of production or manufacture, or cost of acquisition, or cost of provision of service."
+  - topic_id: 2fab0bd6-534f-7a61-877e-19a8af8bc174
+    difficulty: 3
+    stem: "A supplier of services must ordinarily issue an invoice within how many days of the supply?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "15 days" }
+      - { id: c, text: "30 days" }
+      - { id: d, text: "60 days" }
+    correct: c
+    explanation: "Rule 47 requires a tax invoice for services within 30 days of the supply, or 45 days for insurers and banks."
+  - topic_id: 2fab0bd6-534f-7a61-877e-19a8af8bc174
+    difficulty: 3
+    stem: "Under Section 10(1)(a) of the IGST Act, where goods are moved to the recipient by the supplier, the place of supply is:"
+    options:
+      - { id: a, text: "Where the goods are manufactured" }
+      - { id: b, text: "Where the movement of goods terminates for delivery to the recipient" }
+      - { id: c, text: "Where the supplier is registered" }
+      - { id: d, text: "Where the invoice is raised" }
+    correct: b
+    explanation: "When goods move, the place of supply is the location where the movement terminates for delivery."
+  - topic_id: 2fab0bd6-534f-7a61-877e-19a8af8bc174
+    difficulty: 4
+    stem: "An exporter supplies goods under a Letter of Undertaking without paying IGST. How can it recover its accumulated input tax credit?"
+    options:
+      - { id: a, text: "By claiming a refund of unutilised ITC on zero-rated supplies" }
+      - { id: b, text: "By carrying it forward for fifty years" }
+      - { id: c, text: "By adjusting it against income tax" }
+      - { id: d, text: "It cannot be recovered" }
+    correct: a
+    explanation: "Section 16 of the IGST Act lets a zero-rated supplier either pay IGST and claim a refund of it, or export under bond or LUT and claim a refund of unutilised ITC."
+  - topic_id: 2fab0bd6-534f-7a61-877e-19a8af8bc174
+    difficulty: 4
+    stem: "A refund of accumulated input tax credit due to an inverted duty structure arises when:"
+    options:
+      - { id: a, text: "Output tax rate is higher than the input tax rate" }
+      - { id: b, text: "The taxpayer deals only in exempt goods" }
+      - { id: c, text: "Input tax rate on goods and services is higher than the output tax rate" }
+      - { id: d, text: "The taxpayer is in the composition scheme" }
+    correct: c
+    explanation: "An inverted duty structure means tax on inputs exceeds tax on outputs, so credit piles up. Section 54(3) allows refund of that unutilised credit, subject to conditions."
+  - topic_id: 2fab0bd6-534f-7a61-877e-19a8af8bc174
+    difficulty: 3
+    stem: "A composite supply of goods and services is taxed at the rate applicable to:"
+    options:
+      - { id: a, text: "The highest rate among the items" }
+      - { id: b, text: "The average of the rates" }
+      - { id: c, text: "The lowest rate among the items" }
+      - { id: d, text: "The principal supply" }
+    correct: d
+    explanation: "Section 8 says a composite supply is treated as a supply of the principal supply."
+  - topic_id: 2fab0bd6-534f-7a61-877e-19a8af8bc174
+    difficulty: 3
+    stem: "A manufacturer's invoice shows list price ₹50,000, packing charges of ₹2,000 billed separately and a trade discount of ₹3,000 given on the invoice before supply. The value of supply is:"
+    options:
+      - { id: a, text: "₹47,000" }
+      - { id: b, text: "₹49,000" }
+      - { id: c, text: "₹50,000" }
+      - { id: d, text: "₹52,000" }
+    correct: b
+    explanation: "Packing charges are included and a discount recorded on the invoice before supply is excluded. 50,000 + 2,000 − 3,000 = ₹49,000."
+  - topic_id: 2fab0bd6-534f-7a61-877e-19a8af8bc174
+    difficulty: 3
+    stem: "Under Section 12 of the CGST Act, the time of supply of goods is the earlier of which pair of dates?"
+    options:
+      - { id: a, text: "Date of order and date of delivery" }
+      - { id: b, text: "Date of invoice or last date by which it should be issued, and date of receiving payment" }
+      - { id: c, text: "Date of contract and date of dispatch" }
+      - { id: d, text: "Date of dispatch and date of audit" }
+    correct: b
+    explanation: "Time of supply of goods under the forward charge is the earlier of the invoice date (or due date of invoice) and the date the supplier receives payment."
+
+  - topic_id: a8b1d642-7f62-7b2f-8cc8-2ea1a3cbc029
+    difficulty: 1
+    stem: "In which year was the Customs Act, which governs levy and collection of customs duty in India, enacted?"
+    options:
+      - { id: a, text: "1947" }
+      - { id: b, text: "1956" }
+      - { id: c, text: "1962" }
+      - { id: d, text: "1991" }
+    correct: c
+    explanation: "The Customs Act is the Customs Act, 1962."
+  - topic_id: a8b1d642-7f62-7b2f-8cc8-2ea1a3cbc029
+    difficulty: 2
+    stem: "An importer files which document to declare goods on import under the Customs Act?"
+    options:
+      - { id: a, text: "Shipping bill" }
+      - { id: b, text: "Bill of entry" }
+      - { id: c, text: "Bill of lading only" }
+      - { id: d, text: "Airway bill only" }
+    correct: b
+    explanation: "A bill of entry is filed on import under Section 46. An exporter files a shipping bill under Section 50."
+  - topic_id: a8b1d642-7f62-7b2f-8cc8-2ea1a3cbc029
+    difficulty: 2
+    stem: "Valuation of imported goods for customs duty is governed by which Section of the Customs Act?"
+    options:
+      - { id: a, text: "Section 12" }
+      - { id: b, text: "Section 14" }
+      - { id: c, text: "Section 46" }
+      - { id: d, text: "Section 111" }
+    correct: b
+    explanation: "Section 14 provides that the value is the transaction value, determined under the Customs Valuation Rules, 2007."
+  - topic_id: a8b1d642-7f62-7b2f-8cc8-2ea1a3cbc029
+    difficulty: 3
+    stem: "If transaction value of imported goods cannot be accepted, the next method under the 2007 Valuation Rules is the transaction value of:"
+    options:
+      - { id: a, text: "Identical goods" }
+      - { id: b, text: "Computed value" }
+      - { id: c, text: "Deductive value" }
+      - { id: d, text: "Residual method" }
+    correct: a
+    explanation: "After transaction value (Rule 3), the sequence is identical goods (Rule 4), similar goods (Rule 5), deductive (Rule 7), computed (Rule 8), and residual (Rule 9)."
+  - topic_id: a8b1d642-7f62-7b2f-8cc8-2ea1a3cbc029
+    difficulty: 3
+    stem: "Anti-dumping duty is imposed under which Section of the Customs Tariff Act, 1975?"
+    options:
+      - { id: a, text: "Section 8B" }
+      - { id: b, text: "Section 9" }
+      - { id: c, text: "Section 9A" }
+      - { id: d, text: "Section 3" }
+    correct: c
+    explanation: "Section 9A deals with anti-dumping duty. Section 9 is countervailing duty and Section 8B is safeguard duty."
+  - topic_id: a8b1d642-7f62-7b2f-8cc8-2ea1a3cbc029
+    difficulty: 3
+    stem: "Countervailing duty under Section 9 of the Customs Tariff Act is meant to offset:"
+    options:
+      - { id: a, text: "Dumping by a foreign exporter" }
+      - { id: b, text: "A sudden surge in imports" }
+      - { id: c, text: "Currency fluctuation" }
+      - { id: d, text: "Subsidies given by the exporting country" }
+    correct: d
+    explanation: "Countervailing duty offsets subsidies given to goods in the exporting country. Dumping is addressed by anti-dumping duty."
+  - topic_id: a8b1d642-7f62-7b2f-8cc8-2ea1a3cbc029
+    difficulty: 3
+    stem: "Safeguard duty under Section 8B of the Customs Tariff Act is imposed when:"
+    options:
+      - { id: a, text: "Imports surge in such quantities as to cause or threaten serious injury to domestic industry" }
+      - { id: b, text: "Goods are imported without a licence" }
+      - { id: c, text: "Goods are exported to a sanctioned country" }
+      - { id: d, text: "The importer delays payment" }
+    correct: a
+    explanation: "Safeguard duty is a temporary measure against increased imports that seriously injure or threaten domestic producers."
+  - topic_id: a8b1d642-7f62-7b2f-8cc8-2ea1a3cbc029
+    difficulty: 2
+    stem: "The Importer Exporter Code (IEC) is issued by:"
+    options:
+      - { id: a, text: "Directorate General of Foreign Trade" }
+      - { id: b, text: "Reserve Bank of India" }
+      - { id: c, text: "Central Board of Indirect Taxes and Customs" }
+      - { id: d, text: "Ministry of Finance directly" }
+    correct: a
+    explanation: "The DGFT issues the IEC, a 10-character code needed for import or export of goods or services in most cases."
+  - topic_id: a8b1d642-7f62-7b2f-8cc8-2ea1a3cbc029
+    difficulty: 2
+    stem: "Which Act governs India's Foreign Trade Policy and empowers the DGFT?"
+    options:
+      - { id: a, text: "Foreign Exchange Management Act, 1999" }
+      - { id: b, text: "Customs Act, 1962" }
+      - { id: c, text: "Foreign Trade (Development and Regulation) Act, 1992" }
+      - { id: d, text: "SEZ Act, 2005" }
+    correct: c
+    explanation: "The Foreign Trade (Development and Regulation) Act, 1992 provides for development and regulation of foreign trade and empowers the Central Government to frame the policy."
+  - topic_id: a8b1d642-7f62-7b2f-8cc8-2ea1a3cbc029
+    difficulty: 3
+    stem: "Under the EPCG scheme, an importer of capital goods can import at zero customs duty subject to:"
+    options:
+      - { id: a, text: "Paying duty after one year" }
+      - { id: b, text: "An export obligation fixed on the duty saved" }
+      - { id: c, text: "Selling the goods in India within a year" }
+      - { id: d, text: "Obtaining a refund of GST" }
+    correct: b
+    explanation: "Under the Export Promotion Capital Goods scheme, the duty-free import is linked to an export obligation, a multiple of the duty saved, to be met in a given period."
+  - topic_id: a8b1d642-7f62-7b2f-8cc8-2ea1a3cbc029
+    difficulty: 3
+    stem: "The Advance Authorisation scheme allows:"
+    options:
+      - { id: a, text: "Duty-free import of inputs that are physically incorporated in the export product" }
+      - { id: b, text: "Duty-free import of any goods for local sale" }
+      - { id: c, text: "Advance payment of export incentives" }
+      - { id: d, text: "Refund of customs duty on all imports" }
+    correct: a
+    explanation: "Advance Authorisation permits duty-free import of inputs used in making export goods, subject to an export obligation."
+  - topic_id: a8b1d642-7f62-7b2f-8cc8-2ea1a3cbc029
+    difficulty: 4
+    stem: "Section 75 of the Customs Act provides for drawback on:"
+    options:
+      - { id: a, text: "Goods re-exported after being imported" }
+      - { id: b, text: "Imported materials used in the manufacture of goods that are exported" }
+      - { id: c, text: "Goods destroyed in warehouse" }
+      - { id: d, text: "Goods confiscated by customs" }
+    correct: b
+    explanation: "Section 75 relates to drawback on imported materials used in manufacturing exported goods. Section 74 deals with drawback on re-export of imported goods."
+  - topic_id: a8b1d642-7f62-7b2f-8cc8-2ea1a3cbc029
+    difficulty: 4
+    stem: "Under Section 27 of the Customs Act, a refund of duty should ordinarily be applied for within:"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "6 months" }
+      - { id: c, text: "One year from the date of payment" }
+      - { id: d, text: "Five years" }
+    correct: c
+    explanation: "Section 27 allows a refund claim within one year of the date of payment of duty (or interest)."
+  - topic_id: a8b1d642-7f62-7b2f-8cc8-2ea1a3cbc029
+    difficulty: 4
+    stem: "Under Section 28, the extended period for demand of duty not levied because of fraud, collusion or wilful misstatement is:"
+    options:
+      - { id: a, text: "One year" }
+      - { id: b, text: "Two years" }
+      - { id: c, text: "Three years" }
+      - { id: d, text: "Five years" }
+    correct: d
+    explanation: "The normal period is two years; where short levy arises from fraud, collusion or wilful misstatement or suppression, the period is five years."
+  - topic_id: a8b1d642-7f62-7b2f-8cc8-2ea1a3cbc029
+    difficulty: 3
+    stem: "Section 111 of the Customs Act lists the cases in which:"
+    options:
+      - { id: a, text: "Goods are exempt from duty" }
+      - { id: b, text: "Imported goods are liable to confiscation" }
+      - { id: c, text: "Duty drawback is allowed" }
+      - { id: d, text: "A bill of entry may be amended" }
+    correct: b
+    explanation: "Section 111 lists improperly imported goods liable to confiscation. Section 112 provides the penalty."
+  - topic_id: a8b1d642-7f62-7b2f-8cc8-2ea1a3cbc029
+    difficulty: 3
+    stem: "Under the Special Economic Zones Act, 2005, a SEZ is treated for trade operations, duties and tariffs as:"
+    options:
+      - { id: a, text: "Part of the domestic tariff area" }
+      - { id: b, text: "A bonded warehouse" }
+      - { id: c, text: "Foreign territory" }
+      - { id: d, text: "A free port only for exports" }
+    correct: c
+    explanation: "A SEZ is deemed foreign territory for the purposes of trade operations, duties and tariffs. Supplies from the domestic tariff area to a SEZ are treated as exports."
+  - topic_id: a8b1d642-7f62-7b2f-8cc8-2ea1a3cbc029
+    difficulty: 2
+    stem: "Under Section 17 of the Customs Act, assessment of duty on imported goods is done by:"
+    options:
+      - { id: a, text: "The proper officer only, always" }
+      - { id: b, text: "The importer or exporter by self-assessment, with the proper officer verifying where needed" }
+      - { id: c, text: "A chartered accountant" }
+      - { id: d, text: "The Director General of Foreign Trade" }
+    correct: b
+    explanation: "Under Section 17, the importer or exporter self-assesses the duty. The proper officer may verify the assessment and reassess it where necessary."
+
+  - topic_id: 21025f8c-7291-7dc7-8800-bdec8ae43292
+    difficulty: 3
+    stem: "A company has NOPAT of ₹600 lakh, capital employed of ₹4,000 lakh and a cost of capital of 12%. Its economic value added is:"
+    options:
+      - { id: a, text: "₹120 lakh" }
+      - { id: b, text: "₹480 lakh" }
+      - { id: c, text: "₹600 lakh" }
+      - { id: d, text: "₹720 lakh" }
+    correct: a
+    explanation: "Capital charge = 12% × 4,000 = ₹480 lakh. EVA = 600 − 480 = ₹120 lakh."
+  - topic_id: 21025f8c-7291-7dc7-8800-bdec8ae43292
+    difficulty: 3
+    stem: "Sales are ₹10,00,000, variable costs ₹6,00,000 and fixed costs ₹2,50,000. The break-even sales are:"
+    options:
+      - { id: a, text: "₹4,16,667" }
+      - { id: b, text: "₹6,25,000" }
+      - { id: c, text: "₹5,00,000" }
+      - { id: d, text: "₹8,33,333" }
+    correct: b
+    explanation: "Contribution ratio = 4,00,000 / 10,00,000 = 40%. Break-even sales = 2,50,000 / 0.40 = ₹6,25,000."
+  - topic_id: 21025f8c-7291-7dc7-8800-bdec8ae43292
+    difficulty: 2
+    stem: "Current assets are ₹4,50,000 and current liabilities ₹3,00,000. The current ratio is:"
+    options:
+      - { id: a, text: "0.67" }
+      - { id: b, text: "1.33" }
+      - { id: c, text: "1.50" }
+      - { id: d, text: "2.00" }
+    correct: c
+    explanation: "Current ratio = 4,50,000 / 3,00,000 = 1.5."
+  - topic_id: 21025f8c-7291-7dc7-8800-bdec8ae43292
+    difficulty: 2
+    stem: "In the five-step model of Ind AS 115, the first step is to:"
+    options:
+      - { id: a, text: "Recognise revenue when a performance obligation is satisfied" }
+      - { id: b, text: "Allocate the transaction price" }
+      - { id: c, text: "Determine the transaction price" }
+      - { id: d, text: "Identify the contract with the customer" }
+    correct: d
+    explanation: "The five steps are: identify the contract, identify performance obligations, determine the price, allocate the price, and recognise revenue."
+  - topic_id: 21025f8c-7291-7dc7-8800-bdec8ae43292
+    difficulty: 2
+    stem: "In answering a case study, after identifying the issue, the best next step is to:"
+    options:
+      - { id: a, text: "State the relevant provision or standard, apply it to the facts, then conclude" }
+      - { id: b, text: "Copy the facts again in full" }
+      - { id: c, text: "Give a conclusion without any reasoning" }
+      - { id: d, text: "Skip to the next question" }
+    correct: a
+    explanation: "A good case answer follows issue, rule, application and conclusion, so that every mark-earning point is visible."
+  - topic_id: 21025f8c-7291-7dc7-8800-bdec8ae43292
+    difficulty: 2
+    stem: "EBIT is ₹9,00,000 and interest is ₹3,00,000. The interest coverage ratio is:"
+    options:
+      - { id: a, text: "2 times" }
+      - { id: b, text: "3 times" }
+      - { id: c, text: "4 times" }
+      - { id: d, text: "6 times" }
+    correct: b
+    explanation: "Interest cover = EBIT / interest = 9,00,000 / 3,00,000 = 3 times."
+  - topic_id: 21025f8c-7291-7dc7-8800-bdec8ae43292
+    difficulty: 3
+    stem: "Under Section 17(5) of the CGST Act, input tax credit on motor vehicles for transport of persons with seating capacity of not more than thirteen is generally:"
+    options:
+      - { id: a, text: "Always allowed" }
+      - { id: b, text: "Allowed at half the rate" }
+      - { id: c, text: "Blocked, except for specified uses such as further supply, transport of passengers or training" }
+      - { id: d, text: "Allowed only to individuals" }
+    correct: c
+    explanation: "Section 17(5)(a) blocks credit on such vehicles, except where they are used for further supply of vehicles, transportation of passengers, or driving training."
+  - topic_id: 21025f8c-7291-7dc7-8800-bdec8ae43292
+    difficulty: 3
+    stem: "The National Financial Reporting Authority was constituted under which Section of the Companies Act, 2013?"
+    options:
+      - { id: a, text: "Section 129" }
+      - { id: b, text: "Section 132" }
+      - { id: c, text: "Section 139" }
+      - { id: d, text: "Section 143" }
+    correct: b
+    explanation: "Section 132 provides for the constitution of NFRA, which oversees auditing and accounting standards and the quality of audits."
+  - topic_id: 21025f8c-7291-7dc7-8800-bdec8ae43292
+    difficulty: 4
+    stem: "A project costs ₹1,00,000 and yields ₹60,000 at the end of each of two years. At a 10% discount rate, the NPV is about:"
+    options:
+      - { id: a, text: "−₹4,132" }
+      - { id: b, text: "₹20,000" }
+      - { id: c, text: "₹10,000" }
+      - { id: d, text: "₹4,132" }
+    correct: d
+    explanation: "The annuity factor for 2 years at 10% is 0.9091 + 0.8264 = 1.7355. PV = 60,000 × 1.7355 = ₹1,04,132. NPV = ₹4,132."
+  - topic_id: 21025f8c-7291-7dc7-8800-bdec8ae43292
+    difficulty: 2
+    stem: "EBIT is ₹3,60,000 and capital employed is ₹24,00,000. The return on capital employed (ROCE) is:"
+    options:
+      - { id: a, text: "10%" }
+      - { id: b, text: "12%" }
+      - { id: c, text: "15%" }
+      - { id: d, text: "18%" }
+    correct: c
+    explanation: "ROCE = EBIT / capital employed = 3,60,000 / 24,00,000 = 15%."
+  - topic_id: 21025f8c-7291-7dc7-8800-bdec8ae43292
+    difficulty: 3
+    stem: "Fixed costs are ₹1,20,000, the selling price is ₹50 per unit and variable cost is ₹30 per unit. The break-even point in units is:"
+    options:
+      - { id: a, text: "2,400" }
+      - { id: b, text: "4,000" }
+      - { id: c, text: "6,000" }
+      - { id: d, text: "1,50,000" }
+    correct: c
+    explanation: "Contribution per unit = 50 − 30 = ₹20. Break-even = 1,20,000 / 20 = 6,000 units."
+  - topic_id: 21025f8c-7291-7dc7-8800-bdec8ae43292
+    difficulty: 3
+    stem: "Sales are ₹8,00,000 and break-even sales are ₹5,00,000. The margin of safety as a percentage of sales is:"
+    options:
+      - { id: a, text: "37.5%" }
+      - { id: b, text: "62.5%" }
+      - { id: c, text: "60%" }
+      - { id: d, text: "40%" }
+    correct: a
+    explanation: "Margin of safety = 8,00,000 − 5,00,000 = ₹3,00,000, which is 3,00,000 / 8,00,000 = 37.5% of sales."
+  - topic_id: 21025f8c-7291-7dc7-8800-bdec8ae43292
+    difficulty: 2
+    stem: "Debt is ₹6,00,000 and equity is ₹4,00,000. The debt-equity ratio is:"
+    options:
+      - { id: a, text: "0.67" }
+      - { id: b, text: "1.50" }
+      - { id: c, text: "0.60" }
+      - { id: d, text: "2.50" }
+    correct: b
+    explanation: "Debt-equity ratio = 6,00,000 / 4,00,000 = 1.5."
+  - topic_id: 21025f8c-7291-7dc7-8800-bdec8ae43292
+    difficulty: 3
+    stem: "Profit after tax is ₹12,00,000, preference dividend is ₹2,00,000 and there are 5,00,000 equity shares. Earnings per share is:"
+    options:
+      - { id: a, text: "₹2.00" }
+      - { id: b, text: "₹2.40" }
+      - { id: c, text: "₹2.80" }
+      - { id: d, text: "₹10.00" }
+    correct: a
+    explanation: "Earnings for equity = 12,00,000 − 2,00,000 = ₹10,00,000. EPS = 10,00,000 / 5,00,000 = ₹2."
+  - topic_id: 21025f8c-7291-7dc7-8800-bdec8ae43292
+    difficulty: 2
+    stem: "Sales are ₹5,00,000 and cost of goods sold is ₹3,50,000. The gross profit ratio is:"
+    options:
+      - { id: a, text: "70%" }
+      - { id: b, text: "30%" }
+      - { id: c, text: "35%" }
+      - { id: d, text: "42.9%" }
+    correct: b
+    explanation: "Gross profit = 1,50,000. Ratio = 1,50,000 / 5,00,000 = 30%."
+  - topic_id: 21025f8c-7291-7dc7-8800-bdec8ae43292
+    difficulty: 3
+    stem: "Cost of goods sold is ₹6,00,000 and average inventory is ₹1,00,000. The inventory turnover ratio is:"
+    options:
+      - { id: a, text: "0.17 times" }
+      - { id: b, text: "5 times" }
+      - { id: c, text: "7 times" }
+      - { id: d, text: "6 times" }
+    correct: d
+    explanation: "Inventory turnover = COGS / average inventory = 6,00,000 / 1,00,000 = 6 times."
+
+  - topic_id: 0bf0ad9b-661b-73da-86c0-692e51367ae1
+    difficulty: 2
+    stem: "In the BCG matrix, a business unit with high market share in a low-growth market is called a:"
+    options:
+      - { id: a, text: "Star" }
+      - { id: b, text: "Question mark" }
+      - { id: c, text: "Dog" }
+      - { id: d, text: "Cash cow" }
+    correct: d
+    explanation: "Cash cows hold high share in mature, slow-growing markets and generate more cash than they need."
+  - topic_id: 0bf0ad9b-661b-73da-86c0-692e51367ae1
+    difficulty: 2
+    stem: "In the BCG matrix, a unit with low market share in a high-growth market is a:"
+    options:
+      - { id: a, text: "Question mark" }
+      - { id: b, text: "Cash cow" }
+      - { id: c, text: "Dog" }
+      - { id: d, text: "Star" }
+    correct: a
+    explanation: "Such units need heavy investment and their future is uncertain, so they are called question marks."
+  - topic_id: 0bf0ad9b-661b-73da-86c0-692e51367ae1
+    difficulty: 1
+    stem: "Which of the following are Porter's three generic strategies?"
+    options:
+      - { id: a, text: "Growth, stability and retrenchment" }
+      - { id: b, text: "Cost leadership, differentiation and focus" }
+      - { id: c, text: "Penetration, development and diversification" }
+      - { id: d, text: "Stars, cows and dogs" }
+    correct: b
+    explanation: "Porter's generic strategies are cost leadership, differentiation and focus. The other options come from other frameworks."
+  - topic_id: 0bf0ad9b-661b-73da-86c0-692e51367ae1
+    difficulty: 2
+    stem: "Which set lists the four perspectives of the Balanced Scorecard?"
+    options:
+      - { id: a, text: "Financial, customer, internal business process, learning and growth" }
+      - { id: b, text: "Price, product, place, promotion" }
+      - { id: c, text: "Strengths, weaknesses, opportunities, threats" }
+      - { id: d, text: "Political, economic, social, technological" }
+    correct: a
+    explanation: "Kaplan and Norton's scorecard uses financial, customer, internal process, and learning and growth perspectives."
+  - topic_id: 0bf0ad9b-661b-73da-86c0-692e51367ae1
+    difficulty: 2
+    stem: "In Ansoff's matrix, selling existing products in existing markets to gain more share is:"
+    options:
+      - { id: a, text: "Product development" }
+      - { id: b, text: "Market development" }
+      - { id: c, text: "Market penetration" }
+      - { id: d, text: "Diversification" }
+    correct: c
+    explanation: "Market penetration pushes existing products in existing markets."
+  - topic_id: 0bf0ad9b-661b-73da-86c0-692e51367ae1
+    difficulty: 2
+    stem: "In Ansoff's matrix, new products sold in new markets is called:"
+    options:
+      - { id: a, text: "Diversification" }
+      - { id: b, text: "Market penetration" }
+      - { id: c, text: "Market development" }
+      - { id: d, text: "Product development" }
+    correct: a
+    explanation: "Diversification is the riskiest quadrant because both the product and the market are new."
+  - topic_id: 0bf0ad9b-661b-73da-86c0-692e51367ae1
+    difficulty: 3
+    stem: "A firm is financed 60% by equity costing 15% and 40% by debt with an after-tax cost of 7.5%. Its WACC is:"
+    options:
+      - { id: a, text: "10.5%" }
+      - { id: b, text: "11.25%" }
+      - { id: c, text: "12.0%" }
+      - { id: d, text: "13.5%" }
+    correct: c
+    explanation: "WACC = 0.60 × 15% + 0.40 × 7.5% = 9% + 3% = 12%."
+  - topic_id: 0bf0ad9b-661b-73da-86c0-692e51367ae1
+    difficulty: 3
+    stem: "The risk-free rate is 6%, the market return is 11% and beta is 1.2. The cost of equity under CAPM is:"
+    options:
+      - { id: a, text: "11.0%" }
+      - { id: b, text: "12.0%" }
+      - { id: c, text: "13.2%" }
+      - { id: d, text: "17.0%" }
+    correct: b
+    explanation: "Ke = 6% + 1.2 × (11% − 6%) = 6% + 6% = 12%."
+  - topic_id: 0bf0ad9b-661b-73da-86c0-692e51367ae1
+    difficulty: 2
+    stem: "Debt carries a pre-tax interest rate of 10% and the tax rate is 30%. The post-tax cost of debt is:"
+    options:
+      - { id: a, text: "3%" }
+      - { id: b, text: "7%" }
+      - { id: c, text: "10%" }
+      - { id: d, text: "13%" }
+    correct: b
+    explanation: "Interest on debt is tax deductible, so the tax shield cuts the cost: 10% × (1 − 0.30) = 7%. Quoting 10% would ignore the tax saving, and 3% is only the tax saved."
+  - topic_id: 0bf0ad9b-661b-73da-86c0-692e51367ae1
+    difficulty: 3
+    stem: "Market value added (MVA) is defined as:"
+    options:
+      - { id: a, text: "Net profit minus dividends" }
+      - { id: b, text: "Market value of the firm minus the capital invested in it" }
+      - { id: c, text: "Sales minus cost of goods sold" }
+      - { id: d, text: "Book value of equity minus debt" }
+    correct: b
+    explanation: "MVA shows the wealth created for investors: the market value of the firm less the capital contributed by investors."
+  - topic_id: 0bf0ad9b-661b-73da-86c0-692e51367ae1
+    difficulty: 2
+    stem: "Which of the following is NOT one of Porter's five forces?"
+    options:
+      - { id: a, text: "Threat of substitutes" }
+      - { id: b, text: "Bargaining power of buyers" }
+      - { id: c, text: "Training budget of employees" }
+      - { id: d, text: "Threat of new entrants" }
+    correct: c
+    explanation: "The five forces are rivalry, new entrants, substitutes, buyer power and supplier power. A training budget is an internal matter."
+  - topic_id: 0bf0ad9b-661b-73da-86c0-692e51367ae1
+    difficulty: 3
+    stem: "In Porter's value chain, which of the following is a support activity?"
+    options:
+      - { id: a, text: "Inbound logistics" }
+      - { id: b, text: "Procurement" }
+      - { id: c, text: "Operations" }
+      - { id: d, text: "Marketing and sales" }
+    correct: b
+    explanation: "Primary activities are inbound logistics, operations, outbound logistics, marketing and sales, and service. Procurement, technology, HR and infrastructure are support activities."
+  - topic_id: 0bf0ad9b-661b-73da-86c0-692e51367ae1
+    difficulty: 3
+    stem: "A firm has return on equity of 15% and pays out 40% of earnings. Its sustainable growth rate is:"
+    options:
+      - { id: a, text: "6%" }
+      - { id: b, text: "9%" }
+      - { id: c, text: "15%" }
+      - { id: d, text: "25%" }
+    correct: b
+    explanation: "Retention = 60%. Growth = ROE × retention = 15% × 0.60 = 9%."
+  - topic_id: 0bf0ad9b-661b-73da-86c0-692e51367ae1
+    difficulty: 2
+    stem: "An investment of ₹3,00,000 returns ₹75,000 of cash every year. The payback period is:"
+    options:
+      - { id: a, text: "3 years" }
+      - { id: b, text: "5 years" }
+      - { id: c, text: "6 years" }
+      - { id: d, text: "4 years" }
+    correct: d
+    explanation: "Payback is the time needed for cumulative cash inflows to recover the outlay. With equal yearly inflows, ₹3,00,000 ÷ ₹75,000 = 4 years."
+  - topic_id: 0bf0ad9b-661b-73da-86c0-692e51367ae1
+    difficulty: 3
+    stem: "Present value of inflows is ₹1,20,000 and the initial outlay is ₹1,00,000. The profitability index is:"
+    options:
+      - { id: a, text: "0.83" }
+      - { id: b, text: "1.20" }
+      - { id: c, text: "0.20" }
+      - { id: d, text: "20,000" }
+    correct: b
+    explanation: "PI = PV of inflows / initial outlay = 1,20,000 / 1,00,000 = 1.2."
+  - topic_id: 0bf0ad9b-661b-73da-86c0-692e51367ae1
+    difficulty: 4
+    stem: "Next year's dividend is ₹6, the required return is 12% and dividends grow at 6% forever. The share value by the Gordon model is:"
+    options:
+      - { id: a, text: "₹50" }
+      - { id: b, text: "₹100" }
+      - { id: c, text: "₹106" }
+      - { id: d, text: "₹33.33" }
+    correct: b
+    explanation: "P0 = D1 / (ke − g) = 6 / (0.12 − 0.06) = ₹100."

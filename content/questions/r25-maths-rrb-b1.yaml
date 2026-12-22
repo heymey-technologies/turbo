@@ -1,0 +1,807 @@
+set: r25-maths-rrb-b1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 198ca9e8-d786-7779-8bab-7c3f1c81ec19
+    difficulty: 1
+    stem: "Find the limit of sin(3x)/x as x → 0."
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "3" }
+      - { id: c, text: "1/3" }
+      - { id: d, text: "0" }
+    correct: b
+    explanation: "sin(3x)/x = 3 × sin(3x)/(3x). As x → 0, sin(3x)/(3x) → 1, so the limit is 3."
+  - topic_id: 198ca9e8-d786-7779-8bab-7c3f1c81ec19
+    difficulty: 1
+    stem: "Find the limit of (x² − 4)/(x − 2) as x → 2."
+    options:
+      - { id: a, text: "0" }
+      - { id: b, text: "2" }
+      - { id: c, text: "4" }
+      - { id: d, text: "The limit does not exist" }
+    correct: c
+    explanation: "For x ≠ 2, (x² − 4)/(x − 2) = x + 2. As x → 2 this tends to 4."
+  - topic_id: 198ca9e8-d786-7779-8bab-7c3f1c81ec19
+    difficulty: 2
+    stem: "Find the limit of (3x² + 2x)/(5x² − 1) as x → ∞."
+    options:
+      - { id: a, text: "3/5" }
+      - { id: b, text: "0" }
+      - { id: c, text: "∞" }
+      - { id: d, text: "2/5" }
+    correct: a
+    explanation: "Divide numerator and denominator by x². The terms 2/x and 1/x² vanish, leaving 3/5."
+  - topic_id: 198ca9e8-d786-7779-8bab-7c3f1c81ec19
+    difficulty: 2
+    stem: "Find the limit of (1 − cos x)/x² as x → 0."
+    options:
+      - { id: a, text: "0" }
+      - { id: b, text: "1" }
+      - { id: c, text: "2" }
+      - { id: d, text: "1/2" }
+    correct: d
+    explanation: "1 − cos x = 2 sin²(x/2). So the expression is 2 sin²(x/2)/x² = (1/2) × (sin(x/2)/(x/2))², which tends to 1/2."
+  - topic_id: 198ca9e8-d786-7779-8bab-7c3f1c81ec19
+    difficulty: 1
+    stem: "Find the limit of (eˣ − 1)/x as x → 0."
+    options:
+      - { id: a, text: "0" }
+      - { id: b, text: "1" }
+      - { id: c, text: "e" }
+      - { id: d, text: "∞" }
+    correct: b
+    explanation: "This is the standard limit of (eˣ − 1)/x, which equals 1 (it is the derivative of eˣ at 0)."
+  - topic_id: 198ca9e8-d786-7779-8bab-7c3f1c81ec19
+    difficulty: 3
+    stem: "The function f(x) = (x² − 9)/(x − 3) for x ≠ 3 and f(3) = k is continuous at x = 3. Find k."
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "3" }
+      - { id: c, text: "9" }
+      - { id: d, text: "0" }
+    correct: a
+    explanation: "For x ≠ 3, f(x) = x + 3, so the limit at 3 is 6. Continuity needs f(3) to equal the limit, so k = 6."
+  - topic_id: 198ca9e8-d786-7779-8bab-7c3f1c81ec19
+    difficulty: 3
+    stem: "Find the limit of tan(2x)/sin(5x) as x → 0."
+    options:
+      - { id: a, text: "5/2" }
+      - { id: b, text: "1" }
+      - { id: c, text: "2/5" }
+      - { id: d, text: "0" }
+    correct: c
+    explanation: "tan(2x) ≈ 2x and sin(5x) ≈ 5x for small x, so the ratio tends to 2/5."
+  - topic_id: 198ca9e8-d786-7779-8bab-7c3f1c81ec19
+    difficulty: 3
+    stem: "Find the limit of (1 + 2/x)ˣ as x → ∞."
+    options:
+      - { id: a, text: "e" }
+      - { id: b, text: "2e" }
+      - { id: c, text: "1" }
+      - { id: d, text: "e²" }
+    correct: d
+    explanation: "Since (1 + a/x)ˣ → eᵃ as x → ∞, with a = 2 the limit is e²."
+  - topic_id: 198ca9e8-d786-7779-8bab-7c3f1c81ec19
+    difficulty: 4
+    stem: "Find the limit of (√(1 + x) − 1)/x as x → 0."
+    options:
+      - { id: a, text: "1/2" }
+      - { id: b, text: "1" }
+      - { id: c, text: "2" }
+      - { id: d, text: "0" }
+    correct: a
+    explanation: "Multiply by the conjugate: (1 + x − 1)/(x(√(1 + x) + 1)) = 1/(√(1 + x) + 1), which tends to 1/2."
+  - topic_id: 198ca9e8-d786-7779-8bab-7c3f1c81ec19
+    difficulty: 5
+    stem: "Find the limit of (sin x − x)/x³ as x → 0."
+    options:
+      - { id: a, text: "1/6" }
+      - { id: b, text: "−1/6" }
+      - { id: c, text: "1/3" }
+      - { id: d, text: "−1/3" }
+    correct: b
+    explanation: "The series sin x = x − x³/6 + ... gives sin x − x ≈ −x³/6, so dividing by x³ gives −1/6."
+  - topic_id: 2297c441-17bc-798e-83f0-19c3347c7d39
+    difficulty: 1
+    stem: "Find the value of d/dx (x³ − 4x) at x = 2."
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "12" }
+      - { id: c, text: "4" }
+      - { id: d, text: "2" }
+    correct: a
+    explanation: "The derivative is 3x² − 4. At x = 2 it is 12 − 4 = 8."
+  - topic_id: 2297c441-17bc-798e-83f0-19c3347c7d39
+    difficulty: 2
+    stem: "Find d/dx (eˣ sin x)."
+    options:
+      - { id: a, text: "eˣ cos x" }
+      - { id: b, text: "eˣ (sin x + cos x)" }
+      - { id: c, text: "eˣ (sin x − cos x)" }
+      - { id: d, text: "−eˣ cos x" }
+    correct: b
+    explanation: "By the product rule: eˣ sin x + eˣ cos x = eˣ (sin x + cos x)."
+  - topic_id: 2297c441-17bc-798e-83f0-19c3347c7d39
+    difficulty: 2
+    stem: "Find d/dx [ln(x² + 1)]."
+    options:
+      - { id: a, text: "1/(x² + 1)" }
+      - { id: b, text: "x/(x² + 1)" }
+      - { id: c, text: "2x/(x² + 1)" }
+      - { id: d, text: "2x" }
+    correct: c
+    explanation: "Chain rule: (1/(x² + 1)) × 2x = 2x/(x² + 1)."
+  - topic_id: 2297c441-17bc-798e-83f0-19c3347c7d39
+    difficulty: 4
+    stem: "If y = xˣ for x > 0, find dy/dx at x = 1."
+    options:
+      - { id: a, text: "0" }
+      - { id: b, text: "e" }
+      - { id: c, text: "1" }
+      - { id: d, text: "2" }
+    correct: c
+    explanation: "Taking logs, ln y = x ln x, so dy/dx = xˣ (ln x + 1). At x = 1 this is 1 × (0 + 1) = 1."
+  - topic_id: 2297c441-17bc-798e-83f0-19c3347c7d39
+    difficulty: 1
+    stem: "Find d/dx (tan⁻¹ x)."
+    options:
+      - { id: a, text: "1/(1 + x²)" }
+      - { id: b, text: "−1/(1 + x²)" }
+      - { id: c, text: "1/√(1 − x²)" }
+      - { id: d, text: "x/(1 + x²)" }
+    correct: a
+    explanation: "The standard result is d/dx (tan⁻¹ x) = 1/(1 + x²). The expression 1/√(1 − x²) belongs to sin⁻¹ x."
+  - topic_id: 2297c441-17bc-798e-83f0-19c3347c7d39
+    difficulty: 3
+    stem: "For the curve x² + y² = 25, find dy/dx at the point (3, 4)."
+    options:
+      - { id: a, text: "3/4" }
+      - { id: b, text: "4/3" }
+      - { id: c, text: "−4/3" }
+      - { id: d, text: "−3/4" }
+    correct: d
+    explanation: "Differentiating, 2x + 2y (dy/dx) = 0, so dy/dx = −x/y = −3/4."
+  - topic_id: 2297c441-17bc-798e-83f0-19c3347c7d39
+    difficulty: 2
+    stem: "Find d/dx [sin(x²)]."
+    options:
+      - { id: a, text: "cos(x²)" }
+      - { id: b, text: "−2x cos(x²)" }
+      - { id: c, text: "2x cos(x²)" }
+      - { id: d, text: "2 sin x cos x" }
+    correct: c
+    explanation: "Chain rule: cos(x²) × d(x²)/dx = 2x cos(x²)."
+  - topic_id: 2297c441-17bc-798e-83f0-19c3347c7d39
+    difficulty: 3
+    stem: "Which statement is true for f(x) = |x| at x = 0?"
+    options:
+      - { id: a, text: "It is continuous but not differentiable" }
+      - { id: b, text: "It is differentiable but not continuous" }
+      - { id: c, text: "It is both continuous and differentiable" }
+      - { id: d, text: "It is neither continuous nor differentiable" }
+    correct: a
+    explanation: "|x| has no break at 0, so it is continuous. But the left slope is −1 and the right slope is +1, so the derivative does not exist."
+  - topic_id: 2297c441-17bc-798e-83f0-19c3347c7d39
+    difficulty: 2
+    stem: "Find the second derivative of x⁴ at x = 1."
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "12" }
+      - { id: c, text: "24" }
+      - { id: d, text: "6" }
+    correct: b
+    explanation: "The first derivative is 4x³ and the second is 12x². At x = 1 it is 12."
+  - topic_id: 2297c441-17bc-798e-83f0-19c3347c7d39
+    difficulty: 4
+    stem: "Find d/dx (x² ln x) at x = e."
+    options:
+      - { id: a, text: "e²" }
+      - { id: b, text: "2e" }
+      - { id: c, text: "3" }
+      - { id: d, text: "3e" }
+    correct: d
+    explanation: "Product rule: 2x ln x + x² (1/x) = 2x ln x + x. At x = e this is 2e + e = 3e."
+  - topic_id: 1e8e6e61-07a4-7bf0-89a0-b8cac4741a46
+    difficulty: 1
+    stem: "Find the determinant of the matrix with rows (2, 3) and (1, 4)."
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "11" }
+      - { id: c, text: "−5" }
+      - { id: d, text: "8" }
+    correct: a
+    explanation: "Determinant = 2 × 4 − 3 × 1 = 8 − 3 = 5."
+  - topic_id: 1e8e6e61-07a4-7bf0-89a0-b8cac4741a46
+    difficulty: 3
+    stem: "A is a 3 × 3 matrix with |A| = 4. Find |2A|."
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "16" }
+      - { id: c, text: "32" }
+      - { id: d, text: "64" }
+    correct: c
+    explanation: "For an n × n matrix, |kA| = kⁿ |A|. Here 2³ × 4 = 32."
+  - topic_id: 1e8e6e61-07a4-7bf0-89a0-b8cac4741a46
+    difficulty: 1
+    stem: "A is a 2 × 3 matrix and B is a 3 × 4 matrix. What is the order of AB?"
+    options:
+      - { id: a, text: "3 × 3" }
+      - { id: b, text: "2 × 4" }
+      - { id: c, text: "4 × 2" }
+      - { id: d, text: "3 × 4" }
+    correct: b
+    explanation: "The product takes its rows from A and its columns from B, so the order is 2 × 4."
+  - topic_id: 1e8e6e61-07a4-7bf0-89a0-b8cac4741a46
+    difficulty: 3
+    stem: "Find the inverse of the matrix with rows (1, 2) and (3, 4)."
+    options:
+      - { id: a, text: "Rows (4, −2) and (−3, 1)" }
+      - { id: b, text: "Rows (−2, 3/2) and (1, −1/2)" }
+      - { id: c, text: "Rows (−1/2, 1) and (3/2, −2)" }
+      - { id: d, text: "Rows (−2, 1) and (3/2, −1/2)" }
+    correct: d
+    explanation: "The determinant is 4 − 6 = −2. The adjoint has rows (4, −2) and (−3, 1). Dividing by −2 gives rows (−2, 1) and (3/2, −1/2)."
+  - topic_id: 1e8e6e61-07a4-7bf0-89a0-b8cac4741a46
+    difficulty: 2
+    stem: "The diagonal elements of a skew-symmetric matrix are"
+    options:
+      - { id: a, text: "all equal to 1" }
+      - { id: b, text: "all zero" }
+      - { id: c, text: "all equal but non-zero" }
+      - { id: d, text: "all positive" }
+    correct: b
+    explanation: "Skew-symmetry means aᵢⱼ = −aⱼᵢ. For i = j this gives aᵢᵢ = −aᵢᵢ, so aᵢᵢ = 0."
+  - topic_id: 1e8e6e61-07a4-7bf0-89a0-b8cac4741a46
+    difficulty: 2
+    stem: "Find the determinant of the matrix with rows (1, 2, 3), (4, 5, 6) and (1, 2, 3)."
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "1" }
+      - { id: c, text: "0" }
+      - { id: d, text: "−1" }
+    correct: c
+    explanation: "Two rows are identical, so the determinant is 0."
+  - topic_id: 1e8e6e61-07a4-7bf0-89a0-b8cac4741a46
+    difficulty: 3
+    stem: "If A has rows (1, 2) and (0, 1), find A²."
+    options:
+      - { id: a, text: "Rows (1, 2) and (0, 1)" }
+      - { id: b, text: "Rows (1, 4) and (0, 2)" }
+      - { id: c, text: "Rows (1, 0) and (0, 1)" }
+      - { id: d, text: "Rows (1, 4) and (0, 1)" }
+    correct: d
+    explanation: "Row 1 times columns: (1×1 + 2×0, 1×2 + 2×1) = (1, 4). Row 2: (0, 1). So A² has rows (1, 4) and (0, 1)."
+  - topic_id: 1e8e6e61-07a4-7bf0-89a0-b8cac4741a46
+    difficulty: 2
+    stem: "Find the determinant of the matrix with rows (1, 2, 0), (0, 3, 4) and (0, 0, 5)."
+    options:
+      - { id: a, text: "15" }
+      - { id: b, text: "8" }
+      - { id: c, text: "30" }
+      - { id: d, text: "0" }
+    correct: a
+    explanation: "It is an upper triangular matrix, so the determinant is the product of the diagonal entries: 1 × 3 × 5 = 15."
+  - topic_id: 1e8e6e61-07a4-7bf0-89a0-b8cac4741a46
+    difficulty: 4
+    stem: "A is a 3 × 3 matrix with |A| = 5. Find |adj A|."
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "25" }
+      - { id: c, text: "125" }
+      - { id: d, text: "15" }
+    correct: b
+    explanation: "For an n × n matrix, |adj A| = |A|ⁿ⁻¹. Here 5² = 25."
+  - topic_id: 1e8e6e61-07a4-7bf0-89a0-b8cac4741a46
+    difficulty: 3
+    stem: "The system x + y = 2 and 2x + 2y = 5 has"
+    options:
+      - { id: a, text: "a unique solution" }
+      - { id: b, text: "infinitely many solutions" }
+      - { id: c, text: "no solution" }
+      - { id: d, text: "exactly two solutions" }
+    correct: c
+    explanation: "Doubling the first equation gives 2x + 2y = 4, which contradicts 2x + 2y = 5. The equations are inconsistent."
+  - topic_id: 9ac2a54d-a425-76fc-8fcc-15888012bcce
+    difficulty: 1
+    stem: "Find the slope of the tangent to y = x² at x = 3."
+    options:
+      - { id: a, text: "3" }
+      - { id: b, text: "6" }
+      - { id: c, text: "9" }
+      - { id: d, text: "12" }
+    correct: b
+    explanation: "dy/dx = 2x. At x = 3 the slope is 6."
+  - topic_id: 9ac2a54d-a425-76fc-8fcc-15888012bcce
+    difficulty: 2
+    stem: "Find the minimum value of f(x) = x² − 4x + 5."
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "2" }
+      - { id: c, text: "5" }
+      - { id: d, text: "−1" }
+    correct: a
+    explanation: "f'(x) = 2x − 4 = 0 gives x = 2, and f''(x) = 2 > 0 so it is a minimum. f(2) = 4 − 8 + 5 = 1."
+  - topic_id: 9ac2a54d-a425-76fc-8fcc-15888012bcce
+    difficulty: 2
+    stem: "The function f(x) = x³ is"
+    options:
+      - { id: a, text: "decreasing on the whole real line" }
+      - { id: b, text: "increasing on the whole real line" }
+      - { id: c, text: "increasing only for x > 0" }
+      - { id: d, text: "decreasing only for x < 0" }
+    correct: b
+    explanation: "f'(x) = 3x² ≥ 0 for all x, and it is zero only at x = 0, so f never decreases."
+  - topic_id: 9ac2a54d-a425-76fc-8fcc-15888012bcce
+    difficulty: 3
+    stem: "The radius of a circle grows at 2 cm/s. How fast is its area growing when the radius is 5 cm?"
+    options:
+      - { id: a, text: "10π cm²/s" }
+      - { id: b, text: "25π cm²/s" }
+      - { id: c, text: "20π cm²/s" }
+      - { id: d, text: "50π cm²/s" }
+    correct: c
+    explanation: "A = πr², so dA/dt = 2πr (dr/dt) = 2π × 5 × 2 = 20π cm²/s."
+  - topic_id: 9ac2a54d-a425-76fc-8fcc-15888012bcce
+    difficulty: 3
+    stem: "What is the maximum value of sin x + cos x?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "2" }
+      - { id: c, text: "2√2" }
+      - { id: d, text: "√2" }
+    correct: d
+    explanation: "sin x + cos x = √2 sin(x + 45°), whose largest value is √2."
+  - topic_id: 9ac2a54d-a425-76fc-8fcc-15888012bcce
+    difficulty: 3
+    stem: "Find the slope of the normal to y = x² at the point (1, 1)."
+    options:
+      - { id: a, text: "−1/2" }
+      - { id: b, text: "2" }
+      - { id: c, text: "1/2" }
+      - { id: d, text: "−2" }
+    correct: a
+    explanation: "The tangent slope is 2x = 2. The normal is perpendicular, so its slope is −1/2."
+  - topic_id: 9ac2a54d-a425-76fc-8fcc-15888012bcce
+    difficulty: 3
+    stem: "A rectangle has a fixed perimeter of 40 cm. What is the largest area it can have?"
+    options:
+      - { id: a, text: "90 cm²" }
+      - { id: b, text: "100 cm²" }
+      - { id: c, text: "80 cm²" }
+      - { id: d, text: "110 cm²" }
+    correct: b
+    explanation: "Sides x and 20 − x give area x(20 − x), which is greatest at x = 10 (a square). The area is 100 cm²."
+  - topic_id: 9ac2a54d-a425-76fc-8fcc-15888012bcce
+    difficulty: 3
+    stem: "For f(x) = x³ − 3x, at which point is there a local maximum?"
+    options:
+      - { id: a, text: "x = 1" }
+      - { id: b, text: "x = 0" }
+      - { id: c, text: "x = −1" }
+      - { id: d, text: "x = 3" }
+    correct: c
+    explanation: "f'(x) = 3x² − 3 = 0 gives x = ±1. f''(x) = 6x is negative at x = −1, so that point is a local maximum."
+  - topic_id: 9ac2a54d-a425-76fc-8fcc-15888012bcce
+    difficulty: 4
+    stem: "The radius of a sphere increases at 3 cm/s. How fast is its volume increasing when the radius is 2 cm?"
+    options:
+      - { id: a, text: "12π cm³/s" }
+      - { id: b, text: "24π cm³/s" }
+      - { id: c, text: "96π cm³/s" }
+      - { id: d, text: "48π cm³/s" }
+    correct: d
+    explanation: "V = (4/3)πr³, so dV/dt = 4πr² (dr/dt) = 4π × 4 × 3 = 48π cm³/s."
+  - topic_id: 9ac2a54d-a425-76fc-8fcc-15888012bcce
+    difficulty: 4
+    stem: "Find the local maximum value of f(x) = 2x³ − 9x² + 12x + 1."
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "5" }
+      - { id: c, text: "1" }
+      - { id: d, text: "7" }
+    correct: a
+    explanation: "f'(x) = 6(x − 1)(x − 2). f''(x) = 12x − 18 is negative at x = 1, so x = 1 is the local maximum, with f(1) = 2 − 9 + 12 + 1 = 6. (The value 5 is the local minimum at x = 2.)"
+  - topic_id: 366e7ed2-a183-7630-83d7-fff10e817807
+    difficulty: 1
+    stem: "Find the integral of x² with respect to x."
+    options:
+      - { id: a, text: "x³/3 + C" }
+      - { id: b, text: "2x + C" }
+      - { id: c, text: "x³ + C" }
+      - { id: d, text: "x²/2 + C" }
+    correct: a
+    explanation: "The power rule gives ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C, so ∫x² dx = x³/3 + C."
+  - topic_id: 366e7ed2-a183-7630-83d7-fff10e817807
+    difficulty: 1
+    stem: "Find ∫ cos x dx."
+    options:
+      - { id: a, text: "−sin x + C" }
+      - { id: b, text: "sin x + C" }
+      - { id: c, text: "cos x + C" }
+      - { id: d, text: "−cos x + C" }
+    correct: b
+    explanation: "The derivative of sin x is cos x, so the integral of cos x is sin x + C."
+  - topic_id: 366e7ed2-a183-7630-83d7-fff10e817807
+    difficulty: 2
+    stem: "Evaluate the definite integral of 2x from 0 to 1."
+    options:
+      - { id: a, text: "0" }
+      - { id: b, text: "2" }
+      - { id: c, text: "1" }
+      - { id: d, text: "1/2" }
+    correct: c
+    explanation: "The antiderivative is x². Its value from 0 to 1 is 1 − 0 = 1."
+  - topic_id: 366e7ed2-a183-7630-83d7-fff10e817807
+    difficulty: 1
+    stem: "Find ∫ (1/x) dx for x > 0."
+    options:
+      - { id: a, text: "x² + C" }
+      - { id: b, text: "−1/x² + C" }
+      - { id: c, text: "eˣ + C" }
+      - { id: d, text: "ln x + C" }
+    correct: d
+    explanation: "The derivative of ln x is 1/x, so ∫(1/x) dx = ln x + C for x > 0."
+  - topic_id: 366e7ed2-a183-7630-83d7-fff10e817807
+    difficulty: 2
+    stem: "Evaluate the definite integral of sin x from 0 to π."
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "0" }
+      - { id: c, text: "1" }
+      - { id: d, text: "π" }
+    correct: a
+    explanation: "The antiderivative is −cos x. Its value is −cos π − (−cos 0) = 1 + 1 = 2."
+  - topic_id: 366e7ed2-a183-7630-83d7-fff10e817807
+    difficulty: 4
+    stem: "Find ∫ x eˣ dx."
+    options:
+      - { id: a, text: "eˣ (x + 1) + C" }
+      - { id: b, text: "eˣ (x − 1) + C" }
+      - { id: c, text: "x eˣ + C" }
+      - { id: d, text: "x² eˣ/2 + C" }
+    correct: b
+    explanation: "By parts: x eˣ − ∫eˣ dx = x eˣ − eˣ + C = eˣ (x − 1) + C. Differentiating this gives x eˣ."
+  - topic_id: 366e7ed2-a183-7630-83d7-fff10e817807
+    difficulty: 2
+    stem: "Evaluate the definite integral of (3x² + 1) from 0 to 2."
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "12" }
+      - { id: c, text: "14" }
+      - { id: d, text: "10" }
+    correct: d
+    explanation: "The antiderivative is x³ + x. At 2 it is 8 + 2 = 10, and at 0 it is 0. The result is 10."
+  - topic_id: 366e7ed2-a183-7630-83d7-fff10e817807
+    difficulty: 2
+    stem: "Find ∫ 1/(1 + x²) dx."
+    options:
+      - { id: a, text: "tan⁻¹ x + C" }
+      - { id: b, text: "sin⁻¹ x + C" }
+      - { id: c, text: "ln(1 + x²) + C" }
+      - { id: d, text: "−1/(1 + x²) + C" }
+    correct: a
+    explanation: "The derivative of tan⁻¹ x is 1/(1 + x²), so that is the integral."
+  - topic_id: 366e7ed2-a183-7630-83d7-fff10e817807
+    difficulty: 3
+    stem: "Find ∫ sin x cos x dx."
+    options:
+      - { id: a, text: "cos²x/2 + C" }
+      - { id: b, text: "sin²x/2 + C" }
+      - { id: c, text: "sin 2x + C" }
+      - { id: d, text: "−cos 2x/2 + C" }
+    correct: b
+    explanation: "Put t = sin x, so dt = cos x dx. The integral becomes ∫t dt = t²/2 = sin²x/2 + C."
+  - topic_id: 366e7ed2-a183-7630-83d7-fff10e817807
+    difficulty: 4
+    stem: "Evaluate the integral of sin²x from 0 to π/2."
+    options:
+      - { id: a, text: "π/2" }
+      - { id: b, text: "1" }
+      - { id: c, text: "π/4" }
+      - { id: d, text: "π/8" }
+    correct: c
+    explanation: "sin²x = (1 − cos 2x)/2. The integral is [x/2 − sin 2x/4] from 0 to π/2 = π/4."
+  - topic_id: 92a0b58d-52c7-7b56-85e9-d375791cac7a
+    difficulty: 1
+    stem: "What is the order of the equation d²y/dx² + (dy/dx)³ = 0?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "2" }
+      - { id: c, text: "3" }
+      - { id: d, text: "0" }
+    correct: b
+    explanation: "Order is the highest derivative present. That is d²y/dx², so the order is 2."
+  - topic_id: 92a0b58d-52c7-7b56-85e9-d375791cac7a
+    difficulty: 2
+    stem: "What is the degree of the equation (d²y/dx²)³ + dy/dx = 0?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "2" }
+      - { id: c, text: "3" }
+      - { id: d, text: "6" }
+    correct: c
+    explanation: "Degree is the power of the highest-order derivative once the equation is polynomial in derivatives. Here d²y/dx² is cubed, so the degree is 3."
+  - topic_id: 92a0b58d-52c7-7b56-85e9-d375791cac7a
+    difficulty: 1
+    stem: "Find the general solution of dy/dx = 3."
+    options:
+      - { id: a, text: "y = 3x + C" }
+      - { id: b, text: "y = 3 + C" }
+      - { id: c, text: "y = 3x² + C" }
+      - { id: d, text: "y = x + 3C" }
+    correct: a
+    explanation: "Integrating both sides with respect to x gives y = 3x + C."
+  - topic_id: 92a0b58d-52c7-7b56-85e9-d375791cac7a
+    difficulty: 2
+    stem: "Find the general solution of dy/dx = y."
+    options:
+      - { id: a, text: "y = x + C" }
+      - { id: b, text: "y = C e⁻ˣ" }
+      - { id: c, text: "y = eˣ + C" }
+      - { id: d, text: "y = C eˣ" }
+    correct: d
+    explanation: "Separate variables: dy/y = dx, so ln y = x + c, which gives y = C eˣ."
+  - topic_id: 92a0b58d-52c7-7b56-85e9-d375791cac7a
+    difficulty: 2
+    stem: "How many arbitrary constants are there in the general solution of a third-order differential equation?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "2" }
+      - { id: c, text: "3" }
+      - { id: d, text: "4" }
+    correct: c
+    explanation: "The general solution of an nth-order equation has n independent arbitrary constants, so three here."
+  - topic_id: 92a0b58d-52c7-7b56-85e9-d375791cac7a
+    difficulty: 3
+    stem: "Solve dy/dx = x/y."
+    options:
+      - { id: a, text: "y = x²/2 + C" }
+      - { id: b, text: "y² = x² + C" }
+      - { id: c, text: "y = x + C" }
+      - { id: d, text: "xy = C" }
+    correct: b
+    explanation: "Separate: y dy = x dx. Integrating gives y²/2 = x²/2 + c, so y² = x² + C."
+  - topic_id: 92a0b58d-52c7-7b56-85e9-d375791cac7a
+    difficulty: 3
+    stem: "Find the integrating factor of dy/dx + y/x = x² (for x > 0)."
+    options:
+      - { id: a, text: "x" }
+      - { id: b, text: "1/x" }
+      - { id: c, text: "eˣ" }
+      - { id: d, text: "ln x" }
+    correct: a
+    explanation: "The integrating factor is e raised to the integral of 1/x, which is e^(ln x) = x."
+  - topic_id: 92a0b58d-52c7-7b56-85e9-d375791cac7a
+    difficulty: 3
+    stem: "Solve dy/dx = eˣ with y(0) = 2."
+    options:
+      - { id: a, text: "y = eˣ + 2" }
+      - { id: b, text: "y = eˣ" }
+      - { id: c, text: "y = eˣ − 1" }
+      - { id: d, text: "y = eˣ + 1" }
+    correct: d
+    explanation: "Integrating gives y = eˣ + C. Using y(0) = 2: 1 + C = 2, so C = 1."
+  - topic_id: 92a0b58d-52c7-7b56-85e9-d375791cac7a
+    difficulty: 3
+    stem: "Find the general solution of dy/dx + 2y = 0."
+    options:
+      - { id: a, text: "y = C e²ˣ" }
+      - { id: b, text: "y = 2x + C" }
+      - { id: c, text: "y = C e⁻²ˣ" }
+      - { id: d, text: "y = C e⁻ˣ/²" }
+    correct: c
+    explanation: "Write dy/y = −2 dx. Integrating gives ln y = −2x + c, so y = C e⁻²ˣ."
+  - topic_id: 92a0b58d-52c7-7b56-85e9-d375791cac7a
+    difficulty: 4
+    stem: "Which differential equation represents the family of lines y = mx, where m is an arbitrary constant?"
+    options:
+      - { id: a, text: "x dy/dx = y" }
+      - { id: b, text: "y dy/dx = x" }
+      - { id: c, text: "dy/dx = x" }
+      - { id: d, text: "x dy/dx + y = 0" }
+    correct: a
+    explanation: "Differentiating y = mx gives dy/dx = m. Substituting m = y/x gives x dy/dx = y."
+  - topic_id: f6909788-e54c-7a7f-8bb0-fae5f010a242
+    difficulty: 1
+    stem: "Find the magnitude of the vector 3i + 4j."
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "7" }
+      - { id: c, text: "12" }
+      - { id: d, text: "1" }
+    correct: a
+    explanation: "Magnitude = √(3² + 4²) = √25 = 5."
+  - topic_id: f6909788-e54c-7a7f-8bb0-fae5f010a242
+    difficulty: 2
+    stem: "Find the dot product of a = i + 2j + 3k and b = 4i − 5j + 6k."
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "12" }
+      - { id: c, text: "16" }
+      - { id: d, text: "18" }
+    correct: b
+    explanation: "a · b = 1×4 + 2×(−5) + 3×6 = 4 − 10 + 18 = 12."
+  - topic_id: f6909788-e54c-7a7f-8bb0-fae5f010a242
+    difficulty: 2
+    stem: "What is j × i, where i, j, k are the unit vectors along the axes?"
+    options:
+      - { id: a, text: "k" }
+      - { id: b, text: "0" }
+      - { id: c, text: "−k" }
+      - { id: d, text: "1" }
+    correct: c
+    explanation: "i × j = k, and reversing the order of a cross product reverses its sign, so j × i = −k."
+  - topic_id: f6909788-e54c-7a7f-8bb0-fae5f010a242
+    difficulty: 2
+    stem: "What is the angle between the vectors 2i + 3j and 3i − 2j?"
+    options:
+      - { id: a, text: "0°" }
+      - { id: b, text: "45°" }
+      - { id: c, text: "60°" }
+      - { id: d, text: "90°" }
+    correct: d
+    explanation: "The dot product is 2×3 + 3×(−2) = 0, so the vectors are perpendicular."
+  - topic_id: f6909788-e54c-7a7f-8bb0-fae5f010a242
+    difficulty: 2
+    stem: "Find the unit vector in the direction of 3i − 4j."
+    options:
+      - { id: a, text: "3i − 4j" }
+      - { id: b, text: "(3i − 4j)/5" }
+      - { id: c, text: "(3i + 4j)/5" }
+      - { id: d, text: "(4i − 3j)/5" }
+    correct: b
+    explanation: "The magnitude is 5. A unit vector is the vector divided by its magnitude."
+  - topic_id: f6909788-e54c-7a7f-8bb0-fae5f010a242
+    difficulty: 3
+    stem: "Two vectors have magnitudes 2 and 3 and the angle between them is 30°. What is the magnitude of their cross product?"
+    options:
+      - { id: a, text: "3" }
+      - { id: b, text: "3√3" }
+      - { id: c, text: "6" }
+      - { id: d, text: "3/2" }
+    correct: a
+    explanation: "|a × b| = |a||b| sin 30° = 2 × 3 × 1/2 = 3."
+  - topic_id: f6909788-e54c-7a7f-8bb0-fae5f010a242
+    difficulty: 3
+    stem: "Find the area of the parallelogram whose adjacent sides are i + j and i − j."
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "4" }
+      - { id: c, text: "2" }
+      - { id: d, text: "√2" }
+    correct: c
+    explanation: "(i + j) × (i − j) = −i × j + j × i = −k − k = −2k, whose magnitude is 2."
+  - topic_id: f6909788-e54c-7a7f-8bb0-fae5f010a242
+    difficulty: 3
+    stem: "For what value of λ are the vectors 2i + λj + k and i − 2j + 3k perpendicular?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "5" }
+      - { id: c, text: "−1/2" }
+      - { id: d, text: "5/2" }
+    correct: d
+    explanation: "The dot product must be zero: 2 − 2λ + 3 = 0, so λ = 5/2."
+  - topic_id: f6909788-e54c-7a7f-8bb0-fae5f010a242
+    difficulty: 3
+    stem: "What is the value of the scalar triple product i · (j × k)?"
+    options:
+      - { id: a, text: "0" }
+      - { id: b, text: "1" }
+      - { id: c, text: "−1" }
+      - { id: d, text: "3" }
+    correct: b
+    explanation: "j × k = i, and i · i = 1."
+  - topic_id: f6909788-e54c-7a7f-8bb0-fae5f010a242
+    difficulty: 5
+    stem: "Vectors a and b satisfy |a| = |b| = |a + b| = 1. What is the angle between a and b?"
+    options:
+      - { id: a, text: "120°" }
+      - { id: b, text: "60°" }
+      - { id: c, text: "90°" }
+      - { id: d, text: "150°" }
+    correct: a
+    explanation: "|a + b|² = 1 + 1 + 2cos θ = 1, so cos θ = −1/2 and θ = 120°."
+  - topic_id: 32fb7970-7638-7c11-81b2-4462a69a5ba6
+    difficulty: 2
+    stem: "Find the distance between the points (1, 2, 3) and (4, 6, 3)."
+    options:
+      - { id: a, text: "7" }
+      - { id: b, text: "5" }
+      - { id: c, text: "25" }
+      - { id: d, text: "√7" }
+    correct: b
+    explanation: "Distance = √(3² + 4² + 0²) = √25 = 5."
+  - topic_id: 32fb7970-7638-7c11-81b2-4462a69a5ba6
+    difficulty: 3
+    stem: "A line makes equal angles with all three coordinate axes. Taking positive values, each of its direction cosines equals"
+    options:
+      - { id: a, text: "1/3" }
+      - { id: b, text: "1/2" }
+      - { id: c, text: "1/√3" }
+      - { id: d, text: "1/√2" }
+    correct: c
+    explanation: "Direction cosines satisfy l² + m² + n² = 1. With l = m = n, 3l² = 1, so l = 1/√3."
+  - topic_id: 32fb7970-7638-7c11-81b2-4462a69a5ba6
+    difficulty: 3
+    stem: "Find the distance of the plane 2x + 3y + 6z = 12 from the origin."
+    options:
+      - { id: a, text: "7/12" }
+      - { id: b, text: "12" }
+      - { id: c, text: "2" }
+      - { id: d, text: "12/7" }
+    correct: d
+    explanation: "Distance = |12|/√(2² + 3² + 6²) = 12/√49 = 12/7."
+  - topic_id: 32fb7970-7638-7c11-81b2-4462a69a5ba6
+    difficulty: 1
+    stem: "Find the midpoint of the segment joining (2, 4, −6) and (4, −2, 8)."
+    options:
+      - { id: a, text: "(3, 1, 1)" }
+      - { id: b, text: "(6, 2, 2)" }
+      - { id: c, text: "(1, 3, 7)" }
+      - { id: d, text: "(−1, 3, −7)" }
+    correct: a
+    explanation: "Average each coordinate: (2 + 4)/2 = 3, (4 − 2)/2 = 1, (−6 + 8)/2 = 1."
+  - topic_id: 32fb7970-7638-7c11-81b2-4462a69a5ba6
+    difficulty: 3
+    stem: "Find the angle between lines with direction ratios (1, 1, 0) and (0, 1, 1)."
+    options:
+      - { id: a, text: "30°" }
+      - { id: b, text: "60°" }
+      - { id: c, text: "45°" }
+      - { id: d, text: "90°" }
+    correct: b
+    explanation: "cos θ = (0 + 1 + 0)/(√2 × √2) = 1/2, so θ = 60°."
+  - topic_id: 32fb7970-7638-7c11-81b2-4462a69a5ba6
+    difficulty: 2
+    stem: "What is the equation of the plane parallel to the xy-plane passing through (1, 2, 3)?"
+    options:
+      - { id: a, text: "x = 1" }
+      - { id: b, text: "y = 2" }
+      - { id: c, text: "x + y = 3" }
+      - { id: d, text: "z = 3" }
+    correct: d
+    explanation: "A plane parallel to the xy-plane has constant z. Since the point has z = 3, the plane is z = 3."
+  - topic_id: 32fb7970-7638-7c11-81b2-4462a69a5ba6
+    difficulty: 2
+    stem: "Find direction ratios of the line through (1, 2, 3) and (3, 5, 9)."
+    options:
+      - { id: a, text: "2, 3, 6" }
+      - { id: b, text: "4, 7, 12" }
+      - { id: c, text: "1, 1, 1" }
+      - { id: d, text: "3, 5, 9" }
+    correct: a
+    explanation: "Subtract the coordinates: (3 − 1, 5 − 2, 9 − 3) = (2, 3, 6)."
+  - topic_id: 32fb7970-7638-7c11-81b2-4462a69a5ba6
+    difficulty: 1
+    stem: "What is the distance of the point (3, −4, 5) from the yz-plane?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "3" }
+      - { id: c, text: "4" }
+      - { id: d, text: "0" }
+    correct: b
+    explanation: "The distance from the yz-plane is the absolute value of the x-coordinate, which is 3."
+  - topic_id: 32fb7970-7638-7c11-81b2-4462a69a5ba6
+    difficulty: 4
+    stem: "The planes 2x + y − z = 3 and x − y + z = 5 are"
+    options:
+      - { id: a, text: "parallel" }
+      - { id: b, text: "coincident" }
+      - { id: c, text: "perpendicular" }
+      - { id: d, text: "neither parallel nor perpendicular" }
+    correct: c
+    explanation: "Normals are (2, 1, −1) and (1, −1, 1). Their dot product is 2 − 1 − 1 = 0, so the planes are perpendicular."
+  - topic_id: 32fb7970-7638-7c11-81b2-4462a69a5ba6
+    difficulty: 4
+    stem: "Find the distance between the parallel planes x + 2y + 2z = 3 and x + 2y + 2z = 9."
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "3" }
+      - { id: c, text: "2/3" }
+      - { id: d, text: "2" }
+    correct: d
+    explanation: "Distance = |9 − 3|/√(1 + 4 + 4) = 6/3 = 2."

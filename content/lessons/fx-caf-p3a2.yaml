@@ -1,0 +1,484 @@
+# CA Foundation Paper 3 (Quantitative Aptitude) lessons, Business Mathematics chapters 5 to 8 (Permutations and combinations; Sequence and series; Sets, relations, functions and limits; Differential and integral calculus).
+# Written to the focus-exam lesson standard (docs/content/FOCUS_EXAMS.md). Original HeyMey lessons; not copied from any book, coaching note or app.
+review_status: in_review
+source_citation: "HeyMey original lesson written to the focus-exam lesson standard from the ICAI Foundation Paper 3 syllabus and NCERT mathematics in each lesson's references. In review, not yet verified."
+lessons:
+  - topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    title: "Permutations and Combinations"
+    reading_minutes: 12
+    references:
+      - "ICAI Study Material, Foundation Course Paper 3 Quantitative Aptitude, Part A Business Mathematics (icai.org)"
+      - "ICAI Prospectus, Foundation Course Paper 3 syllabus (resource.cdn.icai.org)"
+      - "NCERT Mathematics Class 11, chapter on Permutations and Combinations (ncert.nic.in), used as a reference for standard results"
+    body: |
+      # Permutations and Combinations
+
+      ## What this topic covers
+
+      This lesson covers counting methods: the factorial, permutations (ordered arrangements), circular permutations, permutations with restrictions and repeated objects, and combinations with the standard results. It maps to the official line for Chapter 5 of Foundation Paper 3: "Basic concepts of Permutations and combinations: Introduction, the factorial, permutations, results, circular permutations, permutations with restrictions, Combinations with standard results."
+
+      ## Core ideas
+
+      ### The multiplication idea and the factorial
+
+      If one job can be done in m ways and a second job in n ways, doing both in order can be done in m × n ways. Repeating this idea gives the **factorial**: n! = n × (n − 1) × ... × 2 × 1. By convention 0! = 1. For example 5! = 120.
+
+      ### Permutations: order matters
+
+      A permutation is an arrangement. The number of ways to arrange r objects chosen from n distinct objects is
+
+      nPr = n!/(n − r)! = n(n − 1)(n − 2) ... (n − r + 1).
+
+      For r = n this becomes n!. With repetition allowed, each place can be filled in n ways, giving nʳ.
+
+      ### Permutations when some objects are alike
+
+      If n objects contain p alike of one kind, q alike of another and r alike of a third, the number of distinct arrangements of all n is n!/(p! q! r!). For BOOK this is 4!/2! = 12.
+
+      ### Circular permutations
+
+      When objects sit around a circle, rotations are not counted as different. n distinct objects can be arranged round a circle in (n − 1)! ways. If clockwise and anticlockwise arrangements are treated as the same (a necklace or garland), the count is (n − 1)!/2.
+
+      ### Restrictions: together, apart, fixed places
+
+      - **Together:** glue the objects into one block, arrange the blocks, then arrange inside the block.
+      - **Not together:** total arrangements minus the arrangements with them together.
+      - **Fixed place:** fill the restricted place first, then the rest.
+
+      ### Combinations: order does not matter
+
+      A combination is a selection. The number of ways of choosing r objects out of n distinct objects is
+
+      nCr = n!/(r!(n − r)!) = nPr/r!.
+
+      Standard results: nC0 = nCn = 1, nC1 = n, nCr = nC(n − r), nCr + nC(r − 1) = (n + 1)Cr, and if nCx = nCy then x = y or x + y = n. Selection from separate groups multiplies: choosing 2 men from 4 and 3 women from 5 gives 4C2 × 5C3.
+
+      ## Quick map
+
+      | Question words | Use |
+      |---|---|
+      | arrange, line up, form numbers, order matters | permutation nPr |
+      | choose, select, committee, team, handshake | combination nCr |
+      | round a table | (n − 1)! |
+      | letters repeated | n!/(p! q! ...) |
+      | at least one | total minus none |
+
+      ## Worked examples
+
+      ### Sample 1: arranging distinct objects
+
+      In how many ways can 5 different books be arranged on a shelf? **Answer:** 5! = 120.
+
+      ### Sample 2: numbers with no repetition
+
+      How many 3-digit numbers can be formed from 1, 2, 3, 4, 5 without repeating a digit? **Working:** 5P3 = 5 × 4 × 3 = 60.
+
+      ### Sample 3: a committee
+
+      A committee of 3 is chosen from 8 people. **Working:** 8C3 = (8 × 7 × 6)/6 = 56.
+
+      ### Sample 4: letters with repeats
+
+      Arrange the letters of BOOK. **Working:** 4!/2! = 12.
+
+      ### Sample 5: objects together
+
+      Arrange TRAIN so that the vowels A and I are together. **Working:** block plus 3 consonants = 4 objects, 4! = 24; inside the block 2! = 2; total 48.
+
+      ### Sample 6: circular arrangement
+
+      In how many ways can 6 people sit around a round table? **Working:** (6 − 1)! = 120.
+
+      ### Sample 7: at least one
+
+      From 5 men and 4 women a committee of 3 has at least one woman. **Working:** 9C3 − 5C3 = 84 − 10 = 74.
+
+      ### Sample 8: using a standard result
+
+      If nC8 = nC12, find n. **Working:** 8 + 12 = n, so n = 20, and 20C2 = 190.
+
+      ## Common traps
+
+      - Using nPr when order does not matter, or nCr when it does.
+      - Forgetting the internal arrangement inside a "together" block.
+      - Using n! instead of (n − 1)! for a circle.
+      - Forgetting to divide by p! for repeated letters.
+      - Treating 0! as 0.
+
+      ## How it is asked
+
+      - Direct value questions on nPr and nCr.
+      - Word problems on committees, teams, numbers and words.
+      - Restriction questions (together, apart, at least one).
+      - Questions that use nCr = nC(n − r) to find n.
+
+      ## Quick revision
+
+      - n! = n(n − 1)...1 and 0! = 1.
+      - nPr = n!/(n − r)!; nCr = n!/(r!(n − r)!).
+      - nPr = nCr × r!.
+      - Circle: (n − 1)!.
+      - Repeats: n!/(p! q! ...).
+      - nCr = nC(n − r); nCr + nC(r − 1) = (n + 1)Cr.
+      - At least one = total − none.
+
+      ## Exam tip
+
+      > **Exam tip:** Before computing, ask one question: does swapping two chosen items give a different outcome? If yes, permutation; if no, combination.
+
+  - topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    title: "Sequence and Series"
+    reading_minutes: 13
+    references:
+      - "ICAI Study Material, Foundation Course Paper 3 Quantitative Aptitude, Part A Business Mathematics (icai.org)"
+      - "ICAI Prospectus, Foundation Course Paper 3 syllabus (resource.cdn.icai.org)"
+      - "NCERT Mathematics Class 11, chapter on Sequences and Series (ncert.nic.in), used as a reference for standard results"
+    body: |
+      # Sequence and Series
+
+      ## What this topic covers
+
+      This lesson covers sequences and series, the arithmetic progression (AP), the geometric progression (GP), the relationship between arithmetic mean and geometric mean, the sums of special series and simple business applications. It maps to the official line for Chapter 6 of Foundation Paper 3.
+
+      ## Core ideas
+
+      ### Sequence and series
+
+      A **sequence** is a list of numbers in a definite order, such as 3, 7, 11, 15. A **series** is the sum of the terms of a sequence, such as 3 + 7 + 11 + 15.
+
+      ### Arithmetic progression
+
+      In an AP each term is the previous term plus a fixed **common difference d**. With first term a:
+
+      - nth term: a + (n − 1)d.
+      - Sum of n terms: Sn = (n/2)[2a + (n − 1)d] = (n/2)(first term + last term).
+      - Three numbers in AP can be written as a − d, a, a + d.
+
+      ### Geometric progression
+
+      In a GP each term is the previous term times a fixed **common ratio r**.
+
+      - nth term: a rⁿ⁻¹.
+      - Sum of n terms: Sn = a(rⁿ − 1)/(r − 1) for r > 1, or a(1 − rⁿ)/(1 − r) for r < 1.
+      - Sum to infinity, only when |r| < 1: S = a/(1 − r).
+
+      ### AM and GM
+
+      For two positive numbers a and b: AM = (a + b)/2 and GM = √(ab). Always AM ≥ GM, with equality only when a = b. Also AM × HM = GM² for two numbers.
+
+      ### Sums of special series
+
+      - 1 + 2 + ... + n = n(n + 1)/2.
+      - 1² + 2² + ... + n² = n(n + 1)(2n + 1)/6.
+      - 1³ + 2³ + ... + n³ = [n(n + 1)/2]².
+      - Sum of the first n odd numbers = n².
+
+      ### Business applications
+
+      A salary that rises by a fixed amount each year is an AP. A quantity that grows by a fixed percentage (population, compound interest) is a GP with ratio 1 + rate.
+
+      ## Quick map
+
+      | Pattern | Type | Key formula |
+      |---|---|---|
+      | constant difference | AP | a + (n − 1)d |
+      | constant ratio | GP | a rⁿ⁻¹ |
+      | fixed percentage growth | GP | ratio = 1 + rate |
+      | fixed rupee rise | AP | difference = rise |
+
+      ## Worked examples
+
+      ### Sample 1: nth term of an AP
+
+      Find the 10th term of 3, 7, 11, ... **Working:** a = 3, d = 4, term = 3 + 9 × 4 = 39.
+
+      ### Sample 2: sum of an AP
+
+      Sum of the first 20 terms with a = 2 and d = 3. **Working:** (20/2)(4 + 57) = 610.
+
+      ### Sample 3: nth term of a GP
+
+      6th term of 2, 6, 18, ... **Working:** 2 × 3⁵ = 486.
+
+      ### Sample 4: sum of a GP
+
+      First 6 terms of 3, 6, 12, ... **Working:** 3(2⁶ − 1)/(2 − 1) = 189.
+
+      ### Sample 5: infinite GP
+
+      Sum of 6 + 2 + 2/3 + ... **Working:** r = 1/3, S = 6/(1 − 1/3) = 9.
+
+      ### Sample 6: AM and GM
+
+      AM of two numbers is 25 and GM is 15. **Working:** a + b = 50, ab = 225, so the numbers are 45 and 5.
+
+      ### Sample 7: special series
+
+      Sum of squares of the first 5 natural numbers. **Working:** 5 × 6 × 11/6 = 55.
+
+      ### Sample 8: business growth
+
+      A population of 50,000 grows 10% a year. After 3 years: 50000 × 1.1³ = 66,550.
+
+      ## Common traps
+
+      - Using n instead of n − 1 in the nth term.
+      - Using the infinite-sum formula when |r| ≥ 1.
+      - Mixing AP formulas with GP formulas.
+      - Forgetting the 1/2 in n(n + 1)/2.
+      - Treating a percentage growth as a fixed rupee rise.
+
+      ## How it is asked
+
+      - Find the nth term or sum for a given AP or GP.
+      - Find unknown terms from two given terms.
+      - Recurring decimals as infinite GPs.
+      - Salary, savings and growth word problems.
+      - AM versus GM comparisons.
+
+      ## Quick revision
+
+      - AP: add d. GP: multiply by r.
+      - AP sum: (n/2)[2a + (n − 1)d].
+      - GP sum: a(rⁿ − 1)/(r − 1).
+      - Infinite GP: a/(1 − r), only if |r| < 1.
+      - AM ≥ GM, equal only when numbers are equal.
+      - Σn, Σn², Σn³ formulas as above.
+
+      ## Exam tip
+
+      > **Exam tip:** Decide first whether the change between terms is a difference or a ratio. That single check picks the whole formula set.
+
+  - topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    title: "Sets, Relations and Functions; Basics of Limits and Continuity"
+    reading_minutes: 13
+    references:
+      - "ICAI Study Material, Foundation Course Paper 3 Quantitative Aptitude, Part A Business Mathematics (icai.org)"
+      - "ICAI Prospectus, Foundation Course Paper 3 syllabus (resource.cdn.icai.org)"
+      - "NCERT Mathematics Class 11 chapters on Sets, Relations and Functions and Class 11 and 12 chapters on Limits and Continuity (ncert.nic.in)"
+    body: |
+      # Sets, Relations and Functions; Basics of Limits and Continuity
+
+      ## What this topic covers
+
+      This lesson covers sets and their operations, relations, functions, and the basic ideas of limits and continuity of a function. It maps to the official line for Chapter 7 of Foundation Paper 3: "Sets, Relations, and Functions. Basics of Limits and Continuity functions."
+
+      ## Core ideas
+
+      ### Sets
+
+      A set is a well-defined collection of objects. A set with no elements is the **empty set** ∅. If A has n elements it has 2ⁿ subsets and 2ⁿ − 1 proper subsets.
+
+      - Union A ∪ B: elements in A or B or both.
+      - Intersection A ∩ B: elements in both.
+      - Difference A − B: elements in A but not in B.
+      - Complement A′: elements of the universal set not in A.
+      - n(A ∪ B) = n(A) + n(B) − n(A ∩ B).
+
+      ### Relations
+
+      The Cartesian product A × B is the set of all ordered pairs (a, b) with a in A and b in B, so n(A × B) = n(A) × n(B). A **relation** from A to B is any subset of A × B. The **domain** is the set of first components and the **range** is the set of second components that actually appear.
+
+      ### Functions
+
+      A **function** from A to B assigns to each element of A exactly one element of B. So every function is a relation, but not every relation is a function. If A has m elements and B has n elements the number of functions is nᵐ. Composition: (f∘g)(x) = f(g(x)). For f(x) = y, the inverse is found by solving for x. The domain of a rational function excludes values making the denominator zero.
+
+      ### Limits
+
+      The limit of f(x) as x → a is the value that f(x) approaches as x gets near a. For a polynomial just substitute. When substitution gives 0/0, factorise and cancel. As x → infinity, divide numerator and denominator by the highest power of x.
+
+      ### Continuity
+
+      f is continuous at x = a if three things hold: f(a) exists, the limit as x → a exists, and the limit equals f(a). For a piecewise function check the left and right limits at the joining point.
+
+      ## Quick map
+
+      | Idea | Test |
+      |---|---|
+      | function | each input has exactly one output |
+      | subsets | 2ⁿ |
+      | number of functions A to B | n(B) to the power n(A) |
+      | continuity | left limit = right limit = value |
+
+      ## Worked examples
+
+      ### Sample 1: set operations
+
+      A = {1, 2, 3, 4}, B = {3, 4, 5}. **Answer:** A ∩ B = {3, 4}; A ∪ B = {1, 2, 3, 4, 5}.
+
+      ### Sample 2: counting with two sets
+
+      Of 60 students, 35 like tea, 30 like coffee, 10 like both. **Working:** 55 like at least one, so 5 like neither.
+
+      ### Sample 3: value of a function
+
+      f(x) = x² − 2x + 1, find f(−2). **Working:** 4 + 4 + 1 = 9.
+
+      ### Sample 4: composition
+
+      f(x) = x + 1, g(x) = 2x. f(g(3)) = f(6) = 7, while g(f(3)) = 8.
+
+      ### Sample 5: a limit with 0/0
+
+      Limit of (x² − 9)/(x − 3) as x → 3. **Working:** cancel x − 3, get x + 3, limit 6.
+
+      ### Sample 6: limit at infinity
+
+      (3x² + 2x)/(x² − 5) as x → infinity. **Working:** divide by x², limit 3.
+
+      ### Sample 7: making a function continuous
+
+      f(x) = (x² − 4)/(x − 2) for x ≠ 2. The limit at 2 is 4, so define f(2) = 4.
+
+      ### Sample 8: counting relations
+
+      n(A) = 3, n(B) = 4. Relations = 2¹² = 4096; functions = 4³ = 64.
+
+      ## Common traps
+
+      - Confusing proper subsets (2ⁿ − 1) with all subsets (2ⁿ).
+      - Forgetting to subtract the overlap in the union formula.
+      - Treating a relation with two outputs for one input as a function.
+      - Reversing the order in a composition.
+      - Stopping at 0/0 instead of factorising.
+
+      ## How it is asked
+
+      - Venn-diagram word problems with two sets.
+      - Domain, range and values of functions.
+      - Standard limits using factorisation.
+      - Finding a constant that makes a piecewise function continuous.
+
+      ## Quick revision
+
+      - Subsets 2ⁿ; proper subsets 2ⁿ − 1.
+      - n(A ∪ B) = n(A) + n(B) − n(A ∩ B).
+      - Function: one output per input.
+      - Number of functions A to B: n(B) raised to n(A).
+      - Limit: substitute; if 0/0 factorise.
+      - Continuous: left limit = right limit = f(a).
+
+      ## Exam tip
+
+      > **Exam tip:** When a limit gives 0/0, factorise before anything else; the factor that vanishes almost always cancels.
+
+  - topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    title: "Basic Applications of Differential and Integral Calculus in Business and Economics"
+    reading_minutes: 14
+    references:
+      - "ICAI Study Material, Foundation Course Paper 3 Quantitative Aptitude, Part A Business Mathematics (icai.org)"
+      - "ICAI Prospectus, Foundation Course Paper 3 syllabus (resource.cdn.icai.org)"
+      - "NCERT Mathematics Class 12, chapters on Application of Derivatives and Integrals (ncert.nic.in), used as a reference for standard rules"
+    body: |
+      # Basic Applications of Differential and Integral Calculus in Business and Economics
+
+      ## What this topic covers
+
+      This lesson covers derivatives and integrals of simple functions and how they are applied to cost, revenue, profit, marginal and average quantities, and to maxima and minima. Trigonometric applications are excluded, as the official line for Chapter 8 of Foundation Paper 3 states: "Basic applications of Differential and Integral calculus in Business and Economics (Excluding the trigonometric applications)."
+
+      ## Core ideas
+
+      ### Derivatives
+
+      The derivative dy/dx is the rate of change of y with respect to x.
+
+      - Constant: 0. Power rule: d/dx(xⁿ) = n xⁿ⁻¹.
+      - d/dx(eˣ) = eˣ; d/dx(ln x) = 1/x.
+      - Sum rule term by term; constant multiples come out.
+      - Product rule: (uv)′ = u′v + uv′. Quotient rule: (u/v)′ = (u′v − uv′)/v².
+
+      ### Marginal and average functions
+
+      With total cost C(x) and total revenue R(x) at output x:
+
+      - Marginal cost MC = dC/dx; marginal revenue MR = dR/dx.
+      - Average cost AC = C/x.
+      - Profit P = R − C.
+
+      ### Maxima and minima
+
+      A stationary point has f′(x) = 0. If f″(x) < 0 it is a maximum; if f″(x) > 0 it is a minimum. Profit is maximised where MR = MC (with the second condition satisfied). Revenue is maximised where MR = 0. Average cost is lowest where it equals marginal cost.
+
+      ### Integrals
+
+      Integration reverses differentiation.
+
+      - ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C for n ≠ −1.
+      - ∫(1/x) dx = ln x + C; ∫eˣ dx = eˣ + C.
+      - A definite integral from a to b is F(b) − F(a).
+
+      ### Integration in business
+
+      If marginal cost is known, total cost is its integral, and the constant is the fixed cost (cost at zero output). Likewise total revenue is the integral of marginal revenue with revenue zero at zero output.
+
+      ## Quick map
+
+      | Want | Do |
+      |---|---|
+      | marginal cost | differentiate C |
+      | total cost from MC | integrate and add fixed cost |
+      | maximum profit | P′ = 0, check P″ < 0 |
+      | minimum average cost | AC′ = 0 |
+
+      ## Worked examples
+
+      ### Sample 1: marginal cost
+
+      C = 100 + 5x + 2x². MC = 5 + 4x; at x = 10, MC = 45.
+
+      ### Sample 2: revenue maximum
+
+      R = 100x − 2x². R′ = 100 − 4x = 0 gives x = 25.
+
+      ### Sample 3: maximum profit
+
+      P = −x² + 40x − 100. P′ = 0 at x = 20; P = −400 + 800 − 100 = 300.
+
+      ### Sample 4: total cost from marginal cost
+
+      MC = 6x + 4, fixed cost 100. C = 3x² + 4x + 100; C(2) = 120.
+
+      ### Sample 5: minimum average cost
+
+      C = x² + 400. AC = x + 400/x, minimum at x = 20, AC = 40.
+
+      ### Sample 6: definite integral
+
+      Integral of (2x + 1) from 1 to 3: [x² + x] = 12 − 2 = 10.
+
+      ### Sample 7: product rule
+
+      d/dx[(x² + 1)(x − 1)] = 2x(x − 1) + (x² + 1) = 3x² − 2x + 1.
+
+      ### Sample 8: price and revenue
+
+      p = 20 − 2q. R = 20q − 2q²; maximum at q = 5, R = 50.
+
+      ## Common traps
+
+      - Forgetting the fixed cost constant when integrating marginal cost.
+      - Treating f′(x) = 0 as always a maximum.
+      - Using the power rule on eˣ or ln x.
+      - Confusing marginal cost with average cost.
+      - Forgetting to subtract the lower limit in a definite integral.
+
+      ## How it is asked
+
+      - Compute marginal cost or revenue at a given output.
+      - Find the output that maximises revenue or profit.
+      - Find the total cost function from marginal cost.
+      - Evaluate simple definite integrals.
+      - Statements on second-derivative tests.
+
+      ## Quick revision
+
+      - MC = dC/dx; MR = dR/dx; AC = C/x.
+      - Maximum: f′ = 0 and f″ < 0; minimum: f′ = 0 and f″ > 0.
+      - Integrate MC and add fixed cost to get C.
+      - ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C; ∫(1/x) dx = ln x + C.
+      - Definite integral = F(b) − F(a).
+
+      ## Exam tip
+
+      > **Exam tip:** In optimisation questions write the profit or revenue function first, differentiate once, and always glance at the sign of the second derivative.
+

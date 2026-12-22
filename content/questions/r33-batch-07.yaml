@@ -1,0 +1,1264 @@
+# R33 lit-check questions, batch 07. Original questions written for HeyMey. Shown as "practice set, not official".
+set: r33-batch-07
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R33 draft, in review), written from the official syllabus topic names."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-05
+  exam: cs-executive
+questions:
+  - id: 5e330000-0007-4000-8000-000000000001
+    topic_id: 27932935-3b85-7622-88bb-bd7a3f6afbd0
+    difficulty: 1
+    stem: "A debenture of a company is best described as:"
+    options:
+      - { id: a, text: "a share in the ownership of the company" }
+      - { id: b, text: "an instrument that acknowledges a debt owed by the company" }
+      - { id: c, text: "a right to vote at general meetings" }
+      - { id: d, text: "a permit to carry on business" }
+    correct: b
+    explanation: "A debenture records money borrowed by the company, so the holder is a creditor and not an owner."
+  - id: 5e330000-0007-4000-8000-000000000002
+    topic_id: 27932935-3b85-7622-88bb-bd7a3f6afbd0
+    difficulty: 2
+    stem: "Under Section 71 of the Companies Act, 2013, a company cannot issue debentures that carry:"
+    options:
+      - { id: a, text: "a fixed rate of interest" }
+      - { id: b, text: "a charge on the company's assets" }
+      - { id: c, text: "an option to convert into shares" }
+      - { id: d, text: "voting rights" }
+    correct: d
+    explanation: "Section 71(1) bars a company from issuing debentures that carry voting rights."
+  - id: 5e330000-0007-4000-8000-000000000003
+    topic_id: 27932935-3b85-7622-88bb-bd7a3f6afbd0
+    difficulty: 3
+    stem: "Before a company invites the public to subscribe for its debentures, it must appoint:"
+    options:
+      - { id: a, text: "one or more debenture trustees" }
+      - { id: b, text: "a liquidator" }
+      - { id: c, text: "a nominee director for every debenture holder" }
+      - { id: d, text: "a Tribunal-appointed observer" }
+    correct: a
+    explanation: "Section 71(5) requires debenture trustees to be appointed before a prospectus or offer for debentures is issued."
+  - id: 5e330000-0007-4000-8000-000000000004
+    topic_id: 70ffa566-d7ff-7971-8bb6-321cad1e305b
+    difficulty: 1
+    stem: "A charge on the property of a company is:"
+    options:
+      - { id: a, text: "a fee payable to the Registrar" }
+      - { id: b, text: "a penalty for late filing" }
+      - { id: c, text: "a security interest created over its assets to secure a loan" }
+      - { id: d, text: "a tax on company profits" }
+    correct: c
+    explanation: "A charge gives the lender a security interest over the company's property until the debt is repaid."
+  - id: 5e330000-0007-4000-8000-000000000005
+    topic_id: 70ffa566-d7ff-7971-8bb6-321cad1e305b
+    difficulty: 2
+    stem: "Under Section 77, particulars of a charge must ordinarily be filed with the Registrar within how many days of its creation?"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "60 days" }
+      - { id: c, text: "90 days" }
+      - { id: d, text: "15 days" }
+    correct: a
+    explanation: "Section 77 sets 30 days from the date of creation of the charge for filing the particulars."
+  - id: 5e330000-0007-4000-8000-000000000006
+    topic_id: 70ffa566-d7ff-7971-8bb6-321cad1e305b
+    difficulty: 3
+    stem: "If the 30-day period for registering a charge is missed, the Registrar may allow registration on payment of additional fees within a further period of:"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "60 days" }
+      - { id: c, text: "90 days" }
+      - { id: d, text: "300 days" }
+    correct: d
+    explanation: "The proviso to Section 77(1) allows a further 300 days with additional fees."
+  - id: 5e330000-0007-4000-8000-000000000007
+    topic_id: b23039e3-4364-722a-83a1-b7517d17e604
+    difficulty: 1
+    stem: "A dividend is:"
+    options:
+      - { id: a, text: "a loan repaid by the company" }
+      - { id: b, text: "a share of company profits distributed to its shareholders" }
+      - { id: c, text: "interest paid on debentures" }
+      - { id: d, text: "a tax charged on profits" }
+    correct: b
+    explanation: "Dividend is the part of profits that a company pays out to its shareholders."
+  - id: 5e330000-0007-4000-8000-000000000008
+    topic_id: b23039e3-4364-722a-83a1-b7517d17e604
+    difficulty: 2
+    stem: "An interim dividend is declared by:"
+    options:
+      - { id: a, text: "the members at the annual general meeting" }
+      - { id: b, text: "the Registrar of Companies" }
+      - { id: c, text: "the Board of Directors" }
+      - { id: d, text: "the statutory auditors" }
+    correct: c
+    explanation: "Under Section 123(3), the Board may declare an interim dividend during the financial year."
+  - id: 5e330000-0007-4000-8000-000000000009
+    topic_id: b23039e3-4364-722a-83a1-b7517d17e604
+    difficulty: 3
+    stem: "Shares on which dividend has remained unpaid or unclaimed for seven consecutive years are transferred to:"
+    options:
+      - { id: a, text: "the Investor Education and Protection Fund" }
+      - { id: b, text: "the National Company Law Tribunal" }
+      - { id: c, text: "the Registrar of Companies" }
+      - { id: d, text: "the company's general reserve" }
+    correct: a
+    explanation: "Section 124(6) requires such shares to be transferred to the Investor Education and Protection Fund."
+  - id: 5e330000-0007-4000-8000-000000000010
+    topic_id: 5121bcc6-0ce3-71b5-8053-5ae7bb83e9ac
+    difficulty: 1
+    stem: "A company must keep its books of account at:"
+    options:
+      - { id: a, text: "the auditor's office" }
+      - { id: b, text: "the Registrar's office" }
+      - { id: c, text: "the home of the company secretary" }
+      - { id: d, text: "its registered office, unless the Board decides another place and informs the Registrar" }
+    correct: d
+    explanation: "Section 128 requires books to be kept at the registered office, or another place the Board decides after notice to the Registrar."
+  - id: 5e330000-0007-4000-8000-000000000011
+    topic_id: 5121bcc6-0ce3-71b5-8053-5ae7bb83e9ac
+    difficulty: 2
+    stem: "Under Section 2(41), the financial year of a company ends on:"
+    options:
+      - { id: a, text: "31st December" }
+      - { id: b, text: "31st March" }
+      - { id: c, text: "30th June" }
+      - { id: d, text: "30th September" }
+    correct: b
+    explanation: "Section 2(41) fixes the financial year to end on the 31st day of March, with limited exceptions allowed by the Tribunal."
+  - id: 5e330000-0007-4000-8000-000000000012
+    topic_id: 5121bcc6-0ce3-71b5-8053-5ae7bb83e9ac
+    difficulty: 3
+    stem: "Under Section 139(6), the Board appoints the first auditor of a company within:"
+    options:
+      - { id: a, text: "7 days of incorporation" }
+      - { id: b, text: "15 days of incorporation" }
+      - { id: c, text: "30 days of registration" }
+      - { id: d, text: "90 days of registration" }
+    correct: c
+    explanation: "The first auditor is appointed by the Board within 30 days of registration, failing which members act within 90 days."
+  - id: 5e330000-0007-4000-8000-000000000013
+    topic_id: e209c148-5d8c-7cb1-8394-5c4d1ba97f4c
+    difficulty: 1
+    stem: "A scheme of compromise or arrangement under Sections 230 to 232 is sanctioned by:"
+    options:
+      - { id: a, text: "SEBI" }
+      - { id: b, text: "the National Company Law Tribunal" }
+      - { id: c, text: "the Reserve Bank of India" }
+      - { id: d, text: "the Registrar of Companies" }
+    correct: b
+    explanation: "The Tribunal (NCLT) receives the application, orders meetings and sanctions the scheme."
+  - id: 5e330000-0007-4000-8000-000000000014
+    topic_id: e209c148-5d8c-7cb1-8394-5c4d1ba97f4c
+    difficulty: 2
+    stem: "A compromise or arrangement is approved at the meeting of creditors or members by:"
+    options:
+      - { id: a, text: "every one of them" }
+      - { id: b, text: "a simple majority in value only" }
+      - { id: c, text: "two-thirds in number only" }
+      - { id: d, text: "a majority in number representing three-fourths in value of those present and voting" }
+    correct: d
+    explanation: "Section 230(6) requires a majority in number representing three-fourths in value of those present and voting."
+  - id: 5e330000-0007-4000-8000-000000000015
+    topic_id: e209c148-5d8c-7cb1-8394-5c4d1ba97f4c
+    difficulty: 3
+    stem: "The fast track merger procedure under Section 233 is available between:"
+    options:
+      - { id: a, text: "two or more small companies, or a holding company and its wholly-owned subsidiary" }
+      - { id: b, text: "any two listed companies" }
+      - { id: c, text: "an Indian company and a foreign company only" }
+      - { id: d, text: "any two companies that accept public deposits" }
+    correct: a
+    explanation: "Section 233 gives a simpler route for small companies and for a holding company with its wholly-owned subsidiary."
+  - id: 5e330000-0007-4000-8000-000000000016
+    topic_id: 65a51d67-8322-7fa5-8a41-7a9f4ed11af2
+    difficulty: 1
+    stem: "The provisions on a dormant company are in Section:"
+    options:
+      - { id: a, text: "129" }
+      - { id: b, text: "139" }
+      - { id: c, text: "455" }
+      - { id: d, text: "173" }
+    correct: c
+    explanation: "Section 455 of the Companies Act, 2013 deals with dormant companies."
+  - id: 5e330000-0007-4000-8000-000000000017
+    topic_id: 65a51d67-8322-7fa5-8a41-7a9f4ed11af2
+    difficulty: 2
+    stem: "A company may seek dormant status if it is formed for a future project or to hold:"
+    options:
+      - { id: a, text: "public deposits" }
+      - { id: b, text: "an asset or intellectual property, and it has no significant accounting transaction" }
+      - { id: c, text: "foreign currency reserves" }
+      - { id: d, text: "government contracts" }
+    correct: b
+    explanation: "Section 455 describes a dormant company as one for a future project or to hold an asset or intellectual property, with no significant accounting transaction."
+  - id: 5e330000-0007-4000-8000-000000000018
+    topic_id: 65a51d67-8322-7fa5-8a41-7a9f4ed11af2
+    difficulty: 3
+    stem: "An application to the Registrar for dormant status is made in Form:"
+    options:
+      - { id: a, text: "INC-7" }
+      - { id: b, text: "MGT-7" }
+      - { id: c, text: "AOC-4" }
+      - { id: d, text: "MSC-1" }
+    correct: d
+    explanation: "Form MSC-1 is the application for obtaining dormant status under the Companies (Miscellaneous) Rules."
+  - id: 5e330000-0007-4000-8000-000000000019
+    topic_id: e530d9d7-adee-7f38-8b8f-c40d1ec24d23
+    difficulty: 1
+    stem: "Which type of company need not hold an annual general meeting?"
+    options:
+      - { id: a, text: "a public company" }
+      - { id: b, text: "a private company with ten members" }
+      - { id: c, text: "a One Person Company" }
+      - { id: d, text: "a listed company" }
+    correct: c
+    explanation: "A One Person Company has a single member, so the Act exempts it from holding an AGM."
+  - id: 5e330000-0007-4000-8000-000000000020
+    topic_id: e530d9d7-adee-7f38-8b8f-c40d1ec24d23
+    difficulty: 2
+    stem: "Under Section 101, a general meeting needs a notice of at least:"
+    options:
+      - { id: a, text: "21 clear days" }
+      - { id: b, text: "7 clear days" }
+      - { id: c, text: "14 clear days" }
+      - { id: d, text: "30 clear days" }
+    correct: a
+    explanation: "Section 101 requires at least 21 clear days' notice, unless a shorter notice is consented to as the Act allows."
+  - id: 5e330000-0007-4000-8000-000000000021
+    topic_id: e530d9d7-adee-7f38-8b8f-c40d1ec24d23
+    difficulty: 3
+    stem: "For a public company with not more than 1,000 members, the quorum for a general meeting is:"
+    options:
+      - { id: a, text: "2 members present" }
+      - { id: b, text: "3 members present" }
+      - { id: c, text: "5 members personally present" }
+      - { id: d, text: "15 members personally present" }
+    correct: c
+    explanation: "Section 103 sets the quorum at 5 members personally present when the company has up to 1,000 members."
+  - id: 5e330000-0007-4000-8000-000000000022
+    topic_id: ce89e867-5510-7b23-8c53-7009ca9918da
+    difficulty: 1
+    stem: "What is the minimum number of directors of a public company under Section 149?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "3" }
+      - { id: c, text: "5" }
+      - { id: d, text: "7" }
+    correct: b
+    explanation: "A public company needs at least three directors, a private company two and a One Person Company one."
+  - id: 5e330000-0007-4000-8000-000000000023
+    topic_id: ce89e867-5510-7b23-8c53-7009ca9918da
+    difficulty: 2
+    stem: "A company may have at most how many directors without passing a special resolution?"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "12" }
+      - { id: c, text: "21" }
+      - { id: d, text: "15" }
+    correct: d
+    explanation: "Section 149(1) allows a maximum of 15 directors, and more only after a special resolution."
+  - id: 5e330000-0007-4000-8000-000000000024
+    topic_id: ce89e867-5510-7b23-8c53-7009ca9918da
+    difficulty: 3
+    stem: "Every company must have at least one director who stayed in India for not less than how many days in the previous calendar year?"
+    options:
+      - { id: a, text: "90 days" }
+      - { id: b, text: "120 days" }
+      - { id: c, text: "182 days" }
+      - { id: d, text: "240 days" }
+    correct: c
+    explanation: "Section 149(3) requires one resident director who stayed in India for at least 182 days in the previous calendar year."
+  - id: 5e330000-0007-4000-8000-000000000025
+    topic_id: a7216388-7f7b-7839-8294-c5cfd91e9129
+    difficulty: 1
+    stem: "Under Section 149(1), prescribed classes of companies must appoint at least:"
+    options:
+      - { id: a, text: "one woman director" }
+      - { id: b, text: "one nominee of the Government" }
+      - { id: c, text: "one auditor as director" }
+      - { id: d, text: "one foreign director" }
+    correct: a
+    explanation: "The Act requires prescribed companies to have at least one woman director on the Board."
+  - id: 5e330000-0007-4000-8000-000000000026
+    topic_id: a7216388-7f7b-7839-8294-c5cfd91e9129
+    difficulty: 2
+    stem: "In a listed public company, independent directors must be at least:"
+    options:
+      - { id: a, text: "one-fourth of the total directors" }
+      - { id: b, text: "one-third of the total directors" }
+      - { id: c, text: "one-half of the total directors" }
+      - { id: d, text: "two-thirds of the total directors" }
+    correct: b
+    explanation: "Section 149(4) requires at least one-third of the total number of directors to be independent directors."
+  - id: 5e330000-0007-4000-8000-000000000027
+    topic_id: a7216388-7f7b-7839-8294-c5cfd91e9129
+    difficulty: 3
+    stem: "Under Section 180(1)(c), the Board needs a special resolution of the members to:"
+    options:
+      - { id: a, text: "appoint a company secretary" }
+      - { id: b, text: "declare an interim dividend" }
+      - { id: c, text: "hold a Board meeting through video conferencing" }
+      - { id: d, text: "borrow money above the total of paid-up capital, free reserves and securities premium" }
+    correct: d
+    explanation: "Section 180(1)(c) restricts borrowing beyond that limit unless members pass a special resolution."
+  - id: 5e330000-0007-4000-8000-000000000028
+    topic_id: d7dfee57-e10d-7195-8bd8-468dd98012a6
+    difficulty: 1
+    stem: "Under Section 173, the Board must hold at least how many meetings every year?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "3" }
+      - { id: c, text: "4" }
+      - { id: d, text: "6" }
+    correct: c
+    explanation: "Section 173(3) requires four Board meetings a year, with a gap of not more than 120 days between two meetings."
+  - id: 5e330000-0007-4000-8000-000000000029
+    topic_id: d7dfee57-e10d-7195-8bd8-468dd98012a6
+    difficulty: 2
+    stem: "The first Board meeting of a company must be held within:"
+    options:
+      - { id: a, text: "15 days of incorporation" }
+      - { id: b, text: "30 days of incorporation" }
+      - { id: c, text: "60 days of incorporation" }
+      - { id: d, text: "90 days of incorporation" }
+    correct: b
+    explanation: "Section 173(1) requires the first Board meeting within 30 days of the date of incorporation."
+  - id: 5e330000-0007-4000-8000-000000000030
+    topic_id: d7dfee57-e10d-7195-8bd8-468dd98012a6
+    difficulty: 3
+    stem: "The quorum for a Board meeting is one-third of the total strength or this many directors, whichever is higher:"
+    options:
+      - { id: a, text: "two directors" }
+      - { id: b, text: "three directors" }
+      - { id: c, text: "five directors" }
+      - { id: d, text: "one director" }
+    correct: a
+    explanation: "Section 174 sets the quorum at one-third of the total strength or two directors, whichever is higher."
+  - id: 5e330000-0007-4000-8000-000000000031
+    topic_id: 3da5e0a0-20f3-78d9-8411-d61e33d2c8ec
+    difficulty: 1
+    stem: "The Board's report under Section 134 is attached to:"
+    options:
+      - { id: a, text: "the share certificate" }
+      - { id: b, text: "the prospectus" }
+      - { id: c, text: "the financial statements laid before the members" }
+      - { id: d, text: "the minutes of a Board meeting" }
+    correct: c
+    explanation: "Section 134 requires the Board's report to be attached to the financial statements laid before the company in general meeting."
+  - id: 5e330000-0007-4000-8000-000000000032
+    topic_id: 3da5e0a0-20f3-78d9-8411-d61e33d2c8ec
+    difficulty: 2
+    stem: "The Directors' Responsibility Statement forms part of:"
+    options:
+      - { id: a, text: "the Board's report" }
+      - { id: b, text: "the auditor's report" }
+      - { id: c, text: "the cash flow statement" }
+      - { id: d, text: "the balance sheet" }
+    correct: a
+    explanation: "Section 134(3)(c) and 134(5) place the Directors' Responsibility Statement in the Board's report."
+  - id: 5e330000-0007-4000-8000-000000000033
+    topic_id: 3da5e0a0-20f3-78d9-8411-d61e33d2c8ec
+    difficulty: 3
+    stem: "If the chairperson is not authorised by the Board to sign, the Board's report is signed by:"
+    options:
+      - { id: a, text: "the company secretary alone" }
+      - { id: b, text: "two directors, one of whom is the managing director where there is one" }
+      - { id: c, text: "any one shareholder" }
+      - { id: d, text: "the statutory auditor" }
+    correct: b
+    explanation: "Section 134(6) says the report is signed by the authorised chairperson or otherwise by two directors, one being the managing director if any."
+  - id: 5e330000-0007-4000-8000-000000000034
+    topic_id: c5fc2733-6121-7e93-832b-c925fbc64ab9
+    difficulty: 1
+    stem: "Which of the following is a Key Managerial Personnel under Section 2(51)?"
+    options:
+      - { id: a, text: "the statutory auditor" }
+      - { id: b, text: "an independent director" }
+      - { id: c, text: "the company secretary" }
+      - { id: d, text: "a debenture trustee" }
+    correct: c
+    explanation: "Section 2(51) lists the CEO or managing director, company secretary, whole-time director and CFO among KMP."
+  - id: 5e330000-0007-4000-8000-000000000035
+    topic_id: c5fc2733-6121-7e93-832b-c925fbc64ab9
+    difficulty: 2
+    stem: "Under Section 197, the total managerial remuneration payable by a public company generally cannot exceed what share of net profits?"
+    options:
+      - { id: a, text: "5 per cent" }
+      - { id: b, text: "7 per cent" }
+      - { id: c, text: "15 per cent" }
+      - { id: d, text: "11 per cent" }
+    correct: d
+    explanation: "Section 197 caps the overall managerial remuneration at 11 per cent of net profits, subject to the exceptions in the Act."
+  - id: 5e330000-0007-4000-8000-000000000036
+    topic_id: c5fc2733-6121-7e93-832b-c925fbc64ab9
+    difficulty: 3
+    stem: "Under Section 203, a whole-time Key Managerial Personnel is appointed by:"
+    options:
+      - { id: a, text: "a Board resolution that sets out the terms and conditions" }
+      - { id: b, text: "the Registrar of Companies" }
+      - { id: c, text: "the statutory auditor" }
+      - { id: d, text: "an order of the Tribunal" }
+    correct: a
+    explanation: "Section 203(1) requires appointment by means of a Board resolution containing the terms and conditions, including remuneration."
+  - id: 5e330000-0007-4000-8000-000000000037
+    topic_id: 17ca0d7e-8542-7f1d-8c09-8299ce685aab
+    difficulty: 1
+    stem: "In a sole proprietorship, the liability of the proprietor for business debts is:"
+    options:
+      - { id: a, text: "limited to the capital invested" }
+      - { id: b, text: "unlimited" }
+      - { id: c, text: "limited to a guarantee amount" }
+      - { id: d, text: "shared with the Government" }
+    correct: b
+    explanation: "A sole proprietor and the business are the same person in law, so personal assets can be used to pay business debts."
+  - id: 5e330000-0007-4000-8000-000000000038
+    topic_id: 17ca0d7e-8542-7f1d-8c09-8299ce685aab
+    difficulty: 2
+    stem: "Under Section 4 of the Indian Partnership Act, 1932, partnership is the relation between persons who have agreed to:"
+    options:
+      - { id: a, text: "hold shares in a company" }
+      - { id: b, text: "pay equal income tax" }
+      - { id: c, text: "lend money to each other" }
+      - { id: d, text: "share the profits of a business carried on by all or any of them acting for all" }
+    correct: d
+    explanation: "Section 4 defines partnership by an agreement to share profits of a business carried on by all or any of them acting for all."
+  - id: 5e330000-0007-4000-8000-000000000039
+    topic_id: 17ca0d7e-8542-7f1d-8c09-8299ce685aab
+    difficulty: 3
+    stem: "In a Hindu Undivided Family business, the manager of the family business is called the:"
+    options:
+      - { id: a, text: "coparcener" }
+      - { id: b, text: "nominee" }
+      - { id: c, text: "Karta" }
+      - { id: d, text: "trustee" }
+    correct: c
+    explanation: "The senior member who manages the joint family business is the Karta."
+  - id: 5e330000-0007-4000-8000-000000000040
+    topic_id: 24ad5260-602a-7458-87fc-315878772113
+    difficulty: 1
+    stem: "The principle that a company has a legal personality separate from its members is associated with:"
+    options:
+      - { id: a, text: "Donoghue v Stevenson" }
+      - { id: b, text: "Salomon v Salomon & Co. Ltd" }
+      - { id: c, text: "Carlill v Carbolic Smoke Ball Co." }
+      - { id: d, text: "Foss v Harbottle" }
+    correct: b
+    explanation: "Salomon v Salomon & Co. Ltd established that a registered company is a separate legal person."
+  - id: 5e330000-0007-4000-8000-000000000041
+    topic_id: 24ad5260-602a-7458-87fc-315878772113
+    difficulty: 2
+    stem: "The maximum number of members of a private company, excluding employees and former employees who are members, is:"
+    options:
+      - { id: a, text: "50" }
+      - { id: b, text: "100" }
+      - { id: c, text: "500" }
+      - { id: d, text: "200" }
+    correct: d
+    explanation: "Section 2(68) limits a private company to 200 members."
+  - id: 5e330000-0007-4000-8000-000000000042
+    topic_id: 24ad5260-602a-7458-87fc-315878772113
+    difficulty: 3
+    stem: "The memorandum of a One Person Company must name a nominee who will:"
+    options:
+      - { id: a, text: "manage the company every day" }
+      - { id: b, text: "act as the auditor" }
+      - { id: c, text: "become the member if the sole member dies or becomes incapable of contracting" }
+      - { id: d, text: "vote on behalf of the Registrar" }
+    correct: c
+    explanation: "Section 3(1)(c) requires a nominee so the company continues if the single member dies or is unable to contract."
+  - id: 5e330000-0007-4000-8000-000000000043
+    topic_id: 6965b8f7-0edf-756e-8ff0-fb9b1f856846
+    difficulty: 1
+    stem: "A Limited Liability Partnership in India is governed by:"
+    options:
+      - { id: a, text: "the Limited Liability Partnership Act, 2008" }
+      - { id: b, text: "the Indian Partnership Act, 1932" }
+      - { id: c, text: "the Companies Act, 2013 alone" }
+      - { id: d, text: "the Societies Registration Act, 1860" }
+    correct: a
+    explanation: "The LLP Act, 2008 creates and governs LLPs as bodies corporate with separate legal identity."
+  - id: 5e330000-0007-4000-8000-000000000044
+    topic_id: 6965b8f7-0edf-756e-8ff0-fb9b1f856846
+    difficulty: 2
+    stem: "What is the minimum number of partners needed to form an LLP?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "2" }
+      - { id: c, text: "3" }
+      - { id: d, text: "7" }
+    correct: b
+    explanation: "The LLP Act requires at least two partners to carry on business with a view to profit."
+  - id: 5e330000-0007-4000-8000-000000000045
+    topic_id: 6965b8f7-0edf-756e-8ff0-fb9b1f856846
+    difficulty: 3
+    stem: "An LLP must have at least two designated partners who are individuals, and at least one of them must be:"
+    options:
+      - { id: a, text: "a chartered accountant" }
+      - { id: b, text: "a company secretary" }
+      - { id: c, text: "a lawyer" }
+      - { id: d, text: "resident in India" }
+    correct: d
+    explanation: "Section 7 of the LLP Act requires at least one designated partner to be resident in India."
+  - id: 5e330000-0007-4000-8000-000000000046
+    topic_id: c9075c34-fd93-75ac-8d5c-8012ff200700
+    difficulty: 1
+    stem: "In India, startups are recognised by:"
+    options:
+      - { id: a, text: "SEBI" }
+      - { id: b, text: "the Reserve Bank of India" }
+      - { id: c, text: "DPIIT" }
+      - { id: d, text: "the Election Commission" }
+    correct: c
+    explanation: "The Department for Promotion of Industry and Internal Trade recognises startups under the Startup India initiative."
+  - id: 5e330000-0007-4000-8000-000000000047
+    topic_id: c9075c34-fd93-75ac-8d5c-8012ff200700
+    difficulty: 2
+    stem: "Which of these entities can be recognised as a startup?"
+    options:
+      - { id: a, text: "a sole proprietorship" }
+      - { id: b, text: "a Hindu Undivided Family" }
+      - { id: c, text: "a cooperative society" }
+      - { id: d, text: "a private limited company" }
+    correct: d
+    explanation: "Only a private limited company, a registered partnership firm or an LLP qualifies for DPIIT recognition."
+  - id: 5e330000-0007-4000-8000-000000000048
+    topic_id: c9075c34-fd93-75ac-8d5c-8012ff200700
+    difficulty: 3
+    stem: "Under the DPIIT definition, an entity's turnover must not have exceeded which amount in any financial year since incorporation?"
+    options:
+      - { id: a, text: "Rs 10 crore" }
+      - { id: b, text: "Rs 100 crore" }
+      - { id: c, text: "Rs 250 crore" }
+      - { id: d, text: "Rs 500 crore" }
+    correct: b
+    explanation: "The DPIIT notification requires turnover of not more than Rs 100 crore in any year, and incorporation within the last 10 years."
+  - id: 5e330000-0007-4000-8000-000000000049
+    topic_id: 0950f622-c9ab-739f-8604-ddf992f91089
+    difficulty: 1
+    stem: "An MSME is registered on the:"
+    options:
+      - { id: a, text: "SPICe+ form" }
+      - { id: b, text: "TReDS platform" }
+      - { id: c, text: "Udyam Registration portal" }
+      - { id: d, text: "MCA21 filing portal" }
+    correct: c
+    explanation: "Udyam Registration is the online, paperless registration route run by the Ministry of MSME."
+  - id: 5e330000-0007-4000-8000-000000000050
+    topic_id: 0950f622-c9ab-739f-8604-ddf992f91089
+    difficulty: 2
+    stem: "Under the MSMED Act, 2006, an enterprise is classed as micro, small or medium on the basis of:"
+    options:
+      - { id: a, text: "the number of directors" }
+      - { id: b, text: "its place of registration" }
+      - { id: c, text: "the number of shareholders" }
+      - { id: d, text: "investment in plant and machinery or equipment, and turnover" }
+    correct: d
+    explanation: "The classification uses investment limits and turnover limits fixed by the Government."
+  - id: 5e330000-0007-4000-8000-000000000051
+    topic_id: 0950f622-c9ab-739f-8604-ddf992f91089
+    difficulty: 3
+    stem: "Under Section 15 of the MSMED Act, a buyer must pay a micro or small enterprise supplier within a period that in no case exceeds:"
+    options:
+      - { id: a, text: "30 days from acceptance" }
+      - { id: b, text: "45 days from acceptance" }
+      - { id: c, text: "60 days from acceptance" }
+      - { id: d, text: "90 days from acceptance" }
+    correct: b
+    explanation: "Section 15 allows the agreed credit period but never more than 45 days from the day of acceptance or deemed acceptance."
+  - id: 5e330000-0007-4000-8000-000000000052
+    topic_id: 94460b88-97cc-7558-86a5-dc5590b52e23
+    difficulty: 1
+    stem: "Conversion of a business entity means:"
+    options:
+      - { id: a, text: "closing the business permanently" }
+      - { id: b, text: "selling the business stock at a discount" }
+      - { id: c, text: "changing the legal form of an existing business into another form" }
+      - { id: d, text: "handing all assets to the Government" }
+    correct: c
+    explanation: "Conversion changes the legal form, for example a partnership firm becoming a company or a private company becoming public."
+  - id: 5e330000-0007-4000-8000-000000000053
+    topic_id: 94460b88-97cc-7558-86a5-dc5590b52e23
+    difficulty: 2
+    stem: "To convert a private company into a public company, the articles must be altered by:"
+    options:
+      - { id: a, text: "a special resolution under Section 14" }
+      - { id: b, text: "an ordinary resolution" }
+      - { id: c, text: "a Board resolution alone" }
+      - { id: d, text: "an order of the High Court only" }
+    correct: a
+    explanation: "Section 14 requires a special resolution to alter the articles, followed by the Registrar's approval."
+  - id: 5e330000-0007-4000-8000-000000000054
+    topic_id: 94460b88-97cc-7558-86a5-dc5590b52e23
+    difficulty: 3
+    stem: "After conversion into a public company, the minimum number of members and directors needed is:"
+    options:
+      - { id: a, text: "2 members and 2 directors" }
+      - { id: b, text: "3 members and 3 directors" }
+      - { id: c, text: "5 members and 2 directors" }
+      - { id: d, text: "7 members and 3 directors" }
+    correct: d
+    explanation: "A public company needs at least seven members and three directors."
+  - id: 5e330000-0007-4000-8000-000000000055
+    topic_id: e6edab39-fa62-75a9-8d8e-b7b031aab9ba
+    difficulty: 1
+    stem: "Private trusts in India are governed by:"
+    options:
+      - { id: a, text: "the Societies Registration Act, 1860" }
+      - { id: b, text: "the Indian Trusts Act, 1882" }
+      - { id: c, text: "the Indian Partnership Act, 1932" }
+      - { id: d, text: "the Companies Act, 2013" }
+    correct: b
+    explanation: "The Indian Trusts Act, 1882 sets out the law for private trusts."
+  - id: 5e330000-0007-4000-8000-000000000056
+    topic_id: e6edab39-fa62-75a9-8d8e-b7b031aab9ba
+    difficulty: 2
+    stem: "A society can be registered under the Societies Registration Act, 1860 by at least how many persons?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "3" }
+      - { id: c, text: "5" }
+      - { id: d, text: "7" }
+    correct: d
+    explanation: "Section 1 of the Act allows seven or more persons to form a society by subscribing a memorandum."
+  - id: 5e330000-0007-4000-8000-000000000057
+    topic_id: e6edab39-fa62-75a9-8d8e-b7b031aab9ba
+    difficulty: 3
+    stem: "The 97th Constitutional Amendment made the right to form cooperative societies a fundamental right under:"
+    options:
+      - { id: a, text: "Article 14" }
+      - { id: b, text: "Article 21" }
+      - { id: c, text: "Article 19(1)(c)" }
+      - { id: d, text: "Article 32" }
+    correct: c
+    explanation: "The amendment added the words 'cooperative societies' to Article 19(1)(c)."
+  - id: 5e330000-0007-4000-8000-000000000058
+    topic_id: cba5f3f5-86dd-70a3-8adf-ef24a4e3e9a6
+    difficulty: 1
+    stem: "The regulator of the securities market in India is:"
+    options:
+      - { id: a, text: "SEBI" }
+      - { id: b, text: "IRDAI" }
+      - { id: c, text: "PFRDA" }
+      - { id: d, text: "the Competition Commission" }
+    correct: a
+    explanation: "The Securities and Exchange Board of India regulates the securities market under the SEBI Act, 1992."
+  - id: 5e330000-0007-4000-8000-000000000059
+    topic_id: cba5f3f5-86dd-70a3-8adf-ef24a4e3e9a6
+    difficulty: 2
+    stem: "A non-banking financial company must obtain registration from the Reserve Bank of India under:"
+    options:
+      - { id: a, text: "Section 7 of the Insurance Act, 1938" }
+      - { id: b, text: "Section 12 of the SEBI Act, 1992" }
+      - { id: c, text: "Section 45-IA of the RBI Act, 1934" }
+      - { id: d, text: "Section 3 of the Companies Act, 2013" }
+    correct: c
+    explanation: "Section 45-IA of the RBI Act, 1934 requires an NBFC to hold a certificate of registration from the RBI."
+  - id: 5e330000-0007-4000-8000-000000000060
+    topic_id: cba5f3f5-86dd-70a3-8adf-ef24a4e3e9a6
+    difficulty: 3
+    stem: "Under the SEBI Mutual Funds Regulations, a mutual fund in India is constituted as:"
+    options:
+      - { id: a, text: "a partnership firm" }
+      - { id: b, text: "a trust" }
+      - { id: c, text: "a cooperative society" }
+      - { id: d, text: "an LLP" }
+    correct: b
+    explanation: "A mutual fund is set up as a trust, with a sponsor, trustees and an asset management company."
+  - id: 5e330000-0007-4000-8000-000000000061
+    topic_id: 24c4d3b6-354d-70fa-883a-798fcce39d0f
+    difficulty: 1
+    stem: "A joint venture is:"
+    options:
+      - { id: a, text: "a loan from a bank" }
+      - { id: b, text: "a permanent merger of two companies" }
+      - { id: c, text: "a Government grant" }
+      - { id: d, text: "an arrangement where two or more parties pool resources for a business purpose and share profits and risks" }
+    correct: d
+    explanation: "Parties in a joint venture combine resources for an agreed business project and share its results."
+  - id: 5e330000-0007-4000-8000-000000000062
+    topic_id: 24c4d3b6-354d-70fa-883a-798fcce39d0f
+    difficulty: 2
+    stem: "In a franchise, the franchisor gives the franchisee:"
+    options:
+      - { id: a, text: "ownership of the franchisor's company" }
+      - { id: b, text: "the right to use its brand and business system for a fee or royalty" }
+      - { id: c, text: "a seat on the franchisor's Board" }
+      - { id: d, text: "its tax registration" }
+    correct: b
+    explanation: "A franchise licenses the brand and operating system to the franchisee in return for payments."
+  - id: 5e330000-0007-4000-8000-000000000063
+    topic_id: 24c4d3b6-354d-70fa-883a-798fcce39d0f
+    difficulty: 3
+    stem: "Unlike an incorporated joint venture, a contractual strategic alliance:"
+    options:
+      - { id: a, text: "does not create a new separate legal entity" }
+      - { id: b, text: "must be registered as a company" }
+      - { id: c, text: "always needs one party to hold 100 per cent equity" }
+      - { id: d, text: "must be listed on a stock exchange" }
+    correct: a
+    explanation: "A contractual alliance rests on an agreement between the parties and does not form a new company."
+  - id: 5e330000-0007-4000-8000-000000000064
+    topic_id: d24932c5-5d26-765e-8caa-91c5b3f1c124
+    difficulty: 1
+    stem: "A liaison office of a foreign company in India can:"
+    options:
+      - { id: a, text: "manufacture goods for sale" }
+      - { id: b, text: "trade and earn commercial income" }
+      - { id: c, text: "lend money in India" }
+      - { id: d, text: "act as a communication channel between the head office and parties in India, without commercial activity" }
+    correct: d
+    explanation: "A liaison office only represents the parent and collects and passes on information, with no business activity."
+  - id: 5e330000-0007-4000-8000-000000000065
+    topic_id: d24932c5-5d26-765e-8caa-91c5b3f1c124
+    difficulty: 2
+    stem: "The setting up of branch or liaison offices in India by a foreign company is regulated under:"
+    options:
+      - { id: a, text: "the Foreign Exchange Management Act, 1999" }
+      - { id: b, text: "the Indian Contract Act, 1872" }
+      - { id: c, text: "the Sale of Goods Act, 1930" }
+      - { id: d, text: "the Industrial Disputes Act, 1947" }
+    correct: a
+    explanation: "FEMA and the regulations made under it, with RBI permission, govern such offices."
+  - id: 5e330000-0007-4000-8000-000000000066
+    topic_id: d24932c5-5d26-765e-8caa-91c5b3f1c124
+    difficulty: 3
+    stem: "The expenses of a liaison office in India must be met through:"
+    options:
+      - { id: a, text: "local sales income" }
+      - { id: b, text: "inward remittances from the head office abroad" }
+      - { id: c, text: "bank loans in India" }
+      - { id: d, text: "local donations" }
+    correct: b
+    explanation: "Since a liaison office cannot earn income, its expenses come from foreign exchange remitted by the head office."
+  - id: 5e330000-0007-4000-8000-000000000067
+    topic_id: a4eb41d0-3d61-73d3-8cce-406858b3f516
+    difficulty: 1
+    stem: "A Double Taxation Avoidance Agreement is meant to:"
+    options:
+      - { id: a, text: "raise tax rates on foreign income" }
+      - { id: b, text: "ban foreign income" }
+      - { id: c, text: "prevent the same income from being taxed in two countries" }
+      - { id: d, text: "fix exchange rates" }
+    correct: c
+    explanation: "A DTAA allocates taxing rights between two countries so income is not taxed twice."
+  - id: 5e330000-0007-4000-8000-000000000068
+    topic_id: a4eb41d0-3d61-73d3-8cce-406858b3f516
+    difficulty: 2
+    stem: "A wholly owned subsidiary abroad of an Indian company is one in which the Indian company holds:"
+    options:
+      - { id: a, text: "26 per cent of the equity" }
+      - { id: b, text: "51 per cent of the equity" }
+      - { id: c, text: "74 per cent of the equity" }
+      - { id: d, text: "100 per cent of the equity" }
+    correct: d
+    explanation: "Wholly owned means the parent holds all the equity capital of the subsidiary."
+  - id: 5e330000-0007-4000-8000-000000000069
+    topic_id: a4eb41d0-3d61-73d3-8cce-406858b3f516
+    difficulty: 3
+    stem: "Overseas investment by Indian entities is governed by:"
+    options:
+      - { id: a, text: "the Indian Stamp Act, 1899" }
+      - { id: b, text: "the Foreign Exchange Management (Overseas Investment) Rules, 2022" }
+      - { id: c, text: "the Payment of Bonus Act, 1965" }
+      - { id: d, text: "the Negotiable Instruments Act, 1881" }
+    correct: b
+    explanation: "The 2022 Overseas Investment Rules under FEMA set out how Indian residents may invest abroad."
+  - id: 5e330000-0007-4000-8000-000000000070
+    topic_id: a27c26a5-29c8-7f76-813d-d600daf041d9
+    difficulty: 1
+    stem: "Shops and commercial establishments are mainly regulated by:"
+    options:
+      - { id: a, text: "the Negotiable Instruments Act" }
+      - { id: b, text: "the Indian Evidence Act" }
+      - { id: c, text: "the Sale of Goods Act" }
+      - { id: d, text: "the respective State Shops and Establishments Acts" }
+    correct: d
+    explanation: "Shops and establishments law is made by each State, so registration is under the State Act."
+  - id: 5e330000-0007-4000-8000-000000000071
+    topic_id: a27c26a5-29c8-7f76-813d-d600daf041d9
+    difficulty: 2
+    stem: "Before setting up a polluting industry, one must obtain from the State Pollution Control Board:"
+    options:
+      - { id: a, text: "a trademark registration" }
+      - { id: b, text: "an import licence" }
+      - { id: c, text: "Consent to Establish under the Water and Air Acts" }
+      - { id: d, text: "a bank guarantee" }
+    correct: c
+    explanation: "The Water Act, 1974 and Air Act, 1981 require consent to establish before construction, then consent to operate."
+  - id: 5e330000-0007-4000-8000-000000000072
+    topic_id: a27c26a5-29c8-7f76-813d-d600daf041d9
+    difficulty: 3
+    stem: "A food business operator in India needs a licence or registration under:"
+    options:
+      - { id: a, text: "the Drugs and Cosmetics Act, 1940" }
+      - { id: b, text: "the Food Safety and Standards Act, 2006" }
+      - { id: c, text: "the Legal Metrology Act, 2009" }
+      - { id: d, text: "the Essential Commodities Act, 1955" }
+    correct: b
+    explanation: "The FSS Act, 2006 requires every food business to hold an FSSAI licence or registration."
+  - id: 5e330000-0007-4000-8000-000000000073
+    topic_id: 29077566-98bc-7d2b-890e-0d2407a45ce8
+    difficulty: 1
+    stem: "A Permanent Account Number (PAN) is issued by:"
+    options:
+      - { id: a, text: "the Ministry of Corporate Affairs" }
+      - { id: b, text: "the Reserve Bank of India" }
+      - { id: c, text: "the DGFT" }
+      - { id: d, text: "the Income Tax Department" }
+    correct: d
+    explanation: "PAN is a ten-character identifier allotted by the Income Tax Department."
+  - id: 5e330000-0007-4000-8000-000000000074
+    topic_id: 29077566-98bc-7d2b-890e-0d2407a45ce8
+    difficulty: 2
+    stem: "A Tax Deduction and Collection Account Number (TAN) is required by persons who:"
+    options:
+      - { id: a, text: "deduct or collect tax at source" }
+      - { id: b, text: "only file wealth statements" }
+      - { id: c, text: "only import goods" }
+      - { id: d, text: "only hold shares" }
+    correct: a
+    explanation: "TAN must be quoted by those responsible for deducting or collecting tax at source."
+  - id: 5e330000-0007-4000-8000-000000000075
+    topic_id: 29077566-98bc-7d2b-890e-0d2407a45ce8
+    difficulty: 3
+    stem: "The Importer-Exporter Code is issued by:"
+    options:
+      - { id: a, text: "SEBI" }
+      - { id: b, text: "the GST Commissioner" }
+      - { id: c, text: "the Directorate General of Foreign Trade" }
+      - { id: d, text: "the Reserve Bank of India" }
+    correct: c
+    explanation: "The DGFT issues the 10-character IEC needed for import and export business."
+  - id: 5e330000-0007-4000-8000-000000000076
+    topic_id: 8c651547-9bc7-7f02-8974-1155e00e728c
+    difficulty: 1
+    stem: "In the Seventh Schedule of the Constitution, labour welfare falls in the:"
+    options:
+      - { id: a, text: "Union List" }
+      - { id: b, text: "Concurrent List" }
+      - { id: c, text: "State List only" }
+      - { id: d, text: "Residuary List" }
+    correct: b
+    explanation: "Both Parliament and State legislatures can make laws on labour welfare because it is a Concurrent List subject."
+  - id: 5e330000-0007-4000-8000-000000000077
+    topic_id: 8c651547-9bc7-7f02-8974-1155e00e728c
+    difficulty: 2
+    stem: "Article 43 of the Constitution directs the State to secure for workers:"
+    options:
+      - { id: a, text: "free legal aid" }
+      - { id: b, text: "a uniform civil code" }
+      - { id: c, text: "organisation of village panchayats" }
+      - { id: d, text: "a living wage and conditions of work that ensure a decent standard of life" }
+    correct: d
+    explanation: "Article 43, a Directive Principle, speaks of a living wage and decent working conditions."
+  - id: 5e330000-0007-4000-8000-000000000078
+    topic_id: 8c651547-9bc7-7f02-8974-1155e00e728c
+    difficulty: 3
+    stem: "Article 24 prohibits the employment of children below which age in factories, mines or other hazardous work?"
+    options:
+      - { id: a, text: "14 years" }
+      - { id: b, text: "16 years" }
+      - { id: c, text: "18 years" }
+      - { id: d, text: "12 years" }
+    correct: a
+    explanation: "Article 24 bars employment of children below 14 years in any factory, mine or hazardous employment."
+  - id: 5e330000-0007-4000-8000-000000000079
+    topic_id: 75ab0203-2b05-7528-81d8-f7c1ca13a204
+    difficulty: 1
+    stem: "How many Labour Codes were enacted by Parliament to consolidate central labour laws?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "3" }
+      - { id: c, text: "4" }
+      - { id: d, text: "5" }
+    correct: c
+    explanation: "The four codes are on Wages, Industrial Relations, Social Security, and Occupational Safety, Health and Working Conditions."
+  - id: 5e330000-0007-4000-8000-000000000080
+    topic_id: 75ab0203-2b05-7528-81d8-f7c1ca13a204
+    difficulty: 2
+    stem: "The laws on payment of wages, minimum wages, payment of bonus and equal remuneration were merged into:"
+    options:
+      - { id: a, text: "the Industrial Relations Code, 2020" }
+      - { id: b, text: "the Code on Social Security, 2020" }
+      - { id: c, text: "the Occupational Safety, Health and Working Conditions Code, 2020" }
+      - { id: d, text: "the Code on Wages, 2019" }
+    correct: d
+    explanation: "The Code on Wages, 2019 subsumed those four wage-related Acts."
+  - id: 5e330000-0007-4000-8000-000000000081
+    topic_id: 75ab0203-2b05-7528-81d8-f7c1ca13a204
+    difficulty: 3
+    stem: "The Trade Unions Act, 1926, the Industrial Employment (Standing Orders) Act, 1946 and the Industrial Disputes Act, 1947 were subsumed in:"
+    options:
+      - { id: a, text: "the Code on Wages, 2019" }
+      - { id: b, text: "the Industrial Relations Code, 2020" }
+      - { id: c, text: "the Code on Social Security, 2020" }
+      - { id: d, text: "the Occupational Safety, Health and Working Conditions Code, 2020" }
+    correct: b
+    explanation: "The Industrial Relations Code, 2020 combined these three Acts."
+  - id: 5e330000-0007-4000-8000-000000000082
+    topic_id: 1047aac3-902c-7502-8989-0cf87d52315a
+    difficulty: 1
+    stem: "Which Act regulates health, safety and welfare of workers in factories?"
+    options:
+      - { id: a, text: "the Trade Unions Act, 1926" }
+      - { id: b, text: "the Payment of Gratuity Act, 1972" }
+      - { id: c, text: "the Factories Act, 1948" }
+      - { id: d, text: "the Minimum Wages Act, 1948" }
+    correct: c
+    explanation: "The Factories Act, 1948 deals with safety, health, welfare and working hours in factories."
+  - id: 5e330000-0007-4000-8000-000000000083
+    topic_id: 1047aac3-902c-7502-8989-0cf87d52315a
+    difficulty: 2
+    stem: "Under the Factories Act, 1948, an adult worker cannot be required to work for more than how many hours in a week?"
+    options:
+      - { id: a, text: "40" }
+      - { id: b, text: "54" }
+      - { id: c, text: "60" }
+      - { id: d, text: "48" }
+    correct: d
+    explanation: "Section 51 of the Factories Act limits an adult worker to 48 hours a week."
+  - id: 5e330000-0007-4000-8000-000000000084
+    topic_id: 1047aac3-902c-7502-8989-0cf87d52315a
+    difficulty: 3
+    stem: "Under the Factories Act, 1948, a manufacturing premises is a factory if it has ten or more workers with power, or this many workers without power:"
+    options:
+      - { id: a, text: "five or more" }
+      - { id: b, text: "twenty or more" }
+      - { id: c, text: "fifty or more" }
+      - { id: d, text: "one hundred or more" }
+    correct: b
+    explanation: "Section 2(m) uses ten workers with power and twenty without power."
+  - id: 5e330000-0007-4000-8000-000000000085
+    topic_id: 94db99f2-ca48-7290-8c83-246303f43714
+    difficulty: 1
+    stem: "Under the Trade Unions Act, 1926, a trade union can be registered by a minimum of how many members?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "5" }
+      - { id: c, text: "7" }
+      - { id: d, text: "10" }
+    correct: c
+    explanation: "Section 4 requires at least seven members to subscribe their names to the rules for registration."
+  - id: 5e330000-0007-4000-8000-000000000086
+    topic_id: 94db99f2-ca48-7290-8c83-246303f43714
+    difficulty: 2
+    stem: "Under the Industrial Disputes Act, 1947, a strike is:"
+    options:
+      - { id: a, text: "a cessation of work by a body of persons employed in an industry, acting in combination" }
+      - { id: b, text: "a closure of the place of employment by the employer" }
+      - { id: c, text: "a transfer of workers between plants" }
+      - { id: d, text: "a payment of extra wages for overtime" }
+    correct: a
+    explanation: "Section 2(q) defines a strike as a cessation of work by a body of workers acting in combination."
+  - id: 5e330000-0007-4000-8000-000000000087
+    topic_id: 94db99f2-ca48-7290-8c83-246303f43714
+    difficulty: 3
+    stem: "Termination of a workman's service because of surplus labour, and not as a disciplinary punishment, is called:"
+    options:
+      - { id: a, text: "lay-off" }
+      - { id: b, text: "retrenchment" }
+      - { id: c, text: "lock-out" }
+      - { id: d, text: "strike" }
+    correct: b
+    explanation: "Section 2(oo) defines retrenchment as termination for any reason other than punishment by disciplinary action, with listed exceptions."
+  - id: 5e330000-0007-4000-8000-000000000088
+    topic_id: 913b2e40-be84-7ff3-88c9-8dd91d53bb96
+    difficulty: 1
+    stem: "The Minimum Wages Act, 1948 is meant to:"
+    options:
+      - { id: a, text: "cap company profits" }
+      - { id: b, text: "set maximum wages for workers" }
+      - { id: c, text: "fix dividend rates" }
+      - { id: d, text: "fix minimum rates of wages for scheduled employments" }
+    correct: d
+    explanation: "The Act lets the appropriate Government fix minimum wage rates for scheduled employments."
+  - id: 5e330000-0007-4000-8000-000000000089
+    topic_id: 913b2e40-be84-7ff3-88c9-8dd91d53bb96
+    difficulty: 2
+    stem: "Under the Payment of Bonus Act, 1965, the minimum bonus payable is what percentage of the wages earned?"
+    options:
+      - { id: a, text: "5 per cent" }
+      - { id: b, text: "6.5 per cent" }
+      - { id: c, text: "8.33 per cent" }
+      - { id: d, text: "12 per cent" }
+    correct: c
+    explanation: "Section 10 sets the minimum bonus at 8.33 per cent of salary or wage, or Rs 100, whichever is higher."
+  - id: 5e330000-0007-4000-8000-000000000090
+    topic_id: 913b2e40-be84-7ff3-88c9-8dd91d53bb96
+    difficulty: 3
+    stem: "The Equal Remuneration Act, 1976 requires equal pay to men and women for:"
+    options:
+      - { id: a, text: "the same work or work of a similar nature" }
+      - { id: b, text: "any work of the same employer" }
+      - { id: c, text: "work done in the same city" }
+      - { id: d, text: "work of equal duration regardless of the job" }
+    correct: a
+    explanation: "The Act bars pay discrimination on grounds of sex for the same work or work of a similar nature."
+  - id: 5e330000-0007-4000-8000-000000000091
+    topic_id: e3914e5f-a566-76f7-8159-0a5558431d8f
+    difficulty: 1
+    stem: "An employee's contribution to the Employees' Provident Fund is generally what share of basic wages plus dearness allowance?"
+    options:
+      - { id: a, text: "8 per cent" }
+      - { id: b, text: "12 per cent" }
+      - { id: c, text: "15 per cent" }
+      - { id: d, text: "20 per cent" }
+    correct: b
+    explanation: "The standard employee contribution under the EPF scheme is 12 per cent of basic wages and dearness allowance."
+  - id: 5e330000-0007-4000-8000-000000000092
+    topic_id: e3914e5f-a566-76f7-8159-0a5558431d8f
+    difficulty: 2
+    stem: "Under the Payment of Gratuity Act, 1972, gratuity is generally payable after continuous service of at least:"
+    options:
+      - { id: a, text: "1 year" }
+      - { id: b, text: "2 years" }
+      - { id: c, text: "3 years" }
+      - { id: d, text: "5 years" }
+    correct: d
+    explanation: "Section 4 requires five years of continuous service, except on death or disablement."
+  - id: 5e330000-0007-4000-8000-000000000093
+    topic_id: e3914e5f-a566-76f7-8159-0a5558431d8f
+    difficulty: 3
+    stem: "Under the Maternity Benefit Act, 1961 as amended in 2017, paid maternity leave for the first two children is:"
+    options:
+      - { id: a, text: "12 weeks" }
+      - { id: b, text: "16 weeks" }
+      - { id: c, text: "26 weeks" }
+      - { id: d, text: "30 weeks" }
+    correct: c
+    explanation: "The 2017 amendment raised maternity benefit to 26 weeks for the first two children."
+  - id: 5e330000-0007-4000-8000-000000000094
+    topic_id: 3e6190c7-7c88-77ec-8ea3-d1425e287d85
+    difficulty: 1
+    stem: "Under the Sexual Harassment of Women at Workplace Act, 2013, an Internal Committee must be set up at every office with at least:"
+    options:
+      - { id: a, text: "5 employees" }
+      - { id: b, text: "10 employees" }
+      - { id: c, text: "20 employees" }
+      - { id: d, text: "50 employees" }
+    correct: b
+    explanation: "Section 4 requires an Internal Committee at each office or branch with ten or more employees."
+  - id: 5e330000-0007-4000-8000-000000000095
+    topic_id: 3e6190c7-7c88-77ec-8ea3-d1425e287d85
+    difficulty: 2
+    stem: "The Presiding Officer of the Internal Committee must be:"
+    options:
+      - { id: a, text: "a woman employed at a senior level at the workplace" }
+      - { id: b, text: "the managing director of the company" }
+      - { id: c, text: "a magistrate" }
+      - { id: d, text: "an officer of the police" }
+    correct: a
+    explanation: "Section 4(2)(a) requires the Presiding Officer to be a woman employed at a senior level at the workplace."
+  - id: 5e330000-0007-4000-8000-000000000096
+    topic_id: 3e6190c7-7c88-77ec-8ea3-d1425e287d85
+    difficulty: 3
+    stem: "A complaint of sexual harassment should be made within how long of the date of the incident, extendable by the committee for reasons recorded?"
+    options:
+      - { id: a, text: "1 month" }
+      - { id: b, text: "2 months" }
+      - { id: c, text: "6 months" }
+      - { id: d, text: "3 months" }
+    correct: d
+    explanation: "Section 9 sets three months, which the committee may extend by a further three months for recorded reasons."
+  - id: 5e330000-0007-4000-8000-000000000097
+    topic_id: 05bce17d-8345-74d3-8c39-83574e0260c7
+    difficulty: 1
+    stem: "Under double entry bookkeeping, every transaction affects:"
+    options:
+      - { id: a, text: "one account only" }
+      - { id: b, text: "exactly three accounts" }
+      - { id: c, text: "at least two accounts, with equal debit and credit" }
+      - { id: d, text: "only the cash account" }
+    correct: c
+    explanation: "Each transaction has two aspects, a debit and a credit of equal amount."
+  - id: 5e330000-0007-4000-8000-000000000099
+    topic_id: 05bce17d-8345-74d3-8c39-83574e0260c7
+    difficulty: 3
+    stem: "The matching concept requires that:"
+    options:
+      - { id: a, text: "all expenses are recorded when they are paid in cash" }
+      - { id: b, text: "the expenses of a period are matched against the revenues earned in that period" }
+      - { id: c, text: "assets are always shown at market value" }
+      - { id: d, text: "revenue is recorded only when cash is received" }
+    correct: b
+    explanation: "Expenses are charged to the period in which they helped earn the revenue, whenever they were paid."
+  - id: 5e330000-0007-4000-8000-000000000100
+    topic_id: cdfe2af4-3d0c-744a-8609-386815267f0f
+    difficulty: 1
+    stem: "The format of the financial statements of a company is prescribed in:"
+    options:
+      - { id: a, text: "Schedule III of the Companies Act, 2013" }
+      - { id: b, text: "Schedule I of the Companies Act, 2013" }
+      - { id: c, text: "the Indian Contract Act, 1872" }
+      - { id: d, text: "the Sale of Goods Act, 1930" }
+    correct: a
+    explanation: "Schedule III sets out the form and content of the balance sheet and statement of profit and loss."
+  - id: 5e330000-0007-4000-8000-000000000101
+    topic_id: cdfe2af4-3d0c-744a-8609-386815267f0f
+    difficulty: 2
+    stem: "Besides the balance sheet and statement of profit and loss, the financial statements of a company include:"
+    options:
+      - { id: a, text: "the minutes of the AGM" }
+      - { id: b, text: "the register of members" }
+      - { id: c, text: "a cash flow statement, except for exempted companies" }
+      - { id: d, text: "the list of directors" }
+    correct: c
+    explanation: "Section 2(40) lists the cash flow statement, with exemptions for companies such as One Person and small companies."
+  - id: 5e330000-0007-4000-8000-000000000102
+    topic_id: cdfe2af4-3d0c-744a-8609-386815267f0f
+    difficulty: 3
+    stem: "Division II of Schedule III applies to companies whose financial statements are prepared in compliance with:"
+    options:
+      - { id: a, text: "the Accounting Standards (AS)" }
+      - { id: b, text: "the Indian Accounting Standards (Ind AS)" }
+      - { id: c, text: "the Banking Regulation Act" }
+      - { id: d, text: "the Cooperative Societies Act" }
+    correct: b
+    explanation: "Division I covers companies following AS, while Division II covers companies required to follow Ind AS."
+  - id: 5e330000-0007-4000-8000-000000000103
+    topic_id: 26806004-fc2d-7e66-8fa3-f7b94c61b0be
+    difficulty: 1
+    stem: "In India, Accounting Standards are issued by:"
+    options:
+      - { id: a, text: "SEBI" }
+      - { id: b, text: "the Reserve Bank of India" }
+      - { id: c, text: "the NCLT" }
+      - { id: d, text: "the Institute of Chartered Accountants of India" }
+    correct: d
+    explanation: "ICAI issues the Accounting Standards, and the Government notifies them under the Companies Act."
+  - id: 5e330000-0007-4000-8000-000000000104
+    topic_id: 26806004-fc2d-7e66-8fa3-f7b94c61b0be
+    difficulty: 2
+    stem: "Indian Accounting Standards (Ind AS) are converged with:"
+    options:
+      - { id: a, text: "International Financial Reporting Standards" }
+      - { id: b, text: "the Income Tax Act" }
+      - { id: c, text: "the GST law" }
+      - { id: d, text: "the Indian Contract Act" }
+    correct: a
+    explanation: "Ind AS are based on IFRS, adapted to Indian conditions."
+  - id: 5e330000-0007-4000-8000-000000000106
+    topic_id: 49b8b28c-725d-77a6-85c3-60c90189888e
+    difficulty: 1
+    stem: "When shares are issued at more than face value, the excess is credited to:"
+    options:
+      - { id: a, text: "the Share Forfeiture Account" }
+      - { id: b, text: "the Securities Premium Account" }
+      - { id: c, text: "the Profit and Loss Account" }
+      - { id: d, text: "the Calls in Arrear Account" }
+    correct: b
+    explanation: "The excess over face value is a premium and is credited to the Securities Premium Account."
+  - id: 5e330000-0007-4000-8000-000000000107
+    topic_id: 49b8b28c-725d-77a6-85c3-60c90189888e
+    difficulty: 2
+    stem: "A company issues 1,000 shares of Rs 10 each at Rs 12 per share. The securities premium is:"
+    options:
+      - { id: a, text: "Rs 1,000" }
+      - { id: b, text: "Rs 10,000" }
+      - { id: c, text: "Rs 12,000" }
+      - { id: d, text: "Rs 2,000" }
+    correct: d
+    explanation: "Premium is Rs 2 per share, so 1,000 shares give Rs 2,000."
+  - id: 5e330000-0007-4000-8000-000000000108
+    topic_id: 49b8b28c-725d-77a6-85c3-60c90189888e
+    difficulty: 3
+    stem: "100 shares of Rs 10 each, issued at par and fully called, are forfeited after Rs 6 per share was received. The Share Forfeiture Account is credited with:"
+    options:
+      - { id: a, text: "Rs 400" }
+      - { id: b, text: "Rs 1,000" }
+      - { id: c, text: "Rs 600" }
+      - { id: d, text: "Rs 60" }
+    correct: c
+    explanation: "The amount already received, 100 x Rs 6 = Rs 600, is credited to the Share Forfeiture Account."
+  - id: 5e330000-0007-4000-8000-000000000109
+    topic_id: 4332e0e5-971d-7598-8387-ff4189e8a323
+    difficulty: 1
+    stem: "Debentures issued at a price lower than their face value are said to be issued at:"
+    options:
+      - { id: a, text: "a premium" }
+      - { id: b, text: "par" }
+      - { id: c, text: "a call" }
+      - { id: d, text: "a discount" }
+    correct: d
+    explanation: "Issue at less than face value is issue at a discount."
+  - id: 5e330000-0007-4000-8000-000000000111
+    topic_id: 4332e0e5-971d-7598-8387-ff4189e8a323
+    difficulty: 3
+    stem: "Debentures of Rs 1,00,000 face value are redeemed at a premium of 10 per cent. The total amount payable is:"
+    options:
+      - { id: a, text: "Rs 90,000" }
+      - { id: b, text: "Rs 1,10,000" }
+      - { id: c, text: "Rs 1,01,000" }
+      - { id: d, text: "Rs 1,00,000" }
+    correct: b
+    explanation: "A 10 per cent premium adds Rs 10,000 to the face value, so Rs 1,10,000 is paid."
+  - id: 5e330000-0007-4000-8000-000000000112
+    topic_id: 4e785973-b176-7a28-8604-a185f4f504cf
+    difficulty: 1
+    stem: "Buy-back of shares means that:"
+    options:
+      - { id: a, text: "members buy shares from other members" }
+      - { id: b, text: "the Government buys shares of the company" }
+      - { id: c, text: "the company purchases its own shares or other specified securities" }
+      - { id: d, text: "the auditor buys shares at book value" }
+    correct: c
+    explanation: "Section 68 allows a company to purchase its own shares, subject to the conditions in the Act."
+  - id: 5e330000-0007-4000-8000-000000000113
+    topic_id: 4e785973-b176-7a28-8604-a185f4f504cf
+    difficulty: 2
+    stem: "Under Section 68, buy-back in a financial year cannot exceed what share of the total paid-up capital and free reserves?"
+    options:
+      - { id: a, text: "10 per cent" }
+      - { id: b, text: "15 per cent" }
+      - { id: c, text: "50 per cent" }
+      - { id: d, text: "25 per cent" }
+    correct: d
+    explanation: "Section 68(2)(c) caps buy-back at 25 per cent of the total paid-up capital and free reserves."
+  - id: 5e330000-0007-4000-8000-000000000114
+    topic_id: 4e785973-b176-7a28-8604-a185f4f504cf
+    difficulty: 3
+    stem: "A buy-back of up to 10 per cent of paid-up equity capital and free reserves may be authorised by:"
+    options:
+      - { id: a, text: "a special resolution of members" }
+      - { id: b, text: "a Board resolution" }
+      - { id: c, text: "an order of the Tribunal" }
+      - { id: d, text: "a notice from SEBI" }
+    correct: b
+    explanation: "Section 68(2)(b) allows the Board to authorise a buy-back up to 10 per cent, and a special resolution is needed above that."
+  - id: 5e330000-0007-4000-8000-000000000115
+    topic_id: 352087b1-bcd2-7ab1-8956-88e0c7518234
+    difficulty: 1
+    stem: "Under Section 129(3), a company with one or more subsidiaries must also prepare:"
+    options:
+      - { id: a, text: "consolidated financial statements" }
+      - { id: b, text: "a prospectus" }
+      - { id: c, text: "a statement of affairs" }
+      - { id: d, text: "a winding up report" }
+    correct: a
+    explanation: "Section 129(3) requires consolidated financial statements of the company and its subsidiaries."
+  - id: 5e330000-0007-4000-8000-000000000116
+    topic_id: 352087b1-bcd2-7ab1-8956-88e0c7518234
+    difficulty: 2
+    stem: "Non-controlling (minority) interest in a subsidiary is:"
+    options:
+      - { id: a, text: "the holding company's reserves" }
+      - { id: b, text: "the amount the parent owes the subsidiary" }
+      - { id: c, text: "the part of the subsidiary's equity not owned by the parent" }
+      - { id: d, text: "the tax paid by the subsidiary" }
+    correct: c
+    explanation: "It is the share of the subsidiary's net assets and profits held by shareholders other than the parent."
+  - id: 5e330000-0007-4000-8000-000000000117
+    topic_id: 352087b1-bcd2-7ab1-8956-88e0c7518234
+    difficulty: 3
+    stem: "In consolidation, if the cost of investment exceeds the parent's share in the subsidiary's net assets at acquisition, the difference is:"
+    options:
+      - { id: a, text: "capital reserve" }
+      - { id: b, text: "goodwill" }
+      - { id: c, text: "securities premium" }
+      - { id: d, text: "revenue profit" }
+    correct: b
+    explanation: "Paying more than the share of net assets acquired gives goodwill on consolidation; a shortfall gives capital reserve."

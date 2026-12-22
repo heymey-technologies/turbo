@@ -1,0 +1,23 @@
+# Keep the knowledge graph about OUR code and docs (graphify also honours .gitignore).
+node_modules/
+**/node_modules/
+dist/
+.next/
+.turbo/
+.dart_tool/
+build/
+coverage/
+**/generated/
+packages/contracts/openapi/
+dart/hm_api/
+apps/mobile/android/
+apps/mobile/ios/
+apps/desk/web/
+apps/marketing/public/
+apps/marketing/e2e/baseline/
+apps/marketing/docs/legacy-home/
+docs/business/
+pnpm-lock.yaml
+pubspec.lock
+graphify-out/
+.claude/skills/**/vendor/

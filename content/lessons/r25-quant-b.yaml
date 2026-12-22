@@ -1,0 +1,652 @@
+review_status: in_review
+source_citation: "HeyMey original lesson (R25, in review)."
+lessons:
+  - topic_id: 7ac182cc-6ec6-7db4-81bb-c1d83474280c
+    title: "Number system"
+    reading_minutes: 2
+    body: |
+      # Number System
+
+      ## What it is
+      The number system covers the kinds of numbers you meet in exams: natural numbers, whole numbers, integers, primes, composites, rational and irrational numbers.
+
+      ## Key ideas
+      - A prime has exactly two factors, 1 and itself. 2 is the only even prime. 1 is neither prime nor composite.
+      - Divisibility by 3: the digit sum is divisible by 3. By 9: the digit sum is divisible by 9. By 11: the difference between the sum of digits in odd places and in even places is 0 or a multiple of 11.
+      - Divisibility by 4 depends on the last two digits; by 8 on the last three digits.
+      - Dividend = Divisor × Quotient + Remainder, and the remainder is always smaller than the divisor.
+      - The unit digit of a power repeats in a cycle. For 2, the cycle is 2, 4, 8, 6.
+
+      ## Worked example
+      Find the remainder when 1000 is divided by 7. Since 7 × 142 = 994, the remainder is 1000 − 994 = 6. So adding 1 makes it 1001, which is divisible by 7.
+
+      ## Common traps
+      - Treating 1 as a prime number.
+      - Forgetting that zero is an even number and a whole number but not a natural number.
+      - Using the wrong cycle length when finding unit digits.
+
+      ## Exam tip
+      Before long division, test the divisibility rules. They often save a full minute in speed-based exams.
+  - topic_id: f6d91b35-e833-751a-88af-ca2f11fcf825
+    title: "Simplification and approximation"
+    reading_minutes: 2
+    body: |
+      # Simplification and Approximation
+
+      ## What it is
+      These questions ask you to calculate a long expression quickly, or to find a value close to the answer without exact working.
+
+      ## Key ideas
+      - Follow BODMAS: Brackets, Orders (powers and roots), Division, Multiplication, Addition, Subtraction. Division and multiplication have equal rank and go left to right.
+      - Bracket order: first the round brackets ( ), then curly { }, then square [ ].
+      - Useful squares: 11² = 121, 12² = 144, 13² = 169, 14² = 196, 15² = 225, 25² = 625.
+      - Use identities: (a + b)² = a² + 2ab + b² and a² − b² = (a + b)(a − b).
+      - For approximation, round each number to a convenient value and compute. For example 49.8 × 20.1 is about 50 × 20 = 1000.
+
+      ## Worked example
+      Simplify 18 + 6 × (12 − 4) ÷ 8.
+      Bracket first: 12 − 4 = 8. Then 6 × 8 = 48. Then 48 ÷ 8 = 6. Finally 18 + 6 = 24.
+
+      ## Common traps
+      - Adding before multiplying.
+      - Rounding too early in a long calculation, which makes the error grow.
+      - Treating "approximately equal to" questions as if they need the exact value.
+
+      ## Exam tip
+      In approximation questions the options are usually far apart. Round boldly and pick the nearest option instead of calculating digits you do not need.
+  - topic_id: 7218455b-f237-7ee2-8300-57246a98e8ea
+    title: "HCF and LCM"
+    reading_minutes: 2
+    body: |
+      # HCF and LCM
+
+      ## What it is
+      The HCF (highest common factor) is the largest number that divides all the given numbers. The LCM (lowest common multiple) is the smallest number that all the given numbers divide.
+
+      ## Key ideas
+      - Prime factorisation method: HCF takes the lowest power of each common prime; LCM takes the highest power of every prime that appears.
+      - For two numbers, HCF × LCM = product of the numbers.
+      - The HCF always divides the LCM.
+      - For fractions: HCF = HCF of numerators ÷ LCM of denominators, and LCM = LCM of numerators ÷ HCF of denominators.
+      - Largest number that divides a, b and c leaving the same remainder r is the HCF of (a − r), (b − r), (c − r).
+      - Smallest number that leaves remainder r when divided by several numbers is LCM + r.
+
+      ## Worked example
+      The HCF of two numbers is 5 and the LCM is 60. One number is 20. The other number is (5 × 60) ÷ 20 = 15.
+
+      ## Common traps
+      - Confusing the two. Bells ringing together again, or tiles that must fit exactly into a floor, use LCM or HCF depending on the question. "Together again" means LCM. "Largest equal size" or "greatest length that measures" means HCF.
+      - Using the product rule for three numbers. It works only for two.
+
+      ## Exam tip
+      Read the last line of the word problem. "Largest" and "greatest" point to HCF. "Smallest" and "after how long" point to LCM.
+  - topic_id: 0613ed56-0be2-75ee-8a2d-b79e7c3f68a2
+    title: "Percentage"
+    reading_minutes: 2
+    body: |
+      # Percentage
+
+      ## What it is
+      A percentage is a fraction with denominator 100. "x%" means x out of every 100.
+
+      ## Key ideas
+      - Percentage = (part ÷ whole) × 100.
+      - Percentage change = (change ÷ original) × 100.
+      - Learn the fractions: 50% = 1/2, 25% = 1/4, 20% = 1/5, 12.5% = 1/8, 33⅓% = 1/3, 16⅔% = 1/6, 10% = 1/10.
+      - If a number rises by x% and then falls by x%, the result is a net loss of x²/100 percent.
+      - Successive changes of a% and b% give a net change of a + b + ab/100 percent.
+      - If a price rises by r%, consumption must fall by r/(100 + r) × 100% to keep spending the same.
+
+      ## Worked example
+      A number increased by 20% becomes 360. Number × 1.2 = 360, so the number is 300.
+
+      ## Common traps
+      - Taking the change on the new value instead of the old value.
+      - Adding successive percentages without the ab/100 term.
+      - Saying "20% more, then 20% less" cancels out. It does not.
+
+      ## Exam tip
+      Convert percentages into simple fractions when the numbers allow it. 37.5% of 80 is 3/8 of 80, which is 30.
+  - topic_id: 3408fe2b-caa9-7037-89e1-72fbca40096a
+    title: "Ratio and proportion"
+    reading_minutes: 2
+    body: |
+      # Ratio and Proportion
+
+      ## What it is
+      A ratio compares two quantities of the same kind. A proportion says that two ratios are equal.
+
+      ## Key ideas
+      - a : b is the same as a/b. Multiplying or dividing both terms by the same number keeps the ratio unchanged.
+      - If a : b = c : d, then ad = bc. This is the cross-product rule.
+      - To divide a total T in the ratio a : b, the shares are T × a/(a + b) and T × b/(a + b).
+      - Compounded ratio of a : b and c : d is ac : bd.
+      - Direct proportion: both quantities rise or fall together. Inverse proportion: when one rises, the other falls, and their product stays fixed.
+      - The fourth proportional of a, b, c is bc/a. The mean proportional of a and b is √(ab).
+
+      ## Worked example
+      Divide ₹50 in the ratio 2 : 3. The total parts are 5. The shares are 2/5 × 50 = ₹20 and 3/5 × 50 = ₹30.
+
+      ## Common traps
+      - Mixing units. Convert both quantities to the same unit before forming a ratio.
+      - Giving a ratio as the ordered pair the wrong way round. "A to B" and "B to A" are different.
+      - Forgetting that ratios of ages change as time passes.
+
+      ## Exam tip
+      Put a letter k on each part of the ratio (2k and 3k) and use the other information in the question to find k.
+  - topic_id: b02ae68a-5050-783f-8005-031c4a3fe63d
+    title: "Average"
+    reading_minutes: 2
+    body: |
+      # Average
+
+      ## What it is
+      The average (arithmetic mean) of some numbers is their sum divided by how many there are.
+
+      ## Key ideas
+      - Average = Sum of values ÷ Number of values, so Sum = Average × Number.
+      - The average of the first n natural numbers is (n + 1)/2.
+      - The average of an evenly spaced list (like consecutive even numbers) is the middle value, or the mean of the first and last.
+      - If every value rises by k, the average rises by k. If every value is multiplied by k, so is the average.
+      - Combined average of two groups = (n1 × A1 + n2 × A2) ÷ (n1 + n2).
+      - Replacing one member changes the sum by (new value − old value), so the average changes by that difference divided by the number of members.
+
+      ## Worked example
+      The mean of 10 numbers is 15 and the mean of 15 other numbers is 20. Total = 150 + 300 = 450 over 25 numbers, so the combined average is 18.
+
+      ## Common traps
+      - Averaging two averages directly when the groups have different sizes.
+      - Forgetting that the average speed over equal distances is the harmonic mean, not the simple mean of the two speeds.
+
+      ## Exam tip
+      Work with totals rather than averages. Convert each average into a sum, adjust the sum, then divide again.
+  - topic_id: 57e1c784-ac7c-71f1-853e-98e3458794dc
+    title: "Profit, loss and discount"
+    reading_minutes: 2
+    body: |
+      # Profit, Loss and Discount
+
+      ## What it is
+      These questions compare the cost price (CP) of an article with its selling price (SP), and the marked price (MP) with the discounted price.
+
+      ## Key ideas
+      - Profit = SP − CP. Loss = CP − SP.
+      - Profit % = (Profit ÷ CP) × 100. Loss % = (Loss ÷ CP) × 100. Both are always on the cost price.
+      - SP = CP × (100 + profit%)/100, and for loss SP = CP × (100 − loss%)/100.
+      - Discount = MP − SP, and Discount % = (Discount ÷ MP) × 100. Discount is always on the marked price.
+      - Two successive discounts of a% and b% equal one discount of a + b − ab/100 percent.
+      - If two articles are sold at the same price, one at x% profit and one at x% loss, there is always an overall loss of x²/100 percent.
+
+      ## Worked example
+      An item is marked ₹750 and sold at a 20% discount. Discount = 0.2 × 750 = ₹150, so SP = ₹600.
+
+      ## Common traps
+      - Calculating profit on the selling price.
+      - Adding two successive discounts without subtracting the ab/100 term.
+      - Forgetting that a shopkeeper who gives a false weight earns a profit even when he sells at cost price.
+
+      ## Exam tip
+      Use multipliers. A 15% profit is multiplying by 1.15, and a 20% discount is multiplying by 0.8. Chain them with one multiplication.
+  - topic_id: 4a525576-e13f-75e8-8b68-3a922f24de9d
+    title: "Simple and compound interest"
+    reading_minutes: 2
+    body: |
+      # Simple and Compound Interest
+
+      ## What it is
+      Interest is the extra money paid for borrowing. Simple interest is charged only on the original sum. Compound interest is charged on the sum plus the interest already earned.
+
+      ## Key ideas
+      - Simple interest: SI = P × R × T ÷ 100, where P is the principal, R is the rate per year and T is time in years.
+      - Compound interest: A = P × (1 + R/100)ⁿ, and CI = A − P.
+      - If interest is compounded half-yearly, use rate R/2 and time 2n. For quarterly, use R/4 and 4n.
+      - For 2 years, CI − SI = P × (R/100)². This difference is a quick check.
+      - For the same rate, CI is more than SI for any period above one year, and equal for exactly one year.
+
+      ## Worked example
+      Find the compound interest on ₹10,000 at 10% per year for 2 years. A = 10,000 × 1.1 × 1.1 = ₹12,100. CI = ₹2,100. The SI would be ₹2,000, and the difference ₹100 matches 10,000 × (0.1)².
+
+      ## Common traps
+      - Using months as years. Divide months by 12.
+      - Forgetting to subtract the principal when a question asks for interest rather than amount.
+      - Using the yearly rate with half-yearly compounding without halving it.
+
+      ## Exam tip
+      Multiply by (1 + R/100) one year at a time for small periods. The numbers are chosen to stay manageable.
+  - topic_id: 72d981e9-65c3-7009-83de-12dd50fbfcc5
+    title: "Time and work"
+    reading_minutes: 2
+    body: |
+      # Time and Work
+
+      ## What it is
+      These questions give the time different workers take and ask how fast the job is done when they work together, alone or in turns.
+
+      ## Key ideas
+      - If a worker finishes a job in n days, one day's work is 1/n of the job.
+      - Workers together: add the daily rates. A in 12 days and B in 24 days give 1/12 + 1/24 = 1/8 per day, so 8 days.
+      - If A and B together take t days and A alone takes a days, B alone takes (a × t)/(a − t) days.
+      - Work is proportional to men × days × hours. This is the formula M1 D1 H1 / W1 = M2 D2 H2 / W2.
+      - Efficiency is the inverse of time for the same job. A worker twice as efficient takes half the time.
+      - When workers join and leave at different times, calculate the work done in each stage and add them.
+
+      ## Worked example
+      A can do a job in 10 days and B in 15 days. In one day they do 1/10 + 1/15 = 5/30 = 1/6 of the job, so together they need 6 days.
+
+      ## Common traps
+      - Adding times instead of rates.
+      - Forgetting that a worker who is absent for some days contributes nothing for those days.
+      - Not converting units, such as hours per day.
+
+      ## Exam tip
+      Take the total work as the LCM of the given days. Each worker's daily output becomes a whole number and the sums become easy.
+  - topic_id: f38261fc-67dc-7827-8748-f90312bb2886
+    title: "Pipes and cisterns"
+    reading_minutes: 2
+    body: |
+      # Pipes and Cisterns
+
+      ## What it is
+      This is time and work applied to tanks. An inlet pipe fills the tank. An outlet pipe or a leak empties it.
+
+      ## Key ideas
+      - A pipe that fills a tank in n hours fills 1/n of it every hour.
+      - An outlet that empties the tank in n hours removes 1/n every hour.
+      - Net rate = sum of inlet rates − sum of outlet rates.
+      - Time to fill = 1 ÷ net rate. If the net rate is negative, the tank is emptying.
+      - With inlet time a and outlet time b (a < b), the time to fill is ab/(b − a).
+      - If a pipe fills a tank in a hours but a leak causes a delay of d hours, the leak alone empties it in a(a + d)/d hours.
+
+      ## Worked example
+      A pipe fills a tank in 10 hours and a leak empties it in 15 hours. Net rate = 1/10 − 1/15 = 1/30 per hour. The tank fills in 30 hours.
+
+      ## Common traps
+      - Using the same sign for inlets and outlets.
+      - Forgetting that the leak works for the whole time, including while the pipe is on.
+      - Stopping at the net rate without taking its reciprocal to get the time.
+
+      ## Exam tip
+      Choose the LCM of all the times as the tank capacity in litres. Each pipe's rate in litres per hour is then an integer.
+  - topic_id: 4b534a10-eb4c-75aa-8ae0-0b5e59d75690
+    title: "Time, speed and distance"
+    reading_minutes: 2
+    body: |
+      # Time, Speed and Distance
+
+      ## What it is
+      These questions link three quantities with one formula: Distance = Speed × Time.
+
+      ## Key ideas
+      - To convert km/h to m/s multiply by 5/18. To convert m/s to km/h multiply by 18/5.
+      - For the same distance, speed and time are inversely proportional. For the same time, distance and speed are directly proportional.
+      - Average speed over equal distances at speeds a and b is 2ab/(a + b), not (a + b)/2.
+      - Average speed = total distance ÷ total time.
+      - A train crossing a pole travels its own length. A train crossing a platform or bridge travels its own length plus the length of the platform.
+      - Two trains moving in opposite directions have relative speed equal to the sum of their speeds. In the same direction, it is the difference.
+
+      ## Worked example
+      A 120 m long train crosses a pole in 6 seconds. Its speed is 120 ÷ 6 = 20 m/s, which is 20 × 18/5 = 72 km/h.
+
+      ## Common traps
+      - Mixing metres with kilometres, or seconds with hours.
+      - Taking the simple average of two speeds for a round trip.
+      - Forgetting the platform length when a train crosses a platform.
+
+      ## Exam tip
+      Write the units next to every number. If the units do not match, convert before you calculate.
+  - topic_id: 8cb009b0-8799-7930-85a3-09efb3aa5293
+    title: "Boats and streams"
+    reading_minutes: 2
+    body: |
+      # Boats and Streams
+
+      ## What it is
+      A boat moves with its own speed in still water and is helped or slowed by the stream of a river.
+
+      ## Key ideas
+      - Let the boat's speed in still water be u and the stream's speed be v.
+      - Downstream speed = u + v. Upstream speed = u − v.
+      - Boat speed u = (downstream + upstream) ÷ 2.
+      - Stream speed v = (downstream − upstream) ÷ 2.
+      - Time = distance ÷ effective speed, as in ordinary speed and distance problems.
+      - For a round trip over distance d, the total time is d/(u + v) + d/(u − v).
+
+      ## Worked example
+      A boat goes at 12 km/h in still water and the stream flows at 3 km/h. Downstream speed = 15 km/h. To cover 45 km downstream takes 45 ÷ 15 = 3 hours. Upstream speed = 9 km/h, so the same distance upstream takes 5 hours.
+
+      ## Common traps
+      - Using the same speed for both directions.
+      - Forgetting that the boat cannot go upstream if the stream is faster than the boat.
+      - Mixing km/h with m/s in the same line.
+
+      ## Exam tip
+      When two speeds are given as downstream and upstream, use the average and half the difference at once. Both sums are quick mental calculations.
+  - topic_id: 12a2d919-f385-7958-8ab2-33657bd35bba
+    title: "Mixtures and alligation"
+    reading_minutes: 2
+    body: |
+      # Mixtures and Alligation
+
+      ## What it is
+      Alligation is a shortcut to find the ratio in which two ingredients of different price or strength must be mixed to get a mixture of a given price or strength.
+
+      ## Key ideas
+      - Mean price (or strength) always lies between the two ingredient values.
+      - Alligation rule: cheaper quantity : dearer quantity = (dearer − mean) : (mean − cheaper).
+      - The same rule works for concentration, such as 15% and 40% solutions.
+      - Replacement: if a vessel holds V litres of pure liquid and x litres are drawn off and replaced n times, the pure liquid left is V × (1 − x/V)ⁿ.
+      - Water has price 0 in milk-and-water problems, and pure alcohol or salt has strength 100%.
+      - When water is added, the quantity of the pure ingredient stays the same.
+
+      ## Worked example
+      In what ratio must sugar at ₹30 per kg be mixed with sugar at ₹40 per kg to get a mixture worth ₹34? Cheaper : dearer = (40 − 34) : (34 − 30) = 6 : 4 = 3 : 2.
+
+      ## Common traps
+      - Writing the differences on the wrong side. Check that the larger share goes with the value closer to the mean.
+      - Forgetting to find the pure quantity first when water is added or removed.
+
+      ## Exam tip
+      Draw the small cross diagram with the cheaper value, the mean and the dearer value, then subtract diagonally.
+  - topic_id: fc54b59b-8eda-7bd4-8e3b-2479728e2877
+    title: "Algebra"
+    reading_minutes: 2
+    body: |
+      # Algebra
+
+      ## What it is
+      Algebra uses letters for unknown numbers so that we can write and solve equations.
+
+      ## Key ideas
+      - (a + b)² = a² + 2ab + b² and (a − b)² = a² − 2ab + b².
+      - a² − b² = (a + b)(a − b).
+      - (a + b)³ = a³ + b³ + 3ab(a + b) and a³ + b³ = (a + b)(a² − ab + b²).
+      - If a + b + c = 0, then a³ + b³ + c³ = 3abc.
+      - If x + 1/x = k, then x² + 1/x² = k² − 2.
+      - Remainder theorem: the remainder when p(x) is divided by (x − a) is p(a).
+      - Two linear equations in two unknowns can be solved by adding or subtracting them to eliminate one letter.
+
+      ## Worked example
+      If x + 1/x = 5, squaring both sides gives x² + 2 + 1/x² = 25, so x² + 1/x² = 23.
+
+      ## Common traps
+      - Dropping the middle term 2ab when squaring a sum.
+      - Mixing signs when moving a term across the equals sign.
+      - Dividing by an expression that could be zero.
+
+      ## Exam tip
+      Look for an identity before you substitute numbers. If the question asks for a² + b² and gives a + b and ab, you can answer in one step.
+  - topic_id: ae0782ce-1071-7f91-8531-932fb436ac4a
+    title: "Mensuration"
+    reading_minutes: 2
+    body: |
+      # Mensuration
+
+      ## What it is
+      Mensuration is the measurement of lengths, areas and volumes of shapes.
+
+      ## Key ideas
+      - Rectangle: area = l × b, perimeter = 2(l + b). Square: area = a², perimeter = 4a.
+      - Triangle: area = ½ × base × height. Heron's formula: area = √(s(s − a)(s − b)(s − c)) with s as half the perimeter.
+      - Circle: circumference = 2πr and area = πr².
+      - Cuboid: volume = lbh, total surface area = 2(lb + bh + lh).
+      - Cylinder: curved surface area = 2πrh and volume = πr²h.
+      - Cone: volume = ⅓πr²h, and the slant height l satisfies l² = r² + h².
+      - Sphere: surface area = 4πr² and volume = 4/3 πr³.
+
+      ## Worked example
+      A rectangle's length rises by 20% and its breadth falls by 10%. The new area is 1.2 × 0.9 = 1.08 times the old area, so the area rises by 8%.
+
+      ## Common traps
+      - Mixing area units (cm²) with volume units (cm³).
+      - Using the diameter in place of the radius.
+      - Forgetting the height should be perpendicular, not the slant side.
+
+      ## Exam tip
+      When a solid is melted and recast, the volume stays the same. Equate the volumes and solve.
+  - topic_id: 91ba9ee4-7e2d-7fae-84b4-766d7bd5ea84
+    title: "Quadratic equations"
+    reading_minutes: 2
+    body: |
+      # Quadratic Equations
+
+      ## What it is
+      A quadratic equation has the form ax² + bx + c = 0 with a ≠ 0. It has up to two roots.
+
+      ## Key ideas
+      - Quadratic formula: x = (−b ± √(b² − 4ac)) ÷ 2a.
+      - The discriminant D = b² − 4ac decides the nature of the roots. D > 0 gives two real distinct roots, D = 0 gives two equal real roots, and D < 0 gives no real roots.
+      - Sum of roots = −b/a. Product of roots = c/a.
+      - A quadratic with roots p and q can be written as x² − (p + q)x + pq = 0.
+      - Useful identity: p² + q² = (p + q)² − 2pq.
+      - Factorising: find two numbers with product ac and sum b, then split the middle term.
+
+      ## Worked example
+      Solve x² − 5x + 6 = 0. We need two numbers with product 6 and sum −5, which are −2 and −3. So (x − 2)(x − 3) = 0 and x = 2 or x = 3. Check with sum of roots 5 and product 6.
+
+      ## Common traps
+      - Forgetting the negative sign in −b.
+      - Keeping a root that makes no sense in a word problem, such as a negative length.
+      - Ignoring the case a = 0, when the equation is not quadratic.
+
+      ## Exam tip
+      Use sum and product of roots to answer many questions without solving the equation.
+  - topic_id: 4eb53d81-fe6d-7a08-8ccb-d26097f88a69
+    title: "Geometry"
+    reading_minutes: 2
+    body: |
+      # Geometry
+
+      ## What it is
+      Geometry studies the properties of lines, angles, triangles, circles and polygons.
+
+      ## Key ideas
+      - The angles in a triangle add up to 180°. An exterior angle equals the sum of the two opposite interior angles.
+      - The interior angles of an n-sided polygon add up to (n − 2) × 180°.
+      - Parallel lines cut by a transversal: corresponding and alternate angles are equal, and co-interior angles add up to 180°.
+      - In a right triangle, a² + b² = c² (Pythagoras). The triple 3-4-5 and 5-12-13 are common.
+      - The angle at the centre of a circle is twice the angle at the circumference on the same arc. The angle in a semicircle is 90°.
+      - A tangent is perpendicular to the radius at the point of contact.
+      - The centroid divides each median in the ratio 2 : 1. In a similar pair of triangles, areas are in the ratio of the squares of corresponding sides.
+
+      ## Worked example
+      A point is 13 cm from the centre of a circle of radius 5 cm. The tangent length is √(13² − 5²) = √144 = 12 cm.
+
+      ## Common traps
+      - Using the wrong ratio for areas of similar figures. Areas follow the square of the side ratio.
+      - Mistaking the circumcentre for the incentre.
+
+      ## Exam tip
+      Mark every angle you can work out on the figure before attempting the answer. Once all small angles are known, the target usually follows.
+  - topic_id: 714d5fd6-d298-7260-8b46-b465a26abe6f
+    title: "Trigonometry"
+    reading_minutes: 2
+    body: |
+      # Trigonometry
+
+      ## What it is
+      Trigonometry relates the angles of a right triangle to the ratios of its sides.
+
+      ## Key ideas
+      - sin θ = opposite ÷ hypotenuse, cos θ = adjacent ÷ hypotenuse, tan θ = opposite ÷ adjacent.
+      - cosec, sec and cot are the reciprocals of sin, cos and tan.
+      - Identities: sin²θ + cos²θ = 1, 1 + tan²θ = sec²θ, 1 + cot²θ = cosec²θ.
+      - Complementary angles: sin(90° − θ) = cos θ and tan(90° − θ) = cot θ.
+      - Standard values: sin 0°, 30°, 45°, 60°, 90° are 0, 1/2, 1/√2, √3/2, 1. The cos values run in the reverse order. tan 30° = 1/√3, tan 45° = 1, tan 60° = √3.
+      - tan θ = sin θ ÷ cos θ.
+
+      ## Worked example
+      If sin θ = 3/5 and θ is acute, then cos θ = √(1 − 9/25) = 4/5 and tan θ = 3/4.
+
+      ## Common traps
+      - Remembering sin 30° and cos 30° the wrong way round.
+      - Giving a negative root for an acute angle.
+      - Forgetting that tan 90° is not defined.
+
+      ## Exam tip
+      Memory hook for sin: 0, 1, 2, 3, 4 divided by 4, then square root. That is √0/2, √1/2, √2/2, √3/2, √4/2 for 0°, 30°, 45°, 60°, 90°.
+  - topic_id: 0a6a0251-fcb2-7a04-8b2a-0d0bd43c8fb4
+    title: "Heights and distances"
+    reading_minutes: 2
+    body: |
+      # Heights and Distances
+
+      ## What it is
+      These questions use right-angled triangles to find the height of a tower or the distance to an object from the angle at which we look at it.
+
+      ## Key ideas
+      - The angle of elevation is the angle above the horizontal when you look up at an object.
+      - The angle of depression is the angle below the horizontal when you look down. It equals the angle of elevation from the lower point, because they are alternate angles.
+      - tan θ = height ÷ horizontal distance. Use sin θ when the line of sight or ladder length is given.
+      - Use these values: tan 30° = 1/√3, tan 45° = 1, tan 60° = √3.
+      - When the observer moves closer to the tower, the angle of elevation gets larger.
+      - With two observation points on a line through the foot, write two equations for the same height and subtract.
+
+      ## Worked example
+      A 50 m tower is seen at an elevation of 60°. tan 60° = 50 ÷ d, so d = 50/√3 m, which is about 28.9 m.
+
+      ## Common traps
+      - Using the sloping side instead of the horizontal distance.
+      - Ignoring the observer's height. Add it to the height found above eye level.
+      - Mixing up the angle of depression with the angle between the sight line and the vertical.
+
+      ## Exam tip
+      Always draw the figure first and mark the right angle. Then pick the ratio that links the two sides you know.
+  - topic_id: b14db4d8-b597-7c3f-80df-b94f66a624c0
+    title: "Statistics"
+    reading_minutes: 2
+    body: |
+      # Statistics
+
+      ## What it is
+      Statistics summarises a set of data with a typical value (mean, median, mode) and a measure of spread (range, variance, standard deviation).
+
+      ## Key ideas
+      - Mean = sum ÷ count.
+      - Median is the middle value of sorted data. With an even count, it is the average of the two middle values.
+      - Mode is the value that occurs most often.
+      - For moderately skewed data, Mode ≈ 3 Median − 2 Mean.
+      - Range = largest − smallest.
+      - Variance is the average of squared deviations from the mean. Standard deviation is its square root.
+      - Adding a constant to every value changes the mean but not the standard deviation. Multiplying every value by k multiplies both by k.
+      - Coefficient of variation = (standard deviation ÷ mean) × 100.
+
+      ## Worked example
+      The data 2, 4, 4, 4, 5, 5, 7, 9 have mean 5. Squared deviations are 9, 1, 1, 1, 0, 0, 4, 16, a total of 32. Variance = 32/8 = 4, so the standard deviation is 2.
+
+      ## Common traps
+      - Forgetting to sort before finding the median.
+      - Using the sample formula (dividing by n − 1) when the question says population.
+      - Thinking that a change of origin changes the spread.
+
+      ## Exam tip
+      For grouped or large data, take a convenient assumed mean to keep numbers small. The spread does not change.
+  - topic_id: 2bd95586-0cf8-7177-80ce-9e5586cddc93
+    title: "Probability"
+    reading_minutes: 2
+    body: |
+      # Probability
+
+      ## What it is
+      Probability measures how likely an event is, on a scale from 0 (impossible) to 1 (certain).
+
+      ## Key ideas
+      - P(event) = favourable outcomes ÷ total equally likely outcomes.
+      - P(not A) = 1 − P(A).
+      - P(A or B) = P(A) + P(B) − P(A and B). For mutually exclusive events the last term is zero.
+      - Independent events: P(A and B) = P(A) × P(B).
+      - Drawing without replacement changes the numbers for the second draw.
+      - A pack of 52 cards has 4 suits of 13 cards, 12 face cards and 4 aces.
+      - Two dice have 36 outcomes, three coins have 8 outcomes. Listing the outcomes in a small grid keeps counting honest.
+
+      ## Worked example
+      Two cards are drawn without replacement. The probability that both are aces is 4/52 × 3/51 = 12/2652 = 1/221.
+
+      ## Common traps
+      - Counting outcomes that are not equally likely, such as treating "sum is 7" and "sum is 12" as equal chances.
+      - Using the independent-event rule when drawing without replacement.
+      - Forgetting to subtract the overlap in an "or" question.
+
+      ## Exam tip
+      If "at least one" appears, calculate the opposite case, which is "none", and subtract it from 1.
+  - topic_id: 6073eed6-2f25-7a46-8962-289c9b7a282a
+    title: "Permutations and combinations"
+    reading_minutes: 2
+    body: |
+      # Permutations and Combinations
+
+      ## What it is
+      Permutations count arrangements, where order matters. Combinations count selections, where order does not matter.
+
+      ## Key ideas
+      - Factorial: n! = n × (n − 1) × ... × 1, and 0! = 1.
+      - Permutations: nPr = n!/(n − r)!. Combinations: nCr = n!/(r!(n − r)!).
+      - nCr = nC(n − r), which helps with large r.
+      - Letters with repeats: the number of arrangements is n! ÷ (p! q! ...), where p, q are the repeat counts.
+      - Items that must stay together: treat them as one block, arrange the blocks, then arrange the items inside the block.
+      - Circular arrangement of n people: (n − 1)!.
+      - Multiplication rule: if one task can be done in m ways and another in n ways, together there are m × n ways.
+
+      ## Worked example
+      BANANA has 6 letters with A three times and N twice. Arrangements = 6! ÷ (3! × 2!) = 720 ÷ 12 = 60.
+
+      ## Common traps
+      - Using permutations when the question is about choosing a committee.
+      - Forgetting to divide for repeated letters.
+      - Forgetting the internal arrangement of a block of people who sit together.
+
+      ## Exam tip
+      Ask yourself: if I swap two chosen items, do I get a new outcome? If yes, use permutations. If no, use combinations.
+  - topic_id: 9675b92b-f2db-7fff-85e8-44b448211b3a
+    title: "Data interpretation"
+    reading_minutes: 2
+    body: |
+      # Data Interpretation
+
+      ## What it is
+      Data interpretation questions give a table, bar chart, line graph or pie chart and ask you to calculate from it.
+
+      ## Key ideas
+      - Read the title, the axes, the units and any footnote before looking at the questions.
+      - Percentage change = (new − old) ÷ old × 100.
+      - In a pie chart, a sector's share = its angle ÷ 360 × 100, and its value = share × total.
+      - Average = total ÷ number of items. Ratio questions need the same units on both sides.
+      - Percentage points and percentage are different. A rise from 20% to 25% is 5 percentage points but a 25% increase.
+      - Compare growth by percentage, not by the raw difference, when the bases are different.
+
+      ## Worked example
+      Sales were 120, 150 and 180 units in three months. From February to March the rise is 30 on a base of 150, which is 20%.
+
+      ## Common traps
+      - Using the new value as the base for percentage change.
+      - Misreading the scale of a graph, such as units in thousands.
+      - Choosing an approximate answer without checking which options are close.
+
+      ## Exam tip
+      Do not calculate everything. Find the one or two numbers each question needs, estimate by rounding, and pick the closest option if the options are far apart.
+  - topic_id: e388a18a-d4ea-74b3-8314-6f39f5e6e77a
+    title: "Mixed quantitative practice"
+    reading_minutes: 2
+    body: |
+      # Mixed Quantitative Practice
+
+      ## What it is
+      This is mixed practice across arithmetic, algebra, geometry and data topics, like a real quantitative section where topics appear in random order.
+
+      ## Key ideas
+      - Identify the topic in the first few seconds. Is it a percentage, a ratio, a rate or a geometry problem?
+      - Convert units first. Many errors come from mixing hours with minutes or metres with kilometres.
+      - Use multipliers for percentage work. Plus 15% is × 1.15, and minus 20% is × 0.8.
+      - Use totals for averages, and rates for work, pipes and speed problems.
+      - Substitute the options when an equation is long. This is faster for many algebra questions.
+      - Check that the answer is sensible. A speed of 700 km/h for a cyclist is a sign of an error.
+
+      ## Worked example
+      A boat goes 12 km/h in still water and the stream is 3 km/h. Downstream speed is 15 km/h, so 45 km takes 3 hours.
+
+      ## Common traps
+      - Spending too long on one hard question. Mark it and move on.
+      - Guessing the topic from the numbers rather than reading the question.
+      - Skipping the final check of the units asked for in the answer.
+
+      ## Exam tip
+      Attempt the questions you know first in a timed practice, then return to the harder ones. Scoring on easy questions is the best use of time.

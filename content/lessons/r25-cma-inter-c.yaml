@@ -1,0 +1,330 @@
+review_status: in_review
+source_citation: HeyMey original lesson (R25, in review).
+lessons:
+  - topic_id: a7cf6852-822a-7a1e-8e6e-427db27216f8
+    title: Business laws and ethics
+    reading_minutes: 2
+    body: |
+      # Business laws and ethics
+
+      ## What it is
+      This paper covers company, partnership and related business laws, along with ethics in business.
+
+      ## Company law basics
+      - A company is a legal person separate from its members (Salomon v. Salomon).
+      - A private company needs at least 2 members and has a limit of 200; a public company needs at least 7.
+      - The memorandum states the objects; the articles govern internal management.
+      - Outsiders are treated as knowing public documents (constructive notice), but may assume internal steps were followed (indoor management).
+      - A special resolution needs votes in favour at least three times the votes against.
+
+      ## Partnership and LLP
+      Partnership rests on mutual agency and profit sharing. An LLP is a body corporate separate from its partners.
+
+      ## Ethics
+      Ethics asks what is right, beyond what is merely legal. Conflicts of interest should be disclosed. A vigil mechanism lets directors and employees raise genuine concerns safely.
+
+      ## Memory hook
+      "MOA outside, AOA inside."
+
+      ## Common traps
+      - Indoor management does not help a person who knew of the irregularity.
+      - The first AGM and later AGMs follow different time limits.
+
+      ## Exam tip
+      Quote the principle first, apply it to the facts, then conclude. Check the current text of labour and employment laws in your study material, as these have been recently reorganised.
+
+      ## Quick check
+      For any company law problem, ask who acted, whether they had authority and what the outsider knew.
+  - topic_id: bb6a74c4-1558-7b9c-81a4-c0207bf15fda
+    title: Financial accounting
+    reading_minutes: 2
+    body: |
+      # Financial accounting
+
+      ## What it is
+      This paper covers accounting standards, partnership, branch, departmental, hire purchase and other special accounts.
+
+      ## Key ideas
+      - AS 1: disclose accounting policies; going concern, consistency and accrual are assumed.
+      - AS 2: inventory at the lower of cost and net realisable value; LIFO is not permitted.
+      - AS 16: borrowing costs of qualifying assets are capitalised.
+      - AS 29: contingent liabilities are disclosed, not recognised.
+
+      ## Partnership
+      Without a deed, profits are shared equally and interest on a partner's loan is 6% a year. Sacrificing ratio is old minus new share; gaining ratio is new minus old. Realisation Account is used on dissolution; Revaluation Account when the firm continues.
+
+      ## Worked example
+      Average profit 60,000, normal profit 45,000. Super profit is 15,000; at three years' purchase goodwill is 45,000.
+
+      ## Common traps
+      - 25% on cost equals 20% on sales.
+      - A change in estimate is applied from now on, not backwards.
+      - The average clause reduces an insurance claim when stock is under-insured.
+
+      ## Exam tip
+      Show working notes clearly. A wrong final figure can still earn method marks in descriptive papers.
+
+      ## Quick check
+      After any partnership adjustment, confirm that capital accounts and the balance sheet still tally. If they do not, look first at revaluation and goodwill entries.
+  - topic_id: 32b9c991-2e4c-79a1-86cc-077de831a7ae
+    title: Direct and indirect taxation
+    reading_minutes: 2
+    body: |
+      # Direct and indirect taxation
+
+      ## Two families of tax
+      A direct tax is borne by the person on whom it is levied. An indirect tax can be passed on, as GST is through price.
+
+      ## Constitutional basis
+      Article 265 says no tax without authority of law. Article 246A gives powers on GST and Article 279A creates the GST Council, chaired by the Union Finance Minister.
+
+      ## GST structure
+      - Intra-State supply: CGST and SGST (or UTGST).
+      - Inter-State supply: IGST.
+      - GST is destination based.
+      - Composite supply takes the principal supply's rate; mixed supply takes the highest rate.
+      - Input tax credit is subject to conditions and blocked items.
+
+      ## Worked example
+      A price including tax at an assumed 18% is 5,900. Taxable value is 5,900 ÷ 1.18 = 5,000 and tax is 900.
+
+      ## Income tax
+      Income tax law has been rewritten recently. Study the provisions, rates and section numbers that the official syllabus names for your attempt.
+
+      ## Common traps
+      - Do not split IGST into halves.
+      - Rates change, so use the rate given in the question.
+      - Exempt and zero rated are not the same.
+
+      ## Exam tip
+      Decide in order: is it a supply, where is it made, when does liability arise, and what is its value.
+
+      ## Quick check
+      After computing tax, add it back to the value and see that the total matches the facts.
+  - topic_id: 7f651a00-7fb7-722d-87ec-b82525f4571a
+    title: Cost accounting
+    reading_minutes: 2
+    body: |
+      # Cost accounting
+
+      ## What it is
+      Cost accounting measures the cost of products, jobs and processes for control and decisions.
+
+      ## Materials
+      EOQ = √(2 × annual demand × ordering cost ÷ carrying cost per unit). Re-order level = maximum consumption × maximum lead time. ABC ranks by value, VED by criticality.
+
+      ## Labour
+      Halsey pays half the time saved. Rowan bonus = (time saved ÷ standard time) × time taken × rate.
+
+      ## Overheads
+      Allocation charges a whole item to a centre; apportionment divides it; absorption charges it to units. Under-absorption means absorbed is less than actual.
+
+      ## Methods
+      In process costing, normal loss is borne by good units and abnormal loss is shown separately.
+
+      ## Marginal and standard costing
+      P/V ratio = contribution ÷ sales. Break-even sales = fixed cost ÷ P/V ratio.
+
+      ## Worked example
+      Sales 2,00,000, variable cost 1,20,000, fixed cost 50,000. P/V ratio is 40% and break-even sales are 1,25,000.
+
+      ## Common traps
+      - Price variance uses actual quantity; usage variance uses standard price.
+      - Purely financial items stay out of cost accounts.
+
+      ## Exam tip
+      Write F or A beside every variance and check that the parts add to the total.
+
+      ## Quick check
+      Compare units of time and quantity before substituting in any formula. Monthly demand with yearly carrying cost is a common slip.
+
+      ## Try it yourself
+      Practise one full problem on each of materials, labour, overheads and process accounts. Write the formula first, then the figures with units, then the answer with a one line comment on what it means for the manager.
+  - topic_id: 53dcabcb-c368-79b8-8109-8af05426b3ac
+    title: Operations and strategic management
+    reading_minutes: 2
+    body: |
+      # Operations and strategic management
+
+      ## Operations
+      Operations management turns inputs into outputs. Product layout suits mass production, process layout suits variety and fixed position suits ships or bridges.
+
+      - Critical path: the longest path in a network; its activities have no float.
+      - PERT time = (O + 4M + P) ÷ 6.
+      - Quality tools: Pareto chart, fishbone diagram and the PDCA cycle.
+
+      ## Strategy
+      Strategy sets long term direction.
+      - **SWOT:** strengths and weaknesses are internal.
+      - **Five forces:** rivalry, entrants, substitutes, buyers, suppliers.
+      - **Generic strategies:** cost leadership, differentiation, focus.
+      - **BCG:** star, cash cow, question mark, dog.
+      - **Ansoff:** penetration, market development, product development, diversification.
+
+      ## Worked example
+      O = 3, M = 6, P = 15. Expected time = (3 + 24 + 15) ÷ 6 = 7 days.
+
+      ## Memory hook
+      Backward integration moves towards suppliers; forward moves towards customers.
+
+      ## Common traps
+      - BCG uses relative market share and market growth.
+      - Efficiency compares output with effective capacity; utilisation with design capacity.
+
+      ## Exam tip
+      Apply the model to the case facts instead of only listing its parts.
+
+      ## Quick check
+      In network questions, list every path with its length before naming the critical one.
+
+      ## Try it yourself
+      Choose a business you know and apply two of these models to it. Write one line for each force or quadrant, and finish with the single action you would recommend. This builds the habit examiners look for.
+  - topic_id: 1fc4bb73-da93-79bf-82fa-21ce1e6492fc
+    title: Corporate accounting and auditing
+    reading_minutes: 2
+    body: |
+      # Corporate accounting and auditing
+
+      ## Share capital
+      Securities premium can be used only for purposes the Act permits, such as fully paid bonus shares. Profit on reissue of forfeited shares goes to capital reserve. Redemption of preference shares out of profits needs a Capital Redemption Reserve.
+
+      ## Statements
+      Cash flows under AS 3 are operating, investing and financing. Under the indirect method, add back depreciation.
+
+      ## Groups
+      Goodwill = cost of investment minus the parent's share of net assets at acquisition.
+
+      ## Auditing
+      - The auditor expresses an opinion; management prepares the accounts.
+      - Qualified: material but not pervasive.
+      - Adverse: material and pervasive misstatement.
+      - Disclaimer: evidence cannot be obtained and effects may be pervasive.
+      - Audit risk = inherent, control and detection risk.
+
+      ## Worked example
+      Investment 5,00,000 for 75% of net assets of 6,00,000. Share is 4,50,000 and goodwill is 50,000.
+
+      ## Common traps
+      - Debenture interest is a charge, not an appropriation.
+      - Revaluation reserve cannot be used for bonus shares.
+
+      ## Exam tip
+      For opinion questions, decide two things: is it material, and is it pervasive.
+
+      ## Quick check
+      In forfeiture problems, keep a note of the amount actually received on each share, because that limits the discount on reissue.
+
+      ## Try it yourself
+      Work a forfeiture and reissue problem, a short cash flow statement and a goodwill calculation on the same day. Then take three audit situations and decide the type of opinion for each, giving your reason.
+  - topic_id: 73e85c57-1de5-7d6c-8dcd-c1fc2dc04fa0
+    title: Financial management and data analytics
+    reading_minutes: 2
+    body: |
+      # Financial management and data analytics
+
+      ## Time value and cost of capital
+      Present value = amount ÷ (1 + r)ⁿ. CAPM cost of equity = risk free rate + beta × market premium. After tax cost of debt = rate × (1 − tax rate). WACC weights each source.
+
+      ## Investment decisions
+      Accept if NPV is above zero. IRR is the rate giving zero NPV. Profitability index = present value of inflows ÷ outlay.
+
+      ## Leverage and working capital
+      Operating leverage = contribution ÷ EBIT; financial leverage = EBIT ÷ EBT. Cash cycle = inventory days + debtor days − creditor days.
+
+      ## Data analytics
+      - Descriptive: what happened.
+      - Diagnostic: why.
+      - Predictive: what may happen.
+      - Prescriptive: what to do.
+
+      A primary key identifies a record; SQL queries relational data.
+
+      ## Worked example
+      Equity 50% at 14% and debt 50% at 6% after tax gives WACC of 10%.
+
+      ## Common traps
+      - Depreciation is not a cash flow, though it saves tax.
+      - Do not deduct tax twice from cost of debt.
+
+      ## Exam tip
+      Draw a time line before discounting.
+
+      ## Quick check
+      A higher discount rate must give a lower present value. Use this to test your NPV figures before moving on.
+
+      ## Try it yourself
+      Take one project with five years of cash flows and compute payback, NPV and profitability index. Compare what each measure tells you, and note where they could rank two projects differently.
+  - topic_id: 84039b95-700f-7429-852f-063051826d86
+    title: Management accounting
+    reading_minutes: 2
+    body: |
+      # Management accounting
+
+      ## What it is
+      It gives managers information for planning, control and decisions.
+
+      ## Decision making
+      Only relevant costs matter: future costs that differ between options. With a limiting factor, rank by contribution per unit of that factor.
+
+      ## Budgets
+      Production = sales + closing stock − opening stock. A flexible budget adjusts to activity. Zero based budgeting justifies every activity afresh.
+
+      ## Variances
+      Rate variance = (standard rate − actual rate) × actual hours. Efficiency variance = (standard hours − actual hours) × standard rate.
+
+      ## Performance
+      ROI = profit ÷ investment. Residual income = profit − required return on investment. The balanced scorecard looks at financial, customer, process and learning views.
+
+      ## Worked example
+      Profit 2,00,000 on investment 10,00,000 with required return 15% gives ROI of 20% and residual income of 50,000.
+
+      ## Common traps
+      - Sunk and committed costs are irrelevant.
+      - A manager should be judged on controllable items.
+
+      ## Exam tip
+      State your assumptions, such as spare capacity, before giving a make or buy or special order decision.
+
+      ## Quick check
+      After a decision answer, name one non financial factor such as quality or supplier reliability. Examiners often reward it, and real managers need it.
+
+      ## Try it yourself
+      Prepare a small flexible budget for two activity levels and compare it with actual figures. Then explain each difference in one sentence, saying whether the manager could have controlled it.
+  - topic_id: 87a1c612-a448-7c44-89fb-a6d939ba88d3
+    title: CMA Intermediate practice
+    reading_minutes: 2
+    body: |
+      # CMA Intermediate practice
+
+      ## What it is
+      A mixed revision across law, accounting, taxation, costing, operations, audit, finance and management accounting.
+
+      ## A method that works
+      1. Take a mixed set under a time limit.
+      2. Mark every guess, even correct ones.
+      3. Classify errors: concept, formula, reading or calculation.
+      4. Revise one weak area, then retest it after a gap.
+
+      ## Formula sheet to rebuild from memory
+      - EOQ = √(2AO ÷ C).
+      - Break-even sales = fixed cost ÷ P/V ratio.
+      - WACC = sum of weight × cost.
+      - PERT time = (O + 4M + P) ÷ 6.
+      - Residual income = profit − required return.
+
+      ## Worked example
+      Output tax 24,000 and eligible credit of the same head 15,000 leaves 9,000 payable in cash.
+
+      ## Common traps
+      - Mixing cost base and sales base.
+      - Forgetting closing stock adjustments.
+      - Reading "except" or "not" too fast.
+
+      ## Exam tip
+      Check the official pattern, marking and syllabus for your attempt, then plan minutes per section. Law and tax provisions change, so confirm them in current official study material.
+
+      ## Quick check
+      Keep a single page of your own mistakes. Before each mock, read it once and pick two errors you will watch for. After the mock, strike out those you avoided and add the new ones.
+
+      ## Try it yourself
+      Add one line to that page after every mock, and remove a line once you have avoided that error twice.

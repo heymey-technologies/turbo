@@ -1,0 +1,123 @@
+/* iPhone "Add to Home Screen" dialog. Own file so the site's globals.css stays untouched. px on purpose:
+   the site's root font-size scales with the viewport. */
+.hm-ios {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(10, 13, 18, 0.28);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  animation: hm-ios-fade 220ms ease-out both;
+}
+@media (min-width: 600px) {
+  .hm-ios { align-items: center; }
+}
+.hm-ios__card {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  padding: 28px 24px 22px;
+  border-radius: 28px;
+  font-family: Geist, sans-serif;
+  color: #535862;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.82), rgba(255, 246, 240, 0.66));
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  box-shadow: 0 24px 60px rgba(10, 13, 18, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  -webkit-backdrop-filter: blur(28px) saturate(1.5);
+  backdrop-filter: blur(28px) saturate(1.5);
+  animation: hm-ios-rise 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.hm-ios__close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  color: #0a0d12;
+  background: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+}
+.hm-ios__mark { display: block; height: 28px; width: auto; margin-bottom: 18px; }
+.hm-ios__title { margin: 0 0 8px; color: #0a0d12; font-size: 24px; line-height: 1.2; font-weight: 600; letter-spacing: -0.01em; }
+.hm-ios__title em { font-style: italic; }
+.hm-ios__lead { margin: 0 0 18px; font-size: 15px; line-height: 1.45; }
+.hm-ios__note {
+  margin: 0 0 16px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #0a0d12;
+  background: rgba(255, 214, 153, 0.45);
+}
+.hm-ios__steps { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 10px; }
+.hm-ios__steps li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  font-size: 15px;
+  line-height: 1.35;
+  color: #0a0d12;
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+.hm-ios__steps strong { font-weight: 600; }
+.hm-ios__num {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  background: #0a0d12;
+}
+.hm-ios__ico { display: inline-block; vertical-align: -4px; margin-left: 6px; color: #0a84ff; }
+.hm-ios__actions { display: grid; gap: 8px; }
+.hm-ios__primary,
+.hm-ios__secondary {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 999px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.hm-ios__primary { color: #fff; background: #0a0d12; }
+.hm-ios__secondary { color: #0a0d12; background: rgba(255, 255, 255, 0.55); }
+.hm-ios__primary:focus-visible,
+.hm-ios__secondary:focus-visible,
+.hm-ios__close:focus-visible { outline: 2px solid #0a84ff; outline-offset: 2px; }
+
+@keyframes hm-ios-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes hm-ios-rise { from { opacity: 0; transform: translateY(24px) scale(0.98); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .hm-ios, .hm-ios__card { animation: none; }
+}
+
+.hm-ios__card--qr { text-align: center; }
+.hm-ios__card--qr .hm-ios__mark { margin-left: auto; margin-right: auto; }
+.hm-ios__qr {
+  width: 232px;
+  margin: 4px auto 14px;
+  padding: 16px;
+  border-radius: 24px;
+  background: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 10px 30px rgba(10, 13, 18, 0.1);
+}
+.hm-ios__qr img { display: block; width: 200px; height: 200px; }
+.hm-ios__hint { margin: 0 0 18px; font-size: 14px; }

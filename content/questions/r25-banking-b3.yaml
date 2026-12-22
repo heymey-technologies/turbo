@@ -1,0 +1,487 @@
+set: r25-banking-b3
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 4bcf7714-c124-7ef9-8bf2-b4922b27fe17
+    difficulty: 1
+    stem: "A formal letter begins with 'Dear Sir/Madam'. Which closing is correct?"
+    options:
+      - { id: a, text: "Yours faithfully" }
+      - { id: b, text: "Yours sincerely" }
+      - { id: c, text: "Your loving friend" }
+      - { id: d, text: "With best wishes" }
+    correct: a
+    explanation: "When the letter opens with 'Dear Sir/Madam' and no name, the convention is 'Yours faithfully'."
+  - topic_id: 4bcf7714-c124-7ef9-8bf2-b4922b27fe17
+    difficulty: 2
+    stem: "A formal letter begins with 'Dear Mr Sharma'. Which closing is the most suitable?"
+    options:
+      - { id: a, text: "Yours faithfully" }
+      - { id: b, text: "Yours sincerely" }
+      - { id: c, text: "Yours lovingly" }
+      - { id: d, text: "Cheers" }
+    correct: b
+    explanation: "When the person is addressed by name, 'Yours sincerely' is the usual closing."
+  - topic_id: 4bcf7714-c124-7ef9-8bf2-b4922b27fe17
+    difficulty: 1
+    stem: "What is the purpose of the subject line in a formal letter?"
+    options:
+      - { id: a, text: "To greet the reader" }
+      - { id: b, text: "To give the sender's address" }
+      - { id: c, text: "To state briefly what the letter is about" }
+      - { id: d, text: "To end the letter" }
+    correct: c
+    explanation: "The subject line tells the reader the purpose at a glance, for example 'Request for a statement of account'."
+  - topic_id: 4bcf7714-c124-7ef9-8bf2-b4922b27fe17
+    difficulty: 3
+    stem: "You write to a bank manager about a wrong deduction from your account. Which opening sentence is best?"
+    options:
+      - { id: a, text: "I am very angry with your bank and its useless staff." }
+      - { id: b, text: "Hope you are fine, I want to tell you something." }
+      - { id: c, text: "You people never do your work properly." }
+      - { id: d, text: "I wish to bring to your notice a wrong deduction of Rs 500 from my savings account on 5 June." }
+    correct: d
+    explanation: "A good complaint is polite, specific and states the problem with details such as amount and date."
+  - topic_id: 4bcf7714-c124-7ef9-8bf2-b4922b27fe17
+    difficulty: 2
+    stem: "Which of the following is a feature of a formal letter?"
+    options:
+      - { id: a, text: "Slang and short forms" }
+      - { id: b, text: "Emotional exclamations" }
+      - { id: c, text: "Jokes to please the reader" }
+      - { id: d, text: "Polite, precise language and a clear structure" }
+    correct: d
+    explanation: "Formal letters are courteous, to the point and organised in clear paragraphs."
+  - topic_id: 4bcf7714-c124-7ef9-8bf2-b4922b27fe17
+    difficulty: 2
+    stem: "What does 'Encl.' written at the bottom of a letter indicate?"
+    options:
+      - { id: a, text: "The letter is confidential" }
+      - { id: b, text: "The letter is urgent" }
+      - { id: c, text: "Documents are enclosed with the letter" }
+      - { id: d, text: "The letter has been copied to someone" }
+    correct: c
+    explanation: "'Encl.' or 'Enclosures' lists the documents attached, such as a copy of a receipt."
+  - topic_id: 4bcf7714-c124-7ef9-8bf2-b4922b27fe17
+    difficulty: 2
+    stem: "What does 'cc' at the end of a letter mean?"
+    options:
+      - { id: a, text: "Closing comment" }
+      - { id: b, text: "A copy of the letter is sent to another person" }
+      - { id: c, text: "Check and confirm" }
+      - { id: d, text: "Cancelled correspondence" }
+    correct: b
+    explanation: "'cc' stands for carbon copy: other named people receive the same letter."
+  - topic_id: 4bcf7714-c124-7ef9-8bf2-b4922b27fe17
+    difficulty: 3
+    stem: "A letter to a bank requesting a loan should clearly mention which details?"
+    options:
+      - { id: a, text: "Loan amount, purpose and proposed repayment period" }
+      - { id: b, text: "Favourite hobbies of the applicant" }
+      - { id: c, text: "Names of all relatives" }
+      - { id: d, text: "Opinions about other banks" }
+    correct: a
+    explanation: "A bank needs the amount, purpose and repayment plan to consider a loan, so these must be stated clearly."
+  - topic_id: 4bcf7714-c124-7ef9-8bf2-b4922b27fe17
+    difficulty: 2
+    stem: "In a letter applying for a job, what should the first paragraph state?"
+    options:
+      - { id: a, text: "The applicant's expected salary only" }
+      - { id: b, text: "A long personal story" }
+      - { id: c, text: "The post applied for and where it was advertised" }
+      - { id: d, text: "A list of complaints about the employer" }
+    correct: c
+    explanation: "The opening should say which post the letter is about and how the applicant heard of it."
+  - topic_id: 4bcf7714-c124-7ef9-8bf2-b4922b27fe17
+    difficulty: 1
+    stem: "Which word is too informal for a formal letter?"
+    options:
+      - { id: a, text: "Request" }
+      - { id: b, text: "Kindly" }
+      - { id: c, text: "Regarding" }
+      - { id: d, text: "Gonna" }
+    correct: d
+    explanation: "'Gonna' is slang. A formal letter uses 'going to' or a more formal expression."
+  - topic_id: 4bcf7714-c124-7ef9-8bf2-b4922b27fe17
+    difficulty: 3
+    stem: "Which is the best subject line for a complaint about an ATM that dispensed less cash than requested?"
+    options:
+      - { id: a, text: "Help" }
+      - { id: b, text: "Complaint regarding short cash dispensed by ATM on 5 June" }
+      - { id: c, text: "Your ATM is bad" }
+      - { id: d, text: "Money problem" }
+    correct: b
+    explanation: "A good subject line is specific: it names the type of letter, the problem and the date."
+  - topic_id: 4bcf7714-c124-7ef9-8bf2-b4922b27fe17
+    difficulty: 2
+    stem: "How should a formal letter normally end before the closing phrase?"
+    options:
+      - { id: a, text: "With a courteous line such as hoping for an early reply or action" }
+      - { id: b, text: "With a threat" }
+      - { id: c, text: "With a new complaint" }
+      - { id: d, text: "With no sentence at all and a joke" }
+    correct: a
+    explanation: "A polite last line, for example 'I shall be grateful for your early action', leaves a good impression."
+  - topic_id: 1ee72ca7-9f31-731a-8435-e72fe1ff55a8
+    difficulty: 1
+    stem: "Inflation means what?"
+    options:
+      - { id: a, text: "A sustained rise in the general price level" }
+      - { id: b, text: "A fall in the general price level" }
+      - { id: c, text: "A rise in the value of the rupee" }
+      - { id: d, text: "A rise in exports" }
+    correct: a
+    explanation: "Inflation is a continuing increase in the general level of prices, which lowers what each rupee can buy."
+  - topic_id: 1ee72ca7-9f31-731a-8435-e72fe1ff55a8
+    difficulty: 2
+    stem: "Gross Domestic Product (GDP) measures what?"
+    options:
+      - { id: a, text: "The total savings of a country" }
+      - { id: b, text: "The value of all final goods and services produced within a country in a year" }
+      - { id: c, text: "The total tax collected" }
+      - { id: d, text: "The total population" }
+    correct: b
+    explanation: "GDP is the market value of final goods and services produced inside the country in a period, usually a year."
+  - topic_id: 1ee72ca7-9f31-731a-8435-e72fe1ff55a8
+    difficulty: 3
+    stem: "Fiscal deficit of the government is equal to which of the following?"
+    options:
+      - { id: a, text: "Total receipts minus total expenditure" }
+      - { id: b, text: "Revenue expenditure minus capital expenditure" }
+      - { id: c, text: "Total expenditure minus total receipts excluding borrowings" }
+      - { id: d, text: "Imports minus exports" }
+    correct: c
+    explanation: "Fiscal deficit shows how much the government must borrow: expenditure minus all receipts other than borrowings."
+  - topic_id: 1ee72ca7-9f31-731a-8435-e72fe1ff55a8
+    difficulty: 2
+    stem: "Goods and Services Tax (GST) is which type of tax?"
+    options:
+      - { id: a, text: "Direct tax" }
+      - { id: b, text: "Wealth tax" }
+      - { id: c, text: "Property tax" }
+      - { id: d, text: "Indirect tax" }
+    correct: d
+    explanation: "GST is charged on the supply of goods and services and is passed on to the consumer, so it is an indirect tax."
+  - topic_id: 1ee72ca7-9f31-731a-8435-e72fe1ff55a8
+    difficulty: 2
+    stem: "NITI Aayog was set up in 2015 to replace which body?"
+    options:
+      - { id: a, text: "Finance Commission" }
+      - { id: b, text: "Planning Commission" }
+      - { id: c, text: "Election Commission" }
+      - { id: d, text: "Reserve Bank of India" }
+    correct: b
+    explanation: "NITI Aayog replaced the Planning Commission, acting as a policy think tank instead of allotting funds through Five-Year Plans."
+  - topic_id: 1ee72ca7-9f31-731a-8435-e72fe1ff55a8
+    difficulty: 3
+    stem: "What is disguised unemployment?"
+    options:
+      - { id: a, text: "People who refuse to work" }
+      - { id: b, text: "People who work only in the evening" }
+      - { id: c, text: "More workers than needed, so some add nothing to total output" }
+      - { id: d, text: "Workers who change jobs often" }
+    correct: c
+    explanation: "It is common in farming, where extra family members work on a small plot but removing them would not reduce output."
+  - topic_id: 1ee72ca7-9f31-731a-8435-e72fe1ff55a8
+    difficulty: 2
+    stem: "The Human Development Index (HDI) combines which three areas?"
+    options:
+      - { id: a, text: "Exports, imports and savings" }
+      - { id: b, text: "Rainfall, area and population" }
+      - { id: c, text: "Tax, inflation and growth" }
+      - { id: d, text: "Health, education and income" }
+    correct: d
+    explanation: "HDI uses life expectancy (health), years of schooling (education) and income per person."
+  - topic_id: 1ee72ca7-9f31-731a-8435-e72fe1ff55a8
+    difficulty: 2
+    stem: "What is a mixed economy?"
+    options:
+      - { id: a, text: "An economy where public and private sectors both operate" }
+      - { id: b, text: "An economy with only government firms" }
+      - { id: c, text: "An economy with only private firms" }
+      - { id: d, text: "An economy without trade" }
+    correct: a
+    explanation: "In a mixed economy, such as India's, both the government and private businesses own and run enterprises."
+  - topic_id: 1ee72ca7-9f31-731a-8435-e72fe1ff55a8
+    difficulty: 2
+    stem: "How is per capita income calculated?"
+    options:
+      - { id: a, text: "National income multiplied by population" }
+      - { id: b, text: "National income divided by population" }
+      - { id: c, text: "Population divided by national income" }
+      - { id: d, text: "Total tax divided by population" }
+    correct: b
+    explanation: "Per capita income is the average income per person: national income / population."
+  - topic_id: 1ee72ca7-9f31-731a-8435-e72fe1ff55a8
+    difficulty: 2
+    stem: "What does the term 'digital divide' mean?"
+    options:
+      - { id: a, text: "A split in a computer program" }
+      - { id: b, text: "Division of a bank into two branches" }
+      - { id: c, text: "The gap between people who have access to digital technology and those who do not" }
+      - { id: d, text: "A difference in mobile prices" }
+    correct: c
+    explanation: "The digital divide is unequal access to devices, internet and digital skills, often between urban and rural or rich and poor."
+  - topic_id: 1ee72ca7-9f31-731a-8435-e72fe1ff55a8
+    difficulty: 1
+    stem: "Which of the following is a direct tax?"
+    options:
+      - { id: a, text: "GST" }
+      - { id: b, text: "Customs duty" }
+      - { id: c, text: "Excise duty" }
+      - { id: d, text: "Income tax" }
+    correct: d
+    explanation: "A direct tax such as income tax is paid by the person on whom it is levied and cannot be shifted to someone else."
+  - topic_id: 1ee72ca7-9f31-731a-8435-e72fe1ff55a8
+    difficulty: 3
+    stem: "What does the 'poverty line' represent?"
+    options:
+      - { id: a, text: "The minimum income or spending needed to meet basic needs" }
+      - { id: b, text: "The average income of a country" }
+      - { id: c, text: "The highest income that is taxed" }
+      - { id: d, text: "The border between two states" }
+    correct: a
+    explanation: "People below the poverty line cannot afford the minimum food and other essentials."
+  - topic_id: c2f54982-65a9-727f-88dc-b9880389ef6c
+    difficulty: 1
+    stem: "Which is the first function of management?"
+    options:
+      - { id: a, text: "Planning" }
+      - { id: b, text: "Controlling" }
+      - { id: c, text: "Directing" }
+      - { id: d, text: "Staffing" }
+    correct: a
+    explanation: "Management begins with planning: setting goals and deciding how to reach them. Organising, staffing, directing and controlling follow."
+  - topic_id: c2f54982-65a9-727f-88dc-b9880389ef6c
+    difficulty: 2
+    stem: "In Maslow's hierarchy of needs, which need is at the top?"
+    options:
+      - { id: a, text: "Safety needs" }
+      - { id: b, text: "Self-actualisation" }
+      - { id: c, text: "Physiological needs" }
+      - { id: d, text: "Social needs" }
+    correct: b
+    explanation: "The order from bottom to top is physiological, safety, social, esteem and self-actualisation."
+  - topic_id: c2f54982-65a9-727f-88dc-b9880389ef6c
+    difficulty: 2
+    stem: "Who is known as the father of scientific management?"
+    options:
+      - { id: a, text: "Henri Fayol" }
+      - { id: b, text: "Peter Drucker" }
+      - { id: c, text: "F. W. Taylor" }
+      - { id: d, text: "Elton Mayo" }
+    correct: c
+    explanation: "Frederick Winslow Taylor developed scientific management. Henri Fayol is known for general principles of administration."
+  - topic_id: c2f54982-65a9-727f-88dc-b9880389ef6c
+    difficulty: 3
+    stem: "A firm has current assets of Rs 5,00,000 and current liabilities of Rs 3,20,000. What is its working capital?"
+    options:
+      - { id: a, text: "Rs 8,20,000" }
+      - { id: b, text: "Rs 3,20,000" }
+      - { id: c, text: "Rs 5,00,000" }
+      - { id: d, text: "Rs 1,80,000" }
+    correct: d
+    explanation: "Working capital = current assets - current liabilities = 5,00,000 - 3,20,000 = Rs 1,80,000."
+  - topic_id: c2f54982-65a9-727f-88dc-b9880389ef6c
+    difficulty: 3
+    stem: "A machine costs Rs 1,00,000, has a scrap value of Rs 10,000 and a life of 5 years. What is the yearly depreciation by the straight-line method?"
+    options:
+      - { id: a, text: "Rs 18,000" }
+      - { id: b, text: "Rs 20,000" }
+      - { id: c, text: "Rs 22,000" }
+      - { id: d, text: "Rs 2,000" }
+    correct: a
+    explanation: "Depreciation = (cost - scrap value) / life = (1,00,000 - 10,000) / 5 = Rs 18,000."
+  - topic_id: c2f54982-65a9-727f-88dc-b9880389ef6c
+    difficulty: 3
+    stem: "A business earns a net profit of Rs 40,000 on sales of Rs 2,00,000. What is its net profit margin?"
+    options:
+      - { id: a, text: "10%" }
+      - { id: b, text: "20%" }
+      - { id: c, text: "25%" }
+      - { id: d, text: "40%" }
+    correct: b
+    explanation: "Margin = 40,000 / 2,00,000 x 100 = 20%."
+  - topic_id: c2f54982-65a9-727f-88dc-b9880389ef6c
+    difficulty: 3
+    stem: "A loan is classified as a Non-Performing Asset (NPA) when interest or an instalment stays overdue for more than how long?"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "60 days" }
+      - { id: c, text: "90 days" }
+      - { id: d, text: "180 days" }
+    correct: c
+    explanation: "Under the usual RBI norms, an account is an NPA once it is overdue for more than 90 days."
+  - topic_id: c2f54982-65a9-727f-88dc-b9880389ef6c
+    difficulty: 1
+    stem: "What does SWOT analysis stand for?"
+    options:
+      - { id: a, text: "Sales, Work, Output, Targets" }
+      - { id: b, text: "Savings, Wealth, Orders, Taxes" }
+      - { id: c, text: "Skills, Wages, Offices, Teams" }
+      - { id: d, text: "Strengths, Weaknesses, Opportunities, Threats" }
+    correct: d
+    explanation: "SWOT looks at internal strengths and weaknesses and external opportunities and threats."
+  - topic_id: c2f54982-65a9-727f-88dc-b9880389ef6c
+    difficulty: 2
+    stem: "What is the break-even point of a business?"
+    options:
+      - { id: a, text: "The level of sales where total revenue equals total cost" }
+      - { id: b, text: "The point where profit is highest" }
+      - { id: c, text: "The point where the firm closes" }
+      - { id: d, text: "The point where all loans are repaid" }
+    correct: a
+    explanation: "At break-even there is neither profit nor loss. Sales above this level produce profit."
+  - topic_id: c2f54982-65a9-727f-88dc-b9880389ef6c
+    difficulty: 4
+    stem: "Rs 10,000 is invested for 2 years at 10% per annum compound interest, compounded yearly. What is the amount at the end?"
+    options:
+      - { id: a, text: "Rs 12,000" }
+      - { id: b, text: "Rs 11,000" }
+      - { id: c, text: "Rs 12,100" }
+      - { id: d, text: "Rs 12,200" }
+    correct: c
+    explanation: "Year 1: 10,000 x 1.1 = 11,000. Year 2: 11,000 x 1.1 = 12,100. Rs 12,000 would be simple interest."
+  - topic_id: c2f54982-65a9-727f-88dc-b9880389ef6c
+    difficulty: 2
+    stem: "In an autocratic style of leadership, how are decisions taken?"
+    options:
+      - { id: a, text: "By voting among all employees" }
+      - { id: b, text: "By a committee of customers" }
+      - { id: c, text: "By leaving everything to subordinates" }
+      - { id: d, text: "By the leader alone, with little consultation" }
+    correct: d
+    explanation: "An autocratic leader decides alone and expects instructions to be followed. A democratic leader consults the team."
+  - topic_id: c2f54982-65a9-727f-88dc-b9880389ef6c
+    difficulty: 4
+    stem: "A firm has current assets of Rs 6,00,000 and current liabilities of Rs 4,00,000. What is its current ratio?"
+    options:
+      - { id: a, text: "0.67" }
+      - { id: b, text: "1.5" }
+      - { id: c, text: "2.0" }
+      - { id: d, text: "2.5" }
+    correct: b
+    explanation: "Current ratio = current assets / current liabilities = 6,00,000 / 4,00,000 = 1.5."
+  - topic_id: a5415d27-4d8d-7d96-8b2e-82ab258f3b1d
+    difficulty: 2
+    stem: "A precis is normally about what fraction of the length of the original passage?"
+    options:
+      - { id: a, text: "One-third" }
+      - { id: b, text: "Two-thirds" }
+      - { id: c, text: "The same length" }
+      - { id: d, text: "One-tenth" }
+    correct: a
+    explanation: "A precis is a short version, usually about one-third of the passage, that keeps all the main ideas."
+  - topic_id: a5415d27-4d8d-7d96-8b2e-82ab258f3b1d
+    difficulty: 3
+    stem: "In which form should a precis be written?"
+    options:
+      - { id: a, text: "In the first person, copying the sentences" }
+      - { id: b, text: "In your own words, in the third person and indirect speech" }
+      - { id: c, text: "In bullet points with quotations" }
+      - { id: d, text: "In direct speech with the writer's exact words" }
+    correct: b
+    explanation: "A precis restates the passage in your own words, in the third person and indirect speech, without personal opinion."
+  - topic_id: a5415d27-4d8d-7d96-8b2e-82ab258f3b1d
+    difficulty: 2
+    stem: "A good precis should contain what?"
+    options:
+      - { id: a, text: "Every example from the passage" }
+      - { id: b, text: "The writer's decorative phrases" }
+      - { id: c, text: "Only the essential ideas of the passage" }
+      - { id: d, text: "The writer's own opinion about the passage" }
+    correct: c
+    explanation: "A precis keeps the main points and drops examples, repetition and ornament."
+  - topic_id: a5415d27-4d8d-7d96-8b2e-82ab258f3b1d
+    difficulty: 2
+    stem: "Which sentence is the most suitable in a formal letter requesting an account statement?"
+    options:
+      - { id: a, text: "Send me my statement fast, I need it." }
+      - { id: b, text: "Hey, can I get my statement?" }
+      - { id: c, text: "Statement please!!" }
+      - { id: d, text: "I wish to request a statement of my account for the last six months." }
+    correct: d
+    explanation: "It is polite, clear and complete. The others are rude, casual or too short for a formal letter."
+  - topic_id: a5415d27-4d8d-7d96-8b2e-82ab258f3b1d
+    difficulty: 2
+    stem: "Which is the passive voice of 'The bank approved the loan.'?"
+    options:
+      - { id: a, text: "The loan was approved by the bank." }
+      - { id: b, text: "The loan is approved by the bank." }
+      - { id: c, text: "The bank was approved by the loan." }
+      - { id: d, text: "The loan has been approving by the bank." }
+    correct: a
+    explanation: "Simple past active becomes 'was/were + past participle' in the passive, with the object as the new subject."
+  - topic_id: a5415d27-4d8d-7d96-8b2e-82ab258f3b1d
+    difficulty: 2
+    stem: "Choose the grammatically correct sentence."
+    options:
+      - { id: a, text: "Each of the employees have received a notice." }
+      - { id: b, text: "Each of the employees has received a notice." }
+      - { id: c, text: "Each of the employees are receiving a notice yesterday." }
+      - { id: d, text: "Each of the employee have received a notice." }
+    correct: b
+    explanation: "'Each' is singular, so it takes 'has', and 'of the' is followed by a plural noun: 'employees'."
+  - topic_id: a5415d27-4d8d-7d96-8b2e-82ab258f3b1d
+    difficulty: 2
+    stem: "Choose the word closest in meaning to 'concise'."
+    options:
+      - { id: a, text: "Lengthy" }
+      - { id: b, text: "Confusing" }
+      - { id: c, text: "Brief" }
+      - { id: d, text: "Careless" }
+    correct: c
+    explanation: "Concise means giving the needed information in few words, so 'brief' is closest."
+  - topic_id: a5415d27-4d8d-7d96-8b2e-82ab258f3b1d
+    difficulty: 3
+    stem: "How should you best begin a descriptive answer on 'Cashless economy'?"
+    options:
+      - { id: a, text: "With a joke" }
+      - { id: b, text: "With a list of your favourite apps" }
+      - { id: c, text: "With the conclusion only" }
+      - { id: d, text: "By defining the term and stating why it matters" }
+    correct: d
+    explanation: "A clear definition with its importance sets the direction of the answer and shows you understand the topic."
+  - topic_id: a5415d27-4d8d-7d96-8b2e-82ab258f3b1d
+    difficulty: 3
+    stem: "In a timed descriptive paper, which approach is best?"
+    options:
+      - { id: a, text: "Plan briefly, write, and keep a minute or two to revise" }
+      - { id: b, text: "Start writing without any plan and never revise" }
+      - { id: c, text: "Spend the whole time planning" }
+      - { id: d, text: "Write the conclusion first and stop" }
+    correct: a
+    explanation: "A short plan keeps the answer organised, and a last check removes careless mistakes."
+  - topic_id: a5415d27-4d8d-7d96-8b2e-82ab258f3b1d
+    difficulty: 2
+    stem: "Why should a descriptive answer be divided into paragraphs?"
+    options:
+      - { id: a, text: "To make the answer longer" }
+      - { id: b, text: "To make it easier to read and show how it is organised" }
+      - { id: c, text: "To hide weak points" }
+      - { id: d, text: "Because the examiner counts paragraphs only" }
+    correct: b
+    explanation: "Paragraphs group related ideas, so the reader can follow the structure easily."
+  - topic_id: a5415d27-4d8d-7d96-8b2e-82ab258f3b1d
+    difficulty: 3
+    stem: "Which of these is a mistake in a descriptive answer?"
+    options:
+      - { id: a, text: "Using simple, correct sentences" }
+      - { id: b, text: "Giving a relevant example" }
+      - { id: c, text: "Using memorised phrases that do not fit the topic" }
+      - { id: d, text: "Checking spelling at the end" }
+    correct: c
+    explanation: "Irrelevant, memorised lines make the answer off-topic and lose marks."
+  - topic_id: a5415d27-4d8d-7d96-8b2e-82ab258f3b1d
+    difficulty: 4
+    stem: "Arrange in the best order: (1) Therefore, banks follow KYC norms. (2) Fraud can harm customers. (3) Verifying identity reduces fraud."
+    options:
+      - { id: a, text: "1-2-3" }
+      - { id: b, text: "3-1-2" }
+      - { id: c, text: "2-1-3" }
+      - { id: d, text: "2-3-1" }
+    correct: d
+    explanation: "The problem (2) comes first, then the solution (3), and 'Therefore' (1) gives the conclusion."

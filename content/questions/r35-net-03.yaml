@@ -1,0 +1,2034 @@
+# R35 UGC NET practice questions, part 03. Original questions written for HeyMey. Shown as "practice set, not official".
+set: r35-net-03
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R35 draft, in review), written from the official UGC NET syllabus published by the National Testing Agency (ugcnet.nta.ac.in)."
+  url: https://ugcnet.nta.ac.in/
+  retrieved_at: 2026-12-06
+  exam: ugc-net
+questions:
+  - id: 5e350000-0003-4000-8000-000000000001
+    topic_id: 041a9d42-ae0b-770b-8f51-73aacfcc70c1
+    difficulty: 1
+    stem: "A good that is non-rivalrous and non-excludable is called a:"
+    options:
+      - { id: a, text: "Private good" }
+      - { id: b, text: "Pure public good" }
+      - { id: c, text: "Club good" }
+      - { id: d, text: "Common pool resource" }
+    correct: b
+    explanation: "One person's use does not reduce what is left for others, and nobody can be kept out."
+  - id: 5e350000-0003-4000-8000-000000000002
+    topic_id: 041a9d42-ae0b-770b-8f51-73aacfcc70c1
+    difficulty: 1
+    stem: "Income tax in India is an example of a:"
+    options:
+      - { id: a, text: "Indirect tax" }
+      - { id: b, text: "Customs duty" }
+      - { id: c, text: "Direct tax" }
+      - { id: d, text: "Excise duty" }
+    correct: c
+    explanation: "A direct tax is levied on the person who is meant to bear it, as with tax on income."
+  - id: 5e350000-0003-4000-8000-000000000003
+    topic_id: 041a9d42-ae0b-770b-8f51-73aacfcc70c1
+    difficulty: 1
+    stem: "Fiscal deficit is equal to total expenditure minus:"
+    options:
+      - { id: a, text: "Revenue receipts only" }
+      - { id: b, text: "Total receipts including borrowings" }
+      - { id: c, text: "Capital receipts only" }
+      - { id: d, text: "Total receipts excluding borrowings" }
+    correct: d
+    explanation: "It shows how much the government must borrow to meet its spending."
+  - id: 5e350000-0003-4000-8000-000000000004
+    topic_id: 041a9d42-ae0b-770b-8f51-73aacfcc70c1
+    difficulty: 2
+    stem: "Primary deficit equals fiscal deficit minus:"
+    options:
+      - { id: a, text: "Interest payments" }
+      - { id: b, text: "Revenue deficit" }
+      - { id: c, text: "Subsidies" }
+      - { id: d, text: "Capital expenditure" }
+    correct: a
+    explanation: "Removing interest payments shows the borrowing needed for current-year activities apart from past debt service."
+  - id: 5e350000-0003-4000-8000-000000000005
+    topic_id: 041a9d42-ae0b-770b-8f51-73aacfcc70c1
+    difficulty: 2
+    stem: "The ability-to-pay principle of taxation says that:"
+    options:
+      - { id: a, text: "Everyone should pay the same amount" }
+      - { id: b, text: "People with higher incomes should pay more tax" }
+      - { id: c, text: "Tax should match the benefit received from public goods" }
+      - { id: d, text: "Tax should be as low as possible" }
+    correct: b
+    explanation: "Tax is fixed by the taxpayer's capacity, which is the basis for progressive income tax."
+  - id: 5e350000-0003-4000-8000-000000000006
+    topic_id: 041a9d42-ae0b-770b-8f51-73aacfcc70c1
+    difficulty: 2
+    stem: "The Lindahl model of public goods is concerned with:"
+    options:
+      - { id: a, text: "Measuring income inequality" }
+      - { id: b, text: "The optimum size of a country" }
+      - { id: c, text: "Each person's contribution being linked to the benefit they get" }
+      - { id: d, text: "Setting minimum wages" }
+    correct: c
+    explanation: "Lindahl prices let each person pay according to their own valuation of the public good."
+  - id: 5e350000-0003-4000-8000-000000000007
+    topic_id: 041a9d42-ae0b-770b-8f51-73aacfcc70c1
+    difficulty: 2
+    stem: "According to Wagner's law, as national income grows, public expenditure:"
+    options:
+      - { id: a, text: "Falls as a share of national income" }
+      - { id: b, text: "Stays fixed" }
+      - { id: c, text: "Rises less than proportionately" }
+      - { id: d, text: "Rises as a share of national income" }
+    correct: d
+    explanation: "Wagner argued that the activities of the state expand faster than the economy."
+  - id: 5e350000-0003-4000-8000-000000000008
+    topic_id: 041a9d42-ae0b-770b-8f51-73aacfcc70c1
+    difficulty: 3
+    stem: "Under the Ricardian equivalence proposition, a tax cut financed by government debt:"
+    options:
+      - { id: a, text: "Leaves private consumption unchanged because people expect future taxes" }
+      - { id: b, text: "Raises consumption by the full amount of the cut" }
+      - { id: c, text: "Permanently raises output" }
+      - { id: d, text: "Lowers private saving by the full amount of the cut only" }
+    correct: a
+    explanation: "Households save the tax cut to pay the taxes that will be needed to repay the debt."
+  - id: 5e350000-0003-4000-8000-000000000009
+    topic_id: 041a9d42-ae0b-770b-8f51-73aacfcc70c1
+    difficulty: 3
+    stem: "Musgrave described the three functions of a government budget as:"
+    options:
+      - { id: a, text: "Allocation, production and regulation" }
+      - { id: b, text: "Allocation, distribution and stabilisation" }
+      - { id: c, text: "Taxation, borrowing and spending" }
+      - { id: d, text: "Distribution, trade and stabilisation" }
+    correct: b
+    explanation: "The budget corrects resource allocation, adjusts income distribution and stabilises the economy."
+  - id: 5e350000-0003-4000-8000-000000000010
+    topic_id: 041a9d42-ae0b-770b-8f51-73aacfcc70c1
+    difficulty: 3
+    stem: "The Tiebout hypothesis suggests that people reveal their preferences for local public goods by:"
+    options:
+      - { id: a, text: "Voting in national elections" }
+      - { id: b, text: "Paying higher taxes to the centre" }
+      - { id: c, text: "Moving to the locality that suits them" }
+      - { id: d, text: "Joining trade unions" }
+    correct: c
+    explanation: "Tiebout's idea is often summed up as 'voting with your feet'."
+  - id: 5e350000-0003-4000-8000-000000000011
+    topic_id: 76cd84b1-9cb7-70cf-8d4c-519bd0dabd2b
+    difficulty: 1
+    stem: "The Reserve Bank of India began operations in:"
+    options:
+      - { id: a, text: "1935" }
+      - { id: b, text: "1947" }
+      - { id: c, text: "1949" }
+      - { id: d, text: "1969" }
+    correct: a
+    explanation: "The RBI was set up in 1935 under the RBI Act, 1934."
+  - id: 5e350000-0003-4000-8000-000000000012
+    topic_id: 76cd84b1-9cb7-70cf-8d4c-519bd0dabd2b
+    difficulty: 1
+    stem: "In India, M1 includes currency with the public, demand deposits with banks and:"
+    options:
+      - { id: a, text: "Time deposits with banks" }
+      - { id: b, text: "Other deposits with the RBI" }
+      - { id: c, text: "Post office savings deposits" }
+      - { id: d, text: "Foreign currency deposits" }
+    correct: b
+    explanation: "M1 is the narrow money measure made of the most liquid components."
+  - id: 5e350000-0003-4000-8000-000000000013
+    topic_id: 76cd84b1-9cb7-70cf-8d4c-519bd0dabd2b
+    difficulty: 1
+    stem: "The repo rate is the rate at which the RBI:"
+    options:
+      - { id: a, text: "Borrows funds from banks" }
+      - { id: b, text: "Lends to the public directly" }
+      - { id: c, text: "Lends short-term funds to banks against securities" }
+      - { id: d, text: "Buys foreign exchange" }
+    correct: c
+    explanation: "Banks repurchase the securities later, so the transaction is called a repurchase agreement."
+  - id: 5e350000-0003-4000-8000-000000000014
+    topic_id: 76cd84b1-9cb7-70cf-8d4c-519bd0dabd2b
+    difficulty: 2
+    stem: "In Fisher's equation MV = PT, if V and T are constant and M doubles, the price level:"
+    options:
+      - { id: a, text: "Halves" }
+      - { id: b, text: "Stays unchanged" }
+      - { id: c, text: "Rises fourfold" }
+      - { id: d, text: "Doubles" }
+    correct: d
+    explanation: "With V and T fixed, P moves in proportion to M."
+  - id: 5e350000-0003-4000-8000-000000000015
+    topic_id: 76cd84b1-9cb7-70cf-8d4c-519bd0dabd2b
+    difficulty: 2
+    stem: "The Cash Reserve Ratio is the share of a bank's net demand and time liabilities that it must keep:"
+    options:
+      - { id: a, text: "As cash balances with the RBI" }
+      - { id: b, text: "In government securities" }
+      - { id: c, text: "In gold" }
+      - { id: d, text: "With other commercial banks" }
+    correct: a
+    explanation: "The CRR is a reserve requirement held with the central bank."
+  - id: 5e350000-0003-4000-8000-000000000016
+    topic_id: 76cd84b1-9cb7-70cf-8d4c-519bd0dabd2b
+    difficulty: 2
+    stem: "In its simple form, the money multiplier equals:"
+    options:
+      - { id: a, text: "The reserve ratio" }
+      - { id: b, text: "1 divided by the reserve ratio" }
+      - { id: c, text: "1 minus the reserve ratio" }
+      - { id: d, text: "The reserve ratio squared" }
+    correct: b
+    explanation: "If banks keep 10 per cent as reserves, the multiplier is 10."
+  - id: 5e350000-0003-4000-8000-000000000017
+    topic_id: 76cd84b1-9cb7-70cf-8d4c-519bd0dabd2b
+    difficulty: 2
+    stem: "The liquidity preference theory of interest was put forward by:"
+    options:
+      - { id: a, text: "Irving Fisher" }
+      - { id: b, text: "Milton Friedman" }
+      - { id: c, text: "J. M. Keynes" }
+      - { id: d, text: "Karl Marx" }
+    correct: c
+    explanation: "Keynes said interest is the reward for parting with liquidity."
+  - id: 5e350000-0003-4000-8000-000000000018
+    topic_id: 76cd84b1-9cb7-70cf-8d4c-519bd0dabd2b
+    difficulty: 3
+    stem: "In the IS-LM model, an expansionary monetary policy shifts:"
+    options:
+      - { id: a, text: "The IS curve to the right" }
+      - { id: b, text: "The LM curve to the left" }
+      - { id: c, text: "The IS curve to the left" }
+      - { id: d, text: "The LM curve to the right" }
+    correct: d
+    explanation: "A larger money supply lowers interest rates at each income level, so LM moves right."
+  - id: 5e350000-0003-4000-8000-000000000019
+    topic_id: 76cd84b1-9cb7-70cf-8d4c-519bd0dabd2b
+    difficulty: 3
+    stem: "In the Baumol-Tobin inventory model, a rise in the interest rate leads to:"
+    options:
+      - { id: a, text: "Lower average money holdings" }
+      - { id: b, text: "Higher average money holdings" }
+      - { id: c, text: "No change in money holdings" }
+      - { id: d, text: "Zero demand for money" }
+    correct: a
+    explanation: "A higher interest rate raises the cost of holding idle cash, so people go to the bank more often."
+  - id: 5e350000-0003-4000-8000-000000000020
+    topic_id: 76cd84b1-9cb7-70cf-8d4c-519bd0dabd2b
+    difficulty: 3
+    stem: "The Taylor rule links the policy interest rate to:"
+    options:
+      - { id: a, text: "The exchange rate and the trade deficit" }
+      - { id: b, text: "The inflation gap and the output gap" }
+      - { id: c, text: "Money supply and velocity" }
+      - { id: d, text: "The fiscal deficit and public debt" }
+    correct: b
+    explanation: "The rule says to raise rates when inflation is above target or output is above potential."
+  - id: 5e350000-0003-4000-8000-000000000021
+    topic_id: 097fe144-7e0a-72c1-8472-cd4ce3cac744
+    difficulty: 1
+    stem: "In the Harrod-Domar model, the growth rate equals the saving ratio divided by:"
+    options:
+      - { id: a, text: "The labour force" }
+      - { id: b, text: "The inflation rate" }
+      - { id: c, text: "The population growth rate" }
+      - { id: d, text: "The capital-output ratio" }
+    correct: d
+    explanation: "A higher saving ratio or a lower capital-output ratio gives faster growth."
+  - id: 5e350000-0003-4000-8000-000000000022
+    topic_id: 097fe144-7e0a-72c1-8472-cd4ce3cac744
+    difficulty: 1
+    stem: "The Human Development Index combines health, education and:"
+    options:
+      - { id: a, text: "Standard of living measured by income" }
+      - { id: b, text: "Employment rate" }
+      - { id: c, text: "Inflation rate" }
+      - { id: d, text: "Foreign trade" }
+    correct: a
+    explanation: "The HDI uses life expectancy, years of schooling and per capita income."
+  - id: 5e350000-0003-4000-8000-000000000023
+    topic_id: 097fe144-7e0a-72c1-8472-cd4ce3cac744
+    difficulty: 1
+    stem: "The Gini coefficient is a measure of:"
+    options:
+      - { id: a, text: "Inflation" }
+      - { id: b, text: "Unemployment" }
+      - { id: c, text: "Trade deficit" }
+      - { id: d, text: "Income inequality" }
+    correct: d
+    explanation: "It ranges from 0 for perfect equality to 1 for perfect inequality."
+  - id: 5e350000-0003-4000-8000-000000000024
+    topic_id: 097fe144-7e0a-72c1-8472-cd4ce3cac744
+    difficulty: 2
+    stem: "In the Solow model without technical progress, a higher saving rate raises in the long run:"
+    options:
+      - { id: a, text: "The permanent growth rate of output per worker" }
+      - { id: b, text: "The level of output per worker" }
+      - { id: c, text: "The population growth rate" }
+      - { id: d, text: "The rate of depreciation" }
+    correct: b
+    explanation: "A higher saving rate moves the economy to a higher steady state but does not change the long-run growth rate."
+  - id: 5e350000-0003-4000-8000-000000000025
+    topic_id: 097fe144-7e0a-72c1-8472-cd4ce3cac744
+    difficulty: 2
+    stem: "Lewis's dual-sector model describes the movement of:"
+    options:
+      - { id: a, text: "Capital from industry to services" }
+      - { id: b, text: "Skilled workers abroad" }
+      - { id: c, text: "Surplus labour from traditional agriculture to the modern sector" }
+      - { id: d, text: "Money from banks to households" }
+    correct: c
+    explanation: "The modern sector grows by drawing labour at a wage close to subsistence."
+  - id: 5e350000-0003-4000-8000-000000000026
+    topic_id: 097fe144-7e0a-72c1-8472-cd4ce3cac744
+    difficulty: 2
+    stem: "The Kuznets inverted-U hypothesis relates:"
+    options:
+      - { id: a, text: "Inflation and unemployment" }
+      - { id: b, text: "Saving and investment" }
+      - { id: c, text: "Exports and imports" }
+      - { id: d, text: "Per capita income and income inequality" }
+    correct: d
+    explanation: "Inequality is said to rise in early growth and fall later."
+  - id: 5e350000-0003-4000-8000-000000000027
+    topic_id: 097fe144-7e0a-72c1-8472-cd4ce3cac744
+    difficulty: 2
+    stem: "In Rostow's stages of growth, the stage that follows the take-off is:"
+    options:
+      - { id: a, text: "Drive to maturity" }
+      - { id: b, text: "Traditional society" }
+      - { id: c, text: "Preconditions for take-off" }
+      - { id: d, text: "Age of high mass consumption" }
+    correct: a
+    explanation: "The order is traditional society, preconditions, take-off, drive to maturity, then high mass consumption."
+  - id: 5e350000-0003-4000-8000-000000000028
+    topic_id: 097fe144-7e0a-72c1-8472-cd4ce3cac744
+    difficulty: 3
+    stem: "Endogenous growth models such as Romer's differ from the Solow model because they:"
+    options:
+      - { id: a, text: "Assume no saving" }
+      - { id: b, text: "Explain technological progress within the model" }
+      - { id: c, text: "Assume a fixed population only" }
+      - { id: d, text: "Ignore capital" }
+    correct: b
+    explanation: "In these models, growth comes from decisions on knowledge and human capital, not from outside the model."
+  - id: 5e350000-0003-4000-8000-000000000029
+    topic_id: 097fe144-7e0a-72c1-8472-cd4ce3cac744
+    difficulty: 3
+    stem: "Amartya Sen's capability approach judges development by:"
+    options:
+      - { id: a, text: "Growth of GDP alone" }
+      - { id: b, text: "The size of foreign reserves" }
+      - { id: c, text: "The freedoms people actually have to do and be what they value" }
+      - { id: d, text: "The number of factories" }
+    correct: c
+    explanation: "Income is a means, and capabilities are what matter in this approach."
+  - id: 5e350000-0003-4000-8000-000000000030
+    topic_id: 097fe144-7e0a-72c1-8472-cd4ce3cac744
+    difficulty: 3
+    stem: "The 'knife-edge' problem of the Harrod-Domar model refers to the difficulty of:"
+    options:
+      - { id: a, text: "Measuring national income" }
+      - { id: b, text: "Controlling inflation" }
+      - { id: c, text: "Balancing the budget" }
+      - { id: d, text: "Keeping the warranted growth rate equal to the natural growth rate" }
+    correct: d
+    explanation: "Any gap between the two rates tends to grow over time, so steady growth is unstable."
+  - id: 5e350000-0003-4000-8000-000000000031
+    topic_id: e0b392ed-77c3-7940-86b7-093678683902
+    difficulty: 1
+    stem: "A cost that production or consumption imposes on third parties and is not reflected in market prices is a:"
+    options:
+      - { id: a, text: "Positive externality" }
+      - { id: b, text: "Public good" }
+      - { id: c, text: "Negative externality" }
+      - { id: d, text: "Sunk cost" }
+    correct: c
+    explanation: "Pollution from a factory harming nearby residents is a standard example."
+  - id: 5e350000-0003-4000-8000-000000000033
+    topic_id: e0b392ed-77c3-7940-86b7-093678683902
+    difficulty: 1
+    stem: "The total fertility rate is the average number of children:"
+    options:
+      - { id: a, text: "A woman would have during her reproductive years" }
+      - { id: b, text: "Born per 1,000 people in a year" }
+      - { id: c, text: "Per household" }
+      - { id: d, text: "Who survive to age 5" }
+    correct: a
+    explanation: "A rate of about 2.1 is usually called replacement level."
+  - id: 5e350000-0003-4000-8000-000000000034
+    topic_id: e0b392ed-77c3-7940-86b7-093678683902
+    difficulty: 2
+    stem: "The Coase theorem says that, with clearly defined property rights and low transaction costs:"
+    options:
+      - { id: a, text: "Taxes are always needed" }
+      - { id: b, text: "Private bargaining can reach an efficient outcome" }
+      - { id: c, text: "Pollution must be banned" }
+      - { id: d, text: "Markets always fail" }
+    correct: b
+    explanation: "The result holds whichever party is given the initial right."
+  - id: 5e350000-0003-4000-8000-000000000035
+    topic_id: e0b392ed-77c3-7940-86b7-093678683902
+    difficulty: 2
+    stem: "A Pigouvian tax is ideally set equal to:"
+    options:
+      - { id: a, text: "The average cost of production" }
+      - { id: b, text: "The firm's profit" }
+      - { id: c, text: "The marginal external damage" }
+      - { id: d, text: "The total pollution cost of the economy" }
+    correct: c
+    explanation: "The tax makes the polluter face the full social cost of the last unit."
+  - id: 5e350000-0003-4000-8000-000000000036
+    topic_id: e0b392ed-77c3-7940-86b7-093678683902
+    difficulty: 2
+    stem: "In the demographic transition, population grows rapidly mainly because:"
+    options:
+      - { id: a, text: "Birth rates rise first" }
+      - { id: b, text: "Both rates fall equally" }
+      - { id: c, text: "Migration rises" }
+      - { id: d, text: "Death rates fall before birth rates fall" }
+    correct: d
+    explanation: "Better health care cuts mortality while fertility stays high for a time."
+  - id: 5e350000-0003-4000-8000-000000000037
+    topic_id: e0b392ed-77c3-7940-86b7-093678683902
+    difficulty: 2
+    stem: "Hardin's 'tragedy of the commons' is about:"
+    options:
+      - { id: a, text: "Overuse of open-access resources" }
+      - { id: b, text: "Excess government spending" }
+      - { id: c, text: "Falling birth rates" }
+      - { id: d, text: "High tariffs" }
+    correct: a
+    explanation: "When nobody can be excluded, each user has an incentive to take too much."
+  - id: 5e350000-0003-4000-8000-000000000038
+    topic_id: e0b392ed-77c3-7940-86b7-093678683902
+    difficulty: 3
+    stem: "The Environmental Kuznets Curve suggests that pollution first rises and then falls as:"
+    options:
+      - { id: a, text: "Rainfall increases" }
+      - { id: b, text: "Per capita income increases" }
+      - { id: c, text: "Exports increase" }
+      - { id: d, text: "Population density increases" }
+    correct: b
+    explanation: "The curve is an inverted U between income and some forms of pollution."
+  - id: 5e350000-0003-4000-8000-000000000039
+    topic_id: e0b392ed-77c3-7940-86b7-093678683902
+    difficulty: 3
+    stem: "According to Hotelling's rule, the net price of an exhaustible resource in equilibrium rises at the rate of:"
+    options:
+      - { id: a, text: "The rate of inflation" }
+      - { id: b, text: "The population growth rate" }
+      - { id: c, text: "The rate of interest" }
+      - { id: d, text: "Zero" }
+    correct: c
+    explanation: "Owners are indifferent between selling now and later only if the resource earns the going return."
+  - id: 5e350000-0003-4000-8000-000000000040
+    topic_id: e0b392ed-77c3-7940-86b7-093678683902
+    difficulty: 3
+    stem: "The contingent valuation method estimates the value of an environmental good by:"
+    options:
+      - { id: a, text: "Counting the trees" }
+      - { id: b, text: "Measuring the market price of timber" }
+      - { id: c, text: "Using the cost of the cheapest substitute" }
+      - { id: d, text: "Asking people their willingness to pay" }
+    correct: d
+    explanation: "It uses surveys to build a hypothetical market."
+  - id: 5e350000-0003-4000-8000-000000000041
+    topic_id: 50169774-10a3-7c35-888e-9df8cd477401
+    difficulty: 1
+    stem: "NITI Aayog replaced the:"
+    options:
+      - { id: a, text: "Finance Commission" }
+      - { id: b, text: "Planning Commission" }
+      - { id: c, text: "National Development Council" }
+      - { id: d, text: "Economic Advisory Council" }
+    correct: b
+    explanation: "NITI Aayog was set up in 2015 in place of the Planning Commission."
+  - id: 5e350000-0003-4000-8000-000000000042
+    topic_id: 50169774-10a3-7c35-888e-9df8cd477401
+    difficulty: 1
+    stem: "The Goods and Services Tax came into force in India on:"
+    options:
+      - { id: a, text: "1 April 2016" }
+      - { id: b, text: "1 April 2018" }
+      - { id: c, text: "1 July 2017" }
+      - { id: d, text: "1 July 2015" }
+    correct: c
+    explanation: "GST replaced many central and state indirect taxes."
+  - id: 5e350000-0003-4000-8000-000000000043
+    topic_id: 50169774-10a3-7c35-888e-9df8cd477401
+    difficulty: 1
+    stem: "The Green Revolution in India mainly raised the output of:"
+    options:
+      - { id: a, text: "Pulses and oilseeds" }
+      - { id: b, text: "Cotton and jute" }
+      - { id: c, text: "Milk" }
+      - { id: d, text: "Wheat and rice" }
+    correct: d
+    explanation: "High-yielding seed varieties were first adopted widely for these two cereals."
+  - id: 5e350000-0003-4000-8000-000000000044
+    topic_id: 50169774-10a3-7c35-888e-9df8cd477401
+    difficulty: 2
+    stem: "The Finance Commission of India is constituted under Article:"
+    options:
+      - { id: a, text: "280" }
+      - { id: b, text: "270" }
+      - { id: c, text: "324" }
+      - { id: d, text: "112" }
+    correct: a
+    explanation: "Article 280 provides for a Finance Commission every five years."
+  - id: 5e350000-0003-4000-8000-000000000045
+    topic_id: 50169774-10a3-7c35-888e-9df8cd477401
+    difficulty: 2
+    stem: "The New Economic Policy of 1991 was launched when the Prime Minister was:"
+    options:
+      - { id: a, text: "Rajiv Gandhi" }
+      - { id: b, text: "P. V. Narasimha Rao" }
+      - { id: c, text: "V. P. Singh" }
+      - { id: d, text: "Indira Gandhi" }
+    correct: b
+    explanation: "The reforms followed a balance of payments crisis in 1991."
+  - id: 5e350000-0003-4000-8000-000000000046
+    topic_id: 50169774-10a3-7c35-888e-9df8cd477401
+    difficulty: 2
+    stem: "The Mahalanobis model of the Second Five Year Plan emphasised:"
+    options:
+      - { id: a, text: "Consumer goods industry" }
+      - { id: b, text: "Services" }
+      - { id: c, text: "Heavy and capital goods industry" }
+      - { id: d, text: "Small-scale handicrafts alone" }
+    correct: c
+    explanation: "The plan gave priority to building the capacity to produce machines."
+  - id: 5e350000-0003-4000-8000-000000000047
+    topic_id: 50169774-10a3-7c35-888e-9df8cd477401
+    difficulty: 2
+    stem: "The Planning Commission of India was set up in:"
+    options:
+      - { id: a, text: "1947" }
+      - { id: b, text: "1952" }
+      - { id: c, text: "1956" }
+      - { id: d, text: "1950" }
+    correct: d
+    explanation: "It was created by a Cabinet resolution in March 1950."
+  - id: 5e350000-0003-4000-8000-000000000049
+    topic_id: 50169774-10a3-7c35-888e-9df8cd477401
+    difficulty: 3
+    stem: "The Fifteenth Finance Commission was chaired by:"
+    options:
+      - { id: a, text: "Y. V. Reddy" }
+      - { id: b, text: "N. K. Singh" }
+      - { id: c, text: "Vijay Kelkar" }
+      - { id: d, text: "C. Rangarajan" }
+    correct: b
+    explanation: "Y. V. Reddy chaired the Fourteenth, and Vijay Kelkar the Thirteenth."
+  - id: 5e350000-0003-4000-8000-000000000050
+    topic_id: 50169774-10a3-7c35-888e-9df8cd477401
+    difficulty: 3
+    stem: "Which sector contributes the largest share to India's gross value added?"
+    options:
+      - { id: a, text: "Agriculture" }
+      - { id: b, text: "Industry" }
+      - { id: c, text: "Services" }
+      - { id: d, text: "Mining" }
+    correct: c
+    explanation: "The services sector accounts for more than half of India's gross value added."
+  - id: 5e350000-0003-4000-8000-000000000051
+    topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 1
+    stem: "Which of these is a learner-centred teaching method?"
+    options:
+      - { id: a, text: "Dictating notes" }
+      - { id: b, text: "Pure lecture" }
+      - { id: c, text: "Rote recitation" }
+      - { id: d, text: "Project method" }
+    correct: d
+    explanation: "In a project, learners plan and carry out work themselves."
+  - id: 5e350000-0003-4000-8000-000000000052
+    topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 1
+    stem: "Assessment carried out during instruction to improve learning is called:"
+    options:
+      - { id: a, text: "Formative assessment" }
+      - { id: b, text: "Summative assessment" }
+      - { id: c, text: "Terminal examination" }
+      - { id: d, text: "Placement test" }
+    correct: a
+    explanation: "Its purpose is feedback while learning is still going on."
+  - id: 5e350000-0003-4000-8000-000000000053
+    topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 1
+    stem: "Teaching is best described as:"
+    options:
+      - { id: a, text: "Telling facts" }
+      - { id: b, text: "A purposeful activity that helps learning" }
+      - { id: c, text: "Giving homework" }
+      - { id: d, text: "Controlling a class" }
+    correct: b
+    explanation: "Teaching is judged by whether it helps students learn."
+  - id: 5e350000-0003-4000-8000-000000000054
+    topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 2
+    stem: "The highest level in the revised Bloom's taxonomy of cognitive objectives is:"
+    options:
+      - { id: a, text: "Remember" }
+      - { id: b, text: "Understand" }
+      - { id: c, text: "Create" }
+      - { id: d, text: "Apply" }
+    correct: c
+    explanation: "The revised order is remember, understand, apply, analyse, evaluate, create."
+  - id: 5e350000-0003-4000-8000-000000000055
+    topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 2
+    stem: "Which of these is an audio-visual aid?"
+    options:
+      - { id: a, text: "Radio" }
+      - { id: b, text: "Gramophone record" }
+      - { id: c, text: "Chalkboard" }
+      - { id: d, text: "Educational video" }
+    correct: d
+    explanation: "An audio-visual aid involves both sound and sight."
+  - id: 5e350000-0003-4000-8000-000000000056
+    topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 2
+    stem: "The best response of a teacher to a slow learner is to:"
+    options:
+      - { id: a, text: "Give extra support and remedial teaching" }
+      - { id: b, text: "Seat the learner at the back" }
+      - { id: c, text: "Ignore the delays" }
+      - { id: d, text: "Compare the learner with toppers" }
+    correct: a
+    explanation: "Remedial help addresses the specific gaps."
+  - id: 5e350000-0003-4000-8000-000000000057
+    topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 2
+    stem: "A test that measures what it is meant to measure has:"
+    options:
+      - { id: a, text: "Reliability" }
+      - { id: b, text: "Validity" }
+      - { id: c, text: "Objectivity" }
+      - { id: d, text: "Usability" }
+    correct: b
+    explanation: "Validity is about whether the test serves its purpose."
+  - id: 5e350000-0003-4000-8000-000000000059
+    topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 3
+    stem: "In Piaget's theory, abstract logical thinking appears in the:"
+    options:
+      - { id: a, text: "Sensorimotor stage" }
+      - { id: b, text: "Preoperational stage" }
+      - { id: c, text: "Concrete operational stage" }
+      - { id: d, text: "Formal operational stage" }
+    correct: d
+    explanation: "This stage begins around 11 or 12 years."
+  - id: 5e350000-0003-4000-8000-000000000060
+    topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 3
+    stem: "Thorndike's Law of Effect says that a response followed by satisfaction is:"
+    options:
+      - { id: a, text: "More likely to be repeated" }
+      - { id: b, text: "Less likely to be repeated" }
+      - { id: c, text: "Forgotten quickly" }
+      - { id: d, text: "Unaffected" }
+    correct: a
+    explanation: "Thorndike's Law of Effect says a response followed by satisfaction is more likely to be repeated, since rewarded behaviour gets strengthened."
+  - id: 5e350000-0003-4000-8000-000000000061
+    topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 1
+    stem: "A tentative statement that is tested in research is called a:"
+    options:
+      - { id: a, text: "Conclusion" }
+      - { id: b, text: "Hypothesis" }
+      - { id: c, text: "Theory" }
+      - { id: d, text: "Bibliography" }
+    correct: b
+    explanation: "A hypothesis is a testable prediction about a relationship."
+  - id: 5e350000-0003-4000-8000-000000000062
+    topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 1
+    stem: "Research aimed at developing knowledge without an immediate practical use is called:"
+    options:
+      - { id: a, text: "Applied research" }
+      - { id: b, text: "Action research" }
+      - { id: c, text: "Fundamental research" }
+      - { id: d, text: "Evaluation research" }
+    correct: c
+    explanation: "It is also called basic or pure research."
+  - id: 5e350000-0003-4000-8000-000000000063
+    topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 1
+    stem: "In research, a population is:"
+    options:
+      - { id: a, text: "A small selected group" }
+      - { id: b, text: "The researcher's team" }
+      - { id: c, text: "The set of tools used" }
+      - { id: d, text: "The whole group about which conclusions are to be drawn" }
+    correct: d
+    explanation: "In research the population is the whole group about which conclusions are to be drawn. A sample is a smaller group taken from it."
+  - id: 5e350000-0003-4000-8000-000000000064
+    topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 2
+    stem: "Stratified random sampling is most suitable when the population:"
+    options:
+      - { id: a, text: "Has distinct subgroups" }
+      - { id: b, text: "Is perfectly uniform" }
+      - { id: c, text: "Is very small and identical" }
+      - { id: d, text: "Cannot be listed" }
+    correct: a
+    explanation: "Samples are drawn from each subgroup so all are represented."
+  - id: 5e350000-0003-4000-8000-000000000065
+    topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 2
+    stem: "A Type I error is:"
+    options:
+      - { id: a, text: "Accepting a null hypothesis that is false" }
+      - { id: b, text: "Rejecting a null hypothesis that is true" }
+      - { id: c, text: "Measuring wrongly" }
+      - { id: d, text: "Using a small sample" }
+    correct: b
+    explanation: "The probability of this error is the significance level."
+  - id: 5e350000-0003-4000-8000-000000000066
+    topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 2
+    stem: "Which scale of measurement has a true zero point?"
+    options:
+      - { id: a, text: "Nominal scale" }
+      - { id: b, text: "Ordinal scale" }
+      - { id: c, text: "Ratio scale" }
+      - { id: d, text: "Interval scale" }
+    correct: c
+    explanation: "Height and weight are measured on a ratio scale."
+  - id: 5e350000-0003-4000-8000-000000000067
+    topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 2
+    stem: "Using someone else's words or ideas without credit is:"
+    options:
+      - { id: a, text: "Paraphrasing with citation" }
+      - { id: b, text: "Peer review" }
+      - { id: c, text: "Replication" }
+      - { id: d, text: "Plagiarism" }
+    correct: d
+    explanation: "Honest research always acknowledges its sources."
+  - id: 5e350000-0003-4000-8000-000000000069
+    topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 3
+    stem: "Which of these is a non-probability sampling method?"
+    options:
+      - { id: a, text: "Simple random sampling" }
+      - { id: b, text: "Quota sampling" }
+      - { id: c, text: "Systematic sampling" }
+      - { id: d, text: "Cluster sampling" }
+    correct: b
+    explanation: "In quota sampling the researcher picks units to fill set quotas, so chance does not decide selection."
+  - id: 5e350000-0003-4000-8000-000000000070
+    topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 3
+    stem: "The mean, median and mode coincide in:"
+    options:
+      - { id: a, text: "Any skewed distribution" }
+      - { id: b, text: "Every data set" }
+      - { id: c, text: "A perfectly symmetric single-peaked distribution" }
+      - { id: d, text: "A distribution with no mode" }
+    correct: c
+    explanation: "The normal distribution is a common example."
+  - id: 5e350000-0003-4000-8000-000000000071
+    topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 1
+    stem: "Read: 'Rainwater harvesting collects rain from roofs and stores it for later use.' The passage mainly explains:"
+    options:
+      - { id: a, text: "Why rain is rare" }
+      - { id: b, text: "How roofs are built" }
+      - { id: c, text: "Why cities are crowded" }
+      - { id: d, text: "How rain is collected and stored for later use" }
+    correct: d
+    explanation: "The passage is about collecting and storing rainwater."
+  - id: 5e350000-0003-4000-8000-000000000072
+    topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 1
+    stem: "Read: 'The village library was small, yet it was always crowded after school.' We can infer that:"
+    options:
+      - { id: a, text: "Many students used the library after school" }
+      - { id: b, text: "The library was closed" }
+      - { id: c, text: "The library was large" }
+      - { id: d, text: "No one liked books" }
+    correct: a
+    explanation: "The crowding after school points to students."
+  - id: 5e350000-0003-4000-8000-000000000073
+    topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 1
+    stem: "Read: 'Ravi walked to school daily because the bus fare was beyond his family's means.' Ravi walked because:"
+    options:
+      - { id: a, text: "He disliked buses" }
+      - { id: b, text: "The fare was unaffordable" }
+      - { id: c, text: "School was next door" }
+      - { id: d, text: "He wanted exercise" }
+    correct: b
+    explanation: "The passage says the bus fare was beyond his family's means, so he walked because the fare was unaffordable."
+  - id: 5e350000-0003-4000-8000-000000000074
+    topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 2
+    stem: "Read: 'During sleep the brain sorts the day's memories, and students who sleep well after studying tend to recall more.' Which inference is best supported?"
+    options:
+      - { id: a, text: "Sleeping replaces studying" }
+      - { id: b, text: "Memory improves only at night" }
+      - { id: c, text: "Good sleep after study can help memory" }
+      - { id: d, text: "Students must sleep eight hours exactly" }
+    correct: c
+    explanation: "The passage links sleep after studying with better recall."
+  - id: 5e350000-0003-4000-8000-000000000075
+    topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 2
+    stem: "Read: 'The river was once polluted by factory waste. After the town enforced treatment rules, fish returned.' The passage suggests that:"
+    options:
+      - { id: a, text: "Fish caused the pollution" }
+      - { id: b, text: "Factories closed" }
+      - { id: c, text: "The river dried up" }
+      - { id: d, text: "The treatment rules improved water quality" }
+    correct: d
+    explanation: "The return of fish after the rules suggests cleaner water."
+  - id: 5e350000-0003-4000-8000-000000000076
+    topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 2
+    stem: "Read: 'Although the app was praised for its design, most users stopped using it within a week because it drained the battery.' Users stopped because of:"
+    options:
+      - { id: a, text: "Battery drain" }
+      - { id: b, text: "Poor design" }
+      - { id: c, text: "High price" }
+      - { id: d, text: "Slow updates" }
+    correct: a
+    explanation: "The word because gives the reason, which is that the app drained the battery. The praise for its design is the contrast."
+  - id: 5e350000-0003-4000-8000-000000000077
+    topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 2
+    stem: "Read: 'The committee's report was exhaustive, yet its recommendations were never implemented.' The passage supports the view that the report was:"
+    options:
+      - { id: a, text: "Short and ignored" }
+      - { id: b, text: "Detailed but not acted upon" }
+      - { id: c, text: "Incomplete and rejected" }
+      - { id: d, text: "Implemented in part" }
+    correct: b
+    explanation: "'Exhaustive' means thorough, and 'never implemented' means no action."
+  - id: 5e350000-0003-4000-8000-000000000078
+    topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 3
+    stem: "Read: 'Critics say standardised tests narrow teaching because teachers focus on what is tested. Supporters reply that tests give a common measure of learning.' The passage mainly:"
+    options:
+      - { id: a, text: "Argues that tests should be banned" }
+      - { id: b, text: "Praises teachers" }
+      - { id: c, text: "Presents two opposing views on testing" }
+      - { id: d, text: "Describes how tests are marked" }
+    correct: c
+    explanation: "Both critics and supporters are reported without the author taking a side."
+  - id: 5e350000-0003-4000-8000-000000000079
+    topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 3
+    stem: "Read: 'Since the city planted trees along every main road, summer temperatures there have fallen.' The author assumes that:"
+    options:
+      - { id: a, text: "Roads are cooler than parks" }
+      - { id: b, text: "Summers are shorter" }
+      - { id: c, text: "People prefer shade" }
+      - { id: d, text: "The trees caused the fall in temperature" }
+    correct: d
+    explanation: "The argument links the planting to the change and assumes cause."
+  - id: 5e350000-0003-4000-8000-000000000080
+    topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 3
+    stem: "Read: 'The scheme promised free tablets to all students. Two years later, fewer than a third had received them.' The best-supported conclusion is that:"
+    options:
+      - { id: a, text: "The promise was largely unfulfilled within two years" }
+      - { id: b, text: "All students received tablets" }
+      - { id: c, text: "The scheme was cancelled" }
+      - { id: d, text: "Tablets were too costly" }
+    correct: a
+    explanation: "Fewer than a third is far short of 'all'."
+  - id: 5e350000-0003-4000-8000-000000000081
+    topic_id: 602db4ad-62d5-78ba-86d5-cccd2526cdd8
+    difficulty: 1
+    stem: "The person who starts a communication by sending a message is the:"
+    options:
+      - { id: a, text: "Receiver" }
+      - { id: b, text: "Sender" }
+      - { id: c, text: "Critic" }
+      - { id: d, text: "Channel" }
+    correct: b
+    explanation: "The sender encodes the idea and sends it."
+  - id: 5e350000-0003-4000-8000-000000000082
+    topic_id: 602db4ad-62d5-78ba-86d5-cccd2526cdd8
+    difficulty: 1
+    stem: "Feedback in communication is:"
+    options:
+      - { id: a, text: "The first message" }
+      - { id: b, text: "Background noise" }
+      - { id: c, text: "The receiver's response to the message" }
+      - { id: d, text: "The medium used" }
+    correct: c
+    explanation: "It tells the sender how the message was understood."
+  - id: 5e350000-0003-4000-8000-000000000083
+    topic_id: 602db4ad-62d5-78ba-86d5-cccd2526cdd8
+    difficulty: 1
+    stem: "Gestures and facial expressions are forms of:"
+    options:
+      - { id: a, text: "Written communication" }
+      - { id: b, text: "Mass communication" }
+      - { id: c, text: "Verbal communication" }
+      - { id: d, text: "Non-verbal communication" }
+    correct: d
+    explanation: "Gestures and facial expressions carry meaning without words, so they are non-verbal communication."
+  - id: 5e350000-0003-4000-8000-000000000084
+    topic_id: 602db4ad-62d5-78ba-86d5-cccd2526cdd8
+    difficulty: 2
+    stem: "Noise in communication means:"
+    options:
+      - { id: a, text: "Anything that distorts or blocks the message" }
+      - { id: b, text: "Only loud sound" }
+      - { id: c, text: "The message itself" }
+      - { id: d, text: "Feedback from the receiver" }
+    correct: a
+    explanation: "Noise can be physical, psychological or semantic."
+  - id: 5e350000-0003-4000-8000-000000000085
+    topic_id: 602db4ad-62d5-78ba-86d5-cccd2526cdd8
+    difficulty: 2
+    stem: "The grapevine in an organisation is:"
+    options:
+      - { id: a, text: "Official memos" }
+      - { id: b, text: "Informal communication" }
+      - { id: c, text: "A formal notice" }
+      - { id: d, text: "A legal order" }
+    correct: b
+    explanation: "It spreads through personal contacts instead of official channels."
+  - id: 5e350000-0003-4000-8000-000000000086
+    topic_id: 602db4ad-62d5-78ba-86d5-cccd2526cdd8
+    difficulty: 2
+    stem: "Which model of communication is linear and includes the idea of noise?"
+    options:
+      - { id: a, text: "Berlo's SMCR model only" }
+      - { id: b, text: "Schramm's circular model" }
+      - { id: c, text: "Shannon and Weaver model" }
+      - { id: d, text: "The Gerbner model of mass media" }
+    correct: c
+    explanation: "Shannon and Weaver described a one-way flow with noise in the channel."
+  - id: 5e350000-0003-4000-8000-000000000087
+    topic_id: 602db4ad-62d5-78ba-86d5-cccd2526cdd8
+    difficulty: 2
+    stem: "Which of these is an example of mass media?"
+    options:
+      - { id: a, text: "A letter" }
+      - { id: b, text: "A telephone call" }
+      - { id: c, text: "A face-to-face meeting" }
+      - { id: d, text: "Television" }
+    correct: d
+    explanation: "Mass media reach large, scattered audiences."
+  - id: 5e350000-0003-4000-8000-000000000088
+    topic_id: 602db4ad-62d5-78ba-86d5-cccd2526cdd8
+    difficulty: 3
+    stem: "'The medium is the message' is associated with:"
+    options:
+      - { id: a, text: "Marshall McLuhan" }
+      - { id: b, text: "Harold Lasswell" }
+      - { id: c, text: "Wilbur Schramm" }
+      - { id: d, text: "Claude Shannon" }
+    correct: a
+    explanation: "McLuhan argued that the form of a medium shapes how we understand content."
+  - id: 5e350000-0003-4000-8000-000000000089
+    topic_id: 602db4ad-62d5-78ba-86d5-cccd2526cdd8
+    difficulty: 3
+    stem: "In Lasswell's model, 'in which channel' refers to:"
+    options:
+      - { id: a, text: "The sender" }
+      - { id: b, text: "The medium of communication" }
+      - { id: c, text: "The effect" }
+      - { id: d, text: "The audience" }
+    correct: b
+    explanation: "The model asks: who says what, in which channel, to whom, with what effect."
+  - id: 5e350000-0003-4000-8000-000000000090
+    topic_id: 602db4ad-62d5-78ba-86d5-cccd2526cdd8
+    difficulty: 3
+    stem: "Using technical jargon with a lay audience is mainly a:"
+    options:
+      - { id: a, text: "Physical barrier" }
+      - { id: b, text: "Time barrier" }
+      - { id: c, text: "Semantic or language barrier" }
+      - { id: d, text: "Cultural holiday" }
+    correct: c
+    explanation: "The listener cannot decode the words used."
+  - id: 5e350000-0003-4000-8000-000000000091
+    topic_id: 3ccf8aec-aa22-7002-8e4a-359ab7e55b21
+    difficulty: 1
+    stem: "What comes next in the series 2, 4, 6, 8, ?"
+    options:
+      - { id: a, text: "9" }
+      - { id: b, text: "12" }
+      - { id: c, text: "14" }
+      - { id: d, text: "10" }
+    correct: d
+    explanation: "The series rises by 2 each time, so the next number after 8 is 10."
+  - id: 5e350000-0003-4000-8000-000000000092
+    topic_id: 3ccf8aec-aa22-7002-8e4a-359ab7e55b21
+    difficulty: 1
+    stem: "What is 25 per cent of 240?"
+    options:
+      - { id: a, text: "60" }
+      - { id: b, text: "40" }
+      - { id: c, text: "50" }
+      - { id: d, text: "80" }
+    correct: a
+    explanation: "25 per cent is a quarter, and a quarter of 240 is 60."
+  - id: 5e350000-0003-4000-8000-000000000093
+    topic_id: 3ccf8aec-aa22-7002-8e4a-359ab7e55b21
+    difficulty: 1
+    stem: "The average of 10, 20, 30 and 40 is:"
+    options:
+      - { id: a, text: "20" }
+      - { id: b, text: "25" }
+      - { id: c, text: "30" }
+      - { id: d, text: "35" }
+    correct: b
+    explanation: "The sum is 100 and 100 divided by 4 is 25."
+  - id: 5e350000-0003-4000-8000-000000000094
+    topic_id: 3ccf8aec-aa22-7002-8e4a-359ab7e55b21
+    difficulty: 2
+    stem: "An item bought for 800 is sold for 1,000. The profit per cent is:"
+    options:
+      - { id: a, text: "20 per cent" }
+      - { id: b, text: "200 per cent" }
+      - { id: c, text: "25 per cent" }
+      - { id: d, text: "25 rupees" }
+    correct: c
+    explanation: "Profit is 200, and 200 divided by 800 is 25 per cent."
+  - id: 5e350000-0003-4000-8000-000000000095
+    topic_id: 3ccf8aec-aa22-7002-8e4a-359ab7e55b21
+    difficulty: 2
+    stem: "A car travels at 60 km/h. The time taken to cover 150 km is:"
+    options:
+      - { id: a, text: "2 hours" }
+      - { id: b, text: "3 hours" }
+      - { id: c, text: "2.25 hours" }
+      - { id: d, text: "2.5 hours" }
+    correct: d
+    explanation: "Time is distance divided by speed, so 150 / 60 = 2.5 hours."
+  - id: 5e350000-0003-4000-8000-000000000096
+    topic_id: 3ccf8aec-aa22-7002-8e4a-359ab7e55b21
+    difficulty: 2
+    stem: "Two numbers are in the ratio 3:5 and their sum is 64. The larger number is:"
+    options:
+      - { id: a, text: "40" }
+      - { id: b, text: "24" }
+      - { id: c, text: "32" }
+      - { id: d, text: "45" }
+    correct: a
+    explanation: "Each part is 8, so the larger number is 5 times 8."
+  - id: 5e350000-0003-4000-8000-000000000097
+    topic_id: 3ccf8aec-aa22-7002-8e4a-359ab7e55b21
+    difficulty: 2
+    stem: "The simple interest on 5,000 at 8 per cent per year for 3 years is:"
+    options:
+      - { id: a, text: "400" }
+      - { id: b, text: "1,200" }
+      - { id: c, text: "1,000" }
+      - { id: d, text: "1,500" }
+    correct: b
+    explanation: "Interest is 5,000 times 8 times 3 divided by 100."
+  - id: 5e350000-0003-4000-8000-000000000098
+    topic_id: 3ccf8aec-aa22-7002-8e4a-359ab7e55b21
+    difficulty: 3
+    stem: "12 men can build a wall in 10 days. 15 men working at the same rate will take:"
+    options:
+      - { id: a, text: "12 days" }
+      - { id: b, text: "9 days" }
+      - { id: c, text: "8 days" }
+      - { id: d, text: "7.5 days" }
+    correct: c
+    explanation: "Total work is 120 man-days, and 120 divided by 15 is 8."
+  - id: 5e350000-0003-4000-8000-000000000100
+    topic_id: 3ccf8aec-aa22-7002-8e4a-359ab7e55b21
+    difficulty: 3
+    stem: "The compound interest on 10,000 at 10 per cent per year for 2 years is:"
+    options:
+      - { id: a, text: "2,100" }
+      - { id: b, text: "2,000" }
+      - { id: c, text: "1,100" }
+      - { id: d, text: "2,200" }
+    correct: a
+    explanation: "The amount is 10,000 times 1.1 times 1.1, which is 12,100."
+  - id: 5e350000-0003-4000-8000-000000000101
+    topic_id: feb509a9-3108-7175-81d1-bd58f41baa48
+    difficulty: 1
+    stem: "All dogs are animals and all animals are living beings. Which conclusion follows?"
+    options:
+      - { id: a, text: "All living beings are dogs" }
+      - { id: b, text: "All dogs are living beings" }
+      - { id: c, text: "Some animals are not living" }
+      - { id: d, text: "No dog is an animal" }
+    correct: b
+    explanation: "Chaining the two premises, all dogs are animals and all animals are living beings, so all dogs are living beings."
+  - id: 5e350000-0003-4000-8000-000000000102
+    topic_id: feb509a9-3108-7175-81d1-bd58f41baa48
+    difficulty: 1
+    stem: "Which is the odd one out: Apple, Banana, Carrot, Mango?"
+    options:
+      - { id: a, text: "Apple" }
+      - { id: b, text: "Banana" }
+      - { id: c, text: "Carrot" }
+      - { id: d, text: "Mango" }
+    correct: c
+    explanation: "Carrot is a vegetable and the others are fruits."
+  - id: 5e350000-0003-4000-8000-000000000104
+    topic_id: feb509a9-3108-7175-81d1-bd58f41baa48
+    difficulty: 2
+    stem: "Pointing to a man, a woman says, 'He is the son of my mother's only brother.' The man is her:"
+    options:
+      - { id: a, text: "Cousin" }
+      - { id: b, text: "Brother" }
+      - { id: c, text: "Uncle" }
+      - { id: d, text: "Nephew" }
+    correct: a
+    explanation: "Her mother's brother is her maternal uncle, and his son is her cousin."
+  - id: 5e350000-0003-4000-8000-000000000105
+    topic_id: feb509a9-3108-7175-81d1-bd58f41baa48
+    difficulty: 2
+    stem: "A person walks 5 km north and then 5 km east. Relative to the start, the person is in the:"
+    options:
+      - { id: a, text: "South-east direction" }
+      - { id: b, text: "North-east direction" }
+      - { id: c, text: "North-west direction" }
+      - { id: d, text: "South-west direction" }
+    correct: b
+    explanation: "The person has moved north and east of the starting point."
+  - id: 5e350000-0003-4000-8000-000000000106
+    topic_id: feb509a9-3108-7175-81d1-bd58f41baa48
+    difficulty: 2
+    stem: "Premises: No pen is a pencil. Some pencils are boxes. Which conclusion follows?"
+    options:
+      - { id: a, text: "All boxes are pencils" }
+      - { id: b, text: "No box is a pencil" }
+      - { id: c, text: "Some boxes are not pens" }
+      - { id: d, text: "Some pens are boxes" }
+    correct: c
+    explanation: "The boxes that are pencils cannot be pens."
+  - id: 5e350000-0003-4000-8000-000000000107
+    topic_id: feb509a9-3108-7175-81d1-bd58f41baa48
+    difficulty: 2
+    stem: "What comes next in A, C, E, G, ?"
+    options:
+      - { id: a, text: "H" }
+      - { id: b, text: "J" }
+      - { id: c, text: "K" }
+      - { id: d, text: "I" }
+    correct: d
+    explanation: "The letters skip one each time (A, C, E, G), so the next letter is I."
+  - id: 5e350000-0003-4000-8000-000000000108
+    topic_id: feb509a9-3108-7175-81d1-bd58f41baa48
+    difficulty: 3
+    stem: "A is taller than B, B is taller than C, D is shorter than C but taller than E. The shortest is:"
+    options:
+      - { id: a, text: "E" }
+      - { id: b, text: "D" }
+      - { id: c, text: "C" }
+      - { id: d, text: "B" }
+    correct: a
+    explanation: "The order from tallest is A, B, C, D, E."
+  - id: 5e350000-0003-4000-8000-000000000109
+    topic_id: feb509a9-3108-7175-81d1-bd58f41baa48
+    difficulty: 3
+    stem: "If it rains, the ground gets wet. The ground is not wet. Therefore:"
+    options:
+      - { id: a, text: "It rained" }
+      - { id: b, text: "It did not rain" }
+      - { id: c, text: "The ground was dry because of sun" }
+      - { id: d, text: "Nothing can be said" }
+    correct: b
+    explanation: "Denying the result lets us deny the cause, a valid form called modus tollens."
+  - id: 5e350000-0003-4000-8000-000000000110
+    topic_id: feb509a9-3108-7175-81d1-bd58f41baa48
+    difficulty: 3
+    stem: "Reasoning from specific observations to a general conclusion is called:"
+    options:
+      - { id: a, text: "Deductive reasoning" }
+      - { id: b, text: "Circular reasoning" }
+      - { id: c, text: "Inductive reasoning" }
+      - { id: d, text: "Analogical proof" }
+    correct: c
+    explanation: "Inductive reasoning moves from specific observations to a general conclusion. Deductive reasoning goes the other way."
+  - id: 5e350000-0003-4000-8000-000000000111
+    topic_id: 511f2ccc-01ae-7f82-81fb-79cacfb4306a
+    difficulty: 1
+    stem: "Monthly sales are 20, 30 and 25 units in January, February and March. The total is:"
+    options:
+      - { id: a, text: "65" }
+      - { id: b, text: "70" }
+      - { id: c, text: "80" }
+      - { id: d, text: "75" }
+    correct: d
+    explanation: "The total is the sum of the three months: 20 + 30 + 25 = 75."
+  - id: 5e350000-0003-4000-8000-000000000112
+    topic_id: 511f2ccc-01ae-7f82-81fb-79cacfb4306a
+    difficulty: 1
+    stem: "In a pie chart, a 25 per cent slice has a central angle of:"
+    options:
+      - { id: a, text: "90 degrees" }
+      - { id: b, text: "45 degrees" }
+      - { id: c, text: "25 degrees" }
+      - { id: d, text: "180 degrees" }
+    correct: a
+    explanation: "A slice's central angle is its share of 360 degrees, so 25 per cent gives 90 degrees."
+  - id: 5e350000-0003-4000-8000-000000000113
+    topic_id: 511f2ccc-01ae-7f82-81fb-79cacfb4306a
+    difficulty: 1
+    stem: "Sales were 40 in January and 60 in February. February sales were higher by:"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "20" }
+      - { id: c, text: "40" }
+      - { id: d, text: "60" }
+    correct: b
+    explanation: "February sales exceed January sales by the difference 60 - 40, which is 20."
+  - id: 5e350000-0003-4000-8000-000000000114
+    topic_id: 511f2ccc-01ae-7f82-81fb-79cacfb4306a
+    difficulty: 2
+    stem: "Marks are 70 in Maths, 80 in Science and 90 in English. The average is:"
+    options:
+      - { id: a, text: "70" }
+      - { id: b, text: "85" }
+      - { id: c, text: "80" }
+      - { id: d, text: "90" }
+    correct: c
+    explanation: "The sum is 240 and 240 divided by 3 is 80."
+  - id: 5e350000-0003-4000-8000-000000000115
+    topic_id: 511f2ccc-01ae-7f82-81fb-79cacfb4306a
+    difficulty: 2
+    stem: "Sales rose from 200 in 2022 to 250 in 2023. The per cent increase is:"
+    options:
+      - { id: a, text: "20 per cent" }
+      - { id: b, text: "50 per cent" }
+      - { id: c, text: "10 per cent" }
+      - { id: d, text: "25 per cent" }
+    correct: d
+    explanation: "The rise is 50, and 50 divided by 200 is 25 per cent."
+  - id: 5e350000-0003-4000-8000-000000000116
+    topic_id: 511f2ccc-01ae-7f82-81fb-79cacfb4306a
+    difficulty: 2
+    stem: "A household spends 30 per cent of a monthly budget of 12,000 on food. The food spend is:"
+    options:
+      - { id: a, text: "3,600" }
+      - { id: b, text: "3,000" }
+      - { id: c, text: "4,000" }
+      - { id: d, text: "4,200" }
+    correct: a
+    explanation: "30 per cent of 12,000 is 0.3 x 12,000 = 3,600."
+  - id: 5e350000-0003-4000-8000-000000000117
+    topic_id: 511f2ccc-01ae-7f82-81fb-79cacfb4306a
+    difficulty: 2
+    stem: "Product A has 120 units and product B has 80 units. A's share of the total is:"
+    options:
+      - { id: a, text: "40 per cent" }
+      - { id: b, text: "60 per cent" }
+      - { id: c, text: "50 per cent" }
+      - { id: d, text: "66.7 per cent" }
+    correct: b
+    explanation: "A's share is A divided by the total, 120 / (120 + 80) = 120 / 200, which is 60 per cent."
+  - id: 5e350000-0003-4000-8000-000000000118
+    topic_id: 511f2ccc-01ae-7f82-81fb-79cacfb4306a
+    difficulty: 3
+    stem: "Quarterly sales are Q1 50, Q2 60, Q3 45 and Q4 65. Which quarter shows the highest per cent growth over the previous quarter?"
+    options:
+      - { id: a, text: "Q2" }
+      - { id: b, text: "Q3" }
+      - { id: c, text: "Q4" }
+      - { id: d, text: "Q2 and Q4 equally" }
+    correct: c
+    explanation: "Q4 grew by 20 on 45, about 44 per cent, against 20 per cent for Q2."
+  - id: 5e350000-0003-4000-8000-000000000119
+    topic_id: 511f2ccc-01ae-7f82-81fb-79cacfb4306a
+    difficulty: 3
+    stem: "A sector in a pie chart has a central angle of 72 degrees and the total is 5,000. The value of the sector is:"
+    options:
+      - { id: a, text: "720" }
+      - { id: b, text: "1,200" }
+      - { id: c, text: "1,500" }
+      - { id: d, text: "1,000" }
+    correct: d
+    explanation: "72 out of 360 is one fifth, and a fifth of 5,000 is 1,000."
+  - id: 5e350000-0003-4000-8000-000000000120
+    topic_id: 511f2ccc-01ae-7f82-81fb-79cacfb4306a
+    difficulty: 3
+    stem: "School A has 300 boys and 200 girls. School B has 250 boys and 250 girls. The per cent of girls in both schools together is:"
+    options:
+      - { id: a, text: "45 per cent" }
+      - { id: b, text: "40 per cent" }
+      - { id: c, text: "50 per cent" }
+      - { id: d, text: "55 per cent" }
+    correct: a
+    explanation: "There are 450 girls out of 1,000 students."
+  - id: 5e350000-0003-4000-8000-000000000121
+    topic_id: b9786b59-e911-7546-8a04-581cfa803fbc
+    difficulty: 1
+    stem: "RAM stands for:"
+    options:
+      - { id: a, text: "Read Applied Memory" }
+      - { id: b, text: "Random Access Memory" }
+      - { id: c, text: "Rapid Access Module" }
+      - { id: d, text: "Random Allocated Machine" }
+    correct: b
+    explanation: "RAM is the working memory of a computer."
+  - id: 5e350000-0003-4000-8000-000000000124
+    topic_id: b9786b59-e911-7546-8a04-581cfa803fbc
+    difficulty: 2
+    stem: "Which device forwards data packets between networks and connects a home network to the internet?"
+    options:
+      - { id: a, text: "Router" }
+      - { id: b, text: "Scanner" }
+      - { id: c, text: "Monitor" }
+      - { id: d, text: "Webcam" }
+    correct: a
+    explanation: "A router directs traffic between networks."
+  - id: 5e350000-0003-4000-8000-000000000126
+    topic_id: b9786b59-e911-7546-8a04-581cfa803fbc
+    difficulty: 2
+    stem: "Which protocol is used for secure web pages?"
+    options:
+      - { id: a, text: "FTP" }
+      - { id: b, text: "SMTP" }
+      - { id: c, text: "HTTPS" }
+      - { id: d, text: "HTTP" }
+    correct: c
+    explanation: "The 'S' stands for secure and relies on encryption."
+  - id: 5e350000-0003-4000-8000-000000000127
+    topic_id: b9786b59-e911-7546-8a04-581cfa803fbc
+    difficulty: 2
+    stem: "Which of these is system software?"
+    options:
+      - { id: a, text: "Word processor" }
+      - { id: b, text: "Spreadsheet" }
+      - { id: c, text: "Web browser" }
+      - { id: d, text: "Operating system" }
+    correct: d
+    explanation: "The operating system manages hardware and other software."
+  - id: 5e350000-0003-4000-8000-000000000128
+    topic_id: b9786b59-e911-7546-8a04-581cfa803fbc
+    difficulty: 3
+    stem: "In the binary convention used in computing, 1 KB equals:"
+    options:
+      - { id: a, text: "1,024 bytes" }
+      - { id: b, text: "1,000 bytes" }
+      - { id: c, text: "100 bytes" }
+      - { id: d, text: "1,024 bits" }
+    correct: a
+    explanation: "In the binary convention used in computing, 1 KB is 2^10 bytes, which is 1,024 bytes."
+  - id: 5e350000-0003-4000-8000-000000000134
+    topic_id: cf25dc5d-1bd2-7cd8-8bb6-f02bc00ee412
+    difficulty: 2
+    stem: "The main greenhouse gas released by burning fossil fuels is:"
+    options:
+      - { id: a, text: "Nitrogen" }
+      - { id: b, text: "Oxygen" }
+      - { id: c, text: "Carbon dioxide" }
+      - { id: d, text: "Argon" }
+    correct: c
+    explanation: "Burning carbon-based fuels releases carbon dioxide."
+  - id: 5e350000-0003-4000-8000-000000000136
+    topic_id: cf25dc5d-1bd2-7cd8-8bb6-f02bc00ee412
+    difficulty: 2
+    stem: "The Kyoto Protocol was concerned with:"
+    options:
+      - { id: a, text: "Reducing greenhouse gas emissions" }
+      - { id: b, text: "Protecting wetlands" }
+      - { id: c, text: "Banning whaling" }
+      - { id: d, text: "Controlling trade in ivory" }
+    correct: a
+    explanation: "It set binding emission targets for industrialised countries."
+  - id: 5e350000-0003-4000-8000-000000000137
+    topic_id: cf25dc5d-1bd2-7cd8-8bb6-f02bc00ee412
+    difficulty: 2
+    stem: "The Chipko movement in India was aimed at:"
+    options:
+      - { id: a, text: "Building dams" }
+      - { id: b, text: "Protecting trees from felling" }
+      - { id: c, text: "Promoting mining" }
+      - { id: d, text: "Building roads" }
+    correct: b
+    explanation: "Villagers hugged trees to prevent them from being cut."
+  - id: 5e350000-0003-4000-8000-000000000138
+    topic_id: cf25dc5d-1bd2-7cd8-8bb6-f02bc00ee412
+    difficulty: 3
+    stem: "The Paris Agreement aims to limit global temperature rise to well below:"
+    options:
+      - { id: a, text: "5 degrees Celsius" }
+      - { id: b, text: "0.1 degrees Celsius" }
+      - { id: c, text: "2 degrees Celsius above pre-industrial levels" }
+      - { id: d, text: "10 degrees Celsius" }
+    correct: c
+    explanation: "It also pursues efforts to limit the rise to 1.5 degrees."
+  - id: 5e350000-0003-4000-8000-000000000139
+    topic_id: cf25dc5d-1bd2-7cd8-8bb6-f02bc00ee412
+    difficulty: 3
+    stem: "The Brundtland Commission's 1987 report is titled:"
+    options:
+      - { id: a, text: "Silent Spring" }
+      - { id: b, text: "The Limits to Growth" }
+      - { id: c, text: "Small Is Beautiful" }
+      - { id: d, text: "Our Common Future" }
+    correct: d
+    explanation: "It popularised the definition of sustainable development."
+  - id: 5e350000-0003-4000-8000-000000000140
+    topic_id: cf25dc5d-1bd2-7cd8-8bb6-f02bc00ee412
+    difficulty: 3
+    stem: "Which of these is a biodiversity hotspot in India?"
+    options:
+      - { id: a, text: "Western Ghats" }
+      - { id: b, text: "Thar Desert" }
+      - { id: c, text: "Deccan Plateau" }
+      - { id: d, text: "Gangetic Plain" }
+    correct: a
+    explanation: "The Western Ghats are rich in endemic species."
+  - id: 5e350000-0003-4000-8000-000000000141
+    topic_id: 2581772e-6712-76aa-8a18-a72daf2736ff
+    difficulty: 1
+    stem: "UGC stands for:"
+    options:
+      - { id: a, text: "Union Government Council" }
+      - { id: b, text: "University Grants Commission" }
+      - { id: c, text: "University General Committee" }
+      - { id: d, text: "United Grants Council" }
+    correct: b
+    explanation: "The UGC funds and coordinates university education."
+  - id: 5e350000-0003-4000-8000-000000000142
+    topic_id: 2581772e-6712-76aa-8a18-a72daf2736ff
+    difficulty: 1
+    stem: "The National Education Policy that is currently in force was released in:"
+    options:
+      - { id: a, text: "1986" }
+      - { id: b, text: "1992" }
+      - { id: c, text: "2020" }
+      - { id: d, text: "2005" }
+    correct: c
+    explanation: "NEP 2020 replaced the 1986 policy as modified in 1992."
+  - id: 5e350000-0003-4000-8000-000000000143
+    topic_id: 2581772e-6712-76aa-8a18-a72daf2736ff
+    difficulty: 1
+    stem: "NAAC stands for:"
+    options:
+      - { id: a, text: "National Academic Audit Council" }
+      - { id: b, text: "National Association of Academic Colleges" }
+      - { id: c, text: "National Admission and Aptitude Council" }
+      - { id: d, text: "National Assessment and Accreditation Council" }
+    correct: d
+    explanation: "NAAC assesses and accredits higher education institutions."
+  - id: 5e350000-0003-4000-8000-000000000145
+    topic_id: 2581772e-6712-76aa-8a18-a72daf2736ff
+    difficulty: 2
+    stem: "The All India Council for Technical Education regulates:"
+    options:
+      - { id: a, text: "School education" }
+      - { id: b, text: "Technical education" }
+      - { id: c, text: "Medical education" }
+      - { id: d, text: "Legal education" }
+    correct: b
+    explanation: "AICTE covers engineering, management and similar courses."
+  - id: 5e350000-0003-4000-8000-000000000146
+    topic_id: 2581772e-6712-76aa-8a18-a72daf2736ff
+    difficulty: 2
+    stem: "NEP 2020 proposed a single overarching regulator for higher education named:"
+    options:
+      - { id: a, text: "National Testing Commission" }
+      - { id: b, text: "Board of Higher Studies" }
+      - { id: c, text: "Higher Education Commission of India" }
+      - { id: d, text: "University Education Authority" }
+    correct: c
+    explanation: "It was to replace several separate regulators other than for medical and legal education."
+  - id: 5e350000-0003-4000-8000-000000000147
+    topic_id: 2581772e-6712-76aa-8a18-a72daf2736ff
+    difficulty: 2
+    stem: "The Academic Bank of Credits lets students:"
+    options:
+      - { id: a, text: "Take education loans" }
+      - { id: b, text: "Buy books" }
+      - { id: c, text: "Pay fees by instalments" }
+      - { id: d, text: "Store and transfer academic credits" }
+    correct: d
+    explanation: "Credits earned can be accumulated across institutions."
+  - id: 5e350000-0003-4000-8000-000000000148
+    topic_id: 2581772e-6712-76aa-8a18-a72daf2736ff
+    difficulty: 3
+    stem: "Central universities in India are established by:"
+    options:
+      - { id: a, text: "An Act of Parliament" }
+      - { id: b, text: "A state legislature" }
+      - { id: c, text: "A Cabinet resolution only" }
+      - { id: d, text: "An order of the UGC" }
+    correct: a
+    explanation: "State universities are set up by state Acts."
+  - id: 5e350000-0003-4000-8000-000000000149
+    topic_id: 2581772e-6712-76aa-8a18-a72daf2736ff
+    difficulty: 3
+    stem: "The UGC became a statutory body through an Act of Parliament in:"
+    options:
+      - { id: a, text: "1948" }
+      - { id: b, text: "1956" }
+      - { id: c, text: "1953" }
+      - { id: d, text: "1964" }
+    correct: b
+    explanation: "The UGC became a statutory body when Parliament passed the UGC Act in 1956."
+  - id: 5e350000-0003-4000-8000-000000000150
+    topic_id: 2581772e-6712-76aa-8a18-a72daf2736ff
+    difficulty: 3
+    stem: "The Indira Gandhi National Open University was established in:"
+    options:
+      - { id: a, text: "1975" }
+      - { id: b, text: "1991" }
+      - { id: c, text: "1985" }
+      - { id: d, text: "1962" }
+    correct: c
+    explanation: "IGNOU was set up by an Act of Parliament in 1985."
+  - id: 5e350000-0003-4000-8000-000000000151
+    topic_id: 1fbaa119-dd0a-73a7-8454-9a136de48b84
+    difficulty: 1
+    stem: "How many units does the UGC NET Paper 1 syllabus have?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "8" }
+      - { id: c, text: "12" }
+      - { id: d, text: "10" }
+    correct: d
+    explanation: "The units run from teaching aptitude to the higher education system."
+  - id: 5e350000-0003-4000-8000-000000000152
+    topic_id: 1fbaa119-dd0a-73a7-8454-9a136de48b84
+    difficulty: 1
+    stem: "UGC NET Paper 1 tests mainly:"
+    options:
+      - { id: a, text: "General teaching and research aptitude" }
+      - { id: b, text: "Subject knowledge" }
+      - { id: c, text: "Typing skill" }
+      - { id: d, text: "Foreign languages" }
+    correct: a
+    explanation: "UGC NET Paper 1 tests general teaching and research aptitude, and it is common to all candidates."
+  - id: 5e350000-0003-4000-8000-000000000153
+    topic_id: 1fbaa119-dd0a-73a7-8454-9a136de48b84
+    difficulty: 1
+    stem: "Which of these is NOT a unit of UGC NET Paper 1?"
+    options:
+      - { id: a, text: "Logical reasoning" }
+      - { id: b, text: "Organic chemistry" }
+      - { id: c, text: "Data interpretation" }
+      - { id: d, text: "Comprehension" }
+    correct: b
+    explanation: "Organic chemistry belongs to a subject paper."
+  - id: 5e350000-0003-4000-8000-000000000154
+    topic_id: 1fbaa119-dd0a-73a7-8454-9a136de48b84
+    difficulty: 2
+    stem: "How many questions does UGC NET Paper 1 have?"
+    options:
+      - { id: a, text: "25" }
+      - { id: b, text: "75" }
+      - { id: c, text: "100" }
+      - { id: d, text: "50" }
+    correct: d
+    explanation: "Paper 1 has 50 questions of 2 marks each."
+  - id: 5e350000-0003-4000-8000-000000000155
+    topic_id: 1fbaa119-dd0a-73a7-8454-9a136de48b84
+    difficulty: 2
+    stem: "UGC NET questions carry negative marking:"
+    options:
+      - { id: a, text: "Yes, one mark per error" }
+      - { id: b, text: "Yes, 1/3 mark per error" }
+      - { id: c, text: "Only for Paper 1" }
+      - { id: d, text: "No, there is none" }
+    correct: d
+    explanation: "Wrong answers are not penalised, as the NTA information bulletin states."
+  - id: 5e350000-0003-4000-8000-000000000156
+    topic_id: 1fbaa119-dd0a-73a7-8454-9a136de48b84
+    difficulty: 2
+    stem: "The average of 12, 14, 16 and 18 is:"
+    options:
+      - { id: a, text: "14" }
+      - { id: b, text: "16" }
+      - { id: c, text: "17" }
+      - { id: d, text: "15" }
+    correct: d
+    explanation: "The sum is 60 and 60 divided by 4 is 15."
+  - id: 5e350000-0003-4000-8000-000000000157
+    topic_id: 1fbaa119-dd0a-73a7-8454-9a136de48b84
+    difficulty: 2
+    stem: "Pen is to write as knife is to:"
+    options:
+      - { id: a, text: "Sharpen" }
+      - { id: b, text: "Hold" }
+      - { id: c, text: "Cut" }
+      - { id: d, text: "Kitchen" }
+    correct: c
+    explanation: "Each is a tool paired with its main action."
+  - id: 5e350000-0003-4000-8000-000000000158
+    topic_id: 1fbaa119-dd0a-73a7-8454-9a136de48b84
+    difficulty: 3
+    stem: "In a normal distribution, about what share of values lies within one standard deviation of the mean?"
+    options:
+      - { id: a, text: "50 per cent" }
+      - { id: b, text: "68 per cent" }
+      - { id: c, text: "95 per cent" }
+      - { id: d, text: "99.7 per cent" }
+    correct: b
+    explanation: "About 68, 95 and 99.7 per cent lie within one, two and three standard deviations."
+  - id: 5e350000-0003-4000-8000-000000000159
+    topic_id: 1fbaa119-dd0a-73a7-8454-9a136de48b84
+    difficulty: 3
+    stem: "In the usual research process, which step comes right after reviewing the literature?"
+    options:
+      - { id: a, text: "Publishing the report" }
+      - { id: b, text: "Analysing the data" }
+      - { id: c, text: "Writing the abstract" }
+      - { id: d, text: "Formulating the hypothesis or research questions" }
+    correct: d
+    explanation: "The review helps frame the questions to study."
+  - id: 5e350000-0003-4000-8000-000000000160
+    topic_id: 1fbaa119-dd0a-73a7-8454-9a136de48b84
+    difficulty: 3
+    stem: "Chemicals that most damage the ozone layer are:"
+    options:
+      - { id: a, text: "Chlorofluorocarbons" }
+      - { id: b, text: "Carbon dioxide" }
+      - { id: c, text: "Water vapour" }
+      - { id: d, text: "Helium" }
+    correct: a
+    explanation: "CFCs release chlorine in the stratosphere."
+  - id: 5e350000-0003-4000-8000-000000000161
+    topic_id: a23a445c-c11a-7230-83d3-24066ab5c543
+    difficulty: 1
+    stem: "The UGC NET is conducted by the:"
+    options:
+      - { id: a, text: "Reserve Bank of India" }
+      - { id: b, text: "National Testing Agency" }
+      - { id: c, text: "Union Public Service Commission" }
+      - { id: d, text: "Staff Selection Commission" }
+    correct: b
+    explanation: "The NTA conducts the exam on behalf of the UGC."
+  - id: 5e350000-0003-4000-8000-000000000162
+    topic_id: a23a445c-c11a-7230-83d3-24066ab5c543
+    difficulty: 1
+    stem: "UGC NET Paper 2 is based on:"
+    options:
+      - { id: a, text: "General aptitude only" }
+      - { id: b, text: "Computer skills" }
+      - { id: c, text: "The subject the candidate chooses" }
+      - { id: d, text: "Current affairs only" }
+    correct: c
+    explanation: "UGC NET Paper 2 tests the subject that the candidate chooses."
+  - id: 5e350000-0003-4000-8000-000000000163
+    topic_id: a23a445c-c11a-7230-83d3-24066ab5c543
+    difficulty: 1
+    stem: "JRF stands for:"
+    options:
+      - { id: a, text: "Joint Research Forum" }
+      - { id: b, text: "Junior Reading Fund" }
+      - { id: c, text: "Journal Review Format" }
+      - { id: d, text: "Junior Research Fellowship" }
+    correct: d
+    explanation: "Qualified candidates can get a fellowship for research."
+  - id: 5e350000-0003-4000-8000-000000000164
+    topic_id: a23a445c-c11a-7230-83d3-24066ab5c543
+    difficulty: 2
+    stem: "UGC NET is usually held how many times a year?"
+    options:
+      - { id: a, text: "Twice" }
+      - { id: b, text: "Once" }
+      - { id: c, text: "Four times" }
+      - { id: d, text: "Monthly" }
+    correct: a
+    explanation: "There is one cycle in June and one in December."
+  - id: 5e350000-0003-4000-8000-000000000165
+    topic_id: a23a445c-c11a-7230-83d3-24066ab5c543
+    difficulty: 2
+    stem: "For general category candidates, the minimum marks needed in the master's degree for UGC NET is:"
+    options:
+      - { id: a, text: "40 per cent" }
+      - { id: b, text: "55 per cent" }
+      - { id: c, text: "45 per cent" }
+      - { id: d, text: "60 per cent" }
+    correct: b
+    explanation: "Reserved categories get a relaxation to 50 per cent."
+  - id: 5e350000-0003-4000-8000-000000000166
+    topic_id: a23a445c-c11a-7230-83d3-24066ab5c543
+    difficulty: 2
+    stem: "A sound way to choose your NET subject is to select one that:"
+    options:
+      - { id: a, text: "Has fewer candidates" }
+      - { id: b, text: "A friend chose" }
+      - { id: c, text: "Closely matches your master's degree" }
+      - { id: d, text: "Sounds the easiest" }
+    correct: c
+    explanation: "Your postgraduate study gives you the base and the eligibility."
+  - id: 5e350000-0003-4000-8000-000000000167
+    topic_id: a23a445c-c11a-7230-83d3-24066ab5c543
+    difficulty: 2
+    stem: "The official syllabus for each NET subject is available on the website of the:"
+    options:
+      - { id: a, text: "A coaching institute" }
+      - { id: b, text: "A state PSC" }
+      - { id: c, text: "The Reserve Bank of India" }
+      - { id: d, text: "National Testing Agency" }
+    correct: d
+    explanation: "The National Testing Agency publishes the official syllabus for each NET subject on its website, so candidates should use that and not another source."
+  - id: 5e350000-0003-4000-8000-000000000168
+    topic_id: a23a445c-c11a-7230-83d3-24066ab5c543
+    difficulty: 3
+    stem: "Which UGC NET result lets a candidate receive a research fellowship?"
+    options:
+      - { id: a, text: "JRF award" }
+      - { id: b, text: "Assistant Professor eligibility only" }
+      - { id: c, text: "Paper 1 attempt" }
+      - { id: d, text: "An admit card" }
+    correct: a
+    explanation: "Only those awarded the JRF are eligible for the fellowship."
+  - id: 5e350000-0003-4000-8000-000000000169
+    topic_id: a23a445c-c11a-7230-83d3-24066ab5c543
+    difficulty: 3
+    stem: "UGC NET Paper 1 is:"
+    options:
+      - { id: a, text: "Different for each subject" }
+      - { id: b, text: "Common for all candidates irrespective of subject" }
+      - { id: c, text: "Optional" }
+      - { id: d, text: "Only for JRF" }
+    correct: b
+    explanation: "UGC NET Paper 1 is common for all candidates irrespective of subject. Subject knowledge is tested in Paper 2."
+  - id: 5e350000-0003-4000-8000-000000000170
+    topic_id: a23a445c-c11a-7230-83d3-24066ab5c543
+    difficulty: 3
+    stem: "Papers 1 and 2 of UGC NET are taken in:"
+    options:
+      - { id: a, text: "Two sessions on different days" }
+      - { id: b, text: "A one-hour session" }
+      - { id: c, text: "One combined session of three hours" }
+      - { id: d, text: "Two sessions with a lunch break" }
+    correct: c
+    explanation: "The exam lasts three hours with no break between the papers."
+  - id: 5e350000-0003-4000-8000-000000000171
+    topic_id: f2a7398a-924a-7015-83f0-9e31105f0bdb
+    difficulty: 1
+    stem: "How many questions does UGC NET Paper 2 have?"
+    options:
+      - { id: a, text: "50" }
+      - { id: b, text: "75" }
+      - { id: c, text: "150" }
+      - { id: d, text: "100" }
+    correct: d
+    explanation: "Paper 2 has 100 questions of 2 marks each."
+  - id: 5e350000-0003-4000-8000-000000000172
+    topic_id: f2a7398a-924a-7015-83f0-9e31105f0bdb
+    difficulty: 1
+    stem: "How many marks does Paper 2 carry in total?"
+    options:
+      - { id: a, text: "200" }
+      - { id: b, text: "100" }
+      - { id: c, text: "150" }
+      - { id: d, text: "300" }
+    correct: a
+    explanation: "100 questions at 2 marks each makes 200."
+  - id: 5e350000-0003-4000-8000-000000000173
+    topic_id: f2a7398a-924a-7015-83f0-9e31105f0bdb
+    difficulty: 1
+    stem: "The total marks for Paper 1 and Paper 2 together is:"
+    options:
+      - { id: a, text: "200" }
+      - { id: b, text: "250" }
+      - { id: c, text: "300" }
+      - { id: d, text: "400" }
+    correct: c
+    explanation: "Paper 1 carries 100 and Paper 2 carries 200."
+  - id: 5e350000-0003-4000-8000-000000000174
+    topic_id: f2a7398a-924a-7015-83f0-9e31105f0bdb
+    difficulty: 2
+    stem: "The syllabus of a NET subject is organised into:"
+    options:
+      - { id: a, text: "Chapters of one textbook" }
+      - { id: b, text: "Volumes" }
+      - { id: c, text: "Terms" }
+      - { id: d, text: "Units" }
+    correct: d
+    explanation: "The official syllabus lists the topics unit by unit."
+  - id: 5e350000-0003-4000-8000-000000000175
+    topic_id: f2a7398a-924a-7015-83f0-9e31105f0bdb
+    difficulty: 2
+    stem: "Each correct answer in Paper 2 carries:"
+    options:
+      - { id: a, text: "1 mark" }
+      - { id: b, text: "2 marks" }
+      - { id: c, text: "3 marks" }
+      - { id: d, text: "4 marks" }
+    correct: b
+    explanation: "Each correct answer in Paper 2 carries 2 marks, and all questions carry equal marks."
+  - id: 5e350000-0003-4000-8000-000000000176
+    topic_id: f2a7398a-924a-7015-83f0-9e31105f0bdb
+    difficulty: 2
+    stem: "A good way to prepare the core units is to:"
+    options:
+      - { id: a, text: "Skip units that look hard" }
+      - { id: b, text: "Memorise only one unit" }
+      - { id: c, text: "Cover every unit of the official syllabus and practise questions" }
+      - { id: d, text: "Read only recent news" }
+    correct: c
+    explanation: "Every unit of the official syllabus can be asked in the paper, so the best preparation is to cover all of them and practise questions."
+  - id: 5e350000-0003-4000-8000-000000000177
+    topic_id: f2a7398a-924a-7015-83f0-9e31105f0bdb
+    difficulty: 2
+    stem: "Wrong answers in Paper 2 lead to:"
+    options:
+      - { id: a, text: "A deduction of 1 mark" }
+      - { id: b, text: "A deduction of 2 marks" }
+      - { id: c, text: "Disqualification" }
+      - { id: d, text: "No deduction" }
+    correct: d
+    explanation: "There is no negative marking in Paper 2, so wrong answers lead to no deduction."
+  - id: 5e350000-0003-4000-8000-000000000178
+    topic_id: f2a7398a-924a-7015-83f0-9e31105f0bdb
+    difficulty: 3
+    stem: "A candidate answers 70 Paper 2 questions correctly. The Paper 2 score is:"
+    options:
+      - { id: a, text: "140" }
+      - { id: b, text: "70" }
+      - { id: c, text: "100" }
+      - { id: d, text: "200" }
+    correct: a
+    explanation: "At 2 marks per correct answer, 70 correct answers give 70 x 2 = 140 marks."
+  - id: 5e350000-0003-4000-8000-000000000179
+    topic_id: f2a7398a-924a-7015-83f0-9e31105f0bdb
+    difficulty: 3
+    stem: "A candidate has 36 correct answers in Paper 1 and 64 in Paper 2. The total score is:"
+    options:
+      - { id: a, text: "100" }
+      - { id: b, text: "200" }
+      - { id: c, text: "150" }
+      - { id: d, text: "250" }
+    correct: b
+    explanation: "100 correct answers at 2 marks each is 200."
+  - id: 5e350000-0003-4000-8000-000000000180
+    topic_id: f2a7398a-924a-7015-83f0-9e31105f0bdb
+    difficulty: 3
+    stem: "The total number of questions across Papers 1 and 2 is:"
+    options:
+      - { id: a, text: "100" }
+      - { id: b, text: "125" }
+      - { id: c, text: "150" }
+      - { id: d, text: "200" }
+    correct: c
+    explanation: "Paper 1 has 50 questions and Paper 2 has 100, which makes 150 in all."
+  - id: 5e350000-0003-4000-8000-000000000181
+    topic_id: 790d08c6-8537-7c40-8c07-5ec8ea5babe6
+    difficulty: 1
+    stem: "An elective unit in a syllabus is one that:"
+    options:
+      - { id: a, text: "Everyone must study" }
+      - { id: b, text: "Is never examined" }
+      - { id: c, text: "Is only for teachers" }
+      - { id: d, text: "A candidate chooses from a set of options" }
+    correct: d
+    explanation: "Electives let a learner choose a specialisation."
+  - id: 5e350000-0003-4000-8000-000000000182
+    topic_id: 790d08c6-8537-7c40-8c07-5ec8ea5babe6
+    difficulty: 1
+    stem: "A peer-reviewed journal article is one that:"
+    options:
+      - { id: a, text: "Independent experts have checked before publication" }
+      - { id: b, text: "Is free to read" }
+      - { id: c, text: "Is printed in colour" }
+      - { id: d, text: "Is written by a student" }
+    correct: a
+    explanation: "A peer-reviewed article has been checked by independent experts before publication, and this is a quality check."
+  - id: 5e350000-0003-4000-8000-000000000183
+    topic_id: 790d08c6-8537-7c40-8c07-5ec8ea5babe6
+    difficulty: 1
+    stem: "To stay current in a subject, a sensible habit is to:"
+    options:
+      - { id: a, text: "Rely only on social media" }
+      - { id: b, text: "Read recent articles from reliable journals and official sources" }
+      - { id: c, text: "Read one book for years" }
+      - { id: d, text: "Skip updates" }
+    correct: b
+    explanation: "Reliable sources give accurate recent developments."
+  - id: 5e350000-0003-4000-8000-000000000184
+    topic_id: 790d08c6-8537-7c40-8c07-5ec8ea5babe6
+    difficulty: 2
+    stem: "NEP 2020 recommends that, wherever possible, the medium of instruction up to at least Grade 5 be the:"
+    options:
+      - { id: a, text: "English language only" }
+      - { id: b, text: "Foreign language" }
+      - { id: c, text: "Home language, mother tongue or regional language" }
+      - { id: d, text: "Sanskrit only" }
+    correct: c
+    explanation: "Children learn concepts fastest in their home language."
+  - id: 5e350000-0003-4000-8000-000000000185
+    topic_id: 790d08c6-8537-7c40-8c07-5ec8ea5babe6
+    difficulty: 2
+    stem: "NEP 2020 replaced the 10+2 school structure with:"
+    options:
+      - { id: a, text: "8+4" }
+      - { id: b, text: "6+3+3" }
+      - { id: c, text: "5+5+2" }
+      - { id: d, text: "5+3+3+4" }
+    correct: d
+    explanation: "The stages are foundational, preparatory, middle and secondary."
+  - id: 5e350000-0003-4000-8000-000000000186
+    topic_id: 790d08c6-8537-7c40-8c07-5ec8ea5babe6
+    difficulty: 2
+    stem: "GDP estimates in India are released by the:"
+    options:
+      - { id: a, text: "National Statistics Office under MoSPI" }
+      - { id: b, text: "Reserve Bank of India" }
+      - { id: c, text: "NITI Aayog" }
+      - { id: d, text: "Election Commission" }
+    correct: a
+    explanation: "The NSO is part of the Ministry of Statistics and Programme Implementation."
+  - id: 5e350000-0003-4000-8000-000000000187
+    topic_id: 790d08c6-8537-7c40-8c07-5ec8ea5babe6
+    difficulty: 2
+    stem: "The Digital Personal Data Protection Act in India was enacted in:"
+    options:
+      - { id: a, text: "2016" }
+      - { id: b, text: "2023" }
+      - { id: c, text: "2019" }
+      - { id: d, text: "2021" }
+    correct: b
+    explanation: "The Digital Personal Data Protection Act was enacted in 2023, receiving assent in August 2023."
+  - id: 5e350000-0003-4000-8000-000000000188
+    topic_id: 790d08c6-8537-7c40-8c07-5ec8ea5babe6
+    difficulty: 3
+    stem: "The Bharatiya Nyaya Sanhita replaced the:"
+    options:
+      - { id: a, text: "Code of Civil Procedure" }
+      - { id: b, text: "Indian Evidence Act only" }
+      - { id: c, text: "Indian Penal Code" }
+      - { id: d, text: "Constitution" }
+    correct: c
+    explanation: "The Bharatiya Nyaya Sanhita replaced the Indian Penal Code and came into force on 1 July 2024."
+  - id: 5e350000-0003-4000-8000-000000000189
+    topic_id: 790d08c6-8537-7c40-8c07-5ec8ea5babe6
+    difficulty: 3
+    stem: "India held the presidency of the G20 in:"
+    options:
+      - { id: a, text: "2019" }
+      - { id: b, text: "2021" }
+      - { id: c, text: "2025" }
+      - { id: d, text: "2023" }
+    correct: d
+    explanation: "The G20 Leaders' Summit was held in New Delhi in September 2023."
+  - id: 5e350000-0003-4000-8000-000000000190
+    topic_id: 790d08c6-8537-7c40-8c07-5ec8ea5babe6
+    difficulty: 3
+    stem: "Chandrayaan-3 soft-landed on the Moon in:"
+    options:
+      - { id: a, text: "2019" }
+      - { id: b, text: "2023" }
+      - { id: c, text: "2021" }
+      - { id: d, text: "2024" }
+    correct: b
+    explanation: "The landing was on 23 August 2023 near the lunar south pole region."
+  - id: 5e350000-0003-4000-8000-000000000191
+    topic_id: 05c6119d-a198-7e61-8e6c-b48d172e90b1
+    difficulty: 1
+    stem: "Which paper of UGC NET is the same for all subjects?"
+    options:
+      - { id: a, text: "Paper 2" }
+      - { id: b, text: "Both" }
+      - { id: c, text: "Paper 1" }
+      - { id: d, text: "Neither" }
+    correct: c
+    explanation: "Paper 1 tests teaching and research aptitude."
+  - id: 5e350000-0003-4000-8000-000000000192
+    topic_id: 05c6119d-a198-7e61-8e6c-b48d172e90b1
+    difficulty: 1
+    stem: "A candidate answers 20 questions correctly in Paper 2 and there is no negative marking. The marks scored are:"
+    options:
+      - { id: a, text: "20" }
+      - { id: b, text: "60" }
+      - { id: c, text: "10" }
+      - { id: d, text: "40" }
+    correct: d
+    explanation: "With no negative marking, 20 correct answers at 2 marks each give 40 marks."
+  - id: 5e350000-0003-4000-8000-000000000193
+    topic_id: 05c6119d-a198-7e61-8e6c-b48d172e90b1
+    difficulty: 1
+    stem: "CBT in an exam context stands for:"
+    options:
+      - { id: a, text: "Computer Based Test" }
+      - { id: b, text: "Central Board Test" }
+      - { id: c, text: "Common Basic Test" }
+      - { id: d, text: "Course Based Training" }
+    correct: a
+    explanation: "CBT stands for Computer Based Test, an exam taken on a computer."
+  - id: 5e350000-0003-4000-8000-000000000194
+    topic_id: 05c6119d-a198-7e61-8e6c-b48d172e90b1
+    difficulty: 2
+    stem: "A candidate awarded the JRF is also eligible for:"
+    options:
+      - { id: a, text: "Only a fellowship" }
+      - { id: b, text: "Assistant Professor posts" }
+      - { id: c, text: "Only a job in a bank" }
+      - { id: d, text: "Nothing else" }
+    correct: b
+    explanation: "JRF holders are also eligible for Assistant Professor posts and PhD admission."
+  - id: 5e350000-0003-4000-8000-000000000195
+    topic_id: 05c6119d-a198-7e61-8e6c-b48d172e90b1
+    difficulty: 2
+    stem: "Reviewing material at increasing intervals of time is called:"
+    options:
+      - { id: a, text: "Cramming" }
+      - { id: b, text: "Skimming" }
+      - { id: c, text: "Spaced repetition" }
+      - { id: d, text: "Rote copying" }
+    correct: c
+    explanation: "Reviewing material at increasing intervals of time is spaced repetition, which strengthens memory over time. Cramming packs the review into one sitting."
+  - id: 5e350000-0003-4000-8000-000000000196
+    topic_id: 05c6119d-a198-7e61-8e6c-b48d172e90b1
+    difficulty: 2
+    stem: "For 150 questions in 180 minutes, the average time per question is:"
+    options:
+      - { id: a, text: "1 minute" }
+      - { id: b, text: "1.5 minutes" }
+      - { id: c, text: "2 minutes" }
+      - { id: d, text: "1.2 minutes" }
+    correct: d
+    explanation: "180 divided by 150 is 1.2 minutes, or 72 seconds."
+  - id: 5e350000-0003-4000-8000-000000000197
+    topic_id: 05c6119d-a198-7e61-8e6c-b48d172e90b1
+    difficulty: 2
+    stem: "The main benefit of full-length mock tests is that they:"
+    options:
+      - { id: a, text: "Build time management and show weak areas" }
+      - { id: b, text: "Guarantee a pass" }
+      - { id: c, text: "Replace the syllabus" }
+      - { id: d, text: "Remove the need to revise" }
+    correct: a
+    explanation: "Mocks give practice under exam conditions."
+  - id: 5e350000-0003-4000-8000-000000000198
+    topic_id: 05c6119d-a198-7e61-8e6c-b48d172e90b1
+    difficulty: 3
+    stem: "A candidate scores 168 out of 300. The percentage is:"
+    options:
+      - { id: a, text: "50 per cent" }
+      - { id: b, text: "52 per cent" }
+      - { id: c, text: "56 per cent" }
+      - { id: d, text: "60 per cent" }
+    correct: c
+    explanation: "The percentage is 168 / 300 = 0.56, which is 56 per cent."
+  - id: 5e350000-0003-4000-8000-000000000199
+    topic_id: 05c6119d-a198-7e61-8e6c-b48d172e90b1
+    difficulty: 3
+    stem: "A candidate attempts 120 of 150 questions and 90 are correct, with no negative marking. The score is:"
+    options:
+      - { id: a, text: "120" }
+      - { id: b, text: "240" }
+      - { id: c, text: "270" }
+      - { id: d, text: "180" }
+    correct: d
+    explanation: "90 correct answers at 2 marks each is 180."
+  - id: 5e350000-0003-4000-8000-000000000200
+    topic_id: 05c6119d-a198-7e61-8e6c-b48d172e90b1
+    difficulty: 3
+    stem: "Suppose a cut-off is 40 per cent of the total 300 marks. The minimum score needed is:"
+    options:
+      - { id: a, text: "100" }
+      - { id: b, text: "120" }
+      - { id: c, text: "130" }
+      - { id: d, text: "150" }
+    correct: b
+    explanation: "40 per cent of 300 marks is 0.4 x 300 = 120."

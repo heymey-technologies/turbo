@@ -1,0 +1,173 @@
+// Tables owned by the `feed` module (plan v2 Phase 2). No other module may query these (blueprint §34.8).
+// Posts are real learners' posts only. Milestone and study-log posts are created from real activity, never invented.
+
+model Post {
+  id           String    @id @default(uuid(7)) @db.Uuid
+  authorId     String    @db.Uuid
+  trackCode    String? // the author's exam track when posting (For you ranks the same track first)
+  kind         String // text | doubt | question | study_log | milestone | mock_score | repost
+  body         String
+  imageUrl     String?
+  repostOfId   String?   @db.Uuid
+  likeCount    Int       @default(0)
+  commentCount Int       @default(0)
+  repostCount  Int       @default(0)
+  viewerCount  Int       @default(0) // unique viewers (release 2.1); shown to the author only
+  hiddenAt     DateTime? // author deleted it, or a moderator hid it
+  editedAt     DateTime? // set when the author changes the text after posting; shown as "edited"
+  createdAt    DateTime  @default(now())
+
+  @@index([createdAt])
+  @@index([trackCode, createdAt])
+  @@index([authorId, createdAt])
+}
+
+model PostComment {
+  id              String    @id @default(uuid(7)) @db.Uuid
+  postId          String    @db.Uuid
+  authorId        String    @db.Uuid
+  body            String
+  hiddenAt        DateTime?
+  createdAt       DateTime  @default(now())
+  /// The top-level comment this replies under. Threads are one level deep, so this is never itself a reply.
+  parentCommentId String?   @db.Uuid
+  /// Who the reply answers (shown as "@name"); may be the author of another reply in the same thread.
+  replyToUserId   String?   @db.Uuid
+  likeCount       Int       @default(0)
+  /// Live (not hidden) replies, kept on the top-level comment.
+  replyCount      Int       @default(0)
+
+  @@index([postId, createdAt])
+  @@index([parentCommentId, createdAt])
+}
+
+model PostCommentLike {
+  commentId String   @db.Uuid
+  userId    String   @db.Uuid
+  createdAt DateTime @default(now())
+
+  @@id([commentId, userId])
+  @@index([userId])
+}
+
+model PostLike {
+  postId    String   @db.Uuid
+  userId    String   @db.Uuid
+  createdAt DateTime @default(now())
+
+  @@id([postId, userId])
+  @@index([userId])
+}
+
+model PostSave {
+  postId    String   @db.Uuid
+  userId    String   @db.Uuid
+  createdAt DateTime @default(now())
+
+  @@id([postId, userId])
+  @@index([userId, createdAt])
+}
+
+model Follow {
+  followerId String   @db.Uuid
+  followeeId String   @db.Uuid
+  createdAt  DateTime @default(now())
+
+  @@id([followerId, followeeId])
+  @@index([followeeId, createdAt])
+  @@index([followerId, createdAt])
+}
+
+/// One reaction per person per post (release 2.1): like | support | love | insightful | funny | sad.
+/// Post.likeCount holds the total of all reactions. PostLike is kept read-only for history (copied here as "like").
+model PostReaction {
+  postId    String   @db.Uuid
+  userId    String   @db.Uuid
+  type      String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@id([postId, userId])
+  @@index([postId, type])
+  @@index([userId])
+}
+
+/// A signed upload the server handed out (release 2.1). The object lives in the private post-images bucket at path.
+/// usedAt is set when a post claims it; unclaimed uploads are cleaned up after a day.
+model PostUpload {
+  id          String    @id @default(uuid(7)) @db.Uuid
+  userId      String    @db.Uuid
+  path        String    @unique
+  contentType String
+  bytes       Int
+  width       Int
+  height      Int
+  createdAt   DateTime  @default(now())
+  usedAt      DateTime?
+  postId      String?   @db.Uuid
+
+  @@index([userId, createdAt])
+}
+
+/// Images on a post, in order (max 4). path is the object path in the private post-images bucket.
+model PostImage {
+  id          String @id @default(uuid(7)) @db.Uuid
+  postId      String @db.Uuid
+  position    Int
+  path        String @unique
+  contentType String
+  bytes       Int
+  width       Int
+  height      Int
+
+  @@index([postId, position])
+}
+
+/// Who saw a post, at most one row per viewer per IST day (release 2.1). Only the count reaches the author.
+model PostView {
+  postId    String   @db.Uuid
+  viewerId  String   @db.Uuid
+  day       String // IST yyyy-mm-dd
+  createdAt DateTime @default(now())
+
+  @@id([postId, viewerId, day])
+  @@index([viewerId])
+}
+
+/// Account privacy and a short bio (r29, feed module). No row means a public account with no bio and direct messages
+/// only between people who follow each other.
+model UserSocial {
+  userId            String   @id @db.Uuid
+  bio               String   @default("")
+  isPrivate         Boolean  @default(false)
+  allowDmFromAnyone Boolean  @default(false)
+  updatedAt         DateTime @updatedAt
+}
+
+/// A follow waiting for the owner of a private account to accept (r29). Accepting creates the Follow row.
+model FollowRequest {
+  requesterId String   @db.Uuid
+  targetId    String   @db.Uuid
+  createdAt   DateTime @default(now())
+
+  @@id([requesterId, targetId])
+  @@index([targetId, createdAt])
+}
+
+/// A paid boost (r30): the author spent Sparks to put one post at the top of For you for a few hours. One live boost per
+/// post. The Sparks debit is a SparksLedger spend row (reference boost:<postId>); a moderation removal refunds it once.
+model PostBoost {
+  id         String    @id @default(uuid(7)) @db.Uuid
+  postId     String    @db.Uuid
+  authorId   String    @db.Uuid
+  trackCode  String?
+  sparks     Int
+  startsAt   DateTime
+  endsAt     DateTime
+  refundedAt DateTime?
+  createdAt  DateTime  @default(now())
+
+  @@index([postId, endsAt])
+  @@index([trackCode, endsAt])
+  @@index([authorId, endsAt])
+}

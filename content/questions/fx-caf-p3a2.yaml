@@ -1,0 +1,1583 @@
+# CA Foundation Paper 3 (Quantitative Aptitude) questions, 30 per chapter for chapters 5 to 8, written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md).
+# Original HeyMey questions, not copied from any previous-year paper or book. Shown as "practice set, not official" until verified.
+set: fx-caf-p3a2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original questions written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md) from the ICAI Foundation Paper 3 syllabus and NCERT mathematics cited in content/lessons/fx-caf-p3a2.yaml. Not taken from any previous-year paper. In review."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-14
+  exam: ca-foundation
+questions:
+  # ---------------------------------------------------------------------------
+  # Topic 5: Permutations and Combinations
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-5705-4000-8000-000000000001
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 1
+    stem: "What is the value of 6! (6 factorial)?"
+    options:
+      - { id: a, text: "120" }
+      - { id: b, text: "720" }
+      - { id: c, text: "360" }
+      - { id: d, text: "5040" }
+    correct: b
+    explanation: "6! means 6 × 5 × 4 × 3 × 2 × 1. Multiply step by step: 6 × 5 = 30, 30 × 4 = 120, 120 × 3 = 360, 360 × 2 = 720, and multiplying by 1 leaves 720. The value 120 is 5!, and 5040 is 7!, so each of those belongs to a different factorial and is not the answer here."
+
+  # style: direct fact
+  - id: 6a140000-5705-4000-8000-000000000002
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 1
+    stem: "By definition, the value of 0! is:"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "0" }
+      - { id: c, text: "2" }
+      - { id: d, text: "not defined" }
+    correct: a
+    explanation: "By convention 0! = 1. This is chosen so that the formulas for permutations and combinations still work, for example nCn = n!/(n! × 0!) must equal 1, which is only possible if 0! = 1. It is not 0, and it is defined, so the other options are wrong."
+
+  # style: numerical
+  - id: 6a140000-5705-4000-8000-000000000003
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 1
+    stem: "The value of 5P2 is:"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "25" }
+      - { id: c, text: "120" }
+      - { id: d, text: "20" }
+    correct: d
+    explanation: "nPr = n!/(n − r)!, so 5P2 = 5!/3! = 5 × 4 = 20. Option 10 is 5C2, which divides further by 2!. Option 25 wrongly allows repetition (5 × 5), and 120 is 5! with no reduction. Permutations count ordered selections, so 20 is correct."
+
+  # style: numerical
+  - id: 6a140000-5705-4000-8000-000000000004
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 1
+    stem: "The value of 6C2 is:"
+    options:
+      - { id: a, text: "30" }
+      - { id: b, text: "12" }
+      - { id: c, text: "15" }
+      - { id: d, text: "36" }
+    correct: c
+    explanation: "nCr = n!/(r!(n − r)!), so 6C2 = (6 × 5)/(2 × 1) = 15. Option 30 is 6P2, which counts ordered pairs. Option 36 is 6 × 6 and 12 is 6 × 2, neither of which has any meaning here. Combinations ignore order, so each unordered pair is counted once."
+
+  # style: direct fact
+  - id: 6a140000-5705-4000-8000-000000000005
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 1
+    stem: "Which of the following is equal to 10C3?"
+    options:
+      - { id: a, text: "10C6" }
+      - { id: b, text: "10C7" }
+      - { id: c, text: "10C4" }
+      - { id: d, text: "10C2" }
+    correct: b
+    explanation: "The standard result nCr = nC(n − r) gives 10C3 = 10C7, because choosing 3 objects to take is the same as choosing the 7 to leave. The other options have r equal to 6, 4 or 2, and none of them equals 3 or 7. So 10C7 is the only match."
+
+  # style: application
+  - id: 6a140000-5705-4000-8000-000000000006
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 2
+    stem: "In how many ways can the letters of the word DELHI be arranged in a row?"
+    options:
+      - { id: a, text: "120" }
+      - { id: b, text: "60" }
+      - { id: c, text: "24" }
+      - { id: d, text: "25" }
+    correct: a
+    explanation: "All five letters are different, so the number of arrangements is 5! = 5 × 4 × 3 × 2 × 1 = 120. Option 24 is 4!, which would apply if one letter were fixed in position. Options 60 and 25 come from wrongly dividing or squaring, and neither fits a row of five distinct letters."
+
+  # style: application
+  - id: 6a140000-5705-4000-8000-000000000007
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 2
+    stem: "How many 3-digit numbers can be formed from the digits 1, 2, 3, 4, 5 if no digit is repeated?"
+    options:
+      - { id: a, text: "125" }
+      - { id: b, text: "10" }
+      - { id: c, text: "120" }
+      - { id: d, text: "60" }
+    correct: d
+    explanation: "Fill the hundreds, tens and units places in turn: 5 choices, then 4, then 3, so 5P3 = 5 × 4 × 3 = 60. Option 125 allows repetition (5 × 5 × 5). Option 10 is 5C3, which ignores order, and 120 would use all five digits."
+
+  # style: application
+  - id: 6a140000-5705-4000-8000-000000000008
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 2
+    stem: "A committee of 3 is to be chosen from 8 people. In how many ways can this be done?"
+    options:
+      - { id: a, text: "336" }
+      - { id: b, text: "24" }
+      - { id: c, text: "56" }
+      - { id: d, text: "512" }
+    correct: c
+    explanation: "The order of members does not matter, so use combinations: 8C3 = (8 × 7 × 6)/(3 × 2 × 1) = 336/6 = 56. Option 336 is 8P3, which counts ordered selections. Options 24 and 512 do not correspond to any valid reading of the problem."
+
+  # style: statement
+  - id: 6a140000-5705-4000-8000-000000000009
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 2
+    stem: "Consider the statements. (I) The number of circular arrangements of n distinct objects is (n − 1)!. (II) nPr = nCr × r!. (III) 0! = 0. Which are correct?"
+    options:
+      - { id: a, text: "I only" }
+      - { id: b, text: "I and II only" }
+      - { id: c, text: "II and III only" }
+      - { id: d, text: "I, II and III" }
+    correct: b
+    explanation: "Statement I is the standard circular permutation result. Statement II is true because choosing r objects (nCr) and then arranging them (r!) gives nPr. Statement III is false, since 0! = 1. Hence only I and II are correct."
+
+  # style: numerical
+  - id: 6a140000-5705-4000-8000-000000000010
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 2
+    stem: "The value of 10P3 is:"
+    options:
+      - { id: a, text: "720" }
+      - { id: b, text: "120" }
+      - { id: c, text: "1000" }
+      - { id: d, text: "30" }
+    correct: a
+    explanation: "10P3 = 10!/7! = 10 × 9 × 8 = 720. Option 120 is 10C3, found by dividing 720 by 3!. Option 1000 is 10 × 10 × 10, which allows repetition, and 30 is simply 10 × 3. Only 720 counts ordered selections of 3 from 10 without repetition."
+
+  # style: application
+  - id: 6a140000-5705-4000-8000-000000000011
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 2
+    stem: "From 4 men and 5 women, a group of 2 men and 3 women is to be formed. The number of ways is:"
+    options:
+      - { id: a, text: "30" }
+      - { id: b, text: "126" }
+      - { id: c, text: "120" }
+      - { id: d, text: "60" }
+    correct: d
+    explanation: "Choose the men and the women independently and multiply: 4C2 = 6 and 5C3 = 10, so the total is 6 × 10 = 60. Option 126 is 9C4, which ignores the required mix of men and women. Option 30 is 6 × 5 and 120 would be 6 × 20, neither of which uses the correct counts."
+
+  # style: application
+  - id: 6a140000-5705-4000-8000-000000000012
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 2
+    stem: "There are 12 people at a meeting and each person shakes hands once with every other person. The total number of handshakes is:"
+    options:
+      - { id: a, text: "132" }
+      - { id: b, text: "144" }
+      - { id: c, text: "66" }
+      - { id: d, text: "24" }
+    correct: c
+    explanation: "A handshake involves an unordered pair of people, so the count is 12C2 = (12 × 11)/2 = 66. Option 132 counts each handshake twice (12 × 11). Option 144 is 12 × 12 and 24 is 12 × 2, neither of which matches pairs of distinct people."
+
+  # style: numerical
+  - id: 6a140000-5705-4000-8000-000000000013
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 3
+    stem: "The number of distinct arrangements of the letters of the word BOOK is:"
+    options:
+      - { id: a, text: "24" }
+      - { id: b, text: "12" }
+      - { id: c, text: "6" }
+      - { id: d, text: "16" }
+    correct: b
+    explanation: "BOOK has 4 letters of which O appears twice. The number of arrangements is 4!/2! = 24/2 = 12. Option 24 treats the two O's as different, which overcounts. Options 6 and 16 do not result from any correct application of the repeated-letter formula."
+
+  # style: numerical
+  - id: 6a140000-5705-4000-8000-000000000014
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 3
+    stem: "If nP2 = 42, then n equals:"
+    options:
+      - { id: a, text: "7" }
+      - { id: b, text: "6" }
+      - { id: c, text: "8" }
+      - { id: d, text: "9" }
+    correct: a
+    explanation: "nP2 = n(n − 1) = 42. Look for consecutive integers with product 42: 7 × 6. So n = 7. Check: 7P2 = 7 × 6 = 42. Trying n = 6 gives 30, n = 8 gives 56 and n = 9 gives 72, so none of the other options satisfies the equation."
+
+  # style: numerical
+  - id: 6a140000-5705-4000-8000-000000000015
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 3
+    stem: "If nC2 = 45, then n equals:"
+    options:
+      - { id: a, text: "9" }
+      - { id: b, text: "11" }
+      - { id: c, text: "12" }
+      - { id: d, text: "10" }
+    correct: d
+    explanation: "nC2 = n(n − 1)/2 = 45, so n(n − 1) = 90, and 10 × 9 = 90 gives n = 10. Check: 10C2 = 45. For n = 9 the value is 36, for n = 11 it is 55 and for n = 12 it is 66, so the other options fail."
+
+  # style: application
+  - id: 6a140000-5705-4000-8000-000000000016
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 3
+    stem: "The letters of the word TRAIN are arranged so that the two vowels always stay together. The number of such arrangements is:"
+    options:
+      - { id: a, text: "24" }
+      - { id: b, text: "120" }
+      - { id: c, text: "48" }
+      - { id: d, text: "72" }
+    correct: c
+    explanation: "Treat the vowels A and I as a single block. The block and the 3 consonants make 4 objects, which can be arranged in 4! = 24 ways. Inside the block A and I can swap, giving 2! = 2 ways. The total is 24 × 2 = 48. Option 120 ignores the condition and 24 ignores the internal order."
+
+  # style: application
+  - id: 6a140000-5705-4000-8000-000000000017
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 3
+    stem: "5 men and 4 women are to sit in a row so that all the women sit together. The number of arrangements is:"
+    options:
+      - { id: a, text: "2880" }
+      - { id: b, text: "17280" }
+      - { id: c, text: "8640" }
+      - { id: d, text: "362880" }
+    correct: b
+    explanation: "Treat the 4 women as one block. With the 5 men there are 6 objects, arranged in 6! = 720 ways. The women can be arranged within the block in 4! = 24 ways. Total = 720 × 24 = 17280. Option 362880 is 9!, which ignores the condition, and 2880 uses 5! instead of 6!."
+
+  # style: match the following
+  - id: 6a140000-5705-4000-8000-000000000018
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 3
+    stem: "Match the expressions in List I with their values in List II. List I: P) 5!  Q) 5P2  R) 5C2  S) (5 − 1)!. List II: 1) 24  2) 120  3) 20  4) 10."
+    options:
+      - { id: a, text: "P-2, Q-3, R-4, S-1" }
+      - { id: b, text: "P-1, Q-3, R-4, S-2" }
+      - { id: c, text: "P-2, Q-4, R-3, S-1" }
+      - { id: d, text: "P-3, Q-2, R-1, S-4" }
+    correct: a
+    explanation: "5! = 120, which is item 2. 5P2 = 5 × 4 = 20, item 3. 5C2 = 20/2 = 10, item 4. (5 − 1)! = 4! = 24, item 1. So the correct matching is P-2, Q-3, R-4, S-1. The other options swap factorial values or confuse permutations with combinations."
+
+  # style: odd one out
+  - id: 6a140000-5705-4000-8000-000000000019
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 3
+    stem: "Three of the following equal 20. Which one does NOT?"
+    options:
+      - { id: a, text: "5P2" }
+      - { id: b, text: "6C3" }
+      - { id: c, text: "20C1" }
+      - { id: d, text: "5C2" }
+    correct: d
+    explanation: "5P2 = 5 × 4 = 20 and 6C3 = (6 × 5 × 4)/6 = 20. Also 20C1 = 20. But 5C2 = (5 × 4)/2 = 10. So 5C2 is the odd one out because it is the only value that does not equal 20."
+
+  # style: application
+  - id: 6a140000-5705-4000-8000-000000000020
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 3
+    stem: "A committee of 3 is chosen from 5 men and 4 women, with at least one woman. The number of committees is:"
+    options:
+      - { id: a, text: "84" }
+      - { id: b, text: "10" }
+      - { id: c, text: "74" }
+      - { id: d, text: "64" }
+    correct: c
+    explanation: "Count all committees and subtract those with no woman. All: 9C3 = 84. All men: 5C3 = 10. At least one woman: 84 − 10 = 74. Option 84 forgets the restriction, 10 is the number with no woman at all, and 64 comes from a miscalculation."
+
+  # style: application
+  - id: 6a140000-5705-4000-8000-000000000021
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 3
+    stem: "The number of diagonals of a regular octagon (8 sides) is:"
+    options:
+      - { id: a, text: "28" }
+      - { id: b, text: "20" }
+      - { id: c, text: "16" }
+      - { id: d, text: "24" }
+    correct: b
+    explanation: "Any two of the 8 vertices can be joined, giving 8C2 = 28 line segments. Of these, 8 are the sides of the octagon. Diagonals = 28 − 8 = 20. Option 28 counts the sides as well, and 16 and 24 do not follow from the standard formula n(n − 3)/2 = 8 × 5/2 = 20."
+
+  # style: numerical
+  - id: 6a140000-5705-4000-8000-000000000022
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 4
+    stem: "The number of distinct arrangements of the letters of MISSISSIPPI is:"
+    options:
+      - { id: a, text: "34650" }
+      - { id: b, text: "69300" }
+      - { id: c, text: "11550" }
+      - { id: d, text: "138600" }
+    correct: a
+    explanation: "There are 11 letters with I four times, S four times and P twice, and M once. The count is 11!/(4! × 4! × 2!) = 39916800/(24 × 24 × 2) = 39916800/1152 = 34650. The other options come from leaving out one of the repeated-letter divisors or miscalculating the denominator."
+
+  # style: application
+  - id: 6a140000-5705-4000-8000-000000000023
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 4
+    stem: "How many even 4-digit numbers can be formed from the digits 1, 2, 3, 4, 5 without repeating any digit?"
+    options:
+      - { id: a, text: "24" }
+      - { id: b, text: "60" }
+      - { id: c, text: "72" }
+      - { id: d, text: "48" }
+    correct: d
+    explanation: "The units digit must be 2 or 4, so there are 2 choices. The other three places are filled from the remaining 4 digits in order: 4P3 = 4 × 3 × 2 = 24 ways. The total is 2 × 24 = 48. Option 24 uses only one choice for the units place, and 60 or 72 do not follow the digit restriction."
+
+  # style: application
+  - id: 6a140000-5705-4000-8000-000000000024
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 4
+    stem: "5 boys and 5 girls sit around a circular table so that boys and girls alternate. The number of arrangements is:"
+    options:
+      - { id: a, text: "14400" }
+      - { id: b, text: "240" }
+      - { id: c, text: "2880" }
+      - { id: d, text: "720" }
+    correct: c
+    explanation: "Fix one boy to remove rotations, then seat the other 4 boys in the boys' places in 4! = 24 ways. The 5 girls take the 5 gaps between boys in 5! = 120 ways. Total = 24 × 120 = 2880. Option 14400 is 5! × 5!, which is the answer for a row rather than a circle."
+
+  # style: application
+  - id: 6a140000-5705-4000-8000-000000000025
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 4
+    stem: "The letters of EQUATION are arranged so that all five vowels stay together. The number of arrangements is:"
+    options:
+      - { id: a, text: "40320" }
+      - { id: b, text: "2880" }
+      - { id: c, text: "720" }
+      - { id: d, text: "5760" }
+    correct: b
+    explanation: "EQUATION has 8 distinct letters: vowels E, U, A, I, O and consonants Q, T, N. Treat the 5 vowels as one block. The block and 3 consonants form 4 objects, arranged in 4! = 24 ways. The vowels inside the block arrange in 5! = 120 ways. The total is 24 × 120 = 2880."
+
+  # style: numerical
+  - id: 6a140000-5705-4000-8000-000000000026
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 4
+    stem: "If nC8 = nC12, then the value of nC2 is:"
+    options:
+      - { id: a, text: "190" }
+      - { id: b, text: "380" }
+      - { id: c, text: "210" }
+      - { id: d, text: "171" }
+    correct: a
+    explanation: "nCr = nCs with r ≠ s means r + s = n, so n = 8 + 12 = 20. Then 20C2 = (20 × 19)/2 = 190. Option 380 is 20P2, which counts ordered pairs. Options 210 and 171 are 21C2 and 19C2, from using the wrong n."
+
+  # style: assertion and reason
+  - id: 6a140000-5705-4000-8000-000000000027
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 4
+    stem: "Assertion (A): 12C5 = 12C7. Reason (R): nCr = nC(n − r)."
+    options:
+      - { id: a, text: "Both are true, but the reason does not explain the assertion" }
+      - { id: b, text: "The assertion is true and the reason is false" }
+      - { id: c, text: "The assertion is false and the reason is true" }
+      - { id: d, text: "Both the assertion and the reason are true, and the reason explains the assertion" }
+    correct: d
+    explanation: "The reason states the standard result and it is true. Applying it with n = 12 and r = 5 gives 12C5 = 12C7, so the assertion is true and follows directly from the reason. Both are true and R explains A, which makes the first option correct."
+
+  # style: application
+  - id: 6a140000-5705-4000-8000-000000000028
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 5
+    stem: "Out of 10 points in a plane, 4 are collinear and no other three are collinear. The number of triangles that can be formed is:"
+    options:
+      - { id: a, text: "120" }
+      - { id: b, text: "124" }
+      - { id: c, text: "116" }
+      - { id: d, text: "112" }
+    correct: c
+    explanation: "Any 3 of the 10 points would form a triangle if they were not collinear, giving 10C3 = 120. But the 4 collinear points give 4C3 = 4 selections that make no triangle. So the number of triangles is 120 − 4 = 116. Option 120 forgets the collinear points."
+
+  # style: application
+  - id: 6a140000-5705-4000-8000-000000000029
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 5
+    stem: "The letters of the word LEVEL are arranged so that the two L's do NOT come together. The number of arrangements is:"
+    options:
+      - { id: a, text: "30" }
+      - { id: b, text: "18" }
+      - { id: c, text: "12" }
+      - { id: d, text: "24" }
+    correct: b
+    explanation: "LEVEL has L twice and E twice, so the total is 5!/(2! × 2!) = 30. With the two L's glued as a block, we arrange the block, E, V, E: 4!/2! = 12. L's not together = 30 − 12 = 18. Option 30 ignores the condition and 12 is the number with L's together."
+
+  # style: application
+  - id: 6a140000-5705-4000-8000-000000000030
+    topic_id: 7f5d6f2b-b766-707c-8929-bf3ec9314693
+    difficulty: 5
+    stem: "A team of 5 is to be chosen from 9 players, but two particular players, X and Y, must not both be in the team. The number of teams is:"
+    options:
+      - { id: a, text: "91" }
+      - { id: b, text: "126" }
+      - { id: c, text: "35" }
+      - { id: d, text: "105" }
+    correct: a
+    explanation: "All teams: 9C5 = 126. Teams containing both X and Y: the other 3 members come from the remaining 7 players, 7C3 = 35. Teams not containing both = 126 − 35 = 91. Option 126 ignores the condition, and 35 counts exactly the teams that are forbidden."
+  # ---------------------------------------------------------------------------
+  # Topic 6: Sequence and Series
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-5706-4000-8000-000000000001
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 1
+    stem: "The nth term of an arithmetic progression with first term a and common difference d is:"
+    options:
+      - { id: a, text: "a + nd" }
+      - { id: b, text: "a·rⁿ⁻¹" }
+      - { id: c, text: "a + (n − 1)d" }
+      - { id: d, text: "a + (n + 1)d" }
+    correct: c
+    explanation: "In an AP each term is obtained by adding d, so the first term is a, the second a + d and the nth a + (n − 1)d. The form a·rⁿ⁻¹ is the nth term of a geometric progression. The options with nd or (n + 1)d count one step too many."
+
+  # style: direct fact
+  - id: 6a140000-5706-4000-8000-000000000002
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 1
+    stem: "The sequence 2, 4, 8, 16, ... is:"
+    options:
+      - { id: a, text: "an arithmetic progression" }
+      - { id: b, text: "a geometric progression" }
+      - { id: c, text: "neither AP nor GP" }
+      - { id: d, text: "a harmonic progression only" }
+    correct: b
+    explanation: "Each term is twice the previous term, so the ratio of consecutive terms is constant at 2. That is the definition of a geometric progression. The differences (2, 4, 8) are not constant, so it is not an AP."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000003
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 1
+    stem: "The common difference of the AP 7, 12, 17, 22, ... is:"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "7" }
+      - { id: c, text: "4" }
+      - { id: d, text: "12" }
+    correct: a
+    explanation: "The common difference is any term minus the one before it: 12 − 7 = 5 and 17 − 12 = 5. It is 5. Option 7 is just the first term and 12 is the second term, so neither describes the constant step between terms."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000004
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 1
+    stem: "The common ratio of the GP 3, 6, 12, 24, ... is:"
+    options:
+      - { id: a, text: "3" }
+      - { id: b, text: "6" }
+      - { id: c, text: "9" }
+      - { id: d, text: "2" }
+    correct: d
+    explanation: "The common ratio is a term divided by the previous term: 6/3 = 2 and 12/6 = 2. So r = 2. Option 3 is the first term, 6 is the second term, and 9 would be a common difference of 3, which is wrong for this sequence."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000005
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 1
+    stem: "The sum of the first 10 natural numbers is:"
+    options:
+      - { id: a, text: "45" }
+      - { id: b, text: "50" }
+      - { id: c, text: "55" }
+      - { id: d, text: "100" }
+    correct: c
+    explanation: "Use n(n + 1)/2 with n = 10: 10 × 11/2 = 55. Option 45 is the sum of the first 9 numbers (it leaves out 10), and 100 is 10 squared, which is the sum of the first 10 odd numbers. Option 50 matches no formula."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000006
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 2
+    stem: "The 10th term of the AP 3, 7, 11, 15, ... is:"
+    options:
+      - { id: a, text: "43" }
+      - { id: b, text: "39" }
+      - { id: c, text: "40" }
+      - { id: d, text: "37" }
+    correct: b
+    explanation: "Here a = 3 and d = 4. The 10th term is a + 9d = 3 + 36 = 39. Option 43 is the 11th term (counted one step too far) and 37 is not a term of this progression at all, since the terms are 3, 7, 11, ..., 35, 39."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000007
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 2
+    stem: "The sum of the first 20 terms of an AP with first term 2 and common difference 3 is:"
+    options:
+      - { id: a, text: "610" }
+      - { id: b, text: "590" }
+      - { id: c, text: "620" }
+      - { id: d, text: "1220" }
+    correct: a
+    explanation: "Use Sn = (n/2)[2a + (n − 1)d] = 10 × [4 + 57] = 10 × 61 = 610. Option 1220 is 20 × 61, which forgets the factor of one half. Options 590 and 620 come from small arithmetic slips in 2a + (n − 1)d."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000008
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 2
+    stem: "The 6th term of the GP 2, 6, 18, ... is:"
+    options:
+      - { id: a, text: "1458" }
+      - { id: b, text: "162" }
+      - { id: c, text: "243" }
+      - { id: d, text: "486" }
+    correct: d
+    explanation: "Here a = 2 and r = 3. The nth term is a·rⁿ⁻¹, so the 6th term is 2 × 3⁵ = 2 × 243 = 486. Option 1458 is the 7th term, 162 is the 5th term, and 243 is 3⁵ alone with the first term left out."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000009
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 2
+    stem: "The geometric mean of 4 and 16 is:"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "64" }
+      - { id: c, text: "8" }
+      - { id: d, text: "12" }
+    correct: c
+    explanation: "The geometric mean of two positive numbers is the square root of their product: √(4 × 16) = √64 = 8. The value 10 is the arithmetic mean (4 + 16)/2, and 64 is the product itself, without the square root. Note that GM ≤ AM here, since 8 ≤ 10."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000010
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 2
+    stem: "The sum 1 + 2 + 3 + ... + 50 equals:"
+    options:
+      - { id: a, text: "1250" }
+      - { id: b, text: "1275" }
+      - { id: c, text: "2550" }
+      - { id: d, text: "1325" }
+    correct: b
+    explanation: "Using n(n + 1)/2 with n = 50 gives 50 × 51/2 = 1275. Option 2550 is 50 × 51 without halving, and 1250 and 1325 are near misses from arithmetic slips. Pairing the terms, 25 pairs each summing to 51, also gives 1275."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000011
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 2
+    stem: "The value of 1² + 2² + 3² + 4² + 5² is:"
+    options:
+      - { id: a, text: "55" }
+      - { id: b, text: "225" }
+      - { id: c, text: "15" }
+      - { id: d, text: "30" }
+    correct: a
+    explanation: "Add the squares directly: 1 + 4 + 9 + 16 + 25 = 55. The formula n(n + 1)(2n + 1)/6 with n = 5 gives 5 × 6 × 11/6 = 55 as well. Option 225 is the square of 15, the sum of the first five numbers, and 15 itself is that sum, not the sum of squares."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000012
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 2
+    stem: "The sum to infinity of the GP 1 + 1/2 + 1/4 + 1/8 + ... is:"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "4" }
+      - { id: c, text: "it has no finite sum" }
+      - { id: d, text: "2" }
+    correct: d
+    explanation: "Here a = 1 and r = 1/2, and |r| < 1 so the sum exists and equals a/(1 − r) = 1/(1/2) = 2. The sum cannot be 1, because the first term alone is 1 and all later terms are positive. It is finite since the terms shrink."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000013
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 3
+    stem: "Which term of the AP 5, 9, 13, 17, ... is 101?"
+    options:
+      - { id: a, text: "24th" }
+      - { id: b, text: "26th" }
+      - { id: c, text: "25th" }
+      - { id: d, text: "20th" }
+    correct: c
+    explanation: "The nth term is 5 + (n − 1) × 4. Setting it equal to 101 gives (n − 1) × 4 = 96, so n − 1 = 24 and n = 25. Check: 5 + 24 × 4 = 101. The 24th term is 97 and the 26th is 105, so the neighbouring options are wrong."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000014
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 3
+    stem: "The sum of the first 6 terms of the GP 3, 6, 12, ... is:"
+    options:
+      - { id: a, text: "192" }
+      - { id: b, text: "189" }
+      - { id: c, text: "378" }
+      - { id: d, text: "195" }
+    correct: b
+    explanation: "With a = 3 and r = 2, Sn = a(rⁿ − 1)/(r − 1) = 3 × (64 − 1)/1 = 189. Check by adding: 3 + 6 + 12 + 24 + 48 + 96 = 189. Option 192 is 3 × 64, which misses the subtraction of 1, and 378 is double the sum."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000015
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 3
+    stem: "The AM of two positive numbers is 25 and their GM is 15. The numbers are:"
+    options:
+      - { id: a, text: "45 and 5" }
+      - { id: b, text: "40 and 10" }
+      - { id: c, text: "30 and 20" }
+      - { id: d, text: "35 and 15" }
+    correct: a
+    explanation: "AM = 25 gives a + b = 50 and GM = 15 gives ab = 225. The numbers are roots of t² − 50t + 225 = 0, which factorises as (t − 45)(t − 5), so they are 45 and 5. Check the other pairs: 40 × 10 = 400, 30 × 20 = 600, 35 × 15 = 525, none of which is 225."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000016
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 3
+    stem: "The sum of the cubes of the first 6 natural numbers, 1³ + 2³ + ... + 6³, is:"
+    options:
+      - { id: a, text: "91" }
+      - { id: b, text: "216" }
+      - { id: c, text: "126" }
+      - { id: d, text: "441" }
+    correct: d
+    explanation: "The sum of the first n cubes is [n(n + 1)/2]². For n = 6 this is 21² = 441. Option 91 is the sum of the first six squares, and 126 and 216 do not equal the sum (216 is 6³ itself). Adding directly: 1 + 8 + 27 + 64 + 125 + 216 = 441."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000017
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 3
+    stem: "The sum to infinity of a GP with first term 6 and common ratio 1/3 is:"
+    options:
+      - { id: a, text: "18" }
+      - { id: b, text: "4" }
+      - { id: c, text: "9" }
+      - { id: d, text: "12" }
+    correct: c
+    explanation: "For |r| < 1, S = a/(1 − r) = 6/(1 − 1/3) = 6/(2/3) = 9. Option 18 comes from dividing by 1/3 instead of 2/3, and 4 comes from dividing by 3/2 wrongly. Option 12 has no basis in the formula."
+
+  # style: odd one out
+  - id: 6a140000-5706-4000-8000-000000000018
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 3
+    stem: "Three of the following are arithmetic progressions. Which one is NOT?"
+    options:
+      - { id: a, text: "2, 5, 8, 11" }
+      - { id: b, text: "1, 4, 9, 16" }
+      - { id: c, text: "10, 7, 4, 1" }
+      - { id: d, text: "3, 3, 3, 3" }
+    correct: b
+    explanation: "The differences in 1, 4, 9, 16 are 3, 5, 7, which are not constant, so it is not an AP (it is the list of squares). The other three have constant differences of 3, −3 and 0 respectively; a constant sequence is an AP with common difference zero."
+
+  # style: application
+  - id: 6a140000-5706-4000-8000-000000000019
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 3
+    stem: "A person's salary is Rs 20,000 in the first year and rises by Rs 1,000 each year. The total earned in the first 10 years is:"
+    options:
+      - { id: a, text: "Rs 2,45,000" }
+      - { id: b, text: "Rs 2,50,000" }
+      - { id: c, text: "Rs 2,25,000" }
+      - { id: d, text: "Rs 2,90,000" }
+    correct: a
+    explanation: "The yearly salaries form an AP with a = 20000 and d = 1000. S10 = (10/2)[2 × 20000 + 9 × 1000] = 5 × 49000 = 2,45,000. Option 2,25,000 is 10 × 22,500 using a wrong average, and 2,90,000 uses the last year's salary of 29,000 times 10."
+
+  # style: statement
+  - id: 6a140000-5706-4000-8000-000000000020
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 3
+    stem: "Consider for positive numbers a and b: (I) AM ≥ GM. (II) AM = GM only when a = b. (III) AM < GM when a ≠ b. Which statements are correct?"
+    options:
+      - { id: a, text: "I only" }
+      - { id: b, text: "II and III only" }
+      - { id: c, text: "I, II and III" }
+      - { id: d, text: "I and II only" }
+    correct: d
+    explanation: "For positive numbers (a + b)/2 − √(ab) = (√a − √b)²/2, which is never negative and is zero only when a = b. So I and II are true. Statement III is false, because for unequal numbers AM is strictly greater than GM, not less."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000021
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 3
+    stem: "The sum of the first 15 odd natural numbers is:"
+    options:
+      - { id: a, text: "120" }
+      - { id: b, text: "255" }
+      - { id: c, text: "225" }
+      - { id: d, text: "210" }
+    correct: c
+    explanation: "The sum of the first n odd numbers is n², so for n = 15 it is 225. Check with the AP formula: a = 1, d = 2, S = (15/2)[2 + 28] = 15 × 15 = 225. Option 120 is the sum of the first 15 natural numbers, and 210 and 255 are not related to this series."
+
+  # style: application
+  - id: 6a140000-5706-4000-8000-000000000022
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 4
+    stem: "In a GP the 4th term is 54 and the 7th term is 1458. The first term is:"
+    options:
+      - { id: a, text: "3" }
+      - { id: b, text: "2" }
+      - { id: c, text: "6" }
+      - { id: d, text: "18" }
+    correct: b
+    explanation: "The 7th term divided by the 4th is r³, so r³ = 1458/54 = 27 and r = 3. The 4th term is a r³ = 27a = 54, so a = 2. Check: 2, 6, 18, 54, 162, 486, 1458. Options 3, 6 and 18 are other terms or incorrect divisions."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000023
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 4
+    stem: "In an AP the 3rd term is 11 and the 8th term is 31. The sum of the first 12 terms is:"
+    options:
+      - { id: a, text: "300" }
+      - { id: b, text: "276" }
+      - { id: c, text: "312" }
+      - { id: d, text: "288" }
+    correct: a
+    explanation: "Subtracting, 5d = 31 − 11 = 20, so d = 4. Then a + 2d = 11 gives a = 3. S12 = (12/2)[2 × 3 + 11 × 4] = 6 × 50 = 300. The other options come from errors in a, d or the n/2 factor."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000024
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 4
+    stem: "The sum 1·2 + 2·3 + 3·4 + ... + 10·11 equals:"
+    options:
+      - { id: a, text: "385" }
+      - { id: b, text: "3025" }
+      - { id: c, text: "495" }
+      - { id: d, text: "440" }
+    correct: d
+    explanation: "Each term n(n + 1) = n² + n, so the sum is Σn² + Σn for n from 1 to 10 = 385 + 55 = 440. Option 385 is Σn² alone, and 3025 is Σn³ = 55². Option 495 comes from adding the wrong series."
+
+  # style: application
+  - id: 6a140000-5706-4000-8000-000000000025
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 4
+    stem: "A town's population is 50,000 and grows by 10% every year. After 3 years the population will be:"
+    options:
+      - { id: a, text: "65,000" }
+      - { id: b, text: "66,000" }
+      - { id: c, text: "66,550" }
+      - { id: d, text: "69,000" }
+    correct: c
+    explanation: "A yearly percentage growth forms a GP with ratio 1.1. After 3 years the population is 50000 × 1.1³ = 50000 × 1.331 = 66,550. Option 65,000 uses simple growth of 5,000 a year, and the others do not follow from the compounding."
+
+  # style: assertion and reason
+  - id: 6a140000-5706-4000-8000-000000000026
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 4
+    stem: "Assertion (A): The infinite GP 1 + 2 + 4 + 8 + ... has a finite sum. Reason (R): The sum to infinity of a GP exists only when |r| < 1."
+    options:
+      - { id: a, text: "Both the assertion and the reason are true, and the reason explains the assertion" }
+      - { id: b, text: "The assertion is false and the reason is true" }
+      - { id: c, text: "Both are true, but the reason does not explain the assertion" }
+      - { id: d, text: "The assertion is true and the reason is false" }
+    correct: b
+    explanation: "The assertion is false: here r = 2, so the terms keep growing and the sum is not finite. The reason is a true statement, since the infinite sum a/(1 − r) exists only for |r| < 1. So A is false and R is true."
+
+  # style: application
+  - id: 6a140000-5706-4000-8000-000000000027
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 4
+    stem: "Three numbers in AP have sum 27 and product 693. The largest of them is:"
+    options:
+      - { id: a, text: "11" }
+      - { id: b, text: "13" }
+      - { id: c, text: "12" }
+      - { id: d, text: "10" }
+    correct: a
+    explanation: "Write the numbers as 9 − d, 9 and 9 + d, since the middle one is 27/3 = 9. Product = 9(81 − d²) = 693, so 81 − d² = 77 and d = 2. The numbers are 7, 9, 11, with sum 27 and product 693. The largest is 11."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000028
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 5
+    stem: "The sum of the first n terms of 2 + 6 + 18 + ... is 2186. Then n is:"
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "8" }
+      - { id: c, text: "9" }
+      - { id: d, text: "7" }
+    correct: d
+    explanation: "The GP has a = 2 and r = 3, so Sn = 2(3ⁿ − 1)/2 = 3ⁿ − 1. Setting this to 2186 gives 3ⁿ = 2187 = 3⁷, so n = 7. For n = 6 the sum would be 728, for n = 8 it would be 6560."
+
+  # style: application
+  - id: 6a140000-5706-4000-8000-000000000029
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 5
+    stem: "The recurring decimal 0.272727... can be written as a fraction as:"
+    options:
+      - { id: a, text: "27/100" }
+      - { id: b, text: "3/10" }
+      - { id: c, text: "3/11" }
+      - { id: d, text: "9/11" }
+    correct: c
+    explanation: "0.272727... = 0.27 + 0.0027 + ..., a GP with a = 0.27 and r = 0.01. Sum = 0.27/(1 − 0.01) = 0.27/0.99 = 27/99 = 3/11. Option 27/100 would be only the first term, and 3/10 and 9/11 are not equal to the repeating decimal."
+
+  # style: numerical
+  - id: 6a140000-5706-4000-8000-000000000030
+    topic_id: e99b57b1-0f0a-72d2-8f14-d76d71bbd38d
+    difficulty: 5
+    stem: "In a GP with positive ratio, the sum of the first 8 terms is 17 times the sum of the first 4 terms. The common ratio is:"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "2" }
+      - { id: c, text: "3" }
+      - { id: d, text: "1/2" }
+    correct: b
+    explanation: "Let S4 be the sum of the first four terms. Then S8 = S4 + r⁴ S4 = S4(1 + r⁴). So 1 + r⁴ = 17, giving r⁴ = 16 and r = 2 for a positive ratio. Check with a = 1: S4 = 15 and S8 = 255 = 17 × 15."
+  # ---------------------------------------------------------------------------
+  # Topic 7: Sets, Relations and Functions; Basics of Limits and Continuity
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-5707-4000-8000-000000000001
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 1
+    stem: "A set that contains no elements is called:"
+    options:
+      - { id: a, text: "a singleton set" }
+      - { id: b, text: "a universal set" }
+      - { id: c, text: "an infinite set" }
+      - { id: d, text: "the empty (null) set" }
+    correct: d
+    explanation: "A set with no members is the empty or null set, written as ∅ or { }. A singleton set has exactly one element, a universal set contains all elements under discussion, and an infinite set has unending members. So only the empty set matches the description."
+
+  # style: direct fact
+  - id: 6a140000-5707-4000-8000-000000000002
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 1
+    stem: "How many elements are in the set {a, e, i, o, u}?"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "6" }
+      - { id: c, text: "5" }
+      - { id: d, text: "3" }
+    correct: c
+    explanation: "The set lists the five vowels a, e, i, o and u, each once. Counting gives 5 elements, so n(A) = 5. The other options are miscounts, since no element is repeated and none is left out of the list."
+
+  # style: direct fact
+  - id: 6a140000-5707-4000-8000-000000000003
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 1
+    stem: "The symbol ∪ between two sets A and B stands for:"
+    options:
+      - { id: a, text: "intersection" }
+      - { id: b, text: "union" }
+      - { id: c, text: "difference" }
+      - { id: d, text: "complement" }
+    correct: b
+    explanation: "A ∪ B is the union: the set of elements that are in A, in B, or in both. The intersection is written A ∩ B, the difference as A − B, and the complement with a prime or a bar over the set."
+
+  # style: numerical
+  - id: 6a140000-5707-4000-8000-000000000004
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 1
+    stem: "If f(x) = 2x + 3, then f(2) equals:"
+    options:
+      - { id: a, text: "7" }
+      - { id: b, text: "5" }
+      - { id: c, text: "10" }
+      - { id: d, text: "4" }
+    correct: a
+    explanation: "Substitute x = 2 into the rule: f(2) = 2 × 2 + 3 = 4 + 3 = 7. Option 5 would be f(1), option 10 would arise from 2(2 + 3), and 4 is only the product 2x without adding the constant 3."
+
+  # style: numerical
+  - id: 6a140000-5707-4000-8000-000000000005
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 1
+    stem: "The limit of (x + 3) as x tends to 2 is:"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "3" }
+      - { id: c, text: "6" }
+      - { id: d, text: "5" }
+    correct: d
+    explanation: "For a polynomial, the limit as x → 2 is the value at x = 2: 2 + 3 = 5. Options 2 and 3 are single parts of the expression, and 6 comes from multiplying instead of adding the two numbers."
+
+  # style: numerical
+  - id: 6a140000-5707-4000-8000-000000000006
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 2
+    stem: "If A = {1, 2, 3, 4} and B = {3, 4, 5}, then A ∩ B is:"
+    options:
+      - { id: a, text: "{1, 2, 3, 4, 5}" }
+      - { id: b, text: "{1, 2}" }
+      - { id: c, text: "{3, 4}" }
+      - { id: d, text: "{5}" }
+    correct: c
+    explanation: "The intersection contains the elements common to both sets, and those are 3 and 4. The set {1, 2, 3, 4, 5} is the union, {1, 2} is A − B, and {5} is B − A. Only {3, 4} is in both sets."
+
+  # style: numerical
+  - id: 6a140000-5707-4000-8000-000000000007
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 2
+    stem: "If n(A) = 10, n(B) = 15 and n(A ∩ B) = 5, then n(A ∪ B) is:"
+    options:
+      - { id: a, text: "25" }
+      - { id: b, text: "20" }
+      - { id: c, text: "30" }
+      - { id: d, text: "10" }
+    correct: b
+    explanation: "Use n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 10 + 15 − 5 = 20. Option 25 forgets to subtract the overlap, which would count the common elements twice. Options 30 and 10 do not follow from the formula."
+
+  # style: numerical
+  - id: 6a140000-5707-4000-8000-000000000008
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 2
+    stem: "The number of subsets of a set with 4 elements is:"
+    options:
+      - { id: a, text: "16" }
+      - { id: b, text: "8" }
+      - { id: c, text: "4" }
+      - { id: d, text: "24" }
+    correct: a
+    explanation: "A set with n elements has 2ⁿ subsets, so with n = 4 there are 2⁴ = 16 subsets, including the empty set and the set itself. Option 8 is 2³, option 4 is n itself, and 24 is 4! which counts orderings, not subsets."
+
+  # style: application
+  - id: 6a140000-5707-4000-8000-000000000009
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 2
+    stem: "The domain of the function f(x) = 1/(x − 3) is:"
+    options:
+      - { id: a, text: "all real numbers" }
+      - { id: b, text: "all positive real numbers" }
+      - { id: c, text: "all real numbers except 0" }
+      - { id: d, text: "all real numbers except 3" }
+    correct: d
+    explanation: "The function is defined whenever the denominator is not zero. The denominator x − 3 is zero only at x = 3, so that is the only value excluded. The function is defined for negative numbers and for 0, so the other options are wrong."
+
+  # style: numerical
+  - id: 6a140000-5707-4000-8000-000000000010
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 2
+    stem: "The limit of (x² − 9)/(x − 3) as x tends to 3 is:"
+    options:
+      - { id: a, text: "0" }
+      - { id: b, text: "3" }
+      - { id: c, text: "6" }
+      - { id: d, text: "does not exist" }
+    correct: c
+    explanation: "Direct substitution gives 0/0, so factorise: (x² − 9)/(x − 3) = (x − 3)(x + 3)/(x − 3) = x + 3 for x ≠ 3. As x → 3 this tends to 6. The limit exists even though the function is undefined at x = 3."
+
+  # style: numerical
+  - id: 6a140000-5707-4000-8000-000000000011
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 2
+    stem: "If A = {1, 2, 3, 4, 5} and B = {2, 4}, then A − B is:"
+    options:
+      - { id: a, text: "{2, 4}" }
+      - { id: b, text: "{1, 3, 5}" }
+      - { id: c, text: "{1, 2, 3, 4, 5}" }
+      - { id: d, text: "{1, 3}" }
+    correct: b
+    explanation: "A − B contains the elements of A that are not in B. Removing 2 and 4 from A leaves {1, 3, 5}. The set {2, 4} is A ∩ B here, and {1, 3} leaves out the element 5 without reason."
+
+  # style: direct fact
+  - id: 6a140000-5707-4000-8000-000000000012
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 2
+    stem: "For the relation R = {(1, 2), (2, 3), (3, 4)}, the domain is:"
+    options:
+      - { id: a, text: "{1, 2, 3}" }
+      - { id: b, text: "{2, 3, 4}" }
+      - { id: c, text: "{1, 2, 3, 4}" }
+      - { id: d, text: "{1, 4}" }
+    correct: a
+    explanation: "The domain of a relation is the set of all first components of its ordered pairs, here 1, 2 and 3. The set {2, 3, 4} is the range (the second components). The set {1, 2, 3, 4} is the union of both, and {1, 4} picks only the end values."
+
+  # style: application
+  - id: 6a140000-5707-4000-8000-000000000013
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 3
+    stem: "Of 60 students, 35 like tea, 30 like coffee and 10 like both. The number who like neither is:"
+    options:
+      - { id: a, text: "0" }
+      - { id: b, text: "10" }
+      - { id: c, text: "15" }
+      - { id: d, text: "5" }
+    correct: d
+    explanation: "Students liking at least one drink = 35 + 30 − 10 = 55. So those who like neither = 60 − 55 = 5. Option 0 would assume everyone likes at least one drink, and 10 and 15 come from errors in handling the overlap."
+
+  # style: numerical
+  - id: 6a140000-5707-4000-8000-000000000014
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 3
+    stem: "If f(x) = x² − 2x + 1, then f(−2) equals:"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "5" }
+      - { id: c, text: "9" }
+      - { id: d, text: "7" }
+    correct: c
+    explanation: "Substitute x = −2: (−2)² − 2(−2) + 1 = 4 + 4 + 1 = 9. Option 1 is f(0) or f(2), and 7 and 5 come from sign errors in the middle term. Note that f(x) = (x − 1)², and (−3)² = 9 confirms the answer."
+
+  # style: numerical
+  - id: 6a140000-5707-4000-8000-000000000015
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 3
+    stem: "The limit of (x³ − 8)/(x − 2) as x tends to 2 is:"
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "12" }
+      - { id: c, text: "6" }
+      - { id: d, text: "0" }
+    correct: b
+    explanation: "Factorise x³ − 8 = (x − 2)(x² + 2x + 4). After cancelling x − 2 the expression becomes x² + 2x + 4, which at x = 2 equals 4 + 4 + 4 = 12. Option 0 is the numerator's value at 2, and 8 and 6 are errors in the cancellation."
+
+  # style: numerical
+  - id: 6a140000-5707-4000-8000-000000000016
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 3
+    stem: "f(x) = (x² − 4)/(x − 2) for x ≠ 2. What value of f(2) makes f continuous at x = 2?"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "2" }
+      - { id: c, text: "0" }
+      - { id: d, text: "8" }
+    correct: a
+    explanation: "For x ≠ 2, f(x) = x + 2, so the limit as x → 2 is 4. For continuity the function value at 2 must equal the limit, so f(2) = 4. Defining f(2) as 0, 2 or 8 would leave a jump at x = 2."
+
+  # style: odd one out
+  - id: 6a140000-5707-4000-8000-000000000017
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 3
+    stem: "Three of these relations from {1, 2, 3} to {a, b} are functions. Which one is NOT a function?"
+    options:
+      - { id: a, text: "{(1, a), (2, b), (3, a)}" }
+      - { id: b, text: "{(1, a), (2, b), (3, b)}" }
+      - { id: c, text: "{(1, b), (2, b), (3, b)}" }
+      - { id: d, text: "{(1, a), (1, b), (2, a), (3, b)}" }
+    correct: d
+    explanation: "A function assigns exactly one output to each input. In the first listed relation the element 1 is paired with both a and b, so it is not a function. In the other three relations every element 1, 2 and 3 has exactly one image, so they are functions."
+
+  # style: statement
+  - id: 6a140000-5707-4000-8000-000000000018
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 3
+    stem: "Consider: (I) Every function is a relation. (II) Every relation is a function. (III) A ∩ B is a subset of A. Which are correct?"
+    options:
+      - { id: a, text: "I and II only" }
+      - { id: b, text: "II and III only" }
+      - { id: c, text: "I and III only" }
+      - { id: d, text: "I, II and III" }
+    correct: c
+    explanation: "A function is a special relation, so I is true. A relation may pair one input with many outputs, so II is false. Every element of A ∩ B is in A, so III is true. Hence I and III only are correct."
+
+  # style: numerical
+  - id: 6a140000-5707-4000-8000-000000000019
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 3
+    stem: "If n(A) = 3 and n(B) = 4, the number of relations from A to B is:"
+    options:
+      - { id: a, text: "12" }
+      - { id: b, text: "4096" }
+      - { id: c, text: "64" }
+      - { id: d, text: "81" }
+    correct: b
+    explanation: "A relation from A to B is any subset of A × B. The Cartesian product has 3 × 4 = 12 elements, so there are 2¹² = 4096 subsets, hence 4096 relations. Option 12 is just n(A × B), and 64 and 81 are 4³ and 3⁴, which count functions, not relations."
+
+  # style: numerical
+  - id: 6a140000-5707-4000-8000-000000000020
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 3
+    stem: "The number of functions from a set with 3 elements to a set with 2 elements is:"
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "6" }
+      - { id: c, text: "9" }
+      - { id: d, text: "5" }
+    correct: a
+    explanation: "Each of the 3 inputs can be sent to either of the 2 outputs independently, giving 2 × 2 × 2 = 2³ = 8 functions. Option 9 is 3², which would count functions from a 2-element set to a 3-element set, and 6 and 5 are not related to the count."
+
+  # style: application
+  - id: 6a140000-5707-4000-8000-000000000021
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 3
+    stem: "If f(x) = x + 1 and g(x) = 2x, then f(g(3)) equals:"
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "6" }
+      - { id: c, text: "5" }
+      - { id: d, text: "7" }
+    correct: d
+    explanation: "First compute g(3) = 6, then f(6) = 6 + 1 = 7. Option 8 is g(f(3)) = 2 × 4, which is the composition in the opposite order. Option 6 is g(3) alone, and 5 does not arise from either order."
+
+  # style: numerical
+  - id: 6a140000-5707-4000-8000-000000000022
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 4
+    stem: "The limit of (3x² + 2x)/(x² − 5) as x tends to infinity is:"
+    options:
+      - { id: a, text: "0" }
+      - { id: b, text: "2" }
+      - { id: c, text: "3" }
+      - { id: d, text: "infinity" }
+    correct: c
+    explanation: "Divide numerator and denominator by x²: (3 + 2/x)/(1 − 5/x²). As x grows, 2/x and 5/x² tend to 0, so the expression tends to 3/1 = 3. Equal highest powers in numerator and denominator give the ratio of leading coefficients, so it is neither 0 nor infinity."
+
+  # style: application
+  - id: 6a140000-5707-4000-8000-000000000023
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 4
+    stem: "In a survey of 70 people, 40 read paper A, 35 read paper B and 20 read both. The number reading exactly one of the two papers is:"
+    options:
+      - { id: a, text: "55" }
+      - { id: b, text: "35" }
+      - { id: c, text: "15" }
+      - { id: d, text: "50" }
+    correct: b
+    explanation: "Only A = 40 − 20 = 20 and only B = 35 − 20 = 15, so exactly one paper = 20 + 15 = 35. Option 55 is those reading at least one paper (40 + 35 − 20). Option 15 counts only B-only readers and 50 is not meaningful."
+
+  # style: numerical
+  - id: 6a140000-5707-4000-8000-000000000024
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 4
+    stem: "f(x) = 3x − 1 for x < 2 and f(x) = ax for x ≥ 2. The value of a for which f is continuous at x = 2 is:"
+    options:
+      - { id: a, text: "5/2" }
+      - { id: b, text: "5" }
+      - { id: c, text: "2" }
+      - { id: d, text: "3" }
+    correct: a
+    explanation: "The left limit at 2 is 3 × 2 − 1 = 5. The function value and right limit at 2 equal 2a. For continuity 2a = 5, so a = 5/2. Option 5 would make f(2) = 10, and a = 2 or 3 give 4 and 6, which leave a jump."
+
+  # style: numerical
+  - id: 6a140000-5707-4000-8000-000000000025
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 4
+    stem: "The inverse of the function f(x) = 2x + 3 is:"
+    options:
+      - { id: a, text: "(x + 3)/2" }
+      - { id: b, text: "2x − 3" }
+      - { id: c, text: "1/(2x + 3)" }
+      - { id: d, text: "(x − 3)/2" }
+    correct: d
+    explanation: "Write y = 2x + 3 and solve for x: x = (y − 3)/2. Swapping the names gives f⁻¹(x) = (x − 3)/2. Check: f applied to this is 2 × (x − 3)/2 + 3 = x. Option 1/(2x + 3) is the reciprocal, not the inverse."
+
+  # style: numerical
+  - id: 6a140000-5707-4000-8000-000000000026
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 4
+    stem: "The limit of (√(1 + x) − 1)/x as x tends to 0 is:"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "0" }
+      - { id: c, text: "1/2" }
+      - { id: d, text: "2" }
+    correct: c
+    explanation: "Multiply numerator and denominator by (√(1 + x) + 1): the numerator becomes (1 + x) − 1 = x, so the expression is x/[x(√(1 + x) + 1)] = 1/(√(1 + x) + 1). At x = 0 this is 1/2. The limit is not 0 even though the numerator vanishes at 0."
+
+  # style: numerical
+  - id: 6a140000-5707-4000-8000-000000000027
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 4
+    stem: "The number of proper subsets of a set with 5 elements is:"
+    options:
+      - { id: a, text: "32" }
+      - { id: b, text: "31" }
+      - { id: c, text: "30" }
+      - { id: d, text: "25" }
+    correct: b
+    explanation: "A set with 5 elements has 2⁵ = 32 subsets. A proper subset is any subset except the set itself, so we subtract 1 to get 31 (the empty set is still counted). Option 32 counts the set itself, and 30 also removes the empty set, which is not required."
+
+  # style: assertion and reason
+  - id: 6a140000-5707-4000-8000-000000000028
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 5
+    stem: "Assertion (A): f(x) = |x| is continuous at x = 0. Reason (R): The left limit and right limit at 0 are both 0, which equals f(0)."
+    options:
+      - { id: a, text: "Both the assertion and the reason are true, and the reason explains the assertion" }
+      - { id: b, text: "Both are true, but the reason does not explain the assertion" }
+      - { id: c, text: "The assertion is true and the reason is false" }
+      - { id: d, text: "The assertion is false and the reason is true" }
+    correct: a
+    explanation: "For x < 0, |x| = −x which tends to 0, and for x > 0, |x| = x which also tends to 0. Both limits equal f(0) = 0, so the function is continuous. The reason gives exactly the condition for continuity, so it explains the assertion."
+
+  # style: numerical
+  - id: 6a140000-5707-4000-8000-000000000029
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 5
+    stem: "The limit of (x⁴ − 1)/(x² − 1) as x tends to 1 is:"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "1" }
+      - { id: c, text: "0" }
+      - { id: d, text: "2" }
+    correct: d
+    explanation: "Factorise x⁴ − 1 = (x² − 1)(x² + 1). Cancelling x² − 1 leaves x² + 1, which at x = 1 equals 2. Direct substitution gives 0/0, which is not a final answer. Options 4, 1 and 0 come from errors in the cancellation."
+
+  # style: application
+  - id: 6a140000-5707-4000-8000-000000000030
+    topic_id: 7e4a86a2-b7b9-79a1-84d5-0be91f89cdee
+    difficulty: 5
+    stem: "Of 100 people, 60 speak English, 50 speak Hindi and 20 speak neither. The number who speak both is:"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "20" }
+      - { id: c, text: "30" }
+      - { id: d, text: "40" }
+    correct: c
+    explanation: "People speaking at least one language = 100 − 20 = 80. By n(A ∪ B) = n(A) + n(B) − n(A ∩ B), 80 = 60 + 50 − both, so both = 110 − 80 = 30. Option 10 would give a union of 100, and 20 and 40 leave different union counts."
+  # ---------------------------------------------------------------------------
+  # Topic 8: Basic Applications of Differential and Integral Calculus in Business and Economics
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-5708-4000-8000-000000000001
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 1
+    stem: "Differentiating x⁵ with respect to x gives:"
+    options:
+      - { id: a, text: "5x⁴" }
+      - { id: b, text: "x⁴" }
+      - { id: c, text: "5x⁵" }
+      - { id: d, text: "4x⁵" }
+    correct: a
+    explanation: "By the power rule d/dx(xⁿ) = n·xⁿ⁻¹, so the derivative of x⁵ is 5x⁴. Option x⁴ drops the multiplier, 5x⁵ keeps the old power, and 4x⁵ mixes up the two numbers."
+
+  # style: direct fact
+  - id: 6a140000-5708-4000-8000-000000000002
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 1
+    stem: "The derivative of a constant is:"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "the constant itself" }
+      - { id: c, text: "x" }
+      - { id: d, text: "0" }
+    correct: d
+    explanation: "A constant does not change when x changes, so its rate of change is zero. The derivative of 7, for example, is 0. The derivative of x is 1, which is a different function from a constant."
+
+  # style: direct fact
+  - id: 6a140000-5708-4000-8000-000000000003
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 1
+    stem: "The integral of x with respect to x is:"
+    options:
+      - { id: a, text: "x² + C" }
+      - { id: b, text: "2x + C" }
+      - { id: c, text: "x²/2 + C" }
+      - { id: d, text: "1 + C" }
+    correct: c
+    explanation: "By the rule ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C with n = 1, the integral is x²/2 + C. Differentiating back gives x, which confirms it. The option x² + C would differentiate to 2x, and 2x + C to 2."
+
+  # style: direct fact
+  - id: 6a140000-5708-4000-8000-000000000004
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 1
+    stem: "In economics, marginal cost is obtained by differentiating:"
+    options:
+      - { id: a, text: "average cost with respect to price" }
+      - { id: b, text: "total cost with respect to quantity" }
+      - { id: c, text: "revenue with respect to time" }
+      - { id: d, text: "profit with respect to cost" }
+    correct: b
+    explanation: "Marginal cost is the extra cost of producing one more unit, which is the rate of change of total cost C(x) with respect to output x, that is dC/dx. The other options differentiate quantities that do not describe additional cost per unit."
+
+  # style: direct fact
+  - id: 6a140000-5708-4000-8000-000000000005
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 1
+    stem: "The derivative of eˣ with respect to x is:"
+    options:
+      - { id: a, text: "eˣ" }
+      - { id: b, text: "x·eˣ⁻¹" }
+      - { id: c, text: "e" }
+      - { id: d, text: "1/x" }
+    correct: a
+    explanation: "The exponential function eˣ is its own derivative, which is why it appears in growth models. The power rule does not apply because the variable is in the exponent. The derivative of ln x is 1/x, which is a different function."
+
+  # style: numerical
+  - id: 6a140000-5708-4000-8000-000000000006
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 2
+    stem: "The derivative of 3x² + 5x is:"
+    options:
+      - { id: a, text: "3x + 5" }
+      - { id: b, text: "6x² + 5" }
+      - { id: c, text: "6x" }
+      - { id: d, text: "6x + 5" }
+    correct: d
+    explanation: "Differentiate term by term: d/dx(3x²) = 6x and d/dx(5x) = 5, so the result is 6x + 5. Option 6x drops the constant term from 5x, and 6x² + 5 raises the power wrongly."
+
+  # style: application
+  - id: 6a140000-5708-4000-8000-000000000007
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 2
+    stem: "A total cost function is C(x) = 100 + 5x + 2x². The marginal cost at x = 10 is:"
+    options:
+      - { id: a, text: "100" }
+      - { id: b, text: "25" }
+      - { id: c, text: "45" }
+      - { id: d, text: "245" }
+    correct: c
+    explanation: "Marginal cost = dC/dx = 5 + 4x. At x = 10 it is 5 + 40 = 45. Option 100 is the fixed cost, which disappears on differentiation, and the total cost at x = 10 is 350, not 245, so 245 is not meaningful either."
+
+  # style: numerical
+  - id: 6a140000-5708-4000-8000-000000000008
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 2
+    stem: "The integral of 4x³ with respect to x is:"
+    options:
+      - { id: a, text: "4x⁴ + C" }
+      - { id: b, text: "x⁴ + C" }
+      - { id: c, text: "x⁴/4 + C" }
+      - { id: d, text: "12x² + C" }
+    correct: b
+    explanation: "By the power rule, ∫4x³ dx = 4 × x⁴/4 + C = x⁴ + C. Differentiating x⁴ gives 4x³, which confirms the result. Option 12x² is the derivative, not the integral."
+
+  # style: application
+  - id: 6a140000-5708-4000-8000-000000000009
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 2
+    stem: "A total revenue function is R(x) = 50x − x². The marginal revenue at x = 5 is:"
+    options:
+      - { id: a, text: "40" }
+      - { id: b, text: "225" }
+      - { id: c, text: "50" }
+      - { id: d, text: "45" }
+    correct: a
+    explanation: "Marginal revenue = dR/dx = 50 − 2x. At x = 5 it is 50 − 10 = 40. Option 225 is the revenue R(5) = 250 − 25, not the rate of change, and 50 ignores the second term."
+
+  # style: direct fact
+  - id: 6a140000-5708-4000-8000-000000000010
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 2
+    stem: "The derivative of ln x (x > 0) is:"
+    options:
+      - { id: a, text: "x" }
+      - { id: b, text: "ln x" }
+      - { id: c, text: "eˣ" }
+      - { id: d, text: "1/x" }
+    correct: d
+    explanation: "The natural logarithm has derivative 1/x. This is a standard result: it cannot be found by the power rule since there is no xⁿ form. The function whose derivative is itself is eˣ, not ln x."
+
+  # style: numerical
+  - id: 6a140000-5708-4000-8000-000000000011
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 2
+    stem: "The integral of (3x² + 2) with respect to x is:"
+    options:
+      - { id: a, text: "6x + C" }
+      - { id: b, text: "x³ + 2 + C" }
+      - { id: c, text: "x³ + 2x + C" }
+      - { id: d, text: "3x³ + 2x + C" }
+    correct: c
+    explanation: "Integrate each term: ∫3x² dx = x³ and ∫2 dx = 2x. So the result is x³ + 2x + C. Option 6x is the derivative of the integrand, and x³ + 2 + C forgets the variable in the second term."
+
+  # style: application
+  - id: 6a140000-5708-4000-8000-000000000012
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 2
+    stem: "A total cost is C = 500 + 10x. The average cost when x = 50 is:"
+    options:
+      - { id: a, text: "Rs 10" }
+      - { id: b, text: "Rs 20" }
+      - { id: c, text: "Rs 30" }
+      - { id: d, text: "Rs 1,000" }
+    correct: b
+    explanation: "At x = 50 the total cost is 500 + 10 × 50 = 1000. The average cost is total cost divided by output = 1000/50 = 20. The figure 1000 is the total cost itself, and 10 is the marginal cost, not the average."
+
+  # style: application
+  - id: 6a140000-5708-4000-8000-000000000013
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 3
+    stem: "A firm's revenue is R(x) = 100x − 2x². The output that maximises revenue is:"
+    options:
+      - { id: a, text: "25" }
+      - { id: b, text: "50" }
+      - { id: c, text: "20" }
+      - { id: d, text: "100" }
+    correct: a
+    explanation: "R′(x) = 100 − 4x. Setting this to zero gives x = 25. R″(x) = −4 < 0, so this is a maximum. At x = 50 the revenue would be zero, and at 100 it is negative."
+
+  # style: application
+  - id: 6a140000-5708-4000-8000-000000000014
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 3
+    stem: "Profit is P(x) = −x² + 40x − 100. The maximum profit is:"
+    options:
+      - { id: a, text: "400" }
+      - { id: b, text: "200" }
+      - { id: c, text: "100" }
+      - { id: d, text: "300" }
+    correct: d
+    explanation: "P′(x) = −2x + 40 = 0 gives x = 20, and P″ = −2 < 0 confirms a maximum. P(20) = −400 + 800 − 100 = 300. Option 400 is the value of 20² alone, and 100 is the fixed loss at zero output."
+
+  # style: application
+  - id: 6a140000-5708-4000-8000-000000000015
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 3
+    stem: "The marginal cost is MC = 6x + 4 and fixed cost is Rs 100. The total cost of producing 2 units is:"
+    options:
+      - { id: a, text: "Rs 20" }
+      - { id: b, text: "Rs 112" }
+      - { id: c, text: "Rs 120" }
+      - { id: d, text: "Rs 136" }
+    correct: c
+    explanation: "Integrate: C(x) = 3x² + 4x + K, and the fixed cost K = 100 (cost at zero output). So C(2) = 12 + 8 + 100 = 120. Option 20 is MC at x = 2, not a total, and 112 comes from leaving out the 4x term's integral."
+
+  # style: numerical
+  - id: 6a140000-5708-4000-8000-000000000016
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 3
+    stem: "The derivative of (x² + 1)(x − 1) is:"
+    options:
+      - { id: a, text: "2x" }
+      - { id: b, text: "3x² − 2x + 1" }
+      - { id: c, text: "3x² + 1" }
+      - { id: d, text: "3x² − 2x − 1" }
+    correct: b
+    explanation: "Use the product rule: 2x(x − 1) + (x² + 1)(1) = 2x² − 2x + x² + 1 = 3x² − 2x + 1. Expanding first gives x³ − x² + x − 1, whose derivative is the same. Option 2x differentiates only the first factor."
+
+  # style: odd one out
+  - id: 6a140000-5708-4000-8000-000000000017
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 3
+    stem: "Three of these derivatives are correct. Which one is WRONG?"
+    options:
+      - { id: a, text: "d/dx(√x) = 2√x" }
+      - { id: b, text: "d/dx(x³) = 3x²" }
+      - { id: c, text: "d/dx(ln x) = 1/x" }
+      - { id: d, text: "d/dx(1/x) = −1/x²" }
+    correct: a
+    explanation: "Since √x = x^(1/2), its derivative is (1/2)x^(−1/2) = 1/(2√x), not 2√x. The other three are standard: the derivative of x³ is 3x², of ln x is 1/x, and of 1/x = x⁻¹ is −x⁻² = −1/x²."
+
+  # style: statement
+  - id: 6a140000-5708-4000-8000-000000000018
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 3
+    stem: "Consider: (I) At a maximum f′(x) = 0 and f″(x) < 0. (II) At a minimum f′(x) = 0 and f″(x) > 0. (III) Whenever f′(x) = 0 there is a maximum. Which are correct?"
+    options:
+      - { id: a, text: "I only" }
+      - { id: b, text: "II and III only" }
+      - { id: c, text: "I, II and III" }
+      - { id: d, text: "I and II only" }
+    correct: d
+    explanation: "Statements I and II are the standard second-derivative tests. Statement III is false: f′(x) = 0 only gives a stationary point, which could be a maximum, a minimum or neither (for example x³ at 0). Hence I and II only."
+
+  # style: application
+  - id: 6a140000-5708-4000-8000-000000000019
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 3
+    stem: "The demand relation is p = 20 − 2q. The maximum possible revenue is:"
+    options:
+      - { id: a, text: "100" }
+      - { id: b, text: "40" }
+      - { id: c, text: "50" }
+      - { id: d, text: "200" }
+    correct: c
+    explanation: "Revenue R = pq = 20q − 2q². R′ = 20 − 4q = 0 gives q = 5, and R″ = −4 < 0. R(5) = 100 − 50 = 50. Option 100 is 20 × 5, ignoring the price drop, and 200 is not attainable."
+
+  # style: numerical
+  - id: 6a140000-5708-4000-8000-000000000020
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 3
+    stem: "The value of the definite integral of 3x² from 0 to 2 is:"
+    options:
+      - { id: a, text: "12" }
+      - { id: b, text: "8" }
+      - { id: c, text: "6" }
+      - { id: d, text: "4" }
+    correct: b
+    explanation: "The antiderivative of 3x² is x³. Evaluating from 0 to 2 gives 2³ − 0³ = 8. Option 12 is the value of the integrand at x = 2, not the area, and 6 and 4 do not result from the correct limits."
+
+  # style: application
+  - id: 6a140000-5708-4000-8000-000000000021
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 3
+    stem: "The marginal revenue is MR = 80 − 4x and revenue is zero at zero output. The total revenue from selling 10 units is:"
+    options:
+      - { id: a, text: "Rs 600" }
+      - { id: b, text: "Rs 400" }
+      - { id: c, text: "Rs 800" }
+      - { id: d, text: "Rs 640" }
+    correct: a
+    explanation: "Integrate: R(x) = 80x − 2x² + K, with K = 0. At x = 10: 800 − 200 = 600. Option 800 forgets the 2x² term, and 400 and 640 do not follow from any correct step of the integration."
+
+  # style: numerical
+  - id: 6a140000-5708-4000-8000-000000000022
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 4
+    stem: "The derivative of x²/(x + 1) at x = 1 is:"
+    options:
+      - { id: a, text: "1/2" }
+      - { id: b, text: "1" }
+      - { id: c, text: "3/2" }
+      - { id: d, text: "3/4" }
+    correct: d
+    explanation: "By the quotient rule, derivative = [2x(x + 1) − x²]/(x + 1)² = (x² + 2x)/(x + 1)². At x = 1 this is 3/4. Option 1/2 is the function value at x = 1, not its slope."
+
+  # style: application
+  - id: 6a140000-5708-4000-8000-000000000023
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 4
+    stem: "The total cost is C(x) = x² + 400. The minimum value of the average cost is:"
+    options:
+      - { id: a, text: "20" }
+      - { id: b, text: "400" }
+      - { id: c, text: "40" }
+      - { id: d, text: "60" }
+    correct: c
+    explanation: "Average cost AC = C/x = x + 400/x. AC′ = 1 − 400/x² = 0 gives x = 20, and AC″ > 0 confirms a minimum. AC(20) = 20 + 20 = 40. The value 20 is the output, not the cost."
+
+  # style: application
+  - id: 6a140000-5708-4000-8000-000000000024
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 4
+    stem: "The demand is p = 100 − x and the cost is C = 20x + 500. The profit-maximising output is:"
+    options:
+      - { id: a, text: "50" }
+      - { id: b, text: "40" }
+      - { id: c, text: "80" }
+      - { id: d, text: "20" }
+    correct: b
+    explanation: "Profit P = (100 − x)x − 20x − 500 = −x² + 80x − 500. P′ = −2x + 80 = 0 gives x = 40, and P″ = −2 < 0. Option 50 maximises revenue and ignores cost, and 80 is the coefficient of x in P."
+
+  # style: numerical
+  - id: 6a140000-5708-4000-8000-000000000025
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 4
+    stem: "The integral of (x + 1/x) with respect to x (x > 0) is:"
+    options:
+      - { id: a, text: "x²/2 + ln x + C" }
+      - { id: b, text: "x²/2 + 1/x² + C" }
+      - { id: c, text: "x² + ln x + C" }
+      - { id: d, text: "x²/2 + x + C" }
+    correct: a
+    explanation: "Integrate term by term: ∫x dx = x²/2 and ∫(1/x) dx = ln x. So the result is x²/2 + ln x + C. The power rule fails for 1/x since n = −1 would give a zero denominator, and that is why the logarithm appears."
+
+  # style: numerical
+  - id: 6a140000-5708-4000-8000-000000000026
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 4
+    stem: "The value of the definite integral of (2x + 1) from x = 1 to x = 3 is:"
+    options:
+      - { id: a, text: "12" }
+      - { id: b, text: "8" }
+      - { id: c, text: "14" }
+      - { id: d, text: "10" }
+    correct: d
+    explanation: "The antiderivative is x² + x. At x = 3 it is 12 and at x = 1 it is 2. The definite integral is 12 − 2 = 10. Option 12 forgets to subtract the lower limit value."
+
+  # style: assertion and reason
+  - id: 6a140000-5708-4000-8000-000000000027
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 4
+    stem: "Assertion (A): For f(x) = x³, x = 0 is neither a maximum nor a minimum although f′(0) = 0. Reason (R): f′(x) = 3x² does not change sign at x = 0."
+    options:
+      - { id: a, text: "Both are true, but the reason does not explain the assertion" }
+      - { id: b, text: "The assertion is true and the reason is false" }
+      - { id: c, text: "Both the assertion and the reason are true, and the reason explains the assertion" }
+      - { id: d, text: "The assertion is false and the reason is true" }
+    correct: c
+    explanation: "f′(x) = 3x² is zero at 0 but positive on both sides, so the function keeps increasing through 0, which makes it a point of inflection and not an extreme point. The reason gives exactly this explanation, so both are true and R explains A."
+
+  # style: application
+  - id: 6a140000-5708-4000-8000-000000000028
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 5
+    stem: "A cost function is C(x) = x³ − 6x² + 15x. The output at which the marginal cost is lowest is:"
+    options:
+      - { id: a, text: "3" }
+      - { id: b, text: "2" }
+      - { id: c, text: "4" }
+      - { id: d, text: "1" }
+    correct: b
+    explanation: "MC = 3x² − 12x + 15. Its derivative is 6x − 12 = 0, so x = 2. The second derivative is 6 > 0, so it is a minimum, with MC(2) = 12 − 24 + 15 = 3. The other options are not stationary points of MC."
+
+  # style: application
+  - id: 6a140000-5708-4000-8000-000000000029
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 5
+    stem: "The marginal cost is MC = 2x + 10 and the fixed cost is Rs 50. The average cost at 10 units is:"
+    options:
+      - { id: a, text: "Rs 25" }
+      - { id: b, text: "Rs 35" }
+      - { id: c, text: "Rs 20" }
+      - { id: d, text: "Rs 250" }
+    correct: a
+    explanation: "Integrate: C = x² + 10x + 50. At x = 10: 100 + 100 + 50 = 250. Average cost = 250/10 = 25. Option 250 is the total cost, and 35 and 20 do not come from dividing the correct total by output."
+
+  # style: application
+  - id: 6a140000-5708-4000-8000-000000000030
+    topic_id: bcc2a718-d289-7ef9-8de3-7fc3d261e47b
+    difficulty: 5
+    stem: "Revenue is R = 60x − x² and cost is C = 10x + 400. The maximum profit is:"
+    options:
+      - { id: a, text: "Rs 400" }
+      - { id: b, text: "Rs 625" }
+      - { id: c, text: "Rs 250" }
+      - { id: d, text: "Rs 225" }
+    correct: d
+    explanation: "Profit = R − C = −x² + 50x − 400. P′ = −2x + 50 = 0 gives x = 25. P(25) = −625 + 1250 − 400 = 225. Option 625 is x² at the optimum, and 400 is the fixed cost. At x = 25 the profit of 225 is the highest possible."

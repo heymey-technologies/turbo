@@ -1,0 +1,707 @@
+set: r25-ca-inter-1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: efed5cc1-8952-7085-8735-5b73180ecdf8
+    difficulty: 1
+    stem: "Under AS 1, which of the following is a fundamental accounting assumption?"
+    options:
+      - { id: a, text: "Going concern" }
+      - { id: b, text: "Prudence" }
+      - { id: c, text: "Materiality" }
+      - { id: d, text: "Substance over form" }
+    correct: a
+    explanation: "AS 1 names three fundamental accounting assumptions: going concern, consistency and accrual. Prudence, substance over form and materiality are considerations in selecting accounting policies, not assumptions."
+  - topic_id: efed5cc1-8952-7085-8735-5b73180ecdf8
+    difficulty: 2
+    stem: "As per AS 2, inventories are measured at:"
+    options:
+      - { id: a, text: "Cost or market price, whichever is higher" }
+      - { id: b, text: "Lower of cost and net realisable value" }
+      - { id: c, text: "Net realisable value in all cases" }
+      - { id: d, text: "Replacement cost at the balance sheet date" }
+    correct: b
+    explanation: "AS 2 requires inventories to be valued at the lower of cost and net realisable value, so an expected loss is recognised but an expected gain is not."
+  - topic_id: efed5cc1-8952-7085-8735-5b73180ecdf8
+    difficulty: 3
+    stem: "Which cost formula is NOT permitted by AS 2 (Revised) for valuing inventories?"
+    options:
+      - { id: a, text: "First-in, first-out (FIFO)" }
+      - { id: b, text: "Weighted average cost" }
+      - { id: c, text: "Last-in, first-out (LIFO)" }
+      - { id: d, text: "Specific identification for goods made for specific projects" }
+    correct: c
+    explanation: "AS 2 allows FIFO or weighted average for interchangeable items and requires specific identification for items not ordinarily interchangeable. LIFO is not permitted."
+  - topic_id: efed5cc1-8952-7085-8735-5b73180ecdf8
+    difficulty: 3
+    stem: "A company holds 1,000 units of finished goods costing ₹80 each. The estimated selling price is ₹90 per unit and estimated selling costs are ₹15 per unit. At what amount will these goods appear in the balance sheet under AS 2?"
+    options:
+      - { id: a, text: "₹80,000" }
+      - { id: b, text: "₹90,000" }
+      - { id: c, text: "₹65,000" }
+      - { id: d, text: "₹75,000" }
+    correct: d
+    explanation: "Net realisable value = ₹90 − ₹15 = ₹75 per unit, which is lower than cost of ₹80. Inventory is shown at 1,000 × ₹75 = ₹75,000."
+  - topic_id: efed5cc1-8952-7085-8735-5b73180ecdf8
+    difficulty: 3
+    stem: "After the balance sheet date, a major debtor is declared insolvent because of financial trouble that already existed at the year end. Under AS 4, this event is:"
+    options:
+      - { id: a, text: "A non-adjusting event that is only disclosed" }
+      - { id: b, text: "An adjusting event, so the provision for doubtful debts is adjusted" }
+      - { id: c, text: "Ignored, as it happened after the year end" }
+      - { id: d, text: "Treated as a prior period item next year" }
+    correct: b
+    explanation: "The insolvency gives evidence about a condition that existed at the balance sheet date, so it is an adjusting event and the receivable is written down in the current financial statements."
+  - topic_id: efed5cc1-8952-7085-8735-5b73180ecdf8
+    difficulty: 2
+    stem: "Under AS 4, dividends proposed or declared after the balance sheet date but before the financial statements are approved are:"
+    options:
+      - { id: a, text: "Recognised as a liability at the balance sheet date" }
+      - { id: b, text: "Adjusted against opening reserves of the year" }
+      - { id: c, text: "Not recognised as a liability, but disclosed in the notes" }
+      - { id: d, text: "Treated as a prior period item" }
+    correct: c
+    explanation: "No obligation exists at the balance sheet date for such dividends, so AS 4 does not allow a liability to be recognised. They are disclosed in the notes."
+  - topic_id: efed5cc1-8952-7085-8735-5b73180ecdf8
+    difficulty: 3
+    stem: "Under AS 13, current investments are carried in the financial statements at:"
+    options:
+      - { id: a, text: "Cost less any permanent decline in value" }
+      - { id: b, text: "Fair value in every case" }
+      - { id: c, text: "Original cost in every case" }
+      - { id: d, text: "Lower of cost and fair value" }
+    correct: d
+    explanation: "AS 13 values current investments at the lower of cost and fair value. Cost less permanent decline is the rule for long-term investments."
+  - topic_id: efed5cc1-8952-7085-8735-5b73180ecdf8
+    difficulty: 4
+    stem: "Under AS 16, a qualifying asset takes a substantial period of time to get ready for use or sale. What period does the standard ordinarily treat as substantial?"
+    options:
+      - { id: a, text: "Twelve months" }
+      - { id: b, text: "Six months" }
+      - { id: c, text: "Three months" }
+      - { id: d, text: "Twenty-four months" }
+    correct: a
+    explanation: "The explanation in AS 16 says a period of twelve months is ordinarily considered substantial, unless a shorter or longer period can be justified on the facts."
+  - topic_id: efed5cc1-8952-7085-8735-5b73180ecdf8
+    difficulty: 2
+    stem: "Accounting Standards (AS) applicable to companies that do not follow Ind AS are notified by the Central Government under:"
+    options:
+      - { id: a, text: "The Companies (Indian Accounting Standards) Rules, 2015" }
+      - { id: b, text: "The Companies (Auditor's Report) Order, 2020" }
+      - { id: c, text: "The Companies (Accounting Standards) Rules, 2021" }
+      - { id: d, text: "The Companies (Accounts) Rules, 2014" }
+    correct: c
+    explanation: "The AS for non-Ind AS companies are notified under the Companies (Accounting Standards) Rules, 2021. The 2015 Rules notify Ind AS."
+  - topic_id: efed5cc1-8952-7085-8735-5b73180ecdf8
+    difficulty: 3
+    stem: "Under AS 5, income or expense that arises in the current period because of errors in preparing the financial statements of one or more earlier periods is called:"
+    options:
+      - { id: a, text: "A change in accounting estimate" }
+      - { id: b, text: "An extraordinary item" }
+      - { id: c, text: "A change in accounting policy" }
+      - { id: d, text: "A prior period item" }
+    correct: d
+    explanation: "AS 5 defines prior period items as income or expenses arising in the current period from errors or omissions in earlier financial statements. A revision of an estimate is not an error."
+  - topic_id: efed5cc1-8952-7085-8735-5b73180ecdf8
+    difficulty: 1
+    stem: "Which board of the Institute of Chartered Accountants of India formulates Accounting Standards?"
+    options:
+      - { id: a, text: "Accounting Standards Board" }
+      - { id: b, text: "Auditing and Assurance Standards Board" }
+      - { id: c, text: "Board of Studies" }
+      - { id: d, text: "Ethical Standards Board" }
+    correct: a
+    explanation: "The Accounting Standards Board (ASB) of ICAI formulates Accounting Standards. The Auditing and Assurance Standards Board issues Standards on Auditing."
+  - topic_id: efed5cc1-8952-7085-8735-5b73180ecdf8
+    difficulty: 3
+    stem: "Under AS 10, which of these costs is included in the cost of an item of property, plant and equipment?"
+    options:
+      - { id: a, text: "Costs of opening a new facility" }
+      - { id: b, text: "Initial delivery and handling costs" }
+      - { id: c, text: "Costs of training staff to use the asset" }
+      - { id: d, text: "General administration overheads" }
+    correct: b
+    explanation: "Initial delivery and handling costs are directly attributable to bringing the asset to its working location, so AS 10 includes them. Opening costs, staff training and general overheads are expensed."
+  - topic_id: 8409eb4b-e5c7-7239-8494-5890bdaaf975
+    difficulty: 1
+    stem: "What is the minimum number of members required to form a public company under the Companies Act, 2013?"
+    options:
+      - { id: a, text: "Two" }
+      - { id: b, text: "Seven" }
+      - { id: c, text: "Three" }
+      - { id: d, text: "Fifteen" }
+    correct: b
+    explanation: "Section 3 requires at least seven persons to form a public company and two persons to form a private company. A one person company needs one."
+  - topic_id: 8409eb4b-e5c7-7239-8494-5890bdaaf975
+    difficulty: 2
+    stem: "Under section 2(68), a private company limits the number of its members (excluding specified present and former employees) to:"
+    options:
+      - { id: a, text: "50" }
+      - { id: b, text: "500" }
+      - { id: c, text: "200" }
+      - { id: d, text: "100" }
+    correct: c
+    explanation: "The Companies Act, 2013 caps members of a private company at 200. Joint holders count as one member, and employee members are excluded from the count."
+  - topic_id: 8409eb4b-e5c7-7239-8494-5890bdaaf975
+    difficulty: 2
+    stem: "Under the Companies Act, 2013 and its incorporation rules, a one person company can be incorporated by:"
+    options:
+      - { id: a, text: "Any company or body corporate" }
+      - { id: b, text: "A registered partnership firm" }
+      - { id: c, text: "A trust registered in India" }
+      - { id: d, text: "A natural person who is an Indian citizen and resident in India" }
+    correct: d
+    explanation: "Only a natural person who is an Indian citizen and resident in India can incorporate a one person company. Companies, firms and trusts cannot."
+  - topic_id: 8409eb4b-e5c7-7239-8494-5890bdaaf975
+    difficulty: 3
+    stem: "Which section of the Companies Act, 2013 deals with the memorandum of association?"
+    options:
+      - { id: a, text: "Section 4" }
+      - { id: b, text: "Section 5" }
+      - { id: c, text: "Section 7" }
+      - { id: d, text: "Section 13" }
+    correct: a
+    explanation: "Section 4 covers the memorandum. Section 5 covers articles, section 7 covers incorporation and section 13 covers alteration of the memorandum."
+  - topic_id: 8409eb4b-e5c7-7239-8494-5890bdaaf975
+    difficulty: 3
+    stem: "Outsiders dealing with a company in good faith may assume that its internal procedures have been properly followed. This principle is the:"
+    options:
+      - { id: a, text: "Doctrine of constructive notice" }
+      - { id: b, text: "Doctrine of ultra vires" }
+      - { id: c, text: "Doctrine of indoor management" }
+      - { id: d, text: "Doctrine of lifting the corporate veil" }
+    correct: c
+    explanation: "The doctrine of indoor management, from Royal British Bank v Turquand, protects outsiders from internal irregularities. Constructive notice works the other way, presuming outsiders know the public documents."
+  - topic_id: 8409eb4b-e5c7-7239-8494-5890bdaaf975
+    difficulty: 3
+    stem: "Under section 2(87), a company is a subsidiary of another company when that other company:"
+    options:
+      - { id: a, text: "Holds at least 20% of its total voting power" }
+      - { id: b, text: "Has given it a large loan" }
+      - { id: c, text: "Shares a common statutory auditor with it" }
+      - { id: d, text: "Controls the composition of its Board of Directors" }
+    correct: d
+    explanation: "A holding company either controls the composition of the Board or exercises or controls more than one-half of the total voting power. A 20% holding indicates an associate, not a subsidiary."
+  - topic_id: 8409eb4b-e5c7-7239-8494-5890bdaaf975
+    difficulty: 2
+    stem: "Salomon v Salomon & Co. Ltd. is the leading case on:"
+    options:
+      - { id: a, text: "A company's separate legal entity" }
+      - { id: b, text: "The doctrine of indoor management" }
+      - { id: c, text: "Ultra vires borrowing by directors" }
+      - { id: d, text: "Oppression of minority shareholders" }
+    correct: a
+    explanation: "The House of Lords held that a duly incorporated company is a legal person separate from its members, even when one person holds nearly all its shares."
+  - topic_id: 8409eb4b-e5c7-7239-8494-5890bdaaf975
+    difficulty: 3
+    stem: "In a company limited by guarantee, the liability of each member is limited to:"
+    options:
+      - { id: a, text: "The amount unpaid on shares held by him" }
+      - { id: b, text: "The amount he undertakes to contribute if the company is wound up" }
+      - { id: c, text: "Nothing at all" }
+      - { id: d, text: "Twice the face value of shares held" }
+    correct: b
+    explanation: "Section 2(21) defines a company limited by guarantee as one where members' liability is limited to the amount each undertakes in the memorandum to contribute on winding up."
+  - topic_id: 8409eb4b-e5c7-7239-8494-5890bdaaf975
+    difficulty: 2
+    stem: "What is the minimum number of directors required for a private company?"
+    options:
+      - { id: a, text: "One" }
+      - { id: b, text: "Three" }
+      - { id: c, text: "Seven" }
+      - { id: d, text: "Two" }
+    correct: d
+    explanation: "Section 149(1) requires a minimum of three directors for a public company, two for a private company and one for a one person company."
+  - topic_id: 8409eb4b-e5c7-7239-8494-5890bdaaf975
+    difficulty: 3
+    stem: "Under section 149(1), a company may appoint more than fifteen directors after passing:"
+    options:
+      - { id: a, text: "A special resolution" }
+      - { id: b, text: "An ordinary resolution only" }
+      - { id: c, text: "A Board resolution only" }
+      - { id: d, text: "An order of the Tribunal" }
+    correct: a
+    explanation: "The maximum is fifteen directors. Section 149(1) lets a company appoint more after passing a special resolution."
+  - topic_id: 8409eb4b-e5c7-7239-8494-5890bdaaf975
+    difficulty: 4
+    stem: "For an associate company under section 2(6), 'significant influence' means control of at least:"
+    options:
+      - { id: a, text: "10% of total share capital" }
+      - { id: b, text: "20% of total voting power" }
+      - { id: c, text: "26% of paid-up equity capital" }
+      - { id: d, text: "51% of total voting power" }
+    correct: b
+    explanation: "The explanation to section 2(6) defines significant influence as control of at least 20% of total voting power, or control of or participation in business decisions under an agreement."
+  - topic_id: 8409eb4b-e5c7-7239-8494-5890bdaaf975
+    difficulty: 2
+    stem: "Which of the following is a feature of a private company under section 2(68)?"
+    options:
+      - { id: a, text: "It must have at least seven members" }
+      - { id: b, text: "It may invite the public to subscribe to its securities" }
+      - { id: c, text: "Its articles restrict the right to transfer its shares" }
+      - { id: d, text: "It cannot have any share capital" }
+    correct: c
+    explanation: "A private company's articles restrict the right to transfer shares, limit members to 200 and prohibit any invitation to the public to subscribe for its securities."
+  - topic_id: 22b89d90-f0af-75e2-8164-b2c2af43f262
+    difficulty: 1
+    stem: "Under the basic condition for residence, an individual is resident in India for a year if he is in India during that year for at least:"
+    options:
+      - { id: a, text: "120 days" }
+      - { id: b, text: "90 days" }
+      - { id: c, text: "182 days" }
+      - { id: d, text: "365 days" }
+    correct: c
+    explanation: "An individual who is in India for 182 days or more in the year is resident. The other route is 60 days in the year plus 365 days in the four preceding years."
+  - topic_id: 22b89d90-f0af-75e2-8164-b2c2af43f262
+    difficulty: 2
+    stem: "A foreign national (not of Indian origin) is in India for 70 days in a year and for 400 days in total in the four preceding years. For that year he is:"
+    options:
+      - { id: a, text: "Non-resident, as he stayed less than 182 days" }
+      - { id: b, text: "Not ordinarily resident only if he is a citizen" }
+      - { id: c, text: "Outside the scope of Indian income-tax" }
+      - { id: d, text: "Resident, as he meets the 60-day and 365-day test" }
+    correct: d
+    explanation: "He is in India for at least 60 days in the year and at least 365 days in the four preceding years, so he meets the second basic condition and is resident."
+  - topic_id: 22b89d90-f0af-75e2-8164-b2c2af43f262
+    difficulty: 3
+    stem: "An Indian citizen leaves India during the year for employment outside India. For him, the 60-day period in the second basic condition is replaced by:"
+    options:
+      - { id: a, text: "182 days" }
+      - { id: b, text: "120 days" }
+      - { id: c, text: "90 days" }
+      - { id: d, text: "150 days" }
+    correct: a
+    explanation: "For an Indian citizen leaving India for employment, the 60-day test is replaced by 182 days, so in practice he is resident only if he stays 182 days or more."
+  - topic_id: 22b89d90-f0af-75e2-8164-b2c2af43f262
+    difficulty: 3
+    stem: "A resident but not ordinarily resident individual is taxable on income that accrues and is received outside India only if it is:"
+    options:
+      - { id: a, text: "Remitted to India in a later year" }
+      - { id: b, text: "Derived from a business controlled in, or a profession set up in, India" }
+      - { id: c, text: "From any source whatsoever" }
+      - { id: d, text: "Exempt from tax in the foreign country" }
+    correct: b
+    explanation: "An RNOR is taxed like a non-resident, plus foreign income from a business controlled in India or a profession set up in India. Later remittance of foreign income does not make it taxable."
+  - topic_id: 22b89d90-f0af-75e2-8164-b2c2af43f262
+    difficulty: 3
+    stem: "Income that accrued and was received outside India in an earlier year is remitted to India this year by a non-resident. This remittance is:"
+    options:
+      - { id: a, text: "Taxable in the year of remittance" }
+      - { id: b, text: "Taxable as income from other sources" }
+      - { id: c, text: "Taxable only above the basic exemption limit" }
+      - { id: d, text: "Not taxable, as bringing in past income is not receipt of income" }
+    correct: d
+    explanation: "Income is received only once. Bringing money earned and received abroad in an earlier year into India is a transfer of funds, not a fresh receipt of income."
+  - topic_id: 22b89d90-f0af-75e2-8164-b2c2af43f262
+    difficulty: 2
+    stem: "A non-resident is taxable in India on:"
+    options:
+      - { id: a, text: "Income received or accruing in India, actually or by deeming" }
+      - { id: b, text: "His global income from every source" }
+      - { id: c, text: "Only the income he physically receives in India" }
+      - { id: d, text: "Only business income connected with India" }
+    correct: a
+    explanation: "A non-resident is taxed on income received or deemed to be received in India and income that accrues or is deemed to accrue in India. Foreign income received abroad is outside the charge."
+  - topic_id: 22b89d90-f0af-75e2-8164-b2c2af43f262
+    difficulty: 2
+    stem: "For income-tax purposes, an Indian company is:"
+    options:
+      - { id: a, text: "Resident only if its board meets in India" }
+      - { id: b, text: "Always resident in India" }
+      - { id: c, text: "Resident only if its place of effective management is in India" }
+      - { id: d, text: "Non-resident if most shareholders are foreigners" }
+    correct: b
+    explanation: "An Indian company is resident in India in every year. The place of effective management test is used for companies incorporated outside India."
+  - topic_id: 22b89d90-f0af-75e2-8164-b2c2af43f262
+    difficulty: 4
+    stem: "A resident individual is 'not ordinarily resident' if, among other alternatives, he has been a non-resident in India in:"
+    options:
+      - { id: a, text: "9 out of the 10 years preceding that year" }
+      - { id: b, text: "2 out of the 10 years preceding that year" }
+      - { id: c, text: "4 out of the 7 years preceding that year" }
+      - { id: d, text: "1 out of the 3 years preceding that year" }
+    correct: a
+    explanation: "An individual is RNOR if he was non-resident in 9 out of the 10 preceding years, or was in India for 729 days or less in the 7 preceding years."
+  - topic_id: 22b89d90-f0af-75e2-8164-b2c2af43f262
+    difficulty: 3
+    stem: "A Hindu undivided family is treated as resident in India for a year unless:"
+    options:
+      - { id: a, text: "The karta stays outside India for over 182 days" }
+      - { id: b, text: "Any one coparcener is non-resident" }
+      - { id: c, text: "Control and management of its affairs is wholly outside India" }
+      - { id: d, text: "Most of its income is earned outside India" }
+    correct: c
+    explanation: "An HUF is resident in every case except where control and management of its affairs is situated wholly outside India during the year. The karta's stay matters only for the ordinarily resident test."
+  - topic_id: 22b89d90-f0af-75e2-8164-b2c2af43f262
+    difficulty: 4
+    stem: "Ms. A, a foreign national, is in India for exactly 182 days in a year. She had never visited India before the four preceding years, and in those four years she was in India for 100 days in total. Her residential status for the year is:"
+    options:
+      - { id: a, text: "Non-resident" }
+      - { id: b, text: "Resident and ordinarily resident" }
+      - { id: c, text: "Deemed resident" }
+      - { id: d, text: "Resident but not ordinarily resident" }
+    correct: d
+    explanation: "182 days meets the basic condition, so she is resident. In the 7 preceding years she was in India for only 100 days, which is 729 days or less, so she is not ordinarily resident."
+  - topic_id: de95c599-afb6-74c2-8aad-fe3086f5bee6
+    difficulty: 1
+    stem: "Prime cost is the total of:"
+    options:
+      - { id: a, text: "Direct material and factory overheads" }
+      - { id: b, text: "Factory, office and selling overheads" }
+      - { id: c, text: "Direct labour and all overheads" }
+      - { id: d, text: "Direct material, direct labour and direct expenses" }
+    correct: d
+    explanation: "Prime cost is the sum of all direct costs: direct material, direct labour and direct expenses. Overheads are added after prime cost in a cost sheet."
+  - topic_id: de95c599-afb6-74c2-8aad-fe3086f5bee6
+    difficulty: 2
+    stem: "A cost already incurred that cannot be changed by any future decision is a:"
+    options:
+      - { id: a, text: "Sunk cost" }
+      - { id: b, text: "Opportunity cost" }
+      - { id: c, text: "Differential cost" }
+      - { id: d, text: "Imputed cost" }
+    correct: a
+    explanation: "A sunk cost is a past cost. Since no future choice can recover it, it is ignored in decision making."
+  - topic_id: de95c599-afb6-74c2-8aad-fe3086f5bee6
+    difficulty: 2
+    stem: "As output increases within the relevant range, fixed cost per unit:"
+    options:
+      - { id: a, text: "Increases" }
+      - { id: b, text: "Decreases" }
+      - { id: c, text: "Stays constant" }
+      - { id: d, text: "Becomes zero" }
+    correct: b
+    explanation: "Total fixed cost stays the same within the relevant range, so spreading it over more units lowers the fixed cost per unit."
+  - topic_id: de95c599-afb6-74c2-8aad-fe3086f5bee6
+    difficulty: 3
+    stem: "Interest on the owner's own capital, not actually paid but considered for decision making, is an example of:"
+    options:
+      - { id: a, text: "Sunk cost" }
+      - { id: b, text: "Out-of-pocket cost" }
+      - { id: c, text: "Imputed (notional) cost" }
+      - { id: d, text: "Discretionary cost" }
+    correct: c
+    explanation: "An imputed or notional cost involves no cash payment but reflects the use of a resource, such as the owner's capital, so it is counted when comparing alternatives."
+  - topic_id: de95c599-afb6-74c2-8aad-fe3086f5bee6
+    difficulty: 2
+    stem: "A suitable cost unit for a power generation company is the:"
+    options:
+      - { id: a, text: "Kilowatt-hour" }
+      - { id: b, text: "Tonne-kilometre" }
+      - { id: c, text: "Batch of 1,000 units" }
+      - { id: d, text: "Passenger-kilometre" }
+    correct: a
+    explanation: "Electricity output is measured in kilowatt-hours, so cost per kWh is the natural cost unit. Tonne-km and passenger-km suit transport undertakings."
+  - topic_id: de95c599-afb6-74c2-8aad-fe3086f5bee6
+    difficulty: 3
+    stem: "Total cost is ₹70,000 at 10,000 units and ₹90,000 at 15,000 units. Using the high-low method, the fixed cost is:"
+    options:
+      - { id: a, text: "₹40,000" }
+      - { id: b, text: "₹30,000" }
+      - { id: c, text: "₹20,000" }
+      - { id: d, text: "₹50,000" }
+    correct: b
+    explanation: "Variable cost per unit = (₹90,000 − ₹70,000) ÷ (15,000 − 10,000) = ₹4. Fixed cost = ₹70,000 − (10,000 × ₹4) = ₹30,000."
+  - topic_id: de95c599-afb6-74c2-8aad-fe3086f5bee6
+    difficulty: 2
+    stem: "The benefit given up by choosing one alternative over the next best alternative is the:"
+    options:
+      - { id: a, text: "Sunk cost" }
+      - { id: b, text: "Marginal cost" }
+      - { id: c, text: "Opportunity cost" }
+      - { id: d, text: "Historical cost" }
+    correct: c
+    explanation: "Opportunity cost is the value of the best alternative forgone. It is not recorded in the books but matters in decisions."
+  - topic_id: de95c599-afb6-74c2-8aad-fe3086f5bee6
+    difficulty: 3
+    stem: "A segment of a business whose manager is responsible for costs, revenues and the capital invested in it is a:"
+    options:
+      - { id: a, text: "Cost centre" }
+      - { id: b, text: "Revenue centre" }
+      - { id: c, text: "Profit centre" }
+      - { id: d, text: "Investment centre" }
+    correct: d
+    explanation: "An investment centre adds responsibility for capital employed to the cost and revenue responsibility of a profit centre, so it is judged on measures like return on investment."
+  - topic_id: de95c599-afb6-74c2-8aad-fe3086f5bee6
+    difficulty: 2
+    stem: "Telephone charges made up of a fixed monthly rental plus a charge per call are an example of:"
+    options:
+      - { id: a, text: "A fixed cost" }
+      - { id: b, text: "A semi-variable cost" }
+      - { id: c, text: "A variable cost" }
+      - { id: d, text: "A sunk cost" }
+    correct: b
+    explanation: "The rental part is fixed and the per-call part varies with use, so the total is semi-variable."
+  - topic_id: de95c599-afb6-74c2-8aad-fe3086f5bee6
+    difficulty: 3
+    stem: "Direct material ₹50,000, direct labour ₹30,000, direct expenses ₹5,000 and factory overheads ₹15,000 (no work-in-progress). The works cost is:"
+    options:
+      - { id: a, text: "₹85,000" }
+      - { id: b, text: "₹80,000" }
+      - { id: c, text: "₹1,00,000" }
+      - { id: d, text: "₹95,000" }
+    correct: c
+    explanation: "Prime cost = ₹50,000 + ₹30,000 + ₹5,000 = ₹85,000. Works cost = prime cost + factory overheads = ₹85,000 + ₹15,000 = ₹1,00,000."
+  - topic_id: de95c599-afb6-74c2-8aad-fe3086f5bee6
+    difficulty: 4
+    stem: "Direct material ₹40,000, direct labour ₹25,000 and production overheads ₹20,000. There are no direct expenses and no work-in-progress. The conversion cost is:"
+    options:
+      - { id: a, text: "₹65,000" }
+      - { id: b, text: "₹60,000" }
+      - { id: c, text: "₹85,000" }
+      - { id: d, text: "₹45,000" }
+    correct: d
+    explanation: "Conversion cost is the cost of turning material into product: direct labour plus production overheads = ₹25,000 + ₹20,000 = ₹45,000. Direct material is excluded."
+  - topic_id: de95c599-afb6-74c2-8aad-fe3086f5bee6
+    difficulty: 2
+    stem: "Costs that a manager can influence at a given level of authority within a given period are called:"
+    options:
+      - { id: a, text: "Controllable costs" }
+      - { id: b, text: "Uncontrollable costs" }
+      - { id: c, text: "Sunk costs" }
+      - { id: d, text: "Committed costs" }
+    correct: a
+    explanation: "Controllable costs are those a particular manager can regulate, so responsibility reports hold managers accountable only for them."
+  - topic_id: 4b59886b-b8e0-7bbb-8fb4-c32d5e5b1e6a
+    difficulty: 1
+    stem: "An audit of financial statements gives what level of assurance?"
+    options:
+      - { id: a, text: "Reasonable assurance" }
+      - { id: b, text: "Absolute assurance" }
+      - { id: c, text: "Limited assurance" }
+      - { id: d, text: "No assurance" }
+    correct: a
+    explanation: "SA 200 says an audit gives reasonable assurance, a high but not absolute level, because of the inherent limitations of an audit. Limited assurance is given in a review."
+  - topic_id: 4b59886b-b8e0-7bbb-8fb4-c32d5e5b1e6a
+    difficulty: 2
+    stem: "Which Standard on Auditing deals with the overall objectives of the independent auditor?"
+    options:
+      - { id: a, text: "SA 230" }
+      - { id: b, text: "SA 315" }
+      - { id: c, text: "SA 200" }
+      - { id: d, text: "SA 700" }
+    correct: c
+    explanation: "SA 200 sets out the overall objectives of the auditor and the conduct of an audit in accordance with SAs. SA 230 covers documentation and SA 700 covers the audit report."
+  - topic_id: 4b59886b-b8e0-7bbb-8fb4-c32d5e5b1e6a
+    difficulty: 2
+    stem: "An attitude that includes a questioning mind and a critical assessment of audit evidence is called:"
+    options:
+      - { id: a, text: "Professional judgment" }
+      - { id: b, text: "Professional skepticism" }
+      - { id: c, text: "Independence of mind" }
+      - { id: d, text: "Due professional care" }
+    correct: b
+    explanation: "SA 200 defines professional skepticism as an attitude with a questioning mind, alertness to possible misstatement and critical assessment of evidence."
+  - topic_id: 4b59886b-b8e0-7bbb-8fb4-c32d5e5b1e6a
+    difficulty: 4
+    stem: "Which of the following is an inherent limitation of an audit?"
+    options:
+      - { id: a, text: "The auditor is not independent of management" }
+      - { id: b, text: "Audit evidence is never relevant" }
+      - { id: c, text: "The auditor checks every single transaction" }
+      - { id: d, text: "Most audit evidence is persuasive rather than conclusive" }
+    correct: d
+    explanation: "SA 200 lists inherent limitations, including that most audit evidence is persuasive rather than conclusive. Lack of independence is a breach of ethics, not an inherent limitation."
+  - topic_id: 4b59886b-b8e0-7bbb-8fb4-c32d5e5b1e6a
+    difficulty: 3
+    stem: "Under SA 210, the auditor agrees the terms of the audit engagement with:"
+    options:
+      - { id: a, text: "The statutory regulator" }
+      - { id: b, text: "Each shareholder individually" }
+      - { id: c, text: "Management or those charged with governance, as appropriate" }
+      - { id: d, text: "The previous auditor" }
+    correct: c
+    explanation: "SA 210 requires the terms to be agreed with management or those charged with governance, usually recorded in an audit engagement letter."
+  - topic_id: 4b59886b-b8e0-7bbb-8fb4-c32d5e5b1e6a
+    difficulty: 3
+    stem: "The primary responsibility for preventing and detecting fraud rests with:"
+    options:
+      - { id: a, text: "Those charged with governance and the management" }
+      - { id: b, text: "The statutory auditor" }
+      - { id: c, text: "The internal auditor alone" }
+      - { id: d, text: "The Registrar of Companies" }
+    correct: a
+    explanation: "SA 240 places the primary responsibility for prevention and detection of fraud on those charged with governance and management. The auditor seeks reasonable assurance that the statements are free of material misstatement."
+  - topic_id: 4b59886b-b8e0-7bbb-8fb4-c32d5e5b1e6a
+    difficulty: 2
+    stem: "Responsibility for preparing the financial statements in accordance with the applicable framework lies with:"
+    options:
+      - { id: a, text: "The statutory auditor" }
+      - { id: b, text: "The tax auditor" }
+      - { id: c, text: "The Institute of Chartered Accountants of India" }
+      - { id: d, text: "The management of the entity" }
+    correct: d
+    explanation: "Management prepares the financial statements. The auditor's job is to express an opinion on them, and the audit does not relieve management of its responsibility."
+  - topic_id: 4b59886b-b8e0-7bbb-8fb4-c32d5e5b1e6a
+    difficulty: 2
+    stem: "The auditor's opinion states whether the financial statements are prepared, in all material respects, in accordance with:"
+    options:
+      - { id: a, text: "The tax laws only" }
+      - { id: b, text: "The applicable financial reporting framework" }
+      - { id: c, text: "Management's budgets" }
+      - { id: d, text: "Common industry practice" }
+    correct: b
+    explanation: "The purpose of an audit is an opinion on whether the statements follow the applicable financial reporting framework, such as the AS or Ind AS framework with the Companies Act."
+  - topic_id: 4b59886b-b8e0-7bbb-8fb4-c32d5e5b1e6a
+    difficulty: 3
+    stem: "Which of the following is a precondition for an audit under SA 210?"
+    options:
+      - { id: a, text: "Management accepts responsibility for internal control needed to prepare the statements" }
+      - { id: b, text: "The auditor has audited the entity before" }
+      - { id: c, text: "The entity has earned a profit for the year" }
+      - { id: d, text: "All the entity's transactions are in cash" }
+    correct: a
+    explanation: "SA 210 requires an acceptable framework and management's agreement that it is responsible for the statements, for internal control and for giving the auditor access."
+  - topic_id: 4b59886b-b8e0-7bbb-8fb4-c32d5e5b1e6a
+    difficulty: 3
+    stem: "Under the concept of materiality in SA 320, the auditor is mainly concerned with misstatements that:"
+    options:
+      - { id: a, text: "Are below the clearly trivial threshold" }
+      - { id: b, text: "Relate only to cash balances" }
+      - { id: c, text: "Are made by junior accounts staff" }
+      - { id: d, text: "Could reasonably influence the economic decisions of users" }
+    correct: d
+    explanation: "A misstatement is material if, alone or with others, it could reasonably be expected to influence the economic decisions users take on the basis of the financial statements."
+  - topic_id: 4b59886b-b8e0-7bbb-8fb4-c32d5e5b1e6a
+    difficulty: 3
+    stem: "Which Standard on Auditing deals with forming an opinion and reporting on financial statements?"
+    options:
+      - { id: a, text: "SA 705" }
+      - { id: b, text: "SA 706" }
+      - { id: c, text: "SA 700" }
+      - { id: d, text: "SA 701" }
+    correct: c
+    explanation: "SA 700 covers forming the opinion and the form of the report. SA 705 covers modified opinions, SA 706 emphasis of matter and SA 701 key audit matters."
+  - topic_id: 4b59886b-b8e0-7bbb-8fb4-c32d5e5b1e6a
+    difficulty: 3
+    stem: "Audit risk is the risk of giving an inappropriate opinion when the financial statements are materially misstated. It is a function of:"
+    options:
+      - { id: a, text: "Inherent risk and business risk only" }
+      - { id: b, text: "The risks of material misstatement and detection risk" }
+      - { id: c, text: "Sampling risk alone" }
+      - { id: d, text: "Control risk and engagement risk" }
+    correct: b
+    explanation: "SA 200 explains audit risk as a function of the risks of material misstatement (inherent and control risk) and detection risk."
+  - topic_id: 2ba37e2e-9cc6-78e4-86f8-098b909d28ab
+    difficulty: 1
+    stem: "₹10,000 is invested at 10% per annum compound interest for 2 years. The amount at the end is:"
+    options:
+      - { id: a, text: "₹12,000" }
+      - { id: b, text: "₹12,100" }
+      - { id: c, text: "₹12,210" }
+      - { id: d, text: "₹11,000" }
+    correct: b
+    explanation: "FV = 10,000 × (1.10)² = 10,000 × 1.21 = ₹12,100. ₹12,000 would be simple interest."
+  - topic_id: 2ba37e2e-9cc6-78e4-86f8-098b909d28ab
+    difficulty: 2
+    stem: "The present value of ₹1,21,000 receivable after 2 years, at a discount rate of 10% per annum, is:"
+    options:
+      - { id: a, text: "₹1,10,000" }
+      - { id: b, text: "₹1,08,900" }
+      - { id: c, text: "₹96,800" }
+      - { id: d, text: "₹1,00,000" }
+    correct: d
+    explanation: "PV = 1,21,000 ÷ (1.10)² = 1,21,000 ÷ 1.21 = ₹1,00,000."
+  - topic_id: 2ba37e2e-9cc6-78e4-86f8-098b909d28ab
+    difficulty: 2
+    stem: "A nominal rate of 10% per annum compounded half-yearly gives an effective annual rate of:"
+    options:
+      - { id: a, text: "10.25%" }
+      - { id: b, text: "10.00%" }
+      - { id: c, text: "10.50%" }
+      - { id: d, text: "5.00%" }
+    correct: a
+    explanation: "Effective rate = (1 + 0.10/2)² − 1 = (1.05)² − 1 = 1.1025 − 1 = 10.25%."
+  - topic_id: 2ba37e2e-9cc6-78e4-86f8-098b909d28ab
+    difficulty: 3
+    stem: "What is the present value of a perpetuity of ₹5,000 per year at a discount rate of 8%?"
+    options:
+      - { id: a, text: "₹40,000" }
+      - { id: b, text: "₹50,000" }
+      - { id: c, text: "₹62,500" }
+      - { id: d, text: "₹54,000" }
+    correct: c
+    explanation: "PV of a perpetuity = annual cash flow ÷ rate = 5,000 ÷ 0.08 = ₹62,500."
+  - topic_id: 2ba37e2e-9cc6-78e4-86f8-098b909d28ab
+    difficulty: 3
+    stem: "₹10,000 is received at the end of each year for 3 years. Using discount factors at 10% of 0.909, 0.826 and 0.751, the present value is:"
+    options:
+      - { id: a, text: "₹30,000" }
+      - { id: b, text: "₹24,860" }
+      - { id: c, text: "₹27,350" }
+      - { id: d, text: "₹33,100" }
+    correct: b
+    explanation: "Annuity factor = 0.909 + 0.826 + 0.751 = 2.486. PV = 10,000 × 2.486 = ₹24,860."
+  - topic_id: 2ba37e2e-9cc6-78e4-86f8-098b909d28ab
+    difficulty: 3
+    stem: "₹10,000 is deposited at the end of each year for 3 years at 10% compound interest. The amount at the end of the third year is:"
+    options:
+      - { id: a, text: "₹30,000" }
+      - { id: b, text: "₹36,410" }
+      - { id: c, text: "₹24,860" }
+      - { id: d, text: "₹33,100" }
+    correct: d
+    explanation: "FV of an ordinary annuity = 10,000 × [(1.1)³ − 1] ÷ 0.1 = 10,000 × 3.31 = ₹33,100. ₹36,410 would apply if deposits were made at the start of each year."
+  - topic_id: 2ba37e2e-9cc6-78e4-86f8-098b909d28ab
+    difficulty: 2
+    stem: "An annuity due differs from an ordinary annuity because its payments are made:"
+    options:
+      - { id: a, text: "At the beginning of each period" }
+      - { id: b, text: "At the end of each period" }
+      - { id: c, text: "Only once, at maturity" }
+      - { id: d, text: "At irregular intervals" }
+    correct: a
+    explanation: "In an annuity due each payment falls at the start of the period, so every payment earns one extra period of interest compared with an ordinary annuity."
+  - topic_id: 2ba37e2e-9cc6-78e4-86f8-098b909d28ab
+    difficulty: 4
+    stem: "A share is expected to pay a dividend of ₹10 next year, growing at 4% a year forever. If the required return is 12%, its value today is:"
+    options:
+      - { id: a, text: "₹83.33" }
+      - { id: b, text: "₹130.00" }
+      - { id: c, text: "₹125.00" }
+      - { id: d, text: "₹100.00" }
+    correct: c
+    explanation: "Value of a growing perpetuity = D1 ÷ (r − g) = 10 ÷ (0.12 − 0.04) = 10 ÷ 0.08 = ₹125."
+  - topic_id: 2ba37e2e-9cc6-78e4-86f8-098b909d28ab
+    difficulty: 2
+    stem: "Using the rule of 72, money invested at 8% per annum compound interest doubles in about:"
+    options:
+      - { id: a, text: "6 years" }
+      - { id: b, text: "12 years" }
+      - { id: c, text: "8 years" }
+      - { id: d, text: "9 years" }
+    correct: d
+    explanation: "Rule of 72: years to double ≈ 72 ÷ interest rate = 72 ÷ 8 = 9 years."
+  - topic_id: 2ba37e2e-9cc6-78e4-86f8-098b909d28ab
+    difficulty: 2
+    stem: "Other things being equal, if the discount rate rises, the present value of a fixed future cash flow:"
+    options:
+      - { id: a, text: "Rises" }
+      - { id: b, text: "Falls" }
+      - { id: c, text: "Stays the same" }
+      - { id: d, text: "Doubles" }
+    correct: b
+    explanation: "PV = FV ÷ (1 + r)ⁿ. A higher r makes the denominator bigger, so the present value falls."
+  - topic_id: 2ba37e2e-9cc6-78e4-86f8-098b909d28ab
+    difficulty: 4
+    stem: "The present value of an ordinary annuity of ₹10,000 a year for 3 years at 10% is ₹24,860. What is the present value of the same payments if they are made at the start of each year?"
+    options:
+      - { id: a, text: "₹24,860" }
+      - { id: b, text: "₹22,600" }
+      - { id: c, text: "₹27,346" }
+      - { id: d, text: "₹33,100" }
+    correct: c
+    explanation: "PV of an annuity due = PV of ordinary annuity × (1 + r) = 24,860 × 1.10 = ₹27,346."
+  - topic_id: 2ba37e2e-9cc6-78e4-86f8-098b909d28ab
+    difficulty: 1
+    stem: "Why does money have time value?"
+    options:
+      - { id: a, text: "Money available now can be invested to earn a return" }
+      - { id: b, text: "Prices of goods always fall over time" }
+      - { id: c, text: "Interest rates are fixed by law" }
+      - { id: d, text: "Future cash is more certain than present cash" }
+    correct: a
+    explanation: "A rupee today can be invested to earn interest, so it is worth more than a rupee received later. Future cash is less certain, not more."

@@ -1,0 +1,30 @@
+{
+  "name": "feed",
+  "summary": "Learners' feed: posts, comments, likes, saves, reposts, follows (plan v2 Phase 2).",
+  "owns": [
+    "Post",
+    "PostComment",
+    "PostLike",
+    "PostSave",
+    "Follow",
+    "PostReaction",
+    "PostUpload",
+    "PostImage",
+    "PostView",
+    "UserSocial",
+    "FollowRequest"
+  ],
+  "responsibilities": [
+    "For you (same exam track) and Mates (people I follow) tabs",
+    "phone, email and off-app handle filter on posts and comments",
+    "reports go to moderation; actioned items disappear",
+    "milestone and study-log posts only from real activity, only when the learner taps share"
+  ],
+  "dependsOn": [
+    "moderation"
+  ],
+  "publishes": [],
+  "buildWeek": 4,
+  "coverageTarget": 80,
+  "founderApprovalRequired": false
+}

@@ -1,0 +1,250 @@
+# TNPSC Group 2A mains reasoning, batch 09 (statement and conclusion, address matching).
+# Written to the focus-exam lesson standard (docs/content/FOCUS_EXAMS.md). In review, not verified.
+review_status: in_review
+source_citation: "HeyMey original lesson written to the focus-exam lesson standard from the government sources in each lesson's references. In review, not yet verified."
+lessons:
+  - topic_id: da63b4a6-96ee-7b32-8061-eb224b940eec
+    title: "Statement and Conclusion"
+    reading_minutes: 10
+    references:
+      - "Tamil Nadu Public Service Commission, Combined Civil Services Examination (Group IIA) mains syllabus, code 583, Government of Tamil Nadu"
+      - "Tamil Nadu Public Service Commission, Group II and IIA preliminary examination syllabus, code 495, Aptitude and Mental Ability, Government of Tamil Nadu"
+      - "Samacheer Kalvi, Mathematics textbooks for Classes 9 and 10 (sets and logical reasoning), Government of Tamil Nadu"
+      - "NCERT Mathematics textbooks, chapters on sets and mathematical reasoning, National Council of Educational Research and Training, Government of India"
+    body: |
+      # Statement and Conclusion
+
+      ## What this topic covers
+
+      This lesson teaches how to decide whether a conclusion follows from given statements. It maps to Topic 21 (Statement and Conclusion) of the reasoning section of the TNPSC Group 2A mains syllabus. Group 2A mains is a descriptive stage, so alongside the multiple-choice skill, this lesson shows how to write a short, structured justification: state the rule, apply it step by step, and give the verdict in one line.
+
+      ## Core ideas
+
+      ### The one rule
+
+      Treat the statements as the whole world. A conclusion is accepted only if it must be true whenever the statements are true. Real-world facts, personal opinion and "probably true" do not count. If a statement looks false in daily life, still take it as true for the question.
+
+      ### The four statement forms
+
+      | Form | Meaning | Reverses to |
+      |---|---|---|
+      | All A are B | A lies completely inside B | Some B are A |
+      | No A is B | A and B have nothing in common | No B is A |
+      | Some A are B | A and B overlap | Some B are A |
+      | Some A are not B | at least one A lies outside B | cannot be reversed |
+
+      Remember: "All A are B" does not give "All B are A". It only gives "Some B are A".
+
+      ### Chaining two statements
+
+      - All A are B, all B are C: all A are C (and some C are A).
+      - All A are B, some B are C: nothing certain about A and C.
+      - Some A are B, all B are C: some A are C.
+      - No A is B, all C are A: no C is B.
+      - Some A are B, no B is C: some A are not C.
+      - Two negative statements, or two "some" statements, give no certain conclusion about the end terms.
+
+      ### Drawing it
+
+      Draw a circle for each term. A universal statement puts one circle inside another or apart from it. A "some" statement overlaps two circles. A conclusion follows only if it is true in every drawing you can make from the statements. If you can draw one picture where it fails, reject it.
+
+      ### The either-or case
+
+      If neither conclusion follows by itself, and the two conclusions are a contradictory pair, one of them must be true, so the answer is "either I or II". Contradictory pairs on the same two terms are:
+
+      - Some A are B and No A is B.
+      - All A are B and Some A are not B.
+
+      Contrary pairs, such as "All A are B" and "No A is B", can both be false, so they do not make an either-or case.
+
+      ### Conditions in plain language
+
+      - "Only" or "if and only" language: "bonus only to those with full attendance" makes full attendance necessary, not sufficient.
+      - "Every X gets Y": X is sufficient for Y. Someone without Y cannot be an X.
+      - Do not deny the antecedent: "All metals expand" says nothing about non-metals.
+
+      ### Answer-writing guidance for the mains
+
+      Descriptive answers on this topic are short working notes. Use a fixed structure: (1) restate the statements in symbols or in a diagram, (2) apply the reversal or chaining rule you used, (3) check the conclusion in the most unfavourable drawing, (4) write a one-line verdict. Marks go to a clear method, not to a long answer.
+
+      ## Worked examples
+
+      ### Sample 1: simple conversion
+
+      Statement: All pens are books. Conclusion: Some books are pens. **Answer: follows.** An "All A are B" statement converts to "Some B are A".
+
+      ### Sample 2: chain
+
+      Statements: All roses are flowers. All flowers are plants. Conclusions: I. All roses are plants. II. Some plants are roses. **Answer: both follow.** The chain gives I, and conversion gives II.
+
+      ### Sample 3: wrong reversal
+
+      Statements: Some pencils are erasers. All erasers are bags. I. Some pencils are bags. II. All bags are erasers. **Answer: only I.** II reverses a universal statement wrongly.
+
+      ### Sample 4: either-or
+
+      Statements: All lions are animals. All tigers are animals. I. Some lions are tigers. II. No lion is a tiger. **Answer: either I or II.** Neither is forced, but the pair is contradictory.
+
+      ### Sample 5: necessary condition
+
+      Statement: Only trained pilots can fly this aircraft. Anil is flying it. Conclusion: Anil is trained. **Answer: follows.** Training is a necessary condition.
+
+      ### Sample 6: contrary pair trap
+
+      Statements: All teachers are readers. Some readers are writers. I. All teachers are writers. II. No teacher is a writer. **Answer: neither.** The pair is contrary, so the either-or case does not apply.
+
+      ### Sample 7: longer chain
+
+      Statements: Some nurses are women. Some women are teachers. All teachers are graduates. I. Some women are graduates. II. Some nurses are graduates. **Answer: only I.** The two "some" statements cannot be joined.
+
+      ## Common traps
+
+      - Using real-world knowledge to accept or reject a conclusion.
+      - Reversing "All A are B" into "All B are A".
+      - Joining two "some" statements, or two negatives, to get a certain link.
+      - Applying the either-or rule to a contrary pair, such as "All" against "No".
+      - Reading "only" as sufficient when it means necessary.
+      - Denying the antecedent: concluding something about non-members of a class from a rule about members.
+
+      ## How it is asked
+
+      - Two or three statements with two conclusions and the standard five options.
+      - Statements in everyday words (pens, books, doctors) with a wrong real-world fact on purpose.
+      - Condition statements using "only" and "every".
+      - Longer chains of four statements.
+      - Either-or items where neither conclusion follows alone.
+
+      ## Quick revision
+
+      - Treat statements as the whole world; accept only what is forced.
+      - All A are B gives Some B are A, not All B are A.
+      - Some A are B and No A is B reverse simply; Some A are not B does not reverse.
+      - Two "some" or two negative statements give no certain end link.
+      - Either-or needs a contradictory pair with neither following alone.
+      - Draw circles and test the worst case.
+
+      ## Exam tip
+
+      > **Exam tip:** Check each conclusion on its own, then look at both together only for the either-or case, which is the last thing to test, not the first.
+
+  - topic_id: c2aae6b0-c6bc-7c4a-8555-01ae84ada106
+    title: "Address Matching"
+    reading_minutes: 10
+    references:
+      - "Tamil Nadu Public Service Commission, Combined Civil Services Examination (Group IIA) mains syllabus, code 583, Government of Tamil Nadu"
+      - "Tamil Nadu Public Service Commission, Group II and IIA preliminary examination syllabus, code 495, Aptitude and Mental Ability, Government of Tamil Nadu"
+      - "India Post, Department of Posts, Ministry of Communications, Government of India, notes on the Postal Index Number (PIN) code system"
+    body: |
+      # Address Matching
+
+      ## What this topic covers
+
+      This lesson teaches the clerical skill of comparing two addresses and deciding whether they are the same, where they differ and how many pairs match. It maps to Topic 22 (Address Matching) in the reasoning section of the TNPSC Group 2A mains syllabus. Group 2A mains is descriptive, so the lesson also shows how to present a checking method in a few clear lines: the order of fields, how differences are counted and how the final count is reported.
+
+      ## Core ideas
+
+      ### What is being tested
+
+      Address matching tests accuracy and speed in checking text and numbers. Typical tasks are: say whether two addresses are identical, name the field that differs, count the matching or mismatching pairs in a list, pick the exact copy of a model, and find the odd one out.
+
+      ### The fields of an address
+
+      Read an address in a fixed order: house or flat number, building or house name, street, locality, city or town, PIN code. In a six-digit PIN code the first digit shows the postal zone, the first two digits the sub-region, the first three digits the sorting district and the last three digits the delivery post office. Two addresses that share the first three digits belong to the same sorting district but not necessarily the same post office.
+
+      ### A reliable checking routine
+
+      1. Check the PIN code length: it must have six digits.
+      2. Compare the house number digit by digit. Notice swaps such as 112 and 121, and letters such as 12-B and 12-D.
+      3. Compare the street, then the locality, letter by letter for long names.
+      4. Compare the city and the PIN code last.
+      5. Count differences by field unless the question says by character.
+
+      ### Kinds of mismatch to expect
+
+      | Kind | Example |
+      |---|---|
+      | Swapped digits | 632001 and 632010 |
+      | One changed digit | 612001 and 612101 |
+      | Changed letter in a number | 12-B and 12-D |
+      | Spelling change | Karaikudi and Karaikkudi |
+      | Missing plural or word ending | Apartment and Apartments |
+      | Different town | Salem and Erode |
+      | Abbreviation | Rd. and Road |
+
+      ### Rules to read first
+
+      Before starting, read the question for three things: whether punctuation, spaces and capitals matter, whether abbreviations count as a match, and whether it asks for matching or mismatching pairs. Standard short forms are Rd. for Road, St. for Street, Opp. for Opposite, Nr. for Near and Govt. for Government.
+
+      ### Counting method
+
+      Make a tally as you go. For pair counts, write M or X beside each pair, then count. For field differences, count each field once, even if several characters inside it differ, unless the question asks for characters.
+
+      ### Logic on top of matching
+
+      Some items use reasoning: if A and B differ in at most one field and B and C differ in at most one field, then A and C differ in at most two fields. For speed items, use rate x time and then take a percentage of the total.
+
+      ### Answer-writing guidance for the mains
+
+      For a descriptive question on a checking method, write: purpose, the fixed order of fields, the common error types, how to count, and a short example. Keep each point to one line.
+
+      ## Worked examples
+
+      ### Sample 1: identical or not
+
+      A: 45, Nehru Street, Madurai 625001. B: 45, Nehru Street, Madurai 625001. **Answer:** identical, as every field matches.
+
+      ### Sample 2: find the field
+
+      A: 27, Rose Lane, Erode 638001. B: 27, Rose Lane, Erode 638010. **Answer:** only the PIN code differs, by a swap of the last two digits.
+
+      ### Sample 3: count identical pairs
+
+      Pairs: (1) 8/21, Mill Road, Salem 636001 twice; (2) 5, Lake View, Vellore 632001 and 632011; (3) 17, Temple Street, Trichy 620002 twice. **Answer:** pairs 1 and 3 match, so 2 pairs are identical.
+
+      ### Sample 4: odd one out
+
+      Four addresses are the same except that the third has PIN 612101 where the others have 612001. **Answer:** the third is the odd one.
+
+      ### Sample 5: position-wise count
+
+      PINs 605602 and 605206 differ at the fourth place (6 against 2) and at the sixth place (2 against 6). **Answer:** 2 positions.
+
+      ### Sample 6: rate calculation
+
+      A clerk checks 8 pairs a minute for 20 minutes and gets 5 percent wrong. Total = 160, wrong = 8, correct = **152**.
+
+      ### Sample 7: at least how many fields match
+
+      A and B match in 3 of 4 fields; B and C match in 3 of 4. A and C differ in at most 2 fields, so they match in at least **2**.
+
+      ## Common traps
+
+      - Reading the whole line quickly and missing a swapped pair of digits.
+      - Stopping at the first match of the opening words and not reading to the end.
+      - Counting matching pairs when the question asks for mismatching pairs.
+      - Treating Rd. and Road as different when abbreviations are allowed, or as the same when they are not.
+      - Counting characters when the question asks for fields, or the reverse.
+      - Forgetting that a one-letter spelling change in a name is a real mismatch.
+
+      ## How it is asked
+
+      - Two addresses, with a question on whether they match or which part differs.
+      - A list of pairs, with a count of identical or non-identical pairs.
+      - A model address with four options, one an exact copy.
+      - Four addresses with one odd one out.
+      - Character-level comparison of codes or PINs.
+      - Speed and accuracy calculations on a checking task.
+
+      ## Quick revision
+
+      - A PIN has six digits; the first three show the sorting district.
+      - Check in fixed order: number, name, street, locality, city, PIN.
+      - Watch for swaps, one changed digit and spelling changes.
+      - Read the instruction on punctuation and abbreviations first.
+      - Tally pair by pair, and match the count to the question's wording.
+      - Fields differ if any character in them differs.
+
+      ## Exam tip
+
+      > **Exam tip:** Check the PIN code and the house number first, as most designed mismatches hide in the digits; the long names usually differ by one letter at most, so scan them second.
+

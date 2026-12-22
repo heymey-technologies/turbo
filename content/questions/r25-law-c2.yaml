@@ -1,0 +1,787 @@
+set: r25-law-c2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 1769342d-e197-7c48-8884-44cc5e3af627
+    difficulty: 1
+    stem: "The Specific Relief Act in force was enacted in"
+    options:
+      - { id: a, text: "1963" }
+      - { id: b, text: "1872" }
+      - { id: c, text: "1908" }
+      - { id: d, text: "1882" }
+    correct: a
+    explanation: "It replaced the Act of 1877."
+  - topic_id: 1769342d-e197-7c48-8884-44cc5e3af627
+    difficulty: 2
+    stem: "Specific performance means"
+    options:
+      - { id: a, text: "Paying only nominal damages" }
+      - { id: b, text: "Cancelling every contract" }
+      - { id: c, text: "Compelling a party to perform the contract" }
+      - { id: d, text: "Punishing the defaulter" }
+    correct: c
+    explanation: "The court orders the promised performance."
+  - topic_id: 1769342d-e197-7c48-8884-44cc5e3af627
+    difficulty: 3
+    stem: "After the 2018 amendment, specific performance of a contract is"
+    options:
+      - { id: a, text: "Granted only when damages are inadequate" }
+      - { id: b, text: "To be enforced by the court, subject to the statutory exceptions" }
+      - { id: c, text: "Never granted" }
+      - { id: d, text: "Available only for movables" }
+    correct: b
+    explanation: "The amended Section 10 removed the earlier discretionary approach."
+  - topic_id: 1769342d-e197-7c48-8884-44cc5e3af627
+    difficulty: 3
+    stem: "The 2018 amendment introduced which remedy in Section 20?"
+    options:
+      - { id: a, text: "Imprisonment" }
+      - { id: b, text: "Compulsory arbitration" }
+      - { id: c, text: "Penal damages" }
+      - { id: d, text: "Substituted performance" }
+    correct: d
+    explanation: "The aggrieved party may get performance through a third party and recover costs."
+  - topic_id: 1769342d-e197-7c48-8884-44cc5e3af627
+    difficulty: 3
+    stem: "A person dispossessed of immovable property without consent and otherwise than by law may sue under"
+    options:
+      - { id: a, text: "Section 34" }
+      - { id: b, text: "Section 38" }
+      - { id: c, text: "Section 6" }
+      - { id: d, text: "Section 41" }
+    correct: c
+    explanation: "The suit must be brought within six months."
+  - topic_id: 1769342d-e197-7c48-8884-44cc5e3af627
+    difficulty: 3
+    stem: "The period for a suit under Section 6 is"
+    options:
+      - { id: a, text: "Six months from dispossession" }
+      - { id: b, text: "One year from dispossession" }
+      - { id: c, text: "Three years" }
+      - { id: d, text: "Twelve years" }
+    correct: a
+    explanation: "It is a summary possessory remedy."
+  - topic_id: 1769342d-e197-7c48-8884-44cc5e3af627
+    difficulty: 3
+    stem: "Declaratory decrees are provided in"
+    options:
+      - { id: a, text: "Section 5" }
+      - { id: b, text: "Section 31" }
+      - { id: c, text: "Section 39" }
+      - { id: d, text: "Section 34" }
+    correct: d
+    explanation: "A person entitled to a legal character or right may seek a declaration."
+  - topic_id: 1769342d-e197-7c48-8884-44cc5e3af627
+    difficulty: 3
+    stem: "A perpetual injunction is granted"
+    options:
+      - { id: a, text: "By police order" }
+      - { id: b, text: "By decree after hearing on the merits" }
+      - { id: c, text: "Only before the suit is filed" }
+      - { id: d, text: "By the Registrar" }
+    correct: b
+    explanation: "Temporary injunctions are regulated by the CPC."
+  - topic_id: 1769342d-e197-7c48-8884-44cc5e3af627
+    difficulty: 3
+    stem: "Mandatory injunctions are provided in"
+    options:
+      - { id: a, text: "Section 39" }
+      - { id: b, text: "Section 36" }
+      - { id: c, text: "Section 37" }
+      - { id: d, text: "Section 42" }
+    correct: a
+    explanation: "They compel an act to prevent breach of an obligation."
+  - topic_id: 1769342d-e197-7c48-8884-44cc5e3af627
+    difficulty: 4
+    stem: "Which contract cannot be specifically enforced?"
+    options:
+      - { id: a, text: "One to transfer a particular plot" }
+      - { id: b, text: "One for a rare article" }
+      - { id: c, text: "One dependent on the personal qualifications of a party" }
+      - { id: d, text: "One to execute a sale deed" }
+    correct: c
+    explanation: "Section 14 excludes contracts depending on personal qualifications."
+  - topic_id: 2d92418b-36c1-7cb7-81ea-b2872b0a01d0
+    difficulty: 1
+    stem: "The Limitation Act currently in force is of"
+    options:
+      - { id: a, text: "1908" }
+      - { id: b, text: "1963" }
+      - { id: c, text: "1872" }
+      - { id: d, text: "1999" }
+    correct: b
+    explanation: "The 1963 Act replaced that of 1908."
+  - topic_id: 2d92418b-36c1-7cb7-81ea-b2872b0a01d0
+    difficulty: 2
+    stem: "Under Section 3, a suit filed after the prescribed period is"
+    options:
+      - { id: a, text: "Admitted without question" }
+      - { id: b, text: "Decided only if the defendant objects" }
+      - { id: c, text: "Transferred to a tribunal" }
+      - { id: d, text: "To be dismissed even if limitation is not pleaded as a defence" }
+    correct: d
+    explanation: "The court must apply limitation on its own, subject to Sections 4 to 24."
+  - topic_id: 2d92418b-36c1-7cb7-81ea-b2872b0a01d0
+    difficulty: 3
+    stem: "Condonation of delay for sufficient cause is under"
+    options:
+      - { id: a, text: "Section 14" }
+      - { id: b, text: "Section 18" }
+      - { id: c, text: "Section 5" }
+      - { id: d, text: "Section 27" }
+    correct: c
+    explanation: "Section 5 covers appeals and applications."
+  - topic_id: 2d92418b-36c1-7cb7-81ea-b2872b0a01d0
+    difficulty: 3
+    stem: "Section 5 does NOT apply to"
+    options:
+      - { id: a, text: "Suits" }
+      - { id: b, text: "Appeals" }
+      - { id: c, text: "Applications under various Acts generally" }
+      - { id: d, text: "Revision applications" }
+    correct: a
+    explanation: "Delay in filing a suit cannot be condoned under it."
+  - topic_id: 2d92418b-36c1-7cb7-81ea-b2872b0a01d0
+    difficulty: 3
+    stem: "If the court is closed on the day limitation expires, the suit may be filed"
+    options:
+      - { id: a, text: "Never" }
+      - { id: b, text: "Within one year" }
+      - { id: c, text: "Within thirty days of reopening" }
+      - { id: d, text: "On the day the court reopens" }
+    correct: d
+    explanation: "Section 4 of the Limitation Act, 1963 allows the suit to be instituted on the day the court reopens when the prescribed period expires on a day the court is closed."
+  - topic_id: 2d92418b-36c1-7cb7-81ea-b2872b0a01d0
+    difficulty: 3
+    stem: "A written and signed acknowledgment made before expiry of the period"
+    options:
+      - { id: a, text: "Ends the right" }
+      - { id: b, text: "Gives a fresh period of limitation" }
+      - { id: c, text: "Has no effect" }
+      - { id: d, text: "Converts the debt into a gift" }
+    correct: b
+    explanation: "Under Section 18 of the Limitation Act, a written and signed acknowledgment of liability made before the period expires gives a fresh period of limitation from the date of acknowledgment."
+  - topic_id: 2d92418b-36c1-7cb7-81ea-b2872b0a01d0
+    difficulty: 3
+    stem: "Time spent bona fide in a court without jurisdiction may be excluded under"
+    options:
+      - { id: a, text: "Section 14" }
+      - { id: b, text: "Section 12" }
+      - { id: c, text: "Section 22" }
+      - { id: d, text: "Section 25" }
+    correct: a
+    explanation: "The proceeding must be pursued with due diligence and good faith."
+  - topic_id: 2d92418b-36c1-7cb7-81ea-b2872b0a01d0
+    difficulty: 4
+    stem: "The period for a suit for possession of immovable property based on title is generally"
+    options:
+      - { id: a, text: "3 years" }
+      - { id: b, text: "1 year" }
+      - { id: c, text: "12 years" }
+      - { id: d, text: "30 years" }
+    correct: c
+    explanation: "Article 65 gives twelve years from when possession becomes adverse."
+  - topic_id: 2d92418b-36c1-7cb7-81ea-b2872b0a01d0
+    difficulty: 3
+    stem: "The usual period for a suit for money lent is"
+    options:
+      - { id: a, text: "One year" }
+      - { id: b, text: "Three years" }
+      - { id: c, text: "Six years" }
+      - { id: d, text: "Twelve years" }
+    correct: b
+    explanation: "Contract money claims generally carry three years."
+  - topic_id: 2d92418b-36c1-7cb7-81ea-b2872b0a01d0
+    difficulty: 5
+    stem: "Which provision extinguishes the right to property when the period for a possession suit ends?"
+    options:
+      - { id: a, text: "Section 3" }
+      - { id: b, text: "Section 9" }
+      - { id: c, text: "Section 29" }
+      - { id: d, text: "Section 27" }
+    correct: d
+    explanation: "It is an exception to the rule that limitation bars only the remedy."
+  - topic_id: 8ca3f489-98d8-7223-86ba-5739b2dab930
+    difficulty: 1
+    stem: "The Hindu Marriage Act was passed in"
+    options:
+      - { id: a, text: "1937" }
+      - { id: b, text: "1956" }
+      - { id: c, text: "1955" }
+      - { id: d, text: "1986" }
+    correct: c
+    explanation: "The Act is of 1955."
+  - topic_id: 8ca3f489-98d8-7223-86ba-5739b2dab930
+    difficulty: 2
+    stem: "Under the Hindu Marriage Act, the minimum ages for bridegroom and bride are"
+    options:
+      - { id: a, text: "21 and 18" }
+      - { id: b, text: "18 and 18" }
+      - { id: c, text: "21 and 21" }
+      - { id: d, text: "25 and 21" }
+    correct: a
+    explanation: "These are conditions under Section 5 as the law stands."
+  - topic_id: 8ca3f489-98d8-7223-86ba-5739b2dab930
+    difficulty: 2
+    stem: "Restitution of conjugal rights under the Hindu Marriage Act is in"
+    options:
+      - { id: a, text: "Section 10" }
+      - { id: b, text: "Section 11" }
+      - { id: c, text: "Section 13" }
+      - { id: d, text: "Section 9" }
+    correct: d
+    explanation: "10 is judicial separation, 11 void marriages and 13 divorce."
+  - topic_id: 8ca3f489-98d8-7223-86ba-5739b2dab930
+    difficulty: 3
+    stem: "Divorce by mutual consent under the Hindu Marriage Act is in"
+    options:
+      - { id: a, text: "Section 12" }
+      - { id: b, text: "Section 13B" }
+      - { id: c, text: "Section 13A" }
+      - { id: d, text: "Section 24" }
+    correct: b
+    explanation: "It requires, among other things, living separately for a year or more."
+  - topic_id: 8ca3f489-98d8-7223-86ba-5739b2dab930
+    difficulty: 3
+    stem: "The 2005 amendment to the Hindu Succession Act gave daughters"
+    options:
+      - { id: a, text: "Coparcenary rights by birth like sons" }
+      - { id: b, text: "Only maintenance" }
+      - { id: c, text: "No share in joint family property" }
+      - { id: d, text: "A life interest only" }
+    correct: a
+    explanation: "Section 6 was substituted."
+  - topic_id: 8ca3f489-98d8-7223-86ba-5739b2dab930
+    difficulty: 3
+    stem: "The Hindu Adoptions and Maintenance Act was enacted in"
+    options:
+      - { id: a, text: "1955" }
+      - { id: b, text: "1961" }
+      - { id: c, text: "1956" }
+      - { id: d, text: "1937" }
+    correct: c
+    explanation: "It is one of the 1956 Hindu law statutes."
+  - topic_id: 8ca3f489-98d8-7223-86ba-5739b2dab930
+    difficulty: 2
+    stem: "In Muslim law, 'mahr' (dower) is"
+    options:
+      - { id: a, text: "A payment by the wife's father to the husband" }
+      - { id: b, text: "A sum or property payable by the husband to the wife" }
+      - { id: c, text: "A court fee" }
+      - { id: d, text: "A share in inheritance only" }
+    correct: b
+    explanation: "It is an obligation arising from the marriage."
+  - topic_id: 8ca3f489-98d8-7223-86ba-5739b2dab930
+    difficulty: 3
+    stem: "Divorce initiated by the wife by returning dower or giving consideration, with the husband's agreement, is"
+    options:
+      - { id: a, text: "Talaq-e-tafweez" }
+      - { id: b, text: "Ila" }
+      - { id: c, text: "Zihar" }
+      - { id: d, text: "Khula" }
+    correct: d
+    explanation: "Mubarat is by mutual aversion; khula arises at the wife's instance."
+  - topic_id: 8ca3f489-98d8-7223-86ba-5739b2dab930
+    difficulty: 3
+    stem: "In Muslim law, a will in favour of a non-heir is generally limited to"
+    options:
+      - { id: a, text: "One half" }
+      - { id: b, text: "The whole estate" }
+      - { id: c, text: "One third of the estate without the heirs' consent" }
+      - { id: d, text: "One fourth" }
+    correct: c
+    explanation: "The bequeathable third is a settled rule."
+  - topic_id: 8ca3f489-98d8-7223-86ba-5739b2dab930
+    difficulty: 4
+    stem: "In Shayara Bano v Union of India (2017), the Supreme Court set aside"
+    options:
+      - { id: a, text: "Instant triple talaq (talaq-e-biddat)" }
+      - { id: b, text: "Khula" }
+      - { id: c, text: "Dower" }
+      - { id: d, text: "Iddat" }
+    correct: a
+    explanation: "Parliament later enacted the 2019 Act on the subject."
+  - topic_id: c158fcb9-55a5-7a4c-8dc2-1615d0a57c4f
+    difficulty: 1
+    stem: "The final part of a judgment should state"
+    options:
+      - { id: a, text: "The judge's family details" }
+      - { id: b, text: "Advertisements" }
+      - { id: c, text: "Only the arguments of one side" }
+      - { id: d, text: "The operative order or relief" }
+    correct: d
+    explanation: "Parties must know exactly what is decided."
+  - topic_id: c158fcb9-55a5-7a4c-8dc2-1615d0a57c4f
+    difficulty: 2
+    stem: "Issues in a civil judgment are"
+    options:
+      - { id: a, text: "Court fees paid" }
+      - { id: b, text: "Points in dispute that need decision" }
+      - { id: c, text: "Names of clerks" }
+      - { id: d, text: "Dates of holidays" }
+    correct: b
+    explanation: "Findings are recorded issue by issue."
+  - topic_id: c158fcb9-55a5-7a4c-8dc2-1615d0a57c4f
+    difficulty: 2
+    stem: "Order XX Rule 4(2) CPC requires judgments of courts other than Small Causes to contain"
+    options:
+      - { id: a, text: "A concise statement of the case, points for determination, decision and reasons" }
+      - { id: b, text: "Only the result" }
+      - { id: c, text: "Only the evidence" }
+      - { id: d, text: "A summary by the police" }
+    correct: a
+    explanation: "These are the essential contents."
+  - topic_id: c158fcb9-55a5-7a4c-8dc2-1615d0a57c4f
+    difficulty: 3
+    stem: "A 'speaking order' is one that"
+    options:
+      - { id: a, text: "Is delivered orally only" }
+      - { id: b, text: "Is never written" }
+      - { id: c, text: "Gives reasons" }
+      - { id: d, text: "Names no parties" }
+    correct: c
+    explanation: "Reasons show application of mind and permit appeal."
+  - topic_id: c158fcb9-55a5-7a4c-8dc2-1615d0a57c4f
+    difficulty: 3
+    stem: "Under Order XX Rule 5 CPC, where issues are framed the court should ordinarily"
+    options:
+      - { id: a, text: "Decide only the first issue" }
+      - { id: b, text: "State its finding with reasons on each issue" }
+      - { id: c, text: "Ignore the issues" }
+      - { id: d, text: "Refer them to witnesses" }
+    correct: b
+    explanation: "Each issue needs a finding unless a finding on some is enough to decide the suit."
+  - topic_id: c158fcb9-55a5-7a4c-8dc2-1615d0a57c4f
+    difficulty: 3
+    stem: "Before relying on evidence, a good judgment should"
+    options:
+      - { id: a, text: "Copy it without comment" }
+      - { id: b, text: "Prefer whichever is longer" }
+      - { id: c, text: "Ignore cross-examination" }
+      - { id: d, text: "Appraise its credibility and relevance" }
+    correct: d
+    explanation: "Reasoned appreciation is central."
+  - topic_id: c158fcb9-55a5-7a4c-8dc2-1615d0a57c4f
+    difficulty: 3
+    stem: "In a criminal judgment of conviction, the court must specify"
+    options:
+      - { id: a, text: "Only the complainant's wishes" }
+      - { id: b, text: "Only the investigating officer's name" }
+      - { id: c, text: "The offence, the provision and the punishment" }
+      - { id: d, text: "A civil decree" }
+    correct: c
+    explanation: "The accused must know what he is convicted of."
+  - topic_id: c158fcb9-55a5-7a4c-8dc2-1615d0a57c4f
+    difficulty: 3
+    stem: "Which sequence is most logical?"
+    options:
+      - { id: a, text: "Facts, issues, evidence and arguments, reasons, order" }
+      - { id: b, text: "Order, arguments, facts, issues" }
+      - { id: c, text: "Reasons, order, facts" }
+      - { id: d, text: "Evidence, order, issues, facts" }
+    correct: a
+    explanation: "The structure leads the reader to the result."
+  - topic_id: c158fcb9-55a5-7a4c-8dc2-1615d0a57c4f
+    difficulty: 4
+    stem: "A judge's personal knowledge of disputed facts should"
+    options:
+      - { id: a, text: "Decide the case" }
+      - { id: b, text: "Be preferred to witnesses" }
+      - { id: c, text: "Be used without disclosure" }
+      - { id: d, text: "Not replace evidence on record" }
+    correct: d
+    explanation: "Decisions rest on material proved before the court."
+  - topic_id: c158fcb9-55a5-7a4c-8dc2-1615d0a57c4f
+    difficulty: 4
+    stem: "Costs in a judgment refer to"
+    options:
+      - { id: a, text: "The market price of the suit property" }
+      - { id: b, text: "Expenses of litigation awarded by the court" }
+      - { id: c, text: "A criminal fine in every case" }
+      - { id: d, text: "The judge's salary" }
+    correct: b
+    explanation: "Costs are dealt with in the operative portion."
+  - topic_id: fa213cf0-cead-7e5e-860f-09c20e1fd718
+    difficulty: 1
+    stem: "The first aim of legal translation is to"
+    options:
+      - { id: a, text: "Preserve the meaning and legal effect" }
+      - { id: b, text: "Shorten the text as much as possible" }
+      - { id: c, text: "Improve the argument of one side" }
+      - { id: d, text: "Add the translator's opinion" }
+    correct: a
+    explanation: "Fidelity to meaning comes first."
+  - topic_id: fa213cf0-cead-7e5e-860f-09c20e1fd718
+    difficulty: 2
+    stem: "The language from which a text is translated is the"
+    options:
+      - { id: a, text: "Target language" }
+      - { id: b, text: "Official gazette" }
+      - { id: c, text: "Source language" }
+      - { id: d, text: "Dialect" }
+    correct: c
+    explanation: "The target language is the one translated into."
+  - topic_id: fa213cf0-cead-7e5e-860f-09c20e1fd718
+    difficulty: 2
+    stem: "A legal term of art should be translated by"
+    options:
+      - { id: a, text: "Any everyday word that sounds similar" }
+      - { id: b, text: "The accepted legal equivalent" }
+      - { id: c, text: "Leaving it out" }
+      - { id: d, text: "A slang expression" }
+    correct: b
+    explanation: "Established terminology avoids ambiguity."
+  - topic_id: fa213cf0-cead-7e5e-860f-09c20e1fd718
+    difficulty: 3
+    stem: "The word 'shall' in a statute commonly indicates"
+    options:
+      - { id: a, text: "Mere suggestion in every case" }
+      - { id: b, text: "Past action" }
+      - { id: c, text: "A question" }
+      - { id: d, text: "Obligation" }
+    correct: d
+    explanation: "It is usually mandatory, though context governs."
+  - topic_id: fa213cf0-cead-7e5e-860f-09c20e1fd718
+    difficulty: 3
+    stem: "Names, dates and numbers in a document should be"
+    options:
+      - { id: a, text: "Rounded off" }
+      - { id: b, text: "Changed to suit the target reader" }
+      - { id: c, text: "Reproduced accurately" }
+      - { id: d, text: "Omitted" }
+    correct: c
+    explanation: "Errors in them can change rights."
+  - topic_id: fa213cf0-cead-7e5e-860f-09c20e1fd718
+    difficulty: 3
+    stem: "A word-for-word translation is risky because"
+    options:
+      - { id: a, text: "Idioms and sentence order differ between languages" }
+      - { id: b, text: "It is always too short" }
+      - { id: c, text: "It removes all words" }
+      - { id: d, text: "Courts forbid dictionaries" }
+    correct: a
+    explanation: "Literal rendering can distort meaning."
+  - topic_id: fa213cf0-cead-7e5e-860f-09c20e1fd718
+    difficulty: 3
+    stem: "'Proviso' in a provision is best understood as"
+    options:
+      - { id: a, text: "The title of the Act" }
+      - { id: b, text: "A list of repealed laws" }
+      - { id: c, text: "The signature block" }
+      - { id: d, text: "A clause that qualifies or excepts the main rule" }
+    correct: d
+    explanation: "Translation must keep that limiting force."
+  - topic_id: fa213cf0-cead-7e5e-860f-09c20e1fd718
+    difficulty: 3
+    stem: "If a source sentence is ambiguous, a translator should"
+    options:
+      - { id: a, text: "Choose the meaning that favours a friend" }
+      - { id: b, text: "Flag the ambiguity rather than resolve it silently" }
+      - { id: c, text: "Delete the sentence" }
+      - { id: d, text: "Invent a clearer fact" }
+    correct: b
+    explanation: "The translator should not decide the legal question."
+  - topic_id: fa213cf0-cead-7e5e-860f-09c20e1fd718
+    difficulty: 3
+    stem: "'Ex parte' means"
+    options:
+      - { id: a, text: "In the absence of the other party" }
+      - { id: b, text: "By mutual consent" }
+      - { id: c, text: "After the appeal" }
+      - { id: d, text: "With retrospective effect" }
+    correct: a
+    explanation: "It describes proceedings on one side."
+  - topic_id: fa213cf0-cead-7e5e-860f-09c20e1fd718
+    difficulty: 3
+    stem: "'Bona fide' means"
+    options:
+      - { id: a, text: "Without any evidence" }
+      - { id: b, text: "By force" }
+      - { id: c, text: "In good faith" }
+      - { id: d, text: "Beyond jurisdiction" }
+    correct: c
+    explanation: "It denotes honesty of intention."
+  - topic_id: 9fb87158-c794-7e09-815a-ce72276aed2c
+    difficulty: 2
+    stem: "Which provision of the CPC bars a second suit on a matter finally decided?"
+    options:
+      - { id: a, text: "Section 10" }
+      - { id: b, text: "Section 11" }
+      - { id: c, text: "Section 80" }
+      - { id: d, text: "Order XXXIX" }
+    correct: b
+    explanation: "Section 11 is res judicata."
+  - topic_id: 9fb87158-c794-7e09-815a-ce72276aed2c
+    difficulty: 2
+    stem: "The Fundamental Right protecting against double jeopardy is in"
+    options:
+      - { id: a, text: "Article 20(3)" }
+      - { id: b, text: "Article 21A" }
+      - { id: c, text: "Article 22(1)" }
+      - { id: d, text: "Article 20(2)" }
+    correct: d
+    explanation: "No person shall be prosecuted and punished for the same offence more than once."
+  - topic_id: 9fb87158-c794-7e09-815a-ce72276aed2c
+    difficulty: 2
+    stem: "Article 20(3) protects against"
+    options:
+      - { id: a, text: "Ex post facto penalty" }
+      - { id: b, text: "Preventive detention" }
+      - { id: c, text: "Self-incrimination" }
+      - { id: d, text: "Untouchability" }
+    correct: c
+    explanation: "No accused shall be compelled to be a witness against himself."
+  - topic_id: 9fb87158-c794-7e09-815a-ce72276aed2c
+    difficulty: 3
+    stem: "An agreement to do an impossible act is"
+    options:
+      - { id: a, text: "Void" }
+      - { id: b, text: "Voidable" }
+      - { id: c, text: "Valid" }
+      - { id: d, text: "A contingent contract" }
+    correct: a
+    explanation: "Section 56 of the Contract Act."
+  - topic_id: 9fb87158-c794-7e09-815a-ce72276aed2c
+    difficulty: 3
+    stem: "A, intending to steal, moves B's goods out of B's possession without consent. A has committed"
+    options:
+      - { id: a, text: "Criminal breach of trust" }
+      - { id: b, text: "Cheating" }
+      - { id: c, text: "Mischief" }
+      - { id: d, text: "Theft" }
+    correct: d
+    explanation: "Moving movable property dishonestly out of possession is theft."
+  - topic_id: 9fb87158-c794-7e09-815a-ce72276aed2c
+    difficulty: 3
+    stem: "A cashier entrusted with money dishonestly uses it for himself. The offence is"
+    options:
+      - { id: a, text: "Theft" }
+      - { id: b, text: "Criminal breach of trust" }
+      - { id: c, text: "Extortion" }
+      - { id: d, text: "Robbery" }
+    correct: b
+    explanation: "The money was entrusted to him."
+  - topic_id: 9fb87158-c794-7e09-815a-ce72276aed2c
+    difficulty: 3
+    stem: "The maxim 'nemo judex in causa sua' means"
+    options:
+      - { id: a, text: "No one should be a judge in his own cause" }
+      - { id: b, text: "Hear the other side" }
+      - { id: c, text: "Let the buyer beware" }
+      - { id: d, text: "Ignorance of fact excuses" }
+    correct: a
+    explanation: "It is the rule against bias."
+  - topic_id: 9fb87158-c794-7e09-815a-ce72276aed2c
+    difficulty: 3
+    stem: "Under the Contract Act, a wagering agreement is"
+    options:
+      - { id: a, text: "Valid" }
+      - { id: b, text: "Voidable" }
+      - { id: c, text: "Void" }
+      - { id: d, text: "Compulsorily registrable" }
+    correct: c
+    explanation: "Section 30 of the Indian Contract Act declares agreements by way of wager void."
+  - topic_id: 9fb87158-c794-7e09-815a-ce72276aed2c
+    difficulty: 4
+    stem: "A suit for declaration alone, where the plaintiff could seek further relief but omits it, is affected by"
+    options:
+      - { id: a, text: "Section 6 of that Act" }
+      - { id: b, text: "The proviso to Section 34 of the Specific Relief Act" }
+      - { id: c, text: "Section 5 of the Limitation Act" }
+      - { id: d, text: "Section 89 CPC" }
+    correct: b
+    explanation: "The court shall not make the declaration in such a case."
+  - topic_id: 9fb87158-c794-7e09-815a-ce72276aed2c
+    difficulty: 4
+    stem: "Which writ is used to stop an inferior court from continuing a matter beyond its jurisdiction?"
+    options:
+      - { id: a, text: "Certiorari" }
+      - { id: b, text: "Habeas corpus" }
+      - { id: c, text: "Quo warranto" }
+      - { id: d, text: "Prohibition" }
+    correct: d
+    explanation: "Prohibition operates while proceedings are pending; certiorari quashes."
+  - topic_id: 4444403b-308b-7248-8804-027be4c9874e
+    difficulty: 1
+    stem: "'Plaintiff' means"
+    options:
+      - { id: a, text: "The person accused of crime" }
+      - { id: b, text: "The judge" }
+      - { id: c, text: "The person who brings a civil suit" }
+      - { id: d, text: "A witness" }
+    correct: c
+    explanation: "The plaintiff seeks relief."
+  - topic_id: 4444403b-308b-7248-8804-027be4c9874e
+    difficulty: 2
+    stem: "'Actus reus' refers to"
+    options:
+      - { id: a, text: "The guilty mind" }
+      - { id: b, text: "A court order" }
+      - { id: c, text: "A civil remedy" }
+      - { id: d, text: "The guilty act" }
+    correct: d
+    explanation: "Mens rea is the mental element."
+  - topic_id: 4444403b-308b-7248-8804-027be4c9874e
+    difficulty: 2
+    stem: "'Locus standi' means"
+    options:
+      - { id: a, text: "The place of an offence only" }
+      - { id: b, text: "The right to bring a case" }
+      - { id: c, text: "A standing committee" }
+      - { id: d, text: "An adjournment" }
+    correct: b
+    explanation: "It asks whether the person may approach the court."
+  - topic_id: 4444403b-308b-7248-8804-027be4c9874e
+    difficulty: 2
+    stem: "'Ultra vires' means"
+    options:
+      - { id: a, text: "Beyond the powers" }
+      - { id: b, text: "Within the powers" }
+      - { id: c, text: "By the same reason" }
+      - { id: d, text: "Without delay" }
+    correct: a
+    explanation: "An act outside authority is invalid."
+  - topic_id: 4444403b-308b-7248-8804-027be4c9874e
+    difficulty: 3
+    stem: "Principle: One who takes another's property must return it on demand. A borrows B's book and B asks for it. A should"
+    options:
+      - { id: a, text: "Keep it until A finishes all studies" }
+      - { id: b, text: "Sell it" }
+      - { id: c, text: "Return the book" }
+      - { id: d, text: "Replace it with a pen" }
+    correct: c
+    explanation: "The principle applies directly to the demand."
+  - topic_id: 4444403b-308b-7248-8804-027be4c9874e
+    difficulty: 3
+    stem: "'Prima facie' means"
+    options:
+      - { id: a, text: "Finally proved" }
+      - { id: b, text: "At first sight" }
+      - { id: c, text: "In private" }
+      - { id: d, text: "Of its own motion" }
+    correct: b
+    explanation: "It is a view on first impression, open to rebuttal."
+  - topic_id: 4444403b-308b-7248-8804-027be4c9874e
+    difficulty: 3
+    stem: "A court acting 'suo motu' acts"
+    options:
+      - { id: a, text: "On a party's request only" }
+      - { id: b, text: "By consent" }
+      - { id: c, text: "After limitation" }
+      - { id: d, text: "On its own motion" }
+    correct: d
+    explanation: "No application is needed."
+  - topic_id: 4444403b-308b-7248-8804-027be4c9874e
+    difficulty: 3
+    stem: "'Res ipsa loquitur' means"
+    options:
+      - { id: a, text: "Let the decision stand" }
+      - { id: b, text: "Nobody gives what he does not have" }
+      - { id: c, text: "The thing speaks for itself" }
+      - { id: d, text: "Where there is a right there is a remedy" }
+    correct: c
+    explanation: "It may support an inference of negligence."
+  - topic_id: 4444403b-308b-7248-8804-027be4c9874e
+    difficulty: 3
+    stem: "'Ubi jus ibi remedium' means"
+    options:
+      - { id: a, text: "Where there is a right there is a remedy" }
+      - { id: b, text: "Let the buyer beware" }
+      - { id: c, text: "An act of God harms none" }
+      - { id: d, text: "No one is punished twice" }
+    correct: a
+    explanation: "It links rights with remedies."
+  - topic_id: 91ed1435-5ac2-741d-8266-18b84631ec43
+    difficulty: 2
+    stem: "A price list in a catalogue is ordinarily"
+    options:
+      - { id: a, text: "A binding offer to the world" }
+      - { id: b, text: "An invitation to offer" }
+      - { id: c, text: "An acceptance" }
+      - { id: d, text: "A contract" }
+    correct: b
+    explanation: "The buyer makes the offer."
+  - topic_id: 91ed1435-5ac2-741d-8266-18b84631ec43
+    difficulty: 2
+    stem: "A offers to sell a cycle for ₹3000. B replies, 'I will take it for ₹2500.' B has made"
+    options:
+      - { id: a, text: "A counter offer" }
+      - { id: b, text: "An acceptance" }
+      - { id: c, text: "A contract" }
+      - { id: d, text: "A promise to pay ₹3000" }
+    correct: a
+    explanation: "The original offer is not accepted."
+  - topic_id: 91ed1435-5ac2-741d-8266-18b84631ec43
+    difficulty: 2
+    stem: "Consideration is best described as"
+    options:
+      - { id: a, text: "A feeling of goodwill" }
+      - { id: b, text: "The court fee" }
+      - { id: c, text: "Something given or done in return for a promise" }
+      - { id: d, text: "A witness's signature" }
+    correct: c
+    explanation: "It is the price of the promise."
+  - topic_id: 91ed1435-5ac2-741d-8266-18b84631ec43
+    difficulty: 3
+    stem: "A, aged 15, agrees to buy a bike on credit. The agreement is"
+    options:
+      - { id: a, text: "Binding on A" }
+      - { id: b, text: "Void for want of capacity" }
+      - { id: c, text: "Voidable by the seller only" }
+      - { id: d, text: "Valid if A looks older" }
+    correct: b
+    explanation: "A minor is not competent to contract."
+  - topic_id: 91ed1435-5ac2-741d-8266-18b84631ec43
+    difficulty: 3
+    stem: "A man signs a sale because another threatens to injure him. His consent is not free because of"
+    options:
+      - { id: a, text: "Mistake" }
+      - { id: b, text: "Offer" }
+      - { id: c, text: "Consideration" }
+      - { id: d, text: "Coercion" }
+    correct: d
+    explanation: "Threat of harm to compel agreement is coercion."
+  - topic_id: 91ed1435-5ac2-741d-8266-18b84631ec43
+    difficulty: 3
+    stem: "An agreement to share the proceeds of a robbery is"
+    options:
+      - { id: a, text: "Enforceable between partners" }
+      - { id: b, text: "Voidable" }
+      - { id: c, text: "Void as its object is unlawful" }
+      - { id: d, text: "Valid if written" }
+    correct: c
+    explanation: "Courts do not enforce unlawful objects."
+  - topic_id: 91ed1435-5ac2-741d-8266-18b84631ec43
+    difficulty: 3
+    stem: "A promises a friend lunch as a social courtesy and then forgets. Usually no contract arises because"
+    options:
+      - { id: a, text: "There was no intention to create legal relations" }
+      - { id: b, text: "Lunch is too costly" }
+      - { id: c, text: "Friends cannot contract ever" }
+      - { id: d, text: "Acceptance must be written" }
+    correct: a
+    explanation: "Social engagements normally lack that intention."
+  - topic_id: 91ed1435-5ac2-741d-8266-18b84631ec43
+    difficulty: 4
+    stem: "An offer lapses if"
+    options:
+      - { id: a, text: "The offeror takes a short walk" }
+      - { id: b, text: "The acceptor reads it twice" }
+      - { id: c, text: "It is made in writing" }
+      - { id: d, text: "The offeror dies and the acceptor knows of it before accepting" }
+    correct: d
+    explanation: "Knowledge of death before acceptance ends the offer."
+  - topic_id: 91ed1435-5ac2-741d-8266-18b84631ec43
+    difficulty: 4
+    stem: "A reward is offered for finding a lost dog. C returns the dog without knowing of the reward. On general principle, C"
+    options:
+      - { id: a, text: "Can claim double" }
+      - { id: b, text: "Cannot claim it as a contractual right" }
+      - { id: c, text: "Has accepted the offer" }
+      - { id: d, text: "Must pay the owner" }
+    correct: b
+    explanation: "One cannot accept an offer one does not know of, as Lalman Shukla v Gauri Datt illustrates."

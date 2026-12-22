@@ -1,0 +1,567 @@
+set: r25-cs-professional-b4
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 2
+    stem: "What does tax due diligence on a target company mainly examine?"
+    options:
+      - { id: a, text: "Its tax filings, assessments, pending demands and tax risks" }
+      - { id: b, text: "Its advertising slogans" }
+      - { id: c, text: "Its choice of office furniture" }
+      - { id: d, text: "Its canteen menu" }
+    correct: a
+    explanation: "Tax due diligence reviews returns, assessments, disputes and exposures so that the buyer knows about hidden tax liabilities."
+  - topic_id: 09ab81e0-0289-7d07-8449-0b391d46261f
+    difficulty: 2
+    stem: "Commercial due diligence of a target business mainly looks at which of the following?"
+    options:
+      - { id: a, text: "The market, customers, competitors and growth prospects" }
+      - { id: b, text: "The titles to its land only" }
+      - { id: c, text: "The directors' personal tax returns only" }
+      - { id: d, text: "The stamp duty on its deeds only" }
+    correct: a
+    explanation: "Commercial due diligence tests whether the business plan and market assumptions are realistic."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 3
+    stem: "Under Section 230(5) of the Companies Act, 2013, notice of a proposed scheme of arrangement must be sent to which of the following, along with other authorities?"
+    options:
+      - { id: a, text: "The Central Government, income-tax authorities and the Registrar" }
+      - { id: b, text: "Only the local police station" }
+      - { id: c, text: "Only the company's customers" }
+      - { id: d, text: "Only the Bar Council" }
+    correct: a
+    explanation: "Notice goes to the Central Government, income-tax authorities, RBI, SEBI, the Registrar, stock exchanges, the CCI where relevant and other sectoral regulators, so that they can make representations."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 3
+    stem: "In a merger, how is the share exchange ratio usually fixed?"
+    options:
+      - { id: a, text: "On the basis of valuations, commonly supported by a registered valuer's report" }
+      - { id: b, text: "By drawing lots" }
+      - { id: c, text: "By the choice of the oldest director" }
+      - { id: d, text: "By the auditor of the stock exchange" }
+    correct: a
+    explanation: "The ratio reflects the relative values of the two companies, which is why a valuation report is placed before the Board, shareholders and the NCLT."
+  - topic_id: 0dbd3a07-f832-7b9a-8f60-c109255af939
+    difficulty: 2
+    stem: "How does a hostile takeover differ from a friendly takeover?"
+    options:
+      - { id: a, text: "The target's management opposes it" }
+      - { id: b, text: "It is done without any shares" }
+      - { id: c, text: "It happens only in a foreign country" }
+      - { id: d, text: "It needs no approvals at all" }
+    correct: a
+    explanation: "A friendly takeover has the target's board support. In a hostile takeover the acquirer goes directly to shareholders against the board's wishes."
+  - topic_id: da2ebae3-7f50-76e1-8d0b-21cd7e52e090
+    difficulty: 3
+    stem: "Under Section 62(1)(c) of the Companies Act, 2013, a preferential allotment of shares by an unlisted company requires which of the following?"
+    options:
+      - { id: a, text: "A valuation report from a registered valuer" }
+      - { id: b, text: "A letter from a bank manager" }
+      - { id: c, text: "A certificate from the police" }
+      - { id: d, text: "A notice in a magazine only" }
+    correct: a
+    explanation: "The price of shares in a preferential allotment by an unlisted company must be supported by a valuation report of a registered valuer."
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 1
+    stem: "In which year was the Insolvency and Bankruptcy Code enacted?"
+    options:
+      - { id: a, text: "2006" }
+      - { id: b, text: "2013" }
+      - { id: c, text: "2016" }
+      - { id: d, text: "2019" }
+    correct: c
+    explanation: "The Insolvency and Bankruptcy Code was enacted in 2016."
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 3
+    stem: "The corporate insolvency resolution process must ordinarily be completed within how many days of admission, extendable by 90 days?"
+    options:
+      - { id: a, text: "90 days" }
+      - { id: b, text: "120 days" }
+      - { id: c, text: "150 days" }
+      - { id: d, text: "180 days" }
+    correct: d
+    explanation: "Section 12 gives 180 days from the insolvency commencement date, with one extension of up to 90 days, within an overall limit of 330 days including litigation time."
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 3
+    stem: "Under Section 4 of the IBC, as amended in 2020, the minimum amount of default for starting insolvency proceedings is what?"
+    options:
+      - { id: a, text: "₹1 lakh" }
+      - { id: b, text: "₹10 lakh" }
+      - { id: c, text: "₹1 crore" }
+      - { id: d, text: "₹10 crore" }
+    correct: c
+    explanation: "The threshold was raised from ₹1 lakh to ₹1 crore by a notification in March 2020."
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 2
+    stem: "Which body is the Adjudicating Authority for corporate insolvency under the IBC?"
+    options:
+      - { id: a, text: "The National Company Law Tribunal" }
+      - { id: b, text: "The Debts Recovery Tribunal" }
+      - { id: c, text: "The Supreme Court" }
+      - { id: d, text: "The Registrar of Companies" }
+    correct: a
+    explanation: "Section 60 makes the NCLT the Adjudicating Authority for corporate persons. DRT hears individual and partnership firm insolvency."
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 4
+    stem: "An appeal against an NCLT order under the IBC lies to the NCLAT. What is the period for filing, extendable by 15 days at most?"
+    options:
+      - { id: a, text: "15 days" }
+      - { id: b, text: "30 days" }
+      - { id: c, text: "45 days" }
+      - { id: d, text: "60 days" }
+    correct: b
+    explanation: "Section 61(2) allows thirty days, and the NCLAT may allow a further fifteen days if there is sufficient cause."
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 2
+    stem: "Which body, set up under Section 188 of the IBC, regulates insolvency professionals?"
+    options:
+      - { id: a, text: "SEBI" }
+      - { id: b, text: "The Insolvency and Bankruptcy Board of India" }
+      - { id: c, text: "The Reserve Bank of India" }
+      - { id: d, text: "The Competition Commission of India" }
+    correct: b
+    explanation: "The IBBI regulates insolvency professionals, agencies and information utilities."
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 3
+    stem: "Which of the following is barred during the moratorium under Section 14 of the IBC?"
+    options:
+      - { id: a, text: "Filing or continuing suits and recovery proceedings against the corporate debtor" }
+      - { id: b, text: "Payment of salary to staff" }
+      - { id: c, text: "Day-to-day operations by the resolution professional" }
+      - { id: d, text: "Receipt of payment owed to the debtor" }
+    correct: a
+    explanation: "Section 14 stops suits, execution, transfer of assets and enforcement of security interest, giving the debtor breathing space while a plan is sought."
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 3
+    stem: "Under Section 5(7) of the IBC, who is a financial creditor?"
+    options:
+      - { id: a, text: "A person to whom a financial debt is owed" }
+      - { id: b, text: "A supplier of goods who has not been paid" }
+      - { id: c, text: "An employee owed wages" }
+      - { id: d, text: "The tax authority owed a dues" }
+    correct: a
+    explanation: "A financial creditor is owed a financial debt, such as a loan or debenture. A supplier or employee is an operational creditor."
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 4
+    stem: "Before filing an application under Section 9, an operational creditor serves a demand notice. How many days does the corporate debtor have to reply or pay under Section 8?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "10 days" }
+      - { id: c, text: "21 days" }
+      - { id: d, text: "30 days" }
+    correct: b
+    explanation: "On receiving the demand notice, the corporate debtor has ten days to repay or to bring to notice a dispute or repayment already made."
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 4
+    stem: "A resolution plan is approved by the Committee of Creditors by what minimum voting share, under Section 30(4) of the IBC?"
+    options:
+      - { id: a, text: "51 per cent" }
+      - { id: b, text: "66 per cent" }
+      - { id: c, text: "75 per cent" }
+      - { id: d, text: "90 per cent" }
+    correct: b
+    explanation: "Since the 2019 amendment, a resolution plan needs approval of sixty-six per cent of the voting share of the Committee of Creditors."
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 3
+    stem: "Who sits on the Committee of Creditors during the corporate insolvency resolution process?"
+    options:
+      - { id: a, text: "The financial creditors of the corporate debtor" }
+      - { id: b, text: "The shareholders of the corporate debtor" }
+      - { id: c, text: "The directors of the corporate debtor" }
+      - { id: d, text: "The employees of the corporate debtor" }
+    correct: a
+    explanation: "Section 21 makes the Committee of Creditors consist of financial creditors. Operational creditors do not vote, though they may attend in some cases."
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 4
+    stem: "Under the liquidation waterfall in Section 53 of the IBC, which dues are paid first?"
+    options:
+      - { id: a, text: "Insolvency resolution process costs and liquidation costs" }
+      - { id: b, text: "Equity shareholders" }
+      - { id: c, text: "Unsecured financial creditors" }
+      - { id: d, text: "Dues to the Central Government" }
+    correct: a
+    explanation: "Insolvency resolution costs and liquidation costs are paid in full before the other classes, and equity shareholders come last."
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 4
+    stem: "Section 29A of the IBC bars which of the following persons from submitting a resolution plan?"
+    options:
+      - { id: a, text: "An undischarged insolvent or a wilful defaulter" }
+      - { id: b, text: "A person with a clean credit record" }
+      - { id: c, text: "A listed company with positive net worth" }
+      - { id: d, text: "A bank with no default" }
+    correct: a
+    explanation: "Section 29A lists persons such as undischarged insolvents, wilful defaulters and those with non-performing accounts beyond a period, to keep defaulting promoters from taking back the company cheaply."
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 4
+    stem: "A preferential transaction under Section 43 of the IBC is looked at for what look-back period if the beneficiary is a related party?"
+    options:
+      - { id: a, text: "6 months" }
+      - { id: b, text: "1 year" }
+      - { id: c, text: "2 years" }
+      - { id: d, text: "5 years" }
+    correct: c
+    explanation: "The look-back period before the insolvency commencement date is two years for related parties and one year for others."
+  - topic_id: 84d32ddb-c6dd-773c-8659-9daae25a9564
+    difficulty: 3
+    stem: "Who manages the affairs of the corporate debtor during the CIRP, once the powers of its Board are suspended?"
+    options:
+      - { id: a, text: "The interim resolution professional or resolution professional" }
+      - { id: b, text: "The promoters" }
+      - { id: c, text: "The Registrar of Companies" }
+      - { id: d, text: "The stock exchange" }
+    correct: a
+    explanation: "Under Section 17, on appointment of the IRP the Board's powers are suspended and exercised by the IRP, and later by the resolution professional."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 3
+    stem: "Section 234 of the Companies Act, 2013 allows which of the following?"
+    options:
+      - { id: a, text: "A merger between an Indian company and a foreign company incorporated in a notified jurisdiction" }
+      - { id: b, text: "A merger only between two Indian listed companies" }
+      - { id: c, text: "A merger without any RBI involvement" }
+      - { id: d, text: "A merger of any company with a trust" }
+    correct: a
+    explanation: "Section 234 provides for cross-border mergers with foreign companies of notified jurisdictions, with prior approval of the Reserve Bank of India."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 2
+    stem: "Which Act regulates foreign exchange transactions in India at present?"
+    options:
+      - { id: a, text: "Foreign Exchange Management Act, 1999" }
+      - { id: b, text: "Foreign Exchange Regulation Act, 1973" }
+      - { id: c, text: "Companies Act, 1956" }
+      - { id: d, text: "Customs Act, 1962" }
+    correct: a
+    explanation: "FEMA, 1999 replaced FERA, 1973, and treats foreign exchange as a matter of management and not control."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 4
+    stem: "Under India's FDI framework, an investment by a non-resident in the equity of a listed Indian company is generally treated as foreign direct investment if it is at what level?"
+    options:
+      - { id: a, text: "10 per cent or more of the paid-up equity capital on a fully diluted basis" }
+      - { id: b, text: "Any amount, however small" }
+      - { id: c, text: "Exactly 100 per cent only" }
+      - { id: d, text: "51 per cent only" }
+    correct: a
+    explanation: "Investment of ten per cent or more is FDI. Below ten per cent it is treated as foreign portfolio investment."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 3
+    stem: "What is overseas direct investment (ODI) in the Indian context?"
+    options:
+      - { id: a, text: "Investment by an Indian entity in the equity or debt of a foreign entity, regulated under FEMA" }
+      - { id: b, text: "Investment by a foreigner in an Indian company" }
+      - { id: c, text: "An import of goods" }
+      - { id: d, text: "A loan from the Government to a company" }
+    correct: a
+    explanation: "ODI is an Indian resident's investment outside India, under the FEMA overseas investment rules and regulations."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 2
+    stem: "What is an external commercial borrowing (ECB)?"
+    options:
+      - { id: a, text: "A commercial loan raised by an Indian entity from a recognised non-resident lender" }
+      - { id: b, text: "A loan given by an Indian bank to a foreign government" }
+      - { id: c, text: "A subsidy paid by the Government of India" }
+      - { id: d, text: "A deposit placed in a post office" }
+    correct: a
+    explanation: "ECBs are loans from non-resident lenders, regulated under FEMA with limits on cost, maturity and end-use."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 3
+    stem: "In a cross-border merger, what does an 'inbound merger' mean?"
+    options:
+      - { id: a, text: "A foreign company merges into an Indian company" }
+      - { id: b, text: "An Indian company merges into a foreign company" }
+      - { id: c, text: "Two Indian companies merge abroad" }
+      - { id: d, text: "A company merges with its auditor" }
+    correct: a
+    explanation: "In an inbound merger the resulting company is Indian. In an outbound merger it is a foreign company."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 3
+    stem: "In which year was the UNCITRAL Model Law on Cross-Border Insolvency adopted?"
+    options:
+      - { id: a, text: "1977" }
+      - { id: b, text: "1987" }
+      - { id: c, text: "1997" }
+      - { id: d, text: "2007" }
+    correct: c
+    explanation: "The UNCITRAL Model Law on Cross-Border Insolvency was adopted in 1997 to help states deal with insolvencies that involve assets or creditors in more than one country."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 2
+    stem: "Section 91 of the Income-tax Act, 1961 gives which relief?"
+    options:
+      - { id: a, text: "Relief for foreign tax paid on income, in cases where there is no tax treaty" }
+      - { id: b, text: "Refund of GST" }
+      - { id: c, text: "Exemption of agricultural income" }
+      - { id: d, text: "Waiver of penalties" }
+    correct: a
+    explanation: "Section 91 provides unilateral relief for tax paid abroad where no agreement under Section 90 applies."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 3
+    stem: "Form FC-GPR is filed to report which transaction under FEMA?"
+    options:
+      - { id: a, text: "Allotment of shares by an Indian company to a person resident outside India" }
+      - { id: b, text: "Payment of advance tax" }
+      - { id: c, text: "Registration of a charge" }
+      - { id: d, text: "Filing of the annual return" }
+    correct: a
+    explanation: "FC-GPR reports the issue of equity instruments to non-residents under the FDI regulations."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 3
+    stem: "Under the automatic route for FDI, what is required?"
+    options:
+      - { id: a, text: "No prior approval from the Government of India or the RBI, only post-investment reporting" }
+      - { id: b, text: "Approval of the Prime Minister in every case" }
+      - { id: c, text: "A court order" }
+      - { id: d, text: "A licence from the Registrar" }
+    correct: a
+    explanation: "In the automatic route the investor needs no prior government approval, though sectoral caps and reporting still apply. The approval route needs government permission first."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 4
+    stem: "Under the FEMA pricing norms for issue of shares to non-residents, the price must not be less than what?"
+    options:
+      - { id: a, text: "The fair value worked out by a valuer using an internationally accepted pricing methodology" }
+      - { id: b, text: "The face value, always" }
+      - { id: c, text: "Half the book value" }
+      - { id: d, text: "Zero, if the investor is foreign" }
+    correct: a
+    explanation: "Equity issued to non-residents must not be priced below fair value, which keeps value from leaving the country cheaply."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 3
+    stem: "Under Section 234(2) of the Companies Act, 2013, a foreign company merger with an Indian company needs prior approval from which body?"
+    options:
+      - { id: a, text: "The Reserve Bank of India" }
+      - { id: b, text: "The Registrar of Societies" }
+      - { id: c, text: "The Bar Council" }
+      - { id: d, text: "The Election Commission" }
+    correct: a
+    explanation: "Section 234(2) requires prior approval of the RBI before the scheme is made, along with the usual process."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 3
+    stem: "Which of these is an advantage of a wholly owned subsidiary abroad compared with a joint venture?"
+    options:
+      - { id: a, text: "Full control over decisions and profits" }
+      - { id: b, text: "Shared costs with a local partner" }
+      - { id: c, text: "Local partner knowledge of the market" }
+      - { id: d, text: "Less capital needed" }
+    correct: a
+    explanation: "A wholly owned subsidiary gives complete control but needs more capital and carries all the risk. A joint venture shares risk, cost and local knowledge."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 3
+    stem: "How does the Companies Act, 2013 define a 'foreign company' under Section 2(42)?"
+    options:
+      - { id: a, text: "A company incorporated outside India that has a place of business in India" }
+      - { id: b, text: "Any Indian company with a foreign director" }
+      - { id: c, text: "Any company with a foreign customer" }
+      - { id: d, text: "A company whose parent is a bank" }
+    correct: a
+    explanation: "A foreign company is one incorporated outside India which has a place of business in India, whether by itself or through an agent, or conducts business activity in India in any other manner."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 4
+    stem: "Under Section 380 of the Companies Act, 2013, a foreign company must file documents with the Registrar within how many days of establishing a place of business in India?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "30 days" }
+      - { id: c, text: "90 days" }
+      - { id: d, text: "180 days" }
+    correct: b
+    explanation: "The prescribed documents are delivered to the Registrar within thirty days of the establishment of the place of business."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 3
+    stem: "Under FEMA, a person is resident in India if he has stayed in India for how long in the preceding financial year?"
+    options:
+      - { id: a, text: "More than 182 days" }
+      - { id: b, text: "More than 90 days" }
+      - { id: c, text: "More than 30 days" }
+      - { id: d, text: "More than 365 days" }
+    correct: a
+    explanation: "A person who resides in India for more than 182 days in the preceding financial year, for the stated purposes, is a resident under FEMA."
+  - topic_id: 11853021-eee6-7213-8cc3-1eba99b465cc
+    difficulty: 3
+    stem: "A global depository receipt (GDR) is best described as which of the following?"
+    options:
+      - { id: a, text: "An instrument issued abroad by an overseas depository against shares of an Indian company" }
+      - { id: b, text: "A deposit in a savings account" }
+      - { id: c, text: "A receipt for income tax paid" }
+      - { id: d, text: "A debenture of a foreign government" }
+    correct: a
+    explanation: "A GDR represents shares of the Indian company held by a domestic custodian and traded on foreign exchanges."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 2
+    stem: "Under the Patents Act, 1970, what is the term of a patent from the date of filing the application?"
+    options:
+      - { id: a, text: "10 years" }
+      - { id: b, text: "14 years" }
+      - { id: c, text: "20 years" }
+      - { id: d, text: "50 years" }
+    correct: c
+    explanation: "Section 53 gives a term of twenty years from the date of filing."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 3
+    stem: "Under the Copyright Act, 1957, the term of copyright in a published literary work is how long?"
+    options:
+      - { id: a, text: "The author's life and sixty years after his death" }
+      - { id: b, text: "Twenty years from publication" }
+      - { id: c, text: "Fifty years from publication" }
+      - { id: d, text: "Ten years from the author's death" }
+    correct: a
+    explanation: "Section 22 gives the lifetime of the author plus sixty years counted from the beginning of the calendar year after his death."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 2
+    stem: "A trade mark registration under the Trade Marks Act, 1999 is valid for how long, and can be renewed?"
+    options:
+      - { id: a, text: "5 years" }
+      - { id: b, text: "7 years" }
+      - { id: c, text: "10 years" }
+      - { id: d, text: "20 years" }
+    correct: c
+    explanation: "Registration lasts ten years from the date of application and is renewable for further periods of ten years."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 3
+    stem: "Which set of requirements must an invention meet to be patentable in India?"
+    options:
+      - { id: a, text: "Novelty, inventive step and industrial applicability" }
+      - { id: b, text: "Popularity, low price and large size" }
+      - { id: c, text: "Age, location and colour" }
+      - { id: d, text: "Registration abroad only" }
+    correct: a
+    explanation: "An invention must be new, involve an inventive step and be capable of industrial application, and must not fall within excluded categories under Section 3."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 3
+    stem: "Under Section 3 of the Patents Act, which of the following is not treated as an invention?"
+    options:
+      - { id: a, text: "The mere discovery of a scientific principle" }
+      - { id: b, text: "A new machine with a novel mechanism" }
+      - { id: c, text: "A new industrial process" }
+      - { id: d, text: "A new manufactured chemical device" }
+    correct: a
+    explanation: "Section 3(c) excludes the mere discovery of a scientific principle or the formulation of an abstract theory."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 3
+    stem: "How long is a registration under the Geographical Indications of Goods (Registration and Protection) Act, 1999 valid, with renewal?"
+    options:
+      - { id: a, text: "10 years, renewable" }
+      - { id: b, text: "3 years, not renewable" }
+      - { id: c, text: "30 years, not renewable" }
+      - { id: d, text: "Only for one year" }
+    correct: a
+    explanation: "A GI registration is valid for ten years and can be renewed for further periods of ten years."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 4
+    stem: "Under the Designs Act, 2000, a design registration is initially valid for ten years and can be extended by how many years?"
+    options:
+      - { id: a, text: "Five years" }
+      - { id: b, text: "Ten years" }
+      - { id: c, text: "Fifteen years" }
+      - { id: d, text: "Twenty years" }
+    correct: a
+    explanation: "The initial ten years can be extended once by five years, giving a maximum of fifteen years."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 2
+    stem: "Section 3 of the Competition Act, 2002 prohibits which of the following?"
+    options:
+      - { id: a, text: "Anti-competitive agreements that cause an appreciable adverse effect on competition" }
+      - { id: b, text: "All agreements between companies" }
+      - { id: c, text: "All sales of goods" }
+      - { id: d, text: "All exports" }
+    correct: a
+    explanation: "Section 3 bars agreements that cause or are likely to cause an appreciable adverse effect on competition in India."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 4
+    stem: "Under Section 3(3) of the Competition Act, an agreement between competitors to fix prices or share markets is presumed to have what effect?"
+    options:
+      - { id: a, text: "An appreciable adverse effect on competition" }
+      - { id: b, text: "No effect on competition" }
+      - { id: c, text: "A beneficial effect on consumers" }
+      - { id: d, text: "An effect only on exports" }
+    correct: a
+    explanation: "Horizontal agreements such as price fixing, output limits, market sharing and bid rigging are presumed to have an appreciable adverse effect, and the burden is on the parties to rebut it."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 2
+    stem: "Under which section of the Competition Act, 2002 is the Competition Commission of India established?"
+    options:
+      - { id: a, text: "Section 7" }
+      - { id: b, text: "Section 3" }
+      - { id: c, text: "Section 19" }
+      - { id: d, text: "Section 53A" }
+    correct: a
+    explanation: "Section 7 establishes the Commission. Section 3 concerns agreements and Section 4 abuse of dominance."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 3
+    stem: "Which of the following is an example of abuse of a dominant position under Section 4 of the Competition Act?"
+    options:
+      - { id: a, text: "Predatory pricing to drive out competitors" }
+      - { id: b, text: "Offering a lower price because of lower costs" }
+      - { id: c, text: "Launching a better product" }
+      - { id: d, text: "Advertising truthfully" }
+    correct: a
+    explanation: "Selling below cost to eliminate competitors is predatory pricing, a listed abuse. Competing on cost or quality is lawful."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 3
+    stem: "An appeal against an order of the Competition Commission of India lies to which body?"
+    options:
+      - { id: a, text: "The NCLAT" }
+      - { id: b, text: "The Debts Recovery Tribunal" }
+      - { id: c, text: "The Consumer Forum" }
+      - { id: d, text: "The Securities Appellate Tribunal" }
+    correct: a
+    explanation: "Since 2017, appeals against CCI orders lie to the National Company Law Appellate Tribunal under Section 53B."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 3
+    stem: "Moral rights of an author under Section 57 of the Copyright Act include which of the following?"
+    options:
+      - { id: a, text: "The right to claim authorship and to object to distortion of the work" }
+      - { id: b, text: "The right to tax the buyer" }
+      - { id: c, text: "The right to appoint a judge" }
+      - { id: d, text: "The right to print money" }
+    correct: a
+    explanation: "Even after assigning copyright, an author may claim authorship and restrain distortion or mutilation that harms his honour or reputation."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 2
+    stem: "The Berne Convention is an international treaty that protects which of the following?"
+    options:
+      - { id: a, text: "Literary and artistic works" }
+      - { id: b, text: "Patents for medicines only" }
+      - { id: c, text: "Foreign exchange reserves" }
+      - { id: d, text: "Maritime boundaries" }
+    correct: a
+    explanation: "The Berne Convention of 1886 sets minimum standards for copyright in literary and artistic works among member countries."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 2
+    stem: "The TRIPS Agreement on intellectual property is administered under which body?"
+    options:
+      - { id: a, text: "The World Trade Organization" }
+      - { id: b, text: "The International Monetary Fund" }
+      - { id: c, text: "The World Bank" }
+      - { id: d, text: "The United Nations Security Council" }
+    correct: a
+    explanation: "TRIPS is part of the WTO framework and sets minimum standards for IP protection among members."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 4
+    stem: "Under Section 25(1) of the Patents Act, 1970, who may oppose the grant of a patent before the grant, after publication of the application?"
+    options:
+      - { id: a, text: "Any person" }
+      - { id: b, text: "Only the Central Government" }
+      - { id: c, text: "Only a competing patentee" }
+      - { id: d, text: "Only a court" }
+    correct: a
+    explanation: "Pre-grant opposition can be filed by any person by representation to the Controller after publication and before grant."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 4
+    stem: "A compulsory licence under Section 84 of the Patents Act can be sought after how many years from the grant of the patent?"
+    options:
+      - { id: a, text: "One year" }
+      - { id: b, text: "Three years" }
+      - { id: c, text: "Five years" }
+      - { id: d, text: "Ten years" }
+    correct: b
+    explanation: "Any interested person may apply for a compulsory licence at any time after three years from the grant of the patent, on grounds such as unmet public demand or unreasonable price."
+  - topic_id: b0eefbe2-932a-759c-86b5-32def1c1f16c
+    difficulty: 3
+    stem: "Under Section 9 of the Trade Marks Act, 1999, which mark is generally refused registration?"
+    options:
+      - { id: a, text: "A mark devoid of any distinctive character" }
+      - { id: b, text: "An invented word with a distinctive look" }
+      - { id: c, text: "A distinctive logo" }
+      - { id: d, text: "A coined name for a product" }
+    correct: a
+    explanation: "Marks lacking distinctiveness, or consisting only of descriptive words for the goods, are refused unless they have acquired distinctiveness through use."

@@ -1,0 +1,805 @@
+# CA Foundation Paper 1 (Accounting) lessons, Chapters 1 to 6, written to the focus-exam lesson standard (docs/content/FOCUS_EXAMS.md).
+# Original HeyMey lessons drafted from ICAI and Accounting Standards references. Rule numbers, rates and thresholds were left out wherever not certain. Drafted by Ezhuthu; review by Thirutham.
+review_status: in_review
+source_citation: "HeyMey original lesson written to the focus-exam lesson standard from the ICAI and government references in each lesson's references. In review, not yet verified."
+lessons:
+  - topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    title: "Theoretical Framework of Accounting"
+    reading_minutes: 9
+    references:
+      - "ICAI, Foundation Course Paper 1 Accounting, syllabus and study material, Institute of Chartered Accountants of India (icai.org)"
+      - "ICAI, Accounting Standards issued by the Accounting Standards Board (AS 1, AS 2, AS 5, AS 6, AS 10, AS 26, AS 29), Institute of Chartered Accountants of India"
+      - "Ministry of Corporate Affairs, Government of India, Companies Act, 2013 and the Companies (Accounting Standards) Rules, 2021"
+      - "Negotiable Instruments Act, 1881, India Code, Ministry of Law and Justice, Government of India"
+      - "Income-tax Act, 1961, depreciation provisions, Income Tax Department, Government of India (for contrast with accounting depreciation only)"
+    body: |
+      # Theoretical Framework of Accounting
+
+      ## What this topic covers
+
+      This lesson explains what accounting is, why it exists, and the ground rules every set of books follows: the accounting concepts, principles and conventions, the split between capital and revenue items, contingent items, accounting policies, valuation bases, estimates and Accounting Standards. It maps to Chapter 1 of Paper 1 (Accounting) of the CA Foundation syllabus, which lists: meaning and scope of accounting; concepts, principles and conventions; capital and revenue expenditure and receipts, contingent assets and liabilities; accounting policies; accounting as a measurement discipline (valuation principles, estimates); and Accounting Standards, concepts and objectives.
+
+      ## Core ideas
+
+      ### Meaning and scope of accounting
+
+      Accounting is the process of identifying, measuring, recording, classifying, summarising and communicating the financial information of an entity so that users can take decisions. Book-keeping is only the recording part. Accounting goes further: it summarises, analyses and reports.
+
+      - **Users** include owners, managers, lenders, suppliers, employees, tax authorities and regulators. Owners want profit and net worth; lenders want the ability to repay; the tax authority wants a correct income figure.
+      - **Branches** are financial accounting (reports to outsiders), cost accounting (cost of products and services) and management accounting (information for internal decisions).
+      - **Basic equation:** Assets = Capital + Liabilities. Every transaction keeps both sides equal.
+
+      ### Accounting concepts
+
+      Concepts are the basic assumptions on which the whole system is built.
+
+      | Concept | What it says | Simple illustration |
+      |---|---|---|
+      | Business entity | The business is separate from its owner | Owner's personal car is not a business asset |
+      | Money measurement | Only events that can be stated in money are recorded | Skill of the manager is not recorded |
+      | Going concern | The business will continue for the foreseeable future | Fixed assets are not shown at break-up value |
+      | Accounting period | Life of the business is cut into periods, usually a year | Profit is worked out for 1 April to 31 March |
+      | Cost | Assets are recorded at the price paid | Land bought for 5,00,000 stays at that cost even if the market price rises |
+      | Dual aspect | Every transaction has two equal effects | Buying furniture for cash: furniture up, cash down |
+      | Revenue recognition (realisation) | Revenue is counted when it is earned, not when cash comes | Credit sale is revenue on sale |
+      | Matching | Expenses of a period are set against the revenue they helped earn | Cost of goods sold against sales |
+      | Accrual | Items are recorded when they arise, not when cash moves | Rent due but unpaid is still an expense |
+
+      ### Principles and conventions
+
+      - **Full disclosure:** all material information goes into the statements.
+      - **Materiality:** only items that could change a user's decision need separate treatment. A pencil bought for the office is expensed, not shown as an asset.
+      - **Consistency:** the same policies are used from year to year so that figures can be compared.
+      - **Conservatism (prudence):** provide for all expected losses, do not anticipate profits. Closing stock at cost or net realisable value, whichever is lower, is an example.
+
+      The three fundamental accounting assumptions named in AS 1 are **going concern, consistency and accrual**. If a fundamental assumption is followed, no separate disclosure is needed; if it is not followed, the fact must be disclosed.
+
+      ### Capital and revenue items
+
+      | Basis | Capital | Revenue |
+      |---|---|---|
+      | Benefit | Lasts for more than one year | Used up in the current year |
+      | Purpose | Acquire or improve a fixed asset, or increase earning capacity | Run the day-to-day business or maintain existing capacity |
+      | Where shown | Balance sheet (asset) | Profit and loss account |
+      | Example expenditure | Purchase of machinery, legal cost of buying land | Wages, rent, repairs, depreciation |
+      | Example receipt | Capital introduced by the owner, sale proceeds of an old machine, loan taken | Sales, interest received, commission received |
+
+      Special cases: carriage paid on machinery bought is capital (it is part of the cost); carriage on goods for resale is revenue. Wages paid to workers for installing a new machine are capital. An expense whose benefit is clearly spread over several years (heavy advertising for a launch) is called **deferred revenue expenditure**; under current practice only the part relating to the year is charged.
+
+      ### Contingent liabilities and contingent assets
+
+      A **contingent liability** is a possible obligation that depends on an uncertain future event outside the entity's control, or a present obligation that cannot be measured reliably or is unlikely to need payment. Examples: a disputed tax demand under appeal, a pending court case, a guarantee given for another party's loan. It is **not recorded in the books**; it is disclosed by a note when the chance of payment is not remote.
+
+      A **contingent asset** is a possible asset arising from past events whose existence depends on an uncertain future event, such as a claim for compensation filed in court. It is **not recognised and not even disclosed** as an asset in the books, because that would anticipate income (AS 29 deals with provisions, contingent liabilities and contingent assets).
+
+      ### Accounting policies
+
+      Accounting policies are the specific principles, bases, conventions and rules a business adopts to prepare statements. Examples: method of depreciation, method of valuing stock, treatment of foreign currency items. AS 1 requires that policies be chosen with **prudence, substance over form and materiality**, and that significant policies be disclosed in one place. A change in a policy is made only if required by law or a standard, or if it gives a better presentation, and its effect must be disclosed.
+
+      ### Accounting as a measurement discipline
+
+      Measurement means putting a money amount on an item. The main bases are:
+
+      1. **Historical cost:** the amount paid or received at the time.
+      2. **Net realisable value (NRV):** expected selling price less the cost of completion and the cost of making the sale.
+      3. **Fair value:** the price at which an asset could be exchanged between willing parties.
+      4. **Present value:** future cash flows discounted to today.
+
+      Some items need an **estimate** because exact figures are unknown: useful life of a machine, provision for doubtful debts, expected scrap value. A change in an estimate is applied from the current period onward, not to past years, and is not the same as a change in policy.
+
+      ### Accounting Standards
+
+      Accounting Standards (AS) are written policy documents issued by the Accounting Standards Board of the Institute of Chartered Accountants of India (ICAI). Their objectives are to harmonise the different policies in use, make statements comparable, improve reliability, and reduce the choice of treatments. Standards apply as made mandatory under the Companies Act and by ICAI. Ind AS are the standards converged with international standards, applicable to companies as notified by the Ministry of Corporate Affairs.
+
+      ## Worked examples
+
+      ### Example 1: classify expenditure
+
+      Rs 40,000 paid for a new machine, Rs 2,000 freight on it, Rs 1,500 to install it, Rs 600 on repairs of an old machine. Capital: 40,000 + 2,000 + 1,500 = Rs 43,500 (cost of the asset). Revenue: Rs 600.
+
+      ### Example 2: concept spotting
+
+      A shopkeeper takes goods worth Rs 3,000 for home use and records them as a reduction of stock and a withdrawal. This follows the **business entity** concept: the owner is separate from the business.
+
+      ### Example 3: conservatism
+
+      Cost of stock is Rs 80,000 and NRV is Rs 72,000. Closing stock is valued at Rs 72,000, the lower figure. Loss of Rs 8,000 is recognised now.
+
+      ### Example 4: contingent liability
+
+      A bank guarantee of Rs 5,00,000 is given for a friend's firm. No entry now; the amount is a note under contingent liabilities. If the firm defaults and payment becomes probable, a provision is made.
+
+      ## Common traps
+
+      > **Trap:** Calling a contingent asset a disclosure item. It is neither recorded nor shown as an asset.
+
+      - Mixing up the concepts: matching is about expenses against revenue; accrual is about recording when the item arises.
+      - Treating a change in estimate as a change in policy.
+      - Counting Ind AS and AS as the same set.
+      - Believing the cost concept means assets are never revalued by any rule. It sets the basis for recording; other standards permit specific exceptions.
+      - Calling book-keeping and accounting the same: book-keeping is only recording.
+
+      ## How it is asked
+
+      - Direct questions naming a concept and asking which one a given situation illustrates.
+      - Capital-versus-revenue classification of small cases, often with a trap such as freight or repairs.
+      - Questions on AS 1 fundamental assumptions.
+      - Scenario questions on contingent items and valuation (lower of cost and NRV).
+
+      ## Quick revision
+
+      - Accounting equation: Assets = Capital + Liabilities.
+      - Fundamental assumptions in AS 1: going concern, consistency, accrual.
+      - Business entity separates owner from business.
+      - Money measurement: only items stated in money are recorded.
+      - Capital items give lasting benefit; revenue items are used up in the year.
+      - Contingent liability: note only. Contingent asset: not recognised.
+      - Stock is valued at the lower of cost and NRV.
+      - A change in estimate applies prospectively.
+      - Accounting Standards are issued by the Accounting Standards Board of ICAI.
+
+      > **Exam tip:** For any concept question, find the one phrase in the situation (owner and business, expected loss, same method as last year) that points to a single concept, then eliminate the look-alikes.
+  - topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    title: "Accounting Process: journal, ledger, trial balance and rectification of errors"
+    reading_minutes: 11
+    references:
+      - "ICAI, Foundation Course Paper 1 Accounting, syllabus and study material, Institute of Chartered Accountants of India (icai.org)"
+      - "ICAI, Accounting Standards issued by the Accounting Standards Board (AS 1, AS 2, AS 5, AS 6, AS 10, AS 26, AS 29), Institute of Chartered Accountants of India"
+      - "Ministry of Corporate Affairs, Government of India, Companies Act, 2013 and the Companies (Accounting Standards) Rules, 2021"
+      - "Negotiable Instruments Act, 1881, India Code, Ministry of Law and Justice, Government of India"
+      - "Income-tax Act, 1961, depreciation provisions, Income Tax Department, Government of India (for contrast with accounting depreciation only)"
+    body: |
+      # Accounting Process: journal, ledger, trial balance and rectification of errors
+
+      ## What this topic covers
+
+      This lesson follows a transaction from the first record to the trial balance and shows how errors found later are put right. It covers double entry, the journal and subsidiary books, the cash book, the ledger and balancing, the trial balance and rectification of errors. It maps to Chapter 2 of Paper 1 (Accounting) of the CA Foundation syllabus: recording of transactions (principles of double entry, books of original entry, ledger, posting and balancing), preparation of the trial balance, and rectification of errors.
+
+      ## Core ideas
+
+      ### Double entry and the rules of debit and credit
+
+      Every transaction affects two accounts by equal amounts, one debited and one credited. The modern approach classifies accounts into five groups.
+
+      | Group | Increase | Decrease |
+      |---|---|---|
+      | Assets | Debit | Credit |
+      | Expenses and losses | Debit | Credit |
+      | Liabilities | Credit | Debit |
+      | Capital | Credit | Debit |
+      | Income and gains | Credit | Debit |
+
+      The traditional rules say: debit the receiver and credit the giver (personal account); debit what comes in and credit what goes out (real account); debit expenses and losses, credit incomes and gains (nominal account).
+
+      ### Books of original entry
+
+      A transaction is first written in a book of original entry. The **journal** holds every transaction that does not fit a special book, with the date, accounts debited and credited, the amount and a short narration. Entries include opening entries, adjustment entries, closing entries, rectification entries and purchase or sale of assets on credit.
+
+      Where there are many similar transactions, **subsidiary books** save time:
+
+      | Book | Records |
+      |---|---|
+      | Purchases book | Credit purchases of goods meant for resale |
+      | Sales book | Credit sales of goods |
+      | Purchases returns book | Goods returned to suppliers |
+      | Sales returns book | Goods returned by customers |
+      | Cash book | All cash and bank receipts and payments |
+      | Bills receivable and bills payable books | Bills accepted or received |
+
+      Cash purchases and credit purchases of **assets** do not go into the purchases book. Only goods for resale do.
+
+      ### The cash book
+
+      A **single-column** cash book has a cash column only. A **double-column** cash book adds a bank column. A **three-column** cash book adds a discount column. Discount allowed is on the debit side; discount received is on the credit side. A **contra entry** is one where both effects fall within the cash book, such as depositing cash into the bank: both lines appear in the cash book, with cash credited and bank debited. Contra entries are not posted to the ledger. A **petty cash book** records small expenses, often by the imprest system, where a fixed float is topped up periodically.
+
+      ### Ledger, posting and balancing
+
+      The ledger holds an account for each item. Entries are **posted** from the journal and subsidiary books. To balance an account, find the totals of both sides, take the difference and write it on the smaller side as "By balance c/d" or "To balance c/d", then carry it down as the opening balance. Real and personal accounts are balanced; nominal accounts are closed by transfer to the profit and loss account.
+
+      ### Trial balance
+
+      A trial balance lists the balance of every ledger account in two columns. If the totals agree, the books are arithmetically accurate. It is a test of arithmetic, not a proof of correctness, because some errors do not affect the agreement.
+
+      If the totals do not agree, the difference is placed temporarily in a **suspense account**, which is cleared when the errors are found. The difference is shown on the shorter side.
+
+      ### Errors and how they are rectified
+
+      | Type of error | Meaning | Effect on trial balance | Example |
+      |---|---|---|---|
+      | Error of omission | Transaction not recorded, fully or partly | Not affected if both effects are missing | Credit sale not entered at all |
+      | Error of commission | Wrong amount, wrong account within the same class, or wrong posting | May or may not be affected | Sale to Ravi debited to Raja |
+      | Error of principle | Capital and revenue or similar basic wrong classification | Not affected | Repairs debited to the building account |
+      | Compensating errors | Errors that cancel each other | Not affected | Debit side overcast by 100, credit side overcast by 100 |
+      | One-sided errors | Posted to one side only | Affected | Credit entry posted, debit omitted |
+
+      Rectification steps: first find which accounts were wrongly debited or credited, then pass an entry that undoes the wrong effect and gives the correct one. Errors that affect the trial balance are corrected through suspense; errors that do not are corrected by a journal entry between the actual accounts.
+
+      - Wrong account debited (Ravi instead of Raja, 5,000): debit Raja, credit Ravi.
+      - Purchase of furniture 8,000 debited to purchases: debit furniture, credit purchases.
+      - A credit sale of 6,000 to Mohan not posted to Mohan's account (sales book correctly totalled): debit Mohan, credit suspense.
+
+      ## Worked examples
+
+      ### Example 1: journal entries
+
+      1. Bought machinery on credit from Sri Traders for 60,000: Machinery A/c Dr 60,000; To Sri Traders 60,000.
+      2. Paid rent 5,000 by cash: Rent A/c Dr 5,000; To Cash 5,000.
+      3. Owner withdrew goods costing 2,000: Drawings A/c Dr 2,000; To Purchases (or Stock) 2,000.
+
+      ### Example 2: balancing a ledger account
+
+      Mohan's account: debit side 25,000 and 10,000; credit side 20,000. Total debit 35,000, total credit 20,000. Balance of 15,000 is written on the credit side as "By balance c/d". It is a debit balance (he owes us 15,000) and is brought down as "To balance b/d".
+
+      ### Example 3: trial balance difference
+
+      Debit total 4,96,000; credit total 4,90,000. Credit is short by 6,000, so suspense A/c is credited 6,000. Later, a sale of 6,000 to a customer was found debited correctly but not credited to sales. Rectification: Suspense A/c Dr 6,000; To Sales 6,000. Suspense becomes nil.
+
+      ### Example 4: error that does not affect the trial balance
+
+      Repairs of 7,500 on a building were debited to the building account. Entry: Repairs A/c Dr 7,500; To Building A/c 7,500.
+
+      ### Example 5: wrong amount posted
+
+      A purchase of goods for 4,500 from Kiran was recorded as 5,400 in the purchases book. Entry: Kiran A/c Dr 900; To Purchases A/c 900. (Both accounts carried 900 too much, so both are reduced.)
+
+      ### Example 6: casting error
+
+      The sales book total was overcast by 2,000, so Sales carries a credit that is 2,000 too high while the customers' accounts are right. The trial balance then shows an excess on the credit side, and 2,000 was placed on the debit side of the suspense account to make it agree. Rectification: Sales A/c Dr 2,000; To Suspense A/c 2,000. Sales fall by 2,000 and suspense becomes nil.
+
+      ## Common traps
+
+      > **Trap:** Posting a contra entry to the ledger. Contra entries stay in the cash book.
+
+      - Debit and credit follow the account's nature. For assets and expenses, "debit increases"; for liabilities and income, "credit increases".
+      - Discount allowed is a loss and sits on the debit side of the cash book; discount received is a gain on the credit side.
+      - Purchases of assets on credit go through the journal, not the purchases book.
+      - Agreement of the trial balance does not prove the books are free from error.
+      - Compensating errors and errors of principle never show up in the trial balance.
+      - A suspense account is opened only for errors that disturb the trial balance.
+
+      ## How it is asked
+
+      - A given transaction and a request for the correct journal entry.
+      - Which book a transaction goes into, and which entries are contra.
+      - Whether an error affects the trial balance, and what rectifying entry is needed.
+      - A short ledger balance or trial balance computation, often with a suspense balance.
+
+      ## Quick revision
+
+      - Every transaction has equal debit and credit.
+      - Assets and expenses: debit increases. Liabilities, capital and income: credit increases.
+      - Journal holds transactions not suitable for any special book.
+      - Contra entries are not posted to the ledger.
+      - Discount allowed: debit side. Discount received: credit side.
+      - Trial balance tests arithmetic only.
+      - Suspense account takes the difference until errors are found.
+      - Errors of omission (full), commission within the same class, principle and compensating errors do not change trial balance totals.
+      - Rectification: cancel the wrong effect, pass the correct one.
+
+      > **Exam tip:** For rectification, write the wrong entry, write the right entry, then pass the difference. This takes under a minute and avoids reversed debits.
+  - topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    title: "Bank Reconciliation Statement"
+    reading_minutes: 8
+    references:
+      - "ICAI, Foundation Course Paper 1 Accounting, syllabus and study material, Institute of Chartered Accountants of India (icai.org)"
+      - "ICAI, Accounting Standards issued by the Accounting Standards Board (AS 1, AS 2, AS 5, AS 6, AS 10, AS 26, AS 29), Institute of Chartered Accountants of India"
+      - "Ministry of Corporate Affairs, Government of India, Companies Act, 2013 and the Companies (Accounting Standards) Rules, 2021"
+      - "Negotiable Instruments Act, 1881, India Code, Ministry of Law and Justice, Government of India"
+      - "Income-tax Act, 1961, depreciation provisions, Income Tax Department, Government of India (for contrast with accounting depreciation only)"
+    body: |
+      # Bank Reconciliation Statement
+
+      ## What this topic covers
+
+      A business keeps a bank column in its cash book, and the bank keeps its own record of the account in the passbook or bank statement. The two balances on the same date are often different. A bank reconciliation statement (BRS) lists the reasons and brings the two to agreement. It maps to Chapter 3 of Paper 1 (Accounting) of the CA Foundation syllabus: introduction, reasons and preparation of bank reconciliation statement.
+
+      ## Core ideas
+
+      ### Why the two balances differ
+
+      Both records are correct in their own way, but each notes events at a different time. Differences arise from:
+
+      1. **Timing differences.** A cheque issued by the business is not yet presented at the bank. A cheque deposited by the business is not yet collected, or is collected after the date.
+      2. **Items known first to the bank.** The bank adds interest, collects a bill or a dividend for the customer, receives a direct deposit (a credit transfer), and deducts charges, insurance premium or loan instalments under standing instructions. The business learns of these only from the statement.
+      3. **Errors** in either record, such as a wrong total, a wrong amount, or a cheque entered on the wrong side.
+      4. **Dishonour.** A cheque deposited by the business is returned unpaid. The bank has debited the account; the business may not yet have recorded it.
+
+      ### Two balances, two points of view
+
+      | Item | Cash book (bank column) | Passbook |
+      |---|---|---|
+      | Favourable balance | Debit (money in bank) | Credit (bank owes the customer) |
+      | Overdraft | Credit | Debit |
+
+      A debit balance in the cash book shows the same money as a credit balance in the passbook. This is why signs reverse between the two records.
+
+      ### The effect of each item
+
+      | Item | Effect on cash book balance | Effect on passbook balance |
+      |---|---|---|
+      | Cheque issued, not yet presented | Already deducted | Not yet deducted |
+      | Cheque deposited, not yet credited | Already added | Not yet added |
+      | Direct credit by bank (interest, collection) | Not yet added | Already added |
+      | Bank charges, direct debits | Not yet deducted | Already deducted |
+      | Dishonoured cheque | Not yet deducted | Already deducted |
+      | Error in cash book | Wrong | Right |
+      | Error by the bank | Right | Wrong |
+
+      ### Method
+
+      Work in two steps.
+
+      1. **Correct the cash book.** Pass entries for items the bank knew first: add interest, collections and direct deposits; deduct bank charges, standing-order payments and dishonoured cheques; and correct any cash book errors. This gives the **corrected cash book balance**.
+      2. **Reconcile to the passbook.** Start from the corrected cash book balance. Add cheques issued but not yet presented (the bank has not yet deducted them). Deduct cheques deposited but not yet credited (the bank has not yet added them). The result is the passbook balance, after allowing for any bank errors.
+
+      Written as a formula, for favourable balances: passbook balance = corrected cash book balance + unpresented cheques - uncredited deposits.
+
+      If either balance is an overdraft, treat it as a negative favourable balance, work the same formula, and reverse the label at the end.
+
+      ### Items that do not cause a difference
+
+      Cash in hand, cheques issued but not yet recorded in the cash book, and items entered in both records on the same date do not cause differences. Post-dated cheques received but not deposited are not recorded in the bank column until they are deposited.
+
+      ## Worked examples
+
+      ### Example 1: starting from the cash book
+
+      Cash book balance (debit): 28,000. Cheques issued, not presented: 6,000. Cheques deposited, not collected: 4,000. Passbook balance = 28,000 + 6,000 - 4,000 = 30,000 credit.
+
+      ### Example 2: items known first to the bank
+
+      Cash book shows 40,000 debit. The passbook shows interest credited 800, bank charges debited 300, a direct deposit from a customer 5,000, and a standing instruction paying insurance 1,500 debited. Corrected cash book balance = 40,000 + 800 - 300 + 5,000 - 1,500 = 44,000.
+
+      ### Example 3: both types of item
+
+      Passbook balance: 52,000 credit. Cheques issued but not presented: 9,000. Cheques deposited but not credited: 14,000. Balance as per the cash book = 52,000 - 9,000 + 14,000 = 57,000 debit. (From the passbook, a cheque issued but not presented has not yet reduced the passbook, so it is deducted; a cheque deposited but not credited is added.)
+
+      ### Example 4: an overdraft
+
+      Cash book shows an overdraft of 12,000 (credit). Cheque issued not presented 3,000; cheque deposited not collected 5,000. Treat the overdraft as a negative balance: -12,000 + 3,000 (unpresented cheque) - 5,000 (uncredited deposit) = -14,000. The passbook overdraft is 14,000.
+
+      ### Example 5: a dishonoured cheque
+
+      The cash book bank balance is 25,000. A cheque of 6,000 deposited last week returned unpaid; the bank has debited it. Corrected cash book balance = 25,000 - 6,000 = 19,000. The customer's account is debited again with 6,000.
+
+      ### Example 6: a cash book error
+
+      A cheque issued for 2,300 was entered in the cash book as 3,200. The cash book bank balance was reduced by 900 too much, so the corrected balance is higher by 900. If the cash book showed 30,000, the corrected balance is 30,900.
+
+      ## Common traps
+
+      > **Trap:** Mixing up debit and credit between cash book and passbook. A favourable balance is debit in the cash book and credit in the passbook.
+
+      - Adding when you should deduct: a cheque issued but not presented is added when going from cash book to passbook, and deducted going the other way.
+      - Treating an unpresented cheque as an error. It is only a timing difference and needs no entry.
+      - Passing a journal entry for timing differences. Only items the bank knew first need entries in the cash book.
+      - Forgetting to reverse everything when one of the balances is an overdraft.
+      - Treating a bank error as a cash book entry. Bank errors are corrected by the bank, not by the business.
+
+      ## How it is asked
+
+      - Which items cause a difference and which do not.
+      - Numerical: find the passbook or cash book balance from a list of items.
+      - Items of both types to be sorted before the answer is worked.
+      - Overdraft versions of the same question.
+
+      ## Quick revision
+
+      - Favourable balance: debit in the cash book, credit in the passbook.
+      - Cheques issued but not presented and cheques deposited but not credited are timing differences.
+      - Interest, collections and direct deposits increase the cash book balance.
+      - Charges, standing orders and dishonoured cheques decrease it.
+      - Unrecorded bank items need cash book entries; timing items do not.
+      - Errors in the cash book are corrected in the cash book; bank errors by the bank.
+      - If a balance is an overdraft, reverse all signs.
+      - Passbook balance = corrected cash book balance + unpresented cheques - uncredited deposits.
+
+      > **Exam tip:** Write the opening balance with its label (debit or credit, cash book or passbook) first. Most marks are lost by starting from the wrong figure.
+  - topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    title: "Inventories: valuation and cost"
+    reading_minutes: 9
+    references:
+      - "ICAI, Foundation Course Paper 1 Accounting, syllabus and study material, Institute of Chartered Accountants of India (icai.org)"
+      - "ICAI, Accounting Standards issued by the Accounting Standards Board (AS 1, AS 2, AS 5, AS 6, AS 10, AS 26, AS 29), Institute of Chartered Accountants of India"
+      - "Ministry of Corporate Affairs, Government of India, Companies Act, 2013 and the Companies (Accounting Standards) Rules, 2021"
+      - "Negotiable Instruments Act, 1881, India Code, Ministry of Law and Justice, Government of India"
+      - "Income-tax Act, 1961, depreciation provisions, Income Tax Department, Government of India (for contrast with accounting depreciation only)"
+    body: |
+      # Inventories: valuation and cost
+
+      ## What this topic covers
+
+      Inventory (stock) is usually the largest current asset of a trader or manufacturer, and its value decides both the profit and the balance sheet. This lesson explains what inventories are, what goes into their cost, the cost formulas, the lower-of-cost-and-NRV rule, the record systems and the adjustment of stock to the balance sheet date. It maps to Chapter 4 of Paper 1 (Accounting) of the CA Foundation syllabus: meaning, basis and technique of inventory valuation, cost of inventory, net realisable value and record system. The governing standard is AS 2, Valuation of Inventories, issued by ICAI.
+
+      ## Core ideas
+
+      ### What counts as inventory
+
+      Inventories are assets held for sale in the ordinary course of business, in the process of production for such sale, or in the form of materials and supplies to be used in production or in giving services. They include raw materials, work in progress, finished goods, stores and spares. Machinery held for use over several years is a fixed asset, not inventory, even if the business deals in machinery of a different kind.
+
+      ### Cost of inventories
+
+      Cost has three parts:
+
+      | Part | Includes | Excludes |
+      |---|---|---|
+      | Purchase cost | Price paid, import duties, non-recoverable taxes, freight inwards, handling | Trade discounts and rebates (deducted); recoverable taxes such as input tax credit |
+      | Conversion cost | Direct labour, direct expenses, systematic share of fixed and variable production overheads | Unusual wastage |
+      | Other costs | Costs to bring the item to its present location and condition | Selling costs, general administration overheads, storage after production unless needed for production, interest in the usual case |
+
+      Fixed production overheads are allocated on the basis of **normal capacity**. If production is lower than normal, unabsorbed overheads are charged to the profit and loss account, not added to stock.
+
+      ### Cost formulas
+
+      For items that are interchangeable, AS 2 allows two formulas:
+
+      1. **First-in, first-out (FIFO):** the items bought first are assumed sold first, so closing stock is valued at the latest prices.
+      2. **Weighted average cost:** cost of the opening stock plus purchases divided by the total units, recalculated either periodically or after each purchase.
+
+      **Specific identification** is used where goods are not interchangeable or are made for particular projects. **LIFO is not permitted** by AS 2. Standard cost and the retail method may be used as techniques if the results approximate actual cost.
+
+      | Basis | Closing stock when prices rise | Cost of goods sold | Profit |
+      |---|---|---|---|
+      | FIFO | Higher (recent prices) | Lower | Higher |
+      | Weighted average | In between | In between | In between |
+
+      ### Lower of cost and net realisable value
+
+      Inventories are shown at the **lower of cost and net realisable value (NRV)**. NRV is the estimated selling price in the ordinary course of business less the estimated costs of completion and the costs needed to make the sale. The comparison is made **item by item** or for groups of similar items, not on the grand total (unless items are so related that this is the only fair way). Raw materials held for use in production are not written down below cost if the finished goods will sell at or above cost.
+
+      ### Record systems
+
+      - **Periodic system:** a physical count at the end of the period; cost of goods sold is worked out as opening stock + purchases - closing stock.
+      - **Perpetual system:** records every receipt and issue, so the book balance is available at any time. A physical check is still done at intervals to find shortages.
+
+      ### Adjusting stock to the balance sheet date
+
+      If the count is done on a date other than the balance sheet date, the value must be adjusted. Sales are taken at cost, so that profit margin is not included.
+
+      - **Count before the year end:** stock at year end = value at count + purchases after the count - cost of goods sold after the count (and adjust for returns).
+      - **Count after the year end:** stock at year end = value at count + cost of goods sold since year end - purchases since year end.
+
+      Goods sent on **consignment** remain stock of the sender; goods on **sale or return** remain stock until approved. Goods held for others (on consignment from others) are not stock of the holder.
+
+      ## Worked examples
+
+      ### Example 1: cost of purchases
+
+      Invoice price 1,00,000; trade discount 10%; freight inwards 2,500; cash discount for early payment 1,800 (a financing item, not part of cost). Cost = 1,00,000 - 10,000 + 2,500 = 92,500.
+
+      ### Example 2: FIFO
+
+      Opening 100 units at 10. Bought 200 units at 12, then 100 units at 14. Sold 250 units. Closing stock is 150 units. Under FIFO, the 250 sold come from 100 at 10 and 150 at 12. Closing = 50 at 12 + 100 at 14 = 600 + 1,400 = 2,000.
+
+      ### Example 3: weighted average
+
+      Same data. Total cost = 1,000 + 2,400 + 1,400 = 4,800 for 400 units; average 12 per unit. Closing 150 units × 12 = 1,800.
+
+      ### Example 4: lower of cost and NRV
+
+      | Item | Cost | NRV | Valued at |
+      |---|---|---|---|
+      | A | 30,000 | 36,000 | 30,000 |
+      | B | 22,000 | 18,000 | 18,000 |
+      | C | 15,000 | 15,000 | 15,000 |
+
+      Total = 63,000. Item A is not written up to its NRV.
+
+      ### Example 5: count before year end
+
+      Stock counted on 25 March was valued at 1,60,000. Between 25 and 31 March, purchases were 40,000 and sales were 70,000 at a margin of 25% on sales. Cost of the sales = 70,000 × 75% = 52,500. Stock at 31 March = 1,60,000 + 40,000 - 52,500 = 1,47,500.
+
+      ### Example 6: count after year end
+
+      Stock on 8 April was 90,000. From 1 to 8 April, purchases 20,000, sales 45,000 at a gross profit of 20% on cost. Cost of the sales = 45,000 × 100/120 = 37,500. Stock at 31 March = 90,000 + 37,500 - 20,000 = 1,07,500.
+
+      ## Common traps
+
+      > **Trap:** Adding selling and administration costs to the cost of stock. They are charged to profit and loss.
+
+      - Using the sale price instead of cost in the date adjustment.
+      - Reading a gross profit percentage on sales as one on cost, or the other way round.
+      - Writing stock up above cost because NRV is higher.
+      - Treating LIFO as an allowed method under AS 2.
+      - Comparing cost and NRV on the total instead of item by item.
+      - Deducting cash discounts from the cost of purchase; trade discounts are deducted, cash discounts for prompt payment are financing items.
+      - Counting goods lying with a consignee as the consignee's stock.
+
+      ## How it is asked
+
+      - Cost of inventory from an invoice with discounts and freight.
+      - FIFO and weighted average numerical, with a sale.
+      - Lower of cost and NRV for several items.
+      - Stock at the year end from a count on a different date.
+      - Concept questions on what AS 2 allows and what it forbids.
+
+      ## Quick revision
+
+      - Inventories include raw material, work in progress, finished goods, stores and spares.
+      - Cost = purchase cost + conversion cost + other costs to reach present location and condition.
+      - Trade discounts are deducted; selling and general administration costs are excluded.
+      - AS 2 allows FIFO and weighted average; it does not allow LIFO.
+      - Value at the lower of cost and NRV, item by item.
+      - NRV = selling price - completion costs - selling costs.
+      - Fixed overheads are absorbed on normal capacity.
+      - In date adjustment, put sales at cost.
+      - Consignment stock remains with the consignor.
+
+      > **Exam tip:** In a stock-date question, draw a line for the balance sheet date and mark each transaction as before or after it. Then ask whether it moves stock up or down.
+  - topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    title: "Depreciation and Amortisation"
+    reading_minutes: 10
+    references:
+      - "ICAI, Foundation Course Paper 1 Accounting, syllabus and study material, Institute of Chartered Accountants of India (icai.org)"
+      - "ICAI, Accounting Standards issued by the Accounting Standards Board (AS 1, AS 2, AS 5, AS 6, AS 10, AS 26, AS 29), Institute of Chartered Accountants of India"
+      - "Ministry of Corporate Affairs, Government of India, Companies Act, 2013 and the Companies (Accounting Standards) Rules, 2021"
+      - "Negotiable Instruments Act, 1881, India Code, Ministry of Law and Justice, Government of India"
+      - "Income-tax Act, 1961, depreciation provisions, Income Tax Department, Government of India (for contrast with accounting depreciation only)"
+    body: |
+      # Depreciation and Amortisation
+
+      ## What this topic covers
+
+      Fixed assets give service over several years, so their cost has to be spread over those years. This lesson covers tangible and intangible assets, the meaning of depreciation and amortisation, the straight-line and written-down-value methods, the accounting entries, a sale of an asset, and a change in the method. It maps to Chapter 5 of Paper 1 (Accounting) of the CA Foundation syllabus: tangible and intangible assets (meaning and difference), concepts, methods of computation and accounting treatment of depreciation or amortisation, and change in depreciation method. The relevant standards are AS 6 (depreciation accounting), AS 10 (property, plant and equipment) and AS 26 (intangible assets), issued by ICAI.
+
+      ## Core ideas
+
+      ### Tangible and intangible assets
+
+      | Basis | Tangible asset | Intangible asset |
+      |---|---|---|
+      | Physical form | Has a physical form | No physical form |
+      | Examples | Machinery, buildings, furniture, vehicles | Patents, copyrights, trademarks, licences, software, goodwill |
+      | Writing off the cost | Depreciation | Amortisation |
+      | Land | Normally not depreciated (it has unlimited life) | Not applicable |
+
+      Depreciation and amortisation mean the same process, spreading cost over life. "Depreciation" is the word used for tangible assets and "amortisation" for intangible assets. "Depletion" is used for wasting assets such as mines.
+
+      ### Why charge depreciation
+
+      An asset loses value through wear and tear, passage of time, obsolescence and exhaustion. Charging depreciation matches the cost of the asset against the revenue it helps earn (the matching concept), gives a true profit figure, and keeps funds in the business by reducing the amount that can be withdrawn as profit. Depreciation is a **non-cash expense**: no money leaves the business when it is charged.
+
+      Factors in the calculation: **cost** of the asset (purchase price plus freight, installation and other costs of getting it ready), **estimated useful life**, and **estimated residual (scrap) value**.
+
+      ### Methods
+
+      | Method | Rule | Features |
+      |---|---|---|
+      | Straight-line (SLM) | (Cost - residual value) / useful life, the same each year | Simple; charge is equal every year |
+      | Written down value (WDV or diminishing balance) | A fixed percentage of the opening book value each year | Charge is high early and falls; repairs tend to rise as the asset ages, so the total burden evens out |
+
+      Other methods are the annuity method, the sum-of-years'-digits method and the machine-hour method. For the Foundation level the first two matter most.
+
+      ### Part-year charge
+
+      If an asset is bought or sold during the year, depreciation is charged for the **period of use**, usually by months. For example, an asset bought on 1 October is charged for six months in a year ending 31 March.
+
+      ### Accounting entries
+
+      Two ways to record depreciation:
+
+      1. **Without a provision account:** Depreciation A/c Dr; To Asset A/c. The asset is shown at its reduced book value.
+      2. **With a provision for depreciation account:** Depreciation A/c Dr; To Provision for depreciation A/c. The asset stays at cost and the provision is deducted from it on the balance sheet.
+
+      At the year end, depreciation is transferred to the profit and loss account: Profit and loss A/c Dr; To Depreciation A/c.
+
+      ### Sale of an asset
+
+      When an asset is sold, first charge depreciation up to the date of sale. Then compare the sale price with the book value:
+
+      - Sale price above book value gives a **profit on sale**.
+      - Sale price below book value gives a **loss on sale**.
+
+      Both go to the profit and loss account.
+
+      ### Change in the depreciation method
+
+      A change from one method to another is treated as a **change in accounting policy**. It is made only if required by law or by a standard, or if the new method gives a more appropriate presentation. The depreciation is **recalculated from the date the asset was first used** as if the new method had always applied. The resulting excess or shortfall up to the date of change is adjusted in the year of change, and the fact is disclosed.
+
+      A change in the **estimated life or residual value** is a change in an estimate, not in method. The unamortised book value is spread over the remaining revised life from the current year.
+
+      ### Amortisation of intangible assets
+
+      An intangible asset is recorded at cost and amortised over its useful life. AS 26 contains a rebuttable presumption that the useful life will not exceed ten years from the date it is available for use. A longer life must be justified. Internally generated goodwill is not recognised as an asset; only purchased goodwill is.
+
+      ## Worked examples
+
+      ### Example 1: straight-line
+
+      Machine costs 5,00,000, residual value 50,000, life 5 years. Annual depreciation = (5,00,000 - 50,000) / 5 = 90,000.
+
+      ### Example 2: written down value
+
+      Cost 2,00,000; rate 20% on WDV. Year 1: 40,000; book value 1,60,000. Year 2: 32,000; book value 1,28,000. Year 3: 25,600; book value 1,02,400.
+
+      ### Example 3: part-year
+
+      Machine of 1,20,000 bought on 1 October; SLM at 10% on cost; year end 31 March. Depreciation = 1,20,000 × 10% × 6/12 = 6,000.
+
+      ### Example 4: sale of an asset
+
+      Cost 1,00,000 on 1 April, year 1; WDV 10%. Depreciation: 10,000, 9,000, 8,100. Book value at the end of year 3 = 72,900. If sold for 70,000 on that date, loss = 2,900.
+
+      ### Example 5: change in method
+
+      Cost 1,00,000 bought on 1 April year 1; SLM 10% charged for three years (30,000 in total). At the end of year 3 the firm changes to WDV at 20% with effect from the date of purchase. WDV depreciation over three years would have been 20,000 + 16,000 + 12,800 = 48,800. Additional depreciation charged in year 3 = 48,800 - 30,000 = 18,800. Book value = 1,00,000 - 48,800 = 51,200.
+
+      ### Example 6: amortisation
+
+      A patent bought for 3,00,000 with a useful life of 6 years is amortised at 3,00,000 / 6 = 50,000 per year.
+
+      ### Example 7: change in estimate
+
+      A machine of 1,00,000 with no scrap and a 10-year life has been depreciated by SLM for 4 years (book value 60,000). The remaining life is now reckoned at 3 years. Annual depreciation from now = 60,000 / 3 = 20,000. The earlier years are not changed.
+
+      ## Common traps
+
+      > **Trap:** In the WDV method, applying the percentage to original cost. It applies to the opening book value.
+
+      - Forgetting to deduct the residual value in the straight-line formula.
+      - Not charging part-year depreciation up to the date of sale.
+      - Treating a change in estimated life as a change in method.
+      - Depreciating land.
+      - Treating depreciation as a cash outflow.
+      - Using the word depreciation for an intangible asset in the exam answer when the question asks for amortisation (marks may turn on the term).
+      - Forgetting that residual value is ignored in the WDV method when the percentage is given.
+
+      ## How it is asked
+
+      - Compute annual depreciation by each method for several years.
+      - Part-year charge for a purchase or sale.
+      - Profit or loss on the sale of an asset.
+      - Effect of a change in method or of a change in estimated life.
+      - Concept: tangible versus intangible, depreciation versus amortisation.
+
+      ## Quick revision
+
+      - SLM: (cost - residual value) / life, equal each year.
+      - WDV: fixed percentage on opening book value.
+      - Depreciation is a non-cash charge.
+      - Land is not depreciated.
+      - Part-year charge by months.
+      - Sale: depreciate to the date of sale, then compare with book value.
+      - Change in method: recalculate from the date of first use; adjust in the year of change.
+      - Change in estimate: spread the book value over the remaining life.
+      - Intangibles are amortised; AS 26 presumes a life of no more than ten years.
+
+      > **Exam tip:** For any multi-year depreciation question, write a small table with columns for opening value, charge, closing value. It prevents the SLM and WDV mix-up.
+  - topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    title: "Bills of Exchange and Promissory Notes"
+    reading_minutes: 10
+    references:
+      - "ICAI, Foundation Course Paper 1 Accounting, syllabus and study material, Institute of Chartered Accountants of India (icai.org)"
+      - "ICAI, Accounting Standards issued by the Accounting Standards Board (AS 1, AS 2, AS 5, AS 6, AS 10, AS 26, AS 29), Institute of Chartered Accountants of India"
+      - "Ministry of Corporate Affairs, Government of India, Companies Act, 2013 and the Companies (Accounting Standards) Rules, 2021"
+      - "Negotiable Instruments Act, 1881, India Code, Ministry of Law and Justice, Government of India"
+      - "Income-tax Act, 1961, depreciation provisions, Income Tax Department, Government of India (for contrast with accounting depreciation only)"
+    body: |
+      # Bills of Exchange and Promissory Notes
+
+      ## What this topic covers
+
+      Credit sales are often settled with a written promise or order to pay on a fixed date. This lesson covers the bill of exchange and the promissory note, their parties, the due date, and the journal entries in the books of the drawer, the drawee and the endorsee, including discounting, endorsement, dishonour, retirement, renewal and accommodation bills. It maps to Chapter 6 of Paper 1 (Accounting) of the CA Foundation syllabus: meaning of bills of exchange and promissory notes and their accounting treatment; accommodation bills. The legal definitions come from the Negotiable Instruments Act, 1881.
+
+      ## Core ideas
+
+      ### The two instruments
+
+      A **promissory note** (section 4 of the Act) is a written, unconditional promise signed by the maker to pay a certain sum of money to a certain person, on demand or at a fixed future time. A **bill of exchange** (section 5) is a written, unconditional **order** signed by the maker (the drawer) directing a certain person (the drawee) to pay a certain sum to a certain person or the bearer.
+
+      | Basis | Promissory note | Bill of exchange |
+      |---|---|---|
+      | Nature | A promise to pay | An order to pay |
+      | Parties | Maker (debtor) and payee | Drawer, drawee (acceptor after acceptance) and payee |
+      | Number of parties | Two | Three (drawer and payee may be the same person) |
+      | Acceptance | Not required | Required from the drawee |
+      | Who is primarily liable | Maker | Acceptor (drawee); drawer is liable if the acceptor fails |
+
+
+      A bill drawn by a creditor on a debtor who accepts it is a **trade bill**. The creditor is the **drawer** and also the payee; the debtor is the drawee and, after signing acceptance, the **acceptor**. For a promissory note given by a debtor to a creditor, the debtor is the maker and the creditor the payee.
+
+      ### Due date and days of grace
+
+      The **date of maturity** (due date) is the date on which payment is legally due. Three days of grace are added to the stated time, unless the instrument is payable at sight or on demand.
+
+      - Bill of 2 months dated 15 January: nominal due date 15 March; legal due date 18 March.
+      - Bill of 90 days dated 10 January: counting from the day after the date of the bill, 90 days end on 10 April, so the legal due date is 13 April (in a non-leap year).
+      - If a period in months ends on a day that does not exist in that month, the last day of the month is taken. A bill dated 31 January for one month falls due on 28 February (non-leap year) and, with grace, on 3 March.
+      - If the due date is a public holiday, the bill falls due on the previous working day.
+
+      ### Journal entries
+
+      **A trade bill drawn by the seller (drawer) on the buyer (drawee).**
+
+      | Event | Drawer's books | Drawee's books |
+      |---|---|---|
+      | Bill accepted | Bills receivable A/c Dr; To Drawee | Drawer Dr; To Bills payable A/c |
+      | Held until due and paid | Bank A/c Dr; To Bills receivable | Bills payable A/c Dr; To Bank |
+      | Discounted with the bank | Bank A/c Dr (net); Discount A/c Dr; To Bills receivable | No entry |
+      | Endorsed to a creditor | Creditor Dr; To Bills receivable | No entry |
+      | Dishonoured when held | Drawee Dr; To Bills receivable | Bills payable Dr; To Drawer |
+      | Dishonoured after discounting | Drawee Dr; To Bank (amount due plus charges) | Bills payable Dr; To Drawer |
+
+      For a promissory note, the debtor's entries are the same as for a drawee, using bills payable, and the creditor's entries are the same as for a drawer.
+
+      ### Discounting
+
+      A holder who needs cash before the due date can discount the bill with a bank. The bank pays the amount less a discount calculated on the face value for the unexpired period. If the bill is later dishonoured, the bank recovers the full amount from the holder who discounted it, so the holder debits the drawee again.
+
+      ### Endorsement
+
+      An endorsement passes the bill to a third party, usually in settlement of a debt. The endorser is relieved of that debt, and the endorsee collects from the acceptor. If dishonoured, the endorsee returns it to the endorser, who revives the earlier debts.
+
+      ### Dishonour and noting
+
+      A bill is dishonoured when the acceptor fails to pay on the due date. The holder may get the bill **noted** by a notary public, who records the fact; the cost is called **noting charges** and is normally recoverable from the drawee.
+
+      ### Retirement of a bill
+
+      A drawee who pays before the due date **retires** the bill and usually gets a rebate (a discount) for the unexpired time. The drawee debits bills payable, credits bank, and credits discount received for the rebate. The drawer debits bank and discount allowed, and credits bills receivable.
+
+      ### Renewal
+
+      If the drawee cannot pay, the old bill is cancelled and a new one is drawn, often with interest added. Old bill: Drawee Dr; To Bills receivable. Interest: Drawee Dr; To Interest. New bill: Bills receivable Dr; To Drawee.
+
+      ### Accommodation bills
+
+      An **accommodation bill** is drawn and accepted without any trade transaction, so that one or both parties obtain money by discounting it. If A draws a bill on B, B accepts it, and A discounts it, A gets the funds and sends B his share. The discount is shared between the two in the agreed ratio. On the due date, A must supply B with the funds needed to meet the bill. Such bills are used as mutual help between two parties; no real debt exists between them.
+
+      ## Worked examples
+
+      ### Example 1: discounting
+
+      A bill of 20,000 drawn at 3 months is discounted two months before the due date at 12% a year. Discount = 20,000 × 12% × 2/12 = 400. Bank receives 19,600.
+
+      ### Example 2: dishonour after discounting
+
+      The same bill is dishonoured. The bank claims 20,000 and noting charges of 150. Entry in the drawer's books: Drawee Dr 20,150; To Bank 20,150.
+
+      ### Example 3: endorsement
+
+      A holds a bill of 8,000 from B and endorses it to C, to whom he owes 8,000. A: C Dr 8,000; To Bills receivable 8,000. If B dishonours, C returns the bill to A, and A reverses: B Dr 8,000; To C 8,000.
+
+      ### Example 4: retirement under rebate
+
+      Drawee retires a bill of 10,000 two months early, and the rebate is allowed at 6% a year: 10,000 × 6% × 2/12 = 100. Drawee: Bills payable Dr 10,000; To Bank 9,900; To Discount received 100. Drawer: Bank Dr 9,900; Discount allowed Dr 100; To Bills receivable 10,000.
+
+      ### Example 5: renewal
+
+      A bill of 15,000 is renewed with interest of 450 and a new bill of 15,450 is drawn. Old bill: Drawee Dr 15,000; To Bills receivable 15,000. Interest: Drawee Dr 450; To Interest received 450. New bill: Bills receivable Dr 15,450; To Drawee 15,450.
+
+      ### Example 6: accommodation bill
+
+      A draws a bill of 10,000 on B and B accepts it, with no sale between them. A discounts it with the bank for 9,800 (discount 200) and sends B half the proceeds, 4,900. The discount is shared equally, 100 each. A's books: Bills receivable Dr 10,000, To B 10,000; Bank Dr 9,800 and Discount Dr 200, To Bills receivable 10,000; B Dr 4,900, To Bank 4,900. B's books: A Dr 10,000, To Bills payable 10,000; Bank Dr 4,900, To A 4,900. Before the due date A must send B the 10,000 needed to pay the bill.
+
+      ## Common traps
+
+      > **Trap:** Adding grace days to a bill payable at sight or on demand. None are allowed.
+
+      - Discount is calculated on the face value of the bill, not on the amount received.
+      - A dishonoured discounted bill is a debit to the drawee but a credit to the bank, not to bills receivable.
+      - A promissory note has two parties; a bill has three.
+      - Retirement gives a rebate; discounting gives a discount charge.
+      - Noting charges are debited to the drawee when recoverable.
+      - Endorsement changes no cash and no bank entry.
+
+      ## How it is asked
+
+      - Difference between a bill and a note.
+      - Due date from a date and a period, with grace.
+      - Journal entries for each stage of one bill.
+      - Discount working and the amount the bank pays.
+      - Renewal with interest and accommodation bills.
+
+      ## Quick revision
+
+      - Note: promise, two parties. Bill: order, three parties.
+      - Acceptance is needed for a bill, not for a note.
+      - Three days of grace; none for a bill at sight or on demand.
+      - Discount = face value × rate × unexpired time.
+      - After discounting, dishonour: debit drawee, credit bank.
+      - Endorsement: credit bills receivable, debit the creditor.
+      - Retirement gives a rebate; renewal can add interest.
+      - An accommodation bill has no trade behind it.
+
+      > **Exam tip:** For any bill question, first fix the date of maturity, then trace what happened between acceptance and maturity. Write the entry for each event.

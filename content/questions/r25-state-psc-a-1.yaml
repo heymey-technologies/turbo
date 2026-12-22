@@ -1,0 +1,838 @@
+set: r25-state-psc-a-1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  # Karnataka at a glance
+  - topic_id: ef4f24c3-ed40-79b1-8e12-b5ef5eea74c8
+    difficulty: 2
+    stem: "Mysore State was renamed Karnataka in which year?"
+    options:
+      - { id: a, text: "1956" }
+      - { id: b, text: "1960" }
+      - { id: c, text: "1973" }
+      - { id: d, text: "1981" }
+    correct: c
+    explanation: "The state formed in 1956 kept the name Mysore. It was renamed Karnataka on 1 November 1973."
+  - topic_id: ef4f24c3-ed40-79b1-8e12-b5ef5eea74c8
+    difficulty: 3
+    stem: "Which bird is the state bird of Karnataka?"
+    options:
+      - { id: a, text: "Indian roller" }
+      - { id: b, text: "Great hornbill" }
+      - { id: c, text: "Indian peafowl" }
+      - { id: d, text: "Malabar grey hornbill" }
+    correct: a
+    explanation: "Karnataka's state bird is the Indian roller (Neelakanta). The great hornbill is the state bird of Kerala, a common mix-up."
+  - topic_id: ef4f24c3-ed40-79b1-8e12-b5ef5eea74c8
+    difficulty: 2
+    stem: "With how many Indian states does Karnataka share a land border?"
+    options:
+      - { id: a, text: "Five" }
+      - { id: b, text: "Six" }
+      - { id: c, text: "Seven" }
+      - { id: d, text: "Four" }
+    correct: b
+    explanation: "Karnataka borders Goa, Maharashtra, Telangana, Andhra Pradesh, Tamil Nadu and Kerala, which makes six states."
+  - topic_id: ef4f24c3-ed40-79b1-8e12-b5ef5eea74c8
+    difficulty: 3
+    stem: "Mullayanagiri, the highest peak in Karnataka, lies in which district?"
+    options:
+      - { id: a, text: "Kodagu" }
+      - { id: b, text: "Shivamogga" }
+      - { id: c, text: "Uttara Kannada" }
+      - { id: d, text: "Chikkamagaluru" }
+    correct: d
+    explanation: "Mullayanagiri is in the Baba Budangiri range of Chikkamagaluru district. Kodagu is known for Talakaveri and coffee, not the state's highest peak."
+  - topic_id: ef4f24c3-ed40-79b1-8e12-b5ef5eea74c8
+    difficulty: 1
+    stem: "Karnataka Rajyotsava, the state formation day, is celebrated on which date?"
+    options:
+      - { id: a, text: "1 May" }
+      - { id: b, text: "2 June" }
+      - { id: c, text: "1 November" }
+      - { id: d, text: "26 January" }
+    correct: c
+    explanation: "The state was formed on 1 November 1956 under the States Reorganisation Act, so Rajyotsava falls on 1 November. 1 May is Maharashtra Day and 2 June is Telangana's formation day."
+
+  # History and culture of Karnataka
+  - topic_id: 7979298b-9fc3-728e-8bf4-ce31536b3b4f
+    difficulty: 2
+    stem: "The temples at Belur and Halebidu were built by which dynasty?"
+    options:
+      - { id: a, text: "Chalukyas of Badami" }
+      - { id: b, text: "Hoysalas" }
+      - { id: c, text: "Rashtrakutas" }
+      - { id: d, text: "Western Gangas" }
+    correct: b
+    explanation: "Belur (Chennakeshava temple) and Halebidu (Hoysaleswara temple) are Hoysala temples. Halebidu, then called Dorasamudra, was the Hoysala capital."
+  - topic_id: 7979298b-9fc3-728e-8bf4-ce31536b3b4f
+    difficulty: 3
+    stem: "The Aihole inscription, which records Pulakeshin II's victory over Harsha, was composed by whom?"
+    options:
+      - { id: a, text: "Harisena" }
+      - { id: b, text: "Banabhatta" }
+      - { id: c, text: "Ravikirti" }
+      - { id: d, text: "Pampa" }
+    correct: c
+    explanation: "Ravikirti, the court poet of Pulakeshin II, composed the Aihole inscription. Harisena wrote the Allahabad pillar inscription of Samudragupta, and Banabhatta was Harsha's own court poet."
+  - topic_id: 7979298b-9fc3-728e-8bf4-ce31536b3b4f
+    difficulty: 3
+    stem: "Basavanna, the 12th-century social reformer, served as a minister in the court of which ruler?"
+    options:
+      - { id: a, text: "Bijjala II of the Kalachuris" }
+      - { id: b, text: "Vishnuvardhana of the Hoysalas" }
+      - { id: c, text: "Krishnadevaraya of Vijayanagara" }
+      - { id: d, text: "Amoghavarsha I of the Rashtrakutas" }
+    correct: a
+    explanation: "Basavanna was a minister of the Kalachuri king Bijjala II at Kalyana. There he led the Sharana movement and the Anubhava Mantapa."
+  - topic_id: 7979298b-9fc3-728e-8bf4-ce31536b3b4f
+    difficulty: 3
+    stem: "The Gommateshwara (Bahubali) statue at Shravanabelagola was installed by Chavundaraya. He was a minister of which dynasty?"
+    options:
+      - { id: a, text: "Hoysalas" }
+      - { id: b, text: "Rashtrakutas" }
+      - { id: c, text: "Kadambas" }
+      - { id: d, text: "Western Gangas" }
+    correct: d
+    explanation: "Chavundaraya was a minister and general of the Western Ganga kings of Talakad. The statue was made in the late 10th century, before the Hoysalas rose to power."
+  - topic_id: 7979298b-9fc3-728e-8bf4-ce31536b3b4f
+    difficulty: 4
+    stem: "Consider the following statements: 1. The Vijayanagara Empire was founded by Harihara and Bukka in 1336. 2. The Battle of Talikota (1565) was fought between Vijayanagara and an alliance of Deccan Sultanates. 3. Krishnadevaraya wrote Amuktamalyada in Kannada. Which of the statements given above are correct?"
+    options:
+      - { id: a, text: "1 and 3 only" }
+      - { id: b, text: "1 and 2 only" }
+      - { id: c, text: "2 and 3 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: b
+    explanation: "Statements 1 and 2 are correct. Krishnadevaraya wrote Amuktamalyada in Telugu, not Kannada, so statement 3 is wrong."
+
+  # Geography of Karnataka
+  - topic_id: 174e4034-0815-7629-8453-272319d2cfe3
+    difficulty: 2
+    stem: "Jog Falls in Karnataka is formed by which river?"
+    options:
+      - { id: a, text: "Kali" }
+      - { id: b, text: "Netravati" }
+      - { id: c, text: "Sharavathi" }
+      - { id: d, text: "Tunga" }
+    correct: c
+    explanation: "The Sharavathi river drops over Jog Falls on the border of Shivamogga and Uttara Kannada districts."
+  - topic_id: 174e4034-0815-7629-8453-272319d2cfe3
+    difficulty: 3
+    stem: "The Tunga and Bhadra rivers join at Koodli to form the Tungabhadra. Koodli is near which town?"
+    options:
+      - { id: a, text: "Shivamogga" }
+      - { id: b, text: "Hosapete" }
+      - { id: c, text: "Chikkamagaluru" }
+      - { id: d, text: "Hassan" }
+    correct: a
+    explanation: "Koodli lies close to Shivamogga. Hosapete is further downstream, where the Tungabhadra dam stands."
+  - topic_id: 174e4034-0815-7629-8453-272319d2cfe3
+    difficulty: 3
+    stem: "The Kaveri river rises at Talakaveri in which district of Karnataka?"
+    options:
+      - { id: a, text: "Hassan" }
+      - { id: b, text: "Mysuru" }
+      - { id: c, text: "Chikkamagaluru" }
+      - { id: d, text: "Kodagu" }
+    correct: d
+    explanation: "Talakaveri is in the Brahmagiri hills of Kodagu district, in the Western Ghats."
+  - topic_id: 174e4034-0815-7629-8453-272319d2cfe3
+    difficulty: 3
+    stem: "In Karnataka's physical divisions, the term 'Malnad' refers to which area?"
+    options:
+      - { id: a, text: "The narrow coastal strip along the Arabian Sea" }
+      - { id: b, text: "The hilly, heavily forested belt of the Western Ghats" }
+      - { id: c, text: "The dry, open plains of the northern plateau" }
+      - { id: d, text: "The delta of the Kaveri near the eastern border" }
+    correct: b
+    explanation: "Malnad means hill country: the rainy, forested Western Ghats belt. The coast is called Karavali and the plateau plains are called Bayaluseeme."
+  - topic_id: 174e4034-0815-7629-8453-272319d2cfe3
+    difficulty: 4
+    stem: "Consider the following statements: 1. Almatti dam is built on the Krishna. 2. Krishna Raja Sagara (KRS) dam is built on the Kaveri. 3. The Tungabhadra dam is located near Hosapete. Which of the statements given above are correct?"
+    options:
+      - { id: a, text: "1 and 2 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1 and 3 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: d
+    explanation: "All three are correct. Almatti is on the Krishna in north Karnataka, KRS is on the Kaveri near Mysuru, and the Tungabhadra dam is at Hosapete."
+
+  # Economy of Karnataka
+  - topic_id: 2b64a604-9b26-7e1a-8762-8b7080f2560e
+    difficulty: 2
+    stem: "Karnataka is the largest producer in India of which plantation crop?"
+    options:
+      - { id: a, text: "Tea" }
+      - { id: b, text: "Natural rubber" }
+      - { id: c, text: "Coffee" }
+      - { id: d, text: "Cardamom" }
+    correct: c
+    explanation: "Karnataka grows most of India's coffee, mainly in Kodagu, Chikkamagaluru and Hassan. Kerala leads in natural rubber and Assam in tea."
+  - topic_id: 2b64a604-9b26-7e1a-8762-8b7080f2560e
+    difficulty: 4
+    stem: "The Hutti gold mines are located in which district of Karnataka?"
+    options:
+      - { id: a, text: "Kolar" }
+      - { id: b, text: "Raichur" }
+      - { id: c, text: "Ballari" }
+      - { id: d, text: "Chitradurga" }
+    correct: b
+    explanation: "Hutti is in Raichur district. Kolar is the tempting option because of the Kolar Gold Fields, but those mines closed in 2001."
+  - topic_id: 2b64a604-9b26-7e1a-8762-8b7080f2560e
+    difficulty: 3
+    stem: "Which public sector company in Bengaluru grew out of Hindustan Aircraft, set up in 1940 by Walchand Hirachand?"
+    options:
+      - { id: a, text: "Bharat Electronics Limited" }
+      - { id: b, text: "Hindustan Machine Tools" }
+      - { id: c, text: "Indian Telephone Industries" }
+      - { id: d, text: "Hindustan Aeronautics Limited" }
+    correct: d
+    explanation: "Hindustan Aircraft was set up in Bengaluru in 1940 and later became Hindustan Aeronautics Limited (HAL), which builds aircraft and helicopters."
+  - topic_id: 2b64a604-9b26-7e1a-8762-8b7080f2560e
+    difficulty: 3
+    stem: "The steel plant at Bhadravati, which began as the Mysore Iron Works, is named after which engineer and former Diwan of Mysore?"
+    options:
+      - { id: a, text: "Mirza Ismail" }
+      - { id: b, text: "M. Visvesvaraya" }
+      - { id: c, text: "K. Seshadri Iyer" }
+      - { id: d, text: "Kengal Hanumanthaiah" }
+    correct: b
+    explanation: "It is the Visvesvaraya Iron and Steel Plant, named after Sir M. Visvesvaraya, who also designed the KRS dam. Kengal Hanumanthaiah was a Chief Minister, not a Diwan."
+  - topic_id: 2b64a604-9b26-7e1a-8762-8b7080f2560e
+    difficulty: 3
+    stem: "Ramanagara in Karnataka is known for its large market for which product?"
+    options:
+      - { id: a, text: "Silk cocoons" }
+      - { id: b, text: "Coffee beans" }
+      - { id: c, text: "Arecanut" }
+      - { id: d, text: "Sandalwood" }
+    correct: a
+    explanation: "Ramanagara has one of the biggest silk cocoon markets in India. Karnataka is the leading producer of mulberry silk."
+
+  # Polity and administration of Karnataka
+  - topic_id: 1892ba6f-890e-7289-8af4-1c1f08c06cf9
+    difficulty: 2
+    stem: "How many members are elected to the Karnataka Legislative Assembly?"
+    options:
+      - { id: a, text: "224" }
+      - { id: b, text: "234" }
+      - { id: c, text: "175" }
+      - { id: d, text: "288" }
+    correct: a
+    explanation: "The Karnataka Legislative Assembly has 224 elected seats. 234 is Tamil Nadu, 175 is Andhra Pradesh and 288 is Maharashtra."
+  - topic_id: 1892ba6f-890e-7289-8af4-1c1f08c06cf9
+    difficulty: 3
+    stem: "Article 371J, which makes special provisions for the Hyderabad-Karnataka region (now Kalyana-Karnataka), was added by which Constitutional Amendment?"
+    options:
+      - { id: a, text: "73rd Amendment" }
+      - { id: b, text: "86th Amendment" }
+      - { id: c, text: "98th Amendment" }
+      - { id: d, text: "101st Amendment" }
+    correct: c
+    explanation: "The 98th Amendment Act, 2012 inserted Article 371J. It allows a development board and local reservation in jobs and education for the region."
+  - topic_id: 1892ba6f-890e-7289-8af4-1c1f08c06cf9
+    difficulty: 3
+    stem: "Suvarna Vidhana Soudha, where the Karnataka legislature holds sessions, is located in which city?"
+    options:
+      - { id: a, text: "Kalaburagi" }
+      - { id: b, text: "Belagavi" }
+      - { id: c, text: "Hubballi" }
+      - { id: d, text: "Mysuru" }
+    correct: b
+    explanation: "Suvarna Vidhana Soudha is in Belagavi, in north Karnataka. The legislature usually meets there for its winter session."
+  - topic_id: 1892ba6f-890e-7289-8af4-1c1f08c06cf9
+    difficulty: 3
+    stem: "The principal seat of the High Court of Karnataka is in Bengaluru. Where are its permanent benches?"
+    options:
+      - { id: a, text: "Mysuru and Mangaluru" }
+      - { id: b, text: "Belagavi and Ballari" }
+      - { id: c, text: "Hubballi and Raichur" }
+      - { id: d, text: "Dharwad and Kalaburagi" }
+    correct: d
+    explanation: "The High Court of Karnataka has permanent benches at Dharwad and Kalaburagi, which serve the northern districts."
+  - topic_id: 1892ba6f-890e-7289-8af4-1c1f08c06cf9
+    difficulty: 4
+    stem: "Consider the following statements about the Karnataka Legislative Council: 1. It has 75 members. 2. All its members are directly elected by the voters. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: "The Council has 75 members. Under Article 171, they are elected indirectly by MLAs, local bodies, graduates and teachers, or nominated by the Governor, so statement 2 is wrong."
+
+  # Welfare schemes of Karnataka
+  - topic_id: a19641d9-d5a1-79c4-8ceb-d33c727df9f1
+    difficulty: 2
+    stem: "Karnataka's Bhagyalakshmi scheme, started in 2006, is mainly meant for which purpose?"
+    options:
+      - { id: a, text: "Promoting the birth and education of girl children in poor families" }
+      - { id: b, text: "Supplying rice to families below the poverty line" }
+      - { id: c, text: "Giving health cover to members of co-operative societies" }
+      - { id: d, text: "Supplying milk to children in government schools" }
+    correct: a
+    explanation: "Bhagyalakshmi supports girl children born in poor families, with benefits tied to education and other conditions. The other options describe Anna Bhagya, Yashasvini and Ksheera Bhagya."
+  - topic_id: a19641d9-d5a1-79c4-8ceb-d33c727df9f1
+    difficulty: 3
+    stem: "Which Karnataka scheme gives milk to children in government schools and anganwadis?"
+    options:
+      - { id: a, text: "Anna Bhagya" }
+      - { id: b, text: "Ksheera Bhagya" }
+      - { id: c, text: "Vidya Siri" }
+      - { id: d, text: "Yashasvini" }
+    correct: b
+    explanation: "Ksheera means milk. Ksheera Bhagya, started in 2013, supplies milk to schoolchildren and anganwadi children to improve nutrition."
+  - topic_id: a19641d9-d5a1-79c4-8ceb-d33c727df9f1
+    difficulty: 3
+    stem: "The Yashasvini scheme of Karnataka, started in 2003, is a health care scheme for which group?"
+    options:
+      - { id: a, text: "State government employees" }
+      - { id: b, text: "Students of government colleges" }
+      - { id: c, text: "Members of rural co-operative societies" }
+      - { id: d, text: "Registered construction workers" }
+    correct: c
+    explanation: "Yashasvini is a co-operative health care scheme for farmers and other members of rural co-operative societies, who pay a small contribution."
+  - topic_id: a19641d9-d5a1-79c4-8ceb-d33c727df9f1
+    difficulty: 3
+    stem: "Bhoomi, one of Karnataka's early e-governance projects, computerised which records?"
+    options:
+      - { id: a, text: "Birth and death registrations" }
+      - { id: b, text: "Ration cards" }
+      - { id: c, text: "Vehicle registrations" }
+      - { id: d, text: "Rural land records" }
+    correct: d
+    explanation: "Bhoomi put rural land records (the RTC or pahani) online, so farmers could get printed copies at taluk kiosks instead of from village accountants."
+  - topic_id: a19641d9-d5a1-79c4-8ceb-d33c727df9f1
+    difficulty: 4
+    stem: "Consider the following statements: 1. Anna Bhagya is a food security scheme that supplies rice to poor families through the public distribution system. 2. Ksheera Bhagya provides milk to children in schools and anganwadis. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: "Both statements are correct. Anna Bhagya and Ksheera Bhagya were both launched in 2013, one for rice and one for milk."
+
+  # Kannada language paper (asked in English)
+  - topic_id: cab9f5d1-1b87-747c-840e-aa278b044320
+    difficulty: 2
+    stem: "Who was the first Kannada writer to receive the Jnanpith Award?"
+    options:
+      - { id: a, text: "D.R. Bendre" }
+      - { id: b, text: "Kuvempu" }
+      - { id: c, text: "Shivaram Karanth" }
+      - { id: d, text: "Masti Venkatesha Iyengar" }
+    correct: b
+    explanation: "Kuvempu received the Jnanpith in 1967 for Sri Ramayana Darshanam. Bendre, Karanth and Masti received it in later years."
+  - topic_id: cab9f5d1-1b87-747c-840e-aa278b044320
+    difficulty: 3
+    stem: "Kavirajamarga, the earliest available Kannada work on poetics, is linked with the court of which ruler?"
+    options:
+      - { id: a, text: "Pulakeshin II" }
+      - { id: b, text: "Vishnuvardhana" }
+      - { id: c, text: "Krishnadevaraya" }
+      - { id: d, text: "Amoghavarsha I" }
+    correct: d
+    explanation: "Kavirajamarga was written in the 9th century in the court of the Rashtrakuta king Amoghavarsha I, by the poet Srivijaya according to most scholars."
+  - topic_id: cab9f5d1-1b87-747c-840e-aa278b044320
+    difficulty: 3
+    stem: "Pampa, Ponna and Ranna are together known in Kannada literature by which name?"
+    options:
+      - { id: a, text: "Ratnatraya" }
+      - { id: b, text: "Ashtadiggajas" }
+      - { id: c, text: "Kavitrayam" }
+      - { id: d, text: "Navaratnas" }
+    correct: a
+    explanation: "The three great Jain poets of early Kannada are called the Ratnatraya, the three gems. Kavitrayam is the Telugu trio of Nannaya, Tikkana and Errana."
+  - topic_id: cab9f5d1-1b87-747c-840e-aa278b044320
+    difficulty: 4
+    stem: "Why is the Halmidi inscription important for the history of Kannada?"
+    options:
+      - { id: a, text: "It is the first printed book in Kannada" }
+      - { id: b, text: "It is a Hoysala land grant written in Sanskrit" }
+      - { id: c, text: "It is regarded as the earliest known inscription in Kannada" }
+      - { id: d, text: "It is a Vijayanagara record written in Telugu" }
+    correct: c
+    explanation: "The Halmidi inscription, usually dated to about the 5th century CE and linked to the Kadamba period, is regarded as the oldest known inscription in the Kannada language."
+  - topic_id: cab9f5d1-1b87-747c-840e-aa278b044320
+    difficulty: 3
+    stem: "In which year was Kannada declared a classical language by the Government of India?"
+    options:
+      - { id: a, text: "2008" }
+      - { id: b, text: "2004" }
+      - { id: c, text: "2013" }
+      - { id: d, text: "2005" }
+    correct: a
+    explanation: "Kannada and Telugu got classical status in 2008. Tamil was first, in 2004, Sanskrit followed in 2005 and Malayalam in 2013."
+
+  # Current issues in Karnataka (long-running issues)
+  - topic_id: 4a0cfb49-96e1-7f67-8278-6561a58c6c99
+    difficulty: 3
+    stem: "The Mahadayi Water Disputes Tribunal, set up in 2010, dealt with the claims of Karnataka, Maharashtra and which other state?"
+    options:
+      - { id: a, text: "Kerala" }
+      - { id: b, text: "Goa" }
+      - { id: c, text: "Tamil Nadu" }
+      - { id: d, text: "Telangana" }
+    correct: b
+    explanation: "The Mahadayi (Mhadei) rises in Karnataka and flows mostly through Goa, so Goa is the main party opposing Karnataka's diversion plans."
+  - topic_id: 4a0cfb49-96e1-7f67-8278-6561a58c6c99
+    difficulty: 3
+    stem: "The Belagavi border dispute between Maharashtra and Karnataka was examined by a commission set up in 1966. Who headed it?"
+    options:
+      - { id: a, text: "Fazl Ali" }
+      - { id: b, text: "K.M. Panikkar" }
+      - { id: c, text: "Mehr Chand Mahajan" }
+      - { id: d, text: "H.N. Kunzru" }
+    correct: c
+    explanation: "Former Chief Justice Mehr Chand Mahajan headed the commission. Maharashtra rejected its report, and the dispute later reached the Supreme Court. Fazl Ali, Panikkar and Kunzru formed the States Reorganisation Commission."
+  - topic_id: 4a0cfb49-96e1-7f67-8278-6561a58c6c99
+    difficulty: 4
+    stem: "Consider the following statements about the Cauvery dispute: 1. The Cauvery Water Disputes Tribunal gave its final award in 2007. 2. The Supreme Court delivered its judgment on the appeals in 2018. 3. Puducherry is not a party to the dispute. Which of the statements given above are correct?"
+    options:
+      - { id: a, text: "1 and 2 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: a
+    explanation: "The final award came in 2007 and the Supreme Court ruled on the appeals in February 2018. Puducherry is a party along with Karnataka, Tamil Nadu and Kerala, so statement 3 is wrong."
+  - topic_id: 4a0cfb49-96e1-7f67-8278-6561a58c6c99
+    difficulty: 4
+    stem: "The Kasturirangan High Level Working Group (2013) recommended declaring roughly what share of the Western Ghats as ecologically sensitive?"
+    options:
+      - { id: a, text: "About 15 per cent" }
+      - { id: b, text: "About 37 per cent" }
+      - { id: c, text: "About 64 per cent" }
+      - { id: d, text: "About 90 per cent" }
+    correct: b
+    explanation: "The Kasturirangan group proposed about 37 per cent of the Western Ghats as an Ecologically Sensitive Area. The earlier Gadgil panel wanted far wider protection."
+  - topic_id: 4a0cfb49-96e1-7f67-8278-6561a58c6c99
+    difficulty: 5
+    stem: "Mekedatu, the site of a proposed balancing reservoir and drinking water project opposed by Tamil Nadu, is on which river?"
+    options:
+      - { id: a, text: "Kabini" }
+      - { id: b, text: "Hemavathi" }
+      - { id: c, text: "Shimsha" }
+      - { id: d, text: "Kaveri" }
+    correct: d
+    explanation: "Mekedatu is a gorge on the Kaveri near the Tamil Nadu border. Tamil Nadu fears the project would reduce the flow it receives. Kabini, Hemavathi and Shimsha are tributaries of the Kaveri."
+
+  # Karnataka state paper practice
+  - topic_id: 5e93248d-af28-73b1-816b-20ae779b5f6e
+    difficulty: 2
+    stem: "How many seats does Karnataka have in the Lok Sabha?"
+    options:
+      - { id: a, text: "28" }
+      - { id: b, text: "25" }
+      - { id: c, text: "20" }
+      - { id: d, text: "48" }
+    correct: a
+    explanation: "Karnataka elects 28 members to the Lok Sabha. Andhra Pradesh has 25, Kerala 20 and Maharashtra 48."
+  - topic_id: 5e93248d-af28-73b1-816b-20ae779b5f6e
+    difficulty: 3
+    stem: "Rani Chennamma of Kittur led an armed revolt against the East India Company in which year?"
+    options:
+      - { id: a, text: "1799" }
+      - { id: b, text: "1857" }
+      - { id: c, text: "1824" }
+      - { id: d, text: "1830" }
+    correct: c
+    explanation: "Kittur Chennamma fought the Company in 1824, after it refused to accept her adopted son as heir. That was more than 30 years before the revolt of 1857."
+  - topic_id: 5e93248d-af28-73b1-816b-20ae779b5f6e
+    difficulty: 3
+    stem: "Tipu Sultan was killed in 1799 defending which fort during the Fourth Anglo-Mysore War?"
+    options:
+      - { id: a, text: "Srirangapatna" }
+      - { id: b, text: "Chitradurga" }
+      - { id: c, text: "Bangalore" }
+      - { id: d, text: "Bidar" }
+    correct: a
+    explanation: "Tipu died defending his capital, Srirangapatna, when the British stormed it in May 1799."
+  - topic_id: 5e93248d-af28-73b1-816b-20ae779b5f6e
+    difficulty: 4
+    stem: "Consider the following statements: 1. The Pattadakal group of monuments was built mainly under the Chalukyas of Badami. 2. Hampi was the capital of the Vijayanagara Empire. 3. Both Pattadakal and Hampi stand on the banks of the Kaveri. Which of the statements given above are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1, 2 and 3" }
+      - { id: d, text: "1 and 2 only" }
+    correct: d
+    explanation: "Statements 1 and 2 are correct. Pattadakal is on the Malaprabha and Hampi is on the Tungabhadra, so statement 3 is wrong."
+  - topic_id: 5e93248d-af28-73b1-816b-20ae779b5f6e
+    difficulty: 4
+    stem: "Who was the Chief Minister when Mysore State was renamed Karnataka in 1973?"
+    options:
+      - { id: a, text: "S. Nijalingappa" }
+      - { id: b, text: "D. Devaraj Urs" }
+      - { id: c, text: "Kengal Hanumanthaiah" }
+      - { id: d, text: "Ramakrishna Hegde" }
+    correct: b
+    explanation: "D. Devaraj Urs was Chief Minister from 1972 to 1977, and the state was renamed Karnataka on 1 November 1973 during his term."
+
+  # Kerala at a glance
+  - topic_id: 2a3a6324-ea0e-7660-853a-66e2daaca861
+    difficulty: 1
+    stem: "What is the capital of Kerala?"
+    options:
+      - { id: a, text: "Kochi" }
+      - { id: b, text: "Kozhikode" }
+      - { id: c, text: "Thiruvananthapuram" }
+      - { id: d, text: "Thrissur" }
+    correct: c
+    explanation: "Thiruvananthapuram, in the far south of the state, is the capital of Kerala. Kochi is the main port and commercial city."
+  - topic_id: 2a3a6324-ea0e-7660-853a-66e2daaca861
+    difficulty: 2
+    stem: "Kerala shares land borders with which states?"
+    options:
+      - { id: a, text: "Karnataka and Tamil Nadu" }
+      - { id: b, text: "Tamil Nadu and Andhra Pradesh" }
+      - { id: c, text: "Karnataka and Goa" }
+      - { id: d, text: "Tamil Nadu only" }
+    correct: a
+    explanation: "Kerala borders Karnataka to the north and north-east and Tamil Nadu to the east and south. The Arabian Sea lies to the west."
+  - topic_id: 2a3a6324-ea0e-7660-853a-66e2daaca861
+    difficulty: 2
+    stem: "Which bird is the state bird of Kerala?"
+    options:
+      - { id: a, text: "Indian roller" }
+      - { id: b, text: "Indian peafowl" }
+      - { id: c, text: "Malabar trogon" }
+      - { id: d, text: "Great hornbill" }
+    correct: d
+    explanation: "The great hornbill is Kerala's state bird. The Indian roller is the state bird of Karnataka and Telangana."
+  - topic_id: 2a3a6324-ea0e-7660-853a-66e2daaca861
+    difficulty: 3
+    stem: "Anamudi, the highest peak in Kerala, lies within which protected area?"
+    options:
+      - { id: a, text: "Silent Valley National Park" }
+      - { id: b, text: "Eravikulam National Park" }
+      - { id: c, text: "Periyar Tiger Reserve" }
+      - { id: d, text: "Wayanad Wildlife Sanctuary" }
+    correct: b
+    explanation: "Anamudi (about 2,695 m) is in Eravikulam National Park in Idukki district. The park is also known for the Nilgiri tahr."
+  - topic_id: 2a3a6324-ea0e-7660-853a-66e2daaca861
+    difficulty: 3
+    stem: "Which is the longest river of Kerala?"
+    options:
+      - { id: a, text: "Bharathapuzha" }
+      - { id: b, text: "Pamba" }
+      - { id: c, text: "Periyar" }
+      - { id: d, text: "Chaliyar" }
+    correct: c
+    explanation: "The Periyar is Kerala's longest river. Bharathapuzha comes second and is the usual trap."
+
+  # History and culture of Kerala
+  - topic_id: 94e0f791-6812-78a4-8458-c82b50fb9775
+    difficulty: 2
+    stem: "In 1498 Vasco da Gama landed at Kappad, near which present-day city of Kerala?"
+    options:
+      - { id: a, text: "Kochi" }
+      - { id: b, text: "Kollam" }
+      - { id: c, text: "Kannur" }
+      - { id: d, text: "Kozhikode" }
+    correct: d
+    explanation: "Kappad is near Kozhikode (Calicut), which was then ruled by the Zamorin."
+  - topic_id: 94e0f791-6812-78a4-8458-c82b50fb9775
+    difficulty: 3
+    stem: "Who gave the message 'One caste, one religion, one God for man'?"
+    options:
+      - { id: a, text: "Chattampi Swamikal" }
+      - { id: b, text: "Sree Narayana Guru" }
+      - { id: c, text: "Ayyankali" }
+      - { id: d, text: "Vagbhatananda" }
+    correct: b
+    explanation: "Sree Narayana Guru gave this message. The SNDP Yogam was founded in 1903 with his blessing."
+  - topic_id: 94e0f791-6812-78a4-8458-c82b50fb9775
+    difficulty: 3
+    stem: "The Vaikom Satyagraha of 1924-25 was mainly a struggle for which right?"
+    options:
+      - { id: a, text: "The right of all castes to use the public roads near the Vaikom temple" }
+      - { id: b, text: "The right of lower castes to enter the sanctum of the temple" }
+      - { id: c, text: "A cut in land rent for tenant farmers of Travancore" }
+      - { id: d, text: "The right of women of lower castes to wear an upper cloth" }
+    correct: a
+    explanation: "Vaikom was about the roads around the temple, which so-called lower castes were barred from using. Temple entry itself came later, with the Temple Entry Proclamation of 1936."
+  - topic_id: 94e0f791-6812-78a4-8458-c82b50fb9775
+    difficulty: 3
+    stem: "In 1741 Marthanda Varma of Travancore defeated the Dutch East India Company in which battle?"
+    options:
+      - { id: a, text: "Battle of Plassey" }
+      - { id: b, text: "Battle of Wandiwash" }
+      - { id: c, text: "Battle of Colachel" }
+      - { id: d, text: "Battle of Buxar" }
+    correct: c
+    explanation: "At Colachel (Kulachal) Travancore defeated the Dutch, ending their hopes of expanding on the Kerala coast. Plassey, Wandiwash and Buxar were British battles elsewhere."
+  - topic_id: 94e0f791-6812-78a4-8458-c82b50fb9775
+    difficulty: 4
+    stem: "Consider the following statements: 1. The Temple Entry Proclamation of 1936 was issued by Maharaja Chithira Thirunal Balarama Varma of Travancore. 2. Ayyankali fought for the right of Dalits to use public roads and to send their children to school. 3. Mannathu Padmanabhan founded the SNDP Yogam. Which of the statements given above are correct?"
+    options:
+      - { id: a, text: "1 and 2 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1 and 3 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: a
+    explanation: "Statements 1 and 2 are correct. Mannathu Padmanabhan founded the Nair Service Society (NSS) in 1914. The SNDP Yogam was linked with Sree Narayana Guru."
+
+  # Geography of Kerala
+  - topic_id: b5e3fcc3-ef52-7741-8a3b-10d5c441c7f6
+    difficulty: 2
+    stem: "Which is the largest lake (backwater) in Kerala?"
+    options:
+      - { id: a, text: "Ashtamudi" }
+      - { id: b, text: "Sasthamkotta" }
+      - { id: c, text: "Vembanad" }
+      - { id: d, text: "Vellayani" }
+    correct: c
+    explanation: "Vembanad is the largest lake in Kerala and spreads across Alappuzha, Kottayam and Ernakulam districts. Sasthamkotta is the largest freshwater lake."
+  - topic_id: b5e3fcc3-ef52-7741-8a3b-10d5c441c7f6
+    difficulty: 3
+    stem: "Most rivers of Kerala flow west into the Arabian Sea. Which of these rivers flows east?"
+    options:
+      - { id: a, text: "Periyar" }
+      - { id: b, text: "Kabini" }
+      - { id: c, text: "Chaliyar" }
+      - { id: d, text: "Bharathapuzha" }
+    correct: b
+    explanation: "The Kabini rises in Wayanad and flows east into Karnataka to join the Kaveri. Kerala's three east-flowing rivers are the Kabini, Bhavani and Pambar."
+  - topic_id: b5e3fcc3-ef52-7741-8a3b-10d5c441c7f6
+    difficulty: 3
+    stem: "The Palakkad Gap lies between which two hill ranges?"
+    options:
+      - { id: a, text: "Nilgiri hills and Anamalai hills" }
+      - { id: b, text: "Anamalai hills and Cardamom hills" }
+      - { id: c, text: "Brahmagiri hills and Nilgiri hills" }
+      - { id: d, text: "Cardamom hills and Agasthyamalai" }
+    correct: a
+    explanation: "The gap is a low pass with the Nilgiris to its north and the Anamalai hills to its south. Road and rail links between Kerala and Tamil Nadu pass through it."
+  - topic_id: b5e3fcc3-ef52-7741-8a3b-10d5c441c7f6
+    difficulty: 3
+    stem: "Silent Valley National Park is in which district of Kerala?"
+    options:
+      - { id: a, text: "Idukki" }
+      - { id: b, text: "Wayanad" }
+      - { id: c, text: "Pathanamthitta" }
+      - { id: d, text: "Palakkad" }
+    correct: d
+    explanation: "Silent Valley is in Palakkad district. It is known for its tropical evergreen forest and the lion-tailed macaque."
+  - topic_id: b5e3fcc3-ef52-7741-8a3b-10d5c441c7f6
+    difficulty: 4
+    stem: "Kuttanad, where rice is grown on land below sea level, lies mainly in which district?"
+    options:
+      - { id: a, text: "Alappuzha" }
+      - { id: b, text: "Kollam" }
+      - { id: c, text: "Ernakulam" }
+      - { id: d, text: "Thrissur" }
+    correct: a
+    explanation: "Most of Kuttanad is in Alappuzha district, with smaller parts in Kottayam and Pathanamthitta. Farmers there grow paddy below mean sea level."
+
+  # Economy of Kerala
+  - topic_id: f47ad29b-a29d-73da-88fe-4d7a20e3bfc4
+    difficulty: 2
+    stem: "Kerala is the leading producer in India of which crop?"
+    options:
+      - { id: a, text: "Tea" }
+      - { id: b, text: "Natural rubber" }
+      - { id: c, text: "Coffee" }
+      - { id: d, text: "Jute" }
+    correct: b
+    explanation: "Kerala produces most of India's natural rubber, and the Rubber Board has its headquarters at Kottayam. Karnataka leads in coffee."
+  - topic_id: f47ad29b-a29d-73da-88fe-4d7a20e3bfc4
+    difficulty: 3
+    stem: "Which Kerala city is the headquarters of the Spices Board of India?"
+    options:
+      - { id: a, text: "Kottayam" }
+      - { id: b, text: "Idukki" }
+      - { id: c, text: "Kochi" }
+      - { id: d, text: "Kozhikode" }
+    correct: c
+    explanation: "The Spices Board is based in Kochi. Kottayam is the base of the Rubber Board, which makes it a common wrong answer."
+  - topic_id: f47ad29b-a29d-73da-88fe-4d7a20e3bfc4
+    difficulty: 3
+    stem: "Kollam in Kerala is traditionally the main centre of which processing industry?"
+    options:
+      - { id: a, text: "Coir" }
+      - { id: b, text: "Rubber" }
+      - { id: c, text: "Tea" }
+      - { id: d, text: "Cashew" }
+    correct: d
+    explanation: "Kollam is known as the centre of India's cashew processing industry. Coir is linked more with Alappuzha."
+  - topic_id: f47ad29b-a29d-73da-88fe-4d7a20e3bfc4
+    difficulty: 3
+    stem: "Technopark in Thiruvananthapuram, started in 1990, is often described as which of the following?"
+    options:
+      - { id: a, text: "India's first technology park" }
+      - { id: b, text: "India's first fully solar-powered airport" }
+      - { id: c, text: "India's first deep-water transshipment port" }
+      - { id: d, text: "India's largest public sector shipyard" }
+    correct: a
+    explanation: "Technopark, set up by the Kerala government in 1990, is regarded as the first technology park in India. The solar airport is Cochin International Airport."
+  - topic_id: f47ad29b-a29d-73da-88fe-4d7a20e3bfc4
+    difficulty: 4
+    stem: "Consider the following statements about Cochin International Airport: 1. It was the first airport in India built under a public-private partnership. 2. In 2015 it became the first airport in the world to run fully on solar power. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: "Both are correct. The airport opened in 1999 with investment from the state, banks and many private shareholders, and in 2015 it switched to running fully on solar power."
+
+  # Polity and administration of Kerala
+  - topic_id: d6836b23-a64a-7dc8-8a1b-23f439d3616c
+    difficulty: 2
+    stem: "How many members are elected to the Kerala Legislative Assembly?"
+    options:
+      - { id: a, text: "140" }
+      - { id: b, text: "120" }
+      - { id: c, text: "175" }
+      - { id: d, text: "160" }
+    correct: a
+    explanation: "The Kerala Legislative Assembly has 140 elected seats."
+  - topic_id: d6836b23-a64a-7dc8-8a1b-23f439d3616c
+    difficulty: 3
+    stem: "Which statement about Kerala's state legislature is correct?"
+    options:
+      - { id: a, text: "Kerala has a Legislative Council of 40 members" }
+      - { id: b, text: "Kerala has a unicameral legislature" }
+      - { id: c, text: "Kerala's Legislative Assembly has 224 members" }
+      - { id: d, text: "Kerala's Legislative Council meets only in winter" }
+    correct: b
+    explanation: "Kerala has only a Legislative Assembly and no Legislative Council, so its legislature is unicameral."
+  - topic_id: d6836b23-a64a-7dc8-8a1b-23f439d3616c
+    difficulty: 3
+    stem: "The High Court of Kerala, at Kochi (Ernakulam), also has jurisdiction over which Union Territory?"
+    options:
+      - { id: a, text: "Puducherry" }
+      - { id: b, text: "Andaman and Nicobar Islands" }
+      - { id: c, text: "Lakshadweep" }
+      - { id: d, text: "Dadra and Nagar Haveli and Daman and Diu" }
+    correct: c
+    explanation: "The Kerala High Court covers Kerala and Lakshadweep. Puducherry comes under the Madras High Court and the Andaman and Nicobar Islands under the Calcutta High Court."
+  - topic_id: d6836b23-a64a-7dc8-8a1b-23f439d3616c
+    difficulty: 3
+    stem: "In 1957 Kerala elected a Communist-led ministry. Who was its Chief Minister?"
+    options:
+      - { id: a, text: "Pattom A. Thanu Pillai" }
+      - { id: b, text: "C. Achutha Menon" }
+      - { id: c, text: "R. Sankar" }
+      - { id: d, text: "E.M.S. Namboodiripad" }
+    correct: d
+    explanation: "E.M.S. Namboodiripad led the first ministry of Kerala in 1957. It was dismissed in 1959 under Article 356."
+  - topic_id: d6836b23-a64a-7dc8-8a1b-23f439d3616c
+    difficulty: 4
+    stem: "Consider the following statements: 1. The Kerala Panchayat Raj Act was passed in 1994. 2. Kerala's People's Plan Campaign of 1996 passed a large share of state plan funds to local bodies. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: "Both are correct. After the 73rd Amendment, Kerala passed its Panchayat Raj Act in 1994. The 1996 People's Plan Campaign then gave panchayats and municipalities a big share of plan funds to plan and spend locally."
+
+  # Welfare schemes of Kerala
+  - topic_id: 41a8398b-9c17-77aa-8d77-6464e9903777
+    difficulty: 2
+    stem: "Kudumbashree, launched by the Kerala government in 1998, is best described as which of these?"
+    options:
+      - { id: a, text: "A network of women's neighbourhood groups working to reduce poverty" }
+      - { id: b, text: "A health insurance scheme for state government staff" }
+      - { id: c, text: "A housing mission for landless families" }
+      - { id: d, text: "A midday meal scheme for schoolchildren" }
+    correct: a
+    explanation: "Kudumbashree is the State Poverty Eradication Mission. It works through women's neighbourhood groups that run thrift, credit and small enterprises."
+  - topic_id: 41a8398b-9c17-77aa-8d77-6464e9903777
+    difficulty: 3
+    stem: "The LIFE Mission of the Kerala government is mainly concerned with which need?"
+    options:
+      - { id: a, text: "Piped drinking water for every home" }
+      - { id: b, text: "Safe housing for homeless and landless families" }
+      - { id: c, text: "Organic farming in paddy fields" }
+      - { id: d, text: "Modernising government schools" }
+    correct: b
+    explanation: "LIFE (Livelihood, Inclusion and Financial Empowerment) Mission, launched in 2016, builds homes for homeless and landless families."
+  - topic_id: 41a8398b-9c17-77aa-8d77-6464e9903777
+    difficulty: 3
+    stem: "Haritha Keralam Mission mainly works in which areas?"
+    options:
+      - { id: a, text: "Building classrooms in public schools" }
+      - { id: b, text: "Constructing houses for the poor" }
+      - { id: c, text: "Waste management, water conservation and farming" }
+      - { id: d, text: "Upgrading district hospitals" }
+    correct: c
+    explanation: "Haritha Keralam (green Kerala) covers waste management, cleaning water bodies and promoting agriculture. Housing and health care are handled by other missions."
+  - topic_id: 41a8398b-9c17-77aa-8d77-6464e9903777
+    difficulty: 3
+    stem: "What is the main aim of Kerala's Aardram Mission?"
+    options:
+      - { id: a, text: "Turning government schools into hi-tech schools" }
+      - { id: b, text: "Restoring rivers and ponds" }
+      - { id: c, text: "Giving pensions to agricultural workers" }
+      - { id: d, text: "Improving public health care, including turning primary health centres into family health centres" }
+    correct: d
+    explanation: "Aardram is the health mission. One of its main tasks is upgrading primary health centres into family health centres with longer hours and more services."
+  - topic_id: 41a8398b-9c17-77aa-8d77-6464e9903777
+    difficulty: 4
+    stem: "Which of the following was NOT one of the four missions launched under Kerala's Nava Kerala programme in 2016?"
+    options:
+      - { id: a, text: "Kudumbashree" }
+      - { id: b, text: "Aardram" }
+      - { id: c, text: "LIFE" }
+      - { id: d, text: "Haritha Keralam" }
+    correct: a
+    explanation: "The 2016 missions were Haritha Keralam, LIFE, Aardram and the public education rejuvenation mission. Kudumbashree is much older, from 1998."
+
+  # Malayalam language paper (asked in English)
+  - topic_id: e36af365-2e15-7799-8755-a2ae683149b5
+    difficulty: 2
+    stem: "Who is known as the father of modern Malayalam literature?"
+    options:
+      - { id: a, text: "Kunchan Nambiar" }
+      - { id: b, text: "Cherusseri" }
+      - { id: c, text: "Thunchaththu Ramanujan Ezhuthachan" }
+      - { id: d, text: "Kumaran Asan" }
+    correct: c
+    explanation: "Thunchaththu Ezhuthachan, author of Adhyatma Ramayanam Kilippattu, is called the father of modern Malayalam."
+  - topic_id: e36af365-2e15-7799-8755-a2ae683149b5
+    difficulty: 3
+    stem: "Ottan Thullal, a satirical solo performance art of Kerala, was created by whom?"
+    options:
+      - { id: a, text: "Kunchan Nambiar" }
+      - { id: b, text: "Vallathol Narayana Menon" }
+      - { id: c, text: "Ulloor S. Parameswara Iyer" }
+      - { id: d, text: "Thunchaththu Ezhuthachan" }
+    correct: a
+    explanation: "Kunchan Nambiar, an 18th-century poet, created Ottan Thullal, which mocks social habits through simple, witty verse."
+  - topic_id: e36af365-2e15-7799-8755-a2ae683149b5
+    difficulty: 3
+    stem: "The first Jnanpith Award (1965) went to G. Sankara Kurup for which Malayalam work?"
+    options:
+      - { id: a, text: "Chemmeen" }
+      - { id: b, text: "Odakkuzhal" }
+      - { id: c, text: "Randamoozham" }
+      - { id: d, text: "Khasakkinte Itihasam" }
+    correct: b
+    explanation: "G. Sankara Kurup won the first Jnanpith for Odakkuzhal (The Bamboo Flute), a collection of poems."
+  - topic_id: e36af365-2e15-7799-8755-a2ae683149b5
+    difficulty: 4
+    stem: "Kerala Kalamandalam, the institution for Kathakali and other performing arts, was founded in 1930 by which poet?"
+    options:
+      - { id: a, text: "Kumaran Asan" }
+      - { id: b, text: "Ulloor S. Parameswara Iyer" }
+      - { id: c, text: "G. Sankara Kurup" }
+      - { id: d, text: "Vallathol Narayana Menon" }
+    correct: d
+    explanation: "Vallathol Narayana Menon founded Kerala Kalamandalam to revive Kathakali. It is now at Cheruthuruthy in Thrissur district."
+  - topic_id: e36af365-2e15-7799-8755-a2ae683149b5
+    difficulty: 3
+    stem: "Chemmeen, a Malayalam novel set among fishing families, was written by whom?"
+    options:
+      - { id: a, text: "M.T. Vasudevan Nair" }
+      - { id: b, text: "O.V. Vijayan" }
+      - { id: c, text: "Thakazhi Sivasankara Pillai" }
+      - { id: d, text: "Vaikom Muhammad Basheer" }
+    correct: c
+    explanation: "Thakazhi Sivasankara Pillai wrote Chemmeen (1956). He later received the Jnanpith Award."

@@ -1,0 +1,199 @@
+// Tables owned by the `content` module. No other module may query these (blueprint §34.8).
+// Every item cites a source; nothing is served before status = published (§26.2 rule 5).
+
+model Lesson {
+  id             String    @id @default(uuid(7)) @db.Uuid
+  topicId        String    @db.Uuid // syllabus Topic id (reference by id, no cross-module relation)
+  version        Int
+  title          String
+  bodyMarkdown   String
+  readingMinutes Int
+  sourceCitation String
+  sourceUrl      String?
+  status         String    @default("draft") // draft | in_review | published | superseded
+  reviewedBy     String?   @db.Uuid
+  publishedAt    DateTime?
+  createdBy      String?   @db.Uuid // Studio author (BOLT-0127); null for seeded content
+  reviewNote     String? // last reviewer note for the author (BOLT-0127)
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  @@unique([topicId, version])
+  @@index([createdBy, status])
+  @@index([topicId, status])
+}
+
+// ---------------------------------------------------------------- questions (Phase 2, BOLT-0008; §19.4, §22)
+// R3: question kind is a field (descriptive later, no breaking migration). Explanations live on the version.
+
+enum QuestionKind {
+  single_choice
+  multi_choice
+  numeric
+  descriptive
+}
+
+model Source {
+  id              String    @id @default(uuid(7)) @db.Uuid
+  citation        String
+  url             String?
+  kind            String // pyq | textbook | official | original
+  setName         String?   @unique // content set this source was loaded for, e.g. "expo-challenge-1" (BOLT-0112)
+  /// Where the official answer key was read (CLAUDE.md section 6 `answer_key_source`); null when there is none.
+  answerKeySource String?
+  /// When staff read the source (CLAUDE.md section 6 `retrieved_at`).
+  retrievedAt     DateTime?
+  createdAt       DateTime  @default(now())
+}
+
+model Question {
+  id             String       @id @default(uuid(7)) @db.Uuid
+  topicId        String       @db.Uuid // syllabus Topic id
+  kind           QuestionKind @default(single_choice)
+  language       String       @default("en") // R5: per paper content language
+  difficulty     Int          @default(3) // 1..5
+  currentVersion Int          @default(1)
+  status         String       @default("draft") // draft | in_review | published | retired
+  // PYQ facts (null for original questions). Exam-agnostic: any family.
+  pyqExamCode    String?
+  pyqPaperCode   String?
+  pyqYear        Int?
+  pyqNumber      Int?
+  createdBy      String?      @db.Uuid // Studio author (BOLT-0127); null for seeded content
+  reviewNote     String? // last reviewer note for the author (BOLT-0127)
+  createdAt      DateTime     @default(now())
+
+  versions QuestionVersion[]
+
+  @@index([topicId, status, difficulty])
+  @@index([pyqExamCode, pyqYear, status])
+  @@index([createdBy, status])
+}
+
+model QuestionVersion {
+  id                  String    @id @default(uuid(7)) @db.Uuid
+  questionId          String    @db.Uuid
+  version             Int
+  stem                String
+  /// Figure or diagram for the stem (https; release 2.1). Alt text is required with it for screen readers and offline.
+  imageUrl            String?
+  imageAlt            String?
+  options             Json // [{ id, text, imageUrl?, imageAlt? }]
+  correctOptionIds    String[]
+  explanationMarkdown String
+  whyWrong            Json? // { optionId: "why this is wrong" }
+  affectedNote        String?
+  sourceId            String?   @db.Uuid
+  status              String    @default("draft") // draft | in_review | published | superseded
+  reviewedBy          String?   @db.Uuid
+  publishedAt         DateTime?
+  createdAt           DateTime  @default(now())
+
+  question Question @relation(fields: [questionId], references: [id])
+
+  @@unique([questionId, version])
+}
+
+/// Public Correction Log entry.
+model Correction {
+  id          String   @id @default(uuid(7)) @db.Uuid
+  questionId  String   @db.Uuid
+  fromVersion Int
+  toVersion   Int
+  summary     String
+  publishedAt DateTime @default(now())
+
+  @@index([questionId])
+}
+
+/// "Report" on a question (§19.4 Q34). Note text never goes to an AI model with personal data.
+model QuestionReport {
+  id              String   @id @default(uuid(7)) @db.Uuid
+  userId          String   @db.Uuid
+  questionId      String   @db.Uuid
+  questionVersion Int
+  reason          String // wrong_answer | unclear | outdated | typo | other
+  note            String?
+  status          String   @default("received") // received | triaged | fixed | rejected
+  createdAt       DateTime @default(now())
+
+  @@index([questionId, status])
+  @@index([userId, createdAt])
+}
+
+/// Offline packs on cdn.heymey.app (§39).
+model ContentPack {
+  id          String    @id @default(uuid(7)) @db.Uuid
+  code        String
+  examCode    String
+  subjectCode String?
+  version     Int
+  url         String
+  sha256      String
+  sizeBytes   Int
+  tier        String // free | pro
+  status      String    @default("draft") // draft | published | superseded
+  publishedAt DateTime?
+
+  @@unique([code, version])
+  @@index([examCode, status])
+}
+
+/// Official TNPSC question papers and answer keys (BOLT-0136). Fetched only from tnpsc.gov.in by the papers
+/// service, stored on Cloudinary. New papers start hidden; Ops publishes them (lawyer check on reproduction).
+model PastPaper {
+  id         String    @id @default(uuid(7)) @db.Uuid
+  examCode   String // tnpsc-group-4 | tnpsc-group-2 | ... | tnpsc-other
+  title      String
+  year       Int?
+  kind       String // question_paper | answer_key | final_key
+  language   String? // en | ta | both
+  sourceUrl  String    @unique // the official PDF address
+  sourcePage String // the official page it was listed on
+  fileUrl    String // Cloudinary secure URL
+  bytes      Int
+  sha256     String
+  status     String    @default("hidden") // hidden | published
+  /// Who checked the file before it went live, and when. Bulk publish only takes papers that pass the readiness check.
+  reviewedBy String?   @db.Uuid
+  reviewedAt DateTime?
+  fetchedAt  DateTime  @default(now())
+  updatedAt  DateTime  @updatedAt
+
+  @@index([status, examCode, year])
+}
+
+/// A question read from an official paper by the papers service (r21 bolt D). It is NOT in the question bank and learners
+/// never see it until Desk approves it. Figures are cropped pictures on Cloudinary and show only when the setting
+/// papers.publish_figures is on.
+model PaperQuestionDraft {
+  id                    String    @id @default(uuid(7)) @db.Uuid
+  examCode              String
+  year                  Int?
+  questionNo            Int
+  stem                  String
+  options               Json // [{ id: "A", text }]
+  correctOptionId       String? // from the matching official answer key; null when there was none
+  answerKeySource       String? // official key PDF address
+  sourceUrl             String // official question paper PDF address
+  sourceTitle           String
+  retrievedAt           DateTime
+  imageUrls             String[] // Cloudinary pictures of figures
+  status                String    @default("pending") // pending | approved | rejected
+  reviewedBy            String?   @db.Uuid
+  reviewedAt            DateTime?
+  reviewNote            String?
+  /// r23 (sql 42): single_choice | descriptive. Descriptive drafts have no options.
+  kind                  String    @default("single_choice")
+  marks                 Float?
+  parts                 Json? // [{ label, text, marks }]
+  suggestedAnswer       String? // official suggested answer (ICAI, ICSI)
+  suggestedAnswerSource String?
+  /// The learner Question this draft became when approved with a topic.
+  questionId            String?   @unique @db.Uuid
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+
+  @@unique([sourceUrl, questionNo])
+  @@index([status, examCode, year])
+}

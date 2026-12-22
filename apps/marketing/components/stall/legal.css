@@ -1,0 +1,13 @@
+/* Legal pages: policy text, bracketed placeholders and the cross-link strip. Same tokens as stall.css. */
+.lg h2 { margin: 28px 0 8px; font-size: 22px; font-weight: 900; }
+.lg h3 { margin: 18px 0 6px; font-size: 18px; font-weight: 900; }
+.lg p, .lg li { font-size: 17px; line-height: 1.55; font-weight: 600; }
+.lg-list { margin: 0 0 12px; padding-left: 22px; }
+.lg-list li { margin: 0 0 6px; }
+.lg-meta { font-size: 15px !important; margin: 0 0 16px; }
+.lg-ph { background: var(--st-yellow); border: 2px solid var(--st-ink); padding: 0 4px; font-weight: 800; }
+.lg-table { width: 100%; border-collapse: collapse; margin: 0 0 16px; font-size: 16px; font-weight: 600; background: #fff; }
+.lg-table th, .lg-table td { border: var(--st-line); padding: 8px 10px; text-align: left; vertical-align: top; }
+.lg-table th { font-weight: 900; background: var(--st-yellow); }
+.lg-nav { margin: 32px 0 0; padding: 16px 0 0; border-top: var(--st-line); display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.lg-nav a { color: var(--st-blue); font-weight: 800; font-size: 16px; }

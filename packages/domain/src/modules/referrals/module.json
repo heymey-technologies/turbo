@@ -1,0 +1,16 @@
+{
+  "name": "referrals",
+  "summary": "Invite friends (plan v2 Phase 4): stable invite codes, one claim per learner, Points for both sides after 3 study days.",
+  "owns": ["ReferralCode", "Referral"],
+  "responsibilities": [
+    "one stable 7-character invite code per learner, no look-alike characters",
+    "a friend claims one code once, within the claim window (setting referrals.claim_window_days, default 14); never their own; guests cannot claim",
+    "both sides get Points (setting referrals.reward_points, default 100) when the friend has studied on enough different IST days (default 3); checked lazily and by the nightly referral-qualify job",
+    "referrer rewards capped per month (setting referrals.monthly_cap, default 20); rewards are Points and a badge trophy only, never anything worth money (FW-030)"
+  ],
+  "dependsOn": ["economy", "users"],
+  "publishes": [],
+  "buildWeek": 4,
+  "coverageTarget": 80,
+  "founderApprovalRequired": false
+}

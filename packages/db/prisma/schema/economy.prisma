@@ -1,0 +1,175 @@
+// Tables owned by the `economy` module. No other module may query these (blueprint §34.8).
+//
+// FIREWALL (§5.3): SparksLedger and PointsLedger are two separate, append-only tables with NO relation
+// between them and no conversion path. Balances are SUM(delta) (cached in Valkey, never stored here).
+
+enum SparksSource {
+  purchase
+  milestone
+  spend
+  reversal
+}
+
+model SparksLedger {
+  id             BigInt       @id @default(autoincrement())
+  userId         String       @db.Uuid
+  delta          Int // integer Sparks; reversal may drive balance negative (§17.4)
+  source         SparksSource
+  reference      String // store transaction id / milestone id / store item id
+  idempotencyKey String       @unique // = store transaction id for purchases (§41)
+  createdAt      DateTime     @default(now())
+
+  @@index([userId, createdAt])
+}
+
+model PointsLedger {
+  id             BigInt   @id @default(autoincrement())
+  userId         String   @db.Uuid
+  delta          Int
+  reason         String // "check_in" | "practice" | "game:<gameId>" | "help_answer" | "spend:<itemId>"
+  idempotencyKey String   @unique
+  createdAt      DateTime @default(now())
+
+  @@index([userId, createdAt])
+}
+
+model TrophyLedger {
+  id             BigInt   @id @default(autoincrement())
+  userId         String   @db.Uuid
+  seasonId       String   @db.Uuid
+  delta          Int
+  reason         String
+  idempotencyKey String   @unique
+  createdAt      DateTime @default(now())
+
+  @@index([userId, seasonId])
+}
+
+// To model in week 3: Cosmetic (soldForMoney flag drives firewall FW-005), UserCosmetic,
+// CheckInTrack (never resets), Season, SeasonPassProgress, SpendingLimit.
+
+// BOLT-0113. XP is not a currency: these rows are an award log so each learning event is credited once. XP has no
+// conversion path to Points, Sparks or anything bought (FW-021, FW-025). Balance = SUM(amount).
+model XpAward {
+  id        BigInt   @id @default(autoincrement())
+  userId    String   @db.Uuid
+  amount    Int
+  reason    String // lesson_done | lit | recall_pass | relight | gold | mock_submitted | check_in
+  sourceKey String // stable per source event, e.g. "lit:<topicId>", "mock_submitted:<attemptId>", "check_in:<istDay>"
+  createdAt DateTime
+
+  @@unique([userId, sourceKey])
+  @@index([createdAt])
+}
+
+/// Badges (first lamp, first Gold, ...). Not the seasonal TROPHIES currency in TrophyLedger. One row per code.
+model UserTrophy {
+  userId       String    @db.Uuid
+  code         String
+  earnedAt     DateTime
+  /// Set once the app has shown the unlock celebration. null = not shown yet.
+  celebratedAt DateTime?
+
+  @@id([userId, code])
+}
+
+/// Weekly leaderboard opt-in. No row = not opted in (default off).
+model LeaderboardOptIn {
+  userId    String   @id @db.Uuid
+  optIn     Boolean
+  updatedAt DateTime
+}
+
+/// The trophy catalogue (release 2.2). Staff-editable data, not code. A trophy unlocks when the server sees real
+/// activity reach `threshold` for its `criteria` (see economy/domain/trophies.ts for the criteria names).
+/// The reward is Points only (rewardPoints, 0 = badge only): never Sparks, XP or anything worth money.
+model TrophyDef {
+  code         String   @id
+  title        String
+  description  String
+  /// Shown while the trophy is locked: what to do next, in plain words.
+  hint         String
+  tier         String // bronze | silver | gold
+  criteria     String
+  threshold    Int
+  rewardPoints Int      @default(0)
+  sortOrder    Int      @default(0)
+  active       Boolean  @default(true)
+  createdAt    DateTime @default(now())
+}
+
+/// Best value reached for a measure the server cannot recount later (e.g. best_mock_percent). One row per user and key.
+model UserMetric {
+  userId    String   @db.Uuid
+  key       String
+  value     Int
+  updatedAt DateTime
+
+  @@id([userId, key])
+}
+
+// Cosmetics catalogue and ownership, owned by the `economy` module (no other module queries these).
+//
+// FIREWALL: an item whose unlockRule is "sparks" is sold for money, so no game may ever pay it out (FW-005). Items that
+// unlock with "points", "xp_level", "trophy" or "season_pass" are earned. Sparks themselves are only ever bought.
+
+/// One thing a learner can own and show: an avatar picture, a frame, a lamp skin, an app theme or a Study Map skin.
+model CosmeticItem {
+  /// Stable key used by the app and the account, e.g. f_braids_diya or frame_neem_leaf. Never reused.
+  key          String   @id
+  /// avatar | frame | skin | theme | map_skin | background
+  kind         String
+  name         String
+  description  String   @default("")
+  /// common | rare | epic | legendary
+  rarity       String   @default("common")
+  /// free | points | xp_level | trophy | season_pass | sparks
+  unlockRule   String   @default("free")
+  pricePoints  Int?
+  priceSparks  Int?
+  /// Level needed when unlockRule is xp_level.
+  minLevel     Int?
+  /// Trophy code needed when unlockRule is trophy.
+  trophyCode   String?
+  /// Season tag, e.g. season-1. Shown on the item; a season_pass item unlocks only with that season's pass.
+  seasonTag    String?
+  /// Avatars: male | female. Others: a free grouping label, or null.
+  collection   String?
+  /// https artwork on Cloudinary or Supabase Storage. null = the app draws it from palette or bundled artwork.
+  artworkUrl   String?
+  /// Avatars shipped inside the app, relative to the design package assets, e.g. female/braids_diya.webp.
+  bundledAsset String?
+  /// 2 to 4 hex colours the app uses to draw frames, themes and Map skins.
+  palette      String[] @default([])
+  sortOrder    Int      @default(0)
+  /// Part of HeyMey Pro (avatar backgrounds). Free to Pro learners, never priced.
+  proOnly      Boolean  @default(false)
+  active       Boolean  @default(true)
+  updatedBy    String?  @db.Uuid
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @default(now()) @updatedAt
+
+  @@index([kind, active, sortOrder])
+}
+
+/// An item a learner got by paying Points or Sparks. Free, level and trophy items need no row: they are unlocked by the
+/// rule itself. source is points | sparks.
+model UserCosmetic {
+  userId     String   @db.Uuid
+  itemKey    String
+  source     String
+  acquiredAt DateTime @default(now())
+
+  @@id([userId, itemKey])
+  @@index([itemKey])
+}
+
+/// The item a learner has on for each kind (frame, skin, theme, map_skin). Avatars live on User.avatarKey.
+model UserEquipped {
+  userId    String   @db.Uuid
+  kind      String
+  itemKey   String
+  updatedAt DateTime @default(now()) @updatedAt
+
+  @@id([userId, kind])
+}

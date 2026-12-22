@@ -1,0 +1,172 @@
+# CS Foundation (CSEET) and CS Executive: opening topics of the linear map (R23 draft).
+# Original explanations written for HeyMey in simple English. References: ICSI syllabus (https://www.icsi.edu/),
+# the Constitution of India, the Companies Act, 2013, and Accounting Standard 1. Nothing copied from study material,
+# coaching notes or apps. Staff verify in Desk; never marked verified here.
+# Skipped on purpose: "CS Executive, Tax laws: introduction to income-tax and GST". The Income-tax Act, 2025 replaced the
+# 1961 Act from 1 April 2026, and the ICSI syllabus for each session must be checked before we write tax content.
+review_status: in_review
+source_citation: "HeyMey original lesson (R23 draft, in review). Syllabus reference: ICSI CSEET and CS Executive syllabus, https://www.icsi.edu/ ; Constitution of India; Companies Act, 2013; AS 1."
+lessons:
+  # CS Foundation (CSEET)
+  - topic_id: 583de014-54d7-7eb9-82af-4480ced731d4
+    title: Communication basics
+    reading_minutes: 3
+    body: |
+      # Communication basics
+
+      Communication is the exchange of facts, ideas and feelings so that the receiver understands what the sender meant. In business it decides whether an order is delivered on time or a client feels heard.
+
+      ## The process
+      1. The sender has an idea.
+      2. Encoding: the sender puts it into words, numbers or images.
+      3. The message travels through a channel: a meeting, an email, a phone call, a notice.
+      4. Decoding: the receiver interprets it.
+      5. Feedback: the receiver's response tells the sender whether the message landed.
+
+      Anything that distorts the message on the way is called noise. A bad phone line is physical noise. A word with two meanings is semantic noise. Anger or distrust is psychological noise.
+
+      ## Directions in an organisation
+      - Downward: from managers to staff (instructions, circulars).
+      - Upward: from staff to managers (reports, suggestions, grievances).
+      - Horizontal or lateral: between people at the same level, such as two department heads.
+      - Grapevine: the informal network. It is fast but can spread rumours.
+
+      ## The 7 Cs
+      Good business messages are clear, concise, concrete, correct, complete, courteous and considerate of the reader.
+
+      ## Worked example
+      Weak: "Please send the documents soon."
+      Better: "Please email the signed board resolution and the audited balance sheet by 5 pm on Friday, 12 June."
+      The second version is concrete (which documents), complete (how and by when) and still courteous.
+
+  - topic_id: 588b4d80-aab4-7cb2-8480-fa689d023edb
+    title: Sources of law and the Indian legal system
+    reading_minutes: 4
+    body: |
+      # Sources of law and the Indian legal system
+
+      ## Where law comes from
+      - Legislation: law made by Parliament and the State Legislatures. Rules made by the government under the power given by an Act are delegated (subordinate) legislation.
+      - Precedent: earlier court decisions that guide later ones. The binding part of a judgment is the ratio decidendi, the reason for the decision. Remarks made in passing are obiter dicta; they can persuade but do not bind.
+      - Custom: a practice followed for a long time, which is reasonable, certain and not against law or public policy.
+      - Personal law and principles of justice, equity and good conscience fill the gaps.
+
+      India follows the common law tradition inherited from England, so precedent matters a great deal.
+
+      ## The Constitution is supreme
+      Every law must be consistent with the Constitution. Under Article 13, a law that takes away Fundamental Rights is void to the extent of the conflict.
+
+      ## The courts
+      - The Supreme Court is set up under Article 124. Under Article 141, the law declared by the Supreme Court is binding on all courts in India.
+      - Article 214 provides a High Court for each State; two or more States can share one.
+      - Below the High Courts are the district and subordinate courts, on both the civil and the criminal side.
+
+      ## Worked example
+      A district court in Madurai must follow a Supreme Court ruling on how a statute is to be read, even if the district judge would have read it differently. That is Article 141 at work.
+
+  - topic_id: 6067d27a-a251-75e1-83d9-a49aba829377
+    title: Basic economic concepts
+    reading_minutes: 3
+    body: |
+      # Basic economic concepts
+
+      ## Scarcity and choice
+      Human wants are unlimited, but the resources to satisfy them are limited and can be put to different uses. So every society must choose, and every choice has an opportunity cost.
+
+      ## Factors of production and their rewards
+      - Land earns rent.
+      - Labour earns wages.
+      - Capital earns interest.
+      - Entrepreneurship (organising and bearing risk) earns profit.
+
+      ## Utility
+      Utility is the satisfaction a person gets from a good. Marginal utility is the extra satisfaction from one more unit. The law of diminishing marginal utility says that as you consume more units of the same good, each extra unit gives less additional satisfaction. The first glass of water on a hot day is worth a lot; the fifth, much less.
+
+      ## Demand
+      The law of demand says that, other things remaining the same, quantity demanded falls when price rises and rises when price falls. The demand curve slopes downward from left to right.
+
+      ## Production possibility curve
+      A PPC shows the combinations of two goods an economy can produce with its resources fully used. Points inside the curve mean unemployed resources. Points outside cannot be reached today. Growth shifts the curve outward.
+
+      ## Worked example
+      Marginal utility from successive cups of tea: 20, 14, 8, 2. Total utility after four cups is 20 + 14 + 8 + 2 = 44. Each cup adds less than the one before, which is diminishing marginal utility.
+
+  # CS Executive
+  - topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    title: Introduction to law and jurisprudence
+    reading_minutes: 4
+    body: |
+      # Introduction to law and jurisprudence
+
+      Jurisprudence comes from the Latin "juris prudentia", knowledge of law. It asks what law is, where it comes from and why people obey it. Salmond called it the science of the first principles of civil law.
+
+      ## Schools of thought
+      - Natural law school: some rules of right and wrong come from nature or reason and stand above any ruler's law.
+      - Analytical (positivist) school: John Austin defined law as a command of the sovereign backed by a sanction. Law is studied as it is, not as it ought to be.
+      - Pure theory: Hans Kelsen saw law as a hierarchy of norms resting on a basic norm, the Grundnorm.
+      - Historical school: Savigny said law grows from the spirit and customs of a people (Volksgeist), like language.
+      - Sociological school: Roscoe Pound saw law as a tool of social engineering that balances competing interests in society.
+
+      ## Classifications you will meet
+      - Substantive law sets out rights and duties (for example, the law of contract). Procedural law sets out how they are enforced in court (for example, the Code of Civil Procedure).
+      - Civil law deals with private wrongs and gives remedies such as damages. Criminal law deals with offences against society and leads to punishment.
+      - Public law governs the State and its relations with citizens. Private law governs relations between individuals.
+
+      ## Worked example
+      A tenant sues to recover a security deposit. The right to get the deposit back is substantive law. The rules on where to file the suit and how to serve notice are procedural law. The dispute itself is civil, not criminal.
+
+  - topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    title: "The Companies Act, 2013: introduction"
+    reading_minutes: 4
+    body: |
+      # The Companies Act, 2013: introduction
+
+      The Companies Act, 2013 replaced the Companies Act, 1956. It received Presidential assent on 29 August 2013 and its provisions were brought into force in phases.
+
+      ## What a company is
+      Section 2(20) defines a company as a company incorporated under this Act or under any previous company law. Once registered, a company is a separate legal person: it can own property, sue and be sued in its own name, and it continues even when members change (perpetual succession). The leading case is Salomon v. Salomon & Co. Ltd. (1897), decided by the House of Lords.
+
+      Courts can "lift the corporate veil" and look at the people behind the company when it is used for fraud or to evade the law.
+
+      ## Minimum members (Section 3)
+      - Public company: 7 or more persons.
+      - Private company: 2 or more persons.
+      - One Person Company (OPC): 1 person.
+
+      A private company (Section 2(68)) restricts the right to transfer its shares, limits members to 200 (with some people such as employee-members not counted) and cannot invite the public to subscribe to its securities.
+
+      ## Constitutional documents
+      - Memorandum of Association (Section 4) states the name, registered office state, objects, liability and capital. It defines the company's relationship with outsiders.
+      - Articles of Association (Section 5) contain the internal rules for management.
+      Model forms are in Schedule I.
+
+      ## Liability types
+      Companies can be limited by shares, limited by guarantee, or unlimited. Section 8 covers companies formed to promote objects such as commerce, art, science, education or charity, which apply profits to those objects and do not pay dividends to members.
+
+      ## Worked example
+      Three friends want to form a company. They cannot form a public company (it needs 7), but they can form a private company, since 3 is more than the minimum of 2.
+
+  - topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    title: "Accounting basics: concepts and conventions"
+    reading_minutes: 3
+    body: |
+      # Accounting basics: concepts and conventions
+
+      Accounts are prepared on agreed assumptions so that readers can trust and compare them.
+
+      ## Fundamental accounting assumptions (AS 1)
+      AS 1, Disclosure of Accounting Policies, names three: going concern, consistency and accrual. If a company does not follow one of them, it must disclose that fact.
+      - Going concern: the business will continue for the foreseeable future, so assets are not shown at forced-sale value.
+      - Consistency: the same accounting policies are used from year to year, so results can be compared.
+      - Accrual: income and expenses are recorded when earned or incurred, not when cash moves.
+
+      ## Other concepts
+      - Business entity: the business is separate from its owner. When the owner pays capital in, the business owes it to the owner.
+      - Money measurement: only items measurable in money are recorded.
+      - Historical cost: assets are recorded at the price paid.
+      - Matching: expenses of a period are matched against the revenue of that period.
+      - Prudence (conservatism): do not anticipate profits, but provide for all known losses.
+      - Materiality: items too small to affect a reader's decision need not be shown separately.
+
+      ## Worked example
+      Rent of 5,000 for March is unpaid on 31 March. Under accrual, March's accounts still show rent of 5,000 as an expense and 5,000 as outstanding rent (a liability), even though no cash has left the business.

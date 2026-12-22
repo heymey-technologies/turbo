@@ -1,0 +1,82 @@
+# r30-tnpsc-1c: official syllabus, one subject per paper (or per shared topic block). Built by scripts/content/build-syllabus-r30.mjs; edit the data modules, not this file.
+# Every subject is its own verifiable unit with source_url, source_title and retrieved_at. Draft until a reviewer checks it against the official document.
+# Subject names: '<Level> · Group <N> · Paper <N> <Title>' (see content/syllabus/README-r29.md). Topic ids are stable hashes of the topic code.
+exam:
+  code: tnpsc-group-1c
+  official_syllabus_url: https://tnpsc.gov.in/static_pdf/syllabus/6_General%20Studies%20-%20Paper%20II_Comb.pdf
+review_status: in_review
+
+subjects:
+  - code: r30-tn-g1c-mains-p2
+    name: "TNPSC Group 1C · Mains · Paper II General Studies (Degree standard)"
+    exam: tnpsc-group-1c
+    level: core
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/6_General%20Studies%20-%20Paper%20II_Comb.pdf"
+    source_title: "TNPSC syllabus: Group IC (District Educational Officer) Main Examination, Paper II General Studies"
+    retrieved_at: "2026-12-04T10:42Z"
+    sources:
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/6_General%20Studies%20-%20Paper%20II_Comb.pdf"
+        title: "TNPSC syllabus: Group IC (District Educational Officer) Main Examination, Paper II General Studies"
+        retrieved_at: "2026-12-04T10:42Z"
+    notes: "Descriptive paper, 250 marks. The unit headings are the first four units of the Group 1B General Studies paper."
+    topics:
+      - id: e5878901-f8e0-7545-8eb7-cea62c36c6de
+        code: r30-tn-g1c-mains-p2.u01-modern-history-of-india-and-indian-culture
+        name: "Unit I · Modern History of India and Indian Culture"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/6_General%20Studies%20-%20Paper%20II_Comb.pdf"
+      - id: 0e4846ff-8863-7a14-8d15-77f12d6d5f4d
+        code: r30-tn-g1c-mains-p2.u02-social-issues-in-india-and-tamil-nadu
+        name: "Unit II · Social Issues in India and Tamil Nadu"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/6_General%20Studies%20-%20Paper%20II_Comb.pdf"
+      - id: 26be7a44-8a32-7931-8ec5-f34a6b60d76a
+        code: r30-tn-g1c-mains-p2.u03-ethics-and-integrity
+        name: "Unit III · Ethics and Integrity"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/6_General%20Studies%20-%20Paper%20II_Comb.pdf"
+      - id: ac4812a1-fd1e-79e5-85d2-56d8f9e7c3bb
+        code: r30-tn-g1c-mains-p2.u04-indian-polity-and-emerging-political-trends-across-t
+        name: "Unit IV · Indian Polity and Emerging Political Trends across the World affecting India"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/6_General%20Studies%20-%20Paper%20II_Comb.pdf"
+
+  - code: r30-tn-g1c-mains-p3
+    name: "TNPSC Group 1C · Mains · Paper III General Studies (Degree standard)"
+    exam: tnpsc-group-1c
+    level: core
+    source_url: "https://tnpsc.gov.in/static_pdf/syllabus/6_General%20Studies%20-%20Paper%20%20III_Comb.pdf"
+    source_title: "TNPSC syllabus: Group IC (District Educational Officer) Main Examination, Paper III General Studies, code 466"
+    retrieved_at: "2026-12-04T10:43Z"
+    sources:
+      - url: "https://tnpsc.gov.in/static_pdf/syllabus/6_General%20Studies%20-%20Paper%20%20III_Comb.pdf"
+        title: "TNPSC syllabus: Group IC (District Educational Officer) Main Examination, Paper III General Studies, code 466"
+        retrieved_at: "2026-12-04T10:43Z"
+    notes: "Descriptive paper, 250 marks, code 466."
+    topics:
+      - id: abdcdd7a-8a11-7191-888e-5c8e6f8bd06e
+        code: r30-tn-g1c-mains-p3.u01-role-and-impact-of-science-and-technology-in-the-dev
+        name: "Unit I · Role and Impact of Science and Technology in the Development of India"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/6_General%20Studies%20-%20Paper%20%20III_Comb.pdf"
+      - id: ecbc78fb-ca42-7952-87f8-172ead8f9b05
+        code: r30-tn-g1c-mains-p3.u02-tamil-society-culture-and-heritage
+        name: "Unit II · Tamil Society, Culture and Heritage"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/6_General%20Studies%20-%20Paper%20%20III_Comb.pdf"
+      - id: 0e15ebff-34ca-7b8d-8c42-a35bf2c3e145
+        code: r30-tn-g1c-mains-p3.u03-general-geography-and-geography-of-india-with-specia
+        name: "Unit III · General Geography and Geography of India with Special Reference to Tamil Nadu"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/6_General%20Studies%20-%20Paper%20%20III_Comb.pdf"
+      - id: 0876321e-25e9-7843-83dd-d452cfc5302d
+        code: r30-tn-g1c-mains-p3.u04-environment-biodiversity-and-disaster-management
+        name: "Unit IV · Environment, Biodiversity and Disaster Management"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/6_General%20Studies%20-%20Paper%20%20III_Comb.pdf"
+      - id: 6d1919eb-ba17-7735-82b2-53e5bfaa54cc
+        code: r30-tn-g1c-mains-p3.u05-indian-economy-current-economic-trends-and-impact-of
+        name: "Unit V · Indian Economy: Current Economic Trends and Impact of Global Economy on India"
+        level: core
+        source: "https://tnpsc.gov.in/static_pdf/syllabus/6_General%20Studies%20-%20Paper%20%20III_Comb.pdf"
+

@@ -1,0 +1,137 @@
+# Daily copy of the production database into a second Supabase Free project (founder approval, 2026-12-02).
+# Reads primary with pg_dump; writes only to the backup project. Never writes to primary. See docs/BACKUP.md.
+name: db-backup
+
+on:
+  schedule:
+    - cron: "30 20 * * *" # 02:00 IST daily backup
+    - cron: "0 22 * * 0" # 03:30 IST Monday: weekly drill
+  workflow_dispatch:
+    inputs:
+      drill_only:
+        description: "Only run the row-count drill"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: db-backup
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    if: github.event.schedule != '0 22 * * 0' && inputs.drill_only != true
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PRIMARY_DIRECT_URL: ${{ secrets.PRIMARY_DIRECT_URL }}
+      BACKUP_DIRECT_URL: ${{ secrets.BACKUP_DIRECT_URL }}
+      AGE_RECIPIENT: ${{ vars.BACKUP_AGE_PUBLIC_KEY }}
+    steps:
+      - name: Check secrets
+        run: |
+          [ -n "$AGE_RECIPIENT" ] || echo "::warning::Actions variable BACKUP_AGE_PUBLIC_KEY is not set. The copy into the backup project still runs, but NO artifact or R2 copy is made (dumps are never stored unencrypted). Add the key: docs/BACKUP.md."
+          echo "::add-mask::$PRIMARY_DIRECT_URL"
+          echo "::add-mask::$BACKUP_DIRECT_URL"
+          [ -n "$PRIMARY_DIRECT_URL" ] || { echo "::error::PRIMARY_DIRECT_URL is not set"; exit 1; }
+          [ -n "$BACKUP_DIRECT_URL" ] || { echo "::error::BACKUP_DIRECT_URL is not set"; exit 1; }
+          [ "$PRIMARY_DIRECT_URL" != "$BACKUP_DIRECT_URL" ] || { echo "::error::primary and backup point at the same database"; exit 1; }
+
+      - name: Install Postgres 17 client
+        run: |
+          sudo install -d /usr/share/postgresql-common/pgdg
+          sudo curl -fsSo /usr/share/postgresql-common/pgdg/apt.postgresql.org.asc https://www.postgresql.org/media/keys/ACCC4CF8.asc
+          echo "deb [signed-by=/usr/share/postgresql-common/pgdg/apt.postgresql.org.asc] https://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" | sudo tee /etc/apt/sources.list.d/pgdg.list >/dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq postgresql-client-17
+          echo "/usr/lib/postgresql/17/bin" >> "$GITHUB_PATH"
+
+      - name: Dump primary (public schema, read-only)
+        run: |
+          set -euo pipefail
+          stamp=$(date -u +%Y%m%dT%H%M%SZ)
+          echo "STAMP=$stamp" >> "$GITHUB_ENV"
+          pg_dump --version
+          pg_dump "$PRIMARY_DIRECT_URL" --schema=public --no-owner --no-privileges -Fc -Z 9 -f "heymey-$stamp.dump"
+          bytes=$(stat -c %s "heymey-$stamp.dump")
+          echo "Compressed dump: $((bytes / 1024 / 1024)) MB"
+          db_bytes=$(psql "$PRIMARY_DIRECT_URL" -Atc "select pg_database_size(current_database())")
+          echo "Primary database: $((db_bytes / 1024 / 1024)) MB of the 500 MB Free limit"
+          if [ "$db_bytes" -gt $((400 * 1024 * 1024)) ]; then
+            echo "::warning::Primary database is over 400 MB of the 500 MB Free limit. The backup project will fill up too; plan the Pro upgrade."
+          fi
+
+      - name: Restore into backup project (its public schema only)
+        run: |
+          set -euo pipefail
+          psql "$BACKUP_DIRECT_URL" -v ON_ERROR_STOP=1 -qc "drop schema if exists public cascade; create schema public;"
+          # Newer pg_dump versions put CREATE SCHEMA public in the dump; we create it above, so leave that entry out.
+          pg_restore -l "heymey-$STAMP.dump" | grep -v -E "[0-9]+ SCHEMA - public | DEFAULT ACL " > restore.list || true
+          pg_restore --no-owner --no-privileges --exit-on-error -L restore.list -d "$BACKUP_DIRECT_URL" "heymey-$STAMP.dump"
+          psql "$BACKUP_DIRECT_URL" -Atc "select count(*) || ' tables restored' from information_schema.tables where table_schema = 'public'"
+
+      - name: Encrypt dump with age (before any upload)
+        if: env.AGE_RECIPIENT != ''
+        run: |
+          set -euo pipefail
+          sudo apt-get install -y -qq age
+          age -r "$AGE_RECIPIENT" -o "heymey-$STAMP.dump.age" "heymey-$STAMP.dump"
+          shred -u "heymey-$STAMP.dump" 2>/dev/null || rm -f "heymey-$STAMP.dump"
+          [ -s "heymey-$STAMP.dump.age" ] || { echo "::error::encryption produced an empty file"; exit 1; }
+
+      - name: Upload encrypted artifact (7 days)
+        if: env.AGE_RECIPIENT != ''
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: heymey-db-${{ env.STAMP }}
+          path: heymey-${{ env.STAMP }}.dump.age
+          retention-days: 7
+          compression-level: 0
+
+      - name: Upload to R2 (only when R2 secrets exist)
+        if: env.AGE_RECIPIENT != ''
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BACKUP_BUCKET }}
+          AWS_DEFAULT_REGION: auto
+        run: |
+          if [ -z "$R2_ACCOUNT_ID" ] || [ -z "$AWS_ACCESS_KEY_ID" ] || [ -z "$AWS_SECRET_ACCESS_KEY" ] || [ -z "$R2_BUCKET" ]; then
+            echo "R2 secrets not set; skipping the R2 copy."
+            exit 0
+          fi
+          aws s3 cp "heymey-$STAMP.dump.age" "s3://$R2_BUCKET/pg/production/$(date -u +%Y/%m/%d)/heymey-$STAMP.dump.age" \
+            --endpoint-url "https://$R2_ACCOUNT_ID.r2.cloudflarestorage.com" --only-show-errors
+
+  drill:
+    if: github.event.schedule == '0 22 * * 0' || inputs.drill_only == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PRIMARY_DIRECT_URL: ${{ secrets.PRIMARY_DIRECT_URL }}
+      BACKUP_DIRECT_URL: ${{ secrets.BACKUP_DIRECT_URL }}
+    steps:
+      - name: Compare row counts of key tables (read-only on both)
+        run: |
+          set -euo pipefail
+          echo "::add-mask::$PRIMARY_DIRECT_URL"
+          echo "::add-mask::$BACKUP_DIRECT_URL"
+          # A table missing on one side counts as -1.
+          count() {
+            psql "$1" -Atc "select case when to_regclass('public.\"$2\"') is null then -1 else (xpath('/row/c/text()', query_to_xml('select count(*) as c from public.\"$2\"', false, true, '')))[1]::text::bigint end"
+          }
+          fail=0
+          printf '| Table | Primary | Backup |\n|---|---|---|\n' >> "$GITHUB_STEP_SUMMARY"
+          for t in User SparksLedger Purchase AuditLog Topic Question; do
+            p=$(count "$PRIMARY_DIRECT_URL" "$t")
+            b=$(count "$BACKUP_DIRECT_URL" "$t")
+            echo "| $t | $p | $b |" >> "$GITHUB_STEP_SUMMARY"
+            # The backup is up to a day old: it may trail primary, but must exist and not be empty when primary is not.
+            if [ "$p" -ge 0 ] && { [ "$b" -lt 0 ] || { [ "$p" -gt 0 ] && [ "$b" -eq 0 ]; }; }; then
+              echo "::error::$t primary=$p backup=$b"
+              fail=1
+            fi
+          done
+          exit $fail

@@ -1,0 +1,758 @@
+set: r25-gs-1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  # Ancient India
+  - topic_id: 51e2e79e-f213-7c4b-8a99-76c8a6f741e7
+    difficulty: 1
+    stem: "Which Harappan city is known for the large public bathing tank called the Great Bath?"
+    options:
+      - { id: a, text: "Mohenjo-daro" }
+      - { id: b, text: "Pataliputra" }
+      - { id: c, text: "Taxila" }
+      - { id: d, text: "Ujjain" }
+    correct: a
+    explanation: "The Great Bath was found at Mohenjo-daro, a Harappan city in Sindh. Pataliputra, Taxila and Ujjain are cities of much later periods."
+  - topic_id: 51e2e79e-f213-7c4b-8a99-76c8a6f741e7
+    difficulty: 2
+    stem: "The Rigveda is mainly a collection of:"
+    options:
+      - { id: a, text: "Treatises on medicine" }
+      - { id: b, text: "Hymns in praise of gods" }
+      - { id: c, text: "Rules of Sanskrit grammar" }
+      - { id: d, text: "Records of royal land grants" }
+    correct: b
+    explanation: "The Rigveda contains over a thousand hymns (suktas) addressed to gods such as Agni, Indra and Soma. Sanskrit grammar was codified much later by Panini."
+  - topic_id: 51e2e79e-f213-7c4b-8a99-76c8a6f741e7
+    difficulty: 2
+    stem: "According to Jain tradition, Vardhamana Mahavira was which tirthankara?"
+    options:
+      - { id: a, text: "The 1st" }
+      - { id: b, text: "The 23rd" }
+      - { id: c, text: "The 12th" }
+      - { id: d, text: "The 24th" }
+    correct: d
+    explanation: "Mahavira was the 24th and last tirthankara. Parshvanatha was the 23rd and Rishabhanatha the 1st."
+  - topic_id: 51e2e79e-f213-7c4b-8a99-76c8a6f741e7
+    difficulty: 1
+    stem: "Which Mauryan ruler turned to Buddhism after the Kalinga war?"
+    options:
+      - { id: a, text: "Ashoka" }
+      - { id: b, text: "Bindusara" }
+      - { id: c, text: "Chandragupta Maurya" }
+      - { id: d, text: "Brihadratha" }
+    correct: a
+    explanation: "Ashoka's own Rock Edict XIII describes his remorse after the Kalinga war, after which he followed Buddhism and the policy of dhamma."
+  - topic_id: 51e2e79e-f213-7c4b-8a99-76c8a6f741e7
+    difficulty: 2
+    stem: "The Arthashastra, a treatise on statecraft and administration, is attributed to:"
+    options:
+      - { id: a, text: "Megasthenes" }
+      - { id: b, text: "Kautilya" }
+      - { id: c, text: "Kalidasa" }
+      - { id: d, text: "Banabhatta" }
+    correct: b
+    explanation: "The Arthashastra is traditionally credited to Kautilya (Chanakya), adviser to Chandragupta Maurya. Megasthenes wrote Indica and Banabhatta wrote Harshacharita."
+  - topic_id: 51e2e79e-f213-7c4b-8a99-76c8a6f741e7
+    difficulty: 3
+    stem: "Indica, an account of India in the Mauryan period, was written by:"
+    options:
+      - { id: a, text: "Fa-Hien" }
+      - { id: b, text: "Hiuen Tsang" }
+      - { id: c, text: "Megasthenes" }
+      - { id: d, text: "Ptolemy" }
+    correct: c
+    explanation: "Megasthenes was the Greek envoy of Seleucus at the court of Chandragupta Maurya and wrote Indica. Fa-Hien and Hiuen Tsang were Chinese pilgrims of later centuries."
+  - topic_id: 51e2e79e-f213-7c4b-8a99-76c8a6f741e7
+    difficulty: 3
+    stem: "The Allahabad (Prayag) Pillar inscription composed by the court poet Harisena praises which Gupta ruler?"
+    options:
+      - { id: a, text: "Chandragupta I" }
+      - { id: b, text: "Skandagupta" }
+      - { id: c, text: "Kumaragupta I" }
+      - { id: d, text: "Samudragupta" }
+    correct: d
+    explanation: "Harisena's prashasti on the Allahabad Pillar describes the conquests of Samudragupta. The same pillar also carries an earlier edict of Ashoka."
+  - topic_id: 51e2e79e-f213-7c4b-8a99-76c8a6f741e7
+    difficulty: 1
+    stem: "Sangam literature is the earliest body of literature in which language?"
+    options:
+      - { id: a, text: "Tamil" }
+      - { id: b, text: "Telugu" }
+      - { id: c, text: "Kannada" }
+      - { id: d, text: "Pali" }
+    correct: a
+    explanation: "Sangam texts such as the Ettuthogai and Pattuppattu are the oldest surviving works of Tamil literature."
+  - topic_id: 51e2e79e-f213-7c4b-8a99-76c8a6f741e7
+    difficulty: 3
+    stem: "Which Chinese pilgrim visited India during the reign of Harshavardhana?"
+    options:
+      - { id: a, text: "Fa-Hien" }
+      - { id: b, text: "Hiuen Tsang" }
+      - { id: c, text: "I-Tsing" }
+      - { id: d, text: "Sung Yun" }
+    correct: b
+    explanation: "Hiuen Tsang stayed in India in the 7th century and attended Harsha's assemblies at Kanauj and Prayag. Fa-Hien came in the Gupta period and I-Tsing came after Harsha's death."
+  - topic_id: 51e2e79e-f213-7c4b-8a99-76c8a6f741e7
+    difficulty: 3
+    stem: "Lothal, the Harappan site known for a dockyard, is in which present-day state?"
+    options:
+      - { id: a, text: "Rajasthan" }
+      - { id: b, text: "Haryana" }
+      - { id: c, text: "Gujarat" }
+      - { id: d, text: "Punjab" }
+    correct: c
+    explanation: "Lothal lies in Ahmedabad district of Gujarat. Kalibangan is in Rajasthan and Rakhigarhi is in Haryana."
+  - topic_id: 51e2e79e-f213-7c4b-8a99-76c8a6f741e7
+    difficulty: 4
+    stem: "Consider the following statements about Ashoka's inscriptions: 1. Most of them are in Prakrit. 2. Most of those found within India are written in the Brahmi script. 3. James Prinsep deciphered the script in the 19th century. Which of the statements given above are correct?"
+    options:
+      - { id: a, text: "1 and 2 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1 and 3 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: d
+    explanation: "Ashoka's edicts are mostly in Prakrit, mostly in Brahmi script (Kharosthi in the north-west, Greek and Aramaic in Afghanistan), and James Prinsep deciphered Brahmi in 1837. All three are correct."
+  - topic_id: 51e2e79e-f213-7c4b-8a99-76c8a6f741e7
+    difficulty: 3
+    stem: "Which Gupta-age astronomer stated that the Earth rotates on its axis?"
+    options:
+      - { id: a, text: "Varahamihira" }
+      - { id: b, text: "Brahmagupta" }
+      - { id: c, text: "Aryabhata" }
+      - { id: d, text: "Bhaskara II" }
+    correct: c
+    explanation: "Aryabhata, in his Aryabhatiya (about 499 CE), explained the daily motion of the stars by the rotation of the Earth."
+
+  # Physical geography
+  - topic_id: 89bb22d7-d7e2-7368-84aa-836974588535
+    difficulty: 1
+    stem: "What is the innermost layer of the Earth called?"
+    options:
+      - { id: a, text: "Crust" }
+      - { id: b, text: "Mantle" }
+      - { id: c, text: "Outer core" }
+      - { id: d, text: "Inner core" }
+    correct: d
+    explanation: "From the surface inward the layers are crust, mantle, outer core and inner core. The inner core is the innermost and is solid."
+  - topic_id: 89bb22d7-d7e2-7368-84aa-836974588535
+    difficulty: 1
+    stem: "In which layer of the atmosphere does almost all weather, such as clouds and rain, occur?"
+    options:
+      - { id: a, text: "Troposphere" }
+      - { id: b, text: "Stratosphere" }
+      - { id: c, text: "Mesosphere" }
+      - { id: d, text: "Thermosphere" }
+    correct: a
+    explanation: "The troposphere is the lowest layer and holds nearly all the water vapour, so clouds and rain form there."
+  - topic_id: 89bb22d7-d7e2-7368-84aa-836974588535
+    difficulty: 2
+    stem: "The ozone layer that absorbs most ultraviolet rays from the Sun lies mainly in the:"
+    options:
+      - { id: a, text: "Troposphere" }
+      - { id: b, text: "Stratosphere" }
+      - { id: c, text: "Mesosphere" }
+      - { id: d, text: "Exosphere" }
+    correct: b
+    explanation: "Most of the atmosphere's ozone is in the stratosphere, above the troposphere."
+  - topic_id: 89bb22d7-d7e2-7368-84aa-836974588535
+    difficulty: 2
+    stem: "Igneous rocks are formed by:"
+    options:
+      - { id: a, text: "Layers of sediment pressed together" }
+      - { id: b, text: "Changes in old rocks under heat and pressure" }
+      - { id: c, text: "Cooling and hardening of molten magma or lava" }
+      - { id: d, text: "Deposits of shells of sea animals" }
+    correct: c
+    explanation: "Igneous rocks such as granite and basalt form when molten material cools. Option a describes sedimentary rocks and option b describes metamorphic rocks."
+  - topic_id: 89bb22d7-d7e2-7368-84aa-836974588535
+    difficulty: 2
+    stem: "Lines on a map joining places of equal atmospheric pressure are called:"
+    options:
+      - { id: a, text: "Isotherms" }
+      - { id: b, text: "Isohyets" }
+      - { id: c, text: "Isobars" }
+      - { id: d, text: "Isohalines" }
+    correct: c
+    explanation: "Isobars join places of equal pressure. Isotherms join equal temperature, isohyets equal rainfall and isohalines equal salinity."
+  - topic_id: 89bb22d7-d7e2-7368-84aa-836974588535
+    difficulty: 3
+    stem: "Winds that blow from the subtropical high-pressure belts towards the equatorial low-pressure belt are called:"
+    options:
+      - { id: a, text: "Trade winds" }
+      - { id: b, text: "Westerlies" }
+      - { id: c, text: "Polar easterlies" }
+      - { id: d, text: "Jet streams" }
+    correct: a
+    explanation: "Trade winds blow from about 30° N and S towards the equator. The westerlies blow from the subtropical highs towards the subpolar lows."
+  - topic_id: 89bb22d7-d7e2-7368-84aa-836974588535
+    difficulty: 3
+    stem: "Because of the Coriolis force, winds in the Northern Hemisphere are deflected:"
+    options:
+      - { id: a, text: "To their left" }
+      - { id: b, text: "Straight towards the poles" }
+      - { id: c, text: "Straight towards the equator" }
+      - { id: d, text: "To their right" }
+    correct: d
+    explanation: "The Earth's rotation deflects moving air to the right in the Northern Hemisphere and to the left in the Southern Hemisphere."
+  - topic_id: 89bb22d7-d7e2-7368-84aa-836974588535
+    difficulty: 1
+    stem: "The Tropic of Cancer lies at approximately which latitude?"
+    options:
+      - { id: a, text: "23.5° N" }
+      - { id: b, text: "23.5° S" }
+      - { id: c, text: "66.5° N" }
+      - { id: d, text: "0°" }
+    correct: a
+    explanation: "The Tropic of Cancer is at about 23.5° N. 23.5° S is the Tropic of Capricorn and 66.5° N is the Arctic Circle."
+  - topic_id: 89bb22d7-d7e2-7368-84aa-836974588535
+    difficulty: 3
+    stem: "The Earth's axis is tilted by about how many degrees from the perpendicular to the plane of its orbit?"
+    options:
+      - { id: a, text: "66.5°" }
+      - { id: b, text: "23.5°" }
+      - { id: c, text: "45°" }
+      - { id: d, text: "30°" }
+    correct: b
+    explanation: "The axis is tilted about 23.5° from the perpendicular, which means it makes an angle of about 66.5° with the orbital plane. Read the stem carefully to see which angle is asked."
+  - topic_id: 89bb22d7-d7e2-7368-84aa-836974588535
+    difficulty: 3
+    stem: "A long, narrow and deep inlet of the sea between steep cliffs, carved by a glacier, is called a:"
+    options:
+      - { id: a, text: "Delta" }
+      - { id: b, text: "Estuary" }
+      - { id: c, text: "Fjord" }
+      - { id: d, text: "Lagoon" }
+    correct: c
+    explanation: "Fjords are drowned glacial valleys, common in Norway. A delta and an estuary form at river mouths and a lagoon is shallow water cut off by a sand bar."
+  - topic_id: 89bb22d7-d7e2-7368-84aa-836974588535
+    difficulty: 3
+    stem: "How is an ox-bow lake formed?"
+    options:
+      - { id: a, text: "A glacier scoops a hollow in a mountain" }
+      - { id: b, text: "A river cuts off one of its meanders" }
+      - { id: c, text: "Rain fills the crater of a volcano" }
+      - { id: d, text: "Wind hollows out a desert basin" }
+    correct: b
+    explanation: "On flat land a river bends into meanders. When the river cuts across the neck of a loop, the abandoned loop becomes an ox-bow lake."
+  - topic_id: 89bb22d7-d7e2-7368-84aa-836974588535
+    difficulty: 4
+    stem: "Consider the following statements about tides: 1. Spring tides occur when the Sun, Moon and Earth are in a straight line. 2. Neap tides occur on full moon and new moon days. 3. Most coastal places have two high tides in about a day. Which of the statements given above are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "1 and 2 only" }
+      - { id: c, text: "2 and 3 only" }
+      - { id: d, text: "1 and 3 only" }
+    correct: d
+    explanation: "Spring tides come on full moon and new moon days when the three bodies are in line. Neap tides come at the first and last quarter, so statement 2 is wrong."
+
+  # Indian economy basics
+  - topic_id: 56e90935-4b79-79d1-806a-af3a0ef5f140
+    difficulty: 1
+    stem: "Gross Domestic Product (GDP) of a country is the market value of:"
+    options:
+      - { id: a, text: "All final goods and services produced by its citizens anywhere" }
+      - { id: b, text: "All final goods and services produced within the country in a year" }
+      - { id: c, text: "All money circulating in the economy" }
+      - { id: d, text: "Exports minus imports in a year" }
+    correct: b
+    explanation: "GDP counts final goods and services produced inside the country's borders in a year, whoever produces them. Option a describes national product (GNP)."
+  - topic_id: 56e90935-4b79-79d1-806a-af3a0ef5f140
+    difficulty: 2
+    stem: "In which year was the Reserve Bank of India established?"
+    options:
+      - { id: a, text: "1935" }
+      - { id: b, text: "1947" }
+      - { id: c, text: "1949" }
+      - { id: d, text: "1969" }
+    correct: a
+    explanation: "The RBI began working on 1 April 1935 under the RBI Act, 1934. It was nationalised in 1949."
+  - topic_id: 56e90935-4b79-79d1-806a-af3a0ef5f140
+    difficulty: 3
+    stem: "Who issues one-rupee notes in India?"
+    options:
+      - { id: a, text: "Reserve Bank of India" }
+      - { id: b, text: "State Bank of India" }
+      - { id: c, text: "Ministry of Finance, Government of India" }
+      - { id: d, text: "NABARD" }
+    correct: c
+    explanation: "The RBI issues all other banknotes, but one-rupee notes (and all coins) are issued by the Government of India through the Ministry of Finance."
+  - topic_id: 56e90935-4b79-79d1-806a-af3a0ef5f140
+    difficulty: 1
+    stem: "Which of these activities belongs to the primary sector?"
+    options:
+      - { id: a, text: "Banking" }
+      - { id: b, text: "Fishing" }
+      - { id: c, text: "Textile manufacturing" }
+      - { id: d, text: "Transport" }
+    correct: b
+    explanation: "The primary sector uses natural resources directly: farming, fishing, forestry and mining. Manufacturing is secondary; banking and transport are tertiary."
+  - topic_id: 56e90935-4b79-79d1-806a-af3a0ef5f140
+    difficulty: 2
+    stem: "Which index measures changes in the retail prices paid by households for a basket of goods and services?"
+    options:
+      - { id: a, text: "Wholesale Price Index" }
+      - { id: b, text: "Index of Industrial Production" }
+      - { id: c, text: "Sensex" }
+      - { id: d, text: "Consumer Price Index" }
+    correct: d
+    explanation: "The Consumer Price Index tracks retail prices paid by consumers. The WPI tracks wholesale prices and the IIP tracks industrial output."
+  - topic_id: 56e90935-4b79-79d1-806a-af3a0ef5f140
+    difficulty: 3
+    stem: "In which year were 14 major commercial banks nationalised in India?"
+    options:
+      - { id: a, text: "1955" }
+      - { id: b, text: "1969" }
+      - { id: c, text: "1980" }
+      - { id: d, text: "1991" }
+    correct: b
+    explanation: "Fourteen large banks were nationalised in July 1969. Six more followed in 1980. In 1955 the Imperial Bank became the State Bank of India."
+  - topic_id: 56e90935-4b79-79d1-806a-af3a0ef5f140
+    difficulty: 3
+    stem: "Fiscal deficit of the government is:"
+    options:
+      - { id: a, text: "Total expenditure minus revenue receipts and non-debt capital receipts" }
+      - { id: b, text: "Revenue expenditure minus revenue receipts" }
+      - { id: c, text: "Fiscal deficit minus interest payments" }
+      - { id: d, text: "Value of imports minus value of exports" }
+    correct: a
+    explanation: "Fiscal deficit is total expenditure minus all receipts other than borrowings, so it shows how much the government must borrow. Option b is revenue deficit and option c is primary deficit."
+  - topic_id: 56e90935-4b79-79d1-806a-af3a0ef5f140
+    difficulty: 2
+    stem: "In the economic reforms of 1991, the term LPG stands for:"
+    options:
+      - { id: a, text: "Licensing, Planning, Growth" }
+      - { id: b, text: "Liberalisation, Planning, Globalisation" }
+      - { id: c, text: "Liberalisation, Privatisation, Globalisation" }
+      - { id: d, text: "Land, Production, Growth" }
+    correct: c
+    explanation: "The 1991 reforms reduced controls (liberalisation), widened the role of private firms (privatisation) and opened the economy to world trade and investment (globalisation)."
+  - topic_id: 56e90935-4b79-79d1-806a-af3a0ef5f140
+    difficulty: 3
+    stem: "Disguised unemployment, where more people work than are needed, is most common in:"
+    options:
+      - { id: a, text: "Agriculture" }
+      - { id: b, text: "Information technology services" }
+      - { id: c, text: "Banking" }
+      - { id: d, text: "Heavy industry" }
+    correct: a
+    explanation: "On small family farms several members often share work that fewer people could do, so taking some away would not reduce output. This is disguised unemployment."
+  - topic_id: 56e90935-4b79-79d1-806a-af3a0ef5f140
+    difficulty: 3
+    stem: "What is the main role of NABARD?"
+    options:
+      - { id: a, text: "Regulating the stock market" }
+      - { id: b, text: "Issuing currency notes" }
+      - { id: c, text: "Collecting direct taxes" }
+      - { id: d, text: "Financing agriculture and rural development" }
+    correct: d
+    explanation: "NABARD, set up in 1982, is the apex bank for agriculture and rural development and refinances banks that lend in rural areas."
+  - topic_id: 56e90935-4b79-79d1-806a-af3a0ef5f140
+    difficulty: 4
+    stem: "Gross National Product (GNP) is equal to GDP plus:"
+    options:
+      - { id: a, text: "Depreciation" }
+      - { id: b, text: "Net indirect taxes" }
+      - { id: c, text: "Subsidies" }
+      - { id: d, text: "Net factor income from abroad" }
+    correct: d
+    explanation: "GNP = GDP + net factor income from abroad (income earned by residents abroad minus income earned by foreigners in the country)."
+  - topic_id: 56e90935-4b79-79d1-806a-af3a0ef5f140
+    difficulty: 4
+    stem: "Consider the following statements: 1. SEBI regulates the securities market in India. 2. SEBI received statutory powers through an Act passed in 1992. 3. The RBI is the regulator of stock exchanges in India. Which of the statements given above are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "1 and 2 only" }
+      - { id: c, text: "2 and 3 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: b
+    explanation: "SEBI was set up in 1988 and became a statutory body under the SEBI Act, 1992. Stock exchanges are regulated by SEBI, not the RBI, so statement 3 is wrong."
+
+  # Physics in daily life
+  - topic_id: ae919254-26e7-7609-854e-8b57733bcd53
+    difficulty: 2
+    stem: "A rainbow is formed mainly because of:"
+    options:
+      - { id: a, text: "Scattering of light by dust particles" }
+      - { id: b, text: "Reflection of light by clouds alone" }
+      - { id: c, text: "Dispersion of sunlight by tiny water droplets" }
+      - { id: d, text: "Polarisation of light by air" }
+    correct: c
+    explanation: "Raindrops refract, disperse and internally reflect sunlight, splitting white light into its colours. That is why a rainbow appears opposite the Sun after rain."
+  - topic_id: ae919254-26e7-7609-854e-8b57733bcd53
+    difficulty: 2
+    stem: "Why does the clear sky look blue during the day?"
+    options:
+      - { id: a, text: "Air molecules scatter blue light more than red light" }
+      - { id: b, text: "The ocean reflects its colour onto the sky" }
+      - { id: c, text: "The ozone layer is blue in colour" }
+      - { id: d, text: "Blue light is absorbed less by clouds" }
+    correct: a
+    explanation: "Shorter wavelengths such as blue are scattered much more by tiny air molecules than longer red wavelengths, so scattered blue light reaches our eyes from all over the sky."
+  - topic_id: ae919254-26e7-7609-854e-8b57733bcd53
+    difficulty: 1
+    stem: "A pencil dipped in a glass of water appears bent at the water surface because of:"
+    options:
+      - { id: a, text: "Reflection" }
+      - { id: b, text: "Diffraction" }
+      - { id: c, text: "Dispersion" }
+      - { id: d, text: "Refraction" }
+    correct: d
+    explanation: "Light bends as it passes from water into air, so the part under water appears raised and the pencil looks bent. This bending is refraction."
+  - topic_id: ae919254-26e7-7609-854e-8b57733bcd53
+    difficulty: 1
+    stem: "Sound cannot travel through:"
+    options:
+      - { id: a, text: "Water" }
+      - { id: b, text: "Steel" }
+      - { id: c, text: "Vacuum" }
+      - { id: d, text: "Air" }
+    correct: c
+    explanation: "Sound is a mechanical wave and needs a medium of particles to travel. A vacuum has no particles, so sound cannot pass through it."
+  - topic_id: ae919254-26e7-7609-854e-8b57733bcd53
+    difficulty: 2
+    stem: "We see lightning before we hear thunder because:"
+    options:
+      - { id: a, text: "Thunder is produced after the lightning ends" }
+      - { id: b, text: "Light travels much faster than sound" }
+      - { id: c, text: "Sound does not need a medium" }
+      - { id: d, text: "Our eyes are more sensitive than our ears" }
+    correct: b
+    explanation: "Both are produced together, but light travels at about 3 × 10⁸ m/s while sound travels at only about 340 m/s in air, so the sound arrives later."
+  - topic_id: ae919254-26e7-7609-854e-8b57733bcd53
+    difficulty: 2
+    stem: "An electric fuse protects a circuit by using which effect of electric current?"
+    options:
+      - { id: a, text: "Magnetic effect" }
+      - { id: b, text: "Chemical effect" }
+      - { id: c, text: "Heating effect" }
+      - { id: d, text: "Photoelectric effect" }
+    correct: c
+    explanation: "A fuse wire has a low melting point. When too much current flows it heats up, melts and breaks the circuit."
+  - topic_id: ae919254-26e7-7609-854e-8b57733bcd53
+    difficulty: 3
+    stem: "Food cooks faster in a pressure cooker because:"
+    options:
+      - { id: a, text: "Higher pressure raises the boiling point of water" }
+      - { id: b, text: "Higher pressure lowers the boiling point of water" }
+      - { id: c, text: "Steam is trapped and becomes cooler" }
+      - { id: d, text: "The metal body produces extra heat" }
+    correct: a
+    explanation: "Inside the sealed cooker the pressure rises, so water boils at above 100 °C. The hotter water and steam cook food faster."
+  - topic_id: ae919254-26e7-7609-854e-8b57733bcd53
+    difficulty: 3
+    stem: "One kilowatt-hour (the unit on an electricity bill) is equal to:"
+    options:
+      - { id: a, text: "3.6 × 10³ J" }
+      - { id: b, text: "3.6 × 10⁶ J" }
+      - { id: c, text: "1,000 J" }
+      - { id: d, text: "3,600 J" }
+    correct: b
+    explanation: "1 kWh = 1,000 W × 3,600 s = 3,600,000 J = 3.6 × 10⁶ J."
+  - topic_id: ae919254-26e7-7609-854e-8b57733bcd53
+    difficulty: 2
+    stem: "Which mirror is used as a rear-view mirror in vehicles because it gives a wider field of view?"
+    options:
+      - { id: a, text: "Concave mirror" }
+      - { id: b, text: "Plane mirror" }
+      - { id: c, text: "Cylindrical mirror" }
+      - { id: d, text: "Convex mirror" }
+    correct: d
+    explanation: "A convex mirror always forms an upright, smaller image and covers a wide area behind the vehicle."
+  - topic_id: ae919254-26e7-7609-854e-8b57733bcd53
+    difficulty: 3
+    stem: "A 100 W bulb is used for 5 hours a day for 30 days. How many units (kWh) of electricity does it use?"
+    options:
+      - { id: a, text: "150 units" }
+      - { id: b, text: "1.5 units" }
+      - { id: c, text: "50 units" }
+      - { id: d, text: "15 units" }
+    correct: d
+    explanation: "Energy = 100 W × 5 h × 30 = 15,000 Wh = 15 kWh, which is 15 units."
+  - topic_id: ae919254-26e7-7609-854e-8b57733bcd53
+    difficulty: 3
+    stem: "When a moving bus stops suddenly, standing passengers fall forward. This is due to:"
+    options:
+      - { id: a, text: "Inertia of motion" }
+      - { id: b, text: "Inertia of rest" }
+      - { id: c, text: "Friction of the floor" }
+      - { id: d, text: "Gravity acting forward" }
+    correct: a
+    explanation: "The feet stop with the bus, but the upper body tends to keep moving forward. This tendency to continue moving is inertia of motion."
+  - topic_id: ae919254-26e7-7609-854e-8b57733bcd53
+    difficulty: 4
+    stem: "Consider the following statements: 1. Ice floats on water because ice is less dense than water. 2. Water has its maximum density at about 4 °C. 3. Water expands when it freezes. Which of the statements given above are correct?"
+    options:
+      - { id: a, text: "1 and 2 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1, 2 and 3" }
+      - { id: d, text: "1 and 3 only" }
+    correct: c
+    explanation: "Water is densest at about 4 °C and expands on freezing, so ice is less dense and floats. All three statements are correct."
+
+  # Chemistry in daily life
+  - topic_id: 967defba-fdc2-744e-89a2-834cd95110ed
+    difficulty: 1
+    stem: "What is the chemical formula of common salt?"
+    options:
+      - { id: a, text: "NaHCO₃" }
+      - { id: b, text: "NaCl" }
+      - { id: c, text: "Na₂CO₃" }
+      - { id: d, text: "NaOH" }
+    correct: b
+    explanation: "Common salt is sodium chloride, NaCl. NaHCO₃ is baking soda, Na₂CO₃ is washing soda and NaOH is caustic soda."
+  - topic_id: 967defba-fdc2-744e-89a2-834cd95110ed
+    difficulty: 2
+    stem: "The chemical name of baking soda is:"
+    options:
+      - { id: a, text: "Sodium carbonate" }
+      - { id: b, text: "Sodium chloride" }
+      - { id: c, text: "Sodium hydrogen carbonate" }
+      - { id: d, text: "Calcium carbonate" }
+    correct: c
+    explanation: "Baking soda is sodium hydrogen carbonate (sodium bicarbonate), NaHCO₃. Sodium carbonate is washing soda."
+  - topic_id: 967defba-fdc2-744e-89a2-834cd95110ed
+    difficulty: 1
+    stem: "What is the pH of pure water at 25 °C?"
+    options:
+      - { id: a, text: "0" }
+      - { id: b, text: "14" }
+      - { id: c, text: "1" }
+      - { id: d, text: "7" }
+    correct: d
+    explanation: "Pure water is neutral, and a neutral solution has pH 7 at 25 °C. Acids are below 7 and bases above 7."
+  - topic_id: 967defba-fdc2-744e-89a2-834cd95110ed
+    difficulty: 2
+    stem: "Which gas, released by baking powder, makes cakes and breads soft and spongy?"
+    options:
+      - { id: a, text: "Carbon dioxide" }
+      - { id: b, text: "Oxygen" }
+      - { id: c, text: "Nitrogen" }
+      - { id: d, text: "Hydrogen" }
+    correct: a
+    explanation: "When baking powder is heated or wetted, sodium hydrogen carbonate releases carbon dioxide. The gas bubbles make the dough rise."
+  - topic_id: 967defba-fdc2-744e-89a2-834cd95110ed
+    difficulty: 2
+    stem: "Which substance is commonly used as an antacid to relieve acidity in the stomach?"
+    options:
+      - { id: a, text: "Acetic acid" }
+      - { id: b, text: "Magnesium hydroxide" }
+      - { id: c, text: "Sodium chloride" }
+      - { id: d, text: "Hydrochloric acid" }
+    correct: b
+    explanation: "Magnesium hydroxide (milk of magnesia) is a mild base. It neutralises excess hydrochloric acid in the stomach."
+  - topic_id: 967defba-fdc2-744e-89a2-834cd95110ed
+    difficulty: 3
+    stem: "The chemical formula usually given for bleaching powder is:"
+    options:
+      - { id: a, text: "CaCO₃" }
+      - { id: b, text: "CaSO₄" }
+      - { id: c, text: "CaOCl₂" }
+      - { id: d, text: "Ca(OH)₂" }
+    correct: c
+    explanation: "Bleaching powder is calcium oxychloride, CaOCl₂, made by passing chlorine over dry slaked lime. CaCO₃ is limestone and Ca(OH)₂ is slaked lime."
+  - topic_id: 967defba-fdc2-744e-89a2-834cd95110ed
+    difficulty: 3
+    stem: "Plaster of Paris is made by heating which mineral?"
+    options:
+      - { id: a, text: "Limestone" }
+      - { id: b, text: "Bauxite" }
+      - { id: c, text: "Haematite" }
+      - { id: d, text: "Gypsum" }
+    correct: d
+    explanation: "Heating gypsum (CaSO₄·2H₂O) to about 373 K removes part of its water and gives Plaster of Paris (CaSO₄·½H₂O)."
+  - topic_id: 967defba-fdc2-744e-89a2-834cd95110ed
+    difficulty: 2
+    stem: "Rusting of iron needs the presence of:"
+    options:
+      - { id: a, text: "Oxygen and moisture" }
+      - { id: b, text: "Nitrogen and moisture" }
+      - { id: c, text: "Carbon dioxide alone" }
+      - { id: d, text: "Oxygen alone, without water" }
+    correct: a
+    explanation: "Iron rusts only when both oxygen and water are present. That is why painting or oiling iron, which keeps both away, prevents rust."
+  - topic_id: 967defba-fdc2-744e-89a2-834cd95110ed
+    difficulty: 3
+    stem: "Liquefied petroleum gas (LPG) used in kitchens is mainly a mixture of:"
+    options:
+      - { id: a, text: "Methane and ethane" }
+      - { id: b, text: "Butane and propane" }
+      - { id: c, text: "Hydrogen and carbon monoxide" }
+      - { id: d, text: "Nitrogen and oxygen" }
+    correct: b
+    explanation: "LPG is mostly butane and propane, which liquefy easily under pressure. Methane is the main part of natural gas."
+  - topic_id: 967defba-fdc2-744e-89a2-834cd95110ed
+    difficulty: 2
+    stem: "Compressed natural gas (CNG) used in vehicles is mainly:"
+    options:
+      - { id: a, text: "Ethane" }
+      - { id: b, text: "Propane" }
+      - { id: c, text: "Butane" }
+      - { id: d, text: "Methane" }
+    correct: d
+    explanation: "Natural gas, and therefore CNG, is mostly methane (CH₄)."
+  - topic_id: 967defba-fdc2-744e-89a2-834cd95110ed
+    difficulty: 2
+    stem: "Vinegar is a dilute solution of:"
+    options:
+      - { id: a, text: "Ethanoic (acetic) acid" }
+      - { id: b, text: "Citric acid" }
+      - { id: c, text: "Lactic acid" }
+      - { id: d, text: "Tartaric acid" }
+    correct: a
+    explanation: "Vinegar is about 5 to 8 percent ethanoic acid in water. Citric acid is in lemons and lactic acid in curd."
+  - topic_id: 967defba-fdc2-744e-89a2-834cd95110ed
+    difficulty: 4
+    stem: "Temporary hardness of water, which can be removed by boiling, is caused by dissolved:"
+    options:
+      - { id: a, text: "Chlorides and sulphates of calcium and magnesium" }
+      - { id: b, text: "Hydrogen carbonates of calcium and magnesium" }
+      - { id: c, text: "Sodium chloride" }
+      - { id: d, text: "Oxygen and carbon dioxide" }
+    correct: b
+    explanation: "Boiling breaks calcium and magnesium hydrogen carbonates into insoluble carbonates that settle out. Chlorides and sulphates cause permanent hardness, which boiling does not remove."
+  - topic_id: 967defba-fdc2-744e-89a2-834cd95110ed
+    difficulty: 4
+    stem: "Consider the following statements: 1. Soaps are sodium or potassium salts of long-chain fatty acids. 2. Soaps lather well in hard water. 3. Detergents can clean well even in hard water. Which of the statements given above are correct?"
+    options:
+      - { id: a, text: "1 and 2 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1 and 3 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: c
+    explanation: "In hard water, soap reacts with calcium and magnesium ions to form scum and lathers poorly, so statement 2 is wrong. Detergents do not form scum and work in hard water."
+
+  # Biology and health
+  - topic_id: 51f0842c-759b-7829-8a2a-629ec74c7964
+    difficulty: 1
+    stem: "Deficiency of vitamin C causes:"
+    options:
+      - { id: a, text: "Rickets" }
+      - { id: b, text: "Scurvy" }
+      - { id: c, text: "Night blindness" }
+      - { id: d, text: "Beriberi" }
+    correct: b
+    explanation: "Lack of vitamin C causes scurvy, with bleeding gums. Rickets is from lack of vitamin D, night blindness from vitamin A and beriberi from vitamin B1."
+  - topic_id: 51f0842c-759b-7829-8a2a-629ec74c7964
+    difficulty: 1
+    stem: "Night blindness is caused by a deficiency of:"
+    options:
+      - { id: a, text: "Vitamin A" }
+      - { id: b, text: "Vitamin B12" }
+      - { id: c, text: "Vitamin C" }
+      - { id: d, text: "Vitamin K" }
+    correct: a
+    explanation: "Vitamin A is needed to make the light-sensitive pigment in the retina. Without enough of it, a person cannot see well in dim light."
+  - topic_id: 51f0842c-759b-7829-8a2a-629ec74c7964
+    difficulty: 2
+    stem: "Rickets, in which children's bones become soft and bent, is caused by a deficiency of:"
+    options:
+      - { id: a, text: "Vitamin B1" }
+      - { id: b, text: "Vitamin C" }
+      - { id: c, text: "Vitamin D" }
+      - { id: d, text: "Vitamin K" }
+    correct: c
+    explanation: "Vitamin D helps the body absorb calcium for bones. The skin makes it in sunlight."
+  - topic_id: 51f0842c-759b-7829-8a2a-629ec74c7964
+    difficulty: 1
+    stem: "Goitre, a swelling of the thyroid gland, is caused by a lack of:"
+    options:
+      - { id: a, text: "Iron" }
+      - { id: b, text: "Calcium" }
+      - { id: c, text: "Zinc" }
+      - { id: d, text: "Iodine" }
+    correct: d
+    explanation: "The thyroid needs iodine to make thyroxine. Iodised salt is used to prevent goitre."
+  - topic_id: 51f0842c-759b-7829-8a2a-629ec74c7964
+    difficulty: 2
+    stem: "The most common nutritional cause of anaemia is a deficiency of:"
+    options:
+      - { id: a, text: "Iodine" }
+      - { id: b, text: "Iron" }
+      - { id: c, text: "Sodium" }
+      - { id: d, text: "Phosphorus" }
+    correct: b
+    explanation: "Iron is needed to make haemoglobin, which carries oxygen in red blood cells. Too little iron lowers haemoglobin and causes anaemia."
+  - topic_id: 51f0842c-759b-7829-8a2a-629ec74c7964
+    difficulty: 2
+    stem: "Malaria is caused by:"
+    options:
+      - { id: a, text: "A virus" }
+      - { id: b, text: "A bacterium" }
+      - { id: c, text: "A protozoan called Plasmodium" }
+      - { id: d, text: "A fungus" }
+    correct: c
+    explanation: "Malaria is caused by the protozoan Plasmodium, which is spread by the bite of the female Anopheles mosquito."
+  - topic_id: 51f0842c-759b-7829-8a2a-629ec74c7964
+    difficulty: 2
+    stem: "Which of these diseases is caused by a virus?"
+    options:
+      - { id: a, text: "Tuberculosis" }
+      - { id: b, text: "Typhoid" }
+      - { id: c, text: "Cholera" }
+      - { id: d, text: "Measles" }
+    correct: d
+    explanation: "Measles is a viral disease. Tuberculosis, typhoid and cholera are caused by bacteria."
+  - topic_id: 51f0842c-759b-7829-8a2a-629ec74c7964
+    difficulty: 2
+    stem: "Insulin, which controls blood sugar, is produced by the:"
+    options:
+      - { id: a, text: "Pancreas" }
+      - { id: b, text: "Liver" }
+      - { id: c, text: "Thyroid gland" }
+      - { id: d, text: "Adrenal gland" }
+    correct: a
+    explanation: "Beta cells in the islets of Langerhans of the pancreas make insulin. Too little insulin, or poor response to it, leads to diabetes."
+  - topic_id: 51f0842c-759b-7829-8a2a-629ec74c7964
+    difficulty: 3
+    stem: "In the ABO system, which blood group is called the universal donor?"
+    options:
+      - { id: a, text: "AB" }
+      - { id: b, text: "A" }
+      - { id: c, text: "B" }
+      - { id: d, text: "O" }
+    correct: d
+    explanation: "Group O red cells carry neither A nor B antigen, so they can be given to any ABO group. AB is called the universal recipient."
+  - topic_id: 51f0842c-759b-7829-8a2a-629ec74c7964
+    difficulty: 3
+    stem: "The basic functional unit of the human kidney is the:"
+    options:
+      - { id: a, text: "Neuron" }
+      - { id: b, text: "Nephron" }
+      - { id: c, text: "Alveolus" }
+      - { id: d, text: "Villus" }
+    correct: b
+    explanation: "Each kidney has about a million nephrons that filter blood and form urine. The neuron is the unit of the nervous system and alveoli are air sacs in the lungs."
+  - topic_id: 51f0842c-759b-7829-8a2a-629ec74c7964
+    difficulty: 2
+    stem: "Which is the largest gland in the human body?"
+    options:
+      - { id: a, text: "Pancreas" }
+      - { id: b, text: "Thyroid" }
+      - { id: c, text: "Liver" }
+      - { id: d, text: "Pituitary" }
+    correct: c
+    explanation: "The liver is the largest gland. It makes bile, stores glycogen and removes toxins from the blood."
+  - topic_id: 51f0842c-759b-7829-8a2a-629ec74c7964
+    difficulty: 3
+    stem: "The BCG vaccine is given to protect against:"
+    options:
+      - { id: a, text: "Tuberculosis" }
+      - { id: b, text: "Polio" }
+      - { id: c, text: "Measles" }
+      - { id: d, text: "Tetanus" }
+    correct: a
+    explanation: "BCG (Bacillus Calmette-Guerin) is given to newborns in India to protect against severe forms of tuberculosis."
+  - topic_id: 51f0842c-759b-7829-8a2a-629ec74c7964
+    difficulty: 4
+    stem: "Consider the following statements about human blood: 1. Haemoglobin in red blood cells carries oxygen. 2. Mature human red blood cells have a nucleus. 3. Platelets help blood to clot. Which of the statements given above are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "1 and 2 only" }
+      - { id: c, text: "2 and 3 only" }
+      - { id: d, text: "1 and 3 only" }
+    correct: d
+    explanation: "Mature human red blood cells lose their nucleus, which leaves more room for haemoglobin, so statement 2 is wrong. Statements 1 and 3 are correct."

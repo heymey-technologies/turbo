@@ -1,0 +1,106 @@
+// Cross-cutting platform tables owned by the API platform layer (not a business module).
+
+/// Idempotency-Key store (§34.3, §37). Key + response kept 24 hours. Valkey is the fast path; this is the durable copy
+/// for money endpoints where a lost cache entry must not cause a double credit.
+model IdempotencyRecord {
+  scope       String // e.g. "POST /v1/billing/google/verify:<userId>"
+  key         String   @db.Uuid
+  requestHash String
+  status      Int
+  body        Json
+  createdAt   DateTime @default(now())
+  expiresAt   DateTime
+
+  @@id([scope, key])
+  @@index([expiresAt])
+}
+
+/// Webhook events, so a replayed or simultaneous delivery is handled once (Razorpay sends `x-razorpay-event-id`). The
+/// id is claimed ("processing") after the signature was verified and before the handler runs, then marked "done".
+/// Kept 30 days, then removed by the `cleanup` job.
+model WebhookEvent {
+  source     String // razorpay
+  eventId    String
+  receivedAt DateTime  @default(now())
+  expiresAt  DateTime
+  /// "processing" while one delivery runs the handler, "done" once handled. Existing rows are done.
+  status     String    @default("done")
+  /// A processing claim older than this can be taken over by a retry (the process died).
+  leaseUntil DateTime?
+
+  @@id([source, eventId])
+  @@index([expiresAt])
+}
+
+/// Sync outbox acceptance log (§39): each client action UUID is accepted exactly once.
+model SyncReceipt {
+  clientActionId String   @id @db.Uuid
+  userId         String   @db.Uuid
+  kind           String
+  acceptedAt     DateTime @default(now())
+  clientAt       DateTime
+
+  @@index([userId, acceptedAt])
+}
+
+/// Fixed-window rate limit counters (replaces Valkey INCR/EXPIRE, ADR for the Vercel + Supabase deploy). Rows are
+/// deleted by the cleanup job once `resetAt` has passed.
+model RateLimitCounter {
+  key     String   @id
+  count   Int
+  resetAt DateTime
+
+  @@index([resetAt])
+}
+
+/// One-time token marks (replaces Valkey SET NX): a JWT id may be used once, e.g. the Desk TOTP challenge.
+model OneTimeToken {
+  jti       String   @id
+  expiresAt DateTime
+
+  @@index([expiresAt])
+}
+
+/// Background job queue in Postgres (replaces BullMQ). Claimed with FOR UPDATE SKIP LOCKED by /internal/jobs/*.
+/// `data` of email jobs holds an address and a one-time code: rows are deleted as soon as the job is sent (SEC-M2).
+model JobQueueItem {
+  id          String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  queue       String
+  name        String
+  jobId       String?   @unique
+  data        Json
+  status      String    @default("pending") // pending | running | failed
+  attempts    Int       @default(0)
+  runAt       DateTime  @default(now())
+  lockedUntil DateTime?
+  lastError   String?
+  createdAt   DateTime  @default(now())
+
+  @@index([queue, status, runAt])
+}
+
+/// Emails sent per provider per IST day (r24), so the API stops before a provider's free daily quota runs out
+/// (Brevo 300, Gmail SMTP 500). Rows older than a few days can be deleted by the cleanup job.
+model EmailSendCount {
+  provider String // brevo | smtp | resend
+  dayKey   String // YYYY-MM-DD in Asia/Kolkata
+  count    Int    @default(0)
+
+  @@id([provider, dayKey])
+}
+
+/// Append-only log of every email send attempt: which provider, what for, what happened and a short error code. No address,
+/// no code; at most a 12-character keyed hash of the mailbox. Read by Desk "Email and OTP usage" (ADMIN). The daily
+/// `cleanup` job deletes rows after 30 days. SQL 083.
+model EmailSendLog {
+  id          BigInt   @id @default(autoincrement())
+  sentAt      DateTime
+  provider    String // brevo | smtp | resend | none
+  purpose     String // login | password_reset | guardian | delete_account | desk | other
+  outcome     String // sent | failed | quota_exhausted | skipped
+  errorCode   String?
+  mailboxHash String?
+
+  @@index([sentAt])
+  @@index([provider, sentAt])
+}

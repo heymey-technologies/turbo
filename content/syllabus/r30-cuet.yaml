@@ -1,0 +1,368 @@
+# r30-cuet: official syllabus, one subject per paper (or per shared topic block). Built by scripts/content/build-syllabus-r30.mjs; edit the data modules, not this file.
+# Every subject is its own verifiable unit with source_url, source_title and retrieved_at. Draft until a reviewer checks it against the official document.
+# Subject names: '<Level> · Group <N> · Paper <N> <Title>' (see content/syllabus/README-r29.md). Topic ids are stable hashes of the topic code.
+exam:
+  code: cuet-ug
+  official_syllabus_url: https://cuet.nta.nic.in/cuetug-2026-syllabus/
+review_status: in_review
+
+subjects:
+  - code: r30-cuet-general-test
+    name: "CUET UG · General Test (501)"
+    exam: cuet-ug
+    level: core
+    source_url: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227140287889.pdf"
+    source_title: "NTA CUET (UG) 2026 syllabus: General Test, code 501"
+    retrieved_at: "2026-12-04T10:50Z"
+    sources:
+      - url: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227140287889.pdf"
+        title: "NTA CUET (UG) 2026 syllabus: General Test, code 501"
+        retrieved_at: "2026-12-04T10:50Z"
+    notes: "The official file lists topics only, without units."
+    topics:
+      - id: 2cbcec77-5ddf-794e-81e7-a4099197e532
+        code: r30-cuet-general-test.general-knowledge-and-current-affairs
+        name: "General Knowledge and Current Affairs"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227140287889.pdf"
+      - id: 82df2bde-fe14-7f21-8a2a-f14f15347f0b
+        code: r30-cuet-general-test.general-mental-ability-and-numerical-ability
+        name: "General Mental Ability and Numerical Ability"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227140287889.pdf"
+      - id: 0f3e92ff-0905-718e-8091-8885a7176775
+        code: r30-cuet-general-test.quantitative-reasoning-arithmetic-algebra-geometry-m
+        name: "Quantitative Reasoning (arithmetic, algebra, geometry, mensuration, statistics)"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227140287889.pdf"
+      - id: f8c89afb-7686-7aef-8a4e-70038539c6f1
+        code: r30-cuet-general-test.logical-and-analytical-reasoning
+        name: "Logical and Analytical Reasoning"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227140287889.pdf"
+      - id: 49bcfccf-53e9-70ac-8843-675c7ba01267
+        code: r30-cuet-general-test.general-science-and-environment-literacy
+        name: "General Science and Environment Literacy"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227140287889.pdf"
+
+  - code: r30-cuet-english
+    name: "CUET UG · English Language (101)"
+    exam: cuet-ug
+    level: core
+    source_url: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227980877010.pdf"
+    source_title: "NTA CUET (UG) 2026 syllabus: English, code 101"
+    retrieved_at: "2026-12-04T10:51Z"
+    sources:
+      - url: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227980877010.pdf"
+        title: "NTA CUET (UG) 2026 syllabus: English, code 101"
+        retrieved_at: "2026-12-04T10:51Z"
+    notes: "Passages are factual, narrative and literary, up to 300 words."
+    topics:
+      - id: f6d030ca-a1f3-7295-8324-59bb394b95ab
+        code: r30-cuet-english.reading-comprehension
+        name: "Reading Comprehension"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227980877010.pdf"
+      - id: 68e77c39-1f56-7b2c-8ffb-d14d27fcd7a5
+        code: r30-cuet-english.verbal-ability
+        name: "Verbal Ability"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227980877010.pdf"
+
+  - code: r30-cuet-physics
+    name: "CUET UG · Physics (322)"
+    exam: cuet-ug
+    level: core
+    source_url: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271334142557.pdf"
+    source_title: "NTA CUET (UG) 2026 syllabus: Physics, code 322"
+    retrieved_at: "2026-12-04T10:52Z"
+    sources:
+      - url: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271334142557.pdf"
+        title: "NTA CUET (UG) 2026 syllabus: Physics, code 322"
+        retrieved_at: "2026-12-04T10:52Z"
+    topics:
+      - id: 57000cf3-59c8-7a04-832d-c4293887bc8b
+        code: r30-cuet-physics.u01-electrostatics
+        name: "Unit I · Electrostatics"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271334142557.pdf"
+      - id: a8b686dd-96db-7ffa-8d49-6e0a367e6ff7
+        code: r30-cuet-physics.u02-current-electricity
+        name: "Unit II · Current Electricity"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271334142557.pdf"
+      - id: b861843d-4794-74ef-85a7-98c9d15b546a
+        code: r30-cuet-physics.u03-magnetic-effects-of-current-and-magnetism
+        name: "Unit III · Magnetic Effects of Current and Magnetism"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271334142557.pdf"
+      - id: 13089e34-4283-7057-841f-55a0a162cfa9
+        code: r30-cuet-physics.u04-electromagnetic-induction-and-alternating-currents
+        name: "Unit IV · Electromagnetic Induction and Alternating Currents"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271334142557.pdf"
+      - id: 78c1380a-df7d-7624-819b-89c2dae990b8
+        code: r30-cuet-physics.u05-electromagnetic-waves
+        name: "Unit V · Electromagnetic Waves"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271334142557.pdf"
+      - id: 8a614565-6a23-7ce9-826f-f288fe37b00a
+        code: r30-cuet-physics.u06-optics
+        name: "Unit VI · Optics"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271334142557.pdf"
+      - id: 476aaf79-d361-7bdd-800b-841906372b36
+        code: r30-cuet-physics.u07-dual-nature-of-matter-and-radiation
+        name: "Unit VII · Dual Nature of Matter and Radiation"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271334142557.pdf"
+      - id: f84ef1ec-0a79-7bae-8245-98401c4dc604
+        code: r30-cuet-physics.u08-atoms-and-nuclei
+        name: "Unit VIII · Atoms and Nuclei"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271334142557.pdf"
+      - id: 61dd05fd-90a3-7769-8249-1a9f2ca8cce2
+        code: r30-cuet-physics.u09-electronic-devices
+        name: "Unit IX · Electronic Devices"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271334142557.pdf"
+
+  - code: r30-cuet-chemistry
+    name: "CUET UG · Chemistry (306)"
+    exam: cuet-ug
+    level: core
+    source_url: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227437950608.pdf"
+    source_title: "NTA CUET (UG) 2026 syllabus: Chemistry, code 306"
+    retrieved_at: "2026-12-04T10:53Z"
+    sources:
+      - url: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227437950608.pdf"
+        title: "NTA CUET (UG) 2026 syllabus: Chemistry, code 306"
+        retrieved_at: "2026-12-04T10:53Z"
+    topics:
+      - id: 1f2eb70c-c1ba-77da-8b5f-28ba92ffe092
+        code: r30-cuet-chemistry.u01-solutions
+        name: "Unit I · Solutions"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227437950608.pdf"
+      - id: ec2c030b-d729-7b99-84e7-00e31a34e7b6
+        code: r30-cuet-chemistry.u02-electrochemistry
+        name: "Unit II · Electrochemistry"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227437950608.pdf"
+      - id: 39a43b6c-0c97-7dc7-8eca-a1178af71a55
+        code: r30-cuet-chemistry.u03-chemical-kinetics
+        name: "Unit III · Chemical Kinetics"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227437950608.pdf"
+      - id: c118d17d-25ac-79d0-8d3a-aaea5d1ac0b3
+        code: r30-cuet-chemistry.u04-d-and-f-block-elements
+        name: "Unit IV · d and f Block Elements"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227437950608.pdf"
+      - id: 62b4281f-8eb4-7f85-850d-828d5b4a2f4f
+        code: r30-cuet-chemistry.u05-coordination-compounds
+        name: "Unit V · Coordination Compounds"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227437950608.pdf"
+      - id: 6f5a2743-2d2b-7d44-86a3-80346b3dcd8a
+        code: r30-cuet-chemistry.u06-haloalkanes-and-haloarenes
+        name: "Unit VI · Haloalkanes and Haloarenes"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227437950608.pdf"
+      - id: c36e0638-ee1d-757b-82cb-1d7a04ae75c9
+        code: r30-cuet-chemistry.u07-alcohols-phenols-and-ethers
+        name: "Unit VII · Alcohols, Phenols and Ethers"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227437950608.pdf"
+      - id: f93500ab-ce3f-7685-8796-619d4b91df70
+        code: r30-cuet-chemistry.u08-aldehydes-ketones-and-carboxylic-acids
+        name: "Unit VIII · Aldehydes, Ketones and Carboxylic Acids"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227437950608.pdf"
+      - id: bb4bd64a-4e4b-7cb2-88df-dfb3336641d3
+        code: r30-cuet-chemistry.u09-amines
+        name: "Unit IX · Amines"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227437950608.pdf"
+      - id: 78ec9dba-c8f3-7793-87a4-406fb62df1a1
+        code: r30-cuet-chemistry.u10-biomolecules
+        name: "Unit X · Biomolecules"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227437950608.pdf"
+
+  - code: r30-cuet-biology
+    name: "CUET UG · Biology (304)"
+    exam: cuet-ug
+    level: core
+    source_url: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227553390532.pdf"
+    source_title: "NTA CUET (UG) 2026 syllabus: Biology, Biological Science, Biotechnology and Biochemistry, code 304"
+    retrieved_at: "2026-12-04T10:54Z"
+    sources:
+      - url: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227553390532.pdf"
+        title: "NTA CUET (UG) 2026 syllabus: Biology, Biological Science, Biotechnology and Biochemistry, code 304"
+        retrieved_at: "2026-12-04T10:54Z"
+    notes: "The official file numbers its units VI to X; there is no Unit I to V in the file."
+    topics:
+      - id: 6aca8165-63f7-7030-80e0-fb8f66bb5123
+        code: r30-cuet-biology.c01-sexual-reproduction-in-flowering-plants
+        name: "Unit VI Reproduction · Chapter 1 · Sexual Reproduction in Flowering Plants"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227553390532.pdf"
+      - id: 0ac450ac-0354-70ce-81e3-16204b71daba
+        code: r30-cuet-biology.c02-human-reproduction
+        name: "Unit VI Reproduction · Chapter 2 · Human Reproduction"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227553390532.pdf"
+      - id: bdbee548-b98e-741d-82d0-e1ce77b5319b
+        code: r30-cuet-biology.c03-reproductive-health
+        name: "Unit VI Reproduction · Chapter 3 · Reproductive Health"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227553390532.pdf"
+      - id: ceb3066e-3be3-789b-8216-ced4f547951c
+        code: r30-cuet-biology.c01-principles-of-inheritance-and-variation
+        name: "Unit VII Genetics and Evolution · Chapter 1 · Principles of Inheritance and Variation"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227553390532.pdf"
+      - id: 6131fdbe-4d2c-7828-8418-f8a0eb0d054d
+        code: r30-cuet-biology.c02-molecular-basis-of-inheritance
+        name: "Unit VII Genetics and Evolution · Chapter 2 · Molecular Basis of Inheritance"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227553390532.pdf"
+      - id: dba8be33-9268-7485-8419-2846de21f589
+        code: r30-cuet-biology.c03-evolution
+        name: "Unit VII Genetics and Evolution · Chapter 3 · Evolution"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227553390532.pdf"
+      - id: 950b7792-db07-7f14-8945-f6d65e619c16
+        code: r30-cuet-biology.c01-human-health-and-disease
+        name: "Unit VIII Biology and Human Welfare · Chapter 1 · Human Health and Disease"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227553390532.pdf"
+      - id: 7ee95371-de52-7961-87c4-53dc5e69567a
+        code: r30-cuet-biology.c02-microbes-in-human-welfare
+        name: "Unit VIII Biology and Human Welfare · Chapter 2 · Microbes in Human Welfare"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227553390532.pdf"
+      - id: efa1cee2-687c-7a84-86af-f4982be60a19
+        code: r30-cuet-biology.c01-biotechnology-principles-and-processes
+        name: "Unit IX Biotechnology and its Applications · Chapter 1 · Biotechnology: Principles and Processes"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227553390532.pdf"
+      - id: 452567c1-f34a-77e1-8ce2-4bce3c30451f
+        code: r30-cuet-biology.c02-biotechnology-and-its-applications
+        name: "Unit IX Biotechnology and its Applications · Chapter 2 · Biotechnology and its Applications"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227553390532.pdf"
+      - id: a67c8e35-f5ae-7c97-8836-625dbfc6b50d
+        code: r30-cuet-biology.c01-organisms-and-populations
+        name: "Unit X Ecology and Environment · Chapter 1 · Organisms and Populations"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227553390532.pdf"
+      - id: 2e62ed3d-53a9-7371-8984-a40560ce7015
+        code: r30-cuet-biology.c02-ecosystem
+        name: "Unit X Ecology and Environment · Chapter 2 · Ecosystem"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227553390532.pdf"
+      - id: 20f15a32-7165-794c-880a-4c949a8f65f1
+        code: r30-cuet-biology.c03-biodiversity-and-conservation
+        name: "Unit X Ecology and Environment · Chapter 3 · Biodiversity and Conservation"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227553390532.pdf"
+
+  - code: r30-cuet-mathematics
+    name: "CUET UG · Mathematics (319) Section A"
+    exam: cuet-ug
+    level: core
+    source_url: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf"
+    source_title: "NTA CUET (UG) 2026 syllabus: Mathematics and Applied Mathematics, code 319"
+    retrieved_at: "2026-12-04T10:55Z"
+    sources:
+      - url: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf"
+        title: "NTA CUET (UG) 2026 syllabus: Mathematics and Applied Mathematics, code 319"
+        retrieved_at: "2026-12-04T10:55Z"
+    topics:
+      - id: 5d3491f4-19c1-7cef-8db7-a66d488082f3
+        code: r30-cuet-mathematics.u01-relations-and-functions
+        name: "Unit I · Relations and Functions"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf"
+      - id: c5a1ed96-240f-7410-8e65-1e8472bc758f
+        code: r30-cuet-mathematics.u02-algebra
+        name: "Unit II · Algebra"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf"
+      - id: 339efa15-a578-7c7e-866b-a4db215cc201
+        code: r30-cuet-mathematics.u03-calculus
+        name: "Unit III · Calculus"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf"
+      - id: 50a3a5b4-b203-7bf1-8b07-c7b43d41576c
+        code: r30-cuet-mathematics.u04-vectors-and-three-dimensional-geometry
+        name: "Unit IV · Vectors and Three-dimensional Geometry"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf"
+      - id: 8b79b4b8-5277-71ca-8ea4-e16d1a069700
+        code: r30-cuet-mathematics.u05-linear-programming
+        name: "Unit V · Linear Programming"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf"
+      - id: a785e73f-861b-76fa-8db5-ea4236cded70
+        code: r30-cuet-mathematics.u06-probability
+        name: "Unit VI · Probability"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf"
+
+  - code: r30-cuet-applied-maths
+    name: "CUET UG · Mathematics (319) Section B2 Applied Mathematics"
+    exam: cuet-ug
+    level: core
+    source_url: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf"
+    source_title: "NTA CUET (UG) 2026 syllabus: Mathematics and Applied Mathematics, code 319"
+    retrieved_at: "2026-12-04T10:55Z"
+    sources:
+      - url: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf"
+        title: "NTA CUET (UG) 2026 syllabus: Mathematics and Applied Mathematics, code 319"
+        retrieved_at: "2026-12-04T10:55Z"
+    topics:
+      - id: 597c47d2-1070-72ab-8134-3b1e3201050c
+        code: r30-cuet-applied-maths.u01-numbers-quantification-and-numerical-applications
+        name: "Unit I · Numbers, Quantification and Numerical Applications"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf"
+      - id: 63e429b0-a053-7b7d-874b-f6fc8a5ae355
+        code: r30-cuet-applied-maths.u02-algebra
+        name: "Unit II · Algebra"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf"
+      - id: dcce3a62-c32d-78cf-868b-724aaabf4742
+        code: r30-cuet-applied-maths.u03-calculus
+        name: "Unit III · Calculus"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf"
+      - id: b884f79a-ffd8-7291-83ed-fcee816de65a
+        code: r30-cuet-applied-maths.u04-probability-distributions
+        name: "Unit IV · Probability Distributions"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf"
+      - id: e8eeb15a-58f0-70f1-8c3d-509ca6c53423
+        code: r30-cuet-applied-maths.u05-time-based-data
+        name: "Unit V · Time Based Data"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf"
+      - id: 1a2f3c3f-77a3-7733-8a48-8ae4cff1752d
+        code: r30-cuet-applied-maths.u06-inferential-statistics
+        name: "Unit VI · Inferential Statistics"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf"
+      - id: 0ae8e05d-d0be-7d0b-8172-f08fc594b58a
+        code: r30-cuet-applied-maths.u07-financial-mathematics
+        name: "Unit VII · Financial Mathematics"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf"
+      - id: ba04eede-b77e-7e92-853a-9d0ea914d22a
+        code: r30-cuet-applied-maths.u08-linear-programming
+        name: "Unit VIII · Linear Programming"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf"
+

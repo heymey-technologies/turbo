@@ -1,0 +1,1264 @@
+# R33 lit-check questions, batch 02. Original questions written for HeyMey. Shown as "practice set, not official".
+set: r33-batch-02
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R33 draft, in review), written from the official syllabus topic names."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-05
+  exam: ca-final
+questions:
+  - id: 5e330000-0002-4000-8000-000000000001
+    topic_id: 409c46a4-78b3-74ab-84cf-536389f48a40
+    difficulty: 1
+    stem: "Which of the following is a fundamental principle of ethics for professional accountants?"
+    options:
+      - { id: a, text: "Speculation" }
+      - { id: b, text: "Integrity" }
+      - { id: c, text: "Secrecy of errors" }
+      - { id: d, text: "Aggressive profit seeking" }
+    correct: b
+    explanation: "Integrity, objectivity, professional competence and due care, confidentiality and professional behaviour are the fundamental principles."
+  - id: 5e330000-0002-4000-8000-000000000002
+    topic_id: 409c46a4-78b3-74ab-84cf-536389f48a40
+    difficulty: 2
+    stem: "An accountant knowingly inflates reported profit so that a company meets a lender's covenant. Which fundamental principle is most directly breached?"
+    options:
+      - { id: a, text: "Confidentiality" }
+      - { id: b, text: "Professional competence and due care" }
+      - { id: c, text: "Courtesy" }
+      - { id: d, text: "Integrity" }
+    correct: d
+    explanation: "Integrity means being straightforward and honest, and deliberately misstating profit is dishonest reporting."
+  - id: 5e330000-0002-4000-8000-000000000003
+    topic_id: 409c46a4-78b3-74ab-84cf-536389f48a40
+    difficulty: 3
+    stem: "The term 'creative accounting' is best described as"
+    options:
+      - { id: a, text: "using accounting rules and judgement to present a desired, often flattering, picture of results" }
+      - { id: b, text: "designing new accounting software for a business" }
+      - { id: c, text: "preparing accounts only from the cash book" }
+      - { id: d, text: "valuing assets strictly at historical cost without any estimates" }
+    correct: a
+    explanation: "Creative accounting manipulates figures or policies to show the result management wants, which raises ethical concerns."
+  - id: 5e330000-0002-4000-8000-000000000004
+    topic_id: c74d5469-12d6-74f6-8e80-eba47afa2e50
+    difficulty: 1
+    stem: "In business technology, ERP stands for"
+    options:
+      - { id: a, text: "Electronic Revenue Planning" }
+      - { id: b, text: "Estimated Resource Payment" }
+      - { id: c, text: "Enterprise Resource Planning" }
+      - { id: d, text: "External Reporting Process" }
+    correct: c
+    explanation: "ERP is Enterprise Resource Planning, an integrated system that runs accounting and other business functions on common data."
+  - id: 5e330000-0002-4000-8000-000000000005
+    topic_id: c74d5469-12d6-74f6-8e80-eba47afa2e50
+    difficulty: 2
+    stem: "XBRL is mainly used for"
+    options:
+      - { id: a, text: "encrypting bank passwords" }
+      - { id: b, text: "tagging and electronically exchanging business and financial reporting data" }
+      - { id: c, text: "designing company logos" }
+      - { id: d, text: "scheduling employee leave" }
+    correct: b
+    explanation: "XBRL (eXtensible Business Reporting Language) tags financial data so it can be filed and analysed electronically."
+  - id: 5e330000-0002-4000-8000-000000000006
+    topic_id: c74d5469-12d6-74f6-8e80-eba47afa2e50
+    difficulty: 3
+    stem: "Robotic process automation (RPA) in accounting is best suited to"
+    options:
+      - { id: a, text: "judgement-heavy estimates of fair value" }
+      - { id: b, text: "negotiating audit fees with clients" }
+      - { id: c, text: "deciding the dividend policy of a company" }
+      - { id: d, text: "repetitive, rule-based tasks such as matching invoices with purchase orders" }
+    correct: d
+    explanation: "RPA software follows fixed rules, so it works best on high-volume repetitive tasks and not on judgement."
+  - id: 5e330000-0002-4000-8000-000000000007
+    topic_id: 10eece3a-afdc-714e-8965-f251b4c0d015
+    difficulty: 1
+    stem: "The widely accepted objective of financial management in modern theory is"
+    options:
+      - { id: a, text: "maximisation of shareholders' wealth" }
+      - { id: b, text: "maximisation of sales only" }
+      - { id: c, text: "minimisation of all costs regardless of quality" }
+      - { id: d, text: "maximisation of the number of employees" }
+    correct: a
+    explanation: "Wealth maximisation considers the amount, timing and risk of cash flows and is reflected in the value of the firm."
+  - id: 5e330000-0002-4000-8000-000000000008
+    topic_id: 10eece3a-afdc-714e-8965-f251b4c0d015
+    difficulty: 2
+    stem: "The agency problem in a company arises mainly from a conflict of interest between"
+    options:
+      - { id: a, text: "customers and suppliers" }
+      - { id: b, text: "the tax department and the auditor" }
+      - { id: c, text: "shareholders and managers" }
+      - { id: d, text: "two competing companies" }
+    correct: c
+    explanation: "Managers act as agents of shareholders but may pursue their own interests, which creates agency costs."
+  - id: 5e330000-0002-4000-8000-000000000009
+    topic_id: 10eece3a-afdc-714e-8965-f251b4c0d015
+    difficulty: 3
+    stem: "Deciding the proportion of debt and equity used to raise funds is a"
+    options:
+      - { id: a, text: "dividend decision" }
+      - { id: b, text: "financing decision" }
+      - { id: c, text: "investment decision" }
+      - { id: d, text: "liquidity audit" }
+    correct: b
+    explanation: "Choosing the capital structure, meaning the debt-equity mix, is the financing decision."
+  - id: 5e330000-0002-4000-8000-000000000010
+    topic_id: 2ef542af-1e74-7540-8337-b0fd75b37f64
+    difficulty: 1
+    stem: "Which risk cannot be eliminated by diversification?"
+    options:
+      - { id: a, text: "Unsystematic risk" }
+      - { id: b, text: "Company-specific risk" }
+      - { id: c, text: "Business-specific risk" }
+      - { id: d, text: "Systematic risk" }
+    correct: d
+    explanation: "Systematic (market) risk affects all securities, so diversification cannot remove it."
+  - id: 5e330000-0002-4000-8000-000000000011
+    topic_id: 2ef542af-1e74-7540-8337-b0fd75b37f64
+    difficulty: 2
+    stem: "Value at Risk (VaR) estimates"
+    options:
+      - { id: a, text: "the maximum loss expected over a given period at a stated confidence level" }
+      - { id: b, text: "the minimum profit a firm must earn" }
+      - { id: c, text: "the book value of all risky assets" }
+      - { id: d, text: "the tax payable on trading losses" }
+    correct: a
+    explanation: "VaR states a loss limit that should not be exceeded over a set time horizon with a given probability."
+  - id: 5e330000-0002-4000-8000-000000000012
+    topic_id: 2ef542af-1e74-7540-8337-b0fd75b37f64
+    difficulty: 3
+    stem: "A one-day 95% VaR of Rs 2 lakh means that"
+    options:
+      - { id: a, text: "the portfolio will lose exactly Rs 2 lakh every day" }
+      - { id: b, text: "the portfolio will gain Rs 2 lakh on 95% of days" }
+      - { id: c, text: "on about 95% of days the loss is not expected to exceed Rs 2 lakh" }
+      - { id: d, text: "the loss can never exceed Rs 2 lakh" }
+    correct: c
+    explanation: "At 95% confidence, a loss larger than the VaR is expected on only about 5% of days."
+  - id: 5e330000-0002-4000-8000-000000000013
+    topic_id: 21de2c27-a75e-7a59-8a6a-26ddb4d45c9a
+    difficulty: 1
+    stem: "Under the NPV rule, a project is acceptable when its NPV is"
+    options:
+      - { id: a, text: "negative" }
+      - { id: b, text: "greater than zero" }
+      - { id: c, text: "equal to its initial outlay" }
+      - { id: d, text: "less than the payback period" }
+    correct: b
+    explanation: "A positive NPV means the project earns more than the required return and adds value."
+  - id: 5e330000-0002-4000-8000-000000000014
+    topic_id: 21de2c27-a75e-7a59-8a6a-26ddb4d45c9a
+    difficulty: 2
+    stem: "Sensitivity analysis in capital budgeting examines"
+    options:
+      - { id: a, text: "how the audit report changes with the auditor" }
+      - { id: b, text: "the tax slab of the promoters" }
+      - { id: c, text: "how many shareholders a company has" }
+      - { id: d, text: "how the NPV changes when one input variable is changed at a time" }
+    correct: d
+    explanation: "Sensitivity analysis varies one input, such as sales or cost, to see its effect on NPV."
+  - id: 5e330000-0002-4000-8000-000000000015
+    topic_id: 21de2c27-a75e-7a59-8a6a-26ddb4d45c9a
+    difficulty: 3
+    stem: "An expected cash flow of Rs 1,00,000 has a certainty equivalent coefficient of 0.8. The certain cash flow used in NPV is"
+    options:
+      - { id: a, text: "Rs 80,000" }
+      - { id: b, text: "Rs 1,25,000" }
+      - { id: c, text: "Rs 1,80,000" }
+      - { id: d, text: "Rs 20,000" }
+    correct: a
+    explanation: "Certain cash flow = 1,00,000 x 0.8 = Rs 80,000."
+  - id: 5e330000-0002-4000-8000-000000000016
+    topic_id: 1d3d9a44-5056-71c9-86ea-4e92f1249a8a
+    difficulty: 1
+    stem: "Fundamental analysis of a security mainly studies"
+    options:
+      - { id: a, text: "the colour of the share certificate" }
+      - { id: b, text: "chart patterns alone" }
+      - { id: c, text: "the company's financial position, earnings and prospects to estimate intrinsic value" }
+      - { id: d, text: "the number of trades on a single day only" }
+    correct: c
+    explanation: "Fundamental analysis estimates intrinsic value from economy, industry and company information."
+  - id: 5e330000-0002-4000-8000-000000000017
+    topic_id: 1d3d9a44-5056-71c9-86ea-4e92f1249a8a
+    difficulty: 2
+    stem: "Technical analysis relies mainly on"
+    options:
+      - { id: a, text: "the company's audit report" }
+      - { id: b, text: "past price and volume data" }
+      - { id: c, text: "the promoters' family background" }
+      - { id: d, text: "the company's mission statement" }
+    correct: b
+    explanation: "Technical analysts study price and volume history to predict future price movement."
+  - id: 5e330000-0002-4000-8000-000000000018
+    topic_id: 1d3d9a44-5056-71c9-86ea-4e92f1249a8a
+    difficulty: 3
+    stem: "If the weak form of the efficient market hypothesis holds, then"
+    options:
+      - { id: a, text: "even insiders cannot gain from private information" }
+      - { id: b, text: "all prices are always fixed" }
+      - { id: c, text: "past prices are fully reflected in current prices, so charting cannot earn abnormal returns" }
+      - { id: d, text: "fundamental analysis is the only way to lose money" }
+    correct: c
+    explanation: "Weak form efficiency says historical price information is already in prices, so trading on past patterns gives no consistent excess return."
+  - id: 5e330000-0002-4000-8000-000000000019
+    topic_id: 9b021cb3-2a19-7ae8-8c75-f2d1400bb4e4
+    difficulty: 1
+    stem: "The value of a bond is the present value of"
+    options:
+      - { id: a, text: "its future interest payments and redemption value" }
+      - { id: b, text: "its issue expenses only" }
+      - { id: c, text: "the issuer's net profit" }
+      - { id: d, text: "its past interest payments" }
+    correct: a
+    explanation: "A bond's value equals its expected future cash flows discounted at the required yield."
+  - id: 5e330000-0002-4000-8000-000000000020
+    topic_id: 9b021cb3-2a19-7ae8-8c75-f2d1400bb4e4
+    difficulty: 2
+    stem: "A bond of face value Rs 1,000 pays a 10% annual coupon, and the required yield is also 10%. Its value is"
+    options:
+      - { id: a, text: "Rs 900" }
+      - { id: b, text: "Rs 1,100" }
+      - { id: c, text: "Rs 100" }
+      - { id: d, text: "Rs 1,000" }
+    correct: d
+    explanation: "When the coupon rate equals the required yield, the bond is worth its face value."
+  - id: 5e330000-0002-4000-8000-000000000021
+    topic_id: 9b021cb3-2a19-7ae8-8c75-f2d1400bb4e4
+    difficulty: 3
+    stem: "Under the constant growth dividend model, next year's dividend is Rs 6, required return is 14% and growth is 8%. The share value is"
+    options:
+      - { id: a, text: "Rs 100" }
+      - { id: b, text: "Rs 75" }
+      - { id: c, text: "Rs 42.86" }
+      - { id: d, text: "Rs 27.27" }
+    correct: a
+    explanation: "P0 = D1 / (ke - g) = 6 / (0.14 - 0.08) = Rs 100."
+  - id: 5e330000-0002-4000-8000-000000000022
+    topic_id: 06f21d06-4ee5-74a4-87d1-270fcf3e9b50
+    difficulty: 1
+    stem: "The beta of the market portfolio is"
+    options:
+      - { id: a, text: "0" }
+      - { id: b, text: "0.5" }
+      - { id: c, text: "1" }
+      - { id: d, text: "10" }
+    correct: c
+    explanation: "Beta measures sensitivity to the market, so the market portfolio itself has a beta of 1."
+  - id: 5e330000-0002-4000-8000-000000000023
+    topic_id: 06f21d06-4ee5-74a4-87d1-270fcf3e9b50
+    difficulty: 2
+    stem: "In a two-security portfolio, the risk reduction from diversification is greatest when the correlation between the returns is"
+    options:
+      - { id: a, text: "+1" }
+      - { id: b, text: "+0.5" }
+      - { id: c, text: "+0.9" }
+      - { id: d, text: "-1" }
+    correct: d
+    explanation: "With perfect negative correlation, movements offset each other and risk can be reduced the most."
+  - id: 5e330000-0002-4000-8000-000000000024
+    topic_id: 06f21d06-4ee5-74a4-87d1-270fcf3e9b50
+    difficulty: 3
+    stem: "Risk-free rate is 6%, market return is 12% and a share has a beta of 1.5. Its expected return under CAPM is"
+    options:
+      - { id: a, text: "9%" }
+      - { id: b, text: "18%" }
+      - { id: c, text: "15%" }
+      - { id: d, text: "12%" }
+    correct: c
+    explanation: "Expected return = 6% + 1.5 x (12% - 6%) = 15%."
+  - id: 5e330000-0002-4000-8000-000000000025
+    topic_id: be8fa2fb-4ed1-7b8c-8ea4-7a4285f3a31b
+    difficulty: 1
+    stem: "Securitisation is the process of"
+    options:
+      - { id: a, text: "closing down a company" }
+      - { id: b, text: "converting illiquid assets such as loans into marketable securities" }
+      - { id: c, text: "providing security guards to a bank" }
+      - { id: d, text: "buying back equity shares" }
+    correct: b
+    explanation: "Securitisation pools receivables and issues tradable securities backed by them."
+  - id: 5e330000-0002-4000-8000-000000000026
+    topic_id: be8fa2fb-4ed1-7b8c-8ea4-7a4285f3a31b
+    difficulty: 2
+    stem: "In a securitisation transaction, the special purpose vehicle (SPV)"
+    options:
+      - { id: a, text: "audits the originator's accounts" }
+      - { id: b, text: "sets the repo rate" }
+      - { id: c, text: "collects income tax from investors" }
+      - { id: d, text: "buys the pool of receivables from the originator and issues securities to investors" }
+    correct: d
+    explanation: "The SPV acquires the asset pool and funds the purchase by issuing securities such as pass-through certificates."
+  - id: 5e330000-0002-4000-8000-000000000027
+    topic_id: be8fa2fb-4ed1-7b8c-8ea4-7a4285f3a31b
+    difficulty: 3
+    stem: "The main purpose of credit enhancement in a securitisation is to"
+    options:
+      - { id: a, text: "improve the credit rating and safety of the securities issued" }
+      - { id: b, text: "increase the originator's tax liability" }
+      - { id: c, text: "reduce the number of investors" }
+      - { id: d, text: "hide the underlying loans" }
+    correct: a
+    explanation: "Cushions such as over-collateralisation or guarantees protect investors from losses and so raise the rating."
+  - id: 5e330000-0002-4000-8000-000000000028
+    topic_id: 24ae60f4-8053-7a99-816e-6a4c6b908344
+    difficulty: 1
+    stem: "Net Asset Value (NAV) per unit of a mutual fund is calculated as"
+    options:
+      - { id: a, text: "total liabilities divided by units" }
+      - { id: b, text: "face value of units multiplied by 10" }
+      - { id: c, text: "(market value of assets minus liabilities) divided by units outstanding" }
+      - { id: d, text: "total units divided by total assets" }
+    correct: c
+    explanation: "NAV is net assets, meaning assets less liabilities, per unit outstanding."
+  - id: 5e330000-0002-4000-8000-000000000029
+    topic_id: 24ae60f4-8053-7a99-816e-6a4c6b908344
+    difficulty: 2
+    stem: "In an open-ended mutual fund scheme, units can be"
+    options:
+      - { id: a, text: "bought and redeemed from the fund at NAV-based prices on an ongoing basis" }
+      - { id: b, text: "bought only during the lifetime of a court case" }
+      - { id: c, text: "redeemed only after 50 years" }
+      - { id: d, text: "traded only between promoters" }
+    correct: a
+    explanation: "Open-ended schemes remain open for fresh purchase and redemption, so there is no fixed maturity."
+  - id: 5e330000-0002-4000-8000-000000000030
+    topic_id: 24ae60f4-8053-7a99-816e-6a4c6b908344
+    difficulty: 3
+    stem: "A fund has assets of Rs 120 crore, liabilities of Rs 20 crore and 10 crore units outstanding. Its NAV per unit is"
+    options:
+      - { id: a, text: "Rs 12" }
+      - { id: b, text: "Rs 2" }
+      - { id: c, text: "Rs 14" }
+      - { id: d, text: "Rs 10" }
+    correct: d
+    explanation: "Net asset value per unit is the net assets divided by the units outstanding. Net assets are 120 − 20 = Rs 100 crore, and 100 ÷ 10 = Rs 10. The option Rs 12 forgets to deduct the liabilities."
+  - id: 5e330000-0002-4000-8000-000000000031
+    topic_id: e3db1fea-08fa-77f7-8551-0397e9984b1b
+    difficulty: 1
+    stem: "A call option gives its buyer"
+    options:
+      - { id: a, text: "the right, but not the obligation, to buy the underlying at the strike price" }
+      - { id: b, text: "the obligation to sell the underlying" }
+      - { id: c, text: "the right to sell only at market price" }
+      - { id: d, text: "a guaranteed profit" }
+    correct: a
+    explanation: "A call confers a right to buy, and the buyer need not exercise it."
+  - id: 5e330000-0002-4000-8000-000000000032
+    topic_id: e3db1fea-08fa-77f7-8551-0397e9984b1b
+    difficulty: 2
+    stem: "The maximum loss of the buyer of a call option is"
+    options:
+      - { id: a, text: "unlimited" }
+      - { id: b, text: "the premium paid" }
+      - { id: c, text: "the strike price" }
+      - { id: d, text: "twice the spot price" }
+    correct: b
+    explanation: "The buyer can simply let the option lapse, so the loss is limited to the premium."
+  - id: 5e330000-0002-4000-8000-000000000033
+    topic_id: e3db1fea-08fa-77f7-8551-0397e9984b1b
+    difficulty: 3
+    stem: "A call option with strike Rs 100 trades at a premium of Rs 25 when the spot price is Rs 120. Its time value is"
+    options:
+      - { id: a, text: "Rs 20" }
+      - { id: b, text: "Rs 25" }
+      - { id: c, text: "Rs 5" }
+      - { id: d, text: "Rs 45" }
+    correct: c
+    explanation: "Intrinsic value is 120 - 100 = 20, so time value is 25 - 20 = Rs 5."
+  - id: 5e330000-0002-4000-8000-000000000034
+    topic_id: f58fa15a-5789-749c-8017-4811bb8bcf8c
+    difficulty: 1
+    stem: "Transaction exposure arises when a firm"
+    options:
+      - { id: a, text: "changes its office address" }
+      - { id: b, text: "has receivables or payables denominated in a foreign currency" }
+      - { id: c, text: "pays income tax in rupees only" }
+      - { id: d, text: "issues bonus shares" }
+    correct: b
+    explanation: "Settling a foreign-currency amount later exposes the firm to exchange rate changes."
+  - id: 5e330000-0002-4000-8000-000000000035
+    topic_id: f58fa15a-5789-749c-8017-4811bb8bcf8c
+    difficulty: 2
+    stem: "A forward exchange contract helps an importer by"
+    options:
+      - { id: a, text: "raising import duty" }
+      - { id: b, text: "removing the need to pay the supplier" }
+      - { id: c, text: "doubling the foreign currency amount" }
+      - { id: d, text: "fixing today the rate at which currency will be bought on a future date" }
+    correct: d
+    explanation: "A forward locks the rate in advance, which removes uncertainty about the future rupee cost."
+  - id: 5e330000-0002-4000-8000-000000000036
+    topic_id: f58fa15a-5789-749c-8017-4811bb8bcf8c
+    difficulty: 3
+    stem: "According to interest rate parity, a currency with a higher interest rate than another currency will tend to trade at a forward"
+    options:
+      - { id: a, text: "premium always" }
+      - { id: b, text: "price equal to zero" }
+      - { id: c, text: "discount" }
+      - { id: d, text: "par with no change in any case" }
+    correct: c
+    explanation: "The interest advantage of the higher-rate currency is offset by a forward discount, so no riskless arbitrage remains."
+  - id: 5e330000-0002-4000-8000-000000000037
+    topic_id: 8746c58a-d392-7561-86f2-a27f9c874aad
+    difficulty: 1
+    stem: "In international finance, ECB stands for"
+    options:
+      - { id: a, text: "Equity Control Board" }
+      - { id: b, text: "External Commercial Borrowings" }
+      - { id: c, text: "Exchange Clearing Bureau" }
+      - { id: d, text: "Export Credit Bond" }
+    correct: b
+    explanation: "ECBs are loans raised by Indian entities from non-resident lenders."
+  - id: 5e330000-0002-4000-8000-000000000038
+    topic_id: 8746c58a-d392-7561-86f2-a27f9c874aad
+    difficulty: 2
+    stem: "An American Depository Receipt (ADR) is"
+    options:
+      - { id: a, text: "a negotiable certificate issued in the US representing shares of a foreign company" }
+      - { id: b, text: "a loan from the US government" }
+      - { id: c, text: "a tax refund voucher" }
+      - { id: d, text: "a bond issued only by US banks in rupees" }
+    correct: a
+    explanation: "ADRs let US investors trade a foreign company's shares in US markets and dollars."
+  - id: 5e330000-0002-4000-8000-000000000039
+    topic_id: 8746c58a-d392-7561-86f2-a27f9c874aad
+    difficulty: 3
+    stem: "Under purchasing power parity, if inflation in India is higher than in the US, the rupee is expected to"
+    options:
+      - { id: a, text: "appreciate against the dollar" }
+      - { id: b, text: "stay fixed forever" }
+      - { id: c, text: "depreciate against the dollar" }
+      - { id: d, text: "become worthless overnight" }
+    correct: c
+    explanation: "A currency with higher inflation loses purchasing power and is expected to weaken."
+  - id: 5e330000-0002-4000-8000-000000000040
+    topic_id: 4126418a-4ee3-7281-89d5-964113b019fb
+    difficulty: 1
+    stem: "A Forward Rate Agreement (FRA) is used to"
+    options:
+      - { id: a, text: "buy shares at a discount" }
+      - { id: b, text: "register a company" }
+      - { id: c, text: "pay GST on imports" }
+      - { id: d, text: "fix an interest rate today for a future borrowing or lending period" }
+    correct: d
+    explanation: "An FRA lets parties lock in an interest rate for a future period, with cash settlement of the difference."
+  - id: 5e330000-0002-4000-8000-000000000041
+    topic_id: 4126418a-4ee3-7281-89d5-964113b019fb
+    difficulty: 2
+    stem: "When market interest rates rise, the price of an existing fixed-rate bond generally"
+    options:
+      - { id: a, text: "rises" }
+      - { id: b, text: "falls" }
+      - { id: c, text: "stays the same always" }
+      - { id: d, text: "doubles" }
+    correct: b
+    explanation: "Bond prices and yields move in opposite directions, because future fixed cash flows are discounted at a higher rate."
+  - id: 5e330000-0002-4000-8000-000000000042
+    topic_id: 4126418a-4ee3-7281-89d5-964113b019fb
+    difficulty: 3
+    stem: "A plain vanilla interest rate swap typically involves exchanging"
+    options:
+      - { id: a, text: "principal amounts in two currencies" }
+      - { id: b, text: "equity shares for bonds" }
+      - { id: c, text: "fixed-rate interest payments for floating-rate interest payments" }
+      - { id: d, text: "goods for services" }
+    correct: c
+    explanation: "In a plain vanilla swap one party pays a fixed rate and the other a floating rate on the same notional amount."
+  - id: 5e330000-0002-4000-8000-000000000043
+    topic_id: 6fcc3546-021e-7b69-8276-25dcb27adb67
+    difficulty: 1
+    stem: "In the discounted cash flow method, the value of a business is the present value of its"
+    options:
+      - { id: a, text: "expected future free cash flows" }
+      - { id: b, text: "past dividends only" }
+      - { id: c, text: "number of employees" }
+      - { id: d, text: "office rent" }
+    correct: a
+    explanation: "DCF discounts expected future cash flows at a rate reflecting their risk."
+  - id: 5e330000-0002-4000-8000-000000000044
+    topic_id: 6fcc3546-021e-7b69-8276-25dcb27adb67
+    difficulty: 2
+    stem: "A company has an EPS of Rs 8 and comparable firms trade at a P/E multiple of 12. The estimated value per share is"
+    options:
+      - { id: a, text: "Rs 20" }
+      - { id: b, text: "Rs 1.5" }
+      - { id: c, text: "Rs 4" }
+      - { id: d, text: "Rs 96" }
+    correct: d
+    explanation: "Value per share = EPS x P/E = 8 x 12 = Rs 96."
+  - id: 5e330000-0002-4000-8000-000000000045
+    topic_id: 6fcc3546-021e-7b69-8276-25dcb27adb67
+    difficulty: 3
+    stem: "A firm has equity market value of Rs 500 crore, debt of Rs 200 crore and cash of Rs 50 crore. Its enterprise value is"
+    options:
+      - { id: a, text: "Rs 750 crore" }
+      - { id: b, text: "Rs 650 crore" }
+      - { id: c, text: "Rs 450 crore" }
+      - { id: d, text: "Rs 500 crore" }
+    correct: b
+    explanation: "Enterprise value = equity + debt - cash = 500 + 200 - 50 = Rs 650 crore."
+  - id: 5e330000-0002-4000-8000-000000000046
+    topic_id: 088d9044-ab24-75a0-8d31-d52c68f96900
+    difficulty: 1
+    stem: "Synergy in a merger means that"
+    options:
+      - { id: a, text: "both firms close down" }
+      - { id: b, text: "the shares are cancelled" }
+      - { id: c, text: "the value of the combined firm is expected to exceed the sum of the separate values" }
+      - { id: d, text: "the merged firm is worth less than its parts" }
+    correct: c
+    explanation: "Synergy is the extra value created by combining firms, often described as 2 + 2 = 5."
+  - id: 5e330000-0002-4000-8000-000000000047
+    topic_id: 088d9044-ab24-75a0-8d31-d52c68f96900
+    difficulty: 2
+    stem: "A merger between two companies engaged in the same line of business is called a"
+    options:
+      - { id: a, text: "horizontal merger" }
+      - { id: b, text: "vertical merger" }
+      - { id: c, text: "conglomerate merger" }
+      - { id: d, text: "reverse split" }
+    correct: a
+    explanation: "Firms in the same business and at the same stage combine in a horizontal merger."
+  - id: 5e330000-0002-4000-8000-000000000048
+    topic_id: 088d9044-ab24-75a0-8d31-d52c68f96900
+    difficulty: 3
+    stem: "If the acquirer's share price is Rs 100 and the target's is Rs 50, and the exchange ratio is based on market prices, the acquirer issues how many of its shares for each target share?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "0.25" }
+      - { id: c, text: "0.5" }
+      - { id: d, text: "5" }
+    correct: c
+    explanation: "Exchange ratio = target price / acquirer price = 50 / 100 = 0.5."
+  - id: 5e330000-0002-4000-8000-000000000049
+    topic_id: 34269bd2-54a1-7cc4-8e00-17881c7fc682
+    difficulty: 1
+    stem: "Bootstrapping a startup means financing it mainly through"
+    options:
+      - { id: a, text: "a large bank syndicate loan" }
+      - { id: b, text: "the founders' own savings and the business's early revenue" }
+      - { id: c, text: "a stock exchange listing" }
+      - { id: d, text: "government grants only" }
+    correct: b
+    explanation: "Bootstrapping relies on personal funds and internal cash flow instead of outside investors."
+  - id: 5e330000-0002-4000-8000-000000000050
+    topic_id: 34269bd2-54a1-7cc4-8e00-17881c7fc682
+    difficulty: 2
+    stem: "Venture capital funding typically provides"
+    options:
+      - { id: a, text: "short-term overdraft to large listed companies" }
+      - { id: b, text: "consumer loans for vehicles" }
+      - { id: c, text: "tax refunds to startups" }
+      - { id: d, text: "equity investment in high-growth, early-stage businesses in exchange for ownership" }
+    correct: d
+    explanation: "Venture capital investors take an equity stake in young, high-potential firms and hope to exit at a gain later."
+  - id: 5e330000-0002-4000-8000-000000000051
+    topic_id: 34269bd2-54a1-7cc4-8e00-17881c7fc682
+    difficulty: 3
+    stem: "A convertible note issued by a startup is"
+    options:
+      - { id: a, text: "a debt instrument that converts into equity at a later funding round or event" }
+      - { id: b, text: "a gift from the founder" }
+      - { id: c, text: "a note that can never be repaid" }
+      - { id: d, text: "a certificate of incorporation" }
+    correct: a
+    explanation: "A convertible note starts as a loan and usually converts into shares, often at a discount, when new funding is raised."
+  - id: 5e330000-0002-4000-8000-000000000052
+    topic_id: 4be5b9be-fc53-75b9-8dee-631be7ac48be
+    difficulty: 1
+    stem: "On an audit engagement, the person responsible for the overall quality of the engagement is the"
+    options:
+      - { id: a, text: "newest junior trainee" }
+      - { id: b, text: "client's receptionist" }
+      - { id: c, text: "engagement partner" }
+      - { id: d, text: "bank's branch manager" }
+    correct: c
+    explanation: "The engagement partner takes responsibility for the quality of each audit engagement assigned."
+  - id: 5e330000-0002-4000-8000-000000000053
+    topic_id: 4be5b9be-fc53-75b9-8dee-631be7ac48be
+    difficulty: 2
+    stem: "An engagement quality review is performed by"
+    options:
+      - { id: a, text: "the client's finance head" }
+      - { id: b, text: "a reviewer who is not part of the engagement team" }
+      - { id: c, text: "the engagement partner alone" }
+      - { id: d, text: "the shareholders in the annual meeting" }
+    correct: b
+    explanation: "An objective review of significant judgements requires someone outside the engagement team."
+  - id: 5e330000-0002-4000-8000-000000000054
+    topic_id: 4be5b9be-fc53-75b9-8dee-631be7ac48be
+    difficulty: 3
+    stem: "A firm's system of quality management is designed to provide"
+    options:
+      - { id: a, text: "absolute guarantee that no error will ever occur" }
+      - { id: b, text: "a guarantee of higher fees" }
+      - { id: c, text: "a guarantee of client profits" }
+      - { id: d, text: "reasonable assurance that the firm and its people comply with professional standards and that reports issued are appropriate" }
+    correct: d
+    explanation: "Like most assurance concepts, quality management gives reasonable, not absolute, assurance."
+  - id: 5e330000-0002-4000-8000-000000000055
+    topic_id: 61b23e0a-dc5a-76a0-8cd0-d76e53c3d5ac
+    difficulty: 1
+    stem: "The overall objective of an auditor in an audit of financial statements is to obtain"
+    options:
+      - { id: a, text: "reasonable assurance that the financial statements are free from material misstatement" }
+      - { id: b, text: "absolute certainty about every transaction" }
+      - { id: c, text: "a guarantee of the company's future profits" }
+      - { id: d, text: "control of the company's management" }
+    correct: a
+    explanation: "SA 200 states the objective as reasonable assurance about material misstatement, whether due to fraud or error."
+  - id: 5e330000-0002-4000-8000-000000000056
+    topic_id: 61b23e0a-dc5a-76a0-8cd0-d76e53c3d5ac
+    difficulty: 2
+    stem: "Responsibility for preparing the financial statements rests with"
+    options:
+      - { id: a, text: "the external auditor" }
+      - { id: b, text: "the tax officer" }
+      - { id: c, text: "the stock exchange" }
+      - { id: d, text: "the management of the entity" }
+    correct: d
+    explanation: "Management prepares the statements, and the auditor only expresses an opinion on them."
+  - id: 5e330000-0002-4000-8000-000000000057
+    topic_id: 61b23e0a-dc5a-76a0-8cd0-d76e53c3d5ac
+    difficulty: 3
+    stem: "Professional scepticism means an auditor"
+    options:
+      - { id: a, text: "assumes management is dishonest" }
+      - { id: b, text: "rejects all management explanations" }
+      - { id: c, text: "maintains a questioning mind and critically assesses audit evidence" }
+      - { id: d, text: "accepts every document without checking" }
+    correct: c
+    explanation: "Scepticism is an attitude of alertness to possible misstatement and critical assessment of evidence, without assuming bad faith."
+  - id: 5e330000-0002-4000-8000-000000000059
+    topic_id: 651935ab-99f3-7af5-8e0c-ec69af2dd02d
+    difficulty: 2
+    stem: "The overall audit strategy sets"
+    options:
+      - { id: a, text: "the scope, timing and direction of the audit" }
+      - { id: b, text: "the dividend to be paid" }
+      - { id: c, text: "the selling price of the client's goods" }
+      - { id: d, text: "the audit fee of other firms" }
+    correct: a
+    explanation: "The strategy guides the development of the more detailed audit plan."
+  - id: 5e330000-0002-4000-8000-000000000060
+    topic_id: 651935ab-99f3-7af5-8e0c-ec69af2dd02d
+    difficulty: 3
+    stem: "Audit planning is best described as"
+    options:
+      - { id: a, text: "a single step finished before accepting the engagement" }
+      - { id: b, text: "a step done only after the report is signed" }
+      - { id: c, text: "a continual and iterative process that is updated as the audit progresses" }
+      - { id: d, text: "an activity done only by the client" }
+    correct: c
+    explanation: "New information during the audit may require changes to the strategy and plan."
+  - id: 5e330000-0002-4000-8000-000000000061
+    topic_id: b1e7c1c4-c17a-7a79-8690-558f68d326fc
+    difficulty: 1
+    stem: "Misstatements, including omissions, are considered material if they could reasonably be expected to"
+    options:
+      - { id: a, text: "be larger than the auditor's fee" }
+      - { id: b, text: "influence the economic decisions of users taken on the basis of the financial statements" }
+      - { id: c, text: "involve only cash transactions" }
+      - { id: d, text: "occur in the last month of the year" }
+    correct: b
+    explanation: "SA 320 links materiality to the decisions of users of the financial statements."
+  - id: 5e330000-0002-4000-8000-000000000062
+    topic_id: b1e7c1c4-c17a-7a79-8690-558f68d326fc
+    difficulty: 2
+    stem: "The risk of material misstatement at the assertion level consists of"
+    options:
+      - { id: a, text: "market risk and credit risk" }
+      - { id: b, text: "fraud risk and tax risk" }
+      - { id: c, text: "liquidity risk and interest risk" }
+      - { id: d, text: "inherent risk and control risk" }
+    correct: d
+    explanation: "Inherent risk and control risk together form the risk of material misstatement."
+  - id: 5e330000-0002-4000-8000-000000000063
+    topic_id: b1e7c1c4-c17a-7a79-8690-558f68d326fc
+    difficulty: 3
+    stem: "If the auditor assesses the risk of material misstatement as high, the acceptable detection risk is"
+    options:
+      - { id: a, text: "lower, so more extensive substantive procedures are needed" }
+      - { id: b, text: "higher, so fewer procedures are needed" }
+      - { id: c, text: "unaffected by the assessment" }
+      - { id: d, text: "irrelevant because audit risk is zero" }
+    correct: a
+    explanation: "Detection risk moves inversely with assessed risk of material misstatement to keep audit risk acceptably low."
+  - id: 5e330000-0002-4000-8000-000000000064
+    topic_id: e64e1227-7ebf-7dc7-8975-6267a972c0df
+    difficulty: 1
+    stem: "Which Standard on Auditing deals with audit evidence?"
+    options:
+      - { id: a, text: "SA 700" }
+      - { id: b, text: "SA 230" }
+      - { id: c, text: "SA 500" }
+      - { id: d, text: "SA 560" }
+    correct: c
+    explanation: "SA 500 is the Standard on Auditing that deals with audit evidence. SA 700 covers the auditor's report and SA 230 covers audit documentation."
+  - id: 5e330000-0002-4000-8000-000000000065
+    topic_id: e64e1227-7ebf-7dc7-8975-6267a972c0df
+    difficulty: 2
+    stem: "Generally, audit evidence is more reliable when it is"
+    options:
+      - { id: a, text: "obtained indirectly or by inference" }
+      - { id: b, text: "obtained from independent external sources" }
+      - { id: c, text: "given orally without any record" }
+      - { id: d, text: "copied from the client's rough notes" }
+    correct: b
+    explanation: "Evidence from independent outside sources, such as a bank confirmation, is more reliable than internal evidence."
+  - id: 5e330000-0002-4000-8000-000000000066
+    topic_id: e64e1227-7ebf-7dc7-8975-6267a972c0df
+    difficulty: 3
+    stem: "Recalculation as an audit procedure consists of"
+    options:
+      - { id: a, text: "watching a process being carried out" }
+      - { id: b, text: "asking management questions" }
+      - { id: c, text: "obtaining a confirmation from a third party" }
+      - { id: d, text: "checking the mathematical accuracy of documents or records" }
+    correct: d
+    explanation: "Recalculation means the auditor independently re-computes figures to test their arithmetic accuracy."
+  - id: 5e330000-0002-4000-8000-000000000067
+    topic_id: c5b0440c-fe02-7f67-8175-80e06ddb231f
+    difficulty: 1
+    stem: "Subsequent events are events occurring between"
+    options:
+      - { id: a, text: "the date of the financial statements and the date of the auditor's report" }
+      - { id: b, text: "the start and end of the previous year" }
+      - { id: c, text: "the date of incorporation and the first audit" }
+      - { id: d, text: "the audit fee payment and the next AGM" }
+    correct: a
+    explanation: "SA 560 covers events from the financial statement date up to the date of the auditor's report."
+  - id: 5e330000-0002-4000-8000-000000000068
+    topic_id: c5b0440c-fe02-7f67-8175-80e06ddb231f
+    difficulty: 2
+    stem: "Written representations obtained from management are"
+    options:
+      - { id: a, text: "a substitute for all other audit evidence" }
+      - { id: b, text: "needed only for companies with losses" }
+      - { id: c, text: "audit evidence, but they cannot replace other appropriate evidence" }
+      - { id: d, text: "issued by the auditor to the management" }
+    correct: c
+    explanation: "SA 580 treats representations as necessary evidence that does not by itself provide sufficient appropriate evidence."
+  - id: 5e330000-0002-4000-8000-000000000069
+    topic_id: c5b0440c-fe02-7f67-8175-80e06ddb231f
+    difficulty: 3
+    stem: "A material uncertainty about going concern is adequately disclosed in the financial statements. The auditor generally"
+    options:
+      - { id: a, text: "issues an adverse opinion" }
+      - { id: b, text: "issues an unmodified opinion with a separate section on material uncertainty related to going concern" }
+      - { id: c, text: "withdraws from the profession" }
+      - { id: d, text: "disclaims an opinion on all matters" }
+    correct: b
+    explanation: "When disclosure is adequate, the opinion is unmodified, and the report draws attention to the uncertainty in a separate section."
+  - id: 5e330000-0002-4000-8000-000000000071
+    topic_id: f9b804c8-e1da-7df3-89b2-5c0ce1aa25ae
+    difficulty: 2
+    stem: "A qualified opinion is expressed when the auditor concludes that misstatements are"
+    options:
+      - { id: a, text: "material but not pervasive" }
+      - { id: b, text: "both immaterial and absent" }
+      - { id: c, text: "material and pervasive" }
+      - { id: d, text: "found only in the notes of another company" }
+    correct: a
+    explanation: "A qualified opinion applies when the effect is material but confined; a pervasive effect leads to an adverse opinion."
+  - id: 5e330000-0002-4000-8000-000000000072
+    topic_id: f9b804c8-e1da-7df3-89b2-5c0ce1aa25ae
+    difficulty: 3
+    stem: "An auditor cannot obtain sufficient appropriate evidence, and the possible effects are both material and pervasive. The auditor should"
+    options:
+      - { id: a, text: "issue an unmodified opinion" }
+      - { id: b, text: "issue an adverse opinion" }
+      - { id: c, text: "disclaim an opinion" }
+      - { id: d, text: "give a qualified opinion on all items" }
+    correct: c
+    explanation: "Inability to obtain evidence with material and pervasive possible effects results in a disclaimer of opinion."
+  - id: 5e330000-0002-4000-8000-000000000073
+    topic_id: 624a11e8-6ff8-71ca-82f7-4ad136f7a6f9
+    difficulty: 1
+    stem: "SA 800 deals with audits of financial statements prepared in accordance with"
+    options:
+      - { id: a, text: "a special purpose framework" }
+      - { id: b, text: "no framework at all" }
+      - { id: c, text: "oral instructions of the chairman" }
+      - { id: d, text: "only a fair presentation framework of another country" }
+    correct: a
+    explanation: "SA 800 covers special considerations for statements prepared under a special purpose framework, such as a cash basis or a tax basis."
+  - id: 5e330000-0002-4000-8000-000000000074
+    topic_id: 624a11e8-6ff8-71ca-82f7-4ad136f7a6f9
+    difficulty: 2
+    stem: "SA 805 covers the audit of"
+    options:
+      - { id: a, text: "only listed banks" }
+      - { id: b, text: "only group financial statements" }
+      - { id: c, text: "a company's complete set of tax returns" }
+      - { id: d, text: "a single financial statement or a specific element, account or item of a financial statement" }
+    correct: d
+    explanation: "SA 805 applies, for example, to an audit of the schedule of accounts receivable on its own."
+  - id: 5e330000-0002-4000-8000-000000000075
+    topic_id: 624a11e8-6ff8-71ca-82f7-4ad136f7a6f9
+    difficulty: 3
+    stem: "SA 810 deals with engagements to"
+    options:
+      - { id: a, text: "report on summary financial statements" }
+      - { id: b, text: "audit a bank's loan portfolio" }
+      - { id: c, text: "verify a company's stock-in-trade physically" }
+      - { id: d, text: "advise on mergers" }
+    correct: a
+    explanation: "SA 810 sets out the auditor's responsibilities when reporting on summary financial statements derived from audited statements."
+  - id: 5e330000-0002-4000-8000-000000000076
+    topic_id: a1001b49-6ca4-765c-8300-72e19a85acec
+    difficulty: 1
+    stem: "Which of the following is an audit-related service?"
+    options:
+      - { id: a, text: "Preparing the client's marketing plan" }
+      - { id: b, text: "Selling insurance to the client" }
+      - { id: c, text: "Agreed-upon procedures engagement" }
+      - { id: d, text: "Running the client's payroll as an employee" }
+    correct: c
+    explanation: "Agreed-upon procedures and compilation are assurance-related engagements that are not audits."
+  - id: 5e330000-0002-4000-8000-000000000077
+    topic_id: a1001b49-6ca4-765c-8300-72e19a85acec
+    difficulty: 2
+    stem: "In an agreed-upon procedures engagement, the practitioner reports"
+    options:
+      - { id: a, text: "a positive opinion on the fair presentation of the accounts" }
+      - { id: b, text: "the factual findings from the procedures performed, without expressing assurance" }
+      - { id: c, text: "a guarantee of future performance" }
+      - { id: d, text: "a legal judgement on the dispute" }
+    correct: b
+    explanation: "Users draw their own conclusions from the factual findings, because the practitioner gives no assurance."
+  - id: 5e330000-0002-4000-8000-000000000078
+    topic_id: a1001b49-6ca4-765c-8300-72e19a85acec
+    difficulty: 3
+    stem: "In a compilation engagement, the practitioner"
+    options:
+      - { id: a, text: "obtains reasonable assurance by testing controls" }
+      - { id: b, text: "gives an adverse opinion" }
+      - { id: c, text: "uses accounting expertise to help management prepare the financial information, and gives no assurance on it" }
+      - { id: d, text: "must confirm every balance with third parties" }
+    correct: c
+    explanation: "A compilation assists in preparation, and the practitioner does not verify the information, so no assurance is expressed."
+  - id: 5e330000-0002-4000-8000-000000000079
+    topic_id: 19c9f26f-efe0-7dca-8381-0109b5d28dc6
+    difficulty: 1
+    stem: "A review of historical financial statements provides"
+    options:
+      - { id: a, text: "limited assurance" }
+      - { id: b, text: "no assurance at all" }
+      - { id: c, text: "absolute assurance" }
+      - { id: d, text: "the same level of assurance as a full audit" }
+    correct: a
+    explanation: "A review gives limited assurance, which is lower than the reasonable assurance of an audit."
+  - id: 5e330000-0002-4000-8000-000000000080
+    topic_id: 19c9f26f-efe0-7dca-8381-0109b5d28dc6
+    difficulty: 2
+    stem: "A review conclusion is usually expressed in which form?"
+    options:
+      - { id: a, text: "A positive statement that every figure is exact" }
+      - { id: b, text: "A prediction of next year's profit" }
+      - { id: c, text: "An order to the board of directors" }
+      - { id: d, text: "A negative form, stating that nothing has come to attention to indicate the statements are materially misstated" }
+    correct: d
+    explanation: "Limited assurance is expressed negatively, as the procedures are fewer than in an audit."
+  - id: 5e330000-0002-4000-8000-000000000081
+    topic_id: 19c9f26f-efe0-7dca-8381-0109b5d28dc6
+    difficulty: 3
+    stem: "Review procedures consist mainly of"
+    options:
+      - { id: a, text: "inquiry and analytical procedures" }
+      - { id: b, text: "external confirmation of every balance" }
+      - { id: c, text: "physical verification of all fixed assets" }
+      - { id: d, text: "re-performing all controls" }
+    correct: a
+    explanation: "Reviews rely mainly on asking questions and analytical procedures, not on the full testing used in an audit."
+  - id: 5e330000-0002-4000-8000-000000000082
+    topic_id: 59b499c7-374f-765e-81c2-f2afbbe76c85
+    difficulty: 1
+    stem: "Prospective financial information includes"
+    options:
+      - { id: a, text: "only past results" }
+      - { id: b, text: "forecasts and projections" }
+      - { id: c, text: "only the audited balance sheet" }
+      - { id: d, text: "the audit working papers" }
+    correct: b
+    explanation: "Prospective financial information is based on assumptions about the future, and takes the form of forecasts or projections."
+  - id: 5e330000-0002-4000-8000-000000000083
+    topic_id: 59b499c7-374f-765e-81c2-f2afbbe76c85
+    difficulty: 2
+    stem: "A projection differs from a forecast because a projection is based on"
+    options:
+      - { id: a, text: "past audited figures only" }
+      - { id: b, text: "the auditor's own assumptions" }
+      - { id: c, text: "tax rules only" }
+      - { id: d, text: "hypothetical assumptions about future events or actions that may not necessarily occur" }
+    correct: d
+    explanation: "A forecast uses assumptions about expected events, while a projection includes hypothetical assumptions."
+  - id: 5e330000-0002-4000-8000-000000000084
+    topic_id: 59b499c7-374f-765e-81c2-f2afbbe76c85
+    difficulty: 3
+    stem: "A practitioner's report on prospective financial information should make clear that"
+    options:
+      - { id: a, text: "actual results are likely to differ from the prospective information" }
+      - { id: b, text: "the results will be achieved exactly" }
+      - { id: c, text: "the practitioner guarantees the forecast" }
+      - { id: d, text: "no assumptions were used" }
+    correct: a
+    explanation: "The future is uncertain, so events often do not occur as expected, and the practitioner does not vouch for achievement of the results."
+  - id: 5e330000-0002-4000-8000-000000000085
+    topic_id: 1086d8c6-0211-770e-8562-de90f5878c66
+    difficulty: 1
+    stem: "CAAT in auditing stands for"
+    options:
+      - { id: a, text: "Certified Audit Accounting Test" }
+      - { id: b, text: "Computer Assisted Audit Techniques" }
+      - { id: c, text: "Central Assurance Authority Team" }
+      - { id: d, text: "Cost And Accounting Treatment" }
+    correct: b
+    explanation: "CAATs use computer tools and software to perform audit procedures."
+  - id: 5e330000-0002-4000-8000-000000000086
+    topic_id: 1086d8c6-0211-770e-8562-de90f5878c66
+    difficulty: 2
+    stem: "A key advantage of data analytics in an audit is that the auditor can"
+    options:
+      - { id: a, text: "avoid documenting the work" }
+      - { id: b, text: "skip understanding the client" }
+      - { id: c, text: "test an entire population of transactions rather than only a sample" }
+      - { id: d, text: "stop using professional judgement" }
+    correct: c
+    explanation: "Analytics tools can process all records, which gives broader coverage than sampling."
+  - id: 5e330000-0002-4000-8000-000000000087
+    topic_id: 1086d8c6-0211-770e-8562-de90f5878c66
+    difficulty: 3
+    stem: "An input validation check that rejects a date in an invalid format is an example of"
+    options:
+      - { id: a, text: "a general IT control over physical building access" }
+      - { id: b, text: "a back-up policy" }
+      - { id: c, text: "a change in the audit opinion" }
+      - { id: d, text: "an application control" }
+    correct: d
+    explanation: "Application controls operate within a specific process, such as checking data as it is entered."
+  - id: 5e330000-0002-4000-8000-000000000088
+    topic_id: 73f38fbb-607d-780d-836f-772f2aa1109d
+    difficulty: 1
+    stem: "A group audit is an audit of"
+    options:
+      - { id: a, text: "group financial statements, which include the financial information of more than one component" }
+      - { id: b, text: "a single branch cash book" }
+      - { id: c, text: "a trade union's accounts only" }
+      - { id: d, text: "a company's tax return only" }
+    correct: a
+    explanation: "Group financial statements consolidate the financial information of the parent and its components."
+  - id: 5e330000-0002-4000-8000-000000000089
+    topic_id: 73f38fbb-607d-780d-836f-772f2aa1109d
+    difficulty: 2
+    stem: "In SA 600, a component is"
+    options:
+      - { id: a, text: "a part of the auditor's office" }
+      - { id: b, text: "an entity or business activity for which group or component management prepares financial information included in the group financial statements" }
+      - { id: c, text: "a type of audit opinion" }
+      - { id: d, text: "a stock exchange index" }
+    correct: b
+    explanation: "A component may be a subsidiary, branch or business unit whose information is included in the group statements."
+  - id: 5e330000-0002-4000-8000-000000000090
+    topic_id: 73f38fbb-607d-780d-836f-772f2aa1109d
+    difficulty: 3
+    stem: "When a component auditor's work is used in a group audit, the group engagement partner"
+    options:
+      - { id: a, text: "is relieved of all responsibility for the group opinion" }
+      - { id: b, text: "transfers the opinion to the component auditor" }
+      - { id: c, text: "remains responsible for the direction, supervision and performance of the group audit and for the opinion" }
+      - { id: d, text: "must refuse to sign the report" }
+    correct: c
+    explanation: "Using component auditors does not reduce the group engagement partner's responsibility for the group opinion."
+  - id: 5e330000-0002-4000-8000-000000000091
+    topic_id: e338c157-6bed-7465-87f2-172a4bffeb05
+    difficulty: 1
+    stem: "The balance sheet and profit and loss account of a banking company are prepared in the forms given in the"
+    options:
+      - { id: a, text: "Third Schedule to the Banking Regulation Act, 1949" }
+      - { id: b, text: "Schedule of the Indian Contract Act" }
+      - { id: c, text: "Sale of Goods Act" }
+      - { id: d, text: "Limitation Act" }
+    correct: a
+    explanation: "Forms A and B in the Third Schedule of the Banking Regulation Act prescribe the bank's financial statements."
+  - id: 5e330000-0002-4000-8000-000000000092
+    topic_id: e338c157-6bed-7465-87f2-172a4bffeb05
+    difficulty: 2
+    stem: "A non-banking financial company (NBFC) is generally not permitted to"
+    options:
+      - { id: a, text: "lend money" }
+      - { id: b, text: "invest in securities" }
+      - { id: c, text: "accept demand deposits" }
+      - { id: d, text: "be registered with the Reserve Bank of India" }
+    correct: c
+    explanation: "NBFCs cannot accept demand deposits, which is a key difference from banks."
+  - id: 5e330000-0002-4000-8000-000000000093
+    topic_id: e338c157-6bed-7465-87f2-172a4bffeb05
+    difficulty: 3
+    stem: "A term loan is generally classified as a non-performing asset when interest or instalment remains overdue for more than"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "60 days" }
+      - { id: c, text: "180 days" }
+      - { id: d, text: "90 days" }
+    correct: d
+    explanation: "Under RBI prudential norms, an account with interest or instalment overdue for more than 90 days is a non-performing asset."
+  - id: 5e330000-0002-4000-8000-000000000094
+    topic_id: d4be5528-8223-7bf0-88c2-7a982e6423f6
+    difficulty: 1
+    stem: "A government company is one in which not less than what share of the paid-up share capital is held by the Central or State Government?"
+    options:
+      - { id: a, text: "10%" }
+      - { id: b, text: "51%" }
+      - { id: c, text: "26%" }
+      - { id: d, text: "5%" }
+    correct: b
+    explanation: "Section 2(45) of the Companies Act, 2013 requires at least 51% of paid-up capital to be held by the Government."
+  - id: 5e330000-0002-4000-8000-000000000095
+    topic_id: d4be5528-8223-7bf0-88c2-7a982e6423f6
+    difficulty: 2
+    stem: "The statutory auditor of a government company is appointed by"
+    options:
+      - { id: a, text: "the Comptroller and Auditor General of India" }
+      - { id: b, text: "the local tax officer" }
+      - { id: c, text: "the company's employees" }
+      - { id: d, text: "the Election Commission" }
+    correct: a
+    explanation: "Under section 139(5), the C&AG appoints the first and subsequent statutory auditors of a government company."
+  - id: 5e330000-0002-4000-8000-000000000096
+    topic_id: d4be5528-8223-7bf0-88c2-7a982e6423f6
+    difficulty: 3
+    stem: "The C&AG may conduct a supplementary audit of a government company's financial statements and comment on them under"
+    options:
+      - { id: a, text: "section 44 of the Income-tax Act" }
+      - { id: b, text: "section 10 of the Contract Act" }
+      - { id: c, text: "section 143(6) of the Companies Act, 2013" }
+      - { id: d, text: "section 2 of the Partnership Act" }
+    correct: c
+    explanation: "Section 143(6) empowers the C&AG to direct the auditor and to carry out a supplementary audit and comment on the audit report."
+  - id: 5e330000-0002-4000-8000-000000000097
+    topic_id: 834619bc-2fe8-7273-83b3-0144b76f592e
+    difficulty: 1
+    stem: "Internal audit is best described as an activity that"
+    options:
+      - { id: a, text: "replaces the statutory audit" }
+      - { id: b, text: "evaluates and helps improve an organisation's risk management, control and governance processes" }
+      - { id: c, text: "files the company's annual return" }
+      - { id: d, text: "sets the tax rates" }
+    correct: b
+    explanation: "Internal audit is an independent, objective function that adds value by evaluating risk management, control and governance."
+  - id: 5e330000-0002-4000-8000-000000000098
+    topic_id: 834619bc-2fe8-7273-83b3-0144b76f592e
+    difficulty: 2
+    stem: "Section 138 of the Companies Act, 2013 requires prescribed classes of companies to"
+    options:
+      - { id: a, text: "stop all external audits" }
+      - { id: b, text: "appoint only foreign auditors" }
+      - { id: c, text: "pay audit fees in advance" }
+      - { id: d, text: "appoint an internal auditor, who may be a chartered accountant, cost accountant or other professional" }
+    correct: d
+    explanation: "Section 138 mandates internal audit for prescribed classes, and the internal auditor may or may not be an employee."
+  - id: 5e330000-0002-4000-8000-000000000099
+    topic_id: 834619bc-2fe8-7273-83b3-0144b76f592e
+    difficulty: 3
+    stem: "If the statutory auditor uses the work of internal auditors, the statutory auditor"
+    options:
+      - { id: a, text: "remains solely responsible for the audit opinion" }
+      - { id: b, text: "passes the responsibility to the internal auditor" }
+      - { id: c, text: "need not evaluate that work at all" }
+      - { id: d, text: "must mention the internal auditor as joint signatory" }
+    correct: a
+    explanation: "SA 610 says that using the internal auditors' work does not reduce the external auditor's sole responsibility for the opinion."
+  - id: 5e330000-0002-4000-8000-000000000100
+    topic_id: 7a4b4864-3f23-7383-8e6b-46e47dd61dc8
+    difficulty: 1
+    stem: "Due diligence generally means"
+    options:
+      - { id: a, text: "a careful investigation of a business or asset before entering into a transaction" }
+      - { id: b, text: "paying taxes on time" }
+      - { id: c, text: "printing the annual report" }
+      - { id: d, text: "closing the books at year end" }
+    correct: a
+    explanation: "A buyer or investor checks financial, legal and operational facts to confirm what it is buying."
+  - id: 5e330000-0002-4000-8000-000000000101
+    topic_id: 7a4b4864-3f23-7383-8e6b-46e47dd61dc8
+    difficulty: 2
+    stem: "Forensic accounting combines"
+    options:
+      - { id: a, text: "gardening and engineering skills" }
+      - { id: b, text: "accounting, auditing and investigative skills for use in legal matters" }
+      - { id: c, text: "marketing and sales skills" }
+      - { id: d, text: "only typing and filing skills" }
+    correct: b
+    explanation: "Forensic accountants investigate financial records, often to support evidence in disputes or fraud cases."
+  - id: 5e330000-0002-4000-8000-000000000102
+    topic_id: 7a4b4864-3f23-7383-8e6b-46e47dd61dc8
+    difficulty: 3
+    stem: "The three elements of the fraud triangle are"
+    options:
+      - { id: a, text: "sales, profit and tax" }
+      - { id: b, text: "audit, review and compilation" }
+      - { id: c, text: "debit, credit and balance" }
+      - { id: d, text: "pressure or incentive, opportunity and rationalisation" }
+    correct: d
+    explanation: "Fraud is more likely when a person has a motive, a chance to act and a way to justify the act."
+  - id: 5e330000-0002-4000-8000-000000000103
+    topic_id: 852600db-1339-7992-876f-0d834964e735
+    difficulty: 1
+    stem: "How many Sustainable Development Goals (SDGs) were adopted by the United Nations in 2015?"
+    options:
+      - { id: a, text: "17" }
+      - { id: b, text: "8" }
+      - { id: c, text: "25" }
+      - { id: d, text: "100" }
+    correct: a
+    explanation: "The 2030 Agenda adopted in 2015 contains 17 Sustainable Development Goals."
+  - id: 5e330000-0002-4000-8000-000000000104
+    topic_id: 852600db-1339-7992-876f-0d834964e735
+    difficulty: 2
+    stem: "In the term ESG, the letters stand for"
+    options:
+      - { id: a, text: "Economy, Society, Growth" }
+      - { id: b, text: "Earnings, Savings, Gains" }
+      - { id: c, text: "Environmental, Social and Governance" }
+      - { id: d, text: "Equity, Securities, Guarantee" }
+    correct: c
+    explanation: "ESG refers to the environmental, social and governance factors used to assess an organisation's sustainability."
+  - id: 5e330000-0002-4000-8000-000000000105
+    topic_id: 852600db-1339-7992-876f-0d834964e735
+    difficulty: 3
+    stem: "The Business Responsibility and Sustainability Report (BRSR) is prescribed for listed entities by"
+    options:
+      - { id: a, text: "the Election Commission of India" }
+      - { id: b, text: "the Securities and Exchange Board of India" }
+      - { id: c, text: "the Central Board of Film Certification" }
+      - { id: d, text: "the Insurance Regulatory body only" }
+    correct: b
+    explanation: "SEBI introduced BRSR as the sustainability reporting format for listed companies."
+  - id: 5e330000-0002-4000-8000-000000000106
+    topic_id: f783d378-3445-7738-836d-3781b81a93fb
+    difficulty: 1
+    stem: "The professional body that regulates the chartered accountancy profession in India is"
+    options:
+      - { id: a, text: "SEBI" }
+      - { id: b, text: "RBI" }
+      - { id: c, text: "NITI Aayog" }
+      - { id: d, text: "the Institute of Chartered Accountants of India" }
+    correct: d
+    explanation: "ICAI is the statutory body established under the Chartered Accountants Act, 1949."
+  - id: 5e330000-0002-4000-8000-000000000107
+    topic_id: f783d378-3445-7738-836d-3781b81a93fb
+    difficulty: 2
+    stem: "Under the Companies Act, 2013, a person is disqualified from being appointed as auditor of a company if the person is"
+    options:
+      - { id: a, text: "an officer or employee of the company" }
+      - { id: b, text: "a practising chartered accountant with no links to the company" }
+      - { id: c, text: "a member of ICAI in good standing" }
+      - { id: d, text: "an independent firm of chartered accountants" }
+    correct: a
+    explanation: "Section 141(3) disqualifies an officer or employee of the company, to protect the auditor's independence."
+  - id: 5e330000-0002-4000-8000-000000000108
+    topic_id: f783d378-3445-7738-836d-3781b81a93fb
+    difficulty: 3
+    stem: "A person or firm holding appointment as auditor of more than how many companies is disqualified under section 141(3)(g)?"
+    options:
+      - { id: a, text: "5 companies" }
+      - { id: b, text: "10 companies" }
+      - { id: c, text: "20 companies" }
+      - { id: d, text: "100 companies" }
+    correct: c
+    explanation: "The ceiling under section 141(3)(g) is twenty companies, other than one person companies, dormant companies, small companies and private companies with paid-up capital below the prescribed limit."
+  - id: 5e330000-0002-4000-8000-000000000109
+    topic_id: 6d8ec59c-c072-73f6-802e-f06d7febd7ec
+    difficulty: 1
+    stem: "Tax planning differs from tax evasion because tax planning is"
+    options:
+      - { id: a, text: "illegal concealment of income" }
+      - { id: b, text: "legal arrangement of affairs to reduce tax within the law" }
+      - { id: c, text: "the same as forging documents" }
+      - { id: d, text: "done only after a raid" }
+    correct: b
+    explanation: "Tax planning uses legal provisions to minimise tax, while evasion breaks the law."
+  - id: 5e330000-0002-4000-8000-000000000110
+    topic_id: 6d8ec59c-c072-73f6-802e-f06d7febd7ec
+    difficulty: 2
+    stem: "The basic rate of income-tax for a domestic company opting for section 115BAA is"
+    options:
+      - { id: a, text: "10%" }
+      - { id: b, text: "30%" }
+      - { id: c, text: "40%" }
+      - { id: d, text: "22%" }
+    correct: d
+    explanation: "Section 115BAA allows an eligible domestic company to pay tax at 22%, plus surcharge and cess, if it forgoes specified exemptions and deductions."
+  - id: 5e330000-0002-4000-8000-000000000111
+    topic_id: 6d8ec59c-c072-73f6-802e-f06d7febd7ec
+    difficulty: 3
+    stem: "Minimum Alternate Tax under section 115JB is computed at what rate on book profit, before surcharge and cess?"
+    options:
+      - { id: a, text: "15%" }
+      - { id: b, text: "30%" }
+      - { id: c, text: "5%" }
+      - { id: d, text: "25%" }
+    correct: a
+    explanation: "The current MAT rate under section 115JB is 15% of book profit."
+  - id: 5e330000-0002-4000-8000-000000000112
+    topic_id: 381f83ea-ca64-728b-8991-29a0a949dd6b
+    difficulty: 1
+    stem: "A charitable or religious trust seeking exemption must generally be registered under"
+    options:
+      - { id: a, text: "section 80C" }
+      - { id: b, text: "section 44AD" }
+      - { id: c, text: "section 12AB" }
+      - { id: d, text: "section 194C" }
+    correct: c
+    explanation: "Registration under section 12AB, earlier 12A, is the basic condition for the trust's income to qualify for exemption under sections 11 and 12."
+  - id: 5e330000-0002-4000-8000-000000000113
+    topic_id: 381f83ea-ca64-728b-8991-29a0a949dd6b
+    difficulty: 2
+    stem: "Under section 11, a registered charitable trust must ordinarily apply at least what percentage of its income for charitable purposes to claim full exemption?"
+    options:
+      - { id: a, text: "20%" }
+      - { id: b, text: "85%" }
+      - { id: c, text: "50%" }
+      - { id: d, text: "100% in every case without exception" }
+    correct: b
+    explanation: "The trust must apply 85% of income, and the unapplied part may be accumulated or set apart subject to conditions."
+  - id: 5e330000-0002-4000-8000-000000000114
+    topic_id: 381f83ea-ca64-728b-8991-29a0a949dd6b
+    difficulty: 3
+    stem: "For a political party to claim exemption under section 13A, one condition is that it must"
+    options:
+      - { id: a, text: "accept cash donations of any size without records" }
+      - { id: b, text: "stop filing returns" }
+      - { id: c, text: "pay all income to its members" }
+      - { id: d, text: "keep and maintain records of voluntary contributions exceeding Rs 20,000 with names and addresses of the contributors" }
+    correct: d
+    explanation: "Section 13A requires records of voluntary contributions above Rs 20,000, together with an audited account and a return of income."
+  - id: 5e330000-0002-4000-8000-000000000116
+    topic_id: 8f15a93c-943d-77eb-8e9f-4d7d8768c730
+    difficulty: 2
+    stem: "GAAR can be invoked against an arrangement that is"
+    options:
+      - { id: a, text: "a normal commercial transaction with no tax motive" }
+      - { id: b, text: "any arrangement involving a bank account" }
+      - { id: c, text: "an impermissible avoidance arrangement whose main purpose is to obtain a tax benefit" }
+      - { id: d, text: "any transaction below Rs 1,000" }
+    correct: c
+    explanation: "GAAR targets arrangements entered into mainly to obtain a tax benefit that also meet a further test, such as lacking commercial substance."
+  - id: 5e330000-0002-4000-8000-000000000117
+    topic_id: 8f15a93c-943d-77eb-8e9f-4d7d8768c730
+    difficulty: 3
+    stem: "GAAR applies only where the tax benefit in the relevant assessment year, arising from all the parties to the arrangement, exceeds"
+    options:
+      - { id: a, text: "Rs 10 lakh" }
+      - { id: b, text: "Rs 3 crore" }
+      - { id: c, text: "Rs 1 crore" }
+      - { id: d, text: "Rs 50 crore" }
+    correct: b
+    explanation: "GAAR provisions apply only if the tax benefit to all parties together exceeds Rs 3 crore in the relevant year."

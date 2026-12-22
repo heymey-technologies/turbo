@@ -1,0 +1,27 @@
+set: r25-maths-rrb-b4
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: d39704e5-794f-7abe-884e-a3933c59ca86
+    difficulty: 2
+    stem: "A fuse wire in an electric circuit should be made of a material that has"
+    options:
+      - { id: a, text: "a high melting point and low resistance" }
+      - { id: b, text: "a low melting point and relatively high resistance" }
+      - { id: c, text: "a high melting point and high resistance" }
+      - { id: d, text: "a low melting point and zero resistance" }
+    correct: b
+    explanation: "The wire must heat up and melt quickly when the current is too high. A low melting point and a fairly high resistance make this happen."
+  - topic_id: 0921200c-a6c0-7c72-80b6-64e30d76bf62
+    difficulty: 2
+    stem: "In first-angle projection, the top view is drawn"
+    options:
+      - { id: a, text: "above the front view" }
+      - { id: b, text: "to the left of the front view" }
+      - { id: c, text: "below the front view" }
+      - { id: d, text: "on top of the front view" }
+    correct: c
+    explanation: "In first-angle projection the top view is placed below the front view. In third-angle it is above."

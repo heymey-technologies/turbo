@@ -1,0 +1,5 @@
+# Dart client codegen templates: triple braces emit Dart source, not HTML (BOLT-0076).
+tools/dart-api-codegen-templates/
+# Vendored third-party skills (pinned in .claude/skills/SKILLS.lock.md), not app code.
+.claude/
+:include .gitignore

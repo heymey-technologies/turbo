@@ -1,0 +1,219 @@
+# r29-banking: official syllabus, one subject per paper (or per shared topic block). Built by scripts/content/build-syllabus-r29.mjs; edit the data modules, not this file.
+# Every subject is its own verifiable unit with source_url, source_title and retrieved_at. Draft until a reviewer checks it against the official document.
+# Subject names: '<Level> · Group <N> · Paper <N> <Title>' (see content/syllabus/README-r29.md). Topic ids are stable hashes of the topic code.
+exam:
+  code: ibps-po
+  official_syllabus_url: https://www.ibps.in/
+review_status: in_review
+
+subjects:
+  - code: r29-ibps-common-english
+    name: "IBPS Common · English Language (PO prelims and mains, Clerk prelims)"
+    exam: ibps-po
+    shared_with: [ibps-clerk]
+    level: core
+    source_url: "https://www.ibps.in/wp-content/uploads/IBPS-POMT-XVI-IH-Eng-2026.pdf"
+    source_title: "IBPS CRP PO/MT-XVI information handout, online preliminary examination"
+    retrieved_at: "2026-12-04T05:16:08Z"
+    sources:
+      - url: "https://www.ibps.in/wp-content/uploads/IBPS-POMT-XVI-IH-Eng-2026.pdf"
+        title: "IBPS CRP PO/MT-XVI information handout, online preliminary examination"
+        retrieved_at: "2026-12-04T05:16:08Z"
+      - url: "https://www.ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf"
+        title: "IBPS CRP PO/MT information handout, online main examination"
+        retrieved_at: "2026-12-04T05:16:19Z"
+      - url: "https://www.ibps.in/wp-content/uploads/CRP-CSA-PRE-XVI-IH-Eng-2026.pdf"
+        title: "IBPS CRP CSA-XVI (clerical cadre) information handout, online preliminary examination"
+        retrieved_at: "2026-12-04T05:16:39Z"
+    notes: "IBPS publishes sections and sample question types, not a chapter-wise syllabus. Topics below are the types its handouts name."
+    topics:
+      - id: 2f807a03-ddbf-7271-8ebb-279000bea3c1
+        code: r29-ibps-common-english.grammar-and-error-spotting
+        name: "Grammar and Error Spotting"
+        level: core
+        shared_with: [ibps-clerk]
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-POMT-XVI-IH-Eng-2026.pdf"
+      - id: 7f31a9bc-05bc-7a86-870c-f6f2d830b4df
+        code: r29-ibps-common-english.vocabulary-and-choice-of-words
+        name: "Vocabulary and Choice of Words"
+        level: core
+        shared_with: [ibps-clerk]
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-POMT-XVI-IH-Eng-2026.pdf"
+      - id: f5e7c376-5b28-77cc-8dd1-fe8c83042472
+        code: r29-ibps-common-english.sentence-completion
+        name: "Sentence Completion"
+        level: core
+        shared_with: [ibps-clerk]
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-POMT-XVI-IH-Eng-2026.pdf"
+      - id: 73114141-f4f5-7eb7-8e69-778912259cd4
+        code: r29-ibps-common-english.synonyms-and-antonyms
+        name: "Synonyms and Antonyms"
+        level: core
+        shared_with: [ibps-clerk]
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-POMT-XVI-IH-Eng-2026.pdf"
+      - id: 915de707-6681-77f2-8a39-97a9b53d7476
+        code: r29-ibps-common-english.comprehension-of-a-passage
+        name: "Comprehension of a Passage"
+        level: core
+        shared_with: [ibps-clerk]
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-POMT-XVI-IH-Eng-2026.pdf"
+
+  - code: r29-ibps-common-quant
+    name: "IBPS Common · Quantitative Aptitude and Numerical Ability (PO prelims, Clerk prelims)"
+    exam: ibps-po
+    shared_with: [ibps-clerk]
+    level: core
+    source_url: "https://www.ibps.in/wp-content/uploads/IBPS-POMT-XVI-IH-Eng-2026.pdf"
+    source_title: "IBPS CRP PO/MT-XVI information handout, online preliminary examination"
+    retrieved_at: "2026-12-04T05:16:08Z"
+    sources:
+      - url: "https://www.ibps.in/wp-content/uploads/IBPS-POMT-XVI-IH-Eng-2026.pdf"
+        title: "IBPS CRP PO/MT-XVI information handout, online preliminary examination"
+        retrieved_at: "2026-12-04T05:16:08Z"
+      - url: "https://www.ibps.in/wp-content/uploads/CRP-CSA-PRE-XVI-IH-Eng-2026.pdf"
+        title: "IBPS CRP CSA-XVI (clerical cadre) information handout, online preliminary examination"
+        retrieved_at: "2026-12-04T05:16:39Z"
+    notes: "The handouts describe the test as speed and accuracy in computation, quantitative reasoning and interpretation of tables and graphs."
+    topics:
+      - id: 427cf925-e664-739f-8658-0e197173b224
+        code: r29-ibps-common-quant.computation-speed-and-accuracy-with-numbers
+        name: "Computation: Speed and Accuracy with Numbers"
+        level: core
+        shared_with: [ibps-clerk]
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-POMT-XVI-IH-Eng-2026.pdf"
+      - id: a6b03044-c8bf-7c24-838c-bd80e471526a
+        code: r29-ibps-common-quant.quantitative-reasoning
+        name: "Quantitative Reasoning"
+        level: core
+        shared_with: [ibps-clerk]
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-POMT-XVI-IH-Eng-2026.pdf"
+      - id: 39039d50-4697-732b-8336-072faba04942
+        code: r29-ibps-common-quant.interpretation-of-tables-and-graphs
+        name: "Interpretation of Tables and Graphs"
+        level: core
+        shared_with: [ibps-clerk]
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-POMT-XVI-IH-Eng-2026.pdf"
+
+  - code: r29-ibps-common-reasoning
+    name: "IBPS Common · Reasoning Ability (PO prelims and mains, Clerk prelims)"
+    exam: ibps-po
+    shared_with: [ibps-clerk]
+    level: core
+    source_url: "https://www.ibps.in/wp-content/uploads/IBPS-POMT-XVI-IH-Eng-2026.pdf"
+    source_title: "IBPS CRP PO/MT-XVI information handout, online preliminary examination"
+    retrieved_at: "2026-12-04T05:16:08Z"
+    sources:
+      - url: "https://www.ibps.in/wp-content/uploads/IBPS-POMT-XVI-IH-Eng-2026.pdf"
+        title: "IBPS CRP PO/MT-XVI information handout, online preliminary examination"
+        retrieved_at: "2026-12-04T05:16:08Z"
+      - url: "https://www.ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf"
+        title: "IBPS CRP PO/MT information handout, online main examination"
+        retrieved_at: "2026-12-04T05:16:19Z"
+      - url: "https://www.ibps.in/wp-content/uploads/CRP-CSA-PRE-XVI-IH-Eng-2026.pdf"
+        title: "IBPS CRP CSA-XVI (clerical cadre) information handout, online preliminary examination"
+        retrieved_at: "2026-12-04T05:16:39Z"
+    notes: "The handouts describe a test of thinking ability and aptitude for working with computers; the sample types shown are listed."
+    topics:
+      - id: ef4486de-7e10-70dd-838a-62261fc100e0
+        code: r29-ibps-common-reasoning.odd-one-out-among-letter-groups-or-words
+        name: "Odd One Out among Letter Groups or Words"
+        level: core
+        shared_with: [ibps-clerk]
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-POMT-XVI-IH-Eng-2026.pdf"
+      - id: 53363541-7f9d-7ae0-804d-e947923a62e3
+        code: r29-ibps-common-reasoning.pattern-and-series-completion
+        name: "Pattern and Series Completion"
+        level: core
+        shared_with: [ibps-clerk]
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-POMT-XVI-IH-Eng-2026.pdf"
+      - id: 3d45ab21-a694-76f2-8f5c-6f14230bc903
+        code: r29-ibps-common-reasoning.general-reasoning-and-aptitude-for-working-with-comp
+        name: "General Reasoning and Aptitude for Working with Computers"
+        level: core
+        shared_with: [ibps-clerk]
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-POMT-XVI-IH-Eng-2026.pdf"
+
+  - code: r29-ibps-po-main-ga
+    name: "IBPS PO · Mains · General, Economy, Banking, Digital and Financial Awareness (including RBI circulars)"
+    exam: ibps-po
+    level: core
+    source_url: "https://www.ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf"
+    source_title: "IBPS CRP PO/MT information handout, online main examination"
+    retrieved_at: "2026-12-04T05:16:19Z"
+    sources:
+      - url: "https://www.ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf"
+        title: "IBPS CRP PO/MT information handout, online main examination"
+        retrieved_at: "2026-12-04T05:16:19Z"
+    topics:
+      - id: dc424cd7-fc92-714a-85ed-62239af0f637
+        code: r29-ibps-po-main-ga.general-awareness-of-people-and-events-past-and-pres
+        name: "General Awareness of People and Events, Past and Present"
+        level: core
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf"
+      - id: 3da1cf9d-4559-71e7-8984-ba6bdafe012d
+        code: r29-ibps-po-main-ga.economy
+        name: "Economy"
+        level: core
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf"
+      - id: 31be72a9-4318-7d28-8efd-ae02c23e59de
+        code: r29-ibps-po-main-ga.banking
+        name: "Banking"
+        level: core
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf"
+      - id: 54b5c3ae-1ad3-77cc-81d6-99a5c9ac22b4
+        code: r29-ibps-po-main-ga.digital-and-financial-awareness
+        name: "Digital and Financial Awareness"
+        level: core
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf"
+      - id: daf5eb53-1cdf-7714-8873-624cb78aa778
+        code: r29-ibps-po-main-ga.rbi-circulars
+        name: "RBI Circulars"
+        level: core
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf"
+
+  - code: r29-ibps-po-main-di
+    name: "IBPS PO · Mains · Data Analysis and Interpretation"
+    exam: ibps-po
+    level: core
+    source_url: "https://www.ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf"
+    source_title: "IBPS CRP PO/MT information handout, online main examination"
+    retrieved_at: "2026-12-04T05:16:19Z"
+    sources:
+      - url: "https://www.ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf"
+        title: "IBPS CRP PO/MT information handout, online main examination"
+        retrieved_at: "2026-12-04T05:16:19Z"
+    topics:
+      - id: 2ba014b3-becf-751f-8dd6-33dcaec4061a
+        code: r29-ibps-po-main-di.computation-and-quantitative-reasoning
+        name: "Computation and Quantitative Reasoning"
+        level: core
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf"
+      - id: 8970b2a4-54e1-7839-8015-b27b757f0d61
+        code: r29-ibps-po-main-di.interpretation-of-tables-and-graphs
+        name: "Interpretation of Tables and Graphs"
+        level: core
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf"
+
+  - code: r29-ibps-po-main-descriptive
+    name: "IBPS PO · Mains · Descriptive Paper (Essay and Comprehension)"
+    exam: ibps-po
+    level: core
+    source_url: "https://www.ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf"
+    source_title: "IBPS CRP PO/MT information handout, online main examination"
+    retrieved_at: "2026-12-04T05:16:19Z"
+    sources:
+      - url: "https://www.ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf"
+        title: "IBPS CRP PO/MT information handout, online main examination"
+        retrieved_at: "2026-12-04T05:16:19Z"
+    topics:
+      - id: 18fac0a1-0a59-7ffe-80e4-ba55c7f65f9c
+        code: r29-ibps-po-main-descriptive.essay-on-economic-and-social-issues-emerging-trends
+        name: "Essay on Economic and Social Issues, Emerging Trends in Banking and Technology, Current Events and Ethics"
+        level: core
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf"
+      - id: 1aaa2573-56fc-7bbf-82b5-c64dd19a78e1
+        code: r29-ibps-po-main-descriptive.comprehension
+        name: "Comprehension"
+        level: core
+        source: "https://www.ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf"
+

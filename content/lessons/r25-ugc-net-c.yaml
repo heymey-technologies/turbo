@@ -1,0 +1,965 @@
+review_status: in_review
+source_citation: "HeyMey original lesson (R25, in review)."
+lessons:
+  - topic_id: a3e6b7cd-c47c-7605-8251-d0027c2650a2
+    title: "What research is"
+    reading_minutes: 2
+    body: |
+      # What research is
+
+      Research is a systematic, careful inquiry that uses evidence to answer a question. It differs from opinion because every step is planned, recorded and open to checking.
+
+      ## Key ideas
+      - **Basic research** builds theory. **Applied research** solves a practical problem.
+      - **Action research** is done by a practitioner, such as a teacher, to improve their own work.
+      - **Quantitative** work uses numbers; **qualitative** work studies meanings; **mixed methods** use both.
+      - **Induction** goes from observations to a general idea. **Deduction** goes from a general idea to a testable prediction.
+      - **Positivism** studies measurable facts. **Interpretivism** studies how people understand their experience.
+
+      ## The usual steps
+      1. Identify the problem.
+      2. Review earlier studies.
+      3. State objectives and hypotheses.
+      4. Choose a design and sample.
+      5. Collect and analyse data.
+      6. Draw conclusions and report.
+
+      ## Worked example
+      Problem: do weekly quizzes improve recall? Hypothesis: students who take weekly quizzes score higher on a final test. The operational definition of recall could be the marks on that test. You then compare a quiz group with a non-quiz group.
+
+      ## Common traps
+      - Treating a hypothesis as a proven fact. It is only a tentative statement to be tested.
+      - Choosing a topic so wide that no study can cover it.
+      - Calling any collection of information research, even when nothing is analysed.
+
+      ## Memory hook
+      Good research is clear, systematic, repeatable and honest about its limits.
+
+      ## Exam tip
+      In questions on types of research, look at the **purpose** first. If the aim is to fix a local problem now, think of action research. If the aim is knowledge for its own sake, think of basic research.
+  - topic_id: 19c27591-8f62-7443-8f0a-8941ef50b292
+    title: "Reviewing the literature"
+    reading_minutes: 2
+    body: |
+      # Reviewing the literature
+
+      A literature review is a reasoned account of what is already known about your question. It shows where your study fits and why it is needed.
+
+      ## Key ideas
+      - **Primary sources** give first-hand evidence: original research articles, theses, diaries, official records.
+      - **Secondary sources** interpret primary work: review articles and textbooks.
+      - Search with **AND** to narrow, **OR** to include synonyms and **NOT** to exclude.
+      - A **DOI** identifies a digital item, **ISSN** a journal, **ISBN** a book and **ORCID** a researcher.
+      - A **systematic review** follows a written protocol. A **meta-analysis** combines results statistically.
+
+      ## How to do it
+      1. Write your question and list keywords with synonyms.
+      2. Search library databases and note the search words you used.
+      3. Screen titles and abstracts, then read the useful papers in full.
+      4. Make a table with author, method, sample and main finding.
+      5. Group studies by theme and compare them.
+      6. State the gap your work will fill.
+
+      ## Memory hook
+      Search, sort, synthesise, spot the gap.
+
+      ## Worked example
+      For a study on online learning and attention, a search could be: ("online learning" OR "e-learning") AND attention. This catches both spellings of the idea and still keeps the focus.
+
+      ## Common traps
+      - Writing one paragraph per paper with no comparison.
+      - Citing a source you have not read.
+      - Ignoring studies that disagree with your view.
+      - Treating citation counts as proof that a study is correct.
+
+      ## Exam tip
+      The **h-index** is the largest number h for which h papers each have at least h citations. Practise it with a short list of citation counts sorted from high to low.
+  - topic_id: 9cded802-6f3e-70a7-8166-51d97f55d199
+    title: "Research design"
+    reading_minutes: 2
+    body: |
+      # Research design
+
+      A research design is the plan that links your question to the evidence needed to answer it.
+
+      ## Main families
+      - **Experimental:** the researcher changes something and controls other factors. True experiments use random assignment.
+      - **Quasi-experimental:** there is a treatment, but groups are not formed at random.
+      - **Ex post facto:** the cause has already happened, so it is traced backwards.
+      - **Descriptive:** surveys and case studies describe what exists.
+      - **Qualitative:** ethnography, grounded theory and phenomenology study meaning and process.
+      - **Cross-sectional** studies look once; **longitudinal** studies follow people over time.
+
+      ## Variables
+      The **independent** variable is the presumed cause. The **dependent** variable is the outcome. A **confounder** moves with the cause and can mislead you.
+
+      ## Validity
+      - **Internal validity:** was the effect really due to your treatment?
+      - **External validity:** will the result hold elsewhere?
+
+      ## Worked example
+      You test whether a new method raises scores. Randomly split 60 students into two groups, teach one by the new method, keep time and syllabus equal, and give both the same test. Method is independent; score is dependent; teaching time is controlled.
+
+      ## Common traps
+      - Reading correlation as causation.
+      - Forgetting that observation itself may change behaviour (Hawthorne effect).
+      - Confusing random **sampling** with random **assignment**. Sampling helps generalising; assignment helps causal claims.
+
+      ## Memory hook
+      Internal means inside the study; external means outside it.
+
+      ## Exam tip
+      When a question mentions intact classes or existing groups, think quasi-experimental.
+  - topic_id: 8e6cf63b-dd52-753c-88e6-663e9933d0cc
+    title: "Sampling and data collection"
+    reading_minutes: 2
+    body: |
+      # Sampling and data collection
+
+      We rarely study everyone. We study a **sample** and draw conclusions about the **population**.
+
+      ## Probability sampling
+      - **Simple random:** every unit has an equal chance.
+      - **Systematic:** every kth unit after a random start.
+      - **Stratified:** divide into similar groups, then sample from each.
+      - **Cluster:** choose some whole groups, such as villages.
+
+      ## Non-probability sampling
+      - **Convenience:** whoever is available.
+      - **Purposive:** chosen for a reason.
+      - **Quota:** fixed numbers per category, picked without randomness.
+      - **Snowball:** respondents refer others.
+
+      ## Tools
+      Questionnaires (respondent fills), schedules (investigator fills), interviews, observation and tests. Data you gather yourself are **primary**; data collected earlier by others are **secondary**.
+
+      ## Measurement scales
+      Nominal (labels), ordinal (ranks), interval (equal gaps, no true zero) and ratio (true zero).
+
+      ## Quality
+      **Reliability** is consistency. **Validity** is measuring what you meant to measure. A weighing scale that always reads 2 kg too high is reliable but not valid.
+
+      ## Worked example
+      A college has 600 arts and 400 science students. A proportional stratified sample of 100 takes 60 from arts and 40 from science.
+
+      ## Common traps
+      - Thinking a large biased sample is better than a small random one.
+      - Mixing up stratified (some from all groups) with cluster (all or some from a few groups).
+
+      ## Memory hook
+      NOIR gives the four scales in rising order of information: nominal, ordinal, interval, ratio.
+
+      ## Exam tip
+      Check for random selection first, then identify the method.
+  - topic_id: 146a54bd-d4ed-7c16-82d0-13013f5da0f0
+    title: "Statistics for research"
+    reading_minutes: 2
+    body: |
+      # Statistics for research
+
+      Statistics summarises data and helps decide whether a pattern could be due to chance.
+
+      ## Describing data
+      - **Mean:** total divided by count; sensitive to extreme values.
+      - **Median:** middle value after sorting.
+      - **Mode:** most frequent value.
+      - **Variance** is the average squared distance from the mean; **standard deviation** is its square root.
+
+      ## Relationships
+      The correlation coefficient r lies between -1 and +1. The sign shows direction and the size shows strength. Correlation does not prove cause.
+
+      ## Testing hypotheses
+      - **Null hypothesis:** no difference or no relationship.
+      - **Type I error:** rejecting a true null. **Type II error:** keeping a false null.
+      - If p is below the chosen level (often 0.05), reject the null.
+
+      ## Choosing a test
+      - Two means: t-test.
+      - Three or more means: ANOVA.
+      - Categories and counts: chi-square.
+      - Ranks: Spearman correlation or other non-parametric tests.
+
+      ## Worked example
+      Marks have mean 50 and standard deviation 10. A mark of 65 has z = (65 - 50) / 10 = 1.5, so it is one and a half standard deviations above the mean.
+
+      ## Common traps
+      - Reading p = 0.05 as a 95% chance that your hypothesis is true.
+      - Using the mean for strongly skewed data such as income.
+      - Forgetting to sort before finding the median.
+
+      ## Memory hook
+      In a normal curve, 68, 95 and 99.7 per cent fall within one, two and three standard deviations.
+
+      ## Exam tip
+      Identify the type of data first; the right test usually follows.
+  - topic_id: 2c09500d-a1a0-7860-8622-aea0e3e9f96d
+    title: "Academic writing and plagiarism"
+    reading_minutes: 2
+    body: |
+      # Academic writing and plagiarism
+
+      Academic writing should be clear, precise and honest about where ideas come from.
+
+      ## Structure
+      Many research articles follow **IMRaD**: Introduction, Methods, Results and Discussion. An **abstract** summarises aim, method, findings and conclusion.
+
+      ## Citing
+      - Quote exact words inside quotation marks with a source.
+      - Paraphrases and borrowed ideas also need a citation.
+      - **APA** uses author and year in the text. Other styles use numbers or notes.
+
+      ## Misconduct
+      - **Plagiarism:** passing off another's work.
+      - **Self-plagiarism:** reusing your own published text without saying so.
+      - **Fabrication:** inventing data.
+      - **Falsification:** changing data or methods.
+      - **Salami slicing:** cutting one study into many thin papers.
+
+      ## Peer review
+      In single-blind review the author does not know the reviewer. In double-blind review neither side knows the other.
+
+      ## Worked example
+      Source idea: spaced practice helps memory. Even if you write "revising at intervals aids recall" in your own words, you must cite the author whose finding you are using.
+
+      ## UGC similarity levels
+      The 2018 regulations treat similarity up to 10% as level 0. Higher levels carry rising penalties. Check your university's current rules before submitting.
+
+      ## Common traps
+      - Believing that a changed word order removes the need to cite.
+      - Treating a software percentage as a final verdict.
+      - Adding authors who did no real work.
+
+      ## Memory hook
+      Fabricate means create from nothing; falsify means distort what exists.
+
+      ## Exam tip
+      For ethics questions, choose the option that is open and gives due credit.
+  - topic_id: 8580c116-a6fc-7d85-8133-730349669dfd
+    title: "Writing a thesis"
+    reading_minutes: 2
+    body: |
+      # Writing a thesis
+
+      A thesis is a long, organised report of original research that argues for its conclusions.
+
+      ## Before you write
+      A **synopsis** or proposal states the problem, objectives, hypotheses, method and time plan.
+
+      ## Usual parts
+      1. Title page, certificate and declaration.
+      2. Abstract and table of contents.
+      3. Introduction: problem, objectives, scope.
+      4. Review of literature and the gap.
+      5. Methodology: design, sample, tools, analysis.
+      6. Results.
+      7. Discussion and conclusion, with limitations and future work.
+      8. References and appendices.
+
+      ## Citation shorthand
+      - **ibid.** same source as the note just before.
+      - **op. cit.** a work cited earlier.
+      - **et al.** and others.
+
+      A **reference list** has only works cited. A **bibliography** may add works you consulted.
+
+      ## Worked example
+      Weak finding sentence: "The method is very good." Better: "The experimental group scored 8 marks higher on average than the control group." Then discuss why, and compare with earlier studies.
+
+      ## Common traps
+      - Mixing interpretation into the results chapter without saying so.
+      - Hiding results that disagree with the hypothesis.
+      - Leaving references until the last week.
+
+      ## Tools
+      Reference managers help keep citations consistent. **Shodhganga**, maintained by INFLIBNET, holds Indian theses and is useful for checking earlier work.
+
+      ## Memory hook
+      Say what you asked, what others found, what you did, what you saw and what it means.
+
+      ## Exam tip
+      Order questions are common. Method always comes before results.
+  - topic_id: 789be746-927f-76fe-8673-42a64b756544
+    title: "Preparing for a PhD interview"
+    reading_minutes: 2
+    body: |
+      # Preparing for a PhD interview
+
+      An interview tests whether you can ask a clear question and plan how to answer it. Rules for admission differ between universities, so read the current notice of the one you apply to.
+
+      ## Prepare your proposal
+      - A short, focused **title**.
+      - The **research question** and why it matters.
+      - Two or three key earlier studies and the **gap**.
+      - **Objectives** that are specific and measurable.
+      - A **method** that suits the question: design, sample, tools, analysis.
+      - **Ethics:** consent, confidentiality and avoiding harm.
+      - A **timeline** and a realistic list of resources.
+
+      ## Worked example
+      Too broad: "Technology and education." Better: "Effect of weekly online quizzes on recall among first-year commerce students in one college over one semester." The population, variable and period are now clear.
+
+      ## In the room
+      - Answer the question asked, briefly, then add one example.
+      - If you do not know, say so and describe how you would find out.
+      - Know the basics of your master's subject and your own dissertation.
+      - Be ready to defend your sample size and method.
+
+      ## Common traps
+      - Memorising a speech instead of understanding the plan.
+      - Promising results before collecting data.
+      - Choosing a topic with no access to data.
+
+      ## Memory hook
+      Question, gap, method, ethics, time: if you can explain all five in two minutes, you are ready.
+
+      ## Exam tip
+      Expect a follow-up on every term you use. Use only terms you can define simply.
+  - topic_id: 3e65f989-cf2d-7dff-8f11-9ca2129227bc
+    title: "Research methodology revision"
+    reading_minutes: 2
+    body: |
+      # Research methodology revision
+
+      Use this page to connect the ideas before practising mixed questions.
+
+      ## Pick the type
+      - Aim is theory: basic research. Aim is a practical fix: applied or action research.
+      - Cause can be manipulated: experiment. Cause already happened: ex post facto.
+      - Meaning and experience: qualitative methods such as case study, ethnography or grounded theory.
+
+      ## Sampling
+      Random methods (simple, systematic, stratified, cluster) support generalisation. Convenience, purposive, quota and snowball do not give known selection chances.
+
+      ## Measurement
+      Nominal, ordinal, interval, ratio. Reliability is consistency; validity is correctness of what is measured.
+
+      ## Analysis
+      - t-test: two means. ANOVA: several means. Chi-square: categories.
+      - Non-parametric tests, such as Mann-Whitney U, work on ranks.
+      - Type I: false alarm. Type II: missed effect.
+
+      ## Worked example
+      A researcher compares three teaching methods using test marks from randomly formed groups. The design is experimental, the independent variable is method, the dependent variable is marks and one-way ANOVA is a natural test.
+
+      ## Ethics
+      Informed consent, confidentiality, honest reporting and proper citation apply to every design.
+
+      ## Common traps
+      - Correlation read as cause.
+      - Reliability mistaken for validity.
+      - Random sampling mixed up with random assignment.
+
+      ## Memory hook
+      In a right-skewed distribution the mean is dragged towards the long tail.
+
+      ## Exam tip
+      Underline the purpose, the groups and the type of data in the question. These three usually settle the answer.
+  - topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    title: "Teaching aptitude"
+    reading_minutes: 2
+    body: |
+      # Teaching aptitude
+
+      Teaching is a planned activity that helps someone learn. Good teaching starts from the learner.
+
+      ## Levels of teaching
+      - **Memory:** recall of facts.
+      - **Understanding:** meaning and relationships.
+      - **Reflective:** independent problem solving and critical thought.
+
+      ## Methods
+      Lectures are teacher-centred. Discussion, project, problem solving and the flipped classroom give learners an active part. **Micro-teaching** practises one skill with a few learners and quick feedback.
+
+      ## Evaluation
+      - **Formative:** during learning, for feedback.
+      - **Summative:** at the end, for grades.
+      - **Diagnostic:** finds specific difficulties.
+      - **Criterion-referenced:** compared with a standard.
+      - **Norm-referenced:** compared with other learners.
+
+      ## Bloom's revised levels
+      Remember, understand, apply, analyse, evaluate, create.
+
+      ## Worked example
+      Objective: "Students will design a simple survey." The verb design belongs to the create level, so a recall quiz would not assess it. Ask students to produce a survey and give feedback.
+
+      ## Learning support
+      Vygotsky's **zone of proximal development** is what a learner can do with help. Support given there, then slowly withdrawn, is called scaffolding.
+
+      ## Common traps
+      - Confusing formative with summative because both may use tests.
+      - Assuming the longest lecture teaches the most.
+
+      ## Memory hook
+      Formative forms; summative sums up.
+
+      ## Exam tip
+      Among the options, prefer the one that keeps learners active, respected and given feedback.
+  - topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    title: "Research aptitude"
+    reading_minutes: 2
+    body: |
+      # Research aptitude
+
+      Paper 1 asks whether you understand how a sound study is planned.
+
+      ## Types
+      - **Fundamental** research builds theory; **applied** research uses it.
+      - **Action** research improves one's own practice.
+      - **Historical** research studies past events from records.
+      - **Descriptive** research describes the present; **experimental** research tests causes.
+
+      ## Steps
+      Problem, review, hypothesis, design, data, analysis, conclusion, report.
+
+      ## Historical criticism
+      - **External criticism:** is the document genuine?
+      - **Internal criticism:** is what it says accurate and what does it mean?
+
+      ## Time designs
+      - **Cross-sectional:** different people at one time.
+      - **Longitudinal:** over a period. A **panel** keeps the same people; a **trend** study draws fresh samples.
+
+      ## Academic activities
+      A **seminar** discusses papers, a **workshop** builds skills by practice, a **conference** brings together many presentations and a **symposium** hears several experts on one theme.
+
+      ## Worked example
+      A college counts how many students use the library in 2019 and again in 2023, using a new random sample each year. This is a trend study, not a panel.
+
+      ## Ethics
+      Consent, confidentiality, honest data and proper credit.
+
+      ## Common traps
+      - Treating every survey as experimental.
+      - Swapping internal and external criticism.
+
+      ## Memory hook
+      External looks at the object; internal looks at the content.
+
+      ## Exam tip
+      Watch for words like same group or new sample. They decide the design.
+  - topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    title: "Reading comprehension"
+    reading_minutes: 2
+    body: |
+      # Reading comprehension
+
+      Comprehension questions test what a passage says and what can fairly be drawn from it.
+
+      ## Question types
+      - **Main idea or title:** what the whole passage is about.
+      - **Detail:** a fact stated directly.
+      - **Inference:** something that must follow, though not said.
+      - **Vocabulary:** meaning of a word in context.
+      - **Tone or attitude:** how the writer feels.
+
+      ## Method
+      1. Skim the questions first.
+      2. Read the passage once for the overall point.
+      3. Note turning words: but, however, although, nor.
+      4. Return to the exact line for detail questions.
+      5. Reject options that add facts from outside.
+
+      ## Worked example
+      "The scheme reduced waiting time, yet patients complained of rude staff." Main idea: a gain in speed came with a problem of behaviour. An option saying the scheme failed completely goes too far.
+
+      ## Common traps
+      - Options with always, never, only or all, when the passage is careful.
+      - A true statement from general knowledge that the passage never says.
+      - An option that repeats words from the passage but changes the meaning.
+
+      ## Memory hook
+      Prove it with a line. If you cannot point to support, do not choose it.
+
+      ## Inference check
+      Ask: could the passage be true while this option is false? If yes, it is not a safe inference.
+
+      ## Exam tip
+      Answer detail questions first when time is short, since they are quickest to verify.
+  - topic_id: 602db4ad-62d5-78ba-86d5-cccd2526cdd8
+    title: "Communication"
+    reading_minutes: 2
+    body: |
+      # Communication
+
+      Communication is the sharing of meaning between a sender and a receiver.
+
+      ## Elements
+      Sender, encoding, message, channel, receiver, decoding, feedback and **noise**.
+
+      ## Types
+      - **Intrapersonal:** within oneself.
+      - **Interpersonal:** between people face to face or one to one.
+      - **Group** and **mass** communication reach more people.
+      - In organisations: **downward**, **upward**, **horizontal** and the informal **grapevine**.
+
+      ## Non-verbal codes
+      - **Kinesics:** body movement.
+      - **Proxemics:** space and distance.
+      - **Haptics:** touch.
+      - **Chronemics:** time.
+      - **Paralanguage:** pitch, tone, pace and pauses.
+
+      ## Barriers
+      Physical (noise), semantic (words and meanings), psychological (fear, prejudice) and organisational (too many levels).
+
+      ## Models
+      **Shannon and Weaver** described transmission with noise. **Berlo's SMCR** names source, message, channel and receiver. Later models stress feedback and shared experience.
+
+      ## Worked example
+      A teacher says "good" in a flat voice while looking at the clock. The word is positive, but paralanguage and chronemic cues may tell the student otherwise.
+
+      ## Common traps
+      - Mixing up encoding and decoding.
+      - Treating all noise as sound; confusion over words is noise too.
+
+      ## Memory hook
+      Prox is for proximity.
+
+      ## Exam tip
+      In classroom questions, two-way communication with feedback is usually the better choice. Check that the message was understood, not only sent.
+  - topic_id: 3ccf8aec-aa22-7002-8e4a-359ab7e55b21
+    title: "Mathematical reasoning and aptitude"
+    reading_minutes: 2
+    body: |
+      # Mathematical reasoning and aptitude
+
+      These questions reward calm, simple arithmetic and pattern spotting.
+
+      ## Series
+      Check differences, ratios, squares, cubes, and rules such as double plus one. For 5, 10, 17, 26 the differences are 5, 7, 9, so the next is 26 + 11 = 37.
+
+      ## Percentage, ratio, average
+      - Percentage = part / whole × 100.
+      - In ratio a:b, the parts are a/(a+b) and b/(a+b).
+      - Total = average × count. Use totals when a value is added or removed.
+
+      ## Money
+      - Profit per cent is calculated on cost price.
+      - Simple interest = P × R × T / 100.
+      - Successive changes multiply. A 10% rise then a 10% fall gives 1.1 × 0.9 = 0.99, a 1% fall.
+
+      ## Time, work, speed
+      - Add work rates, not days.
+      - Speed = distance / time. To change km/h into m/s, multiply by 5/18.
+
+      ## Coding
+      Write letter positions: A is 1, Z is 26. Look for a constant shift or reversal.
+
+      ## Worked example
+      A does a job in 10 days and B in 15. Together per day: 1/10 + 1/15 = 1/6, so 6 days.
+
+      ## Common traps
+      - Taking profit on selling price.
+      - Averaging two speeds over equal distances by simple mean.
+
+      ## Memory hook
+      When stuck on a series, write the differences below it.
+
+      ## Exam tip
+      Use the options: test them when forming an equation would take longer.
+  - topic_id: feb509a9-3108-7175-81d1-bd58f41baa48
+    title: "Logical reasoning"
+    reading_minutes: 2
+    body: |
+      # Logical reasoning
+
+      Logic studies whether conclusions are properly supported.
+
+      ## Deduction and induction
+      A **valid deductive** argument cannot have true premises and a false conclusion. An **inductive** argument makes its conclusion probable only.
+
+      ## Four categorical propositions
+      - A: All S are P.
+      - E: No S are P.
+      - I: Some S are P.
+      - O: Some S are not P.
+
+      A and O are contradictories; so are E and I. E and I convert simply.
+
+      ## Argument forms
+      - Modus ponens: if p then q; p; so q.
+      - Modus tollens: if p then q; not q; so not p.
+      - Errors: affirming the consequent and denying the antecedent.
+
+      ## Common fallacies
+      Ad hominem, straw man, begging the question, false cause, equivocation and hasty generalisation.
+
+      ## Indian logic
+      Nyaya accepts four **pramanas**: perception (pratyaksha), inference (anumana), comparison (upamana) and testimony (shabda). In "the hill has fire because it has smoke", hill is **paksha**, fire is **sadhya**, smoke is **hetu**. Their invariable relation is **vyapti**.
+
+      ## Worked example
+      All roses are flowers; some flowers fade fast. It does not follow that some roses fade fast, because the fast-fading flowers may be other kinds.
+
+      ## Memory hook
+      Validity is about form; soundness adds true premises.
+
+      ## Exam tip
+      Draw circles for syllogisms and look for one diagram that breaks the conclusion.
+  - topic_id: 511f2ccc-01ae-7f82-81fb-79cacfb4306a
+    title: "Data interpretation"
+    reading_minutes: 2
+    body: |
+      # Data interpretation
+
+      You are given a table, graph or chart and asked to compare or calculate.
+
+      ## Read first
+      Check the title, units, years and whether figures are counts or percentages.
+
+      ## Core calculations
+      - Percentage change = (new - old) / old × 100.
+      - Share = part / total × 100.
+      - Average = sum / number of items.
+      - Pie chart: 360 degrees is 100%, so 1% is 3.6 degrees.
+
+      ## Chart choice
+      - Line graph: change over time.
+      - Bar chart: comparison of categories.
+      - Pie chart: parts of one whole.
+      - Histogram: frequency of grouped continuous data.
+
+      ## Worked example
+      A table shows 400 students in 2022, of whom 25% take science, and 500 students in 2023, of whom 24% take science. Science students were 100 and then 120. The share fell, but the number rose by 20%.
+
+      ## Common traps
+      - Comparing percentages of different totals as if they were counts.
+      - Dividing a change by the new value instead of the old one.
+      - Missing a unit such as thousand or lakh.
+      - Averaging percentages directly when group sizes differ.
+
+      ## Memory hook
+      Share is not size.
+
+      ## Shortcuts
+      10% is one place of the decimal. Build 5%, 15% and 25% from it.
+
+      ## Exam tip
+      Estimate first. If options are far apart, rounding is safe and saves time.
+  - topic_id: b9786b59-e911-7546-8a04-581cfa803fbc
+    title: "Information and communication technology"
+    reading_minutes: 2
+    body: |
+      # Information and communication technology
+
+      ICT covers computers, networks and the digital services built on them.
+
+      ## Hardware and software
+      - Input, processing, storage and output are the basic functions.
+      - **RAM** is volatile; **ROM** and disks keep data without power.
+      - **System software** (operating systems) runs the machine; **application software** does user tasks.
+
+      ## Units and numbers
+      8 bits = 1 byte. In binary, places are 1, 2, 4, 8, 16 from the right.
+
+      ## Internet
+      - **IP address:** IPv4 is 32 bits; IPv6 is 128 bits.
+      - **DNS** turns names into addresses.
+      - **HTTP/HTTPS** carry web pages; **SMTP** sends mail; **FTP** transfers files.
+
+      ## Safety
+      **Phishing** tricks people into giving details. A **firewall** filters traffic. Use strong passwords, two-step verification and updates.
+
+      ## Education
+      Online courses, such as those on SWAYAM, digital libraries and virtual labs widen access.
+
+      ## Worked example
+      Convert 13 to binary: 13 = 8 + 4 + 1, so the answer is 1101.
+
+      ## Common traps
+      - Calling a web browser a search engine.
+      - Confusing the Internet (network) with the World Wide Web (a service on it).
+      - Mixing Mbps (megabits) with MB (megabytes).
+
+      ## Memory hook
+      SMTP: send mail.
+
+      ## Exam tip
+      Expand abbreviations while revising; many questions ask only that.
+  - topic_id: cf25dc5d-1bd2-7cd8-8bb6-f02bc00ee412
+    title: "People, development and environment"
+    reading_minutes: 2
+    body: |
+      # People, development and environment
+
+      This unit links human activity with natural systems.
+
+      ## Pollution
+      - Air: particulate matter (PM10, PM2.5), sulphur dioxide, nitrogen oxides.
+      - Water: high **BOD** shows much organic waste. **Eutrophication** follows excess nutrients.
+      - Ozone depletion is driven by chemicals such as CFCs.
+      - Greenhouse gases include carbon dioxide, methane and nitrous oxide.
+
+      ## International agreements
+      - **Ramsar:** wetlands.
+      - **Montreal:** ozone-depleting substances.
+      - **Basel:** hazardous waste movement.
+      - **CITES:** trade in endangered species.
+      - **Kyoto** and **Paris:** climate change.
+
+      ## Indian laws
+      Wild Life (Protection) Act 1972, Water Act 1974, Air Act 1981, Environment (Protection) Act 1986.
+
+      ## Development
+      The UN adopted **17 Sustainable Development Goals** in 2015 for 2030. Sustainable development meets present needs without harming the ability of future generations to meet theirs.
+
+      ## Worked example
+      Fertiliser runs into a pond, algae multiply, they die, microbes use up oxygen and fish suffer. This chain is eutrophication.
+
+      ## Common traps
+      - Confusing ozone depletion with global warming. They are related but different problems.
+      - Mixing Montreal (ozone) with Kyoto (climate).
+
+      ## Memory hook
+      Ramsar for rain-fed wetlands; Basel for barrels of waste.
+
+      ## Exam tip
+      Learn each treaty by its one key subject and each Act by its year.
+  - topic_id: 2581772e-6712-76aa-8a18-a72daf2736ff
+    title: "The higher education system"
+    reading_minutes: 2
+    body: |
+      # The higher education system
+
+      Know the history, the bodies and the major policies.
+
+      ## History
+      - Ancient centres: Takshashila, Nalanda, Vikramashila.
+      - 1835: Macaulay's Minute.
+      - 1854: Wood's Despatch.
+      - 1857: universities at Calcutta, Bombay and Madras.
+
+      ## After independence
+      - 1948-49: **Radhakrishnan** University Education Commission.
+      - 1956: **UGC** Act.
+      - 1964-66: **Kothari** Commission.
+      - 1968, 1986 and 2020: National Policies on Education.
+
+      ## Bodies
+      - **UGC:** coordination and standards of universities.
+      - **AICTE:** technical education.
+      - **NAAC:** accreditation.
+      - **NIRF:** ranking framework.
+      - **INFLIBNET:** library and information network.
+
+      ## Constitution
+      The 42nd Amendment (1976) moved education to the Concurrent List. The 86th (2002) added Article 21A for ages 6 to 14.
+
+      ## NEP 2020 ideas
+      Multidisciplinary study, an academic bank of credits and multiple entry and exit. Implementation and regulating bodies can change over time, so follow official notices for current details.
+
+      ## Worked example
+      Order these: Kothari, Radhakrishnan, UGC Act. Answer: Radhakrishnan (1948), UGC Act (1956), Kothari (1964).
+
+      ## Common traps
+      Confusing accreditation (NAAC) with ranking (NIRF).
+
+      ## Memory hook
+      35, 54, 57: Minute, Despatch, universities.
+
+      ## Exam tip
+      Chronology questions are frequent; keep a one-line timeline. Revise it by covering the years and recalling them from the names, then cover the names and recall them from the years.
+  - topic_id: 1fbaa119-dd0a-73a7-8454-9a136de48b84
+    title: "Paper 1 practice strategy"
+    reading_minutes: 2
+    body: |
+      # Paper 1 practice strategy
+
+      Paper 1 mixes teaching, research, comprehension, communication, reasoning, data, ICT, environment and higher education.
+
+      ## Plan your attempt
+      1. Answer direct recall questions first.
+      2. Then solve reasoning and arithmetic.
+      3. Read the comprehension passage with enough calm to find lines.
+      4. Check the current official pattern, marks and timing before the exam.
+
+      ## Quick tools
+      - Series: write differences and ratios.
+      - Blood relations: draw a family tree.
+      - Directions: sketch north at the top, then use Pythagoras.
+      - Calendars: divide the number of days by 7 and use the remainder.
+      - Clocks: angle = |30H - 5.5M| degrees, and take the smaller angle.
+
+      ## Worked example
+      At 2:20 the angle is |60 - 110| = 50 degrees.
+
+      ## Choosing options
+      Remove options that use extreme words without reason. In teaching questions prefer learner-centred and fair actions. In ethics questions prefer honesty and consent.
+
+      ## Common traps
+      - Reading "not" or "except" too quickly.
+      - Spending too long on one puzzle.
+      - Changing a correct answer without a clear reason.
+
+      ## Memory hook
+      Easy first, long ones later, doubtful ones last.
+
+      ## Review habit
+      After every practice set, note why each mistake happened: concept, calculation or reading. Revise that cause, not just the answer.
+
+      ## Exam tip
+      Practise in timed sets so that your order of attempt becomes automatic.
+  - topic_id: a23a445c-c11a-7230-83d3-24066ab5c543
+    title: "Choosing your NET subject"
+    reading_minutes: 2
+    body: |
+      # Choosing your NET subject
+
+      Paper 1 is common. Paper 2 tests one subject that you select. This choice shapes your preparation.
+
+      ## Check the official bulletin
+      Eligibility, subject codes, pattern and dates can change between cycles. Always read the current official information bulletin and the syllabus on the official site.
+
+      ## Questions to ask yourself
+      - Is it the subject of my postgraduate degree, or one the rules allow?
+      - Do I know the foundations well?
+      - Can I get reliable books and research articles?
+      - Does it match the teaching or research work I want?
+
+      ## Make a syllabus map
+      1. Copy the units into a table.
+      2. Mark each topic strong, shaky or new.
+      3. Take a short diagnostic test.
+      4. Give more time to shaky and new topics.
+      5. Schedule revision from the first week.
+
+      ## Worked example
+      With 60 days, 10 units and 20 days kept for revision and mocks, each unit gets 4 days. A strong unit may take 3 and a weak one 5.
+
+      ## Common traps
+      - Picking a subject on rumours of easy marks.
+      - Studying from an old syllabus.
+      - Reading without testing yourself.
+
+      ## Memory hook
+      Eligibility, foundation, material, goal.
+
+      ## Evidence of progress
+      Keep a log of test scores by unit. It tells you where the next week should go.
+
+      ## Exam tip
+      Download the official syllabus once and keep it beside you; tick topics only after you can answer questions on them.
+  - topic_id: f2a7398a-924a-7015-83f0-9e31105f0bdb
+    title: "Preparing the core units"
+    reading_minutes: 2
+    body: |
+      # Preparing the core units
+
+      Core units hold the concepts on which the rest of your subject stands. The exact units depend on your subject, so work from the official syllabus.
+
+      ## Build each unit
+      - **Concepts:** define each in one simple line.
+      - **People and works:** link every thinker with an idea.
+      - **Timeline:** order the landmark events and publications.
+      - **Methods:** note how knowledge in the unit is produced.
+      - **Applications:** add one example for each concept.
+
+      ## Study methods that work
+      - **Retrieval practice:** close the book and recall.
+      - **Spacing:** return after 1 day, 1 week and 1 month.
+      - **Interleaving:** mix related topics in one practice set.
+      - **Concept maps:** show how ideas connect.
+
+      ## Question styles
+      Single answer, matching, sequence, assertion and reason, and passage based items are common styles to practise.
+
+      ## Worked example
+      For a matching item with four pairs, if you are sure of two, remove every option that breaks them. Often only one option remains.
+
+      ## Assertion and reason
+      Check the assertion, then the reason, then ask whether the word "because" fits between them.
+
+      ## Common traps
+      - Mistaking familiarity for mastery.
+      - Memorising names without ideas.
+      - Skipping units that feel hard.
+
+      ## Memory hook
+      Define, date, compare, apply.
+
+      ## Exam tip
+      End each week with a mixed test from all units covered so far.
+  - topic_id: 790d08c6-8537-7c40-8c07-5ec8ea5babe6
+    title: "Electives and recent developments"
+    reading_minutes: 2
+    body: |
+      # Electives and recent developments
+
+      Some units cover special areas and newer work in your subject. These change faster than core theory.
+
+      ## Handle electives
+      - Read the official syllabus to see which areas are examined.
+      - Connect each elective to a core concept you already know.
+      - Keep a one-page summary for each.
+
+      ## Follow developments wisely
+      - Prefer **peer-reviewed** articles and review articles.
+      - A **preprint** has not yet passed peer review.
+      - A **retracted** paper should not be used as evidence.
+      - Be careful of **predatory journals** that take fees but give little review.
+
+      ## Judge a new claim
+      1. Who studied it and how?
+      2. How large and suitable was the sample?
+      3. Has anyone repeated it?
+      4. Are limits and conflicts of interest declared?
+      5. Does it extend or challenge older theory?
+
+      ## Worked example
+      A news story says a new method doubles learning. The source is one study with 20 students and no comparison group. Treat the claim as tentative and look for stronger studies.
+
+      ## Common traps
+      - Memorising headlines instead of concepts.
+      - Neglecting core units for new topics.
+      - Trusting a claim because it is widely shared.
+
+      ## Memory hook
+      Source, sample, replication.
+
+      ## Notes for rules and lists
+      Journal lists and regulations are revised from time to time. Check the current official position before relying on any list.
+
+      ## Exam tip
+      For each development, write one line: what is new, what it builds on and why it matters.
+  - topic_id: 05c6119d-a198-7e61-8e6c-b48d172e90b1
+    title: "Practising the subject paper"
+    reading_minutes: 2
+    body: |
+      # Practising the subject paper
+
+      Practice turns knowledge into marks.
+
+      ## Before a mock
+      - Read the current official pattern: number of questions, marks, time and marking rule.
+      - Sit in one place with no notes or phone.
+
+      ## During the mock
+      1. Finish direct questions first.
+      2. Mark long ones and return.
+      3. Use elimination.
+      4. Watch for "not", "incorrect" and "except".
+      5. Keep a few minutes to check.
+
+      ## After the mock
+      Review every wrong and guessed answer. Record the cause:
+      - did not know the concept,
+      - knew it but forgot,
+      - misread,
+      - ran out of time.
+
+      ## Worked example
+      You attempt 50 questions and get 35 right. Accuracy is 35 / 50 = 70%. If most errors are in two units, plan the next week around them and test them again after a few days.
+
+      ## Common traps
+      - Taking many mocks without reviewing any.
+      - Repeating the same paper and calling it progress.
+      - Judging by one score instead of the trend.
+
+      ## Memory hook
+      Test, trace, treat: take the test, trace the error, treat its cause.
+
+      ## Pace
+      Divide the total time by the number of questions to know your average budget, then save time on recall items for harder ones.
+
+      ## Exam tip
+      In the final week, revise your error log and summaries before opening anything new.

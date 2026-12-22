@@ -1,0 +1,697 @@
+set: r25-reasoning-b2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 8b74ee3d-baed-7c4b-82d3-89bac8466cf5
+    difficulty: 1
+    stem: "Pointing to a man, Sita says, \"He is my mother's brother's son.\" How is the man related to Sita?"
+    options:
+      - { id: a, text: "Cousin" }
+      - { id: b, text: "Brother" }
+      - { id: c, text: "Uncle" }
+      - { id: d, text: "Nephew" }
+    correct: a
+    explanation: "Sita's mother's brother is her maternal uncle. His son is her maternal cousin."
+  - topic_id: 8b74ee3d-baed-7c4b-82d3-89bac8466cf5
+    difficulty: 2
+    stem: "A is B's sister. C is B's mother. D is C's father. How is A related to D?"
+    options:
+      - { id: a, text: "Daughter" }
+      - { id: b, text: "Granddaughter" }
+      - { id: c, text: "Niece" }
+      - { id: d, text: "Sister" }
+    correct: b
+    explanation: "A and B are children of C. D is C's father, so D is the grandfather of A. A is a girl, so she is D's granddaughter."
+  - topic_id: 8b74ee3d-baed-7c4b-82d3-89bac8466cf5
+    difficulty: 3
+    stem: "Pointing to a photograph, a man says, \"His mother is the only daughter of my mother.\" How is the man related to the person in the photograph?"
+    options:
+      - { id: a, text: "Father" }
+      - { id: b, text: "Paternal uncle" }
+      - { id: c, text: "Maternal uncle" }
+      - { id: d, text: "Brother" }
+    correct: c
+    explanation: "The only daughter of the man's mother is his sister. She is the mother of the person in the photograph, so the man is that person's maternal uncle."
+  - topic_id: 8b74ee3d-baed-7c4b-82d3-89bac8466cf5
+    difficulty: 3
+    stem: "P is the mother of Q. Q is the brother of R. R is the father of S. How is P related to S?"
+    options:
+      - { id: a, text: "Maternal grandmother" }
+      - { id: b, text: "Mother" }
+      - { id: c, text: "Aunt" }
+      - { id: d, text: "Paternal grandmother" }
+    correct: d
+    explanation: "Q and R are brothers, so P is R's mother. R is the father of S, so P is S's father's mother, the paternal grandmother."
+  - topic_id: 8b74ee3d-baed-7c4b-82d3-89bac8466cf5
+    difficulty: 1
+    stem: "Ramesh's father is Suresh's son. How is Suresh related to Ramesh?"
+    options:
+      - { id: a, text: "Grandfather" }
+      - { id: b, text: "Father" }
+      - { id: c, text: "Uncle" }
+      - { id: d, text: "Great-grandfather" }
+    correct: a
+    explanation: "Suresh's son is Ramesh's father, so Suresh is the father of Ramesh's father. That makes him Ramesh's grandfather."
+  - topic_id: 8b74ee3d-baed-7c4b-82d3-89bac8466cf5
+    difficulty: 2
+    stem: "Introducing a woman, Anil says, \"She is the wife of the only son of my mother.\" How is the woman related to Anil?"
+    options:
+      - { id: a, text: "Sister" }
+      - { id: b, text: "Wife" }
+      - { id: c, text: "Sister-in-law" }
+      - { id: d, text: "Mother" }
+    correct: b
+    explanation: "The only son of Anil's mother is Anil himself. So the woman is Anil's wife."
+  - topic_id: 8b74ee3d-baed-7c4b-82d3-89bac8466cf5
+    difficulty: 3
+    stem: "A is B's brother. C is A's father. D is C's brother. E is D's son. How is E related to B?"
+    options:
+      - { id: a, text: "Brother" }
+      - { id: b, text: "Nephew" }
+      - { id: c, text: "Cousin" }
+      - { id: d, text: "Uncle" }
+    correct: c
+    explanation: "C is the father of A and B. D is C's brother, so D is the paternal uncle of B. E is D's son, so E is B's cousin."
+  - topic_id: 8b74ee3d-baed-7c4b-82d3-89bac8466cf5
+    difficulty: 2
+    stem: "How is your mother's mother's only son related to you?"
+    options:
+      - { id: a, text: "Paternal uncle" }
+      - { id: b, text: "Cousin" }
+      - { id: c, text: "Grandfather" }
+      - { id: d, text: "Maternal uncle" }
+    correct: d
+    explanation: "Your mother's mother's only son is your mother's brother, so he is your maternal uncle."
+  - topic_id: 8b74ee3d-baed-7c4b-82d3-89bac8466cf5
+    difficulty: 3
+    stem: "Pointing to Rajan, Kavya says, \"He is the brother of the father of my son.\" How is Rajan related to Kavya?"
+    options:
+      - { id: a, text: "Brother-in-law" }
+      - { id: b, text: "Brother" }
+      - { id: c, text: "Uncle" }
+      - { id: d, text: "Cousin" }
+    correct: a
+    explanation: "The father of Kavya's son is her husband. Rajan is her husband's brother, which makes him her brother-in-law."
+  - topic_id: 8b74ee3d-baed-7c4b-82d3-89bac8466cf5
+    difficulty: 4
+    stem: "Pointing to a lady, a man says, \"Her son is my son's maternal uncle.\" How is the lady related to the man?"
+    options:
+      - { id: a, text: "Mother" }
+      - { id: b, text: "Sister" }
+      - { id: c, text: "Mother-in-law" }
+      - { id: d, text: "Wife" }
+    correct: c
+    explanation: "A child's maternal uncle is the brother of the child's mother. So the lady's son is the man's wife's brother, and the lady is the man's wife's mother, his mother-in-law."
+  - topic_id: 8b74ee3d-baed-7c4b-82d3-89bac8466cf5
+    difficulty: 2
+    stem: "A is the brother of B. B is the sister of C. C is the father of D. How is A related to D?"
+    options:
+      - { id: a, text: "Father" }
+      - { id: b, text: "Cousin" }
+      - { id: c, text: "Maternal uncle" }
+      - { id: d, text: "Paternal uncle" }
+    correct: d
+    explanation: "A, B and C are siblings. C is D's father, so A is the brother of D's father, the paternal uncle."
+  - topic_id: 8b74ee3d-baed-7c4b-82d3-89bac8466cf5
+    difficulty: 3
+    stem: "A man says, \"The son of my father's only daughter is related to me as ...\" Choose the correct relation."
+    options:
+      - { id: a, text: "Nephew" }
+      - { id: b, text: "Brother" }
+      - { id: c, text: "Cousin" }
+      - { id: d, text: "Son" }
+    correct: a
+    explanation: "The only daughter of the man's father is the man's sister. Her son is the man's nephew."
+  - topic_id: 8b74ee3d-baed-7c4b-82d3-89bac8466cf5
+    difficulty: 2
+    stem: "P is the brother of Q. Q is the sister of R. R is the mother of S. How is P related to S?"
+    options:
+      - { id: a, text: "Father" }
+      - { id: b, text: "Maternal uncle" }
+      - { id: c, text: "Paternal uncle" }
+      - { id: d, text: "Brother" }
+    correct: b
+    explanation: "P, Q and R are siblings. R is the mother of S, so P is the brother of S's mother, the maternal uncle."
+  - topic_id: 8b74ee3d-baed-7c4b-82d3-89bac8466cf5
+    difficulty: 3
+    stem: "Priya says, \"Amit is the son of my father's father's only son.\" How is Amit related to Priya?"
+    options:
+      - { id: a, text: "Cousin" }
+      - { id: b, text: "Uncle" }
+      - { id: c, text: "Brother" }
+      - { id: d, text: "Nephew" }
+    correct: c
+    explanation: "The only son of Priya's father's father is Priya's father. Amit is his son, so Amit is Priya's brother."
+  - topic_id: 14918be7-9b45-78c8-88d6-73499fbcd5f5
+    difficulty: 1
+    stem: "In a class of 40 students, Riya ranks 12th from the top. What is her rank from the bottom?"
+    options:
+      - { id: a, text: "29" }
+      - { id: b, text: "28" }
+      - { id: c, text: "27" }
+      - { id: d, text: "30" }
+    correct: a
+    explanation: "Rank from bottom = total − rank from top + 1 = 40 − 12 + 1 = 29."
+  - topic_id: 14918be7-9b45-78c8-88d6-73499fbcd5f5
+    difficulty: 2
+    stem: "Ram is 15th from the front and 20th from the back in a line. How many people are in the line?"
+    options:
+      - { id: a, text: "35" }
+      - { id: b, text: "34" }
+      - { id: c, text: "33" }
+      - { id: d, text: "36" }
+    correct: b
+    explanation: "Total = 15 + 20 − 1 = 34, because Ram is counted in both positions."
+  - topic_id: 14918be7-9b45-78c8-88d6-73499fbcd5f5
+    difficulty: 2
+    stem: "Rahul is 5th from the top and 24th from the bottom in a class. How many students are in the class?"
+    options:
+      - { id: a, text: "30" }
+      - { id: b, text: "29" }
+      - { id: c, text: "28" }
+      - { id: d, text: "27" }
+    correct: c
+    explanation: "Total = 5 + 24 − 1 = 28."
+  - topic_id: 14918be7-9b45-78c8-88d6-73499fbcd5f5
+    difficulty: 4
+    stem: "In a row, A is 10th from the left and B is 15th from the right. When they exchange places, A becomes 20th from the left. How many people are in the row?"
+    options:
+      - { id: a, text: "33" }
+      - { id: b, text: "35" }
+      - { id: c, text: "36" }
+      - { id: d, text: "34" }
+    correct: d
+    explanation: "After the exchange A stands where B stood, so B's old place is 20th from the left and 15th from the right. Total = 20 + 15 − 1 = 34."
+  - topic_id: 14918be7-9b45-78c8-88d6-73499fbcd5f5
+    difficulty: 2
+    stem: "A is taller than B, B is taller than C, and D is taller than A. Who is the shortest?"
+    options:
+      - { id: a, text: "C" }
+      - { id: b, text: "B" }
+      - { id: c, text: "A" }
+      - { id: d, text: "D" }
+    correct: a
+    explanation: "The order from tallest is D > A > B > C. So C is the shortest."
+  - topic_id: 14918be7-9b45-78c8-88d6-73499fbcd5f5
+    difficulty: 3
+    stem: "In a queue of 25 people, Sam is 8th from the front and Tom is 6th from the back. How many people stand between them?"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "11" }
+      - { id: c, text: "12" }
+      - { id: d, text: "13" }
+    correct: b
+    explanation: "Tom is 25 − 6 + 1 = 20th from the front. People between Sam (8th) and Tom (20th) = 20 − 8 − 1 = 11."
+  - topic_id: 14918be7-9b45-78c8-88d6-73499fbcd5f5
+    difficulty: 2
+    stem: "Which letter is the 7th letter to the right of the 12th letter from the left end of the English alphabet?"
+    options:
+      - { id: a, text: "R" }
+      - { id: b, text: "T" }
+      - { id: c, text: "S" }
+      - { id: d, text: "U" }
+    correct: c
+    explanation: "The 12th letter is L. Seven places to its right is the 19th letter, which is S."
+  - topic_id: 14918be7-9b45-78c8-88d6-73499fbcd5f5
+    difficulty: 3
+    stem: "How many pairs of letters in the word FOREST have as many letters between them in the word as there are between them in the English alphabet?"
+    options:
+      - { id: a, text: "0" }
+      - { id: b, text: "1" }
+      - { id: c, text: "2" }
+      - { id: d, text: "3" }
+    correct: b
+    explanation: "Checking every pair, only S and T qualify: they are next to each other in the word and in the alphabet. Pairs such as R and S have one letter (E) between them in the word but none in the alphabet."
+  - topic_id: 14918be7-9b45-78c8-88d6-73499fbcd5f5
+    difficulty: 3
+    stem: "Amit scored more than Bina but less than Chitra. Deepa scored less than Bina but more than Esha. Who has the second highest score?"
+    options:
+      - { id: a, text: "Chitra" }
+      - { id: b, text: "Bina" }
+      - { id: c, text: "Deepa" }
+      - { id: d, text: "Amit" }
+    correct: d
+    explanation: "The order from highest is Chitra > Amit > Bina > Deepa > Esha. Amit is second."
+  - topic_id: 14918be7-9b45-78c8-88d6-73499fbcd5f5
+    difficulty: 4
+    stem: "In a row, Ravi is 14th from the left and Hari is 18th from the right. Ravi is to the left of Hari and there are 5 people between them. How many people are in the row?"
+    options:
+      - { id: a, text: "36" }
+      - { id: b, text: "38" }
+      - { id: c, text: "37" }
+      - { id: d, text: "35" }
+    correct: c
+    explanation: "Hari is 14 + 5 + 1 = 20th from the left. Total = 20 + 18 − 1 = 37."
+  - topic_id: 14918be7-9b45-78c8-88d6-73499fbcd5f5
+    difficulty: 3
+    stem: "P is taller than Q but shorter than R. S is taller than R but shorter than T. Who is the third tallest of the five?"
+    options:
+      - { id: a, text: "S" }
+      - { id: b, text: "P" }
+      - { id: c, text: "R" }
+      - { id: d, text: "Q" }
+    correct: c
+    explanation: "The order from tallest is T > S > R > P > Q. The third tallest is R."
+  - topic_id: 14918be7-9b45-78c8-88d6-73499fbcd5f5
+    difficulty: 2
+    stem: "Among 30 children, Manu is 18th from the left end. What is his position from the right end?"
+    options:
+      - { id: a, text: "12" }
+      - { id: b, text: "13" }
+      - { id: c, text: "11" }
+      - { id: d, text: "14" }
+    correct: b
+    explanation: "Position from the right = 30 − 18 + 1 = 13."
+  - topic_id: 14918be7-9b45-78c8-88d6-73499fbcd5f5
+    difficulty: 3
+    stem: "In a class of 30, Meena ranks 7th from the top and Seema is 5 ranks below her. What is Seema's rank from the bottom?"
+    options:
+      - { id: a, text: "18" }
+      - { id: b, text: "17" }
+      - { id: c, text: "20" }
+      - { id: d, text: "19" }
+    correct: d
+    explanation: "Seema is 7 + 5 = 12th from the top. From the bottom she is 30 − 12 + 1 = 19th."
+  - topic_id: 14918be7-9b45-78c8-88d6-73499fbcd5f5
+    difficulty: 2
+    stem: "Arrange the words in dictionary order: Plant, Plan, Planet, Plane. Which word comes third?"
+    options:
+      - { id: a, text: "Plane" }
+      - { id: b, text: "Planet" }
+      - { id: c, text: "Plant" }
+      - { id: d, text: "Plan" }
+    correct: b
+    explanation: "The dictionary order is Plan, Plane, Planet, Plant. Planet is third."
+  - topic_id: f86ac21d-4c61-728d-8d34-fd35f1ba5746
+    difficulty: 2
+    stem: "Statements: All dogs are animals. All animals are living things. Which conclusion definitely follows?"
+    options:
+      - { id: a, text: "All dogs are living things." }
+      - { id: b, text: "All living things are dogs." }
+      - { id: c, text: "No dog is a living thing." }
+      - { id: d, text: "All animals are dogs." }
+    correct: a
+    explanation: "Dogs lie inside animals, and animals lie inside living things, so dogs lie inside living things."
+  - topic_id: f86ac21d-4c61-728d-8d34-fd35f1ba5746
+    difficulty: 2
+    stem: "Statements: Some pens are books. All books are papers. Which conclusion definitely follows?"
+    options:
+      - { id: a, text: "All pens are papers." }
+      - { id: b, text: "Some pens are papers." }
+      - { id: c, text: "No pen is a paper." }
+      - { id: d, text: "All papers are books." }
+    correct: b
+    explanation: "The pens that are books are also papers, because all books are papers. So some pens are papers."
+  - topic_id: f86ac21d-4c61-728d-8d34-fd35f1ba5746
+    difficulty: 3
+    stem: "Statements: No cat is a rat. All rats are mice. Which conclusion definitely follows?"
+    options:
+      - { id: a, text: "All mice are rats." }
+      - { id: b, text: "No cat is a mouse." }
+      - { id: c, text: "Some mice are not cats." }
+      - { id: d, text: "Some cats are mice." }
+    correct: c
+    explanation: "Rats are mice, and no rat is a cat. So those mice that are rats are not cats."
+  - topic_id: f86ac21d-4c61-728d-8d34-fd35f1ba5746
+    difficulty: 3
+    stem: "Statements: All roses are flowers. Some flowers are red. Which conclusion definitely follows?"
+    options:
+      - { id: a, text: "Some roses are red." }
+      - { id: b, text: "All flowers are roses." }
+      - { id: c, text: "No rose is red." }
+      - { id: d, text: "Some red things are flowers." }
+    correct: d
+    explanation: "\"Some flowers are red\" can be turned around to \"Some red things are flowers\". The other conclusions may be true but need not be."
+  - topic_id: f86ac21d-4c61-728d-8d34-fd35f1ba5746
+    difficulty: 2
+    stem: "Statements: All A are B. No B is C. Which conclusion definitely follows?"
+    options:
+      - { id: a, text: "No A is C." }
+      - { id: b, text: "Some A are C." }
+      - { id: c, text: "All C are A." }
+      - { id: d, text: "Some C are A." }
+    correct: a
+    explanation: "A lies entirely inside B and B has nothing in common with C, so A has nothing in common with C."
+  - topic_id: f86ac21d-4c61-728d-8d34-fd35f1ba5746
+    difficulty: 3
+    stem: "Statements: Some men are doctors. No doctor is a thief. Which conclusion definitely follows?"
+    options:
+      - { id: a, text: "All men are thieves." }
+      - { id: b, text: "Some men are not thieves." }
+      - { id: c, text: "No man is a doctor." }
+      - { id: d, text: "Some thieves are men." }
+    correct: b
+    explanation: "The men who are doctors are not thieves. So some men are not thieves."
+  - topic_id: f86ac21d-4c61-728d-8d34-fd35f1ba5746
+    difficulty: 2
+    stem: "Statements: All pencils are sticks. Some sticks are black. Which conclusion definitely follows?"
+    options:
+      - { id: a, text: "Some pencils are black." }
+      - { id: b, text: "All sticks are pencils." }
+      - { id: c, text: "No black thing is a pencil." }
+      - { id: d, text: "Some sticks are pencils." }
+    correct: d
+    explanation: "All pencils are sticks, so at least some sticks are pencils. The black sticks may or may not be pencils."
+  - topic_id: f86ac21d-4c61-728d-8d34-fd35f1ba5746
+    difficulty: 3
+    stem: "Statements: All students are readers. All readers are thinkers. No thinker is lazy. Which conclusion definitely follows?"
+    options:
+      - { id: a, text: "Some students are lazy." }
+      - { id: b, text: "No student is lazy." }
+      - { id: c, text: "All thinkers are students." }
+      - { id: d, text: "Some lazy people are readers." }
+    correct: b
+    explanation: "Students are readers and readers are thinkers, so students are thinkers. No thinker is lazy, so no student is lazy."
+  - topic_id: f86ac21d-4c61-728d-8d34-fd35f1ba5746
+    difficulty: 3
+    stem: "Statements: Some tables are chairs. All chairs are wooden. Which conclusion definitely follows?"
+    options:
+      - { id: a, text: "All tables are wooden." }
+      - { id: b, text: "Some wooden things are tables." }
+      - { id: c, text: "No chair is a table." }
+      - { id: d, text: "All wooden things are chairs." }
+    correct: b
+    explanation: "The tables that are chairs are wooden. So some wooden things are tables."
+  - topic_id: f86ac21d-4c61-728d-8d34-fd35f1ba5746
+    difficulty: 3
+    stem: "Statements: No P is Q. All Q are R. Which conclusion definitely follows?"
+    options:
+      - { id: a, text: "All R are P." }
+      - { id: b, text: "No R is P." }
+      - { id: c, text: "Some R are not P." }
+      - { id: d, text: "Some P are R." }
+    correct: c
+    explanation: "Q is inside R and has no overlap with P. So the part of R that is Q is not P, which means some R are not P."
+  - topic_id: f86ac21d-4c61-728d-8d34-fd35f1ba5746
+    difficulty: 4
+    stem: "Statements: Some A are B. All B are C. No C is D. Which conclusion definitely follows?"
+    options:
+      - { id: a, text: "All A are D." }
+      - { id: b, text: "Some D are B." }
+      - { id: c, text: "No A is C." }
+      - { id: d, text: "Some A are not D." }
+    correct: d
+    explanation: "The A that are B are also C, and no C is D. So those A are not D, and some A are not D."
+  - topic_id: f86ac21d-4c61-728d-8d34-fd35f1ba5746
+    difficulty: 3
+    stem: "Statements: All metals are conductors. No conductor is an insulator. Which conclusion definitely follows?"
+    options:
+      - { id: a, text: "Some metals are insulators." }
+      - { id: b, text: "No metal is an insulator." }
+      - { id: c, text: "All insulators are metals." }
+      - { id: d, text: "Some insulators are metals." }
+    correct: b
+    explanation: "Metals lie inside conductors, and conductors have nothing in common with insulators. So no metal is an insulator."
+  - topic_id: f86ac21d-4c61-728d-8d34-fd35f1ba5746
+    difficulty: 4
+    stem: "Statements: No A is B. No B is C. Which conclusion definitely follows?"
+    options:
+      - { id: a, text: "No A is C." }
+      - { id: b, text: "Some A are C." }
+      - { id: c, text: "No B is A." }
+      - { id: d, text: "All C are A." }
+    correct: c
+    explanation: "\"No A is B\" can be turned around to \"No B is A\". Nothing definite can be said about A and C, because two negatives do not link them."
+  - topic_id: f86ac21d-4c61-728d-8d34-fd35f1ba5746
+    difficulty: 3
+    stem: "Statements: Some doctors are teachers. All teachers are writers. Some writers are poets. Which conclusion definitely follows?"
+    options:
+      - { id: a, text: "Some doctors are poets." }
+      - { id: b, text: "Some doctors are writers." }
+      - { id: c, text: "All writers are teachers." }
+      - { id: d, text: "No poet is a teacher." }
+    correct: b
+    explanation: "The doctors who are teachers are also writers. The link to poets is not certain, because the writers who are poets may not be teachers."
+  - topic_id: f0d43071-b33f-7cb7-8ce0-5b7c487181bc
+    difficulty: 1
+    stem: "Which description best shows the relationship among Dog, Cat and Animal?"
+    options:
+      - { id: a, text: "Two separate circles inside a larger circle" }
+      - { id: b, text: "Three separate circles" }
+      - { id: c, text: "Two overlapping circles inside a larger circle" }
+      - { id: d, text: "Three circles, each inside the next" }
+    correct: a
+    explanation: "Dogs and cats are different animals, so their circles do not touch. Both lie inside the larger circle of animals."
+  - topic_id: f0d43071-b33f-7cb7-8ce0-5b7c487181bc
+    difficulty: 2
+    stem: "Which description best shows the relationship among Second, Minute and Hour?"
+    options:
+      - { id: a, text: "Three separate circles" }
+      - { id: b, text: "Three circles, each inside the next" }
+      - { id: c, text: "Three circles overlapping each other" }
+      - { id: d, text: "Two circles inside a third" }
+    correct: b
+    explanation: "A second is a part of a minute, and a minute is a part of an hour. So the circles nest one inside the next."
+  - topic_id: f0d43071-b33f-7cb7-8ce0-5b7c487181bc
+    difficulty: 3
+    stem: "Which description best shows the relationship among Females, Mothers and Sisters?"
+    options:
+      - { id: a, text: "Two separate circles inside a larger circle" }
+      - { id: b, text: "Three separate circles" }
+      - { id: c, text: "Two overlapping circles inside a larger circle" }
+      - { id: d, text: "Three circles, each inside the next" }
+    correct: c
+    explanation: "Mothers and sisters are both females. A woman can be both a mother and a sister, so the two circles overlap inside the circle of females."
+  - topic_id: f0d43071-b33f-7cb7-8ce0-5b7c487181bc
+    difficulty: 2
+    stem: "In a class of 40 students, 25 like tea, 20 like coffee and 5 like neither. How many like both?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "15" }
+      - { id: c, text: "20" }
+      - { id: d, text: "10" }
+    correct: d
+    explanation: "Students liking at least one drink = 40 − 5 = 35. Both = 25 + 20 − 35 = 10."
+  - topic_id: f0d43071-b33f-7cb7-8ce0-5b7c487181bc
+    difficulty: 2
+    stem: "In a group of 100 people, 60 speak Tamil and 45 speak Hindi. Everyone speaks at least one of the two. How many speak both?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "10" }
+      - { id: c, text: "15" }
+      - { id: d, text: "25" }
+    correct: a
+    explanation: "Both = 60 + 45 − 100 = 5."
+  - topic_id: f0d43071-b33f-7cb7-8ce0-5b7c487181bc
+    difficulty: 2
+    stem: "Of 50 students, 30 play cricket, 25 play football and 10 play both. How many play neither game?"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "5" }
+      - { id: c, text: "15" }
+      - { id: d, text: "0" }
+    correct: b
+    explanation: "Playing at least one game = 30 + 25 − 10 = 45. Neither = 50 − 45 = 5."
+  - topic_id: f0d43071-b33f-7cb7-8ce0-5b7c487181bc
+    difficulty: 2
+    stem: "In a class of 60, 35 take Maths, 28 take Science and 12 take both. How many take only Maths?"
+    options:
+      - { id: a, text: "12" }
+      - { id: b, text: "16" }
+      - { id: c, text: "23" }
+      - { id: d, text: "35" }
+    correct: c
+    explanation: "Only Maths = Maths − both = 35 − 12 = 23."
+  - topic_id: f0d43071-b33f-7cb7-8ce0-5b7c487181bc
+    difficulty: 3
+    stem: "Among 70 people, 40 read newspaper A, 30 read newspaper B and 15 read both. How many read exactly one of the two newspapers?"
+    options:
+      - { id: a, text: "55" }
+      - { id: b, text: "25" }
+      - { id: c, text: "45" }
+      - { id: d, text: "40" }
+    correct: d
+    explanation: "Only A = 40 − 15 = 25 and only B = 30 − 15 = 15. Exactly one = 25 + 15 = 40."
+  - topic_id: f0d43071-b33f-7cb7-8ce0-5b7c487181bc
+    difficulty: 3
+    stem: "Of 80 students, 50 like Maths, 40 like Physics and 20 like both. How many like only Physics?"
+    options:
+      - { id: a, text: "20" }
+      - { id: b, text: "30" }
+      - { id: c, text: "40" }
+      - { id: d, text: "10" }
+    correct: a
+    explanation: "Only Physics = Physics − both = 40 − 20 = 20."
+  - topic_id: f0d43071-b33f-7cb7-8ce0-5b7c487181bc
+    difficulty: 4
+    stem: "In a survey of 100 people, 40 drink tea, 30 drink coffee and 20 drink milk. 10 drink tea and coffee, 5 drink tea and milk, 5 drink coffee and milk, and 2 drink all three. How many drink at least one of the three?"
+    options:
+      - { id: a, text: "72" }
+      - { id: b, text: "70" }
+      - { id: c, text: "80" }
+      - { id: d, text: "68" }
+    correct: a
+    explanation: "Use inclusion–exclusion: 40 + 30 + 20 − 10 − 5 − 5 + 2 = 72."
+  - topic_id: f0d43071-b33f-7cb7-8ce0-5b7c487181bc
+    difficulty: 3
+    stem: "In a class of 45, 28 can swim, 25 can cycle and 8 can do neither. How many can do both?"
+    options:
+      - { id: a, text: "12" }
+      - { id: b, text: "16" }
+      - { id: c, text: "20" }
+      - { id: d, text: "8" }
+    correct: b
+    explanation: "At least one skill = 45 − 8 = 37. Both = 28 + 25 − 37 = 16."
+  - topic_id: f0d43071-b33f-7cb7-8ce0-5b7c487181bc
+    difficulty: 3
+    stem: "Of 120 employees, 75 know English, 60 know Hindi and 25 know both. How many know neither?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "15" }
+      - { id: c, text: "10" }
+      - { id: d, text: "20" }
+    correct: c
+    explanation: "At least one language = 75 + 60 − 25 = 110. Neither = 120 − 110 = 10."
+  - topic_id: f0d43071-b33f-7cb7-8ce0-5b7c487181bc
+    difficulty: 3
+    stem: "In a group, 35 people own a bicycle, 28 own a scooter, 12 own both and 10 own neither. How many people are in the group?"
+    options:
+      - { id: a, text: "61" }
+      - { id: b, text: "63" }
+      - { id: c, text: "73" }
+      - { id: d, text: "51" }
+    correct: a
+    explanation: "Owning at least one = 35 + 28 − 12 = 51. Total = 51 + 10 = 61."
+  - topic_id: 9fbfdda3-c16c-713b-8e61-996366a821d7
+    difficulty: 2
+    stem: "Statement: Regular exercise improves health. Ravi exercises regularly. Which conclusion is most reasonable?"
+    options:
+      - { id: a, text: "Ravi never falls ill." }
+      - { id: b, text: "Ravi's health is likely to improve." }
+      - { id: c, text: "Everyone who is healthy exercises." }
+      - { id: d, text: "Exercise cures every disease." }
+    correct: b
+    explanation: "The statement links exercise with better health, so Ravi's health is likely to improve. The other options claim far more than the statement says."
+  - topic_id: 9fbfdda3-c16c-713b-8e61-996366a821d7
+    difficulty: 2
+    stem: "Statement: No student of the school is allowed to bring a mobile phone. Ajay is a student of the school. Which conclusion follows?"
+    options:
+      - { id: a, text: "Ajay owns a mobile phone." }
+      - { id: b, text: "All schools ban mobile phones." }
+      - { id: c, text: "Ajay is not allowed to bring a mobile phone." }
+      - { id: d, text: "Teachers may not bring mobile phones." }
+    correct: c
+    explanation: "Ajay is a student of the school, and no student of the school may bring a phone. So Ajay may not bring one."
+  - topic_id: 9fbfdda3-c16c-713b-8e61-996366a821d7
+    difficulty: 3
+    stem: "Statement: A city has banned plastic bags thinner than 50 microns. Which assumption is implicit in this decision?"
+    options:
+      - { id: a, text: "All residents will obey the rule." }
+      - { id: b, text: "Paper bags are always cheaper." }
+      - { id: c, text: "Very thin plastic bags cause problems for the environment." }
+      - { id: d, text: "Plastic has no use at all." }
+    correct: c
+    explanation: "A ban is based on the belief that the banned item does harm. The other options are not needed for the decision to make sense."
+  - topic_id: 9fbfdda3-c16c-713b-8e61-996366a821d7
+    difficulty: 3
+    stem: "Statement: Many road accidents happen because of overspeeding. Which course of action is most suitable?"
+    options:
+      - { id: a, text: "All vehicles should be banned." }
+      - { id: b, text: "Nothing can be done about accidents." }
+      - { id: c, text: "Roads should be closed after sunset." }
+      - { id: d, text: "Speed limits should be enforced with penalties." }
+    correct: d
+    explanation: "The problem is overspeeding, so enforcing limits with penalties addresses it directly. The other options are extreme or give up."
+  - topic_id: 9fbfdda3-c16c-713b-8e61-996366a821d7
+    difficulty: 2
+    stem: "Statement: All members of the club are graduates. Meera is not a graduate. Which conclusion follows?"
+    options:
+      - { id: a, text: "Meera is not a member of the club." }
+      - { id: b, text: "Meera is a member of the club." }
+      - { id: c, text: "Meera will become a graduate." }
+      - { id: d, text: "No graduate is a member of the club." }
+    correct: a
+    explanation: "Every member is a graduate. Meera is not a graduate, so she cannot be a member."
+  - topic_id: 9fbfdda3-c16c-713b-8e61-996366a821d7
+    difficulty: 3
+    stem: "Statements: If it rains heavily, the match will be cancelled. The match was not cancelled. Which conclusion follows?"
+    options:
+      - { id: a, text: "It rained lightly." }
+      - { id: b, text: "It did not rain heavily." }
+      - { id: c, text: "It rained all day." }
+      - { id: d, text: "The match was moved indoors." }
+    correct: b
+    explanation: "Heavy rain would have led to cancellation. The match was not cancelled, so there was no heavy rain."
+  - topic_id: 9fbfdda3-c16c-713b-8e61-996366a821d7
+    difficulty: 4
+    stem: "Statements: If it rains heavily, the match will be cancelled. The match was cancelled. Which conclusion is valid?"
+    options:
+      - { id: a, text: "It must have rained heavily." }
+      - { id: b, text: "The match may have been cancelled for some other reason." }
+      - { id: c, text: "It will rain tomorrow." }
+      - { id: d, text: "The match will never be played." }
+    correct: b
+    explanation: "Heavy rain is enough to cancel the match, but it is not the only possible cause. So we cannot be sure the rain was the reason."
+  - topic_id: 9fbfdda3-c16c-713b-8e61-996366a821d7
+    difficulty: 3
+    stem: "Statement: A seminar on stress management will be held in an office on Friday. Which assumption is implicit?"
+    options:
+      - { id: a, text: "Every employee is under stress." }
+      - { id: b, text: "A seminar cures stress forever." }
+      - { id: c, text: "Some employees may feel stress and can benefit from the seminar." }
+      - { id: d, text: "Only managers will attend." }
+    correct: c
+    explanation: "Holding a seminar assumes that some people need it and can gain from it. It does not assume that everyone is stressed or that the cure is permanent."
+  - topic_id: 9fbfdda3-c16c-713b-8e61-996366a821d7
+    difficulty: 3
+    stem: "Statement: A notice says, \"Students must wear helmets while riding to school.\" Which assumption is implicit?"
+    options:
+      - { id: a, text: "Helmets reduce the risk of head injury to riders." }
+      - { id: b, text: "All students ride to school." }
+      - { id: c, text: "Helmets are free of cost." }
+      - { id: d, text: "Accidents never happen on the way to school." }
+    correct: a
+    explanation: "A rule requiring helmets rests on the belief that helmets protect riders. The notice only applies to students who ride, so it does not assume everyone does."
+  - topic_id: 9fbfdda3-c16c-713b-8e61-996366a821d7
+    difficulty: 4
+    stem: "Question: Should smoking be banned in public places? Which of the following is the strongest argument?"
+    options:
+      - { id: a, text: "No, because smokers will feel upset." }
+      - { id: b, text: "Yes, because smoking looks ugly." }
+      - { id: c, text: "Yes, because passive smoke harms the health of people who do not smoke." }
+      - { id: d, text: "No, because films often show smoking." }
+    correct: c
+    explanation: "A strong argument gives a relevant, serious reason. Harm to non-smokers directly supports a ban; feelings and looks do not carry the same weight."
+  - topic_id: 9fbfdda3-c16c-713b-8e61-996366a821d7
+    difficulty: 2
+    stem: "Statement: Only those who have a valid ticket may enter the stadium. Anil entered the stadium. Which conclusion must be true?"
+    options:
+      - { id: a, text: "Anil bought the ticket himself." }
+      - { id: b, text: "Anil is a player." }
+      - { id: c, text: "The stadium was empty." }
+      - { id: d, text: "Anil had a valid ticket." }
+    correct: d
+    explanation: "Entry is allowed only with a valid ticket, so anyone who entered must have had one. The statement does not tell who bought it."
+  - topic_id: 9fbfdda3-c16c-713b-8e61-996366a821d7
+    difficulty: 3
+    stem: "Statements: All members of the committee attended the meeting. Rita attended the meeting. Which conclusion follows?"
+    options:
+      - { id: a, text: "Rita is a member of the committee." }
+      - { id: b, text: "Rita is not a member of the committee." }
+      - { id: c, text: "Rita may or may not be a member of the committee." }
+      - { id: d, text: "Only Rita attended the meeting." }
+    correct: c
+    explanation: "Members attended, but non-members may have attended too. So Rita's membership cannot be decided."
+  - topic_id: 9fbfdda3-c16c-713b-8e61-996366a821d7
+    difficulty: 3
+    stem: "Statement: The price of onions rose sharply after heavy rain damaged crops in the growing regions. Which inference is most reasonable?"
+    options:
+      - { id: a, text: "Onions are not grown in India." }
+      - { id: b, text: "The prices of all goods rose." }
+      - { id: c, text: "Farmers earned higher profits for certain." }
+      - { id: d, text: "Crop damage from rain probably reduced the supply of onions." }
+    correct: d
+    explanation: "Damaged crops mean fewer onions reach the market, and lower supply tends to raise prices. The other options go beyond the statement."
+  - topic_id: 9fbfdda3-c16c-713b-8e61-996366a821d7
+    difficulty: 3
+    stem: "Statement: Some people who exercise daily also eat healthy food. Which conclusion follows?"
+    options:
+      - { id: a, text: "All people who exercise eat healthy food." }
+      - { id: b, text: "Some people who eat healthy food exercise daily." }
+      - { id: c, text: "No one who exercises eats junk food." }
+      - { id: d, text: "People who eat healthy food never exercise." }
+    correct: b
+    explanation: "The overlap between exercisers and healthy eaters works both ways, so some healthy eaters exercise daily. The other options say more or the opposite."

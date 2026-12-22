@@ -1,0 +1,787 @@
+set: r25-tamil-nadu-b1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: a8f88476-8857-7570-823c-9c0b7f749277
+    difficulty: 2
+    stem: "In which year was Madras State renamed Tamil Nadu?"
+    options:
+      - { id: a, text: "1956" }
+      - { id: b, text: "1969" }
+      - { id: c, text: "1967" }
+      - { id: d, text: "1971" }
+    correct: b
+    explanation: "Madras State was renamed Tamil Nadu in January 1969. The year 1956 was the States Reorganisation."
+  - topic_id: a8f88476-8857-7570-823c-9c0b7f749277
+    difficulty: 1
+    stem: "Which bird is the State bird of Tamil Nadu?"
+    options:
+      - { id: a, text: "Indian peacock" }
+      - { id: b, text: "Koel" }
+      - { id: c, text: "Emerald dove" }
+      - { id: d, text: "Sarus crane" }
+    correct: c
+    explanation: "The emerald dove is the State bird of Tamil Nadu. The peacock is the national bird."
+  - topic_id: a8f88476-8857-7570-823c-9c0b7f749277
+    difficulty: 2
+    stem: "Which animal is the State animal of Tamil Nadu?"
+    options:
+      - { id: a, text: "Nilgiri tahr" }
+      - { id: b, text: "Asian elephant" }
+      - { id: c, text: "Bengal tiger" }
+      - { id: d, text: "Lion-tailed macaque" }
+    correct: a
+    explanation: "The Nilgiri tahr, a mountain goat of the Western Ghats, is the State animal."
+  - topic_id: a8f88476-8857-7570-823c-9c0b7f749277
+    difficulty: 2
+    stem: "Which tree is the State tree of Tamil Nadu?"
+    options:
+      - { id: a, text: "Neem" }
+      - { id: b, text: "Banyan" }
+      - { id: c, text: "Mango" }
+      - { id: d, text: "Palmyra" }
+    correct: d
+    explanation: "The palmyra palm is the State tree of Tamil Nadu."
+  - topic_id: a8f88476-8857-7570-823c-9c0b7f749277
+    difficulty: 3
+    stem: "How many Lok Sabha constituencies does Tamil Nadu have?"
+    options:
+      - { id: a, text: "32" }
+      - { id: b, text: "39" }
+      - { id: c, text: "42" }
+      - { id: d, text: "48" }
+    correct: b
+    explanation: "Tamil Nadu sends 39 members to the Lok Sabha."
+  - topic_id: a8f88476-8857-7570-823c-9c0b7f749277
+    difficulty: 1
+    stem: "Which classical dance form is the State dance of Tamil Nadu?"
+    options:
+      - { id: a, text: "Kathak" }
+      - { id: b, text: "Kuchipudi" }
+      - { id: c, text: "Bharatanatyam" }
+      - { id: d, text: "Odissi" }
+    correct: c
+    explanation: "Bharatanatyam originated in Tamil Nadu and is its State dance."
+  - topic_id: 93fc2214-7ac6-726f-8f5f-925a11d895a5
+    difficulty: 2
+    stem: "Tamil Nadu receives most of its annual rainfall from which monsoon?"
+    options:
+      - { id: a, text: "Southwest monsoon" }
+      - { id: b, text: "Northeast monsoon" }
+      - { id: c, text: "Western disturbance" }
+      - { id: d, text: "Pre-monsoon showers" }
+    correct: b
+    explanation: "Tamil Nadu lies in the rain shadow of the Western Ghats in the southwest monsoon, so the October to December northeast monsoon gives most of its rain."
+  - topic_id: 93fc2214-7ac6-726f-8f5f-925a11d895a5
+    difficulty: 1
+    stem: "Which water body separates Tamil Nadu from Sri Lanka?"
+    options:
+      - { id: a, text: "Gulf of Khambhat" }
+      - { id: b, text: "Gulf of Kachchh" }
+      - { id: c, text: "Palk Strait" }
+      - { id: d, text: "Ten Degree Channel" }
+    correct: c
+    explanation: "The Palk Strait lies between Tamil Nadu and Sri Lanka."
+  - topic_id: 93fc2214-7ac6-726f-8f5f-925a11d895a5
+    difficulty: 3
+    stem: "The Mettur Dam in Tamil Nadu is built across which river?"
+    options:
+      - { id: a, text: "Vaigai" }
+      - { id: b, text: "Bhavani" }
+      - { id: c, text: "Thamirabarani" }
+      - { id: d, text: "Kaveri" }
+    correct: d
+    explanation: "Mettur Dam, in Salem district, is built across the Kaveri and feeds the Kaveri delta."
+  - topic_id: 93fc2214-7ac6-726f-8f5f-925a11d895a5
+    difficulty: 3
+    stem: "Which gap in the Western Ghats links Tamil Nadu with Kerala and eases the movement of roads and rails?"
+    options:
+      - { id: a, text: "Palghat Gap" }
+      - { id: b, text: "Thal Ghat" }
+      - { id: c, text: "Bhor Ghat" }
+      - { id: d, text: "Khyber Pass" }
+    correct: a
+    explanation: "The Palghat (Palakkad) Gap is a break in the Western Ghats between Coimbatore and Palakkad. Thal and Bhor Ghats are in Maharashtra."
+  - topic_id: 93fc2214-7ac6-726f-8f5f-925a11d895a5
+    difficulty: 2
+    stem: "The eastern coastal plain of Tamil Nadu is known as the"
+    options:
+      - { id: a, text: "Konkan Coast" }
+      - { id: b, text: "Malabar Coast" }
+      - { id: c, text: "Northern Circars" }
+      - { id: d, text: "Coromandel Coast" }
+    correct: d
+    explanation: "The southeastern coast of India, including Tamil Nadu, is the Coromandel Coast. Konkan and Malabar are on the west."
+  - topic_id: 93fc2214-7ac6-726f-8f5f-925a11d895a5
+    difficulty: 4
+    stem: "The Nilgiri Hills are the meeting point of which two ranges?"
+    options:
+      - { id: a, text: "Aravallis and Vindhyas" }
+      - { id: b, text: "Western Ghats and Eastern Ghats" }
+      - { id: c, text: "Satpuras and Western Ghats" }
+      - { id: d, text: "Eastern Ghats and Vindhyas" }
+    correct: b
+    explanation: "The Western Ghats and the Eastern Ghats converge at the Nilgiri Hills."
+  - topic_id: 3e01540b-c809-7673-8526-d360df67d26d
+    difficulty: 2
+    stem: "The Brihadisvara Temple at Thanjavur was built by"
+    options:
+      - { id: a, text: "Rajaraja I" }
+      - { id: b, text: "Rajendra I" }
+      - { id: c, text: "Karikala" }
+      - { id: d, text: "Narasimhavarman II" }
+    correct: a
+    explanation: "Rajaraja I of the Cholas built the Brihadisvara Temple, completed around 1010 CE."
+  - topic_id: 3e01540b-c809-7673-8526-d360df67d26d
+    difficulty: 3
+    stem: "The Kallanai (Grand Anicut) across the Kaveri is attributed to which early Chola king?"
+    options:
+      - { id: a, text: "Vijayalaya" }
+      - { id: b, text: "Karikala" }
+      - { id: c, text: "Aditya I" }
+      - { id: d, text: "Kulothunga I" }
+    correct: b
+    explanation: "Tradition credits Karikala Chola with the Kallanai, one of the oldest water-regulation structures still in use."
+  - topic_id: 3e01540b-c809-7673-8526-d360df67d26d
+    difficulty: 4
+    stem: "The Uttaramerur inscriptions are famous for describing"
+    options:
+      - { id: a, text: "Pandya naval expeditions" }
+      - { id: b, text: "Pallava tax rates" }
+      - { id: c, text: "Village assembly elections under the Cholas" }
+      - { id: d, text: "Sangam poets" }
+    correct: c
+    explanation: "Chola inscriptions at Uttaramerur (Parantaka I's time) record rules for electing village assembly members by lot."
+  - topic_id: 3e01540b-c809-7673-8526-d360df67d26d
+    difficulty: 3
+    stem: "Gangaikonda Cholapuram was made the capital by which king?"
+    options:
+      - { id: a, text: "Rajaraja I" }
+      - { id: b, text: "Rajadhiraja" }
+      - { id: c, text: "Kulothunga III" }
+      - { id: d, text: "Rajendra I" }
+    correct: d
+    explanation: "Rajendra I founded Gangaikonda Cholapuram after his campaign to the Ganga."
+  - topic_id: 3e01540b-c809-7673-8526-d360df67d26d
+    difficulty: 2
+    stem: "The Shore Temple at Mamallapuram was built under which dynasty?"
+    options:
+      - { id: a, text: "Pallava" }
+      - { id: b, text: "Chola" }
+      - { id: c, text: "Pandya" }
+      - { id: d, text: "Chera" }
+    correct: a
+    explanation: "The Shore Temple was built in the Pallava period, during Narasimhavarman II (Rajasimha)."
+  - topic_id: 3e01540b-c809-7673-8526-d360df67d26d
+    difficulty: 2
+    stem: "Which city was the traditional capital of the Pandyas?"
+    options:
+      - { id: a, text: "Madurai" }
+      - { id: b, text: "Kanchipuram" }
+      - { id: c, text: "Uraiyur" }
+      - { id: d, text: "Vanji" }
+    correct: a
+    explanation: "Madurai, on the Vaigai, was the Pandya capital. Kanchipuram was Pallava; Uraiyur was early Chola."
+  - topic_id: 18a705a3-c505-799a-86ea-6c03b8cdc46d
+    difficulty: 1
+    stem: "How many couplets (kurals) does the Thirukkural contain?"
+    options:
+      - { id: a, text: "1,000" }
+      - { id: b, text: "1,200" }
+      - { id: c, text: "1,330" }
+      - { id: d, text: "1,500" }
+    correct: c
+    explanation: "The Thirukkural has 1,330 couplets in 133 chapters of ten couplets each."
+  - topic_id: 18a705a3-c505-799a-86ea-6c03b8cdc46d
+    difficulty: 2
+    stem: "How many chapters (adhikarams) are there in the Thirukkural?"
+    options:
+      - { id: a, text: "108" }
+      - { id: b, text: "133" }
+      - { id: c, text: "100" }
+      - { id: d, text: "150" }
+    correct: b
+    explanation: "1,330 couplets at ten per chapter gives 133 chapters."
+  - topic_id: 18a705a3-c505-799a-86ea-6c03b8cdc46d
+    difficulty: 3
+    stem: "How many chapters does the second book, Porul, contain?"
+    options:
+      - { id: a, text: "38" }
+      - { id: b, text: "25" }
+      - { id: c, text: "70" }
+      - { id: d, text: "63" }
+    correct: c
+    explanation: "Aram has 38 chapters, Porul has 70 and Inbam (Kamattupal) has 25, which total 133."
+  - topic_id: 18a705a3-c505-799a-86ea-6c03b8cdc46d
+    difficulty: 3
+    stem: "The Thirukkural belongs to which group of Sangam-period works?"
+    options:
+      - { id: a, text: "Pathinenkilkanakku" }
+      - { id: b, text: "Pathupattu" }
+      - { id: c, text: "Ettuthogai" }
+      - { id: d, text: "Five Great Epics" }
+    correct: a
+    explanation: "The Thirukkural is the best-known of the eighteen minor works, the Pathinenkilkanakku."
+  - topic_id: 18a705a3-c505-799a-86ea-6c03b8cdc46d
+    difficulty: 2
+    stem: "The statue of Thiruvalluvar at Kanyakumari is how tall (statue with pedestal)?"
+    options:
+      - { id: a, text: "95 feet" }
+      - { id: b, text: "108 feet" }
+      - { id: c, text: "120 feet" }
+      - { id: d, text: "133 feet" }
+    correct: d
+    explanation: "The statue is 133 feet tall, matching the 133 chapters of the Kural."
+  - topic_id: 18a705a3-c505-799a-86ea-6c03b8cdc46d
+    difficulty: 2
+    stem: "The third book of the Thirukkural, on love, is called"
+    options:
+      - { id: a, text: "Aratthuppal" }
+      - { id: b, text: "Porutpal" }
+      - { id: c, text: "Veettuppal" }
+      - { id: d, text: "Kamattuppal" }
+    correct: d
+    explanation: "The three books are Aratthuppal (virtue), Porutpal (wealth and polity) and Kamattuppal (love)."
+  - topic_id: 2f6eaa81-9ab0-71a6-8d6b-39278aade8eb
+    difficulty: 2
+    stem: "The Vaikom Satyagraha of 1924 is linked with which Tamil leader?"
+    options:
+      - { id: a, text: "Periyar E. V. Ramasamy" }
+      - { id: b, text: "C. N. Annadurai" }
+      - { id: c, text: "Rajaji" }
+      - { id: d, text: "Kamaraj" }
+    correct: a
+    explanation: "Periyar joined the Vaikom agitation for temple-road entry for oppressed castes and was known as the Vaikom Hero."
+  - topic_id: 2f6eaa81-9ab0-71a6-8d6b-39278aade8eb
+    difficulty: 2
+    stem: "In which year did Periyar start the Self-Respect Movement?"
+    options:
+      - { id: a, text: "1916" }
+      - { id: b, text: "1925" }
+      - { id: c, text: "1944" }
+      - { id: d, text: "1949" }
+    correct: b
+    explanation: "The Self-Respect Movement began in 1925. The Justice Party was 1916 and the Dravidar Kazhagam 1944."
+  - topic_id: 2f6eaa81-9ab0-71a6-8d6b-39278aade8eb
+    difficulty: 3
+    stem: "Ramalinga Adigal (Vallalar) set up his Sathya Gnana Sabha at"
+    options:
+      - { id: a, text: "Chidambaram" }
+      - { id: b, text: "Madurai" }
+      - { id: c, text: "Vadalur" }
+      - { id: d, text: "Kanchipuram" }
+    correct: c
+    explanation: "Vallalar founded the Samarasa Suddha Sanmarga Sangam and the Sathya Gnana Sabha at Vadalur, preaching compassion for all living beings."
+  - topic_id: 2f6eaa81-9ab0-71a6-8d6b-39278aade8eb
+    difficulty: 4
+    stem: "Iyothee Thass, an early Tamil social reformer, is known for reviving"
+    options:
+      - { id: a, text: "Jainism" }
+      - { id: b, text: "Christianity" }
+      - { id: c, text: "Islam" }
+      - { id: d, text: "Buddhism, as a path against caste" }
+    correct: d
+    explanation: "Iyothee Thass led a Tamil Buddhist revival and founded the Sakya Buddhist Society to oppose caste."
+  - topic_id: 2f6eaa81-9ab0-71a6-8d6b-39278aade8eb
+    difficulty: 3
+    stem: "Who became the first woman member of a legislature in British India, in the Madras Legislative Council?"
+    options:
+      - { id: a, text: "Muthulakshmi Reddi" }
+      - { id: b, text: "Sarojini Naidu" }
+      - { id: c, text: "Annie Besant" }
+      - { id: d, text: "Rukmini Lakshmipathi" }
+    correct: a
+    explanation: "Dr. Muthulakshmi Reddi was nominated to the Madras Legislative Council in 1927 and campaigned against the devadasi system."
+  - topic_id: 2f6eaa81-9ab0-71a6-8d6b-39278aade8eb
+    difficulty: 4
+    stem: "Vaikunda Swamy (Ayya Vaikundar) founded which movement among the Nadars of the south?"
+    options:
+      - { id: a, text: "Ayya Vazhi (Samathuva Sangam)" }
+      - { id: b, text: "Brahmo Samaj" }
+      - { id: c, text: "Arya Samaj" }
+      - { id: d, text: "Theosophical Society" }
+    correct: a
+    explanation: "Vaikunda Swamy founded Samathuva Sangam in the 1830s, preaching equality and giving rise to Ayya Vazhi."
+  - topic_id: 169cb874-5435-7dea-85fc-e2a953a2401f
+    difficulty: 2
+    stem: "The three-tier panchayat system in Tamil Nadu consists of village panchayat, panchayat union and"
+    options:
+      - { id: a, text: "Taluk board" }
+      - { id: b, text: "Zila (district) panchayat" }
+      - { id: c, text: "Municipal corporation" }
+      - { id: d, text: "Cantonment board" }
+    correct: b
+    explanation: "The three tiers are the village panchayat, the panchayat union (block) and the district panchayat."
+  - topic_id: 169cb874-5435-7dea-85fc-e2a953a2401f
+    difficulty: 3
+    stem: "Which Part of the Constitution deals with the Panchayats?"
+    options:
+      - { id: a, text: "Part VIII" }
+      - { id: b, text: "Part IX" }
+      - { id: c, text: "Part IXA" }
+      - { id: d, text: "Part X" }
+    correct: b
+    explanation: "The 73rd Amendment (1992) inserted Part IX on Panchayats. Part IXA (74th Amendment) covers Municipalities."
+  - topic_id: 169cb874-5435-7dea-85fc-e2a953a2401f
+    difficulty: 2
+    stem: "Who is the head of the State civil service and the Secretariat administration?"
+    options:
+      - { id: a, text: "Governor" }
+      - { id: b, text: "Advocate General" }
+      - { id: c, text: "Chief Secretary" }
+      - { id: d, text: "Speaker" }
+    correct: c
+    explanation: "The Chief Secretary is the senior-most civil servant and heads the Secretariat. The Governor is the constitutional head of the State."
+  - topic_id: 169cb874-5435-7dea-85fc-e2a953a2401f
+    difficulty: 3
+    stem: "Under MGNREGA, how many days of guaranteed wage employment can a rural household demand in a year?"
+    options:
+      - { id: a, text: "60" }
+      - { id: b, text: "90" }
+      - { id: c, text: "120" }
+      - { id: d, text: "100" }
+    correct: d
+    explanation: "The Mahatma Gandhi National Rural Employment Guarantee Act (2005) guarantees 100 days of unskilled manual work per household."
+  - topic_id: 169cb874-5435-7dea-85fc-e2a953a2401f
+    difficulty: 3
+    stem: "Which article provides for the State Election Commission to conduct panchayat elections?"
+    options:
+      - { id: a, text: "Article 243K" }
+      - { id: b, text: "Article 324" }
+      - { id: c, text: "Article 243A" }
+      - { id: d, text: "Article 280" }
+    correct: a
+    explanation: "Article 243K provides a State Election Commission for panchayat polls. Article 324 is the Election Commission of India."
+  - topic_id: 169cb874-5435-7dea-85fc-e2a953a2401f
+    difficulty: 3
+    stem: "Who heads the administration of a district and is the chief revenue officer there?"
+    options:
+      - { id: a, text: "Superintendent of Police" }
+      - { id: b, text: "District Judge" }
+      - { id: c, text: "Block Development Officer" }
+      - { id: d, text: "District Collector" }
+    correct: d
+    explanation: "The District Collector heads the district administration and is its chief revenue officer."
+  - topic_id: 47871eff-0e8a-7be0-81af-bd391ff6f06e
+    difficulty: 2
+    stem: "Which Chief Minister introduced the midday meal scheme for school children in Tamil Nadu in the 1950s?"
+    options:
+      - { id: a, text: "K. Kamaraj" }
+      - { id: b, text: "C. Rajagopalachari" }
+      - { id: c, text: "M. Karunanidhi" }
+      - { id: d, text: "C. N. Annadurai" }
+    correct: a
+    explanation: "K. Kamaraj began the midday meal scheme in 1956 to bring poor children to school."
+  - topic_id: 47871eff-0e8a-7be0-81af-bd391ff6f06e
+    difficulty: 3
+    stem: "The Nutritious Noon Meal Programme was widened to all school children up to class 10 under which Chief Minister, in the 1980s?"
+    options:
+      - { id: a, text: "M. G. Ramachandran" }
+      - { id: b, text: "K. Kamaraj" }
+      - { id: c, text: "Bhaktavatsalam" }
+      - { id: d, text: "C. N. Annadurai" }
+    correct: a
+    explanation: "M. G. Ramachandran launched the Nutritious Meal Programme in 1982, widening the earlier midday meal idea."
+  - topic_id: 47871eff-0e8a-7be0-81af-bd391ff6f06e
+    difficulty: 3
+    stem: "CMCHIS, a State health scheme, stands for"
+    options:
+      - { id: a, text: "Chief Minister's Comprehensive Health Insurance Scheme" }
+      - { id: b, text: "Central Medical Care Health Insurance Scheme" }
+      - { id: c, text: "Citizens' Mutual Cover Health Insurance Scheme" }
+      - { id: d, text: "Community Medical Cooperative Health Insurance Scheme" }
+    correct: a
+    explanation: "CMCHIS is the Chief Minister's Comprehensive Health Insurance Scheme for eligible families in Tamil Nadu."
+  - topic_id: 47871eff-0e8a-7be0-81af-bd391ff6f06e
+    difficulty: 4
+    stem: "Moovalur Ramamirtham Ammaiyar, after whom a marriage assistance scheme is named, was a"
+    options:
+      - { id: a, text: "Freedom fighter from Vellore" }
+      - { id: b, text: "Sangam poet" }
+      - { id: c, text: "Queen of Sivaganga" }
+      - { id: d, text: "Social reformer who opposed the devadasi system" }
+    correct: d
+    explanation: "Moovalur Ramamirtham Ammaiyar was a Dravidian-movement reformer who campaigned against the devadasi practice."
+  - topic_id: 47871eff-0e8a-7be0-81af-bd391ff6f06e
+    difficulty: 3
+    stem: "Which department in Tamil Nadu runs the ration shops under the Public Distribution System?"
+    options:
+      - { id: a, text: "Cooperation, Food and Consumer Protection Department" }
+      - { id: b, text: "Highways Department" }
+      - { id: c, text: "School Education Department" }
+      - { id: d, text: "Home Department" }
+    correct: a
+    explanation: "The Cooperation, Food and Consumer Protection Department oversees fair price shops, many run by cooperative societies."
+  - topic_id: 47871eff-0e8a-7be0-81af-bd391ff6f06e
+    difficulty: 3
+    stem: "The Samacheer Kalvi uniform school system was brought into Tamil Nadu around which year?"
+    options:
+      - { id: a, text: "1990" }
+      - { id: b, text: "1999" }
+      - { id: c, text: "2005" }
+      - { id: d, text: "2010" }
+    correct: d
+    explanation: "Samacheer Kalvi, a common syllabus for all State-board schools, started from 2010-11."
+  - topic_id: 9549dc40-48b6-7626-863f-10029fb9c465
+    difficulty: 2
+    stem: "Adichanallur in Thoothukudi district is famous for"
+    options:
+      - { id: a, text: "Pallava rock temples" }
+      - { id: b, text: "Ancient burial urns" }
+      - { id: c, text: "Chola bronzes" }
+      - { id: d, text: "Stone-age caves" }
+    correct: b
+    explanation: "Adichanallur, on the Thamirabarani, is known for large burial urns with skeletons and iron objects."
+  - topic_id: 9549dc40-48b6-7626-863f-10029fb9c465
+    difficulty: 2
+    stem: "Keeladi, where an ancient urban settlement was excavated, lies on the banks of the"
+    options:
+      - { id: a, text: "Kaveri" }
+      - { id: b, text: "Palar" }
+      - { id: c, text: "Vaigai" }
+      - { id: d, text: "Bhavani" }
+    correct: c
+    explanation: "Keeladi is in Sivaganga district near Madurai, on the Vaigai river."
+  - topic_id: 9549dc40-48b6-7626-863f-10029fb9c465
+    difficulty: 3
+    stem: "Arikamedu near Puducherry is known for evidence of trade with"
+    options:
+      - { id: a, text: "China" }
+      - { id: b, text: "Rome" }
+      - { id: c, text: "Egypt only" }
+      - { id: d, text: "Persia only" }
+    correct: b
+    explanation: "Roman pottery and coins at Arikamedu show Indo-Roman trade; Mortimer Wheeler dug there in 1945."
+  - topic_id: 9549dc40-48b6-7626-863f-10029fb9c465
+    difficulty: 3
+    stem: "Kodumanal in Erode district is known for"
+    options:
+      - { id: a, text: "Pearl fishery records" }
+      - { id: b, text: "Pallava copper plates" }
+      - { id: c, text: "Bead-making and gem working in the Sangam age" }
+      - { id: d, text: "Jain beds only" }
+    correct: c
+    explanation: "Excavations at Kodumanal found beads, semi-precious stones and iron-working evidence from the Sangam age."
+  - topic_id: 9549dc40-48b6-7626-863f-10029fb9c465
+    difficulty: 4
+    stem: "Who found the first Palaeolithic stone tool in India at Pallavaram, near Chennai, in 1863?"
+    options:
+      - { id: a, text: "Alexander Cunningham" }
+      - { id: b, text: "John Marshall" }
+      - { id: c, text: "Mortimer Wheeler" }
+      - { id: d, text: "Robert Bruce Foote" }
+    correct: d
+    explanation: "Robert Bruce Foote, a geologist, found a stone hand-axe at Pallavaram in 1863, marking the start of Indian prehistory studies."
+  - topic_id: 9549dc40-48b6-7626-863f-10029fb9c465
+    difficulty: 3
+    stem: "Poompuhar (Kaveripattinam) was an ancient port at the mouth of which river?"
+    options:
+      - { id: a, text: "Kaveri" }
+      - { id: b, text: "Vaigai" }
+      - { id: c, text: "Palar" }
+      - { id: d, text: "Thamirabarani" }
+    correct: a
+    explanation: "Poompuhar, a Chola port of the Sangam age, stood where the Kaveri meets the sea."
+  - topic_id: 66dd2807-9cf7-7f96-8c05-ff8a5e593572
+    difficulty: 2
+    stem: "Which is the oldest available Tamil grammar work?"
+    options:
+      - { id: a, text: "Nannul" }
+      - { id: b, text: "Yapparungalam" }
+      - { id: c, text: "Tolkappiyam" }
+      - { id: d, text: "Nemi Natham" }
+    correct: c
+    explanation: "Tolkappiyam, attributed to Tolkappiyar, is the oldest surviving Tamil grammar."
+  - topic_id: 66dd2807-9cf7-7f96-8c05-ff8a5e593572
+    difficulty: 2
+    stem: "Who wrote the Tamil epic Silappathikaram?"
+    options:
+      - { id: a, text: "Seethalai Sathanar" }
+      - { id: b, text: "Ilango Adigal" }
+      - { id: c, text: "Kambar" }
+      - { id: d, text: "Sekkizhar" }
+    correct: b
+    explanation: "Ilango Adigal wrote Silappathikaram, the story of Kovalan and Kannagi."
+  - topic_id: 66dd2807-9cf7-7f96-8c05-ff8a5e593572
+    difficulty: 3
+    stem: "Manimekalai, the Buddhist epic, was written by"
+    options:
+      - { id: a, text: "Ilango Adigal" }
+      - { id: b, text: "Tiruttakkadevar" }
+      - { id: c, text: "Kapilar" }
+      - { id: d, text: "Seethalai Sathanar" }
+    correct: d
+    explanation: "Seethalai Sathanar wrote Manimekalai, the sequel to Silappathikaram."
+  - topic_id: 66dd2807-9cf7-7f96-8c05-ff8a5e593572
+    difficulty: 2
+    stem: "Kambar is the author of"
+    options:
+      - { id: a, text: "Kamba Ramayanam" }
+      - { id: b, text: "Periya Puranam" }
+      - { id: c, text: "Tiruvasagam" }
+      - { id: d, text: "Naladiyar" }
+    correct: a
+    explanation: "Kambar composed the Tamil Ramayana, called Ramavataram or Kamba Ramayanam, in the Chola period."
+  - topic_id: 66dd2807-9cf7-7f96-8c05-ff8a5e593572
+    difficulty: 3
+    stem: "Periya Puranam, on the lives of the Nayanmars, was written by"
+    options:
+      - { id: a, text: "Appar" }
+      - { id: b, text: "Sekkizhar" }
+      - { id: c, text: "Nammalvar" }
+      - { id: d, text: "Kambar" }
+    correct: b
+    explanation: "Sekkizhar wrote Periya Puranam in the Chola period; it is the twelfth Tirumurai."
+  - topic_id: 66dd2807-9cf7-7f96-8c05-ff8a5e593572
+    difficulty: 3
+    stem: "How many poems make up the Pathupattu (Ten Idylls)?"
+    options:
+      - { id: a, text: "Eight" }
+      - { id: b, text: "Twelve" }
+      - { id: c, text: "Ten" }
+      - { id: d, text: "Eighteen" }
+    correct: c
+    explanation: "Pathupattu means ten songs; it is one of the two main Sangam collections, along with Ettuthogai."
+  - topic_id: a1b18a95-6026-7a01-877c-f0575b92f3c7
+    difficulty: 2
+    stem: "The Vellore Mutiny, an early revolt against the British, took place in"
+    options:
+      - { id: a, text: "1757" }
+      - { id: b, text: "1799" }
+      - { id: c, text: "1806" }
+      - { id: d, text: "1857" }
+    correct: c
+    explanation: "Indian sepoys revolted at Vellore Fort in July 1806, over changes in dress and customs."
+  - topic_id: a1b18a95-6026-7a01-877c-f0575b92f3c7
+    difficulty: 2
+    stem: "V. O. Chidambaram Pillai started the Swadeshi Steam Navigation Company at"
+    options:
+      - { id: a, text: "Chennai" }
+      - { id: b, text: "Thoothukudi (Tuticorin)" }
+      - { id: c, text: "Madurai" }
+      - { id: d, text: "Nagapattinam" }
+    correct: b
+    explanation: "VOC began the company in 1906-07 at Tuticorin to challenge British shipping."
+  - topic_id: a1b18a95-6026-7a01-877c-f0575b92f3c7
+    difficulty: 3
+    stem: "Veerapandiya Kattabomman was hanged by the British in which year?"
+    options:
+      - { id: a, text: "1799" }
+      - { id: b, text: "1801" }
+      - { id: c, text: "1806" }
+      - { id: d, text: "1760" }
+    correct: a
+    explanation: "Kattabomman, the Panchalankurichi chief, was hanged at Kayattar in October 1799."
+  - topic_id: a1b18a95-6026-7a01-877c-f0575b92f3c7
+    difficulty: 3
+    stem: "Vanchinathan shot dead which British official in 1911?"
+    options:
+      - { id: a, text: "Collector Robert Ashe" }
+      - { id: b, text: "Lord Curzon" }
+      - { id: c, text: "General Dyer" }
+      - { id: d, text: "Lord Wellesley" }
+    correct: a
+    explanation: "Vanchinathan shot Robert Ashe, Collector of Tirunelveli, at Maniyachi in June 1911 and then took his own life."
+  - topic_id: a1b18a95-6026-7a01-877c-f0575b92f3c7
+    difficulty: 3
+    stem: "Who led the 1930 Salt Satyagraha march in Tamil Nadu from Tiruchirappalli to Vedaranyam?"
+    options:
+      - { id: a, text: "K. Kamaraj" }
+      - { id: b, text: "Subramania Bharati" }
+      - { id: c, text: "S. Satyamurti" }
+      - { id: d, text: "C. Rajagopalachari" }
+    correct: d
+    explanation: "Rajaji led the Vedaranyam salt march in April 1930, in line with Gandhi's Dandi march."
+  - topic_id: a1b18a95-6026-7a01-877c-f0575b92f3c7
+    difficulty: 3
+    stem: "Tiruppur Kumaran, who died holding the national flag in 1932, took part in which movement?"
+    options:
+      - { id: a, text: "Quit India" }
+      - { id: b, text: "Non-Cooperation" }
+      - { id: c, text: "Civil Disobedience" }
+      - { id: d, text: "Swadeshi" }
+    correct: c
+    explanation: "Kumaran was beaten by police in 1932 during a Civil Disobedience procession and died, still holding the flag."
+  - topic_id: 11dff37e-5668-7168-814f-8b7a81f43d6d
+    difficulty: 2
+    stem: "Velu Nachiyar was queen of"
+    options:
+      - { id: a, text: "Madurai" }
+      - { id: b, text: "Thanjavur" }
+      - { id: c, text: "Sivaganga" }
+      - { id: d, text: "Ramanathapuram" }
+    correct: c
+    explanation: "Velu Nachiyar, queen of Sivaganga, defeated the British in the 1780s with Hyder Ali's help."
+  - topic_id: 11dff37e-5668-7168-814f-8b7a81f43d6d
+    difficulty: 3
+    stem: "Kuyili is remembered as a commander of whom?"
+    options:
+      - { id: a, text: "Rani Mangammal" }
+      - { id: b, text: "Velu Nachiyar" }
+      - { id: c, text: "Rani Lakshmibai" }
+      - { id: d, text: "Anjalai Ammal" }
+    correct: b
+    explanation: "Kuyili led Velu Nachiyar's women's army and is said to have destroyed a British arms store."
+  - topic_id: 11dff37e-5668-7168-814f-8b7a81f43d6d
+    difficulty: 3
+    stem: "Anjalai Ammal, a freedom fighter, belonged to which town of Tamil Nadu?"
+    options:
+      - { id: a, text: "Salem" }
+      - { id: b, text: "Cuddalore" }
+      - { id: c, text: "Tirunelveli" }
+      - { id: d, text: "Erode" }
+    correct: b
+    explanation: "Anjalai Ammal of Cuddalore took part in the Neil Statue satyagraha and other movements, and was jailed several times."
+  - topic_id: 11dff37e-5668-7168-814f-8b7a81f43d6d
+    difficulty: 4
+    stem: "Rukmini Lakshmipathi is notable as the first woman who"
+    options:
+      - { id: a, text: "Became Governor of Madras" }
+      - { id: b, text: "Was a minister in the Madras Presidency government" }
+      - { id: c, text: "Led the Indian National Army" }
+      - { id: d, text: "Became Vice-Chancellor of Madras University" }
+    correct: b
+    explanation: "Rukmini Lakshmipathi was jailed in the Salt Satyagraha and became Health Minister in Madras in 1946, the first woman minister there."
+  - topic_id: 11dff37e-5668-7168-814f-8b7a81f43d6d
+    difficulty: 3
+    stem: "Annie Besant launched her Home Rule League in 1916 from"
+    options:
+      - { id: a, text: "Adyar, Madras" }
+      - { id: b, text: "Pune" }
+      - { id: c, text: "Kolkata" }
+      - { id: d, text: "Lahore" }
+    correct: a
+    explanation: "Annie Besant, based at the Theosophical Society in Adyar, started the Home Rule League in September 1916."
+  - topic_id: 11dff37e-5668-7168-814f-8b7a81f43d6d
+    difficulty: 3
+    stem: "Captain Lakshmi Sahgal, born in Madras, commanded which unit of the INA?"
+    options:
+      - { id: a, text: "Azad Hind Dal" }
+      - { id: b, text: "Bahadur Group" }
+      - { id: c, text: "Subhas Brigade" }
+      - { id: d, text: "Rani of Jhansi Regiment" }
+    correct: d
+    explanation: "Lakshmi Sahgal led the Rani of Jhansi Regiment, the women's unit of the INA."
+  - topic_id: d7ffc03a-b7b1-774d-8316-ca14e581643f
+    difficulty: 2
+    stem: "The University of Madras was founded in"
+    options:
+      - { id: a, text: "1835" }
+      - { id: b, text: "1857" }
+      - { id: c, text: "1882" }
+      - { id: d, text: "1916" }
+    correct: b
+    explanation: "The University of Madras was established in 1857, with Calcutta and Bombay."
+  - topic_id: d7ffc03a-b7b1-774d-8316-ca14e581643f
+    difficulty: 3
+    stem: "IIT Madras was established in which year?"
+    options:
+      - { id: a, text: "1947" }
+      - { id: b, text: "1952" }
+      - { id: c, text: "1959" }
+      - { id: d, text: "1966" }
+    correct: c
+    explanation: "IIT Madras was set up in 1959 with West German help."
+  - topic_id: d7ffc03a-b7b1-774d-8316-ca14e581643f
+    difficulty: 3
+    stem: "Which Article makes free and compulsory education a Fundamental Right for children aged 6 to 14?"
+    options:
+      - { id: a, text: "Article 45" }
+      - { id: b, text: "Article 21A" }
+      - { id: c, text: "Article 30" }
+      - { id: d, text: "Article 51A" }
+    correct: b
+    explanation: "Article 21A, added by the 86th Amendment (2002), gives this right; the RTE Act 2009 enforces it."
+  - topic_id: d7ffc03a-b7b1-774d-8316-ca14e581643f
+    difficulty: 3
+    stem: "Madras Medical College was founded in which year?"
+    options:
+      - { id: a, text: "1835" }
+      - { id: b, text: "1857" }
+      - { id: c, text: "1900" }
+      - { id: d, text: "1947" }
+    correct: a
+    explanation: "Madras Medical College began in 1835 and is among the oldest medical colleges in the country."
+  - topic_id: d7ffc03a-b7b1-774d-8316-ca14e581643f
+    difficulty: 3
+    stem: "Annamalai University at Chidambaram was founded by"
+    options:
+      - { id: a, text: "Sir C. V. Raman" }
+      - { id: b, text: "Rajah Sir Annamalai Chettiar" }
+      - { id: c, text: "K. Kamaraj" }
+      - { id: d, text: "S. Radhakrishnan" }
+    correct: b
+    explanation: "Rajah Sir Annamalai Chettiar founded the university in 1929."
+  - topic_id: d7ffc03a-b7b1-774d-8316-ca14e581643f
+    difficulty: 2
+    stem: "The National Rural Health Mission, which strengthened primary health centres, started in"
+    options:
+      - { id: a, text: "1991" }
+      - { id: b, text: "2005" }
+      - { id: c, text: "2014" }
+      - { id: d, text: "2018" }
+    correct: b
+    explanation: "NRHM was launched in 2005 to improve rural public health services."
+  - topic_id: 17498c3a-0910-7c8c-84d1-b5fabac929b6
+    difficulty: 2
+    stem: "Who founded the Dravida Munnetra Kazhagam (DMK) in 1949?"
+    options:
+      - { id: a, text: "C. N. Annadurai" }
+      - { id: b, text: "M. G. Ramachandran" }
+      - { id: c, text: "Periyar" }
+      - { id: d, text: "Kamaraj" }
+    correct: a
+    explanation: "Annadurai left the Dravidar Kazhagam and founded the DMK in 1949."
+  - topic_id: 17498c3a-0910-7c8c-84d1-b5fabac929b6
+    difficulty: 2
+    stem: "The AIADMK was founded in 1972 by"
+    options:
+      - { id: a, text: "M. Karunanidhi" }
+      - { id: b, text: "M. G. Ramachandran" }
+      - { id: c, text: "V. Nedunchezhiyan" }
+      - { id: d, text: "C. Subramaniam" }
+    correct: b
+    explanation: "M. G. Ramachandran split from the DMK and formed the party in October 1972."
+  - topic_id: 17498c3a-0910-7c8c-84d1-b5fabac929b6
+    difficulty: 3
+    stem: "In which year did a non-Congress party first form the government in Tamil Nadu?"
+    options:
+      - { id: a, text: "1952" }
+      - { id: b, text: "1962" }
+      - { id: c, text: "1967" }
+      - { id: d, text: "1977" }
+    correct: c
+    explanation: "The DMK under Annadurai won the 1967 election and ended Congress rule."
+  - topic_id: 17498c3a-0910-7c8c-84d1-b5fabac929b6
+    difficulty: 2
+    stem: "How many members are there in the Tamil Nadu Legislative Assembly (elected seats)?"
+    options:
+      - { id: a, text: "200" }
+      - { id: b, text: "224" }
+      - { id: c, text: "243" }
+      - { id: d, text: "234" }
+    correct: d
+    explanation: "The Assembly has 234 elected seats (one more nominated Anglo-Indian seat existed earlier)."
+  - topic_id: 17498c3a-0910-7c8c-84d1-b5fabac929b6
+    difficulty: 3
+    stem: "The Dravidar Kazhagam took that name in 1944 at which town?"
+    options:
+      - { id: a, text: "Madurai" }
+      - { id: b, text: "Erode" }
+      - { id: c, text: "Chennai" }
+      - { id: d, text: "Salem" }
+    correct: d
+    explanation: "At the Salem conference of 1944, Periyar renamed the Justice Party the Dravidar Kazhagam."
+  - topic_id: 17498c3a-0910-7c8c-84d1-b5fabac929b6
+    difficulty: 3
+    stem: "Tamil Nadu's State legislature is"
+    options:
+      - { id: a, text: "Bicameral" }
+      - { id: b, text: "Unicameral" }
+      - { id: c, text: "Tricameral" }
+      - { id: d, text: "A joint sitting body" }
+    correct: b
+    explanation: "Tamil Nadu has only a Legislative Assembly; the Legislative Council was abolished in 1986."

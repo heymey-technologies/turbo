@@ -1,0 +1,687 @@
+set: r25-env-csat-defence-b1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 562e5c70-9273-7295-83e2-470e7e6d8bfd
+    difficulty: 2
+    stem: "A junior officer notices that a colleague is accepting gifts from a contractor, which the conduct rules forbid. What is the most appropriate action?"
+    options:
+      - { id: a, text: "Ignore it because the gifts are small" }
+      - { id: b, text: "Report it to the competent authority through the proper channel" }
+      - { id: c, text: "Accuse the colleague openly in a staff meeting" }
+      - { id: d, text: "Ask the contractor for a similar gift" }
+    correct: b
+    explanation: "Conduct rules apply regardless of the value of a gift. The right step is a factual report to the competent authority through the proper channel, not silence, public accusation or joining in."
+  - topic_id: 562e5c70-9273-7295-83e2-470e7e6d8bfd
+    difficulty: 2
+    stem: "An officer has two tasks: a public grievance that must be answered within one hour, and a routine report due tomorrow. What should the officer do first?"
+    options:
+      - { id: a, text: "Finish the routine report, since it is longer" }
+      - { id: b, text: "Delegate both and leave the office" }
+      - { id: c, text: "Answer the grievance first, then do the report" }
+      - { id: d, text: "Wait for a reminder about the grievance" }
+    correct: c
+    explanation: "Tasks are ordered by deadline and impact on people. The grievance is due sooner and affects a citizen, so it comes first; the report can still be done on time afterwards."
+  - topic_id: 562e5c70-9273-7295-83e2-470e7e6d8bfd
+    difficulty: 3
+    stem: "Plan A costs ₹500 fixed plus ₹2 per unit. Plan B costs ₹200 fixed plus ₹5 per unit. For how many units do the two plans cost the same?"
+    options:
+      - { id: a, text: "60 units" }
+      - { id: b, text: "80 units" }
+      - { id: c, text: "120 units" }
+      - { id: d, text: "100 units" }
+    correct: d
+    explanation: "Set 500 + 2x = 200 + 5x. Then 300 = 3x, so x = 100. At 100 units both plans cost ₹700."
+  - topic_id: 562e5c70-9273-7295-83e2-470e7e6d8bfd
+    difficulty: 1
+    stem: "What is the first step in solving a problem systematically?"
+    options:
+      - { id: a, text: "Define the problem clearly" }
+      - { id: b, text: "Choose the cheapest solution" }
+      - { id: c, text: "Implement the first idea that comes to mind" }
+      - { id: d, text: "Assign blame for the problem" }
+    correct: a
+    explanation: "Without a clear definition of the problem, the later steps of collecting facts, listing options and choosing a solution may aim at the wrong target."
+  - topic_id: 562e5c70-9273-7295-83e2-470e7e6d8bfd
+    difficulty: 2
+    stem: "A district officer receives a credible flood warning for low-lying villages. Which response is best?"
+    options:
+      - { id: a, text: "Wait until water actually enters the villages" }
+      - { id: b, text: "Send a report to the state capital and take no other step" }
+      - { id: c, text: "Announce that no action is needed to avoid panic" }
+      - { id: d, text: "Warn residents and begin moving vulnerable people as per the disaster plan" }
+    correct: d
+    explanation: "Disaster management stresses early warning and timely evacuation. Waiting or hiding the risk puts lives in danger."
+  - topic_id: 562e5c70-9273-7295-83e2-470e7e6d8bfd
+    difficulty: 3
+    stem: "A grant of ₹1,20,000 is divided among three projects in the ratio 3 : 2 : 1. How much does the largest share receive?"
+    options:
+      - { id: a, text: "₹40,000" }
+      - { id: b, text: "₹60,000" }
+      - { id: c, text: "₹72,000" }
+      - { id: d, text: "₹80,000" }
+    correct: b
+    explanation: "The total of the ratio parts is 6. The largest share is 3/6 of 1,20,000, which is ₹60,000."
+  - topic_id: 562e5c70-9273-7295-83e2-470e7e6d8bfd
+    difficulty: 2
+    stem: "A subordinate makes a genuine mistake that causes a small delay. Which response by the supervisor is most constructive?"
+    options:
+      - { id: a, text: "Understand the cause, guide the subordinate and fix the process" }
+      - { id: b, text: "Publicly reprimand the subordinate" }
+      - { id: c, text: "Hide the mistake and redo the work silently" }
+      - { id: d, text: "Transfer the subordinate immediately" }
+    correct: a
+    explanation: "A genuine error calls for learning and a better process. Public blame or concealment does not prevent repeat mistakes."
+  - topic_id: 562e5c70-9273-7295-83e2-470e7e6d8bfd
+    difficulty: 3
+    stem: "A manager must decide quickly with incomplete information. Which approach is most sound?"
+    options:
+      - { id: a, text: "Refuse to decide until every fact is known" }
+      - { id: b, text: "Toss a coin to save time" }
+      - { id: c, text: "Gather the essential facts available, decide, and keep the decision open to review" }
+      - { id: d, text: "Pass the decision to a junior without guidance" }
+    correct: c
+    explanation: "Real decisions are rarely made with full information. A timely decision based on key facts, with a review point, balances speed and care."
+  - topic_id: 562e5c70-9273-7295-83e2-470e7e6d8bfd
+    difficulty: 3
+    stem: "A post needs a candidate who has a degree, at least 2 years of experience and is not older than 30. P: degree, 3 years, age 32. Q: degree, 1 year, age 27. R: degree, 2 years, age 29. S: no degree, 4 years, age 28. Who qualifies?"
+    options:
+      - { id: a, text: "P" }
+      - { id: b, text: "Q" }
+      - { id: c, text: "S" }
+      - { id: d, text: "R" }
+    correct: d
+    explanation: "P is over 30, Q has less than 2 years, S has no degree. Only R meets all three conditions."
+  - topic_id: 562e5c70-9273-7295-83e2-470e7e6d8bfd
+    difficulty: 4
+    stem: "A job has three sequential stages taking 10, 15 and 5 minutes. If the first two stages can be run in parallel, with the third following, what is the new total time?"
+    options:
+      - { id: a, text: "15 minutes" }
+      - { id: b, text: "20 minutes" }
+      - { id: c, text: "25 minutes" }
+      - { id: d, text: "30 minutes" }
+    correct: b
+    explanation: "Running stages 1 and 2 together takes as long as the longer one, 15 minutes. Adding stage 3 gives 15 + 5 = 20 minutes, down from 30."
+  - topic_id: 562e5c70-9273-7295-83e2-470e7e6d8bfd
+    difficulty: 3
+    stem: "A public project will affect a local community, and residents object. What is the best course for the decision maker?"
+    options:
+      - { id: a, text: "Go ahead and ignore the objections" }
+      - { id: b, text: "Consult stakeholders, explain the reasons and address genuine concerns within the law" }
+      - { id: c, text: "Cancel the project without review" }
+      - { id: d, text: "Shift the project secretly to another area" }
+    correct: b
+    explanation: "Good governance combines transparency and consultation with legal and public-interest limits. Ignoring or abandoning without review is not a considered decision."
+  - topic_id: 562e5c70-9273-7295-83e2-470e7e6d8bfd
+    difficulty: 4
+    stem: "A superior orders you to carry out an act that is clearly illegal. What should you do?"
+    options:
+      - { id: a, text: "Carry it out because orders must always be followed" }
+      - { id: b, text: "Carry it out but tell your friends" }
+      - { id: c, text: "Politely point out the legal problem, ask for the order in writing and decline to do the illegal act" }
+      - { id: d, text: "Leave the job without a word" }
+    correct: c
+    explanation: "A public servant is bound by law. Raising the issue respectfully and refusing the illegal part protects both the law and the officer."
+  - topic_id: 97936b90-1980-7d2e-8046-2de86439d0d4
+    difficulty: 2
+    stem: "A train 150 m long passes a pole in 15 seconds. What is its speed in km/h?"
+    options:
+      - { id: a, text: "30 km/h" }
+      - { id: b, text: "36 km/h" }
+      - { id: c, text: "45 km/h" }
+      - { id: d, text: "54 km/h" }
+    correct: b
+    explanation: "Speed = 150 ÷ 15 = 10 m/s. Multiply by 18/5 to convert: 10 × 3.6 = 36 km/h."
+  - topic_id: 97936b90-1980-7d2e-8046-2de86439d0d4
+    difficulty: 3
+    stem: "The average of five numbers is 24. When one number is removed, the average of the remaining four is 22. What number was removed?"
+    options:
+      - { id: a, text: "28" }
+      - { id: b, text: "30" }
+      - { id: c, text: "32" }
+      - { id: d, text: "34" }
+    correct: c
+    explanation: "The total of five numbers is 120 and the total of four is 88. The removed number is 120 − 88 = 32."
+  - topic_id: 97936b90-1980-7d2e-8046-2de86439d0d4
+    difficulty: 1
+    stem: "The ratio of boys to girls in a class is 3 : 5. If there are 64 students, how many are boys?"
+    options:
+      - { id: a, text: "24" }
+      - { id: b, text: "28" }
+      - { id: c, text: "30" }
+      - { id: d, text: "40" }
+    correct: a
+    explanation: "The ratio parts add to 8. Boys are 3/8 of 64 = 24."
+  - topic_id: 97936b90-1980-7d2e-8046-2de86439d0d4
+    difficulty: 2
+    stem: "Find the next number in the series 2, 6, 12, 20, 30, ?"
+    options:
+      - { id: a, text: "36" }
+      - { id: b, text: "40" }
+      - { id: c, text: "44" }
+      - { id: d, text: "42" }
+    correct: d
+    explanation: "The differences are 4, 6, 8, 10, so the next difference is 12. The next term is 30 + 12 = 42."
+  - topic_id: 97936b90-1980-7d2e-8046-2de86439d0d4
+    difficulty: 2
+    stem: "What is the simple interest on ₹5,000 at 8% per annum for 3 years?"
+    options:
+      - { id: a, text: "₹1,000" }
+      - { id: b, text: "₹1,200" }
+      - { id: c, text: "₹1,500" }
+      - { id: d, text: "₹1,600" }
+    correct: b
+    explanation: "SI = P × R × T ÷ 100 = 5000 × 8 × 3 ÷ 100 = ₹1,200."
+  - topic_id: 97936b90-1980-7d2e-8046-2de86439d0d4
+    difficulty: 3
+    stem: "A man walks 5 km north, then 3 km east, then 5 km south. How far is he from the starting point?"
+    options:
+      - { id: a, text: "3 km" }
+      - { id: b, text: "5 km" }
+      - { id: c, text: "8 km" }
+      - { id: d, text: "13 km" }
+    correct: a
+    explanation: "The north and south movements cancel, leaving only the 3 km east. He is 3 km from the start."
+  - topic_id: 97936b90-1980-7d2e-8046-2de86439d0d4
+    difficulty: 3
+    stem: "If each letter is given its position number (A = 1, B = 2, ...), CAT is coded as 24. How is DOG coded?"
+    options:
+      - { id: a, text: "24" }
+      - { id: b, text: "25" }
+      - { id: c, text: "26" }
+      - { id: d, text: "28" }
+    correct: c
+    explanation: "CAT = 3 + 1 + 20 = 24. DOG = 4 + 15 + 7 = 26."
+  - topic_id: 97936b90-1980-7d2e-8046-2de86439d0d4
+    difficulty: 3
+    stem: "Passage: Clean water today is not guaranteed tomorrow unless it is used with care. Villages that harvest rain and fix leaks keep their wells full for longer. Which conclusion follows best from the passage?"
+    options:
+      - { id: a, text: "Wells never run dry in villages" }
+      - { id: b, text: "Careful use and rain harvesting help sustain water supply" }
+      - { id: c, text: "Rain harvesting is useful only in cities" }
+      - { id: d, text: "Fixing leaks wastes money" }
+    correct: b
+    explanation: "The passage links careful use, rain harvesting and fixing leaks to wells staying full for longer. The other options say things the passage does not."
+  - topic_id: 97936b90-1980-7d2e-8046-2de86439d0d4
+    difficulty: 2
+    stem: "A town budget of ₹200 crore allots 25% to education. How much is allotted to education?"
+    options:
+      - { id: a, text: "₹25 crore" }
+      - { id: b, text: "₹40 crore" }
+      - { id: c, text: "₹50 crore" }
+      - { id: d, text: "₹75 crore" }
+    correct: c
+    explanation: "25% is one quarter, and 200 ÷ 4 = ₹50 crore."
+  - topic_id: 97936b90-1980-7d2e-8046-2de86439d0d4
+    difficulty: 3
+    stem: "The price of an article rises by 20% and then falls by 20%. What is the net change?"
+    options:
+      - { id: a, text: "No change" }
+      - { id: b, text: "4% increase" }
+      - { id: c, text: "4% decrease" }
+      - { id: d, text: "2% decrease" }
+    correct: c
+    explanation: "Take ₹100. After a 20% rise it is ₹120; a 20% fall on 120 is ₹24, leaving ₹96. That is a 4% decrease."
+  - topic_id: 97936b90-1980-7d2e-8046-2de86439d0d4
+    difficulty: 1
+    stem: "What is the angle between the hour hand and the minute hand of a clock at 3:00?"
+    options:
+      - { id: a, text: "60°" }
+      - { id: b, text: "75°" }
+      - { id: c, text: "90°" }
+      - { id: d, text: "120°" }
+    correct: c
+    explanation: "At 3:00 the minute hand is at 12 and the hour hand at 3. Each hour mark is 30°, so the angle is 3 × 30° = 90°."
+  - topic_id: 97936b90-1980-7d2e-8046-2de86439d0d4
+    difficulty: 3
+    stem: "A can finish a job in 12 days and B in 6 days. Working together, in how many days will they finish it?"
+    options:
+      - { id: a, text: "3 days" }
+      - { id: b, text: "4 days" }
+      - { id: c, text: "6 days" }
+      - { id: d, text: "9 days" }
+    correct: b
+    explanation: "In one day they finish 1/12 + 1/6 = 3/12 = 1/4 of the job. So the job takes 4 days."
+  - topic_id: 66f68fe2-e663-7834-8cb4-babb29a873bf
+    difficulty: 2
+    stem: "Which Navy rank is equivalent to Lieutenant General in the Army?"
+    options:
+      - { id: a, text: "Rear Admiral" }
+      - { id: b, text: "Admiral" }
+      - { id: c, text: "Vice Admiral" }
+      - { id: d, text: "Commodore" }
+    correct: c
+    explanation: "General = Admiral, Lieutenant General = Vice Admiral, Major General = Rear Admiral, Brigadier = Commodore."
+  - topic_id: 66f68fe2-e663-7834-8cb4-babb29a873bf
+    difficulty: 2
+    stem: "Which Air Force rank is equivalent to Colonel in the Army?"
+    options:
+      - { id: a, text: "Wing Commander" }
+      - { id: b, text: "Group Captain" }
+      - { id: c, text: "Squadron Leader" }
+      - { id: d, text: "Air Commodore" }
+    correct: b
+    explanation: "Colonel corresponds to Captain in the Navy and Group Captain in the Air Force. Wing Commander matches Lieutenant Colonel."
+  - topic_id: 66f68fe2-e663-7834-8cb4-babb29a873bf
+    difficulty: 2
+    stem: "Which Air Force rank matches the Navy rank of Commander?"
+    options:
+      - { id: a, text: "Squadron Leader" }
+      - { id: b, text: "Flight Lieutenant" }
+      - { id: c, text: "Group Captain" }
+      - { id: d, text: "Wing Commander" }
+    correct: d
+    explanation: "Lieutenant Colonel (Army), Commander (Navy) and Wing Commander (Air Force) are the same level."
+  - topic_id: 66f68fe2-e663-7834-8cb4-babb29a873bf
+    difficulty: 2
+    stem: "In the Indian Army, the rank of Brigadier lies between which two ranks?"
+    options:
+      - { id: a, text: "Colonel and Major General" }
+      - { id: b, text: "Major and Lieutenant Colonel" }
+      - { id: c, text: "Major General and Lieutenant General" }
+      - { id: d, text: "Captain and Major" }
+    correct: a
+    explanation: "The senior order runs Colonel, Brigadier, Major General, Lieutenant General, General."
+  - topic_id: 66f68fe2-e663-7834-8cb4-babb29a873bf
+    difficulty: 3
+    stem: "The headquarters of the Southern Naval Command is located at"
+    options:
+      - { id: a, text: "Mumbai" }
+      - { id: b, text: "Visakhapatnam" }
+      - { id: c, text: "Chennai" }
+      - { id: d, text: "Kochi" }
+    correct: d
+    explanation: "The Western Naval Command is at Mumbai, the Eastern at Visakhapatnam and the Southern at Kochi."
+  - topic_id: 66f68fe2-e663-7834-8cb4-babb29a873bf
+    difficulty: 1
+    stem: "Who is the Supreme Commander of the Indian armed forces?"
+    options:
+      - { id: a, text: "The President" }
+      - { id: b, text: "The Prime Minister" }
+      - { id: c, text: "The Defence Minister" }
+      - { id: d, text: "The Chief Justice of India" }
+    correct: a
+    explanation: "Article 53 vests the supreme command of the Defence Forces in the President, to be exercised according to law."
+  - topic_id: 66f68fe2-e663-7834-8cb4-babb29a873bf
+    difficulty: 2
+    stem: "On which date is Indian Air Force Day observed?"
+    options:
+      - { id: a, text: "15 January" }
+      - { id: b, text: "4 December" }
+      - { id: c, text: "8 October" }
+      - { id: d, text: "26 July" }
+    correct: c
+    explanation: "The IAF was established on 8 October 1932, and that date is observed as Air Force Day."
+  - topic_id: 66f68fe2-e663-7834-8cb4-babb29a873bf
+    difficulty: 2
+    stem: "Army Day in India is observed on"
+    options:
+      - { id: a, text: "15 January" }
+      - { id: b, text: "16 December" }
+      - { id: c, text: "8 October" }
+      - { id: d, text: "1 May" }
+    correct: a
+    explanation: "On 15 January 1949 General K. M. Cariappa took over as the first Indian Commander-in-Chief of the Army, and the day is marked as Army Day."
+  - topic_id: 66f68fe2-e663-7834-8cb4-babb29a873bf
+    difficulty: 2
+    stem: "Navy Day in India is observed on"
+    options:
+      - { id: a, text: "4 December" }
+      - { id: b, text: "15 January" }
+      - { id: c, text: "8 October" }
+      - { id: d, text: "26 January" }
+    correct: a
+    explanation: "Navy Day is on 4 December, marking the Indian Navy's attack on Karachi harbour (Operation Trident) in the 1971 war."
+  - topic_id: 66f68fe2-e663-7834-8cb4-babb29a873bf
+    difficulty: 3
+    stem: "Which of the following is a Junior Commissioned Officer (JCO) rank in the Indian Army?"
+    options:
+      - { id: a, text: "Lance Naik" }
+      - { id: b, text: "Havildar" }
+      - { id: c, text: "Subedar" }
+      - { id: d, text: "Captain" }
+    correct: c
+    explanation: "JCO ranks are Naib Subedar, Subedar and Subedar Major. Lance Naik and Havildar are non-commissioned ranks; Captain is a commissioned officer rank."
+  - topic_id: 66f68fe2-e663-7834-8cb4-babb29a873bf
+    difficulty: 3
+    stem: "Which Navy rank is equivalent to Major in the Army?"
+    options:
+      - { id: a, text: "Lieutenant" }
+      - { id: b, text: "Commander" }
+      - { id: c, text: "Sub Lieutenant" }
+      - { id: d, text: "Lieutenant Commander" }
+    correct: d
+    explanation: "Major corresponds to Lieutenant Commander in the Navy and Squadron Leader in the Air Force."
+  - topic_id: 66f68fe2-e663-7834-8cb4-babb29a873bf
+    difficulty: 3
+    stem: "The Navy rank equivalent to Brigadier in the Army is"
+    options:
+      - { id: a, text: "Captain" }
+      - { id: b, text: "Commodore" }
+      - { id: c, text: "Rear Admiral" }
+      - { id: d, text: "Commander" }
+    correct: b
+    explanation: "Brigadier equals Commodore in the Navy and Air Commodore in the Air Force. Captain matches Colonel."
+  - topic_id: 66f68fe2-e663-7834-8cb4-babb29a873bf
+    difficulty: 4
+    stem: "Who is the only officer of the Indian Air Force to have been promoted to the five-star rank of Marshal of the Air Force?"
+    options:
+      - { id: a, text: "Arjan Singh" }
+      - { id: b, text: "S. Mukherjee" }
+      - { id: c, text: "P. C. Lal" }
+      - { id: d, text: "Om Prakash Mehra" }
+    correct: a
+    explanation: "Arjan Singh, who led the IAF during the 1965 war, was given the ceremonial rank of Marshal of the Air Force in 2002."
+  - topic_id: 66f68fe2-e663-7834-8cb4-babb29a873bf
+    difficulty: 3
+    stem: "Who was the first Army officer to be promoted to Field Marshal in independent India, in 1973?"
+    options:
+      - { id: a, text: "K. M. Cariappa" }
+      - { id: b, text: "Sam Manekshaw" }
+      - { id: c, text: "K. S. Thimayya" }
+      - { id: d, text: "J. N. Chaudhuri" }
+    correct: b
+    explanation: "Sam Manekshaw, who led the Army in the 1971 war, became the first Field Marshal in January 1973. K. M. Cariappa was honoured in 1986."
+  - topic_id: 66f68fe2-e663-7834-8cb4-babb29a873bf
+    difficulty: 1
+    stem: "The National Defence Academy is located at"
+    options:
+      - { id: a, text: "Dehradun" }
+      - { id: b, text: "Khadakwasla, near Pune" }
+      - { id: c, text: "Wellington" }
+      - { id: d, text: "Gaya" }
+    correct: b
+    explanation: "The NDA is at Khadakwasla near Pune. The Indian Military Academy is at Dehradun and the Defence Services Staff College at Wellington."
+  - topic_id: ddc8809b-efd2-7d43-83b9-865c07406eed
+    difficulty: 1
+    stem: "In which year did the Kargil conflict between India and Pakistan take place?"
+    options:
+      - { id: a, text: "1971" }
+      - { id: b, text: "1999" }
+      - { id: c, text: "1965" }
+      - { id: d, text: "2001" }
+    correct: b
+    explanation: "The Kargil conflict took place in 1999 and the Indian operation was named Operation Vijay."
+  - topic_id: ddc8809b-efd2-7d43-83b9-865c07406eed
+    difficulty: 2
+    stem: "Kargil Vijay Diwas is observed on which date?"
+    options:
+      - { id: a, text: "26 July" }
+      - { id: b, text: "15 August" }
+      - { id: c, text: "16 December" }
+      - { id: d, text: "4 December" }
+    correct: a
+    explanation: "26 July marks the end of the 1999 Kargil conflict, with India's recapture of the heights."
+  - topic_id: ddc8809b-efd2-7d43-83b9-865c07406eed
+    difficulty: 3
+    stem: "Operation Meghdoot, launched in 1984, was an Indian military operation to secure"
+    options:
+      - { id: a, text: "The Golden Temple" }
+      - { id: b, text: "The Siachen Glacier" }
+      - { id: c, text: "The Rann of Kutch" }
+      - { id: d, text: "Tawang" }
+    correct: b
+    explanation: "Operation Meghdoot (April 1984) established Indian control over the Siachen Glacier heights."
+  - topic_id: ddc8809b-efd2-7d43-83b9-865c07406eed
+    difficulty: 2
+    stem: "In 1961, Operation Vijay of the Indian armed forces ended Portuguese rule in"
+    options:
+      - { id: a, text: "Pondicherry" }
+      - { id: b, text: "Hyderabad" }
+      - { id: c, text: "Goa" }
+      - { id: d, text: "Sikkim" }
+    correct: c
+    explanation: "Goa, Daman and Diu were liberated from Portuguese rule in December 1961 through Operation Vijay."
+  - topic_id: ddc8809b-efd2-7d43-83b9-865c07406eed
+    difficulty: 1
+    stem: "The 1971 war between India and Pakistan led to the creation of"
+    options:
+      - { id: a, text: "Sri Lanka" }
+      - { id: b, text: "Bhutan" }
+      - { id: c, text: "Nepal" }
+      - { id: d, text: "Bangladesh" }
+    correct: d
+    explanation: "East Pakistan became the independent nation of Bangladesh after the 1971 war."
+  - topic_id: ddc8809b-efd2-7d43-83b9-865c07406eed
+    difficulty: 3
+    stem: "India's first indigenous aircraft carrier, INS Vikrant, was built at"
+    options:
+      - { id: a, text: "Mazagon Dock, Mumbai" }
+      - { id: b, text: "Garden Reach Shipbuilders, Kolkata" }
+      - { id: c, text: "Cochin Shipyard" }
+      - { id: d, text: "Hindustan Shipyard, Visakhapatnam" }
+    correct: c
+    explanation: "The indigenous aircraft carrier INS Vikrant was designed in India and built at Cochin Shipyard."
+  - topic_id: ddc8809b-efd2-7d43-83b9-865c07406eed
+    difficulty: 2
+    stem: "Which is India's highest peacetime gallantry award?"
+    options:
+      - { id: a, text: "Param Vir Chakra" }
+      - { id: b, text: "Ashoka Chakra" }
+      - { id: c, text: "Vir Chakra" }
+      - { id: d, text: "Shaurya Chakra" }
+    correct: b
+    explanation: "The Param Vir Chakra is the highest wartime award. The Ashoka Chakra is the highest for gallantry in peacetime."
+  - topic_id: ddc8809b-efd2-7d43-83b9-865c07406eed
+    difficulty: 2
+    stem: "The Agni missile series is classified as"
+    options:
+      - { id: a, text: "Surface-to-air missiles" }
+      - { id: b, text: "Anti-tank missiles" }
+      - { id: c, text: "Surface-to-surface ballistic missiles" }
+      - { id: d, text: "Air-to-air missiles" }
+    correct: c
+    explanation: "The Agni family of missiles, developed under the Integrated Guided Missile Development Programme, are surface-to-surface ballistic missiles."
+  - topic_id: ddc8809b-efd2-7d43-83b9-865c07406eed
+    difficulty: 2
+    stem: "BrahMos is a"
+    options:
+      - { id: a, text: "Supersonic cruise missile developed jointly by India and Russia" }
+      - { id: b, text: "Fighter aircraft" }
+      - { id: c, text: "Main battle tank" }
+      - { id: d, text: "Reconnaissance satellite" }
+    correct: a
+    explanation: "BrahMos is a supersonic cruise missile built by a joint venture between India's DRDO and Russia's NPO Mashinostroyeniya."
+  - topic_id: ddc8809b-efd2-7d43-83b9-865c07406eed
+    difficulty: 2
+    stem: "The Tejas is a"
+    options:
+      - { id: a, text: "Transport aircraft" }
+      - { id: b, text: "Light combat aircraft" }
+      - { id: c, text: "Attack helicopter" }
+      - { id: d, text: "Submarine" }
+    correct: b
+    explanation: "The Tejas is an Indian single-engine light combat aircraft, designed by the Aeronautical Development Agency and built by HAL."
+  - topic_id: ddc8809b-efd2-7d43-83b9-865c07406eed
+    difficulty: 2
+    stem: "India conducted its Pokhran-II nuclear tests in which year?"
+    options:
+      - { id: a, text: "1974" }
+      - { id: b, text: "1988" }
+      - { id: c, text: "1998" }
+      - { id: d, text: "2003" }
+    correct: c
+    explanation: "Pokhran-I was in 1974, and Pokhran-II was in May 1998."
+  - topic_id: ddc8809b-efd2-7d43-83b9-865c07406eed
+    difficulty: 3
+    stem: "Who became India's first Chief of Defence Staff?"
+    options:
+      - { id: a, text: "General Bipin Rawat" }
+      - { id: b, text: "General V. P. Malik" }
+      - { id: c, text: "Admiral Sunil Lanba" }
+      - { id: d, text: "General Dalbir Singh" }
+    correct: a
+    explanation: "The post of CDS was created in December 2019, and General Bipin Rawat took charge as the first CDS in January 2020."
+  - topic_id: ddc8809b-efd2-7d43-83b9-865c07406eed
+    difficulty: 3
+    stem: "Exercise Malabar is"
+    options:
+      - { id: a, text: "An Army-only mountain warfare exercise" }
+      - { id: b, text: "A multilateral naval exercise involving India and partner navies" }
+      - { id: c, text: "An air force aerobatics show" }
+      - { id: d, text: "A civil defence drill" }
+    correct: b
+    explanation: "Malabar is a naval exercise that started between India and the United States and now includes other partner navies."
+  - topic_id: ddc8809b-efd2-7d43-83b9-865c07406eed
+    difficulty: 1
+    stem: "The India-China war took place in"
+    options:
+      - { id: a, text: "1947" }
+      - { id: b, text: "1962" }
+      - { id: c, text: "1971" }
+      - { id: d, text: "1984" }
+    correct: b
+    explanation: "The Sino-Indian war was fought in October and November 1962."
+  - topic_id: ddc8809b-efd2-7d43-83b9-865c07406eed
+    difficulty: 2
+    stem: "Vijay Diwas, commemorating India's victory in the 1971 war, is observed on"
+    options:
+      - { id: a, text: "26 July" }
+      - { id: b, text: "15 January" }
+      - { id: c, text: "8 October" }
+      - { id: d, text: "16 December" }
+    correct: d
+    explanation: "On 16 December 1971, Pakistani forces in the east surrendered at Dhaka, and the date is observed as Vijay Diwas."
+  - topic_id: b30ede3e-7c11-7e6a-8b18-d4a3e85b666d
+    difficulty: 2
+    stem: "A solid cube is painted on all faces and cut into 27 equal small cubes. How many small cubes have exactly 3 painted faces?"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "6" }
+      - { id: c, text: "8" }
+      - { id: d, text: "12" }
+    correct: c
+    explanation: "Only the 8 corner cubes touch three faces of the big cube."
+  - topic_id: b30ede3e-7c11-7e6a-8b18-d4a3e85b666d
+    difficulty: 3
+    stem: "A cube is painted on all faces and cut into 27 equal small cubes. How many small cubes have exactly 2 painted faces?"
+    options:
+      - { id: a, text: "12" }
+      - { id: b, text: "6" }
+      - { id: c, text: "8" }
+      - { id: d, text: "24" }
+    correct: a
+    explanation: "Each of the 12 edges has one middle cube touching exactly two faces, giving 12."
+  - topic_id: b30ede3e-7c11-7e6a-8b18-d4a3e85b666d
+    difficulty: 2
+    stem: "A person faces north, turns 90° clockwise, and then turns 180° anticlockwise. Which direction is he facing now?"
+    options:
+      - { id: a, text: "North" }
+      - { id: b, text: "South" }
+      - { id: c, text: "East" }
+      - { id: d, text: "West" }
+    correct: d
+    explanation: "North turned 90° clockwise is East. Turning 180° anticlockwise from East gives West."
+  - topic_id: b30ede3e-7c11-7e6a-8b18-d4a3e85b666d
+    difficulty: 3
+    stem: "At sunrise, a man's shadow falls exactly on his right side. Which direction is he facing?"
+    options:
+      - { id: a, text: "North" }
+      - { id: b, text: "South" }
+      - { id: c, text: "East" }
+      - { id: d, text: "West" }
+    correct: b
+    explanation: "At sunrise the sun is in the east, so the shadow points west. If west is on his right, he is facing south."
+  - topic_id: b30ede3e-7c11-7e6a-8b18-d4a3e85b666d
+    difficulty: 3
+    stem: "A clock in a mirror appears to show 3:00. What is the actual time?"
+    options:
+      - { id: a, text: "3:00" }
+      - { id: b, text: "6:00" }
+      - { id: c, text: "9:00" }
+      - { id: d, text: "12:00" }
+    correct: c
+    explanation: "Mirror time = 12:00 − shown time (as 11:60 − 3:00 = 8:60, i.e. 9:00). So the actual time is 9:00."
+  - topic_id: b30ede3e-7c11-7e6a-8b18-d4a3e85b666d
+    difficulty: 1
+    stem: "On a standard die, which number is on the face opposite to 2?"
+    options:
+      - { id: a, text: "3" }
+      - { id: b, text: "4" }
+      - { id: c, text: "5" }
+      - { id: d, text: "6" }
+    correct: c
+    explanation: "On a standard die, opposite faces add up to 7, so the face opposite 2 is 5."
+  - topic_id: b30ede3e-7c11-7e6a-8b18-d4a3e85b666d
+    difficulty: 4
+    stem: "How many squares of all sizes are there in a 3 × 3 grid of equal small squares?"
+    options:
+      - { id: a, text: "9" }
+      - { id: b, text: "12" }
+      - { id: c, text: "14" }
+      - { id: d, text: "16" }
+    correct: c
+    explanation: "There are 9 squares of side 1, 4 of side 2 and 1 of side 3. The total is 9 + 4 + 1 = 14."
+  - topic_id: b30ede3e-7c11-7e6a-8b18-d4a3e85b666d
+    difficulty: 2
+    stem: "Which one is the odd one out: Triangle, Square, Pentagon, Sphere?"
+    options:
+      - { id: a, text: "Triangle" }
+      - { id: b, text: "Sphere" }
+      - { id: c, text: "Square" }
+      - { id: d, text: "Pentagon" }
+    correct: b
+    explanation: "Triangle, square and pentagon are flat (2D) shapes. A sphere is a solid (3D) shape."
+  - topic_id: b30ede3e-7c11-7e6a-8b18-d4a3e85b666d
+    difficulty: 3
+    stem: "Raman ranks 7th from the top and 14th from the bottom in a class. How many students are in the class?"
+    options:
+      - { id: a, text: "19" }
+      - { id: b, text: "20" }
+      - { id: c, text: "21" }
+      - { id: d, text: "22" }
+    correct: b
+    explanation: "Total = 7 + 14 − 1 = 20, since Raman is counted in both ranks."
+  - topic_id: b30ede3e-7c11-7e6a-8b18-d4a3e85b666d
+    difficulty: 2
+    stem: "A soldier walks 8 km west and then 6 km north. How far is he from the starting point in a straight line?"
+    options:
+      - { id: a, text: "10 km" }
+      - { id: b, text: "12 km" }
+      - { id: c, text: "14 km" }
+      - { id: d, text: "7 km" }
+    correct: a
+    explanation: "The two legs are at right angles, so the distance is √(8² + 6²) = √100 = 10 km."
+  - topic_id: b30ede3e-7c11-7e6a-8b18-d4a3e85b666d
+    difficulty: 2
+    stem: "Find the next letter in the series B, E, H, K, ?"
+    options:
+      - { id: a, text: "M" }
+      - { id: b, text: "O" }
+      - { id: c, text: "P" }
+      - { id: d, text: "N" }
+    correct: d
+    explanation: "Each letter moves 3 steps forward: B, E, H, K, N."
+  - topic_id: b30ede3e-7c11-7e6a-8b18-d4a3e85b666d
+    difficulty: 4
+    stem: "A cube of side 3 cm is painted on all faces and cut into 1 cm cubes. How many small cubes have no paint at all?"
+    options:
+      - { id: a, text: "0" }
+      - { id: b, text: "1" }
+      - { id: c, text: "6" }
+      - { id: d, text: "8" }
+    correct: b
+    explanation: "Only the single cube in the very centre of the 3 × 3 × 3 block touches no outer face."
+  - topic_id: b30ede3e-7c11-7e6a-8b18-d4a3e85b666d
+    difficulty: 2
+    stem: "How many degrees does the minute hand of a clock move in 10 minutes?"
+    options:
+      - { id: a, text: "30°" }
+      - { id: b, text: "45°" }
+      - { id: c, text: "60°" }
+      - { id: d, text: "90°" }
+    correct: c
+    explanation: "The minute hand moves 360° in 60 minutes, which is 6° per minute. In 10 minutes it moves 60°."
+  - topic_id: b30ede3e-7c11-7e6a-8b18-d4a3e85b666d
+    difficulty: 3
+    stem: "Radar : Aircraft :: Sonar : ?"
+    options:
+      - { id: a, text: "Submarine" }
+      - { id: b, text: "Sky" }
+      - { id: c, text: "Pilot" }
+      - { id: d, text: "Road" }
+    correct: a
+    explanation: "Radar detects aircraft in the air, and sonar detects objects such as submarines under water."

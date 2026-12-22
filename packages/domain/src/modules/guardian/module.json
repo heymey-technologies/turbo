@@ -1,0 +1,18 @@
+{
+  "name": "guardian",
+  "summary": "Guardians and under-18 accounts (plan v2 Phase 7): verifiable parental consent under India's DPDP Act, guardian approval, pause, deletion and a progress summary.",
+  "owns": ["GuardianRequest", "GuardianLink"],
+  "responsibilities": [
+    "a minor aged 13 to 17 asks a guardian to approve; under 13 stays on the waitlist",
+    "before approval only a pending record is kept: hashed guardian email, date of birth, hashed secrets; erased after 7 days or when used",
+    "the guardian signs in with their own email and approves with a single-use code that is locked after 5 wrong tries",
+    "the approved account is created restricted (users.minorUntil) and the API enforces the restrictions on every request",
+    "the guardian can pause, resume, see a progress summary (never messages) and delete the account with an emailed code",
+    "Desk Support can see the link state and revoke on request, audited"
+  ],
+  "dependsOn": ["audit", "auth", "users"],
+  "publishes": ["guardian.approved", "guardian.revoked"],
+  "buildWeek": 4,
+  "coverageTarget": 90,
+  "founderApprovalRequired": true
+}

@@ -1,0 +1,1253 @@
+# R33 lit-check questions, batch 05. Original questions written for HeyMey. Shown as "practice set, not official".
+set: r33-batch-05
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R33 draft, in review), written from the official syllabus topic names."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-05
+  exam: ca-inter
+questions:
+  - id: 5e330000-0005-4000-8000-000000000001
+    topic_id: b258adb5-f731-78ef-87dc-7c0b5a76271c
+    difficulty: 1
+    stem: "In the Framework for Preparation and Presentation of Financial Statements, which two elements are directly related to the measurement of financial position?"
+    options:
+      - { id: a, text: "Income and expenses" }
+      - { id: b, text: "Assets and liabilities" }
+      - { id: c, text: "Sales and purchases" }
+      - { id: d, text: "Debtors and creditors only" }
+    correct: b
+    explanation: "Assets, liabilities and equity describe the financial position, while income and expenses describe performance."
+  - id: 5e330000-0005-4000-8000-000000000002
+    topic_id: b258adb5-f731-78ef-87dc-7c0b5a76271c
+    difficulty: 2
+    stem: "Financial statements are normally prepared on the assumption that the enterprise will continue in operation for the foreseeable future. This assumption is called:"
+    options:
+      - { id: a, text: "Accrual basis" }
+      - { id: b, text: "Materiality" }
+      - { id: c, text: "Prudence" }
+      - { id: d, text: "Going concern" }
+    correct: d
+    explanation: "Going concern assumes the enterprise has neither the intention nor the need to liquidate or curtail its operations materially."
+  - id: 5e330000-0005-4000-8000-000000000003
+    topic_id: b258adb5-f731-78ef-87dc-7c0b5a76271c
+    difficulty: 3
+    stem: "As per the Framework, a liability is best described as:"
+    options:
+      - { id: a, text: "A present obligation arising from past events, whose settlement is expected to result in an outflow of resources" }
+      - { id: b, text: "Any amount that the enterprise expects to spend in the future" }
+      - { id: c, text: "A possible obligation that depends on a future uncertain event" }
+      - { id: d, text: "A resource controlled by the enterprise from which future benefits are expected" }
+    correct: a
+    explanation: "A liability needs a present obligation from past events with an expected outflow of economic benefits; option d describes an asset."
+  - id: 5e330000-0005-4000-8000-000000000004
+    topic_id: ccad611b-6852-7d0a-8408-ec138abb0f80
+    difficulty: 1
+    stem: "Which Accounting Standard deals with the Disclosure of Accounting Policies?"
+    options:
+      - { id: a, text: "AS 2" }
+      - { id: b, text: "AS 3" }
+      - { id: c, text: "AS 1" }
+      - { id: d, text: "AS 9" }
+    correct: c
+    explanation: "AS 1 is the standard on Disclosure of Accounting Policies."
+  - id: 5e330000-0005-4000-8000-000000000005
+    topic_id: ccad611b-6852-7d0a-8408-ec138abb0f80
+    difficulty: 2
+    stem: "Valuation of inventories is covered by which Accounting Standard?"
+    options:
+      - { id: a, text: "AS 2" }
+      - { id: b, text: "AS 10" }
+      - { id: c, text: "AS 5" }
+      - { id: d, text: "AS 12" }
+    correct: a
+    explanation: "AS 2 prescribes that inventories are valued at the lower of cost and net realisable value."
+  - id: 5e330000-0005-4000-8000-000000000006
+    topic_id: ccad611b-6852-7d0a-8408-ec138abb0f80
+    difficulty: 3
+    stem: "Which Accounting Standard deals with Provisions, Contingent Liabilities and Contingent Assets?"
+    options:
+      - { id: a, text: "AS 26" }
+      - { id: b, text: "AS 28" }
+      - { id: c, text: "AS 14" }
+      - { id: d, text: "AS 29" }
+    correct: d
+    explanation: "AS 29 sets the recognition and measurement rules for provisions and the treatment of contingent items."
+  - id: 5e330000-0005-4000-8000-000000000007
+    topic_id: 38a81d6b-a1e8-7f04-81cb-a5f8c28b6603
+    difficulty: 1
+    stem: "When a company issues shares at a price above their face value, the excess amount is credited to:"
+    options:
+      - { id: a, text: "Securities Premium Account" }
+      - { id: b, text: "Capital Reserve Account" }
+      - { id: c, text: "Profit and Loss Account" }
+      - { id: d, text: "General Reserve" }
+    correct: a
+    explanation: "The amount received over face value is a securities premium and is credited to the Securities Premium Account."
+  - id: 5e330000-0005-4000-8000-000000000008
+    topic_id: 38a81d6b-a1e8-7f04-81cb-a5f8c28b6603
+    difficulty: 2
+    stem: "Under the Companies Act, 2013, preference shares may be redeemed only out of:"
+    options:
+      - { id: a, text: "Securities premium collected on equity shares" }
+      - { id: b, text: "Profits available for dividend or the proceeds of a fresh issue of shares" }
+      - { id: c, text: "Any reserve of the company" }
+      - { id: d, text: "Borrowings from banks" }
+    correct: b
+    explanation: "Section 55 allows redemption only from distributable profits or from the proceeds of a fresh issue made for that purpose."
+  - id: 5e330000-0005-4000-8000-000000000009
+    topic_id: 38a81d6b-a1e8-7f04-81cb-a5f8c28b6603
+    difficulty: 3
+    stem: "Subject to a special resolution, a company may buy back its shares up to what limit of the total paid-up capital and free reserves?"
+    options:
+      - { id: a, text: "10 percent" }
+      - { id: b, text: "50 percent" }
+      - { id: c, text: "25 percent" }
+      - { id: d, text: "75 percent" }
+    correct: c
+    explanation: "Section 68 caps buy-back at 25 percent of the total paid-up capital and free reserves; a board resolution alone allows only up to 10 percent."
+  - id: 5e330000-0005-4000-8000-000000000010
+    topic_id: 15f54f6b-b550-7076-8641-699ac2729ef5
+    difficulty: 1
+    stem: "A dependent branch is one that:"
+    options:
+      - { id: a, text: "Keeps its own complete set of books of account" }
+      - { id: b, text: "Is located outside India" }
+      - { id: c, text: "Sells goods only for cash" }
+      - { id: d, text: "Does not keep full books, so the head office maintains the accounts" }
+    correct: d
+    explanation: "A dependent branch depends on the head office for goods and for maintaining its accounts."
+  - id: 5e330000-0005-4000-8000-000000000011
+    topic_id: 15f54f6b-b550-7076-8641-699ac2729ef5
+    difficulty: 2
+    stem: "Under AS 11, for a foreign branch that is an integral foreign operation, non-monetary items carried at historical cost are reported at:"
+    options:
+      - { id: a, text: "The closing rate" }
+      - { id: b, text: "The exchange rate on the date of the transaction" }
+      - { id: c, text: "The average rate of the year" }
+      - { id: d, text: "The opening rate of the year" }
+    correct: b
+    explanation: "For integral operations, items carried at historical cost are translated at the rate on the date of the original transaction."
+  - id: 5e330000-0005-4000-8000-000000000012
+    topic_id: 15f54f6b-b550-7076-8641-699ac2729ef5
+    difficulty: 3
+    stem: "For a non-integral foreign operation, exchange differences arising on translation of its financial statements are accumulated in:"
+    options:
+      - { id: a, text: "Foreign Currency Translation Reserve" }
+      - { id: b, text: "Securities Premium Account" }
+      - { id: c, text: "Revenue of the current year" }
+      - { id: d, text: "Capital Redemption Reserve" }
+    correct: a
+    explanation: "AS 11 requires these differences to be accumulated in a foreign currency translation reserve until the investment is disposed of."
+  - id: 5e330000-0005-4000-8000-000000000013
+    topic_id: ffe30656-b180-7a9f-812e-c9c4050d9afb
+    difficulty: 1
+    stem: "What is the minimum number of members required to form a public company?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "3" }
+      - { id: c, text: "5" }
+      - { id: d, text: "7" }
+    correct: d
+    explanation: "A public company needs at least 7 members; a private company needs at least 2."
+  - id: 5e330000-0005-4000-8000-000000000014
+    topic_id: ffe30656-b180-7a9f-812e-c9c4050d9afb
+    difficulty: 2
+    stem: "A company with only one person as its member is known as:"
+    options:
+      - { id: a, text: "A One Person Company" }
+      - { id: b, text: "A Section 8 company" }
+      - { id: c, text: "A holding company" }
+      - { id: d, text: "A dormant company" }
+    correct: a
+    explanation: "Section 2(62) defines a One Person Company as a company with one person as its member."
+  - id: 5e330000-0005-4000-8000-000000000015
+    topic_id: ffe30656-b180-7a9f-812e-c9c4050d9afb
+    difficulty: 3
+    stem: "The maximum number of members a private company can have, excluding present employee members and former employees who remain members, is:"
+    options:
+      - { id: a, text: "50" }
+      - { id: b, text: "100" }
+      - { id: c, text: "200" }
+      - { id: d, text: "500" }
+    correct: c
+    explanation: "The Companies Act, 2013 limits a private company to 200 members, excluding employee members and former employees who were members while employed."
+  - id: 5e330000-0005-4000-8000-000000000016
+    topic_id: e06c3ae0-6a9e-7c50-8020-5a8e17359979
+    difficulty: 1
+    stem: "Which document of a company contains its objects clause?"
+    options:
+      - { id: a, text: "Articles of Association" }
+      - { id: b, text: "Memorandum of Association" }
+      - { id: c, text: "Prospectus" }
+      - { id: d, text: "Certificate of commencement" }
+    correct: b
+    explanation: "The memorandum of association states the name, registered office, objects and capital of the company."
+  - id: 5e330000-0005-4000-8000-000000000017
+    topic_id: e06c3ae0-6a9e-7c50-8020-5a8e17359979
+    difficulty: 2
+    stem: "A company must have its registered office capable of receiving communications from the date of its incorporation or within how many days after incorporation?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "15 days" }
+      - { id: c, text: "60 days" }
+      - { id: d, text: "30 days" }
+    correct: d
+    explanation: "Section 12 requires the registered office to be in place within 30 days of incorporation, with verification filed with the Registrar."
+  - id: 5e330000-0005-4000-8000-000000000018
+    topic_id: e06c3ae0-6a9e-7c50-8020-5a8e17359979
+    difficulty: 3
+    stem: "The certificate of incorporation issued by the Registrar is conclusive evidence that:"
+    options:
+      - { id: a, text: "The company will earn profits" }
+      - { id: b, text: "The directors are free of any liability" }
+      - { id: c, text: "All the requirements of registration have been complied with and the company is duly registered" }
+      - { id: d, text: "The company's capital has been fully subscribed" }
+    correct: c
+    explanation: "Section 7(2) makes the certificate conclusive evidence that registration requirements were met and the company is duly registered."
+  - id: 5e330000-0005-4000-8000-000000000020
+    topic_id: 236715d0-4e3f-7429-8808-1afa6c86855b
+    difficulty: 2
+    stem: "A private placement of securities can be made to a maximum of how many persons in a financial year (excluding qualified institutional buyers and employees under a stock option scheme)?"
+    options:
+      - { id: a, text: "50" }
+      - { id: b, text: "200" }
+      - { id: c, text: "500" }
+      - { id: d, text: "1,000" }
+    correct: b
+    explanation: "The Companies Act, 2013 limits a private placement offer to 200 persons in a financial year, excluding the stated exceptions."
+  - id: 5e330000-0005-4000-8000-000000000021
+    topic_id: 236715d0-4e3f-7429-8808-1afa6c86855b
+    difficulty: 3
+    stem: "Money received from applicants in a public issue must be kept, until allotment, in:"
+    options:
+      - { id: a, text: "The company's general current account" }
+      - { id: b, text: "The personal account of the managing director" }
+      - { id: c, text: "A separate bank account in a scheduled bank" }
+      - { id: d, text: "A fixed deposit with any private lender" }
+    correct: c
+    explanation: "The Act requires application money to be held in a separate account with a scheduled bank so that it can be refunded if allotment fails."
+  - id: 5e330000-0005-4000-8000-000000000022
+    topic_id: 182d4950-5c9f-7a2e-8165-ef32055c3d17
+    difficulty: 1
+    stem: "Under the Companies Act, 2013, the share capital of a company limited by shares can be of which two kinds?"
+    options:
+      - { id: a, text: "Equity share capital and preference share capital" }
+      - { id: b, text: "Debenture capital and loan capital" }
+      - { id: c, text: "Fixed capital and floating capital" }
+      - { id: d, text: "Owned capital and reserve capital" }
+    correct: a
+    explanation: "Section 43 recognises equity share capital and preference share capital."
+  - id: 5e330000-0005-4000-8000-000000000023
+    topic_id: 182d4950-5c9f-7a2e-8165-ef32055c3d17
+    difficulty: 2
+    stem: "Sweat equity shares are shares issued by a company to its directors or employees:"
+    options:
+      - { id: a, text: "Only to repay a loan taken from them" }
+      - { id: b, text: "Only to the general public at a premium" }
+      - { id: c, text: "As bonus shares out of free reserves" }
+      - { id: d, text: "At a discount or for consideration other than cash, for know-how or value additions" }
+    correct: d
+    explanation: "Section 2(88) defines sweat equity as shares issued at a discount or for non-cash consideration for know-how or intellectual property rights."
+  - id: 5e330000-0005-4000-8000-000000000024
+    topic_id: 182d4950-5c9f-7a2e-8165-ef32055c3d17
+    difficulty: 3
+    stem: "Preference shares cannot be issued with a redemption period beyond how many years from the date of issue (apart from specified infrastructure companies)?"
+    options:
+      - { id: a, text: "10 years" }
+      - { id: b, text: "15 years" }
+      - { id: c, text: "20 years" }
+      - { id: d, text: "30 years" }
+    correct: c
+    explanation: "Section 55 caps the redemption period at 20 years, with a longer period allowed only for certain infrastructure companies."
+  - id: 5e330000-0005-4000-8000-000000000025
+    topic_id: a998c16d-36ab-7bba-8d43-0a863d2a09a5
+    difficulty: 1
+    stem: "Under the deposit rules of the Companies Act, 2013, a deposit includes:"
+    options:
+      - { id: a, text: "Only money received from a bank" }
+      - { id: b, text: "Any receipt of money by way of deposit or loan or in any other form by a company, unless excluded" }
+      - { id: c, text: "Only share application money" }
+      - { id: d, text: "Only salary advances to employees" }
+    correct: b
+    explanation: "Section 2(31) defines a deposit widely, and the rules then list the receipts that are not treated as deposits."
+  - id: 5e330000-0005-4000-8000-000000000026
+    topic_id: a998c16d-36ab-7bba-8d43-0a863d2a09a5
+    difficulty: 2
+    stem: "The period of a deposit accepted by a company under the rules is generally not less than 6 months and not more than:"
+    options:
+      - { id: a, text: "12 months" }
+      - { id: b, text: "24 months" }
+      - { id: c, text: "60 months" }
+      - { id: d, text: "36 months" }
+    correct: d
+    explanation: "Deposits are accepted for a period of at least 6 months and at most 36 months."
+  - id: 5e330000-0005-4000-8000-000000000027
+    topic_id: a998c16d-36ab-7bba-8d43-0a863d2a09a5
+    difficulty: 3
+    stem: "A company that accepts deposits must deposit, before 30 April each year, what share of the deposits maturing in the next financial year in a separate Deposit Repayment Reserve Account?"
+    options:
+      - { id: a, text: "20 percent" }
+      - { id: b, text: "5 percent" }
+      - { id: c, text: "50 percent" }
+      - { id: d, text: "100 percent" }
+    correct: a
+    explanation: "The rules require at least 20 percent of the deposits maturing during the next financial year to be kept in a separate bank account."
+  - id: 5e330000-0005-4000-8000-000000000028
+    topic_id: 04a3b642-8b5c-7a79-8a90-48f8df0058cc
+    difficulty: 1
+    stem: "A charge on the assets of a company means:"
+    options:
+      - { id: a, text: "A fee payable to the Registrar" }
+      - { id: b, text: "An interest or lien created on the property or assets of the company as security" }
+      - { id: c, text: "A penalty imposed by the court" }
+      - { id: d, text: "A dividend declared on shares" }
+    correct: b
+    explanation: "Section 2(16) defines a charge as an interest or lien on property or assets given as security, and it includes a mortgage."
+  - id: 5e330000-0005-4000-8000-000000000029
+    topic_id: 04a3b642-8b5c-7a79-8a90-48f8df0058cc
+    difficulty: 2
+    stem: "A charge must ordinarily be registered with the Registrar within how many days of its creation?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "15 days" }
+      - { id: c, text: "30 days" }
+      - { id: d, text: "90 days" }
+    correct: c
+    explanation: "Section 77 requires registration within 30 days of creation, extendable by the Registrar on payment of additional fees."
+  - id: 5e330000-0005-4000-8000-000000000030
+    topic_id: 04a3b642-8b5c-7a79-8a90-48f8df0058cc
+    difficulty: 3
+    stem: "What is the effect of not registering a charge that requires registration?"
+    options:
+      - { id: a, text: "The charge is not taken into account by the liquidator or any other creditor" }
+      - { id: b, text: "The charge becomes valid after one year" }
+      - { id: c, text: "The company is dissolved" }
+      - { id: d, text: "The charge becomes a first charge on all assets" }
+    correct: a
+    explanation: "Under section 77(3), an unregistered charge is not taken into account by a liquidator or any other creditor."
+  - id: 5e330000-0005-4000-8000-000000000031
+    topic_id: ed693240-0903-738c-87e4-6ae6640fd0ea
+    difficulty: 1
+    stem: "The gap between two annual general meetings of a company must not exceed:"
+    options:
+      - { id: a, text: "6 months" }
+      - { id: b, text: "12 months" }
+      - { id: c, text: "18 months" }
+      - { id: d, text: "15 months" }
+    correct: d
+    explanation: "Section 96 requires that not more than 15 months pass between two annual general meetings."
+  - id: 5e330000-0005-4000-8000-000000000032
+    topic_id: ed693240-0903-738c-87e4-6ae6640fd0ea
+    difficulty: 2
+    stem: "A general meeting must be called by giving notice of at least how many clear days?"
+    options:
+      - { id: a, text: "7 clear days" }
+      - { id: b, text: "14 clear days" }
+      - { id: c, text: "21 clear days" }
+      - { id: d, text: "45 clear days" }
+    correct: c
+    explanation: "Section 101 requires at least 21 clear days' notice, unless shorter notice is consented to by the required majority."
+  - id: 5e330000-0005-4000-8000-000000000033
+    topic_id: ed693240-0903-738c-87e4-6ae6640fd0ea
+    difficulty: 3
+    stem: "For a general meeting of a public company with up to 1,000 members, the quorum is:"
+    options:
+      - { id: a, text: "Five members personally present" }
+      - { id: b, text: "Fifteen members personally present" }
+      - { id: c, text: "Thirty members personally present" }
+      - { id: d, text: "Two members personally present" }
+    correct: a
+    explanation: "Section 103 fixes the quorum at 5 members for up to 1,000 members, 15 for 1,001 to 5,000, and 30 above 5,000."
+  - id: 5e330000-0005-4000-8000-000000000034
+    topic_id: 4ed395a3-ff9f-7ffb-8d9a-fca7dbc71a65
+    difficulty: 1
+    stem: "A final dividend of a company is declared by:"
+    options:
+      - { id: a, text: "The Registrar of Companies" }
+      - { id: b, text: "The company's members at the annual general meeting" }
+      - { id: c, text: "The company's auditors" }
+      - { id: d, text: "The stock exchange" }
+    correct: b
+    explanation: "Members declare the final dividend at the AGM, and the amount cannot exceed what the board recommended."
+  - id: 5e330000-0005-4000-8000-000000000035
+    topic_id: 4ed395a3-ff9f-7ffb-8d9a-fca7dbc71a65
+    difficulty: 2
+    stem: "A declared dividend must be paid to shareholders within how many days from the date of declaration?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "15 days" }
+      - { id: c, text: "60 days" }
+      - { id: d, text: "30 days" }
+    correct: d
+    explanation: "Section 127 and section 123 require payment of the declared dividend within 30 days."
+  - id: 5e330000-0005-4000-8000-000000000036
+    topic_id: 4ed395a3-ff9f-7ffb-8d9a-fca7dbc71a65
+    difficulty: 3
+    stem: "Dividend that remains unpaid or unclaimed for 7 years from the date of transfer to the Unpaid Dividend Account is transferred to:"
+    options:
+      - { id: a, text: "The company's general reserve" }
+      - { id: b, text: "The Investor Education and Protection Fund" }
+      - { id: c, text: "The Consolidated Fund of the State" }
+      - { id: d, text: "The directors in proportion to their holdings" }
+    correct: b
+    explanation: "Section 124 requires such amounts to be transferred to the Investor Education and Protection Fund."
+  - id: 5e330000-0005-4000-8000-000000000037
+    topic_id: 363fa818-3493-76b9-8017-cf9f72369775
+    difficulty: 1
+    stem: "Books of account of a company must be kept at:"
+    options:
+      - { id: a, text: "The registered office of the company" }
+      - { id: b, text: "The office of the auditor" }
+      - { id: c, text: "The residence of the chairman" }
+      - { id: d, text: "The office of the Registrar" }
+    correct: a
+    explanation: "Section 128 requires books of account to be kept at the registered office, or at another place decided by the board with notice to the Registrar."
+  - id: 5e330000-0005-4000-8000-000000000038
+    topic_id: 363fa818-3493-76b9-8017-cf9f72369775
+    difficulty: 2
+    stem: "Books of account and other relevant papers must be preserved for not less than how many financial years?"
+    options:
+      - { id: a, text: "3 years" }
+      - { id: b, text: "5 years" }
+      - { id: c, text: "10 years" }
+      - { id: d, text: "8 years" }
+    correct: d
+    explanation: "Section 128(5) requires books of account to be kept for at least 8 financial years immediately preceding the current year."
+  - id: 5e330000-0005-4000-8000-000000000039
+    topic_id: 363fa818-3493-76b9-8017-cf9f72369775
+    difficulty: 3
+    stem: "A company covered by the CSR provisions must spend at least what share of its average net profit of the preceding three financial years on CSR activities?"
+    options:
+      - { id: a, text: "1 percent" }
+      - { id: b, text: "5 percent" }
+      - { id: c, text: "2 percent" }
+      - { id: d, text: "10 percent" }
+    correct: c
+    explanation: "Section 135 requires a spend of at least 2 percent of the average net profit of the previous three financial years."
+  - id: 5e330000-0005-4000-8000-000000000040
+    topic_id: e07440a5-f159-719e-8b1f-dc976ee072bc
+    difficulty: 1
+    stem: "Who is appointed as the auditor of a company at its annual general meeting?"
+    options:
+      - { id: a, text: "A chartered accountant or a firm of chartered accountants" }
+      - { id: b, text: "Any company secretary" }
+      - { id: c, text: "A body corporate" }
+      - { id: d, text: "Any director of the company" }
+    correct: a
+    explanation: "Only a chartered accountant or a firm of chartered accountants can be appointed as auditor, and a body corporate cannot."
+  - id: 5e330000-0005-4000-8000-000000000041
+    topic_id: e07440a5-f159-719e-8b1f-dc976ee072bc
+    difficulty: 2
+    stem: "The first auditor of a company, other than a government company, is appointed by the Board within how many days of registration?"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "60 days" }
+      - { id: c, text: "90 days" }
+      - { id: d, text: "15 days" }
+    correct: a
+    explanation: "Under section 139(6) the Board appoints the first auditor within 30 days of registration."
+  - id: 5e330000-0005-4000-8000-000000000042
+    topic_id: e07440a5-f159-719e-8b1f-dc976ee072bc
+    difficulty: 3
+    stem: "For certain companies, an audit firm may be appointed for a maximum of how many consecutive terms of 5 years each?"
+    options:
+      - { id: a, text: "One term" }
+      - { id: b, text: "Three terms" }
+      - { id: c, text: "Two terms" }
+      - { id: d, text: "No limit" }
+    correct: c
+    explanation: "Section 139(2) allows an individual auditor one term of 5 years and an audit firm two terms of 5 consecutive years."
+  - id: 5e330000-0005-4000-8000-000000000043
+    topic_id: 7045df75-3acd-768d-8956-552946b9cf88
+    difficulty: 1
+    stem: "A foreign company under the Companies Act, 2013 is a company that:"
+    options:
+      - { id: a, text: "Has only foreign shareholders" }
+      - { id: b, text: "Is incorporated outside India and has a place of business in India" }
+      - { id: c, text: "Is incorporated in India with foreign directors" }
+      - { id: d, text: "Exports goods only" }
+    correct: b
+    explanation: "Section 2(42) defines a foreign company as one incorporated outside India that has a place of business in India."
+  - id: 5e330000-0005-4000-8000-000000000044
+    topic_id: 7045df75-3acd-768d-8956-552946b9cf88
+    difficulty: 2
+    stem: "A foreign company must deliver the prescribed documents to the Registrar within how many days of establishing a place of business in India?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "15 days" }
+      - { id: c, text: "90 days" }
+      - { id: d, text: "30 days" }
+    correct: d
+    explanation: "Section 380 requires the documents to be filed within 30 days of establishing a place of business in India."
+  - id: 5e330000-0005-4000-8000-000000000045
+    topic_id: 7045df75-3acd-768d-8956-552946b9cf88
+    difficulty: 3
+    stem: "Every foreign company must, each year, deliver to the Registrar:"
+    options:
+      - { id: a, text: "Only a list of its Indian customers" }
+      - { id: b, text: "Only its share certificates" }
+      - { id: c, text: "Its balance sheet and profit and loss account, as prepared in its country of incorporation" }
+      - { id: d, text: "A copy of its prospectus for each year" }
+    correct: c
+    explanation: "Section 381 requires a foreign company to file its annual financial statements, with the particulars prescribed, with the Registrar."
+  - id: 5e330000-0005-4000-8000-000000000047
+    topic_id: 79c6af28-8e29-72c9-8f57-4fc8ff599cf6
+    difficulty: 2
+    stem: "What is the minimum number of partners required in an LLP?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "2" }
+      - { id: c, text: "3" }
+      - { id: d, text: "7" }
+    correct: b
+    explanation: "An LLP must have at least 2 partners, and it has no maximum limit."
+  - id: 5e330000-0005-4000-8000-000000000048
+    topic_id: 79c6af28-8e29-72c9-8f57-4fc8ff599cf6
+    difficulty: 3
+    stem: "Every LLP must have at least two designated partners who are individuals, and at least one of them must be:"
+    options:
+      - { id: a, text: "A chartered accountant" }
+      - { id: b, text: "A company secretary" }
+      - { id: c, text: "A resident in India, meaning stay in India for at least 120 days in the preceding year" }
+      - { id: d, text: "A person above 60 years of age" }
+    correct: c
+    explanation: "Section 7 requires at least one designated partner to be resident in India, which means staying in India for at least 120 days during the preceding one year."
+  - id: 5e330000-0005-4000-8000-000000000049
+    topic_id: 90914bf2-9c22-7cfa-88aa-7a48288958f3
+    difficulty: 1
+    stem: "Under the General Clauses Act, 1897, the term person includes:"
+    options:
+      - { id: a, text: "Only a natural individual" }
+      - { id: b, text: "Any company or association or body of individuals, whether incorporated or not" }
+      - { id: c, text: "Only a registered company" }
+      - { id: d, text: "Only a citizen of India" }
+    correct: b
+    explanation: "Section 3(42) says that person includes any company or association or body of individuals whether incorporated or not."
+  - id: 5e330000-0005-4000-8000-000000000050
+    topic_id: 90914bf2-9c22-7cfa-88aa-7a48288958f3
+    difficulty: 2
+    stem: "Under the General Clauses Act, 1897, the word month means a month reckoned according to:"
+    options:
+      - { id: a, text: "The lunar calendar" }
+      - { id: b, text: "A period of exactly 30 days" }
+      - { id: c, text: "The financial year" }
+      - { id: d, text: "The British (Gregorian) calendar" }
+    correct: d
+    explanation: "Section 3(35) defines month as a month reckoned according to the British calendar."
+  - id: 5e330000-0005-4000-8000-000000000051
+    topic_id: 90914bf2-9c22-7cfa-88aa-7a48288958f3
+    difficulty: 3
+    stem: "Under Section 9 of the General Clauses Act, 1897, when a period is stated to run from a certain day, that day is:"
+    options:
+      - { id: a, text: "Included in computing the period" }
+      - { id: b, text: "Counted as half a day" }
+      - { id: c, text: "Excluded in computing the period" }
+      - { id: d, text: "Counted only if it is a holiday" }
+    correct: c
+    explanation: "Section 9 provides that the first day is excluded when words like from are used to fix the start of a period."
+  - id: 5e330000-0005-4000-8000-000000000052
+    topic_id: 17bce64d-16a6-7581-8133-337bcc4d64fa
+    difficulty: 1
+    stem: "Under the literal rule of interpretation, words of a statute are given:"
+    options:
+      - { id: a, text: "Their natural, plain and ordinary meaning" }
+      - { id: b, text: "Whatever meaning the judge finds fair" }
+      - { id: c, text: "Their meaning as used in another country" }
+      - { id: d, text: "A meaning that fits the opinion of the minister" }
+    correct: a
+    explanation: "The literal rule gives words their ordinary grammatical meaning, unless that produces an absurdity."
+  - id: 5e330000-0005-4000-8000-000000000053
+    topic_id: 17bce64d-16a6-7581-8133-337bcc4d64fa
+    difficulty: 2
+    stem: "The Mischief Rule of interpretation, laid down in Heydon's case, asks the court to find out:"
+    options:
+      - { id: a, text: "The meaning of each word in a dictionary" }
+      - { id: b, text: "The defect or mischief in the old law that the statute was meant to cure" }
+      - { id: c, text: "The personal views of the drafter" }
+      - { id: d, text: "The foreign law that influenced the statute" }
+    correct: b
+    explanation: "Heydon's case asks what the common law was, what mischief it left, and what remedy Parliament provided, so the court prefers the construction that suppresses the mischief."
+  - id: 5e330000-0005-4000-8000-000000000054
+    topic_id: 17bce64d-16a6-7581-8133-337bcc4d64fa
+    difficulty: 3
+    stem: "The rule of ejusdem generis means that general words that follow specific words are:"
+    options:
+      - { id: a, text: "Given the widest possible meaning" }
+      - { id: b, text: "Ignored by the court" }
+      - { id: c, text: "Read as limited to things of the same kind as the specific words" }
+      - { id: d, text: "Read as applying only to the first word" }
+    correct: c
+    explanation: "Ejusdem generis, meaning of the same kind, restricts general words to the class suggested by the specific words before them."
+  - id: 5e330000-0005-4000-8000-000000000055
+    topic_id: de94f3b6-97be-7492-8656-9f128f01a4cf
+    difficulty: 1
+    stem: "The Foreign Exchange Management Act, 1999 replaced which earlier Act?"
+    options:
+      - { id: a, text: "The Foreign Exchange Regulation Act, 1973" }
+      - { id: b, text: "The Companies Act, 1956" }
+      - { id: c, text: "The Indian Contract Act, 1872" }
+      - { id: d, text: "The Customs Act, 1962" }
+    correct: a
+    explanation: "FEMA 1999 replaced FERA 1973, shifting the focus from control to management of foreign exchange."
+  - id: 5e330000-0005-4000-8000-000000000056
+    topic_id: de94f3b6-97be-7492-8656-9f128f01a4cf
+    difficulty: 2
+    stem: "Under FEMA, 1999, a person cannot deal in foreign exchange except through:"
+    options:
+      - { id: a, text: "Any registered company" }
+      - { id: b, text: "An authorised person" }
+      - { id: c, text: "A local money lender" }
+      - { id: d, text: "The nearest post office only" }
+    correct: b
+    explanation: "Section 3 prohibits dealing in foreign exchange except through an authorised person, such as an authorised dealer."
+  - id: 5e330000-0005-4000-8000-000000000057
+    topic_id: de94f3b6-97be-7492-8656-9f128f01a4cf
+    difficulty: 3
+    stem: "Under FEMA, a person resident in India includes an individual who has stayed in India during the preceding financial year for:"
+    options:
+      - { id: a, text: "At least 30 days" }
+      - { id: b, text: "At least 90 days" }
+      - { id: c, text: "At least 120 days" }
+      - { id: d, text: "More than 182 days" }
+    correct: d
+    explanation: "Section 2(v) treats an individual as resident in India if they stayed in India for more than 182 days in the preceding financial year, subject to the stated exceptions."
+  - id: 5e330000-0005-4000-8000-000000000058
+    topic_id: c398df87-227f-7851-8333-e242a67b50c9
+    difficulty: 1
+    stem: "Income earned in the financial year 2024-25 is assessed in which assessment year?"
+    options:
+      - { id: a, text: "2024-25" }
+      - { id: b, text: "2025-26" }
+      - { id: c, text: "2026-27" }
+      - { id: d, text: "2023-24" }
+    correct: b
+    explanation: "Income of a previous year is assessed in the assessment year that follows it, so FY 2024-25 is assessed in AY 2025-26."
+  - id: 5e330000-0005-4000-8000-000000000059
+    topic_id: c398df87-227f-7851-8333-e242a67b50c9
+    difficulty: 2
+    stem: "Agricultural income from land in India is:"
+    options:
+      - { id: a, text: "Exempt from income-tax" }
+      - { id: b, text: "Taxable as business income at a flat rate" }
+      - { id: c, text: "Taxable only for companies" }
+      - { id: d, text: "Taxable only if received outside India" }
+    correct: a
+    explanation: "Agricultural income is exempt under section 10(1), though it may be considered when computing tax on other income of some assessees."
+  - id: 5e330000-0005-4000-8000-000000000060
+    topic_id: c398df87-227f-7851-8333-e242a67b50c9
+    difficulty: 3
+    stem: "Total income of an assessee is computed as:"
+    options:
+      - { id: a, text: "Gross total income minus the deductions allowed under Chapter VI-A" }
+      - { id: b, text: "Gross total income plus all exempt income" }
+      - { id: c, text: "Net profit as per the books of account" }
+      - { id: d, text: "Gross receipts minus the tax paid" }
+    correct: a
+    explanation: "Total income is the gross total income reduced by the deductions available under Chapter VI-A, rounded as per the Act."
+  - id: 5e330000-0005-4000-8000-000000000061
+    topic_id: 0617b5ba-e5a3-7cd6-88d6-acfb6c625ae0
+    difficulty: 1
+    stem: "An individual is resident in India for a previous year if they stay in India for at least how many days in that year?"
+    options:
+      - { id: a, text: "60 days" }
+      - { id: b, text: "120 days" }
+      - { id: c, text: "182 days" }
+      - { id: d, text: "365 days" }
+    correct: c
+    explanation: "Staying in India for 182 days or more in the previous year makes an individual resident under the first basic condition."
+  - id: 5e330000-0005-4000-8000-000000000062
+    topic_id: 0617b5ba-e5a3-7cd6-88d6-acfb6c625ae0
+    difficulty: 2
+    stem: "Income received in India by a non-resident, even if it accrues outside India, is:"
+    options:
+      - { id: a, text: "Not taxable in India" }
+      - { id: b, text: "Taxable only if it exceeds one crore" }
+      - { id: c, text: "Taxable only for companies" }
+      - { id: d, text: "Taxable in India" }
+    correct: d
+    explanation: "The scope of total income of a non-resident includes income received or deemed to be received in India."
+  - id: 5e330000-0005-4000-8000-000000000063
+    topic_id: 0617b5ba-e5a3-7cd6-88d6-acfb6c625ae0
+    difficulty: 3
+    stem: "A company is resident in India in a previous year if:"
+    options:
+      - { id: a, text: "It is an Indian company, or its place of effective management in that year is in India" }
+      - { id: b, text: "It has at least one Indian shareholder" }
+      - { id: c, text: "It has sold goods in India" }
+      - { id: d, text: "It has an Indian bank account" }
+    correct: a
+    explanation: "Under section 6(3), an Indian company is always resident, and a foreign company is resident only if its place of effective management is in India."
+  - id: 5e330000-0005-4000-8000-000000000064
+    topic_id: 9899911a-470b-74b6-8350-c8c5efd86af1
+    difficulty: 1
+    stem: "Which of the following is a head of income under the Income-tax Act?"
+    options:
+      - { id: a, text: "Income from donations" }
+      - { id: b, text: "Income from gifts only" }
+      - { id: c, text: "Income from house property" }
+      - { id: d, text: "Income from foreign trips" }
+    correct: c
+    explanation: "The five heads are salaries, income from house property, profits and gains of business or profession, capital gains, and income from other sources."
+  - id: 5e330000-0005-4000-8000-000000000065
+    topic_id: 9899911a-470b-74b6-8350-c8c5efd86af1
+    difficulty: 2
+    stem: "A listed equity share is a long-term capital asset if it is held for more than:"
+    options:
+      - { id: a, text: "6 months" }
+      - { id: b, text: "12 months" }
+      - { id: c, text: "24 months" }
+      - { id: d, text: "36 months" }
+    correct: b
+    explanation: "Listed equity shares become long-term capital assets when held for more than 12 months."
+  - id: 5e330000-0005-4000-8000-000000000066
+    topic_id: 9899911a-470b-74b6-8350-c8c5efd86af1
+    difficulty: 3
+    stem: "While computing income from a let-out house property, the standard deduction under section 24(a) is:"
+    options:
+      - { id: a, text: "10 percent of the net annual value" }
+      - { id: b, text: "50 percent of the net annual value" }
+      - { id: c, text: "Actual repairs spent" }
+      - { id: d, text: "30 percent of the net annual value" }
+    correct: d
+    explanation: "Section 24(a) allows a flat deduction of 30 percent of the net annual value, whatever the actual repair cost."
+  - id: 5e330000-0005-4000-8000-000000000067
+    topic_id: 644a2f67-6168-70b0-89e6-ccd4444d0e6d
+    difficulty: 1
+    stem: "Income of a minor child is generally clubbed in the total income of:"
+    options:
+      - { id: a, text: "The parent whose total income is greater" }
+      - { id: b, text: "The child's teacher" }
+      - { id: c, text: "The younger parent" }
+      - { id: d, text: "The grandparent" }
+    correct: a
+    explanation: "Section 64(1A) clubs the income of a minor child with that of the parent whose total income is greater, subject to exceptions."
+  - id: 5e330000-0005-4000-8000-000000000068
+    topic_id: 644a2f67-6168-70b0-89e6-ccd4444d0e6d
+    difficulty: 2
+    stem: "The maximum aggregate deduction allowed under sections 80C, 80CCC and 80CCD(1) together is:"
+    options:
+      - { id: a, text: "Rs 50,000" }
+      - { id: b, text: "Rs 1,00,000" }
+      - { id: c, text: "Rs 2,50,000" }
+      - { id: d, text: "Rs 1,50,000" }
+    correct: d
+    explanation: "Section 80CCE caps the combined deduction under these sections at Rs 1,50,000."
+  - id: 5e330000-0005-4000-8000-000000000069
+    topic_id: 644a2f67-6168-70b0-89e6-ccd4444d0e6d
+    difficulty: 3
+    stem: "The loss under the head income from house property that can be set off against income from other heads in a year is limited to:"
+    options:
+      - { id: a, text: "Rs 50,000" }
+      - { id: b, text: "Rs 2,00,000" }
+      - { id: c, text: "Rs 5,00,000" }
+      - { id: d, text: "There is no limit" }
+    correct: b
+    explanation: "Section 71(3A) limits the set-off of house property loss against other heads to Rs 2,00,000 in a year, and the rest is carried forward."
+  - id: 5e330000-0005-4000-8000-000000000070
+    topic_id: 1af6a228-3da7-7e64-86ee-3c4a402097b3
+    difficulty: 1
+    stem: "A person is liable to pay advance tax if the estimated tax liability for the year is Rs:"
+    options:
+      - { id: a, text: "1,000 or more" }
+      - { id: b, text: "5,000 or more" }
+      - { id: c, text: "10,000 or more" }
+      - { id: d, text: "1,00,000 or more" }
+    correct: c
+    explanation: "Section 208 makes advance tax payable where the estimated tax liability for the year is Rs 10,000 or more."
+  - id: 5e330000-0005-4000-8000-000000000071
+    topic_id: 1af6a228-3da7-7e64-86ee-3c4a402097b3
+    difficulty: 2
+    stem: "For a non-corporate assessee, the first instalment of advance tax due on 15 June is what percentage of the advance tax payable?"
+    options:
+      - { id: a, text: "15 percent" }
+      - { id: b, text: "30 percent" }
+      - { id: c, text: "45 percent" }
+      - { id: d, text: "100 percent" }
+    correct: a
+    explanation: "Instalments for non-corporates are 15 percent by 15 June, 45 percent by 15 September, 75 percent by 15 December and 100 percent by 15 March."
+  - id: 5e330000-0005-4000-8000-000000000072
+    topic_id: 1af6a228-3da7-7e64-86ee-3c4a402097b3
+    difficulty: 3
+    stem: "Tax deducted at source on payments to a resident contractor under section 194C, where the payee is an individual or HUF, is at:"
+    options:
+      - { id: a, text: "1 percent" }
+      - { id: b, text: "2 percent" }
+      - { id: c, text: "5 percent" }
+      - { id: d, text: "10 percent" }
+    correct: a
+    explanation: "Section 194C prescribes 1 percent for payments to an individual or HUF and 2 percent for other payees, subject to the threshold limits."
+  - id: 5e330000-0005-4000-8000-000000000073
+    topic_id: 58ec7a01-14d2-7646-89df-cd20793f9231
+    difficulty: 1
+    stem: "The usual due date for filing the return of income for an individual who is not required to get accounts audited is:"
+    options:
+      - { id: a, text: "30 June" }
+      - { id: b, text: "31 July" }
+      - { id: c, text: "31 October" }
+      - { id: d, text: "31 December" }
+    correct: b
+    explanation: "Section 139(1) sets 31 July of the assessment year for non-audit assessees."
+  - id: 5e330000-0005-4000-8000-000000000074
+    topic_id: 58ec7a01-14d2-7646-89df-cd20793f9231
+    difficulty: 2
+    stem: "A belated return under section 139(4) can generally be filed up to:"
+    options:
+      - { id: a, text: "31 July of the assessment year" }
+      - { id: b, text: "30 September of the assessment year" }
+      - { id: c, text: "31 March of the assessment year" }
+      - { id: d, text: "31 December of the assessment year" }
+    correct: d
+    explanation: "A belated return can be filed before the end of the assessment year, or before completion of assessment if earlier, which is generally 31 December."
+  - id: 5e330000-0005-4000-8000-000000000075
+    topic_id: 58ec7a01-14d2-7646-89df-cd20793f9231
+    difficulty: 3
+    stem: "The due date for filing the return of income for an assessee whose accounts are required to be audited under the Income-tax Act is:"
+    options:
+      - { id: a, text: "31 July" }
+      - { id: b, text: "30 September" }
+      - { id: c, text: "31 October" }
+      - { id: d, text: "30 November" }
+    correct: c
+    explanation: "Assessees whose accounts require audit under the Act must file by 31 October of the assessment year, as per section 139(1)."
+  - id: 5e330000-0005-4000-8000-000000000076
+    topic_id: bba70933-3272-75fc-8e35-0b5e485c16c6
+    difficulty: 1
+    stem: "For individuals, the default tax regime under section 115BAC is:"
+    options:
+      - { id: a, text: "The old regime with exemptions" }
+      - { id: b, text: "The new regime with lower slab rates" }
+      - { id: c, text: "A flat rate of 30 percent" }
+      - { id: d, text: "No regime is the default" }
+    correct: b
+    explanation: "From AY 2024-25 the new regime under section 115BAC applies by default unless the individual opts out."
+  - id: 5e330000-0005-4000-8000-000000000077
+    topic_id: bba70933-3272-75fc-8e35-0b5e485c16c6
+    difficulty: 2
+    stem: "Which deduction is not allowed to an individual who computes tax under the new regime of section 115BAC?"
+    options:
+      - { id: a, text: "Deduction under section 80C" }
+      - { id: b, text: "Employer's contribution to NPS under section 80CCD(2)" }
+      - { id: c, text: "Standard deduction from salary" }
+      - { id: d, text: "Deduction for family pension" }
+    correct: a
+    explanation: "Most Chapter VI-A deductions such as section 80C are not allowed under the new regime, while 80CCD(2) is allowed."
+  - id: 5e330000-0005-4000-8000-000000000078
+    topic_id: bba70933-3272-75fc-8e35-0b5e485c16c6
+    difficulty: 3
+    stem: "Interest on a housing loan for a self-occupied house property under section 24(b) is:"
+    options:
+      - { id: a, text: "Allowed up to Rs 2,00,000 under the new regime" }
+      - { id: b, text: "Allowed without any limit under both regimes" }
+      - { id: c, text: "Not allowed as a deduction under the new regime" }
+      - { id: d, text: "Allowed only under the new regime" }
+    correct: c
+    explanation: "The new regime does not allow the section 24(b) deduction for a self-occupied property, which is available only under the old regime."
+  - id: 5e330000-0005-4000-8000-000000000079
+    topic_id: 9b562524-359e-7ca3-8e31-d88bf0b8619d
+    difficulty: 1
+    stem: "On an intra-state supply of goods, GST is levied as:"
+    options:
+      - { id: a, text: "IGST only" }
+      - { id: b, text: "CGST and SGST (or UTGST)" }
+      - { id: c, text: "Customs duty only" }
+      - { id: d, text: "Excise duty and VAT" }
+    correct: b
+    explanation: "An intra-state supply attracts CGST levied by the Centre and SGST levied by the state, or UTGST in a Union Territory."
+  - id: 5e330000-0005-4000-8000-000000000080
+    topic_id: 9b562524-359e-7ca3-8e31-d88bf0b8619d
+    difficulty: 2
+    stem: "GST was introduced in India through which Constitutional Amendment Act?"
+    options:
+      - { id: a, text: "42nd" }
+      - { id: b, text: "73rd" }
+      - { id: c, text: "101st" }
+      - { id: d, text: "44th" }
+    correct: c
+    explanation: "The Constitution (101st Amendment) Act, 2016 introduced GST and inserted article 246A and article 279A."
+  - id: 5e330000-0005-4000-8000-000000000081
+    topic_id: 9b562524-359e-7ca3-8e31-d88bf0b8619d
+    difficulty: 3
+    stem: "Which article of the Constitution provides for the constitution of the GST Council?"
+    options:
+      - { id: a, text: "Article 279A" }
+      - { id: b, text: "Article 246A" }
+      - { id: c, text: "Article 265" }
+      - { id: d, text: "Article 280" }
+    correct: a
+    explanation: "Article 279A empowers the President to constitute the Goods and Services Tax Council."
+  - id: 5e330000-0005-4000-8000-000000000082
+    topic_id: c9851d6e-bd59-7cfd-8a79-53dfe7e76a6d
+    difficulty: 1
+    stem: "Which of the following supplies is chargeable to IGST?"
+    options:
+      - { id: a, text: "Intra-state supplies only" }
+      - { id: b, text: "Sales within a single village" }
+      - { id: c, text: "Income of a company" }
+      - { id: d, text: "Inter-state supplies of goods or services" }
+    correct: d
+    explanation: "The IGST Act levies tax on supplies made in the course of inter-state trade or commerce, and on imports."
+  - id: 5e330000-0005-4000-8000-000000000083
+    topic_id: c9851d6e-bd59-7cfd-8a79-53dfe7e76a6d
+    difficulty: 2
+    stem: "Which of the following is outside the scope of GST?"
+    options:
+      - { id: a, text: "Supply of services by a lawyer" }
+      - { id: b, text: "Alcoholic liquor for human consumption" }
+      - { id: c, text: "Supply of packed food" }
+      - { id: d, text: "Supply of software" }
+    correct: b
+    explanation: "Alcoholic liquor for human consumption is kept outside GST by the Constitution and remains taxed by the states."
+  - id: 5e330000-0005-4000-8000-000000000085
+    topic_id: b9960339-115c-7bc7-8e2a-e11c3760d40d
+    difficulty: 1
+    stem: "In GST, services are classified using which code?"
+    options:
+      - { id: a, text: "HSN code" }
+      - { id: b, text: "PAN code" }
+      - { id: c, text: "SAC code" }
+      - { id: d, text: "IFSC code" }
+    correct: c
+    explanation: "Goods use the Harmonised System of Nomenclature (HSN) and services use the Services Accounting Code (SAC)."
+  - id: 5e330000-0005-4000-8000-000000000086
+    topic_id: b9960339-115c-7bc7-8e2a-e11c3760d40d
+    difficulty: 2
+    stem: "For goods that are not moved, the place of supply is:"
+    options:
+      - { id: a, text: "The place where the supplier is registered" }
+      - { id: b, text: "The location of the goods at the time of delivery to the recipient" }
+      - { id: c, text: "The place of the recipient's head office" }
+      - { id: d, text: "The place where the invoice is issued" }
+    correct: b
+    explanation: "Under section 10 of the IGST Act, where goods are not moved, the place of supply is the location of the goods at the time of delivery."
+  - id: 5e330000-0005-4000-8000-000000000087
+    topic_id: b9960339-115c-7bc7-8e2a-e11c3760d40d
+    difficulty: 3
+    stem: "Input tax credit is generally blocked under section 17(5) on motor vehicles for transporting persons whose approved seating capacity is:"
+    options:
+      - { id: a, text: "More than 20 persons" }
+      - { id: b, text: "More than 50 persons" }
+      - { id: c, text: "Exactly 2 persons" }
+      - { id: d, text: "Not more than 13 persons (including the driver), subject to exceptions" }
+    correct: d
+    explanation: "Credit on motor vehicles carrying not more than 13 persons is blocked, except for specified uses such as further supply or transport of passengers."
+  - id: 5e330000-0005-4000-8000-000000000088
+    topic_id: c3f9e5b2-4035-77d1-86f7-a6c55f33389b
+    difficulty: 1
+    stem: "A supplier sells goods of taxable value Rs 20,000 within the same state at a total GST rate of 5 percent. The total GST is:"
+    options:
+      - { id: a, text: "Rs 1,000" }
+      - { id: b, text: "Rs 500" }
+      - { id: c, text: "Rs 2,000" }
+      - { id: d, text: "Rs 100" }
+    correct: a
+    explanation: "5 percent of Rs 20,000 is Rs 1,000, split equally as CGST and SGST."
+  - id: 5e330000-0005-4000-8000-000000000089
+    topic_id: c3f9e5b2-4035-77d1-86f7-a6c55f33389b
+    difficulty: 2
+    stem: "An intra-state supply of Rs 50,000 is made at a total GST rate of 18 percent. The CGST payable is:"
+    options:
+      - { id: a, text: "Rs 9,000" }
+      - { id: b, text: "Rs 18,000" }
+      - { id: c, text: "Rs 4,500" }
+      - { id: d, text: "Rs 2,250" }
+    correct: c
+    explanation: "Total GST is Rs 9,000, and half of it, Rs 4,500, is CGST with the other Rs 4,500 as SGST."
+  - id: 5e330000-0005-4000-8000-000000000090
+    topic_id: c3f9e5b2-4035-77d1-86f7-a6c55f33389b
+    difficulty: 3
+    stem: "Goods are listed at Rs 1,20,000 and a discount of Rs 20,000 is given as per an agreement made before the supply and shown on the invoice. If IGST is 18 percent, the IGST payable is:"
+    options:
+      - { id: a, text: "Rs 21,600" }
+      - { id: b, text: "Rs 3,600" }
+      - { id: c, text: "Rs 20,000" }
+      - { id: d, text: "Rs 18,000" }
+    correct: d
+    explanation: "The discount is excluded from the value of supply, so the taxable value is Rs 1,00,000 and 18 percent of it is Rs 18,000."
+  - id: 5e330000-0005-4000-8000-000000000091
+    topic_id: de745b48-13cf-7070-8a4f-f74b13aa927c
+    difficulty: 1
+    stem: "A supplier exclusively of goods in a normal-category state becomes liable for GST registration when aggregate turnover exceeds:"
+    options:
+      - { id: a, text: "Rs 10 lakh" }
+      - { id: b, text: "Rs 20 lakh" }
+      - { id: c, text: "Rs 40 lakh" }
+      - { id: d, text: "Rs 1 crore" }
+    correct: c
+    explanation: "The threshold for suppliers exclusively of goods in normal-category states is Rs 40 lakh."
+  - id: 5e330000-0005-4000-8000-000000000092
+    topic_id: de745b48-13cf-7070-8a4f-f74b13aa927c
+    difficulty: 2
+    stem: "A person who becomes liable to register under GST must apply for registration within how many days?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "30 days" }
+      - { id: c, text: "60 days" }
+      - { id: d, text: "90 days" }
+    correct: b
+    explanation: "Section 25 of the CGST Act, read with the rules, requires application within 30 days from the date the person becomes liable."
+  - id: 5e330000-0005-4000-8000-000000000093
+    topic_id: de745b48-13cf-7070-8a4f-f74b13aa927c
+    difficulty: 3
+    stem: "Which of the following persons must register under GST irrespective of the turnover threshold?"
+    options:
+      - { id: a, text: "A casual taxable person making taxable supplies" }
+      - { id: b, text: "A person supplying only exempt goods" }
+      - { id: c, text: "An agriculturist selling own produce" }
+      - { id: d, text: "A person with turnover below the threshold selling within the state" }
+    correct: a
+    explanation: "Section 24 requires compulsory registration of casual taxable persons and non-resident taxable persons, whatever their turnover."
+  - id: 5e330000-0005-4000-8000-000000000094
+    topic_id: 65a39d03-a408-7d48-863f-83e3a3da1715
+    difficulty: 1
+    stem: "A credit note is issued by the supplier when:"
+    options:
+      - { id: a, text: "The taxable value or tax in the original invoice exceeds what is actually due" }
+      - { id: b, text: "The taxable value in the invoice is lower than the actual value" }
+      - { id: c, text: "Goods are first ordered" }
+      - { id: d, text: "A new registration is taken" }
+    correct: a
+    explanation: "Section 34 provides for a credit note when the invoice shows a higher taxable value or tax than the actual supply, or when goods are returned."
+  - id: 5e330000-0005-4000-8000-000000000095
+    topic_id: 65a39d03-a408-7d48-863f-83e3a3da1715
+    difficulty: 2
+    stem: "For a supply of services by an ordinary taxable person, the tax invoice must be issued within how many days from the date of supply?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "15 days" }
+      - { id: c, text: "30 days" }
+      - { id: d, text: "90 days" }
+    correct: c
+    explanation: "Rule 47 requires the invoice for services within 30 days of supply, with 45 days for insurers, banks and certain financial institutions."
+  - id: 5e330000-0005-4000-8000-000000000096
+    topic_id: 65a39d03-a408-7d48-863f-83e3a3da1715
+    difficulty: 3
+    stem: "An e-way bill is generally required for movement of goods where the consignment value exceeds:"
+    options:
+      - { id: a, text: "Rs 10,000" }
+      - { id: b, text: "Rs 25,000" }
+      - { id: c, text: "Rs 1,00,000" }
+      - { id: d, text: "Rs 50,000" }
+    correct: d
+    explanation: "Rule 138 requires an e-way bill for a consignment value exceeding Rs 50,000, with specified exceptions."
+  - id: 5e330000-0005-4000-8000-000000000097
+    topic_id: b25ffeda-5363-7316-849b-03e87e0f1e98
+    difficulty: 1
+    stem: "A registered person must keep the books of account relating to GST at:"
+    options:
+      - { id: a, text: "The principal place of business" }
+      - { id: b, text: "The residence of the auditor" }
+      - { id: c, text: "The nearest GST office" }
+      - { id: d, text: "The bank branch" }
+    correct: a
+    explanation: "Section 35 requires accounts to be kept at the principal place of business, and at each additional place of business where applicable."
+  - id: 5e330000-0005-4000-8000-000000000098
+    topic_id: b25ffeda-5363-7316-849b-03e87e0f1e98
+    difficulty: 2
+    stem: "Under GST law, the records of a registered person:"
+    options:
+      - { id: a, text: "Must be kept only in handwritten form" }
+      - { id: b, text: "May be kept in electronic form" }
+      - { id: c, text: "Need not be kept if the turnover is high" }
+      - { id: d, text: "Are kept by the Registrar of Companies" }
+    correct: b
+    explanation: "Section 35 and the rules allow records to be maintained in electronic form, authenticated by a digital signature where required."
+  - id: 5e330000-0005-4000-8000-000000000099
+    topic_id: b25ffeda-5363-7316-849b-03e87e0f1e98
+    difficulty: 3
+    stem: "Accounts and records must be retained for how long from the due date of furnishing the annual return for the year concerned?"
+    options:
+      - { id: a, text: "12 months" }
+      - { id: b, text: "36 months" }
+      - { id: c, text: "60 months" }
+      - { id: d, text: "72 months" }
+    correct: d
+    explanation: "Section 36 requires records to be kept for 72 months from the due date of the annual return for that year."
+  - id: 5e330000-0005-4000-8000-000000000100
+    topic_id: 057ef430-a6c8-7a7c-880c-a49281b26dc9
+    difficulty: 1
+    stem: "Which GST return contains the details of outward supplies of goods or services?"
+    options:
+      - { id: a, text: "GSTR-1" }
+      - { id: b, text: "GSTR-2B" }
+      - { id: c, text: "GSTR-4" }
+      - { id: d, text: "GSTR-9" }
+    correct: a
+    explanation: "GSTR-1 is the statement of outward supplies, and GSTR-3B is the summary return for paying tax."
+  - id: 5e330000-0005-4000-8000-000000000101
+    topic_id: 057ef430-a6c8-7a7c-880c-a49281b26dc9
+    difficulty: 2
+    stem: "The due date for the monthly GSTR-3B of a regular taxpayer (not under QRMP) is generally the:"
+    options:
+      - { id: a, text: "7th of the next month" }
+      - { id: b, text: "20th of the next month" }
+      - { id: c, text: "30th of the next month" }
+      - { id: d, text: "End of the financial year" }
+    correct: b
+    explanation: "GSTR-3B for a month is generally due on the 20th of the following month for regular taxpayers."
+  - id: 5e330000-0005-4000-8000-000000000102
+    topic_id: 057ef430-a6c8-7a7c-880c-a49281b26dc9
+    difficulty: 3
+    stem: "The annual return in GSTR-9 is due by:"
+    options:
+      - { id: a, text: "30 April following the financial year" }
+      - { id: b, text: "30 June following the financial year" }
+      - { id: c, text: "31 December following the financial year" }
+      - { id: d, text: "31 March following the financial year" }
+    correct: c
+    explanation: "Section 44 requires the annual return by 31 December following the end of the financial year."
+  - id: 5e330000-0005-4000-8000-000000000103
+    topic_id: 1968b486-c0e0-7e89-845e-e965d5b0c39f
+    difficulty: 1
+    stem: "In which ledger is cash deposited by a taxpayer through a challan recorded?"
+    options:
+      - { id: a, text: "Electronic credit ledger" }
+      - { id: b, text: "Electronic liability register" }
+      - { id: c, text: "Electronic cash ledger" }
+      - { id: d, text: "Sales ledger" }
+    correct: c
+    explanation: "Deposits made through a challan are credited to the electronic cash ledger, and input tax credit sits in the electronic credit ledger."
+  - id: 5e330000-0005-4000-8000-000000000104
+    topic_id: 1968b486-c0e0-7e89-845e-e965d5b0c39f
+    difficulty: 2
+    stem: "While using input tax credit, the credit of IGST must be used first for paying:"
+    options:
+      - { id: a, text: "SGST liability" }
+      - { id: b, text: "Interest only" }
+      - { id: c, text: "CGST liability" }
+      - { id: d, text: "IGST liability" }
+    correct: d
+    explanation: "IGST credit is first used against IGST liability, then CGST, then SGST, as set by section 49."
+  - id: 5e330000-0005-4000-8000-000000000105
+    topic_id: 1968b486-c0e0-7e89-845e-e965d5b0c39f
+    difficulty: 3
+    stem: "Interest on delayed payment of GST under section 50 is charged at:"
+    options:
+      - { id: a, text: "18 percent per annum" }
+      - { id: b, text: "6 percent per annum" }
+      - { id: c, text: "12 percent per annum" }
+      - { id: d, text: "30 percent per annum" }
+    correct: a
+    explanation: "Interest on delayed tax payment is 18 percent per annum, calculated for the period of delay."
+  - id: 5e330000-0005-4000-8000-000000000106
+    topic_id: e6ec5198-be62-7c15-892e-7f1a525e8b77
+    difficulty: 1
+    stem: "Which of the following is an element of cost?"
+    options:
+      - { id: a, text: "Materials" }
+      - { id: b, text: "Dividend paid" }
+      - { id: c, text: "Income tax paid" }
+      - { id: d, text: "Donations to charity" }
+    correct: a
+    explanation: "The elements of cost are materials, labour and expenses; dividend, tax and donations are appropriations, not costs."
+  - id: 5e330000-0005-4000-8000-000000000107
+    topic_id: e6ec5198-be62-7c15-892e-7f1a525e8b77
+    difficulty: 2
+    stem: "A direct cost is a cost that:"
+    options:
+      - { id: a, text: "Is shared by many products and cannot be traced" }
+      - { id: b, text: "Is always a fixed cost" }
+      - { id: c, text: "Can be directly traced to a cost object" }
+      - { id: d, text: "Occurs only in service industries" }
+    correct: c
+    explanation: "A direct cost can be identified with a specific cost object, such as the material used in one product."
+  - id: 5e330000-0005-4000-8000-000000000108
+    topic_id: e6ec5198-be62-7c15-892e-7f1a525e8b77
+    difficulty: 3
+    stem: "As production volume rises within the relevant range, the fixed cost per unit:"
+    options:
+      - { id: a, text: "Increases" }
+      - { id: b, text: "Remains constant" }
+      - { id: c, text: "Becomes zero immediately" }
+      - { id: d, text: "Decreases" }
+    correct: d
+    explanation: "Total fixed cost stays constant, so spreading it over more units lowers the fixed cost per unit."
+  - id: 5e330000-0005-4000-8000-000000000109
+    topic_id: 0d3c927c-a59f-707e-89fb-a7ca00a7eb5f
+    difficulty: 1
+    stem: "Under the FIFO method of pricing material issues, material is issued at the price of:"
+    options:
+      - { id: a, text: "The latest receipt" }
+      - { id: b, text: "The earliest receipt still in stock" }
+      - { id: c, text: "The average of all receipts" }
+      - { id: d, text: "The market price" }
+    correct: b
+    explanation: "FIFO assumes the oldest stock is issued first, so issues are priced at the earliest receipt in stock."
+  - id: 5e330000-0005-4000-8000-000000000110
+    topic_id: 0d3c927c-a59f-707e-89fb-a7ca00a7eb5f
+    difficulty: 2
+    stem: "Annual demand is 1,600 units, ordering cost is Rs 50 per order and carrying cost is Rs 16 per unit per year. The EOQ is:"
+    options:
+      - { id: a, text: "50 units" }
+      - { id: b, text: "80 units" }
+      - { id: c, text: "100 units" }
+      - { id: d, text: "200 units" }
+    correct: c
+    explanation: "EOQ is the square root of (2 x 1,600 x 50 / 16), which is the square root of 10,000, so 100 units."
+  - id: 5e330000-0005-4000-8000-000000000111
+    topic_id: 0d3c927c-a59f-707e-89fb-a7ca00a7eb5f
+    difficulty: 3
+    stem: "Actual factory overhead is Rs 5,00,000 and overhead absorbed is Rs 4,60,000. The difference is:"
+    options:
+      - { id: a, text: "Over-absorption of Rs 40,000" }
+      - { id: b, text: "Under-absorption of Rs 40,000" }
+      - { id: c, text: "Under-absorption of Rs 9,60,000" }
+      - { id: d, text: "No difference" }
+    correct: b
+    explanation: "Absorbed overhead is lower than the actual overhead by Rs 40,000, which is under-absorption."
+  - id: 5e330000-0005-4000-8000-000000000113
+    topic_id: 9adbc453-ac79-73eb-846a-55e55643f633
+    difficulty: 2
+    stem: "Contract costing is mainly used by:"
+    options:
+      - { id: a, text: "Construction firms working on large, long-term projects" }
+      - { id: b, text: "Retail shops selling daily goods" }
+      - { id: c, text: "Flour mills with continuous output" }
+      - { id: d, text: "Printing a single leaflet" }
+    correct: a
+    explanation: "Contract costing treats each large work, such as a building or bridge, as a separate cost unit."
+  - id: 5e330000-0005-4000-8000-000000000114
+    topic_id: 9adbc453-ac79-73eb-846a-55e55643f633
+    difficulty: 3
+    stem: "In process costing, the cost of an abnormal loss is:"
+    options:
+      - { id: a, text: "Added to the cost of good units" }
+      - { id: b, text: "Ignored completely" }
+      - { id: c, text: "Charged to the Costing Profit and Loss Account" }
+      - { id: d, text: "Carried forward as a permanent asset" }
+    correct: c
+    explanation: "Abnormal loss is valued like good output but is not borne by the good units; it is written off to the Costing Profit and Loss Account."
+  - id: 5e330000-0005-4000-8000-000000000115
+    topic_id: 78c6465f-e7ab-7d83-812c-198111d203c1
+    difficulty: 1
+    stem: "A budget is best described as:"
+    options:
+      - { id: a, text: "A record of past transactions" }
+      - { id: b, text: "A plan expressed in financial or quantity terms for a future period" }
+      - { id: c, text: "A statement of tax paid" }
+      - { id: d, text: "A list of shareholders" }
+    correct: b
+    explanation: "A budget is a plan prepared in advance for a defined future period, used to control performance."
+  - id: 5e330000-0005-4000-8000-000000000116
+    topic_id: 78c6465f-e7ab-7d83-812c-198111d203c1
+    difficulty: 2
+    stem: "Standard price is Rs 10 per kg, actual price is Rs 12 per kg and actual quantity purchased is 500 kg. The material price variance is:"
+    options:
+      - { id: a, text: "Rs 1,000 favourable" }
+      - { id: b, text: "Rs 1,000 adverse" }
+      - { id: c, text: "Rs 2,000 adverse" }
+      - { id: d, text: "Rs 6,000 adverse" }
+    correct: b
+    explanation: "Variance is (standard price minus actual price) x actual quantity, which is (10 - 12) x 500 = Rs 1,000, adverse because actual price is higher."
+  - id: 5e330000-0005-4000-8000-000000000117
+    topic_id: 78c6465f-e7ab-7d83-812c-198111d203c1
+    difficulty: 3
+    stem: "Fixed costs are Rs 60,000 and the contribution per unit is Rs 20. The break-even point in units is:"
+    options:
+      - { id: a, text: "1,200 units" }
+      - { id: b, text: "2,000 units" }
+      - { id: c, text: "4,000 units" }
+      - { id: d, text: "3,000 units" }
+    correct: d
+    explanation: "Break-even units equal fixed cost divided by contribution per unit, so 60,000 / 20 = 3,000 units."

@@ -1,0 +1,722 @@
+review_status: in_review
+source_citation: "HeyMey original lesson (R25, in review)."
+lessons:
+  - topic_id: 556b13b1-9918-7a1f-86fb-408f7a75c336
+    title: "Sets, Relations and Functions"
+    reading_minutes: 3
+    body: |
+      # Sets, Relations and Functions
+
+      ## What it is
+      A set is a collection of well-defined objects. A relation pairs elements of one set with elements of another. A function is a special relation where every input has exactly one output.
+
+      ## Key ideas
+      - A set with n elements has 2ⁿ subsets.
+      - Union A ∪ B joins both sets. Intersection A ∩ B keeps only common elements.
+      - n(A ∪ B) = n(A) + n(B) − n(A ∩ B).
+      - A relation from A to B is any subset of A × B. If A has p elements and B has q, then A × B has pq elements.
+      - A function f: A → B gives one image for each element of A. A is the domain and B the codomain. The set of actual outputs is the range.
+      - One-one means different inputs give different outputs. Onto means every element of B is an output.
+
+      ## Worked example
+      In a class, 20 students like tea, 15 like coffee and 8 like both. How many like at least one?
+      n(A ∪ B) = 20 + 15 − 8 = 27.
+
+      ## Common traps
+      - Forgetting that the empty set is a subset of every set, so it is counted in 2ⁿ.
+      - Calling a relation a function when one input has two outputs. For example, x = y² gives two values of y for x = 4, so it is not a function.
+      - Mixing up range and codomain.
+
+      ## Exam tip
+      For "is it a function?" questions, draw the arrows. If any input has two arrows, or any input has none, it fails.
+  - topic_id: ea47b868-e681-760e-82a4-51682ee0d71f
+    title: "Trigonometric Functions"
+    reading_minutes: 3
+    body: |
+      # Trigonometric Functions
+
+      ## What it is
+      Trigonometric functions link angles to ratios. In a right triangle, sin = opposite/hypotenuse, cos = adjacent/hypotenuse and tan = opposite/adjacent.
+
+      ## Key ideas
+      - 180° = π radians, so 1 radian is about 57.3°.
+      - sin²x + cos²x = 1, and 1 + tan²x = sec²x.
+      - Standard values: sin 30° = 1/2, sin 45° = 1/√2, sin 60° = √3/2. Cosine values run in the reverse order.
+      - sin(A + B) = sin A cos B + cos A sin B. cos(A + B) = cos A cos B − sin A sin B.
+      - sin 2x = 2 sin x cos x, and cos 2x = 1 − 2 sin²x = 2 cos²x − 1.
+      - Signs by quadrant: all positive in Q1, only sine in Q2, only tangent in Q3, only cosine in Q4.
+      - sin and cos repeat every 2π. tan repeats every π.
+
+      ## Worked example
+      Find sin 75°.
+      sin 75° = sin(45° + 30°) = (1/√2)(√3/2) + (1/√2)(1/2) = (√3 + 1)/(2√2).
+
+      ## Common traps
+      - Using degrees in a formula that needs radians.
+      - Forgetting the sign when an angle lies in the second, third or fourth quadrant.
+      - Writing sin(A + B) = sin A + sin B, which is false.
+
+      ## Exam tip
+      Reduce large angles first. For example sin 150° = sin(180° − 30°) = sin 30° = 1/2.
+  - topic_id: 2bde9971-d9bf-74d5-80cb-0d2cfa18e6db
+    title: "Complex Numbers and Quadratic Equations"
+    reading_minutes: 3
+    body: |
+      # Complex Numbers and Quadratic Equations
+
+      ## What it is
+      A complex number is written a + ib, where i = √−1. Here a is the real part and b the imaginary part.
+
+      ## Key ideas
+      - i² = −1, i³ = −i, i⁴ = 1. Powers of i repeat every 4.
+      - The conjugate of a + ib is a − ib.
+      - The modulus is |a + ib| = √(a² + b²).
+      - To divide, multiply numerator and denominator by the conjugate of the denominator.
+      - For ax² + bx + c = 0, the roots are x = (−b ± √(b² − 4ac))/(2a).
+      - The discriminant D = b² − 4ac decides the roots: D > 0 gives two real roots, D = 0 gives equal roots and D < 0 gives a pair of complex conjugate roots.
+      - Sum of roots = −b/a. Product of roots = c/a.
+
+      ## Worked example
+      Find 1/(1 + i).
+      Multiply by (1 − i)/(1 − i): (1 − i)/(1 + 1) = (1 − i)/2.
+
+      ## Common traps
+      - Writing √−4 × √−9 = √36. Convert to 2i × 3i = −6 instead.
+      - Dropping the sign when computing i¹⁰ or i²⁵. Use the remainder when the power is divided by 4.
+
+      ## Exam tip
+      If a quadratic has real coefficients and one complex root, the other is its conjugate.
+  - topic_id: 2d50405d-0a62-77ec-820d-5a3318ac4527
+    title: "Sequences and Series"
+    reading_minutes: 3
+    body: |
+      # Sequences and Series
+
+      ## What it is
+      A sequence is a list of numbers in order. A series is the sum of its terms. Two kinds matter most: arithmetic progression (AP) and geometric progression (GP).
+
+      ## Key ideas
+      - AP: terms differ by a constant d. The nth term is a + (n − 1)d.
+      - Sum of n terms of an AP: Sₙ = n/2 × [2a + (n − 1)d].
+      - GP: terms have a constant ratio r. The nth term is arⁿ⁻¹.
+      - Sum of n terms of a GP: Sₙ = a(rⁿ − 1)/(r − 1) when r ≠ 1.
+      - Sum to infinity of a GP with |r| < 1 is a/(1 − r).
+      - Sum of the first n natural numbers is n(n + 1)/2.
+      - Arithmetic mean of a and b is (a + b)/2. Geometric mean is √(ab).
+
+      ## Worked example
+      Find the sum of 2, 6, 18, ... up to 4 terms.
+      Here a = 2 and r = 3. S₄ = 2(3⁴ − 1)/(3 − 1) = 2 × 80/2 = 80.
+
+      ## Common traps
+      - Using n instead of n − 1 in the nth term formula.
+      - Applying the infinite-sum formula when |r| ≥ 1.
+
+      ## Exam tip
+      Three numbers in AP can be written as a − d, a, a + d. Their sum is then simply 3a.
+  - topic_id: 5b4fedc9-8e98-7361-80a0-4fad0ae9274b
+    title: "Permutations and Combinations"
+    reading_minutes: 3
+    body: |
+      # Permutations and Combinations
+
+      ## What it is
+      Permutations count arrangements, where order matters. Combinations count selections, where order does not matter.
+
+      ## Key ideas
+      - Fundamental principle: if one task can be done in m ways and another in n ways, doing both can be done in m × n ways.
+      - n! = n × (n − 1) × ... × 1, and 0! = 1.
+      - nPr = n!/(n − r)!. nCr = n!/(r!(n − r)!).
+      - nCr = nC(n − r), and nCr + nC(r − 1) = (n + 1)Cr.
+      - Arrangements of n objects where p are alike and q are alike: n!/(p! q!).
+      - Arranging n objects in a circle: (n − 1)!.
+
+      ## Worked example
+      How many ways can a committee of 3 be chosen from 6 people?
+      6C3 = (6 × 5 × 4)/(3 × 2 × 1) = 20.
+      How many different arrangements of the letters of MAMA? 4!/(2! 2!) = 6.
+
+      ## Common traps
+      - Using permutation when the question asks only for a group.
+      - Forgetting repeated letters.
+      - For "at least one" questions, doing a long direct count. Subtract the "none" case from the total.
+
+      ## Exam tip
+      Ask: "If I swap two chosen items, do I get a different result?" If yes, use permutations. If no, use combinations.
+  - topic_id: 9808bcdd-5f48-794c-80c1-8695fe857bfd
+    title: "Binomial Theorem"
+    reading_minutes: 3
+    body: |
+      # Binomial Theorem
+
+      ## What it is
+      The binomial theorem expands (a + b)ⁿ without multiplying it out repeatedly.
+
+      ## Key ideas
+      - (a + b)ⁿ = nC0 aⁿ + nC1 aⁿ⁻¹b + nC2 aⁿ⁻²b² + ... + nCn bⁿ.
+      - There are n + 1 terms.
+      - The general term is T(r+1) = nCr aⁿ⁻ʳ bʳ.
+      - The coefficients are the rows of Pascal's triangle: 1, 4, 6, 4, 1 for n = 4.
+      - The sum of all coefficients in (1 + x)ⁿ is 2ⁿ.
+      - The middle term is the (n/2 + 1)th term when n is even. For odd n there are two middle terms.
+
+      ## Worked example
+      Find the coefficient of x³ in (1 + x)⁶.
+      Using the general term with a = 1 and b = x, the x³ term has coefficient 6C3 = 20.
+
+      Find the 3rd term of (x + 2)⁴.
+      T3 = 4C2 x² × 2² = 6 × 4 x² = 24x².
+
+      ## Common traps
+      - Writing T(r) instead of T(r + 1) for the rth term.
+      - Dropping the sign when b is negative: (a − b)ⁿ alternates signs.
+      - Forgetting to include powers of the constants in the coefficient.
+
+      ## Exam tip
+      To get the sum of coefficients of any polynomial, put the variable equal to 1.
+  - topic_id: e658cba2-e287-7879-8e5b-dc88b77e13c0
+    title: "Straight Lines"
+    reading_minutes: 3
+    body: |
+      # Straight Lines
+
+      ## What it is
+      Coordinate geometry describes lines with equations. A straight line has the same slope everywhere.
+
+      ## Key ideas
+      - Slope through (x₁, y₁) and (x₂, y₂): m = (y₂ − y₁)/(x₂ − x₁). For a line making angle θ with the x-axis, m = tan θ.
+      - Slope-intercept form: y = mx + c.
+      - Point-slope form: y − y₁ = m(x − x₁).
+      - Two-point form uses the slope between the two points.
+      - Intercept form: x/a + y/b = 1.
+      - Parallel lines have equal slopes. Perpendicular lines satisfy m₁ × m₂ = −1.
+      - Distance of (x₁, y₁) from ax + by + c = 0 is |ax₁ + by₁ + c|/√(a² + b²).
+      - Distance between two points: √((x₂ − x₁)² + (y₂ − y₁)²).
+
+      ## Worked example
+      Find the distance of the point (2, 3) from the line 3x + 4y − 5 = 0.
+      |3×2 + 4×3 − 5|/√(9 + 16) = 13/5 = 2.6.
+
+      ## Common traps
+      - Forgetting to bring the line to the form ax + by + c = 0 before using the distance formula.
+      - Reading the slope of 2x + 3y = 6 as 2. It is −2/3.
+
+      ## Exam tip
+      For a perpendicular line, flip the slope and change its sign, then use point-slope form.
+  - topic_id: 39885959-11b0-7844-809a-8330b1ea5ff6
+    title: "Conic Sections"
+    reading_minutes: 3
+    body: |
+      # Conic Sections
+
+      ## What it is
+      Conics are curves made by cutting a cone with a plane: circle, parabola, ellipse and hyperbola.
+
+      ## Key ideas
+      - Circle with centre (h, k) and radius r: (x − h)² + (y − k)² = r².
+      - Parabola y² = 4ax: vertex at origin, focus (a, 0), directrix x = −a. Latus rectum length is 4a.
+      - Ellipse x²/a² + y²/b² = 1 with a > b: eccentricity e = √(1 − b²/a²), which is less than 1. Foci at (±ae, 0).
+      - Hyperbola x²/a² − y²/b² = 1: e = √(1 + b²/a²), which is greater than 1.
+      - Eccentricity: circle 0, parabola 1, ellipse between 0 and 1, hyperbola above 1.
+
+      ## Worked example
+      For x²/25 + y²/9 = 1, find e.
+      a² = 25 and b² = 9. e = √(1 − 9/25) = √(16/25) = 4/5. The foci are at (±4, 0).
+
+      For y² = 12x, 4a = 12, so a = 3 and the focus is (3, 0).
+
+      ## Common traps
+      - Choosing the wrong denominator as a². In an ellipse a² is the larger one.
+      - Writing the focus as (4a, 0) instead of (a, 0).
+
+      ## Exam tip
+      Match the equation to standard form first, then read off a and b.
+  - topic_id: 198ca9e8-d786-7779-8bab-7c3f1c81ec19
+    title: "Limits and Continuity"
+    reading_minutes: 3
+    body: |
+      # Limits and Continuity
+
+      ## What it is
+      The limit of f(x) as x → a is the value that f(x) gets close to as x gets close to a. A function is continuous at a if the limit exists and equals f(a).
+
+      ## Key ideas
+      - First try direct substitution. If you get 0/0, simplify.
+      - Factorise and cancel: (x² − 4)/(x − 2) = x + 2.
+      - Use the conjugate for square roots.
+      - Standard limits as x → 0: sin x/x = 1, tan x/x = 1, (eˣ − 1)/x = 1, ln(1 + x)/x = 1, (1 − cos x)/x² = 1/2.
+      - As x → ∞, (1 + 1/x)ˣ → e.
+      - For rational functions at infinity, divide by the highest power of x.
+      - Continuity needs three things: f(a) defined, the limit exists, and they are equal.
+
+      ## Worked example
+      Find the limit of sin 5x/(2x) as x → 0.
+      sin 5x/(2x) = (5/2) × sin 5x/(5x) → 5/2.
+
+      ## Common traps
+      - Cancelling terms that are not factors.
+      - Treating ∞/∞ as 1.
+      - Forgetting that the left and right limits must agree.
+
+      ## Exam tip
+      For a piecewise function, check the left limit, right limit and the value at the join. All three must match.
+  - topic_id: 2297c441-17bc-798e-83f0-19c3347c7d39
+    title: "Differentiation"
+    reading_minutes: 3
+    body: |
+      # Differentiation
+
+      ## What it is
+      The derivative dy/dx gives the rate at which y changes with x. Geometrically it is the slope of the tangent to the curve.
+
+      ## Key ideas
+      - Power rule: d/dx (xⁿ) = n xⁿ⁻¹.
+      - Standard results: sin x → cos x, cos x → −sin x, tan x → sec²x, eˣ → eˣ, ln x → 1/x.
+      - Product rule: (uv)' = u'v + uv'.
+      - Quotient rule: (u/v)' = (u'v − uv')/v².
+      - Chain rule: d/dx f(g(x)) = f'(g(x)) × g'(x).
+      - Implicit differentiation: differentiate both sides, treating y as a function of x.
+      - Logarithmic differentiation helps for forms like xˣ.
+      - A function differentiable at a point is also continuous there, but not the other way round.
+
+      ## Worked example
+      Differentiate y = x² sin x.
+      Product rule: 2x sin x + x² cos x.
+
+      ## Common traps
+      - Forgetting the inner derivative in the chain rule: d/dx sin(3x) = 3 cos 3x, not cos 3x.
+      - Using the power rule on eˣ. Its derivative is eˣ.
+
+      ## Exam tip
+      Before differentiating, simplify the expression. Rewriting 1/x² as x⁻² saves time.
+  - topic_id: 1e8e6e61-07a4-7bf0-89a0-b8cac4741a46
+    title: "Matrices and Determinants"
+    reading_minutes: 3
+    body: |
+      # Matrices and Determinants
+
+      ## What it is
+      A matrix is a rectangular array of numbers. A determinant is a single number linked to a square matrix.
+
+      ## Key ideas
+      - Order m × n means m rows and n columns.
+      - You can multiply A and B only if columns of A equal rows of B. An m × n matrix times an n × p matrix is m × p.
+      - Matrix multiplication is generally not commutative: AB ≠ BA.
+      - For a 2 × 2 matrix with rows (a, b) and (c, d), the determinant is ad − bc.
+      - A matrix is invertible only if its determinant is not zero. A⁻¹ = adj A / |A|.
+      - |AB| = |A||B|. |kA| = kⁿ|A| for an n × n matrix. |A⁻¹| = 1/|A|.
+      - Swapping two rows changes the sign of the determinant. Two equal rows make it zero.
+
+      ## Worked example
+      Inverse of the matrix with rows (2, 1) and (5, 3).
+      Determinant = 6 − 5 = 1. Swap the diagonal, change signs of the others: rows (3, −1) and (−5, 2). Divide by 1.
+
+      ## Common traps
+      - Multiplying matrices element by element.
+      - Writing |kA| = k|A|.
+      - Forgetting to swap sign positions in the 2 × 2 adjoint.
+
+      ## Exam tip
+      Check your inverse by multiplying it with the original. You should get the identity matrix.
+  - topic_id: 9ac2a54d-a425-76fc-8fcc-15888012bcce
+    title: "Applications of Derivatives"
+    reading_minutes: 3
+    body: |
+      # Applications of Derivatives
+
+      ## What it is
+      Derivatives tell us about rates of change, tangents and the highest and lowest values of a function.
+
+      ## Key ideas
+      - Rate of change: if y depends on x, dy/dx is the rate at which y changes per unit of x.
+      - Tangent at a point has slope f'(a). The normal is perpendicular, with slope −1/f'(a).
+      - If f'(x) > 0 on an interval, f is increasing there. If f'(x) < 0, it is decreasing.
+      - Critical points are where f'(x) = 0.
+      - Second derivative test: f'' > 0 gives a local minimum, f'' < 0 gives a local maximum.
+      - For maximum and minimum word problems: write the quantity in one variable, differentiate, set to zero and test.
+
+      ## Worked example
+      A square sheet has side x growing at 3 cm/s. How fast is the area growing when x = 5?
+      A = x², so dA/dt = 2x (dx/dt) = 2 × 5 × 3 = 30 cm²/s.
+
+      Maximise the area of a rectangle with perimeter 20: sides x and 10 − x, area x(10 − x), maximum at x = 5, area 25.
+
+      ## Common traps
+      - Forgetting to substitute the given value only after differentiating.
+      - Using f' = 0 as proof of a maximum without checking f''.
+
+      ## Exam tip
+      In related-rates questions, write the relation first, differentiate with respect to time, then substitute.
+  - topic_id: 366e7ed2-a183-7630-83d7-fff10e817807
+    title: "Integrals"
+    reading_minutes: 3
+    body: |
+      # Integrals
+
+      ## What it is
+      Integration reverses differentiation. An indefinite integral gives a family of functions plus a constant C. A definite integral gives a number, the signed area under a curve.
+
+      ## Key ideas
+      - ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C for n ≠ −1. ∫(1/x) dx = ln|x| + C.
+      - ∫eˣ dx = eˣ + C. ∫sin x dx = −cos x + C. ∫cos x dx = sin x + C.
+      - ∫1/(1 + x²) dx = tan⁻¹ x + C.
+      - Substitution: choose a part whose derivative also appears.
+      - Integration by parts: ∫u dv = uv − ∫v du.
+      - Definite integral: ∫ₐᵇ f(x) dx = F(b) − F(a).
+      - Properties: ∫ₐᵇ f = −∫ᵦₐ f, and ∫ₐᵇ f = ∫ₐᶜ f + ∫꜀ᵇ f.
+
+      ## Worked example
+      Evaluate ∫₀² x² dx.
+      The antiderivative is x³/3. At 2 it is 8/3, at 0 it is 0. The answer is 8/3.
+
+      ∫ 2x/(x² + 1) dx: put t = x² + 1, then the integral is ln(x² + 1) + C.
+
+      ## Common traps
+      - Forgetting + C in an indefinite integral.
+      - Not changing the limits when you substitute in a definite integral.
+
+      ## Exam tip
+      For a product like x eˣ, pick u as the part that gets simpler on differentiating (here x).
+  - topic_id: 92a0b58d-52c7-7b56-85e9-d375791cac7a
+    title: "Differential Equations"
+    reading_minutes: 3
+    body: |
+      # Differential Equations
+
+      ## What it is
+      A differential equation links a function with its derivatives. Solving it means finding the function.
+
+      ## Key ideas
+      - Order is the highest derivative present. Degree is the power of that derivative, once the equation is a polynomial in derivatives.
+      - The general solution of an nth-order equation has n arbitrary constants.
+      - Variables separable form: f(y) dy = g(x) dx. Integrate both sides.
+      - Linear first-order form: dy/dx + P y = Q. Integrating factor = e^(∫P dx). Then y × IF = ∫Q × IF dx.
+      - A particular solution comes from putting in initial conditions to find the constants.
+      - To form an equation from a family of curves, differentiate as many times as there are constants, then eliminate them.
+
+      ## Worked example
+      Solve dy/dx = 2xy.
+      Separate: dy/y = 2x dx. So ln y = x² + c, which gives y = C e^(x²).
+
+      Solve dy/dx + y = 1 with IF = eˣ: y eˣ = eˣ + C, so y = 1 + C e⁻ˣ.
+
+      ## Common traps
+      - Reporting degree when the derivative sits inside a sine or other function. Degree is then not defined.
+      - Forgetting the constant of integration before using initial conditions.
+
+      ## Exam tip
+      Before choosing a method, check whether you can get all y terms on one side and all x terms on the other.
+  - topic_id: f6909788-e54c-7a7f-8bb0-fae5f010a242
+    title: "Vectors"
+    reading_minutes: 3
+    body: |
+      # Vectors
+
+      ## What it is
+      A vector has both magnitude and direction. A scalar has magnitude only.
+
+      ## Key ideas
+      - For a = a₁i + a₂j + a₃k, the magnitude is |a| = √(a₁² + a₂² + a₃²).
+      - Unit vector along a: a/|a|.
+      - Dot product: a · b = |a||b| cos θ = a₁b₁ + a₂b₂ + a₃b₃. It is a scalar. It is zero for perpendicular vectors.
+      - Cross product: a × b has magnitude |a||b| sin θ and is perpendicular to both. It is zero for parallel vectors, and a × b = −(b × a).
+      - Area of a parallelogram with sides a and b: |a × b|. Area of the triangle is half of it.
+      - Cross products of unit vectors: i × j = k, j × k = i, k × i = j.
+      - Projection of a on b: (a · b)/|b|.
+
+      ## Worked example
+      Find the angle between a = i + j and b = j + k.
+      a · b = 1. |a| = |b| = √2. cos θ = 1/2, so θ = 60°.
+
+      ## Common traps
+      - Treating the dot product as a vector.
+      - Forgetting that the cross product depends on order.
+
+      ## Exam tip
+      To prove two vectors are perpendicular, show a · b = 0. To prove they are parallel, show a × b = 0.
+  - topic_id: 32fb7970-7638-7c11-81b2-4462a69a5ba6
+    title: "Three Dimensional Geometry"
+    reading_minutes: 3
+    body: |
+      # Three Dimensional Geometry
+
+      ## What it is
+      This topic extends coordinate geometry to space. Points are (x, y, z). We study lines and planes.
+
+      ## Key ideas
+      - Distance between two points: √((x₂ − x₁)² + (y₂ − y₁)² + (z₂ − z₁)²).
+      - Midpoint: the average of each coordinate.
+      - Direction cosines l, m, n satisfy l² + m² + n² = 1.
+      - Direction ratios a, b, c are any numbers proportional to the direction cosines.
+      - Two lines are perpendicular if a₁a₂ + b₁b₂ + c₁c₂ = 0. They are parallel if the ratios are proportional.
+      - Plane: ax + by + cz + d = 0, with normal direction (a, b, c).
+      - Distance from (x₁, y₁, z₁) to the plane: |ax₁ + by₁ + cz₁ + d|/√(a² + b² + c²).
+      - Angle between two planes is the angle between their normals.
+
+      ## Worked example
+      Find the distance of the origin from the plane x + 2y + 2z = 9.
+      Distance = 9/√(1 + 4 + 4) = 9/3 = 3.
+
+      ## Common traps
+      - Using direction ratios where direction cosines are needed. Divide by √(a² + b² + c²).
+      - Forgetting to bring the plane to the form ax + by + cz + d = 0.
+
+      ## Exam tip
+      The coordinate planes are x = 0 (yz-plane), y = 0 (xz-plane) and z = 0 (xy-plane).
+  - topic_id: 8c28a01d-8db7-7570-898c-f9e74997de54
+    title: "Probability"
+    reading_minutes: 3
+    body: |
+      # Probability
+
+      ## What it is
+      Probability measures how likely an event is, from 0 (impossible) to 1 (certain).
+
+      ## Key ideas
+      - P(E) = favourable outcomes / total equally likely outcomes.
+      - P(not E) = 1 − P(E).
+      - Addition rule: P(A ∪ B) = P(A) + P(B) − P(A ∩ B).
+      - Conditional probability: P(A | B) = P(A ∩ B)/P(B).
+      - Independent events: P(A ∩ B) = P(A) × P(B).
+      - Total probability and Bayes theorem handle cases where an event can happen through several routes.
+      - Binomial distribution: P(X = r) = nCr pʳ qⁿ⁻ʳ with q = 1 − p. Mean = np, variance = npq.
+
+      ## Worked example
+      A bag has 4 red and 6 blue balls. Two are drawn without replacement. Find P(both red).
+      (4/10) × (3/9) = 12/90 = 2/15.
+
+      ## Common traps
+      - Confusing independent events with mutually exclusive events. Exclusive events with positive probabilities are never independent.
+      - Forgetting to reduce the total after drawing without replacement.
+      - Using P(A) + P(B) without subtracting the overlap.
+
+      ## Exam tip
+      For "at least one" questions, compute 1 − P(none). It is almost always shorter.
+  - topic_id: 7bd25516-bc7e-78df-8677-6ba4aaf25714
+    title: "Linear Programming"
+    reading_minutes: 3
+    body: |
+      # Linear Programming
+
+      ## What it is
+      Linear programming finds the best value of a linear objective, such as profit or cost, under linear constraints.
+
+      ## Key ideas
+      - Objective function: the quantity to maximise or minimise, for example Z = 3x + 4y.
+      - Constraints: linear inequalities such as x + y ≤ 10.
+      - Non-negativity: x ≥ 0 and y ≥ 0.
+      - Feasible region: all points that satisfy every constraint. If no point does, the problem is infeasible.
+      - Corner point theorem: if an optimum exists on a bounded region, it occurs at a corner point.
+      - A region that can be enclosed in a circle is bounded. Otherwise it is unbounded and a maximum or minimum may not exist.
+      - If two corner points give the same optimum, every point on the segment between them is also optimal.
+
+      ## Worked example
+      Maximise Z = 2x + 3y subject to x + y ≤ 4, x ≥ 0, y ≥ 0.
+      Corners: (0,0), (4,0), (0,4). Z = 0, 8, 12. The maximum is 12 at (0, 4).
+
+      ## Common traps
+      - Missing a corner point where two constraint lines meet. Solve each pair of boundary lines.
+      - Using a corner that does not satisfy all the constraints.
+      - Testing only part of the region.
+
+      ## Exam tip
+      Draw each line, shade the allowed side, list the corners, then compute Z at each.
+  - topic_id: 25ba7241-628f-7dc1-8103-5af67079603a
+    title: "Mathematics Practice: Mixed Pattern"
+    reading_minutes: 3
+    body: |
+      # Mathematics Practice: Mixed Pattern
+
+      ## What it is
+      A board-style paper mixes questions from every chapter. You need a quick plan more than new theory.
+
+      ## Key ideas
+      - Know the formula sheet: algebra (nCr, AP, GP, binomial), calculus (derivatives and integrals), vectors, 3D geometry and probability.
+      - Short questions test one formula. Long questions combine two steps, such as differentiating and then finding a maximum.
+      - Typical weight is highest for calculus, so practise it daily.
+      - Always show steps. Marks are often given for the method even if the final value is wrong.
+
+      ## Worked example
+      Find the minimum value of x² − 6x + 10.
+      Differentiate: 2x − 6 = 0, so x = 3. The second derivative is 2, which is positive, so it is a minimum. Value = 9 − 18 + 10 = 1.
+
+      ## Common traps
+      - Spending too long on one hard question.
+      - Sign slips in integration and determinants.
+      - Skipping units and conditions in word problems.
+
+      ## Exam tip
+      In the first five minutes, read the whole paper and mark the questions you can finish fastest. Do those first, then return to the long ones.
+  - topic_id: f1b6a853-ecc2-759a-8c97-ae289d2dc577
+    title: "Engineering Drawing Basics"
+    reading_minutes: 3
+    body: |
+      # Engineering Drawing Basics
+
+      ## What it is
+      An engineering drawing is a standard way to show the shape and size of a part so anyone can make it.
+
+      ## Key ideas
+      - Sheet sizes: A0 is about 1 m². Each next size halves the area. A4 is 210 × 297 mm, A3 is 297 × 420 mm and A2 is 420 × 594 mm.
+      - Line types: thick continuous for visible outlines, thin dashed for hidden edges, thin chain for centre lines, thin continuous for dimension and extension lines.
+      - Scale: 1:2 is a reduction, 2:1 is an enlargement and 1:1 is full size.
+      - Orthographic projection shows front, top and side views. In first-angle projection the top view is placed below the front view. In third-angle projection it is above.
+      - Sectioning: cut surfaces are shown with thin hatching lines, usually at 45°.
+      - Isometric drawings show a solid in one view, with the axes 120° apart.
+
+      ## Worked example
+      A line is 12 cm on a drawing with scale 1:50. Actual length = 12 × 50 = 600 cm = 6 m.
+
+      ## Common traps
+      - Mixing up the first-angle and third-angle positions of the views.
+      - Reading a scale backwards.
+      - Using thick lines for dimensions.
+
+      ## Exam tip
+      Remember "first angle: top view below". The object sits between you and the plane.
+  - topic_id: d39704e5-794f-7abe-884e-a3933c59ca86
+    title: "Basic Electricity"
+    reading_minutes: 3
+    body: |
+      # Basic Electricity
+
+      ## What it is
+      Electricity is the flow of charge. The main quantities are voltage (V), current (I), resistance (R) and power (P).
+
+      ## Key ideas
+      - Ohm's law: V = I R. Current is in amperes, resistance in ohms, voltage in volts.
+      - Power: P = V I = I²R = V²/R, in watts.
+      - Energy: kWh = kW × hours. 1 kWh = 3.6 × 10⁶ J, and is called one unit.
+      - Series resistors: R = R₁ + R₂ + ... Same current flows through each.
+      - Parallel resistors: 1/R = 1/R₁ + 1/R₂ + ... Same voltage across each. For two, R = R₁R₂/(R₁ + R₂).
+      - Kirchhoff's current law: the algebraic sum of currents at a junction is zero. Kirchhoff's voltage law: the sum of voltages around a loop is zero.
+      - Resistance of a wire: R = ρL/A.
+      - Ammeters go in series, voltmeters in parallel.
+
+      ## Worked example
+      A 230 V heater draws 5 A. Power = 1150 W. Its resistance = 230/5 = 46 Ω. Running 2 hours uses 1.15 × 2 = 2.3 units.
+
+      ## Common traps
+      - Using the series formula for parallel resistors.
+      - Forgetting to change watts to kilowatts when finding units.
+
+      ## Exam tip
+      Parallel total is always smaller than the smallest resistor. Use this to check your answer.
+  - topic_id: d27cd871-eb61-772e-87db-e47fe454bfd2
+    title: "Workshop Calculation and Science"
+    reading_minutes: 3
+    body: |
+      # Workshop Calculation and Science
+
+      ## What it is
+      Workshop calculation is the arithmetic and basic science a technician uses daily: units, percentages, areas, volumes, speeds and material properties.
+
+      ## Key ideas
+      - Units: 1 m = 1000 mm, 1 inch = 25.4 mm.
+      - Percentage: x% of N = x × N/100.
+      - Area of a rectangle = l × b. Area of a circle = πr². Volume of a cylinder = πr²h.
+      - Density = mass/volume.
+      - Cutting speed: V = πDN/1000 m/min, with D in mm and N in rpm.
+      - Thread: pitch is the distance between neighbouring threads. Lead = pitch × number of starts.
+      - Ratio and proportion help with alloys and mixtures.
+      - Ferrous metals contain iron (steel, cast iron). Non-ferrous ones do not (copper, aluminium, zinc). Brass is copper and zinc. Bronze is copper and tin.
+
+      ## Worked example
+      A job of 40 mm diameter turns at 250 rpm. With π = 3.14:
+      V = 3.14 × 40 × 250/1000 = 31.4 m/min.
+
+      Alloy of 30 kg in the ratio 2:1 copper to zinc has 20 kg of copper.
+
+      ## Common traps
+      - Mixing mm and cm in one formula.
+      - Using radius where the formula needs diameter (cutting speed uses D).
+
+      ## Exam tip
+      Write the unit beside each number as you go. Mismatched units cause most wrong answers.
+  - topic_id: b0ef69db-abe4-7ab8-86dc-6af5e228a420
+    title: "Mechanics Basics"
+    reading_minutes: 3
+    body: |
+      # Mechanics Basics
+
+      ## What it is
+      Mechanics studies forces and motion. It explains how machines, gears and levers behave.
+
+      ## Key ideas
+      - Newton's laws: (1) a body keeps its state unless a force acts. (2) F = ma. (3) Every action has an equal and opposite reaction.
+      - Work = force × displacement, in joules.
+      - Power = work/time, in watts. 1 HP is about 746 W.
+      - Kinetic energy = ½mv². Potential energy = mgh.
+      - Momentum = mv.
+      - Moment of a force = force × perpendicular distance.
+      - Friction: limiting friction F = μN.
+      - Mechanical advantage = load/effort.
+      - Gears: speeds are inversely proportional to the number of teeth.
+      - Stress = force/area.
+
+      ## Worked example
+      A 4 kg body at 5 m/s. KE = ½ × 4 × 25 = 50 J. Momentum = 20 kg·m/s.
+
+      A driver with 30 teeth at 400 rpm drives a gear with 60 teeth: 400 × 30/60 = 200 rpm.
+
+      ## Common traps
+      - Using weight in kg when a formula needs newtons (multiply by g).
+      - Putting the gear tooth ratio the wrong way round.
+
+      ## Exam tip
+      Write the formula, substitute with units, then compute. Do not skip the units.
+  - topic_id: 29f13a43-343d-793d-815b-448d673e86d4
+    title: "Basic Electronics"
+    reading_minutes: 3
+    body: |
+      # Basic Electronics
+
+      ## What it is
+      Electronics deals with devices that control the flow of electrons, mostly made from semiconductors such as silicon.
+
+      ## Key ideas
+      - N-type material has extra electrons (doped with pentavalent atoms). P-type has holes as majority carriers (doped with trivalent atoms).
+      - A P-N junction diode conducts in forward bias and blocks in reverse bias. A silicon diode drops about 0.7 V.
+      - A rectifier turns AC into DC. Half-wave uses one diode, a bridge uses four. Full-wave output ripple is twice the supply frequency.
+      - A capacitor filter smooths the ripple.
+      - A Zener diode is used to regulate voltage. An LED emits light when forward biased.
+      - A transistor has an emitter, base and collector. It amplifies in the active region, and switches using cut-off and saturation.
+      - Resistor colour code: digit, digit, multiplier. Brown-black-red is 10 × 100 = 1 kΩ.
+      - AND gives 1 only if all inputs are 1. OR gives 1 if any input is 1.
+
+      ## Memory hook
+      Arrow of the diode symbol points from P to N, the direction of conventional current.
+
+      ## Common traps
+      - Mixing the majority carrier of P-type and N-type.
+      - Forgetting that a bridge rectifier at 50 Hz gives 100 Hz ripple.
+
+      ## Exam tip
+      Colour code questions: read the bands from the end that is nearest to a band edge, and write the digits before applying the multiplier.
+  - topic_id: 0921200c-a6c0-7c72-80b6-64e30d76bf62
+    title: "ALP and Technician Practice"
+    reading_minutes: 3
+    body: |
+      # ALP and Technician Practice
+
+      ## What it is
+      The technical section for Assistant Loco Pilot and technician posts tests basic ideas from electricity, electronics, mechanics, drawing and workshop science, usually at ITI or diploma level.
+
+      ## Key ideas
+      - Electricity: V = IR, P = VI, 1 kWh = 1 unit. Series adds resistance, parallel adds conductance. Ammeters in series, voltmeters in parallel, fuses in series.
+      - Electronics: P-type holes, N-type electrons, rectifiers convert AC to DC, silicon diode drops 0.7 V.
+      - Mechanics: F = ma, work = force × distance, stress = force/area.
+      - Drawing: A3 is 297 × 420 mm. First angle puts the top view below the front view.
+      - Workshop: percentages, ratios, density, unit conversions.
+      - Indian mains supply is 50 Hz AC.
+
+      ## Worked example
+      A 60 W lamp and a 40 W lamp each run for 5 hours. Total power 100 W = 0.1 kW. Energy = 0.1 × 5 = 0.5 units.
+
+      ## Common traps
+      - Reading the question too fast and answering in the wrong unit.
+      - Mixing watts with kilowatts.
+      - Forgetting that parallel total resistance is smaller than any branch.
+
+      ## Exam tip
+      Questions are short. Learn the core formulas by heart and practise doing the arithmetic quickly, without a calculator.

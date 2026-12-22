@@ -1,0 +1,43 @@
+// Tables owned by the `guardian` module (plan v2 Phase 7, DPDP verifiable parental consent). No other module may query these.
+
+/// A pending request from a minor (13-17). The ONLY thing stored before a guardian approves: the guardian's email as a
+/// peppered hash (never the address), the child's date of birth (needed to set the 18th-birthday date), and hashes of
+/// the approval code and the child's pairing secret. No account exists. Erased after 7 days, or when redeemed.
+model GuardianRequest {
+  id                 String    @id @default(uuid(7)) @db.Uuid
+  ref                String    @unique // 6 characters, the public half of the approval code (lookup only, not a secret)
+  secretHash         String // HMAC of the secret half of the approval code
+  pairingHash        String // HMAC of the secret kept on the child's device
+  guardianEmailHash  String // HMAC of the normalised guardian email
+  dateOfBirth        DateTime  @db.Date
+  attempts           Int       @default(0) // wrong approval codes; 5 locks the request
+  lockedAt           DateTime?
+  status             String    @default("pending") // pending | approved
+  approvedGuardianId String?   @db.Uuid
+  approvedAt         DateTime?
+  consentVersion     String?
+  expiresAt          DateTime // created + 7 days
+  createdAt          DateTime  @default(now())
+  lastSentAt         DateTime  @default(now())
+  sendCount          Int       @default(1)
+
+  @@index([expiresAt])
+  @@index([guardianEmailHash, createdAt])
+}
+
+/// The consent record. One live link per child. Rows are kept after revocation as evidence of consent given and
+/// withdrawn (ids, versions and times only, no email, no name).
+model GuardianLink {
+  id             String    @id @default(uuid(7)) @db.Uuid
+  guardianId     String    @db.Uuid
+  childId        String    @unique @db.Uuid
+  status         String // approved | revoked
+  consentVersion String
+  consentedAt    DateTime
+  pausedAt       DateTime? // guardian paused the child's account
+  revokedAt      DateTime?
+  revokedBy      String? // guardian | support | child_adult
+  createdAt      DateTime  @default(now())
+
+  @@index([guardianId, status])
+}

@@ -1,0 +1,713 @@
+# r29-cs-executive: official syllabus, one subject per paper (or per shared topic block). Built by scripts/content/build-syllabus-r29.mjs; edit the data modules, not this file.
+# Every subject is its own verifiable unit with source_url, source_title and retrieved_at. Draft until a reviewer checks it against the official document.
+# Subject names: '<Level> · Group <N> · Paper <N> <Title>' (see content/syllabus/README-r29.md). Topic ids are stable hashes of the topic code.
+exam:
+  code: cs-executive
+  official_syllabus_url: https://www.icsi.edu/new-syllabus-2022
+review_status: in_review
+
+subjects:
+  - code: r29-cs-exe-g1-p1
+    name: "CS Executive · Group 1 · Paper 1 Jurisprudence, Interpretation and General Laws"
+    exam: cs-executive
+    level: core
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Executive Programme Group 1 Paper 1"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Executive Programme Group 1 Paper 1"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    notes: "Official lessons 9 (Specific Relief), 12 (Indian Stamp Law), 13 (Registration of Documents) and 17 (Sale of Goods) are marked deleted from the Executive Programme and are not listed."
+    topics:
+      - id: 9d528c25-ed79-787c-8c20-3b5ca5dc1a2a
+        code: r29-cs-exe-g1-p1.c01-sources-of-law
+        name: "Chapter 1 · Sources of Law"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 126a0cbe-0ef8-7bae-8eb3-d2b26bf3266e
+        code: r29-cs-exe-g1-p1.c02-constitution-of-india
+        name: "Chapter 2 · Constitution of India"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 31df2e2d-6bd5-7f76-8236-e18bd54984af
+        code: r29-cs-exe-g1-p1.c03-interpretation-of-statutes
+        name: "Chapter 3 · Interpretation of Statutes"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 90dcf838-4156-7eb4-87d0-526356a09e75
+        code: r29-cs-exe-g1-p1.c04-administrative-laws
+        name: "Chapter 4 · Administrative Laws"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: f6acc28f-cdf1-7279-8527-a6ae8aebcd69
+        code: r29-cs-exe-g1-p1.c05-law-of-torts
+        name: "Chapter 5 · Law of Torts"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: e3b8a80e-73b0-7bcf-866c-295a7b0cde35
+        code: r29-cs-exe-g1-p1.c06-law-relating-to-civil-procedure
+        name: "Chapter 6 · Law relating to Civil Procedure"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: e1a3cf32-b46f-7b09-8fe5-5bf93e099ed8
+        code: r29-cs-exe-g1-p1.c07-laws-relating-to-crime-and-its-procedure
+        name: "Chapter 7 · Laws relating to Crime and its Procedure"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: b40dcd03-ead4-7d73-8a73-2a41e563af8a
+        code: r29-cs-exe-g1-p1.c08-law-relating-to-evidence
+        name: "Chapter 8 · Law relating to Evidence"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: a2cf97c2-ac40-7d6e-8e09-940c82773273
+        code: r29-cs-exe-g1-p1.c10-law-relating-to-limitation
+        name: "Chapter 10 · Law relating to Limitation"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 4a71db41-9dc2-72cc-89eb-b48cf0e80d77
+        code: r29-cs-exe-g1-p1.c11-law-relating-to-arbitration-mediation-and-conciliati
+        name: "Chapter 11 · Law relating to Arbitration, Mediation and Conciliation"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: abd32973-35e0-72d9-886f-7063b7bba57d
+        code: r29-cs-exe-g1-p1.c14-right-to-information-law
+        name: "Chapter 14 · Right to Information Law"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: adc33b0e-fdf1-7855-8187-38b086f3c750
+        code: r29-cs-exe-g1-p1.c15-law-relating-to-information-technology
+        name: "Chapter 15 · Law relating to Information Technology"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: bf71848b-4792-7c2a-8445-fbf8eb8adb9f
+        code: r29-cs-exe-g1-p1.c16-contract-law
+        name: "Chapter 16 · Contract Law"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: f3e71eb8-5cd0-79f9-8de7-8224cd470eb9
+        code: r29-cs-exe-g1-p1.c18-law-relating-to-negotiable-instruments
+        name: "Chapter 18 · Law relating to Negotiable Instruments"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-exe-g1-p2
+    name: "CS Executive · Group 1 · Paper 2 Company Law and Practice"
+    exam: cs-executive
+    level: core
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Executive Programme Group 1 Paper 2"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Executive Programme Group 1 Paper 2"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    notes: "Official lessons 12 (Inspection, Inquiry and Investigation) and 17 (Corporate Social Responsibility) are marked deleted from the Executive Programme and are not listed."
+    topics:
+      - id: e206305d-d6c8-734e-82d6-bd2c2a1c63ac
+        code: r29-cs-exe-g1-p2.c01-introduction-to-company-law
+        name: "Part I Company Law: Principles and Concepts · Chapter 1 · Introduction to Company Law"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 051dd4aa-0b57-75d1-8436-f2e6d72ab914
+        code: r29-cs-exe-g1-p2.c02-legal-status-and-types-of-registered-companies
+        name: "Part I Company Law: Principles and Concepts · Chapter 2 · Legal Status and Types of Registered Companies"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 5e5ab523-c27b-7f26-8acd-3475adca10c9
+        code: r29-cs-exe-g1-p2.c03-memorandum-and-articles-of-association-and-its-alter
+        name: "Part I Company Law: Principles and Concepts · Chapter 3 · Memorandum and Articles of Association and its Alteration"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 8252bd2e-6d44-7259-86d6-5dc7a63da3eb
+        code: r29-cs-exe-g1-p2.c04-shares-and-share-capital-concepts
+        name: "Part I Company Law: Principles and Concepts · Chapter 4 · Shares and Share Capital: Concepts"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: bd9e6b2b-2271-7e93-8b33-35e4257caa8d
+        code: r29-cs-exe-g1-p2.c05-members-and-shareholders
+        name: "Part I Company Law: Principles and Concepts · Chapter 5 · Members and Shareholders"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 27932935-3b85-7622-88bb-bd7a3f6afbd0
+        code: r29-cs-exe-g1-p2.c06-debt-instruments-concepts
+        name: "Part I Company Law: Principles and Concepts · Chapter 6 · Debt Instruments: Concepts"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 70ffa566-d7ff-7971-8bb6-321cad1e305b
+        code: r29-cs-exe-g1-p2.c07-charges
+        name: "Part I Company Law: Principles and Concepts · Chapter 7 · Charges"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: b23039e3-4364-722a-83a1-b7517d17e604
+        code: r29-cs-exe-g1-p2.c08-distribution-of-profits
+        name: "Part I Company Law: Principles and Concepts · Chapter 8 · Distribution of Profits"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 5121bcc6-0ce3-71b5-8053-5ae7bb83e9ac
+        code: r29-cs-exe-g1-p2.c09-accounts-and-auditors
+        name: "Part I Company Law: Principles and Concepts · Chapter 9 · Accounts and Auditors"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: e209c148-5d8c-7cb1-8394-5c4d1ba97f4c
+        code: r29-cs-exe-g1-p2.c10-compromise-arrangement-and-amalgamations-concepts
+        name: "Part I Company Law: Principles and Concepts · Chapter 10 · Compromise, Arrangement and Amalgamations: Concepts"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 65a51d67-8322-7fa5-8a41-7a9f4ed11af2
+        code: r29-cs-exe-g1-p2.c11-dormant-company
+        name: "Part I Company Law: Principles and Concepts · Chapter 11 · Dormant Company"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: e530d9d7-adee-7f38-8b8f-c40d1ec24d23
+        code: r29-cs-exe-g1-p2.c13-general-meetings
+        name: "Part II Company Administration and Meetings · Chapter 13 · General Meetings"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: ce89e867-5510-7b23-8c53-7009ca9918da
+        code: r29-cs-exe-g1-p2.c14-directors
+        name: "Part II Company Administration and Meetings · Chapter 14 · Directors"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: a7216388-7f7b-7839-8294-c5cfd91e9129
+        code: r29-cs-exe-g1-p2.c15-board-composition-and-powers-of-the-board
+        name: "Part II Company Administration and Meetings · Chapter 15 · Board Composition and Powers of the Board"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: d7dfee57-e10d-7195-8bd8-468dd98012a6
+        code: r29-cs-exe-g1-p2.c16-meetings-of-board-and-its-committees
+        name: "Part II Company Administration and Meetings · Chapter 16 · Meetings of Board and its Committees"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 3da5e0a0-20f3-78d9-8411-d61e33d2c8ec
+        code: r29-cs-exe-g1-p2.c18-annual-report-concepts
+        name: "Part II Company Administration and Meetings · Chapter 18 · Annual Report: Concepts"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: c5fc2733-6121-7e93-832b-c925fbc64ab9
+        code: r29-cs-exe-g1-p2.c19-key-managerial-personnel-and-their-remuneration
+        name: "Part II Company Administration and Meetings · Chapter 19 · Key Managerial Personnel and their Remuneration"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-exe-g1-p3
+    name: "CS Executive · Group 1 · Paper 3 Setting Up of Business, Industrial and Labour Laws"
+    exam: cs-executive
+    level: core
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Executive Programme Group 1 Paper 3"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Executive Programme Group 1 Paper 3"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    topics:
+      - id: 17ca0d7e-8542-7f1d-8c09-8299ce685aab
+        code: r29-cs-exe-g1-p3.c01-selection-of-business-organization
+        name: "Part I Setting up of Business · Chapter 1 · Selection of Business Organization"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 24ad5260-602a-7458-87fc-315878772113
+        code: r29-cs-exe-g1-p3.c02-corporate-entities-companies
+        name: "Part I Setting up of Business · Chapter 2 · Corporate Entities: Companies"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 6965b8f7-0edf-756e-8ff0-fb9b1f856846
+        code: r29-cs-exe-g1-p3.c03-limited-liability-partnership
+        name: "Part I Setting up of Business · Chapter 3 · Limited Liability Partnership"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: c9075c34-fd93-75ac-8d5c-8012ff200700
+        code: r29-cs-exe-g1-p3.c04-startups-and-its-registration
+        name: "Part I Setting up of Business · Chapter 4 · Startups and its Registration"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 0950f622-c9ab-739f-8604-ddf992f91089
+        code: r29-cs-exe-g1-p3.c05-micro-small-and-medium-enterprises
+        name: "Part I Setting up of Business · Chapter 5 · Micro, Small and Medium Enterprises"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 94460b88-97cc-7558-86a5-dc5590b52e23
+        code: r29-cs-exe-g1-p3.c06-conversion-of-business-entities
+        name: "Part I Setting up of Business · Chapter 6 · Conversion of Business Entities"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: e6edab39-fa62-75a9-8d8e-b7b031aab9ba
+        code: r29-cs-exe-g1-p3.c07-non-corporate-entities
+        name: "Part I Setting up of Business · Chapter 7 · Non-Corporate Entities"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: cba5f3f5-86dd-70a3-8adf-ef24a4e3e9a6
+        code: r29-cs-exe-g1-p3.c08-financial-services-organization
+        name: "Part I Setting up of Business · Chapter 8 · Financial Services Organization"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 24c4d3b6-354d-70fa-883a-798fcce39d0f
+        code: r29-cs-exe-g1-p3.c09-business-collaborations
+        name: "Part I Setting up of Business · Chapter 9 · Business Collaborations"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: d24932c5-5d26-765e-8caa-91c5b3f1c124
+        code: r29-cs-exe-g1-p3.c10-setting-up-of-branch-office-liaison-office-or-wholly
+        name: "Part I Setting up of Business · Chapter 10 · Setting up of Branch Office, Liaison Office or Wholly Owned Subsidiary by Foreign Company"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: a4eb41d0-3d61-73d3-8cce-406858b3f516
+        code: r29-cs-exe-g1-p3.c11-setting-up-of-business-outside-india-and-issues-rela
+        name: "Part I Setting up of Business · Chapter 11 · Setting up of Business outside India and Issues relating thereto"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: a27c26a5-29c8-7f76-813d-d600daf041d9
+        code: r29-cs-exe-g1-p3.c12-identifying-laws-applicable-to-various-industries-an
+        name: "Part I Setting up of Business · Chapter 12 · Identifying Laws applicable to various Industries and their Initial Compliances"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 29077566-98bc-7d2b-890e-0d2407a45ce8
+        code: r29-cs-exe-g1-p3.c13-various-initial-registrations-and-licenses
+        name: "Part I Setting up of Business · Chapter 13 · Various Initial Registrations and Licenses"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 8c651547-9bc7-7f02-8974-1155e00e728c
+        code: r29-cs-exe-g1-p3.c14-constitution-and-labour-laws
+        name: "Part II Industrial and Labour Laws · Chapter 14 · Constitution and Labour Laws"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 75ab0203-2b05-7528-81d8-f7c1ca13a204
+        code: r29-cs-exe-g1-p3.c15-evolution-of-labour-legislation-and-need-of-labour-c
+        name: "Part II Industrial and Labour Laws · Chapter 15 · Evolution of Labour Legislation and Need of Labour Codes"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 1047aac3-902c-7502-8989-0cf87d52315a
+        code: r29-cs-exe-g1-p3.c16-law-of-welfare-and-working-conditions
+        name: "Part II Industrial and Labour Laws · Chapter 16 · Law of Welfare and Working Conditions"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 94db99f2-ca48-7290-8c83-246303f43714
+        code: r29-cs-exe-g1-p3.c17-law-of-industrial-relations
+        name: "Part II Industrial and Labour Laws · Chapter 17 · Law of Industrial Relations"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 913b2e40-be84-7ff3-88c9-8dd91d53bb96
+        code: r29-cs-exe-g1-p3.c18-law-of-wages
+        name: "Part II Industrial and Labour Laws · Chapter 18 · Law of Wages"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: e3914e5f-a566-76f7-8159-0a5558431d8f
+        code: r29-cs-exe-g1-p3.c19-social-security-legislations
+        name: "Part II Industrial and Labour Laws · Chapter 19 · Social Security Legislations"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 3e6190c7-7c88-77ec-8ea3-d1425e287d85
+        code: r29-cs-exe-g1-p3.c20-sexual-harassment-of-women-at-workplace-prevention-p
+        name: "Part II Industrial and Labour Laws · Chapter 20 · Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-exe-g1-p4
+    name: "CS Executive · Group 1 · Paper 4 Corporate Accounting and Financial Management"
+    exam: cs-executive
+    level: core
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Executive Programme Group 1 Paper 4"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Executive Programme Group 1 Paper 4"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    topics:
+      - id: 05bce17d-8345-74d3-8c39-83574e0260c7
+        code: r29-cs-exe-g1-p4.c01-introduction-to-accounting
+        name: "Part I Corporate Accounting · Chapter 1 · Introduction to Accounting"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: cdfe2af4-3d0c-744a-8609-386815267f0f
+        code: r29-cs-exe-g1-p4.c02-introduction-to-corporate-accounting
+        name: "Part I Corporate Accounting · Chapter 2 · Introduction to Corporate Accounting"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 26806004-fc2d-7e66-8fa3-f7b94c61b0be
+        code: r29-cs-exe-g1-p4.c03-accounting-standards-as
+        name: "Part I Corporate Accounting · Chapter 3 · Accounting Standards (AS)"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 49b8b28c-725d-77a6-85c3-60c90189888e
+        code: r29-cs-exe-g1-p4.c04-accounting-for-share-capital
+        name: "Part I Corporate Accounting · Chapter 4 · Accounting for Share Capital"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 4332e0e5-971d-7598-8387-ff4189e8a323
+        code: r29-cs-exe-g1-p4.c05-accounting-for-debentures
+        name: "Part I Corporate Accounting · Chapter 5 · Accounting for Debentures"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 4e785973-b176-7a28-8604-a185f4f504cf
+        code: r29-cs-exe-g1-p4.c06-related-aspects-of-company-accounts
+        name: "Part I Corporate Accounting · Chapter 6 · Related Aspects of Company Accounts"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 352087b1-bcd2-7ab1-8956-88e0c7518234
+        code: r29-cs-exe-g1-p4.c07-consolidation-of-accounts
+        name: "Part I Corporate Accounting · Chapter 7 · Consolidation of Accounts"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 81225502-4fbc-713e-8158-6c4074d17acf
+        code: r29-cs-exe-g1-p4.c08-financial-statement-analysis
+        name: "Part I Corporate Accounting · Chapter 8 · Financial Statement Analysis"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: e7431243-9f87-7073-8ffd-ec2a34462bd3
+        code: r29-cs-exe-g1-p4.c09-cash-flows
+        name: "Part I Corporate Accounting · Chapter 9 · Cash Flows"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 10a7998b-5cd5-7ca5-816e-0598661235d8
+        code: r29-cs-exe-g1-p4.c10-forecasting-financial-statements
+        name: "Part I Corporate Accounting · Chapter 10 · Forecasting Financial Statements"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: c26dd811-88b5-7fef-8759-7d507d35d59c
+        code: r29-cs-exe-g1-p4.c11-introduction-to-financial-management
+        name: "Part II Financial Management · Chapter 11 · Introduction to Financial Management"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 7ad61d94-9a87-7fbd-860a-ac033c2bfd44
+        code: r29-cs-exe-g1-p4.c12-time-value-of-money
+        name: "Part II Financial Management · Chapter 12 · Time Value of Money"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 42ab176f-d38f-7474-8be8-316f64833464
+        code: r29-cs-exe-g1-p4.c13-capital-budgeting
+        name: "Part II Financial Management · Chapter 13 · Capital Budgeting"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 78187564-77fa-7b66-8075-045da7a64784
+        code: r29-cs-exe-g1-p4.c14-cost-of-capital
+        name: "Part II Financial Management · Chapter 14 · Cost of Capital"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: f36365c8-3c2f-7363-8aac-adc2fd20f91b
+        code: r29-cs-exe-g1-p4.c15-capital-structure
+        name: "Part II Financial Management · Chapter 15 · Capital Structure"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 10fbd7b4-4a67-7a5b-88e1-6085f1d3b895
+        code: r29-cs-exe-g1-p4.c16-dividend-decisions
+        name: "Part II Financial Management · Chapter 16 · Dividend Decisions"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 101575a5-685f-7f0e-8c30-bc42cf15015d
+        code: r29-cs-exe-g1-p4.c17-working-capital-management
+        name: "Part II Financial Management · Chapter 17 · Working Capital Management"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: fae4efee-cec7-78c4-88cc-350ec57d103b
+        code: r29-cs-exe-g1-p4.c18-security-analysis
+        name: "Part II Financial Management · Chapter 18 · Security Analysis"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 1b72b6c3-72e0-7725-8d43-52f13e593a50
+        code: r29-cs-exe-g1-p4.c19-operational-approach-to-financial-decisions
+        name: "Part II Financial Management · Chapter 19 · Operational Approach to Financial Decisions"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-exe-g2-p5
+    name: "CS Executive · Group 2 · Paper 5 Capital Market and Securities Laws"
+    exam: cs-executive
+    level: core
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Executive Programme Group 2 Paper 5"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Executive Programme Group 2 Paper 5"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    topics:
+      - id: d379b15e-7d5f-7b79-8f7f-346d907a2a1c
+        code: r29-cs-exe-g2-p5.basics-of-capital-market
+        name: "Part I Capital Market · Basics of Capital Market"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: e1992a70-5965-75ee-8a7a-b2d0aa5d3a83
+        code: r29-cs-exe-g2-p5.secondary-market-in-india
+        name: "Part I Capital Market · Secondary Market in India"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 10b7abb6-943b-72c1-8dea-829641c28098
+        code: r29-cs-exe-g2-p5.securities-contracts-regulation-act-1956
+        name: "Part I Capital Market · Securities Contracts (Regulation) Act, 1956"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 83d9d16b-eb69-7345-81bc-2165b1f8b371
+        code: r29-cs-exe-g2-p5.securities-and-exchange-board-of-india
+        name: "Part I Capital Market · Securities and Exchange Board of India"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: fd0582dd-09fb-72c3-82d9-2d3776518914
+        code: r29-cs-exe-g2-p5.laws-governing-depositories-and-depository-participa
+        name: "Part I Capital Market · Laws governing Depositories and Depository Participants"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: dd6d5f8b-c251-7f35-86ff-d430fe85cedd
+        code: r29-cs-exe-g2-p5.securities-market-intermediaries
+        name: "Part I Capital Market · Securities Market Intermediaries"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 3d2e1713-d348-7844-8ab2-48def5834ba8
+        code: r29-cs-exe-g2-p5.international-financial-services-centres-authority-i
+        name: "Part I Capital Market · International Financial Services Centres Authority (IFSCA)"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 83eb9c66-6361-7913-883d-af628b796ac5
+        code: r29-cs-exe-g2-p5.issue-of-securities-concepts
+        name: "Part II Securities Laws · Issue of Securities: Concepts"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 2f216013-6eb2-7b8f-8953-d2402c6454c2
+        code: r29-cs-exe-g2-p5.issue-and-listing-of-non-convertible-securities
+        name: "Part II Securities Laws · Issue and Listing of Non-Convertible Securities"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: fe64ca5f-f981-79c3-85c9-e1825a5c9649
+        code: r29-cs-exe-g2-p5.listing-obligations-and-disclosure-requirements
+        name: "Part II Securities Laws · Listing Obligations and Disclosure Requirements"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: a3224d58-0983-7eea-86ac-fddd3ab26255
+        code: r29-cs-exe-g2-p5.acquisition-of-shares-and-takeovers-concepts
+        name: "Part II Securities Laws · Acquisition of Shares and Takeovers: Concepts"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 0111d628-29f6-704d-827e-04ba4c86cd5e
+        code: r29-cs-exe-g2-p5.prohibition-of-insider-trading
+        name: "Part II Securities Laws · Prohibition of Insider Trading"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: dac7d4eb-a99b-7cc3-85bb-60023285fbae
+        code: r29-cs-exe-g2-p5.prohibition-of-fraudulent-and-unfair-trade-practices
+        name: "Part II Securities Laws · Prohibition of Fraudulent and Unfair Trade Practices relating to Securities Market"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 55318f60-a2a5-7010-8139-acbcecf1fb4f
+        code: r29-cs-exe-g2-p5.delisting-and-buyback-of-securities-concepts
+        name: "Part II Securities Laws · Delisting and Buyback of Securities: Concepts"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 600ae3b7-fd42-7c5e-8656-2d6ce2cd9bb1
+        code: r29-cs-exe-g2-p5.mutual-funds
+        name: "Part II Securities Laws · Mutual Funds"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 878fc371-291e-74aa-8bba-4a6a93a02d11
+        code: r29-cs-exe-g2-p5.collective-investment-schemes
+        name: "Part II Securities Laws · Collective Investment Schemes"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-exe-g2-p6
+    name: "CS Executive · Group 2 · Paper 6 Economic, Commercial and Intellectual Property Laws"
+    exam: cs-executive
+    level: core
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Executive Programme Group 2 Paper 6"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Executive Programme Group 2 Paper 6"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    notes: "External Commercial Borrowings, Fugitive Economic Offenders and Benami Transactions are marked deleted as stand-alone lessons (briefs sit inside other lessons) and are not listed separately."
+    topics:
+      - id: 0562c9d7-304e-71cc-87e7-e0c8bb7f5f45
+        code: r29-cs-exe-g2-p6.law-relating-to-foreign-exchange-management
+        name: "Part I Economic and Commercial Laws · Law relating to Foreign Exchange Management"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 279a7bd0-3452-7f8e-8017-31d0364ec29e
+        code: r29-cs-exe-g2-p6.foreign-direct-investments-regulations-and-policy
+        name: "Part I Economic and Commercial Laws · Foreign Direct Investments: Regulations and Policy"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: b9b72d55-7f93-717c-8c62-6e843e27f34a
+        code: r29-cs-exe-g2-p6.overseas-direct-investment
+        name: "Part I Economic and Commercial Laws · Overseas Direct Investment"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 95ee101e-4481-7152-8261-40d31175ece6
+        code: r29-cs-exe-g2-p6.foreign-trade-policy-and-procedure
+        name: "Part I Economic and Commercial Laws · Foreign Trade Policy and Procedure"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 8d8686f3-cbb2-71f9-849a-c852c510566d
+        code: r29-cs-exe-g2-p6.law-relating-to-special-economic-zones
+        name: "Part I Economic and Commercial Laws · Law relating to Special Economic Zones"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 80ff65dd-4e12-7769-87c9-728ea0b18e54
+        code: r29-cs-exe-g2-p6.law-relating-to-foreign-contribution-regulation
+        name: "Part I Economic and Commercial Laws · Law relating to Foreign Contribution Regulation"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: fd33ad78-0adb-702a-8955-49faac9c5e79
+        code: r29-cs-exe-g2-p6.prevention-of-money-laundering
+        name: "Part I Economic and Commercial Laws · Prevention of Money Laundering"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 27bb3682-6660-7d2e-8048-85f1649c53ce
+        code: r29-cs-exe-g2-p6.competition-law
+        name: "Part I Economic and Commercial Laws · Competition Law"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 5cfedfbf-7db1-7859-83b4-a30707fe813e
+        code: r29-cs-exe-g2-p6.law-relating-to-consumer-protection
+        name: "Part I Economic and Commercial Laws · Law relating to Consumer Protection"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 89e663d9-bb65-7c12-8dd6-264ad1242c68
+        code: r29-cs-exe-g2-p6.legal-metrology
+        name: "Part I Economic and Commercial Laws · Legal Metrology"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 0907de1f-a9d0-7dbd-8b14-7c97a2dfc3d6
+        code: r29-cs-exe-g2-p6.real-estate-regulation-and-development-law
+        name: "Part I Economic and Commercial Laws · Real Estate Regulation and Development Law"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 0976ee28-f60e-719c-8ce9-0c5b1d25bb01
+        code: r29-cs-exe-g2-p6.law-relating-to-patents
+        name: "Part II Intellectual Property Laws · Law relating to Patents"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 1bec1a46-e2c0-78f9-8960-fa550d678a74
+        code: r29-cs-exe-g2-p6.law-relating-to-trade-marks
+        name: "Part II Intellectual Property Laws · Law relating to Trade Marks"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 9b2cbc97-4088-7144-8a5a-8590eb24b5cf
+        code: r29-cs-exe-g2-p6.law-relating-to-copyright
+        name: "Part II Intellectual Property Laws · Law relating to Copyright"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 02cc6cb2-135a-7be3-8b89-303928971f3e
+        code: r29-cs-exe-g2-p6.law-relating-to-geographical-indications-of-goods
+        name: "Part II Intellectual Property Laws · Law relating to Geographical Indications of Goods"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 46b5ea02-1de9-7b2c-8a9e-33ebfac42904
+        code: r29-cs-exe-g2-p6.law-relating-to-industrial-designs
+        name: "Part II Intellectual Property Laws · Law relating to Industrial Designs"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-exe-g2-p7
+    name: "CS Executive · Group 2 · Paper 7 Tax Laws and Practice"
+    exam: cs-executive
+    level: core
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Executive Programme Group 2 Paper 7"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Executive Programme Group 2 Paper 7"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    topics:
+      - id: 7189986e-1991-7a68-866f-3909c89aac52
+        code: r29-cs-exe-g2-p7.c01-direct-tax-at-a-glance
+        name: "Part I Direct Tax · Chapter 1 · Direct Tax at a Glance"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 7d814bb4-b781-76bb-8e47-fc0d838dc8ae
+        code: r29-cs-exe-g2-p7.c02-basic-concept-of-income-tax
+        name: "Part I Direct Tax · Chapter 2 · Basic Concept of Income Tax"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 83404b25-7373-7cbd-8547-b56ed8a12209
+        code: r29-cs-exe-g2-p7.c03-incomes-which-do-not-form-part-of-total-income
+        name: "Part I Direct Tax · Chapter 3 · Incomes which do not form part of Total Income"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: d1a274c7-914c-708e-85e5-334c2fbffde0
+        code: r29-cs-exe-g2-p7.c04-income-under-the-head-salary
+        name: "Part I Direct Tax · Chapter 4 · Income under the Head Salary"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: ed936477-f893-7e66-8f24-4a0115f27511
+        code: r29-cs-exe-g2-p7.c05-income-under-the-head-house-property
+        name: "Part I Direct Tax · Chapter 5 · Income under the Head House Property"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: b7e2d53f-640d-7a44-898d-078746a9803b
+        code: r29-cs-exe-g2-p7.c06-profits-and-gains-from-business-and-profession
+        name: "Part I Direct Tax · Chapter 6 · Profits and Gains from Business and Profession"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 7d0053a2-ee62-7c66-8e24-4b71f5e170a4
+        code: r29-cs-exe-g2-p7.c07-capital-gains
+        name: "Part I Direct Tax · Chapter 7 · Capital Gains"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 22c2dcc7-e700-7900-8f9f-0e9cf10ab34b
+        code: r29-cs-exe-g2-p7.c08-income-from-other-sources
+        name: "Part I Direct Tax · Chapter 8 · Income from Other Sources"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: a537a5cc-5f5e-750b-8ebc-7bd4ab4abd9b
+        code: r29-cs-exe-g2-p7.c09-clubbing-provisions-set-off-and-carry-forward-of-los
+        name: "Part I Direct Tax · Chapter 9 · Clubbing Provisions, Set Off and Carry Forward of Losses"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 4c172ae6-1f9a-72c5-8d92-f6a4d5d41ead
+        code: r29-cs-exe-g2-p7.c10-deductions
+        name: "Part I Direct Tax · Chapter 10 · Deductions"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: c27e132d-5f60-7810-823f-62ff9a094706
+        code: r29-cs-exe-g2-p7.c11-computation-of-total-income-and-tax-liability-of-var
+        name: "Part I Direct Tax · Chapter 11 · Computation of Total Income and Tax Liability of various Entities"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 0ec2fa44-479c-7906-857a-cd4e0a3c9df6
+        code: r29-cs-exe-g2-p7.c12-classification-and-tax-incidence-on-companies
+        name: "Part I Direct Tax · Chapter 12 · Classification and Tax Incidence on Companies"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 6255cae3-2b05-7321-8bf7-e02cddc21fdd
+        code: r29-cs-exe-g2-p7.c13-procedural-compliance
+        name: "Part I Direct Tax · Chapter 13 · Procedural Compliance"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 6b31d7a9-29ae-75ce-8327-08ed9c570039
+        code: r29-cs-exe-g2-p7.c14-concept-of-indirect-taxes-at-a-glance
+        name: "Part II Indirect Tax (GST and Customs) · Chapter 14 · Concept of Indirect Taxes at a Glance"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 76703c39-b4e9-71bc-8b11-e7509f9c2989
+        code: r29-cs-exe-g2-p7.c15-basics-of-goods-and-services-tax-gst
+        name: "Part II Indirect Tax (GST and Customs) · Chapter 15 · Basics of Goods and Services Tax (GST)"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: fb23d2b9-9630-79b6-81c1-f1af3ece07ca
+        code: r29-cs-exe-g2-p7.c16-levy-and-collection-of-gst
+        name: "Part II Indirect Tax (GST and Customs) · Chapter 16 · Levy and Collection of GST"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: d420d8d1-56a4-7b93-8a33-b945518cf63c
+        code: r29-cs-exe-g2-p7.c17-time-value-and-place-of-supply
+        name: "Part II Indirect Tax (GST and Customs) · Chapter 17 · Time, Value and Place of Supply"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: e79948b5-1ba6-7430-860b-3db4be67594a
+        code: r29-cs-exe-g2-p7.c18-input-tax-credit-and-computation-of-gst-liability
+        name: "Part II Indirect Tax (GST and Customs) · Chapter 18 · Input Tax Credit and Computation of GST Liability"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 9caea3a7-6780-7191-8037-30906a49c000
+        code: r29-cs-exe-g2-p7.c19-procedural-compliance-under-gst
+        name: "Part II Indirect Tax (GST and Customs) · Chapter 19 · Procedural Compliance under GST"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 107da89f-6742-7b9f-8fb4-79da5afddc19
+        code: r29-cs-exe-g2-p7.c20-overview-of-customs-act
+        name: "Part II Indirect Tax (GST and Customs) · Chapter 20 · Overview of Customs Act"
+        level: core
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+

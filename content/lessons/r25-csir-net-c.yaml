@@ -1,0 +1,352 @@
+review_status: in_review
+source_citation: "HeyMey original lesson (R25, in review)."
+lessons:
+  - topic_id: 605c1362-7de7-74f3-8548-2c0dbf9b32ae
+    title: "Graphs and numerical ability"
+    reading_minutes: 2
+    body: |
+      # Graphs and numerical ability
+
+      Part A rewards quick, clear reasoning with school-level mathematics.
+
+      ## Reading graphs
+      - Check axis labels, units and scale first.
+      - **Slope** shows rate of change; **area** under a rate graph gives the total.
+      - Straight line: y = mx + c.
+      - On log-log axes, y = a·xⁿ is a straight line with slope n.
+      - On semi-log axes, an exponential is a straight line.
+
+      ## Numerical tools
+      - Percentage change = change / original × 100.
+      - Equal distances at speeds a and b give average speed 2ab/(a + b).
+      - Lengths scaled by k scale areas by k² and volumes by k³.
+      - Diagonals of an n-sided polygon: n(n - 3)/2.
+      - Probability = favourable outcomes / total equally likely outcomes.
+
+      ## Worked example
+      A square's side grows by 20%. New area is 1.2² = 1.44 times the old, so the increase is 44%, not 40%.
+
+      ## Counting zeros
+      To count trailing zeros of n!, count factors of 5: ⌊n/5⌋ + ⌊n/25⌋ + ⌊n/125⌋ and so on.
+
+      ## Common traps
+      - Ignoring an axis that does not start at zero.
+      - Averaging speeds directly.
+      - Mixing percentage points with per cent.
+
+      ## Memory hook
+      Length once, area twice, volume thrice.
+
+      ## Exam tip
+      Estimate before calculating and test the options. Check the current official marking scheme before guessing.
+  - topic_id: e2df0614-74f8-7f94-83bb-969af8554333
+    title: "Series, logic and puzzles"
+    reading_minutes: 2
+    body: |
+      # Series, logic and puzzles
+
+      These questions test pattern finding and careful deduction.
+
+      ## Series
+      Look at differences, second differences, ratios, squares, cubes, primes and two interleaved series. For letters, write their positions: A = 1 to Z = 26.
+
+      ## Arrangements
+      Turn statements into inequalities or a line diagram. Place the most definite clue first.
+
+      ## Counting ideas
+      - Handshakes among n people: n(n - 1)/2.
+      - Pigeonhole principle: with k colours, k + 1 items force a match.
+      - A balance has three outcomes, so each weighing can split suspects into three groups.
+
+      ## Truth and lie puzzles
+      Assume one person tells the truth, follow every consequence and reject the assumption if a contradiction appears. Check all cases.
+
+      ## Worked example
+      Series 4, 9, 19, 39: each term is twice the previous plus 1. The next is 79.
+
+      ## Common traps
+      - Forgetting the last day in climbing puzzles, because there is no slip after escape.
+      - Reversing "all A are B" into "all B are A".
+      - Stopping at the first consistent case without checking others.
+
+      ## Memory hook
+      Differences first, ratios next, interleaving last.
+
+      ## Exam tip
+      Draw a small diagram. It is faster than holding clues in memory. If a puzzle resists, mark it and return after easier items.
+  - topic_id: 34fd2ae8-9d4b-7b58-833a-4f7c982d0321
+    title: "Chemical sciences essentials"
+    reading_minutes: 2
+    body: |
+      # Chemical sciences essentials
+
+      The subject spans physical, inorganic and organic chemistry. Build firm basics before advanced units.
+
+      ## Physical
+      - Spontaneity at constant T and p: ΔG < 0.
+      - ΔG° = -nFE°.
+      - First order half-life: 0.693/k.
+      - Particle in a box: E = n²h²/8mL².
+
+      ## Inorganic
+      - VSEPR predicts shapes; lone pairs reduce bond angles.
+      - Crystal field theory splits d orbitals.
+      - Spin-only moment: √(n(n + 2)) BM.
+      - Molecular orbital bond order: (bonding - antibonding)/2.
+
+      ## Organic
+      - Aromatic: cyclic, planar, fully conjugated, 4n + 2 π electrons.
+      - SN1 goes through a carbocation; SN2 is one step with inversion.
+      - Know how structure affects acidity and stability.
+
+      ## Worked example
+      For Mn²⁺ high spin, d⁵ gives five unpaired electrons and a moment of √35, about 5.92 BM.
+
+      ## How to revise
+      Keep one page of formulae for each branch. Beside every formula write what each symbol means and when it can be used. Then solve a short problem without looking at the page.
+
+      ## Common traps
+      - Calling any ring with double bonds aromatic.
+      - Forgetting the sign in ΔG° = -nFE°.
+      - Using low spin filling for weak field ligands.
+
+      ## Memory hook
+      Four n plus two keeps benzene true.
+
+      ## Exam tip
+      Practise numericals with units; use the official syllabus to set your unit order.
+  - topic_id: ae321f69-0a95-736e-87cb-38972f5e2894
+    title: "Earth, atmosphere, ocean and planets"
+    reading_minutes: 2
+    body: |
+      # Earth, atmosphere, ocean and planetary sciences
+
+      This subject links geology, atmosphere, oceans and space.
+
+      ## Solid Earth
+      - Layers: crust, mantle, outer core (liquid), inner core (solid).
+      - **Moho** separates crust and mantle.
+      - **P waves** pass through solids and liquids; **S waves** only through solids.
+      - Rocks: igneous, sedimentary, metamorphic.
+      - Plates diverge, converge or slide past one another.
+
+      ## Atmosphere
+      Troposphere (weather), stratosphere (ozone), mesosphere, thermosphere. The **Coriolis effect** deflects motion right in the north and left in the south. Geostrophic wind balances pressure gradient and Coriolis forces.
+
+      ## Oceans
+      Average salinity is about 35 parts per thousand. Winds drive surface currents; density differences drive deep circulation.
+
+      ## Dating
+      After n half-lives, the remaining fraction is (1/2)ⁿ.
+
+      ## Worked example
+      A sample retains one quarter of its parent isotope. Two half-lives have passed. If the half-life is 5000 years, the age is 10,000 years.
+
+      ## How to revise
+      Make one table for the layers of the solid Earth and another for the atmosphere. Add one line on what marks each boundary, then redraw both tables from memory.
+
+      ## Common traps
+      - Saying the whole core is liquid.
+      - Confusing weather and ozone layers.
+
+      ## Memory hook
+      S waves stop at liquid.
+
+      ## Exam tip
+      Draw cross-sections of plate boundaries and label what forms at each.
+  - topic_id: b546db15-081d-709c-812b-e3a64c350f92
+    title: "Life sciences essentials"
+    reading_minutes: 2
+    body: |
+      # Life sciences essentials
+
+      Life sciences runs from molecules to ecosystems. Learn processes as sequences with their locations.
+
+      ## Molecules
+      - DNA pairs A with T and G with C; RNA has uracil.
+      - Replication is semiconservative.
+      - Transcription makes RNA; translation makes protein.
+      - 64 codons, 61 for amino acids and 3 stop codons.
+
+      ## Cells
+      Mitochondria make most ATP in aerobic cells. Chloroplast thylakoids host light reactions; the stroma hosts the Calvin cycle.
+
+      ## Enzymes
+      Competitive inhibitors raise apparent Km. Pure noncompetitive inhibitors lower Vmax.
+
+      ## Genetics and evolution
+      Mendel's monohybrid cross gives 3:1. Crossing over happens in prophase I. Hardy-Weinberg: p² + 2pq + q² = 1.
+
+      ## Immunity
+      B lymphocytes become plasma cells that secrete antibodies; T cells help and kill.
+
+      ## Worked example
+      If 16% of a population shows a recessive trait, q² = 0.16, so q = 0.4, p = 0.6 and carriers are 2pq = 48%.
+
+      ## How to revise
+      Draw each pathway as a flow chart with its location in the cell. Cover one step and say what would happen if it were blocked.
+
+      ## Common traps
+      - Taking q as the frequency of affected individuals; that is q².
+      - Mixing genotype and phenotype ratios.
+
+      ## Memory hook
+      Transcribe to copy, translate to build.
+
+      ## Exam tip
+      Practise data based questions where you must interpret an experiment.
+  - topic_id: 8fe970a6-01b8-72fa-80a4-1eb4979b1608
+    title: "Mathematical sciences essentials"
+    reading_minutes: 2
+    body: |
+      # Mathematical sciences essentials
+
+      Core areas include analysis, linear algebra, complex analysis, algebra and differential equations.
+
+      ## Analysis
+      - A sequence of terms tending to zero is not enough for a series to converge; Σ 1/n diverges.
+      - Differentiable implies continuous, not the reverse.
+      - Rationals are countable; reals are not.
+
+      ## Linear algebra
+      - Sum of eigenvalues = trace; product = determinant.
+      - Rank is the number of independent rows or columns.
+
+      ## Complex analysis
+      Cauchy-Riemann: u_x = v_y, u_y = -v_x.
+
+      ## Algebra
+      - Lagrange: the order of a subgroup divides the order of a finite group.
+      - Prime order groups are cyclic.
+      - A cyclic group of order n has φ(n) generators.
+
+      ## Differential equations
+      For constant coefficients, solve the auxiliary equation. Complex roots give sines and cosines.
+
+      ## Worked example
+      Matrix with rows (2, 0) and (0, 5): eigenvalues 2 and 5, trace 7, determinant 10.
+
+      ## Common traps
+      - Using a theorem without checking its conditions.
+      - Assuming the converse is also true.
+
+      ## Memory hook
+      Keep one counterexample for every false converse, such as |x| for differentiability.
+
+      ## Exam tip
+      In multiple correct sections, test each option separately with simple examples. Check the current pattern.
+  - topic_id: 172622df-17be-7faa-86d8-46eb327b98f4
+    title: "Physical sciences essentials"
+    reading_minutes: 2
+    body: |
+      # Physical sciences essentials
+
+      The main areas are mathematical methods, classical mechanics, electromagnetism, quantum mechanics, thermodynamics and statistical physics, and electronics.
+
+      ## Mechanics
+      Symmetry gives conservation: time translation gives energy, space translation gives momentum, rotation gives angular momentum.
+
+      ## Electromagnetism
+      ∇·E = ρ/ε₀, ∇·B = 0, ∇×E = -∂B/∂t, and Ampere's law with displacement current.
+
+      ## Quantum
+      - [x, p] = iħ.
+      - Oscillator: (n + ½)ħω.
+      - Hydrogen: -13.6/n² eV.
+
+      ## Thermal physics
+      - Carnot efficiency: 1 - T_cold/T_hot, with kelvin temperatures.
+      - Equipartition: kT/2 per quadratic term.
+      - Fermions have half-integer spin; bosons integer spin.
+
+      ## Worked example
+      The photon emitted from n = 3 to n = 2 in hydrogen has energy 13.6 × (1/4 - 1/9) = 1.89 eV.
+
+      ## How to revise
+      Keep one sheet for each area with the main laws and the assumptions behind them. After solving a problem, ask which assumption made your method valid. Then change one condition and solve it again to see what differs.
+
+      ## Common traps
+      - Using Celsius in the Carnot formula.
+      - Applying equipartition at low temperatures where quantum effects matter.
+      - Forgetting the zero point energy.
+
+      ## Memory hook
+      Symmetry saves a quantity.
+
+      ## Exam tip
+      Check dimensions and limiting cases; they often eliminate two options at once.
+  - topic_id: a09e32a1-8810-7970-8411-2a1dde2d9508
+    title: "Higher order problem solving"
+    reading_minutes: 2
+    body: |
+      # Higher order problem solving
+
+      Part C asks you to combine ideas. The skill is choosing the right principle and applying it carefully.
+
+      ## A routine
+      1. Write what is given and what is asked.
+      2. Name the governing principle.
+      3. Check its conditions.
+      4. Use ratios when constants cancel.
+      5. Check units, signs and limiting cases.
+
+      ## Scaling
+      If y ∝ xⁿ, multiplying x by k multiplies y by kⁿ. This handles Stefan's law (T⁴), pendulum period (√L) and Kepler's third law (r^(3/2)).
+
+      ## Half-lives
+      Convert the remaining fraction into a power of one half.
+
+      ## Conditional probability
+      Count a convenient population. For 1000 people with 10% prevalence, 90 sick test positive and 90 healthy test positive when sensitivity and specificity are both 90%. So only half the positives are sick.
+
+      ## Worked example
+      A reaction with a half-life of 5 minutes has 1/4 left after two half-lives, that is 10 minutes.
+
+      ## Common traps
+      - Ignoring false positives.
+      - Mixing "per cent complete" with "per cent remaining".
+      - Applying a formula outside its assumptions.
+
+      ## Memory hook
+      Principle, condition, ratio, check.
+
+      ## Exam tip
+      Attempt the questions in your strongest areas first and watch the current negative marking rules.
+  - topic_id: 127f9237-af29-7bd1-80be-2eea57e0d08d
+    title: "Paper practice plan"
+    reading_minutes: 2
+    body: |
+      # CSIR NET paper practice
+
+      Mixed practice builds speed and judgement across parts. Always read the current official bulletin for the number of questions, marks, choice and negative marking.
+
+      ## Plan the paper
+      - Do a first pass for questions you can solve at once.
+      - In the second pass, take moderate calculations.
+      - Leave long items for the end.
+
+      ## Keep ready
+      - Laws with their conditions: Boyle, Stefan, Kepler.
+      - Mole, molarity and oxidation number rules.
+      - Derivatives, logarithms, arrangements.
+      - Basic cell biology and earth science terms.
+
+      ## Worked example
+      Arrangements of repeated letters: divide n! by the factorial of each repeat. For LEVEL: 5!/(2!·2!) = 30.
+
+      ## Review after practice
+      For each error, note whether it was concept, formula, arithmetic or reading. Revisit that cause within a week and solve a fresh item.
+
+      ## Common traps
+      - Not converting mL to L.
+      - Confusing focus and epicentre.
+      - Rounding too early.
+
+      ## Memory hook
+      Easy, then medium, then long.
+
+      ## Exam tip
+      With negative marking, guess only after removing options you can justify as wrong. Practise a few full timed papers so that the order of attempt feels natural.
+
+      ## Final check
+      Keep two minutes to confirm that responses are marked as you intended.

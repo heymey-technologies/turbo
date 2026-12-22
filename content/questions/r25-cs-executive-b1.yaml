@@ -1,0 +1,647 @@
+set: r25-cs-executive-b1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 1
+    stem: "The word 'jurisprudence' comes from the Latin 'juris prudentia'. What does it mean?"
+    options:
+      - { id: a, text: "Knowledge of law" }
+      - { id: b, text: "Punishment of crime" }
+      - { id: c, text: "Power of the judge" }
+      - { id: d, text: "Customs of a people" }
+    correct: a
+    explanation: "'Juris' means law and 'prudentia' means knowledge or skill, so jurisprudence is the knowledge or science of law."
+  - topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 2
+    stem: "The command theory of law, which says law is the command of a sovereign backed by sanction, is associated with:"
+    options:
+      - { id: a, text: "Hans Kelsen" }
+      - { id: b, text: "Roscoe Pound" }
+      - { id: c, text: "John Austin" }
+      - { id: d, text: "Friedrich Carl von Savigny" }
+    correct: c
+    explanation: "Austin, a leading analytical positivist, defined law as a command of the sovereign enforced by a sanction."
+  - topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 2
+    stem: "Which jurist is regarded as the founder of the Historical School of jurisprudence?"
+    options:
+      - { id: a, text: "Jeremy Bentham" }
+      - { id: b, text: "Friedrich Carl von Savigny" }
+      - { id: c, text: "H. L. A. Hart" }
+      - { id: d, text: "Hugo Grotius" }
+    correct: b
+    explanation: "Savigny argued that law grows out of the customs and spirit (Volksgeist) of a people, which is the core of the Historical School."
+  - topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 3
+    stem: "The 'Pure Theory of Law', which tries to separate law from morality, politics and sociology, was developed by:"
+    options:
+      - { id: a, text: "Roscoe Pound" }
+      - { id: b, text: "John Austin" }
+      - { id: c, text: "Henry Maine" }
+      - { id: d, text: "Hans Kelsen" }
+    correct: d
+    explanation: "Kelsen's Pure Theory studies law as a hierarchy of norms, free from ethical or political considerations."
+  - topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 2
+    stem: "The 'Rule of Law' in its classic form was propounded by:"
+    options:
+      - { id: a, text: "A. V. Dicey" }
+      - { id: b, text: "Montesquieu" }
+      - { id: c, text: "Jeremy Bentham" }
+      - { id: d, text: "Salmond" }
+    correct: a
+    explanation: "Dicey's three ideas were supremacy of law, equality before law and the constitution as a result of ordinary law."
+  - topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 2
+    stem: "In a modern State, the most important source of law is generally:"
+    options:
+      - { id: a, text: "Custom" }
+      - { id: b, text: "Juristic writings" }
+      - { id: c, text: "Legislation" }
+      - { id: d, text: "Foreign judgments" }
+    correct: c
+    explanation: "Legislation, made by a competent law-making body, is the main and most direct source of law today; custom and precedent are secondary."
+  - topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 1
+    stem: "The doctrine of 'stare decisis' means:"
+    options:
+      - { id: a, text: "To decide without reasons" }
+      - { id: b, text: "To follow the sovereign's wish" }
+      - { id: c, text: "To ignore earlier cases" }
+      - { id: d, text: "To stand by what has been decided" }
+    correct: d
+    explanation: "Stare decisis requires courts to follow earlier decisions on the same point, giving law certainty."
+  - topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 3
+    stem: "In a judgment, the 'ratio decidendi' is:"
+    options:
+      - { id: a, text: "A passing remark by the judge" }
+      - { id: b, text: "The legal principle on which the decision is based" }
+      - { id: c, text: "The summary of the facts" }
+      - { id: d, text: "The order as to costs" }
+    correct: b
+    explanation: "The ratio is the reason for the decision and forms binding precedent. A passing remark is obiter dictum."
+  - topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 2
+    stem: "A statement made by a judge 'by the way', not necessary for deciding the case, is called:"
+    options:
+      - { id: a, text: "Obiter dictum" }
+      - { id: b, text: "Ratio decidendi" }
+      - { id: c, text: "Res judicata" }
+      - { id: d, text: "Sub judice" }
+    correct: a
+    explanation: "Obiter dicta have only persuasive value; they are not binding precedent."
+  - topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 3
+    stem: "Which of the following is an example of procedural (adjective) law?"
+    options:
+      - { id: a, text: "The Indian Contract Act, 1872" }
+      - { id: b, text: "The Code of Civil Procedure, 1908" }
+      - { id: c, text: "The Transfer of Property Act, 1882" }
+      - { id: d, text: "The Sale of Goods Act, 1930" }
+    correct: b
+    explanation: "Procedural law lays down how rights are enforced in courts. The other three Acts create or define rights and duties (substantive law)."
+  - topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 2
+    stem: "Constitutional law is classified as part of:"
+    options:
+      - { id: a, text: "Private law" }
+      - { id: b, text: "Law of contract" }
+      - { id: c, text: "Public law" }
+      - { id: d, text: "Law of torts" }
+    correct: c
+    explanation: "Public law deals with the relationship between the State and individuals; constitutional and administrative law are its chief branches."
+  - topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 3
+    stem: "The Natural Law school holds that law is based mainly on:"
+    options:
+      - { id: a, text: "Orders of the ruler" }
+      - { id: b, text: "Historical customs only" }
+      - { id: c, text: "Economic interests of the State" }
+      - { id: d, text: "Reason and universal moral principles" }
+    correct: d
+    explanation: "Natural law thinkers say a rule that violates reason and justice is not true law, in contrast to the positivists."
+  - topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 3
+    stem: "Roscoe Pound described the function of law as:"
+    options:
+      - { id: a, text: "Social engineering" }
+      - { id: b, text: "A command of the sovereign" }
+      - { id: c, text: "A pure hierarchy of norms" }
+      - { id: d, text: "An expression of Volksgeist" }
+    correct: a
+    explanation: "Pound, of the Sociological School, saw law as a tool to balance competing social interests."
+  - topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 2
+    stem: "Which of the following is a juristic (artificial legal) person?"
+    options:
+      - { id: a, text: "A newborn child" }
+      - { id: b, text: "A sole proprietor as an individual" }
+      - { id: c, text: "A minor aged 17" }
+      - { id: d, text: "A company registered under the Companies Act" }
+    correct: d
+    explanation: "A company has a separate legal personality created by law. The other options are natural persons."
+  - topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 1
+    stem: "In criminal law, 'mens rea' means:"
+    options:
+      - { id: a, text: "A guilty act" }
+      - { id: b, text: "A lawful excuse" }
+      - { id: c, text: "A guilty mind" }
+      - { id: d, text: "A judicial order" }
+    correct: c
+    explanation: "Mens rea is the mental element of a crime, while actus reus is the physical act."
+  - topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 4
+    stem: "Under which Article of the Constitution of India is the law declared by the Supreme Court binding on all courts within India?"
+    options:
+      - { id: a, text: "Article 141" }
+      - { id: b, text: "Article 124" }
+      - { id: c, text: "Article 136" }
+      - { id: d, text: "Article 226" }
+    correct: a
+    explanation: "Article 141 gives the Supreme Court's declared law binding force. Article 136 is special leave to appeal and Article 226 is the High Courts' writ power."
+  - topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 2
+    stem: "Under the Companies Act, 2013, the minimum number of members required to form a public company is:"
+    options:
+      - { id: a, text: "Two" }
+      - { id: b, text: "Three" }
+      - { id: c, text: "Five" }
+      - { id: d, text: "Seven" }
+    correct: d
+    explanation: "A public company needs at least seven members; a private company needs at least two."
+  - topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 2
+    stem: "The maximum number of members in a private company (excluding present and past employee-members) is:"
+    options:
+      - { id: a, text: "50" }
+      - { id: b, text: "100" }
+      - { id: c, text: "500" }
+      - { id: d, text: "200" }
+    correct: d
+    explanation: "Under Section 2(68), a private company is limited to 200 members, with employees and ex-employees who are members left out of the count."
+  - topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 2
+    stem: "A One Person Company (OPC) is a company that has:"
+    options:
+      - { id: a, text: "Only one director and many members" }
+      - { id: b, text: "Only one person as member" }
+      - { id: c, text: "Only one share" }
+      - { id: d, text: "Only one object clause" }
+    correct: b
+    explanation: "Section 2(62) defines an OPC as a company with one person as its member."
+  - topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 3
+    stem: "Which statement about membership of a One Person Company is correct?"
+    options:
+      - { id: a, text: "A private company can be its only member" }
+      - { id: b, text: "A foreign company can be its only member" }
+      - { id: c, text: "Only a natural person who is an Indian citizen and resident can be its member" }
+      - { id: d, text: "Any trust can be its only member" }
+    correct: c
+    explanation: "The Act, with its Rules, allows only a natural person who is a resident Indian citizen to form an OPC."
+  - topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 2
+    stem: "The minimum number of directors required in a public company is:"
+    options:
+      - { id: a, text: "One" }
+      - { id: b, text: "Three" }
+      - { id: c, text: "Two" }
+      - { id: d, text: "Seven" }
+    correct: b
+    explanation: "A public company must have at least three directors, a private company two and an OPC one."
+  - topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 3
+    stem: "Which document is conclusive evidence that all requirements of the Act regarding registration are complied with?"
+    options:
+      - { id: a, text: "Articles of association" }
+      - { id: b, text: "Prospectus" }
+      - { id: c, text: "Share certificate" }
+      - { id: d, text: "Certificate of incorporation" }
+    correct: d
+    explanation: "Under Section 7(2), the certificate of incorporation is conclusive proof that registration requirements were met."
+  - topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 3
+    stem: "The principle that a company is a legal person separate from its members was laid down in:"
+    options:
+      - { id: a, text: "Salomon v. Salomon & Co. Ltd." }
+      - { id: b, text: "Foss v. Harbottle" }
+      - { id: c, text: "Royal British Bank v. Turquand" }
+      - { id: d, text: "Donoghue v. Stevenson" }
+    correct: a
+    explanation: "In Salomon's case the House of Lords held that the company is a separate entity from its shareholders."
+  - topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 2
+    stem: "The 'object clause' of a company is found in its:"
+    options:
+      - { id: a, text: "Articles of association" }
+      - { id: b, text: "Memorandum of association" }
+      - { id: c, text: "Annual return" }
+      - { id: d, text: "Board's report" }
+    correct: b
+    explanation: "The memorandum sets out the objects of the company; the articles are the rules for internal management."
+  - topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 2
+    stem: "The articles of association of a company are:"
+    options:
+      - { id: a, text: "The charter that defines its objects" }
+      - { id: b, text: "A statement inviting the public to invest" }
+      - { id: c, text: "The register of its members" }
+      - { id: d, text: "The regulations for its internal management" }
+    correct: d
+    explanation: "Articles are subordinate to the memorandum and to the Act, and govern the internal affairs of the company."
+  - topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 3
+    stem: "A company formed under Section 8 of the Companies Act, 2013 is one formed for:"
+    options:
+      - { id: a, text: "Distributing all profits as dividend" }
+      - { id: b, text: "Carrying on only banking business" }
+      - { id: c, text: "Raising public deposits" }
+      - { id: d, text: "Promoting charitable and similar objects, with profits applied to those objects" }
+    correct: d
+    explanation: "A Section 8 company, licensed by the Central Government, applies its profits to promote its objects and cannot pay dividends to members."
+  - topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 3
+    stem: "In a company limited by guarantee, the liability of the members is limited to:"
+    options:
+      - { id: a, text: "The unpaid amount on their shares" }
+      - { id: b, text: "Nothing at all" }
+      - { id: c, text: "The amount they undertook to contribute if the company is wound up" }
+      - { id: d, text: "Twice the face value of shares" }
+    correct: c
+    explanation: "Members of a guarantee company promise a fixed sum in the event of winding up; there are no shares to pay for."
+  - topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 2
+    stem: "The name of a private limited company must end with the words:"
+    options:
+      - { id: a, text: "Limited" }
+      - { id: b, text: "Private Limited" }
+      - { id: c, text: "Company" }
+      - { id: d, text: "Corporation" }
+    correct: b
+    explanation: "A private company limited by shares must use 'Private Limited' as the last words of its name; a public company uses 'Limited'."
+  - topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 4
+    stem: "A company is a 'subsidiary' of another company, if that other company controls the composition of its board or exercises or controls:"
+    options:
+      - { id: a, text: "One-fourth of the total voting power" }
+      - { id: b, text: "More than one-half of the total voting power" }
+      - { id: c, text: "Exactly one-half of the share capital" }
+      - { id: d, text: "One-third of the paid-up capital" }
+    correct: b
+    explanation: "Under Section 2(87), control of the board or more than half the voting power makes a company a subsidiary."
+  - topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 2
+    stem: "The doctrine of 'ultra vires', as applied to companies, means that an act of the company that is beyond its powers in the memorandum is:"
+    options:
+      - { id: a, text: "Valid if the directors approve" }
+      - { id: b, text: "Voidable at the choice of creditors" }
+      - { id: c, text: "Valid if profits are earned" }
+      - { id: d, text: "Void and cannot be ratified by members" }
+    correct: d
+    explanation: "Acts beyond the objects in the memorandum are void; even all the members together cannot ratify them."
+  - topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 3
+    stem: "The doctrine of indoor management, which protects outsiders dealing with a company in good faith, originated in:"
+    options:
+      - { id: a, text: "Ashbury Railway Carriage Co. v. Riche" }
+      - { id: b, text: "Royal British Bank v. Turquand" }
+      - { id: c, text: "Salomon v. Salomon" }
+      - { id: d, text: "Foss v. Harbottle" }
+    correct: b
+    explanation: "Outsiders may assume that internal procedures were duly followed. Ashbury Railway Carriage is the case on ultra vires."
+  - topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 4
+    stem: "The doctrine of constructive notice means that a person dealing with a company is deemed to:"
+    options:
+      - { id: a, text: "Have read its memorandum and articles" }
+      - { id: b, text: "Know the company's internal procedures" }
+      - { id: c, text: "Have verified its accounts" }
+      - { id: d, text: "Have inspected its register of directors" }
+    correct: a
+    explanation: "Memorandum and articles are public documents, so everyone is taken to know their contents, but not what goes on inside the company (indoor management)."
+  - topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 3
+    stem: "A prospectus, as defined in the Companies Act, 2013, is:"
+    options:
+      - { id: a, text: "A document filed only with the stock exchange" }
+      - { id: b, text: "Any notice of a board meeting" }
+      - { id: c, text: "A private placement offer letter to a few persons" }
+      - { id: d, text: "Any document issued as a prospectus inviting offers from the public to subscribe to securities" }
+    correct: d
+    explanation: "Section 2(70) covers any document described or issued as a prospectus, including notices and circulars inviting offers from the public."
+  - topic_id: 33087c69-4e30-7d3d-88ab-703cafea2b57
+    difficulty: 1
+    stem: "The Income-tax Act, 1961 came into force on:"
+    options:
+      - { id: a, text: "1 April 1961" }
+      - { id: b, text: "15 August 1961" }
+      - { id: c, text: "1 April 1962" }
+      - { id: d, text: "26 January 1962" }
+    correct: c
+    explanation: "The Act was passed in 1961 but came into force from 1 April 1962."
+  - topic_id: 33087c69-4e30-7d3d-88ab-703cafea2b57
+    difficulty: 2
+    stem: "'Previous year' in income tax means:"
+    options:
+      - { id: a, text: "The financial year immediately before the assessment year" }
+      - { id: b, text: "The financial year following the assessment year" }
+      - { id: c, text: "Any year chosen by the assessee" }
+      - { id: d, text: "The calendar year of filing" }
+    correct: a
+    explanation: "Income earned in the previous year is assessed in the assessment year that follows it."
+  - topic_id: 33087c69-4e30-7d3d-88ab-703cafea2b57
+    difficulty: 1
+    stem: "For income earned in the financial year 2022-23, the assessment year is:"
+    options:
+      - { id: a, text: "2022-23" }
+      - { id: b, text: "2021-22" }
+      - { id: c, text: "2023-24" }
+      - { id: d, text: "2024-25" }
+    correct: c
+    explanation: "The assessment year is the year after the previous year, so FY 2022-23 gives AY 2023-24."
+  - topic_id: 33087c69-4e30-7d3d-88ab-703cafea2b57
+    difficulty: 2
+    stem: "Agricultural income, as defined in the Income-tax Act, is:"
+    options:
+      - { id: a, text: "Taxable under salaries" }
+      - { id: b, text: "Taxable under capital gains" }
+      - { id: c, text: "Taxable only for companies" }
+      - { id: d, text: "Exempt from tax under Section 10(1)" }
+    correct: d
+    explanation: "Agricultural income is exempt, though it may be added for rate purposes in a partial integration with non-agricultural income."
+  - topic_id: 33087c69-4e30-7d3d-88ab-703cafea2b57
+    difficulty: 3
+    stem: "The residential status of an assessee for a given previous year is determined:"
+    options:
+      - { id: a, text: "Once and for all at birth" }
+      - { id: b, text: "Separately for each previous year" }
+      - { id: c, text: "Only at the time of assessment by the officer" }
+      - { id: d, text: "By the country of citizenship" }
+    correct: b
+    explanation: "Residential status depends on stay in India in each previous year, so it can change from year to year."
+  - topic_id: 33087c69-4e30-7d3d-88ab-703cafea2b57
+    difficulty: 2
+    stem: "One basic condition for an individual to be resident in India is stay in India during the previous year for at least:"
+    options:
+      - { id: a, text: "90 days" }
+      - { id: b, text: "120 days" }
+      - { id: c, text: "182 days" }
+      - { id: d, text: "240 days" }
+    correct: c
+    explanation: "Stay of 182 days or more in the previous year satisfies the first basic condition in Section 6(1)."
+  - topic_id: 33087c69-4e30-7d3d-88ab-703cafea2b57
+    difficulty: 2
+    stem: "GST was introduced in India by the Constitution amendment known as the:"
+    options:
+      - { id: a, text: "42nd Amendment Act, 1976" }
+      - { id: b, text: "73rd Amendment Act, 1992" }
+      - { id: c, text: "101st Amendment Act, 2016" }
+      - { id: d, text: "44th Amendment Act, 1978" }
+    correct: c
+    explanation: "The Constitution (101st Amendment) Act, 2016 inserted Article 246A and Article 279A for GST."
+  - topic_id: 33087c69-4e30-7d3d-88ab-703cafea2b57
+    difficulty: 2
+    stem: "Tax on the inter-State supply of goods or services is levied under GST as:"
+    options:
+      - { id: a, text: "CGST" }
+      - { id: b, text: "IGST" }
+      - { id: c, text: "SGST" }
+      - { id: d, text: "UTGST only" }
+    correct: b
+    explanation: "Inter-State supplies attract Integrated GST, collected by the Centre and shared with the destination State."
+  - topic_id: 33087c69-4e30-7d3d-88ab-703cafea2b57
+    difficulty: 3
+    stem: "Which of the following is excluded from GST by the Constitution as it stands after the 101st Amendment?"
+    options:
+      - { id: a, text: "Alcoholic liquor for human consumption" }
+      - { id: b, text: "Textiles" }
+      - { id: c, text: "Tobacco products" }
+      - { id: d, text: "Services by a lawyer" }
+    correct: a
+    explanation: "Article 366(12A) excludes alcoholic liquor for human consumption from GST. Tobacco is within GST."
+  - topic_id: 33087c69-4e30-7d3d-88ab-703cafea2b57
+    difficulty: 1
+    stem: "A Permanent Account Number (PAN) consists of:"
+    options:
+      - { id: a, text: "8 digits" }
+      - { id: b, text: "12 digits" }
+      - { id: c, text: "10 alphanumeric characters" }
+      - { id: d, text: "15 alphanumeric characters" }
+    correct: c
+    explanation: "A PAN has 10 characters. The 15-character number is the GSTIN."
+  - topic_id: 33087c69-4e30-7d3d-88ab-703cafea2b57
+    difficulty: 3
+    stem: "Which of the following is NOT one of the five heads of income under the Income-tax Act, 1961?"
+    options:
+      - { id: a, text: "Agricultural income" }
+      - { id: b, text: "Income from house property" }
+      - { id: c, text: "Profits and gains of business or profession" }
+      - { id: d, text: "Income from other sources" }
+    correct: a
+    explanation: "The heads are Salaries, House Property, Profits and Gains of Business or Profession, Capital Gains and Other Sources."
+  - topic_id: 33087c69-4e30-7d3d-88ab-703cafea2b57
+    difficulty: 3
+    stem: "For a business newly set up during a year, the first previous year runs from the date of setting up to:"
+    options:
+      - { id: a, text: "31 December of that year" }
+      - { id: b, text: "The date of filing the return" }
+      - { id: c, text: "31 March following" }
+      - { id: d, text: "30 June following" }
+    correct: c
+    explanation: "For a new business the previous year starts on the date of setting up and ends on the next 31 March."
+  - topic_id: 33087c69-4e30-7d3d-88ab-703cafea2b57
+    difficulty: 4
+    stem: "Under the GST law, a GSTIN is a:"
+    options:
+      - { id: a, text: "15-digit state-wise PAN-based registration number" }
+      - { id: b, text: "10-digit number unrelated to PAN" }
+      - { id: c, text: "12-digit number allotted nationwide" }
+      - { id: d, text: "16-digit number allotted to every consumer" }
+    correct: a
+    explanation: "A GSTIN has the two-digit state code, then the 10-character PAN, then entity number, Z and a check digit, 15 characters in all."
+  - topic_id: 33087c69-4e30-7d3d-88ab-703cafea2b57
+    difficulty: 4
+    stem: "Which of the following is a 'person' under Section 2(31) of the Income-tax Act?"
+    options:
+      - { id: a, text: "A tax inspector in his office capacity" }
+      - { id: b, text: "An unborn child" }
+      - { id: c, text: "A Hindu undivided family" }
+      - { id: d, text: "A building owned by a trust" }
+    correct: c
+    explanation: "Section 2(31) includes an individual, HUF, company, firm, AOP or BOI, local authority and every artificial juridical person."
+  - topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 1
+    stem: "The accounting equation is:"
+    options:
+      - { id: a, text: "Assets = Capital - Liabilities" }
+      - { id: b, text: "Capital = Assets + Liabilities" }
+      - { id: c, text: "Liabilities = Assets + Capital" }
+      - { id: d, text: "Assets = Liabilities + Capital" }
+    correct: d
+    explanation: "Every asset is financed either by outsiders (liabilities) or by the owner (capital)."
+  - topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 1
+    stem: "The double-entry system means that every transaction affects:"
+    options:
+      - { id: a, text: "At least two accounts, with equal debit and credit" }
+      - { id: b, text: "Only one account" }
+      - { id: c, text: "Only the cash account" }
+      - { id: d, text: "Only the capital account" }
+    correct: a
+    explanation: "Each transaction has two aspects, a debit and a credit of equal amount."
+  - topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 2
+    stem: "Under the rules for real accounts, the correct rule is:"
+    options:
+      - { id: a, text: "Debit all incomes, credit all expenses" }
+      - { id: b, text: "Debit what comes in, credit what goes out" }
+      - { id: c, text: "Debit the giver, credit the receiver" }
+      - { id: d, text: "Debit what goes out, credit what comes in" }
+    correct: b
+    explanation: "For assets (real accounts), whatever comes into the business is debited."
+  - topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 2
+    stem: "Furniture is purchased for cash. The journal entry is:"
+    options:
+      - { id: a, text: "Cash A/c Dr to Furniture A/c" }
+      - { id: b, text: "Furniture A/c Dr to Cash A/c" }
+      - { id: c, text: "Purchases A/c Dr to Cash A/c" }
+      - { id: d, text: "Furniture A/c Dr to Capital A/c" }
+    correct: b
+    explanation: "Furniture (an asset) comes in so it is debited, and cash goes out so it is credited."
+  - topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 2
+    stem: "For nominal accounts, the rule is:"
+    options:
+      - { id: a, text: "Debit all incomes, credit all expenses" }
+      - { id: b, text: "Debit all expenses and losses, credit all incomes and gains" }
+      - { id: c, text: "Debit what comes in" }
+      - { id: d, text: "Debit the receiver" }
+    correct: b
+    explanation: "Expenses and losses are debited; incomes and gains are credited."
+  - topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 2
+    stem: "Goodwill is classified as:"
+    options:
+      - { id: a, text: "An intangible asset" }
+      - { id: b, text: "A current liability" }
+      - { id: c, text: "A tangible fixed asset" }
+      - { id: d, text: "A revenue expense" }
+    correct: a
+    explanation: "Goodwill has no physical form, so it is an intangible asset."
+  - topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 2
+    stem: "Which of the following is a capital expenditure?"
+    options:
+      - { id: a, text: "Repairs of machinery" }
+      - { id: b, text: "Wages paid to workers" }
+      - { id: c, text: "Electricity charges" }
+      - { id: d, text: "Purchase of machinery for the factory" }
+    correct: d
+    explanation: "Capital expenditure gives benefit over several years by acquiring a fixed asset; repairs and wages are revenue expenses."
+  - topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 3
+    stem: "Under the accrual concept, revenue is recognised:"
+    options:
+      - { id: a, text: "Only when cash is received" }
+      - { id: b, text: "When it is earned, whether or not cash is received" }
+      - { id: c, text: "Only at the end of the year" }
+      - { id: d, text: "When the order is placed" }
+    correct: b
+    explanation: "Accrual accounting records incomes and expenses of the period regardless of when cash moves."
+  - topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 2
+    stem: "The going concern concept assumes that a business:"
+    options:
+      - { id: a, text: "Will continue operating for the foreseeable future" }
+      - { id: b, text: "Will be closed next year" }
+      - { id: c, text: "Will be sold at the end of the year" }
+      - { id: d, text: "Will never earn losses" }
+    correct: a
+    explanation: "Because of this assumption, assets are valued at cost less depreciation rather than at forced-sale values."
+  - topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 3
+    stem: "A trial balance with equal debit and credit totals does NOT prove that:"
+    options:
+      - { id: a, text: "Debits equal credits" }
+      - { id: b, text: "Posting was done on both sides" }
+      - { id: c, text: "Balances were computed" }
+      - { id: d, text: "There is no error of principle" }
+    correct: d
+    explanation: "An error of principle, such as treating capital expenditure as revenue, keeps the totals equal and so goes undetected."
+  - topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 3
+    stem: "Opening stock ₹20,000, purchases ₹80,000, closing stock ₹15,000. The cost of goods sold is:"
+    options:
+      - { id: a, text: "₹95,000" }
+      - { id: b, text: "₹85,000" }
+      - { id: c, text: "₹1,15,000" }
+      - { id: d, text: "₹75,000" }
+    correct: b
+    explanation: "COGS = 20,000 + 80,000 - 15,000 = 85,000."
+  - topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 2
+    stem: "Sales ₹1,50,000 and cost of goods sold ₹1,00,000. The gross profit is:"
+    options:
+      - { id: a, text: "₹1,00,000" }
+      - { id: b, text: "₹50,000" }
+      - { id: c, text: "₹2,50,000" }
+      - { id: d, text: "₹25,000" }
+    correct: b
+    explanation: "Gross profit = sales - cost of goods sold = 1,50,000 - 1,00,000 = 50,000."
+  - topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 3
+    stem: "A machine costs ₹1,00,000, has a residual value of ₹10,000 and a life of 5 years. Annual depreciation by the straight-line method is:"
+    options:
+      - { id: a, text: "₹18,000" }
+      - { id: b, text: "₹20,000" }
+      - { id: c, text: "₹22,000" }
+      - { id: d, text: "₹16,000" }
+    correct: a
+    explanation: "Depreciation = (1,00,000 - 10,000) / 5 = 18,000."
+  - topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 4
+    stem: "An asset costing ₹50,000 is depreciated at 10% on written-down value. The depreciation for the second year is:"
+    options:
+      - { id: a, text: "₹5,000" }
+      - { id: b, text: "₹4,500" }
+      - { id: c, text: "₹4,000" }
+      - { id: d, text: "₹5,500" }
+    correct: b
+    explanation: "First year: 10% of 50,000 = 5,000, leaving 45,000. Second year: 10% of 45,000 = 4,500."
+  - topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 4
+    stem: "A cheque issued by the business has not yet been presented to the bank. Compared with the cash book balance, the pass book balance will be:"
+    options:
+      - { id: a, text: "Lower" }
+      - { id: b, text: "The same" }
+      - { id: c, text: "Zero" }
+      - { id: d, text: "Higher" }
+    correct: d
+    explanation: "The cash book already shows the payment but the bank has not yet debited it, so the bank balance is higher."
+  - topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 3
+    stem: "The prudence (conservatism) concept requires that:"
+    options:
+      - { id: a, text: "All anticipated profits be recorded" }
+      - { id: b, text: "All anticipated losses be provided for but anticipated profits not be recorded" }
+      - { id: c, text: "No provision be made for any loss" }
+      - { id: d, text: "Assets be valued at market value" }
+    correct: b
+    explanation: "Prudence avoids overstating profits and assets."
+  - topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 4
+    stem: "The proprietor withdraws goods from the business for personal use. The entry is:"
+    options:
+      - { id: a, text: "Purchases A/c Dr to Drawings A/c" }
+      - { id: b, text: "Drawings A/c Dr to Sales A/c" }
+      - { id: c, text: "Capital A/c Dr to Sales A/c" }
+      - { id: d, text: "Drawings A/c Dr to Purchases A/c" }
+    correct: d
+    explanation: "The withdrawal reduces capital through drawings, and stock purchased is reduced by crediting purchases."

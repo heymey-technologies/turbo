@@ -1,0 +1,2674 @@
+# CA Foundation Paper 1 (Accounting) questions, Chapters 1 to 6, written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md).
+# Original HeyMey questions, not copied from any ICAI paper, RTP, MTP or coaching material. Shown as "practice set, not official" until verified.
+# Drafted by Ezhuthu; review by Thirutham. Each question's style is noted in the comment above it.
+set: fx-caf-p1a
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original questions written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md) from the ICAI and government sources cited in content/lessons/fx-caf-p1a.yaml. Not taken from any ICAI paper. In review."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-14
+  exam: ca-foundation
+questions:
+  # ---------------------------------------------------------------------------
+  # Topic 1: Theoretical Framework of Accounting
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-5101-4000-8000-000000000001
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 1
+    stem: "Which concept treats the owner of a business as a person separate from the business itself?"
+    options:
+      - { id: a, text: "Business entity" }
+      - { id: b, text: "Going concern" }
+      - { id: c, text: "Cost concept" }
+      - { id: d, text: "Matching concept" }
+    correct: a
+    explanation: >-
+      The business entity concept keeps the affairs of the owner apart from those of the business, so the
+      owner's personal assets and spending are not mixed with business records. Going concern is about
+      continuity, cost is about the recording basis, and matching is about setting expenses against revenue.
+
+  # style: direct fact
+  - id: 6a140000-5101-4000-8000-000000000002
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 1
+    stem: "Which of these is one of the three fundamental accounting assumptions named in AS 1?"
+    options:
+      - { id: a, text: "Conservatism" }
+      - { id: b, text: "Materiality" }
+      - { id: c, text: "Full disclosure" }
+      - { id: d, text: "Accrual" }
+    correct: d
+    explanation: >-
+      AS 1 names going concern, consistency and accrual as the fundamental assumptions. Conservatism,
+      materiality and full disclosure are conventions or principles, so options a, b and d are not on that
+      list.
+
+  # style: direct fact
+  - id: 6a140000-5101-4000-8000-000000000003
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 1
+    stem: "Under the money measurement concept, which item is recorded in the books?"
+    options:
+      - { id: a, text: "Honesty of the staff" }
+      - { id: b, text: "Skill of the sales manager" }
+      - { id: c, text: "Machinery bought for 2,00,000" }
+      - { id: d, text: "Good reputation of the firm" }
+    correct: c
+    explanation: >-
+      Only events that can be expressed in money are recorded. The machine has a price, so it is recorded.
+      Honesty, skill and reputation are real but cannot be measured in money, so they stay out of the books.
+
+  # style: direct fact
+  - id: 6a140000-5101-4000-8000-000000000004
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 1
+    stem: "Accounting Standards in India are issued by the Accounting Standards Board of which body?"
+    options:
+      - { id: a, text: "Reserve Bank of India" }
+      - { id: b, text: "Institute of Chartered Accountants of India" }
+      - { id: c, text: "Securities and Exchange Board of India" }
+      - { id: d, text: "Institute of Cost Accountants of India" }
+    correct: b
+    explanation: >-
+      The Accounting Standards Board is a body of the Institute of Chartered Accountants of India (ICAI),
+      which issues the Accounting Standards. The other bodies make rules in their own fields, not the AS
+      series.
+
+  # style: statement
+  - id: 6a140000-5101-4000-8000-000000000005
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 2
+    stem: "Consider these statements. (1) A contingent liability is recorded as a liability in the balance sheet. (2) A contingent asset is not recognised in the books. Which is correct?"
+    options:
+      - { id: a, text: "Only 1" }
+      - { id: b, text: "Only 2" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      A contingent liability is not recorded as a liability; it is disclosed in a note when the chance of
+      payment is not remote. A contingent asset is not recognised because that would anticipate income. So
+      only statement 2 is correct.
+
+  # style: application
+  - id: 6a140000-5101-4000-8000-000000000006
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 2
+    stem: "A shopkeeper buys a delivery van and pays 6,000 on its first service after one year. How is the service cost treated?"
+    options:
+      - { id: a, text: "Capital expenditure" }
+      - { id: b, text: "Deferred revenue expenditure" }
+      - { id: c, text: "Capital receipt" }
+      - { id: d, text: "Revenue expenditure" }
+    correct: d
+    explanation: >-
+      A routine service keeps the van in working order and gives only a short benefit, so it is revenue
+      expenditure charged to the profit and loss account. Only costs that add to the cost or earning capacity
+      of the asset are capital.
+
+  # style: direct fact
+  - id: 6a140000-5101-4000-8000-000000000007
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 2
+    stem: "Which of these is a capital receipt?"
+    options:
+      - { id: a, text: "Interest received on a bank deposit" }
+      - { id: b, text: "Commission received" }
+      - { id: c, text: "Sale proceeds of an old machine" }
+      - { id: d, text: "Rent received from a tenant" }
+    correct: c
+    explanation: >-
+      Selling a fixed asset brings in capital, so the receipt is capital in nature. Interest, commission and
+      rent are earned from running the business and are revenue receipts.
+
+  # style: application
+  - id: 6a140000-5101-4000-8000-000000000008
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 2
+    stem: "Goods costing 50,000 are purchased and the owner records the purchase at today's market value of 56,000 because the price has risen. Which concept is broken?"
+    options:
+      - { id: a, text: "Dual aspect" }
+      - { id: b, text: "Cost concept" }
+      - { id: c, text: "Accounting period" }
+      - { id: d, text: "Business entity" }
+    correct: b
+    explanation: >-
+      Under the cost concept an asset is recorded at the price actually paid, 50,000, and not at its current
+      market value. The other concepts are not affected by this choice.
+
+  # style: odd one out
+  - id: 6a140000-5101-4000-8000-000000000009
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 2
+    stem: "Which of these is NOT an accounting concept or convention?"
+    options:
+      - { id: a, text: "Depreciation" }
+      - { id: b, text: "Materiality" }
+      - { id: c, text: "Consistency" }
+      - { id: d, text: "Conservatism" }
+    correct: a
+    explanation: >-
+      Depreciation is a charge for the use of a fixed asset. Materiality, consistency and conservatism are
+      conventions that guide how items are recorded and reported.
+
+  # style: application
+  - id: 6a140000-5101-4000-8000-000000000010
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 2
+    stem: "Rent for March of 4,000 is unpaid on 31 March, and the books still show it as an expense of the year. Which concept supports this treatment?"
+    options:
+      - { id: a, text: "Money measurement" }
+      - { id: b, text: "Business entity" }
+      - { id: c, text: "Going concern" }
+      - { id: d, text: "Accrual" }
+    correct: d
+    explanation: >-
+      Under the accrual concept an expense is recorded when it is incurred, not when cash is paid. Rent that
+      belongs to March is an expense of that year even though it is still unpaid.
+
+  # style: statement
+  - id: 6a140000-5101-4000-8000-000000000011
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 2
+    stem: "Consider these statements on capital and revenue expenditure. (1) Wages paid for installing a new machine are capital expenditure. (2) Carriage on goods bought for resale is capital expenditure. Which is correct?"
+    options:
+      - { id: a, text: "Only 1" }
+      - { id: b, text: "Only 2" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Installation wages form part of the cost of getting the machine ready for use, so they are capital.
+      Carriage on goods meant for resale is part of the purchase cost of stock and is a revenue item. Only
+      statement 1 is correct.
+
+  # style: direct fact
+  - id: 6a140000-5101-4000-8000-000000000012
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 2
+    stem: "Which basis of valuation means the selling price less the cost of completion and cost to make the sale?"
+    options:
+      - { id: a, text: "Historical cost" }
+      - { id: b, text: "Net realisable value" }
+      - { id: c, text: "Present value" }
+      - { id: d, text: "Face value" }
+    correct: b
+    explanation: >-
+      Net realisable value is the estimated selling price in the ordinary course of business less estimated
+      costs of completion and the costs needed to make the sale. Historical cost is the price paid, and
+      present value is discounted future cash flow.
+
+  # style: application
+  - id: 6a140000-5101-4000-8000-000000000013
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 2
+    stem: "A machine is bought for 1,50,000. It is expected to last for 8 years with scrap of 10,000. The 8 years and 10,000 are examples of:"
+    options:
+      - { id: a, text: "Accounting estimates" }
+      - { id: b, text: "Accounting policies" }
+      - { id: c, text: "Accounting standards" }
+      - { id: d, text: "Contingent assets" }
+    correct: a
+    explanation: >-
+      Useful life and scrap value are not known exactly and have to be judged, so they are estimates. A policy
+      would be the choice of the depreciation method itself.
+
+  # style: numerical
+  - id: 6a140000-5101-4000-8000-000000000014
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 3
+    stem: "Cost of closing stock is 90,000, selling price is 1,10,000, and 6,000 will be spent on selling it. At what value should it be shown?"
+    options:
+      - { id: a, text: "1,04,000" }
+      - { id: b, text: "1,10,000" }
+      - { id: c, text: "96,000" }
+      - { id: d, text: "90,000" }
+    correct: d
+    explanation: >-
+      Net realisable value is 1,10,000 - 6,000 = 1,04,000. Stock is valued at the lower of cost (90,000) and
+      NRV (1,04,000), so it is shown at 90,000.
+
+  # style: numerical
+  - id: 6a140000-5101-4000-8000-000000000015
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 4
+    stem: "Cost of stock is 48,000. Its selling price is 52,000 with selling expenses of 9,000. At what value will it be shown?"
+    options:
+      - { id: a, text: "48,000" }
+      - { id: b, text: "52,000" }
+      - { id: c, text: "43,000" }
+      - { id: d, text: "39,000" }
+    correct: c
+    explanation: >-
+      NRV = 52,000 - 9,000 = 43,000. This is lower than the cost of 48,000, so the stock is valued at 43,000
+      and a loss of 5,000 is taken now. This follows conservatism.
+
+  # style: numerical
+  - id: 6a140000-5101-4000-8000-000000000016
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 4
+    stem: "A firm spends: purchase of machine 2,00,000; freight 8,000; installation 12,000; annual repairs 5,000. What is the capital expenditure?"
+    options:
+      - { id: a, text: "2,00,000" }
+      - { id: b, text: "2,20,000" }
+      - { id: c, text: "2,25,000" }
+      - { id: d, text: "2,12,000" }
+    correct: b
+    explanation: >-
+      Capital expenditure is the machine plus freight plus installation: 2,00,000 + 8,000 + 12,000 = 2,20,000.
+      Annual repairs of 5,000 are revenue expenditure.
+
+  # style: application
+  - id: 6a140000-5101-4000-8000-000000000017
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 3
+    stem: "A firm has been valuing stock by FIFO for years and suddenly changes to another method only to show higher profit this year. Which convention is violated?"
+    options:
+      - { id: a, text: "Consistency" }
+      - { id: b, text: "Materiality" }
+      - { id: c, text: "Full disclosure" }
+      - { id: d, text: "Money measurement" }
+    correct: a
+    explanation: >-
+      Using the same policy from period to period is the consistency convention. Changing a method only to
+      improve profit breaks it. A change is allowed only for good reasons, with the effect disclosed.
+
+  # style: application
+  - id: 6a140000-5101-4000-8000-000000000018
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 3
+    stem: "A firm is sued for damages and its lawyers say the chance of paying is not remote but the amount depends on the court. How is it dealt with?"
+    options:
+      - { id: a, text: "Recorded as an expense now" }
+      - { id: b, text: "Recorded as an asset" }
+      - { id: c, text: "Ignored completely" }
+      - { id: d, text: "Disclosed in a note as a contingent liability" }
+    correct: d
+    explanation: >-
+      A possible obligation that depends on a future court decision is a contingent liability. It is not
+      entered in the books but is disclosed by a note while payment is not remote.
+
+  # style: assertion and reason
+  - id: 6a140000-5101-4000-8000-000000000019
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 3
+    stem: "Assertion (A): A contingent asset is not recognised in the books. Reason (R): Recognising it would mean taking income before it is certain. Choose:"
+    options:
+      - { id: a, text: "A and R true, R explains A" }
+      - { id: b, text: "A and R true, R does not explain A" }
+      - { id: c, text: "A true, R false" }
+      - { id: d, text: "A false, R true" }
+    correct: a
+    explanation: >-
+      Both are true and the reason is the explanation. Income is recognised only when realisation is
+      reasonably certain, so a possible gain is not entered in the books.
+
+  # style: match the following
+  - id: 6a140000-5101-4000-8000-000000000020
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 3
+    stem: "Match: P Business entity; Q Going concern; R Accounting period; S Cost. With: 1 Assets at price paid; 2 Business continues; 3 Owner separate; 4 Profit worked out each year."
+    options:
+      - { id: a, text: "P-2, Q-3, R-4, S-1" }
+      - { id: b, text: "P-3, Q-2, R-4, S-1" }
+      - { id: c, text: "P-3, Q-2, R-1, S-4" }
+      - { id: d, text: "P-4, Q-1, R-3, S-2" }
+    correct: b
+    explanation: >-
+      Business entity means the owner is separate (3). Going concern means the business continues (2). The
+      accounting period means profit is found each year (4). The cost concept means assets are recorded at the
+      price paid (1).
+
+  # style: application
+  - id: 6a140000-5101-4000-8000-000000000021
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 3
+    stem: "A trader pays an advertisement bill of 1,20,000 for a one-year campaign that ends in the same year. How is it treated?"
+    options:
+      - { id: a, text: "Revenue expenditure" }
+      - { id: b, text: "Capital expenditure" }
+      - { id: c, text: "Capital receipt" }
+      - { id: d, text: "Contingent liability" }
+    correct: a
+    explanation: >-
+      The benefit is used up within the year, so the whole cost is a revenue expenditure charged to the profit
+      and loss account of that year.
+
+  # style: statement
+  - id: 6a140000-5101-4000-8000-000000000022
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 3
+    stem: "Consider these. (1) A change in an accounting estimate is applied to past years too. (2) A change in accounting policy must be disclosed with its effect. Which is correct?"
+    options:
+      - { id: a, text: "Only 1" }
+      - { id: b, text: "Only 2" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      A change in estimate affects the current and future periods, not the past ones. A change in policy must
+      be disclosed with its effect. Only statement 2 is correct.
+
+  # style: numerical
+  - id: 6a140000-5101-4000-8000-000000000023
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 3
+    stem: "Total assets are 7,50,000 and outside liabilities are 2,90,000. The owner then adds 40,000 of fresh capital in cash. What is the capital after this?"
+    options:
+      - { id: a, text: "4,60,000" }
+      - { id: b, text: "4,20,000" }
+      - { id: c, text: "5,00,000" }
+      - { id: d, text: "5,40,000" }
+    correct: c
+    explanation: >-
+      Capital before = 7,50,000 - 2,90,000 = 4,60,000. Adding 40,000 of capital gives 5,00,000, and total
+      assets also rise to 7,90,000 so that 7,90,000 = 5,00,000 + 2,90,000.
+
+  # style: numerical
+  - id: 6a140000-5101-4000-8000-000000000024
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 4
+    stem: "A machine bought for 1,00,000 has a fair value of 1,30,000 today and a present value of future benefits of 1,15,000. Under the cost concept, at what value is it first recorded?"
+    options:
+      - { id: a, text: "1,15,000" }
+      - { id: b, text: "1,00,000" }
+      - { id: c, text: "1,30,000" }
+      - { id: d, text: "2,30,000" }
+    correct: b
+    explanation: >-
+      The cost concept records an asset at the price paid, 1,00,000. Fair value and present value are other
+      measurement bases and are not used for first recording here.
+
+  # style: application
+  - id: 6a140000-5101-4000-8000-000000000025
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 4
+    stem: "A company has a pending tax dispute of 12,00,000 under appeal, and legal advice says payment is possible but not likely. It also has a claim of 3,00,000 against a supplier, undecided in court. What is correct?"
+    options:
+      - { id: a, text: "Disclose the dispute as a contingent liability and do not recognise the claim" }
+      - { id: b, text: "Record both in the books" }
+      - { id: c, text: "Recognise the claim and ignore the dispute" }
+      - { id: d, text: "Record the dispute as a loss and the claim as income" }
+    correct: a
+    explanation: >-
+      The tax dispute is a contingent liability, disclosed by a note. The claim is a contingent asset, which
+      is not recognised until realisation is reasonably certain.
+
+  # style: assertion and reason
+  - id: 6a140000-5101-4000-8000-000000000026
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 4
+    stem: "Assertion (A): Closing stock is valued at the lower of cost and NRV. Reason (R): The convention of conservatism asks that expected losses be provided for but expected profits not be anticipated. Choose:"
+    options:
+      - { id: a, text: "A and R true, R explains A" }
+      - { id: b, text: "A and R true, R does not explain A" }
+      - { id: c, text: "A true, R false" }
+      - { id: d, text: "A false, R true" }
+    correct: a
+    explanation: >-
+      Valuing stock at the lower figure recognises a loss that is expected but does not anticipate any gain,
+      which is exactly what conservatism asks for. So R explains A.
+
+  # style: application
+  - id: 6a140000-5101-4000-8000-000000000027
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 4
+    stem: "A firm spent 30,000 on painting its factory walls and 2,00,000 on adding a new floor to the factory. How much is capital expenditure?"
+    options:
+      - { id: a, text: "30,000" }
+      - { id: b, text: "2,30,000" }
+      - { id: c, text: "2,00,000" }
+      - { id: d, text: "Nil" }
+    correct: c
+    explanation: >-
+      Painting is upkeep and is revenue. Adding a floor increases the size and earning capacity of the asset,
+      so 2,00,000 is capital expenditure.
+
+  # style: numerical
+  - id: 6a140000-5101-4000-8000-000000000028
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 5
+    stem: "A firm has stock with cost 1,40,000 and NRV 1,25,000, and a second lot with cost 60,000 and NRV 75,000. Valuing each lot separately at the lower of cost and NRV, what is the total closing stock?"
+    options:
+      - { id: a, text: "2,00,000" }
+      - { id: b, text: "1,85,000" }
+      - { id: c, text: "2,15,000" }
+      - { id: d, text: "2,00,000 less 15,000 loss" }
+    correct: b
+    explanation: >-
+      Lot one is shown at NRV 1,25,000 because it is lower than cost. Lot two is shown at cost 60,000 because
+      it is lower than NRV. Total = 1,25,000 + 60,000 = 1,85,000. The gain of 15,000 on lot two is not
+      recognised.
+
+  # style: application
+  - id: 6a140000-5101-4000-8000-000000000029
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 5
+    stem: "A business bought land for 10,00,000 and paid 40,000 as registration charges and 25,000 as brokerage. Later it paid 15,000 as annual property tax. At what value should the land be recorded and how is the tax treated?"
+    options:
+      - { id: a, text: "10,65,000; tax is revenue" }
+      - { id: b, text: "10,00,000; tax is capital" }
+      - { id: c, text: "10,40,000; tax is capital" }
+      - { id: d, text: "10,65,000; tax is capital" }
+    correct: a
+    explanation: >-
+      Registration and brokerage are costs of acquiring the land, so cost = 10,00,000 + 40,000 + 25,000 =
+      10,65,000. The annual property tax recurs every year and is a revenue expense.
+
+  # style: application
+  - id: 6a140000-5101-4000-8000-000000000030
+    topic_id: b79ff25e-46a8-7ace-830a-4acd964441bd
+    difficulty: 5
+    stem: "Which of these situations shows that the going concern assumption is NOT being followed?"
+    options:
+      - { id: a, text: "Fixed assets are shown at cost less depreciation" }
+      - { id: b, text: "Stock is valued at cost" }
+      - { id: c, text: "Depreciation is charged every year" }
+      - { id: d, text: "Assets are valued at expected break-up value because the firm will be closed next month" }
+    correct: d
+    explanation: >-
+      If the business is expected to close soon, assets are valued at what they would fetch on sale, and the
+      going concern basis is given up. Cost less depreciation is the normal basis when the business will
+      continue.
+
+  # ---------------------------------------------------------------------------
+  # Topic 2: Accounting Process: journal, ledger, trial balance and rectification of errors
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-5102-4000-8000-000000000001
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 1
+    stem: "Which book of original entry records all cash and bank receipts and payments?"
+    options:
+      - { id: a, text: "Journal proper" }
+      - { id: b, text: "Cash book" }
+      - { id: c, text: "Ledger" }
+      - { id: d, text: "Sales book" }
+    correct: b
+    explanation: >-
+      The cash book is both a book of original entry and a ledger account for cash. The journal proper holds
+      transactions that fit no special book, the ledger is the book of final entry, and the sales book holds
+      credit sales of goods.
+
+  # style: direct fact
+  - id: 6a140000-5102-4000-8000-000000000002
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 1
+    stem: "As per the modern approach, an increase in an expense is recorded as a:"
+    options:
+      - { id: a, text: "Debit" }
+      - { id: b, text: "Credit" }
+      - { id: c, text: "Contra entry" }
+      - { id: d, text: "Suspense entry" }
+    correct: a
+    explanation: >-
+      Expenses and losses are increased by debits and decreased by credits. A credit would reduce an expense.
+
+  # style: direct fact
+  - id: 6a140000-5102-4000-8000-000000000003
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 1
+    stem: "Which of these is the book of final entry?"
+    options:
+      - { id: a, text: "Journal" }
+      - { id: b, text: "Cash book" }
+      - { id: c, text: "Purchases book" }
+      - { id: d, text: "Ledger" }
+    correct: d
+    explanation: >-
+      Entries are first written in books of original entry and then posted to the ledger, which is therefore
+      the book of final entry.
+
+  # style: direct fact
+  - id: 6a140000-5102-4000-8000-000000000004
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 1
+    stem: "A contra entry is posted to:"
+    options:
+      - { id: a, text: "The ledger of the debtor" }
+      - { id: b, text: "The ledger of the creditor" }
+      - { id: c, text: "Neither, because it stays in the cash book" }
+      - { id: d, text: "The suspense account" }
+    correct: c
+    explanation: >-
+      A contra entry affects both the cash and the bank columns of the same cash book, so both lines are
+      already in the cash book and nothing is posted to the ledger.
+
+  # style: direct fact
+  - id: 6a140000-5102-4000-8000-000000000005
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 2
+    stem: "Goods bought on credit for resale are first recorded in the:"
+    options:
+      - { id: a, text: "Sales book" }
+      - { id: b, text: "Purchases book" }
+      - { id: c, text: "Purchases returns book" }
+      - { id: d, text: "Cash book" }
+    correct: b
+    explanation: >-
+      The purchases book is for credit purchases of goods meant for resale. Credit purchases of assets such as
+      machinery go through the journal.
+
+  # style: application
+  - id: 6a140000-5102-4000-8000-000000000006
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 2
+    stem: "Furniture is bought on credit from Neela Furnishers for 18,000. Which book is used first?"
+    options:
+      - { id: a, text: "Journal proper" }
+      - { id: b, text: "Purchases book" }
+      - { id: c, text: "Cash book" }
+      - { id: d, text: "Sales book" }
+    correct: a
+    explanation: >-
+      The purchases book is only for goods meant for resale. Furniture is an asset, so the credit purchase is
+      entered in the journal proper: Furniture A/c Dr; To Neela Furnishers.
+
+  # style: direct fact
+  - id: 6a140000-5102-4000-8000-000000000007
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 2
+    stem: "Discount allowed to a customer is shown in the cash book on the:"
+    options:
+      - { id: a, text: "Credit side, as a gain" }
+      - { id: b, text: "Debit side, as a gain" }
+      - { id: c, text: "Credit side, as a loss" }
+      - { id: d, text: "Debit side, as a loss" }
+    correct: d
+    explanation: >-
+      Discount allowed is a loss to the business and sits on the debit side of the discount column. Discount
+      received is a gain and sits on the credit side.
+
+  # style: application
+  - id: 6a140000-5102-4000-8000-000000000008
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 2
+    stem: "The owner withdrew goods costing 3,500 for personal use. Which entry is correct?"
+    options:
+      - { id: a, text: "Purchases A/c Dr, To Drawings A/c" }
+      - { id: b, text: "Capital A/c Dr, To Cash A/c" }
+      - { id: c, text: "Drawings A/c Dr, To Purchases A/c" }
+      - { id: d, text: "Drawings A/c Dr, To Cash A/c" }
+    correct: c
+    explanation: >-
+      Goods taken by the owner are a drawing and reduce stock or purchases. Drawings is debited and Purchases
+      is credited with 3,500.
+
+  # style: direct fact
+  - id: 6a140000-5102-4000-8000-000000000009
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 2
+    stem: "A trial balance is:"
+    options:
+      - { id: a, text: "A proof that the books are free of all errors" }
+      - { id: b, text: "A list of ledger balances that tests arithmetical accuracy" }
+      - { id: c, text: "A statement of assets and liabilities" }
+      - { id: d, text: "A book of original entry" }
+    correct: b
+    explanation: >-
+      A trial balance shows whether total debits equal total credits. Agreement does not prove that every
+      entry is right.
+
+  # style: direct fact
+  - id: 6a140000-5102-4000-8000-000000000010
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 2
+    stem: "Which error will NOT be disclosed by the trial balance?"
+    options:
+      - { id: a, text: "Purchase of furniture debited to the purchases account" }
+      - { id: b, text: "Posting to only one account" }
+      - { id: c, text: "Wrong totalling of the purchases book" }
+      - { id: d, text: "Wrong balancing of an account" }
+    correct: a
+    explanation: >-
+      Debiting purchases instead of furniture keeps total debits equal to total credits, so the trial balance
+      still agrees. This is an error of principle. The other errors disturb the totals.
+
+  # style: application
+  - id: 6a140000-5102-4000-8000-000000000011
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 2
+    stem: "A credit sale to Kumar of 8,000 was not entered in any book. This is an error of:"
+    options:
+      - { id: a, text: "Commission" }
+      - { id: b, text: "Principle" }
+      - { id: c, text: "Compensation" }
+      - { id: d, text: "Omission" }
+    correct: d
+    explanation: >-
+      A transaction that has been left out of the books is an error of omission. Because both debit and credit
+      are missing, the trial balance still agrees.
+
+  # style: direct fact
+  - id: 6a140000-5102-4000-8000-000000000012
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 2
+    stem: "Which of these accounts is balanced and carried forward rather than closed to the profit and loss account?"
+    options:
+      - { id: a, text: "Rent paid" }
+      - { id: b, text: "Salaries" }
+      - { id: c, text: "Bank" }
+      - { id: d, text: "Commission received" }
+    correct: c
+    explanation: >-
+      Real and personal accounts such as Bank carry their balance forward. Rent, salaries and commission are
+      nominal accounts and are closed at the end of the year.
+
+  # style: odd one out
+  - id: 6a140000-5102-4000-8000-000000000013
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 2
+    stem: "Which of these is NOT a subsidiary book?"
+    options:
+      - { id: a, text: "Purchases returns book" }
+      - { id: b, text: "Journal proper" }
+      - { id: c, text: "Sales returns book" }
+      - { id: d, text: "Bills receivable book" }
+    correct: b
+    explanation: >-
+      The journal proper is the book for entries that do not fit a special book, so it is not counted as a
+      subsidiary book. The other three are special books.
+
+  # style: numerical
+  - id: 6a140000-5102-4000-8000-000000000014
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 3
+    stem: "Debit total of a trial balance is 5,48,000 and credit total is 5,60,000. What is entered in the suspense account and on which side?"
+    options:
+      - { id: a, text: "12,000 debit" }
+      - { id: b, text: "12,000 credit" }
+      - { id: c, text: "6,000 debit" }
+      - { id: d, text: "6,000 credit" }
+    correct: a
+    explanation: >-
+      The debit side is short by 12,000 (5,60,000 - 5,48,000), so 12,000 is entered on the debit side of the
+      suspense account to make the totals equal.
+
+  # style: numerical
+  - id: 6a140000-5102-4000-8000-000000000015
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 3
+    stem: "Ramesh's account shows debits of 30,000 and 12,000 and credits of 9,000 and 6,000. What is the balance?"
+    options:
+      - { id: a, text: "27,000 credit" }
+      - { id: b, text: "57,000 debit" }
+      - { id: c, text: "15,000 debit" }
+      - { id: d, text: "27,000 debit" }
+    correct: d
+    explanation: >-
+      Debits = 30,000 + 12,000 = 42,000. Credits = 9,000 + 6,000 = 15,000. Balance = 27,000, a debit balance
+      because debits are greater.
+
+  # style: application
+  - id: 6a140000-5102-4000-8000-000000000016
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 3
+    stem: "Repairs of 6,000 to a machine were debited to the machine account. The correcting entry is:"
+    options:
+      - { id: a, text: "Machine A/c Dr 6,000, To Repairs A/c 6,000" }
+      - { id: b, text: "Repairs A/c Dr 6,000, To Suspense A/c 6,000" }
+      - { id: c, text: "Repairs A/c Dr 6,000, To Machine A/c 6,000" }
+      - { id: d, text: "No entry is needed" }
+    correct: c
+    explanation: >-
+      The machine account was debited wrongly, so it must be credited, and repairs, which should have been
+      debited, is debited now. This error of principle does not affect the trial balance, so no suspense
+      account is used.
+
+  # style: application
+  - id: 6a140000-5102-4000-8000-000000000017
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 3
+    stem: "Goods sold to Asha for 4,000 were debited to Usha's account. The rectification entry is:"
+    options:
+      - { id: a, text: "Usha A/c Dr 4,000, To Asha A/c 4,000" }
+      - { id: b, text: "Asha A/c Dr 4,000, To Usha A/c 4,000" }
+      - { id: c, text: "Asha A/c Dr 4,000, To Sales A/c 4,000" }
+      - { id: d, text: "Usha A/c Dr 4,000, To Sales A/c 4,000" }
+    correct: b
+    explanation: >-
+      Usha was debited by mistake, so she is credited to cancel it, and Asha, who should have been debited, is
+      debited. Sales already has the correct credit.
+
+  # style: numerical
+  - id: 6a140000-5102-4000-8000-000000000018
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 3
+    stem: "The purchases book total was undercast by 5,000, and no other error exists. What is the effect on the trial balance?"
+    options:
+      - { id: a, text: "Debit side is short by 5,000" }
+      - { id: b, text: "Credit side is short by 5,000" }
+      - { id: c, text: "No effect" }
+      - { id: d, text: "Both sides are short by 5,000" }
+    correct: a
+    explanation: >-
+      Purchases is debited 5,000 less than it should be, while supplier accounts are correct. The debit side
+      is therefore short by 5,000 and suspense is debited to balance it.
+
+  # style: application
+  - id: 6a140000-5102-4000-8000-000000000019
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 3
+    stem: "Cash of 20,000 is deposited into the bank. It is entered on the debit side of the bank column and also on the debit side of the cash column. What is wrong?"
+    options:
+      - { id: a, text: "Nothing, the entry is correct" }
+      - { id: b, text: "The bank column should have been credited" }
+      - { id: c, text: "The entry should have gone to the journal proper" }
+      - { id: d, text: "The cash column should have been credited" }
+    correct: d
+    explanation: >-
+      A deposit of cash into the bank is a contra entry. The bank column is debited because the bank receives
+      money, and the cash column is credited because cash goes out. Debiting both columns is a mistake.
+
+  # style: assertion and reason
+  - id: 6a140000-5102-4000-8000-000000000020
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 3
+    stem: "Assertion (A): Contra entries are not posted to the ledger. Reason (R): Both accounts affected are already in the cash book. Choose:"
+    options:
+      - { id: a, text: "A and R true, R explains A" }
+      - { id: b, text: "A and R true, R does not explain A" }
+      - { id: c, text: "A true, R false" }
+      - { id: d, text: "A false, R true" }
+    correct: a
+    explanation: >-
+      Cash and bank are both kept in the cash book, which serves as their ledger, so nothing more is needed. R
+      explains A.
+
+  # style: match the following
+  - id: 6a140000-5102-4000-8000-000000000021
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 3
+    stem: "Match the error with its type. P Credit sale not entered anywhere; Q Sales book overcast and another book undercast by the same amount; R Wrong amount posted to the right account; S Machinery purchase debited to purchases. With: 1 Principle; 2 Omission; 3 Commission; 4 Compensating."
+    options:
+      - { id: a, text: "P-3, Q-4, R-2, S-1" }
+      - { id: b, text: "P-2, Q-4, R-3, S-1" }
+      - { id: c, text: "P-2, Q-1, R-3, S-4" }
+      - { id: d, text: "P-4, Q-2, R-1, S-3" }
+    correct: b
+    explanation: >-
+      A transaction left out is an omission (2). Errors that cancel are compensating (4). A wrong amount in
+      the right account is a commission error (3). Buying an asset but treating it as an expense is a
+      principle error (1).
+
+  # style: numerical
+  - id: 6a140000-5102-4000-8000-000000000022
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 4
+    stem: "The difference of 4,200 in a trial balance was put to the debit side of the suspense account. Later, two errors were found: a credit sale of 3,000 to Raj was not posted to his account, and a payment of 1,200 to a creditor was not posted to the creditor's account. What is the position of the suspense account after rectification?"
+    options:
+      - { id: a, text: "Cleared exactly" }
+      - { id: b, text: "1,800 credit remains" }
+      - { id: c, text: "1,800 debit remains" }
+      - { id: d, text: "4,200 credit remains" }
+    correct: a
+    explanation: >-
+      Each unposted item leaves a debit missing: 3,000 for Raj and 1,200 for the creditor. Together 4,200,
+      which equals the debit placed in suspense. Passing Raj A/c Dr 3,000 and Creditor A/c Dr 1,200, both to
+      Suspense A/c 4,200, brings the balance to nil.
+
+  # style: numerical
+  - id: 6a140000-5102-4000-8000-000000000023
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 4
+    stem: "Opening balances are cash 4,000 and bank 18,000. Then: cash sales 6,000; cheque issued to a supplier 9,000; cash deposited in bank 5,000; rent paid in cash 1,500. What are the closing cash and bank balances?"
+    options:
+      - { id: a, text: "Cash 3,500; bank 9,000" }
+      - { id: b, text: "Cash 8,500; bank 14,000" }
+      - { id: c, text: "Cash 5,000; bank 23,000" }
+      - { id: d, text: "Cash 3,500; bank 14,000" }
+    correct: d
+    explanation: >-
+      Cash: 4,000 + 6,000 - 5,000 (deposit) - 1,500 (rent) = 3,500. Bank: 18,000 - 9,000 (cheque) + 5,000
+      (deposit) = 14,000. The deposit is a contra entry that reduces cash and raises bank.
+
+  # style: numerical
+  - id: 6a140000-5102-4000-8000-000000000024
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 4
+    stem: "A trial balance shows debits of 8,41,000 and credits of 8,35,500, and the difference was placed in suspense. It was later found that the sales returns book was overcast by 5,500 and nothing else was wrong. What is the rectifying entry?"
+    options:
+      - { id: a, text: "Sales returns A/c Dr 5,500, To Suspense A/c 5,500" }
+      - { id: b, text: "Sales A/c Dr 5,500, To Suspense A/c 5,500" }
+      - { id: c, text: "Suspense A/c Dr 5,500, To Sales returns A/c 5,500" }
+      - { id: d, text: "No entry is needed" }
+    correct: c
+    explanation: >-
+      Debits exceed credits by 5,500, so suspense was credited 5,500. Overcasting sales returns made the debit
+      to that account 5,500 too high. To correct it, debit suspense to clear it and credit Sales returns A/c
+      by 5,500.
+
+  # style: numerical
+  - id: 6a140000-5102-4000-8000-000000000025
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 4
+    stem: "The purchases book was undercast by 4,000, and a discount received of 750 was posted to the debit side of the discount received account instead of the credit side. What balance appears in suspense because of these two errors?"
+    options:
+      - { id: a, text: "2,500 credit" }
+      - { id: b, text: "2,500 debit" }
+      - { id: c, text: "3,250 debit" }
+      - { id: d, text: "4,750 credit" }
+    correct: b
+    explanation: >-
+      The undercast leaves debits short by 4,000. The wrongly posted discount puts 750 on the debit side and
+      leaves 750 off the credit side, so debits minus credits rises by 1,500. Net: -4,000 + 1,500 = -2,500, so
+      credits exceed debits by 2,500 and suspense is debited 2,500.
+
+  # style: application
+  - id: 6a140000-5102-4000-8000-000000000026
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 4
+    stem: "On going through the books, an accountant finds that rent of 12,000 paid in cash for the owner's residence was debited to the rent account. What is the correct entry?"
+    options:
+      - { id: a, text: "Drawings A/c Dr 12,000, To Rent A/c 12,000" }
+      - { id: b, text: "Rent A/c Dr 12,000, To Drawings A/c 12,000" }
+      - { id: c, text: "Capital A/c Dr 12,000, To Cash A/c 12,000" }
+      - { id: d, text: "Drawings A/c Dr 12,000, To Cash A/c 12,000" }
+    correct: a
+    explanation: >-
+      Rent for the owner's residence is a personal expense of the owner, so it is a drawing. The rent account
+      was debited wrongly, so credit it and debit Drawings. Cash was already credited correctly.
+
+  # style: numerical
+  - id: 6a140000-5102-4000-8000-000000000027
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 5
+    stem: "A trial balance showed a debit excess and 3,800 was credited to suspense. It was then found that (a) discount allowed of 1,500 was posted twice to the debit of the discount allowed account and (b) a credit sale of 1,500 was debited to the customer but never credited to sales. What balance is left in suspense after rectifying both errors?"
+    options:
+      - { id: a, text: "Nil" }
+      - { id: b, text: "800 debit" }
+      - { id: c, text: "3,000 credit" }
+      - { id: d, text: "800 credit" }
+    correct: d
+    explanation: >-
+      Error (a) adds 1,500 to the debit side. Error (b) leaves 1,500 off the credit side. Together debits
+      exceed credits by 3,000. Suspense was credited with 3,800, so 800 of the difference is unexplained and
+      stays as a credit balance of 800.
+
+  # style: application
+  - id: 6a140000-5102-4000-8000-000000000028
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 5
+    stem: "Which of these combinations will leave the trial balance in agreement even though the books are wrong?"
+    options:
+      - { id: a, text: "Posting of a debit twice" }
+      - { id: b, text: "Credit side of the cash book undercast" }
+      - { id: c, text: "Omission of a whole transaction, an error of principle and a compensating error" }
+      - { id: d, text: "Posting of a credit to the wrong side" }
+    correct: c
+    explanation: >-
+      A whole transaction left out, a classification error and errors that offset each other all leave total
+      debits equal to total credits. Options b, c and d each affect only one side, so the trial balance would
+      disagree.
+
+  # style: application
+  - id: 6a140000-5102-4000-8000-000000000029
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 4
+    stem: "A credit sale of 7,000 to Dev was entered correctly in the sales book, but it was posted to Dev's account as 700. What is the rectifying entry?"
+    options:
+      - { id: a, text: "Suspense A/c Dr 6,300, To Dev A/c 6,300" }
+      - { id: b, text: "Dev A/c Dr 6,300, To Suspense A/c 6,300" }
+      - { id: c, text: "Dev A/c Dr 7,000, To Sales A/c 7,000" }
+      - { id: d, text: "Sales A/c Dr 6,300, To Dev A/c 6,300" }
+    correct: b
+    explanation: >-
+      Dev's account was debited with 700 instead of 7,000, so it is short by 6,300. The trial balance debit
+      side was therefore short and suspense was debited. To correct, debit Dev 6,300 and credit suspense
+      6,300.
+
+  # style: numerical
+  - id: 6a140000-5102-4000-8000-000000000030
+    topic_id: 500cd931-b56d-72bf-85e1-a96e3e5e8f79
+    difficulty: 5
+    stem: "Anil's account has an opening debit balance of 12,000. During the month: goods sold to him on credit 30,000; cash received from him 25,000 with discount allowed 500; goods returned by him 2,000; a cheque of 4,000 received from him earlier was dishonoured. What is the closing balance?"
+    options:
+      - { id: a, text: "18,500 debit" }
+      - { id: b, text: "14,500 debit" }
+      - { id: c, text: "19,000 debit" }
+      - { id: d, text: "27,500 credit" }
+    correct: a
+    explanation: >-
+      Debit side: 12,000 + 30,000 + 4,000 (dishonoured cheque) = 46,000. Credit side: 25,000 + 500 + 2,000 =
+      27,500. Balance = 46,000 - 27,500 = 18,500 debit. A dishonoured cheque revives the debt, so it is
+      debited.
+
+  # ---------------------------------------------------------------------------
+  # Topic 3: Bank Reconciliation Statement
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-5103-4000-8000-000000000001
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 1
+    stem: "A favourable bank balance appears in the cash book as a:"
+    options:
+      - { id: a, text: "Credit balance" }
+      - { id: b, text: "Nil balance" }
+      - { id: c, text: "Debit balance" }
+      - { id: d, text: "Contra balance" }
+    correct: c
+    explanation: >-
+      The bank column of the cash book is an asset account, and an asset with a positive balance has a debit
+      balance. The same money appears as a credit in the passbook, because the bank owes it to the customer.
+
+  # style: direct fact
+  - id: 6a140000-5103-4000-8000-000000000002
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 1
+    stem: "The passbook is:"
+    options:
+      - { id: a, text: "The firm's own record of its bank dealings" }
+      - { id: b, text: "A copy of the customer's account kept by the bank" }
+      - { id: c, text: "A book of original entry" }
+      - { id: d, text: "A subsidiary book of the firm" }
+    correct: b
+    explanation: >-
+      The passbook or bank statement is the bank's record of the customer's account. The firm's own record is
+      the bank column of its cash book.
+
+  # style: direct fact
+  - id: 6a140000-5103-4000-8000-000000000003
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 1
+    stem: "A cheque issued to a supplier but not yet presented at the bank is a:"
+    options:
+      - { id: a, text: "Timing difference" }
+      - { id: b, text: "Bank error" }
+      - { id: c, text: "Cash book error" }
+      - { id: d, text: "Direct deposit" }
+    correct: a
+    explanation: >-
+      The firm has already recorded the payment, but the bank will deduct the money only when the cheque is
+      presented. This is a timing difference that needs no entry.
+
+  # style: direct fact
+  - id: 6a140000-5103-4000-8000-000000000004
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 1
+    stem: "Why is a bank reconciliation statement prepared?"
+    options:
+      - { id: a, text: "To record a transaction in the ledger" }
+      - { id: b, text: "To calculate profit" }
+      - { id: c, text: "To rectify the trial balance" }
+      - { id: d, text: "To explain the difference between the cash book bank balance and the passbook balance" }
+    correct: d
+    explanation: >-
+      The statement lists the reasons why the two balances differ on the same date and shows that, after the
+      reasons are applied, the balances agree.
+
+  # style: direct fact
+  - id: 6a140000-5103-4000-8000-000000000005
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 2
+    stem: "A customer deposited 6,000 directly into the firm's bank account, and the firm knows this only from the statement. What is needed in the cash book?"
+    options:
+      - { id: a, text: "Customer A/c Dr 6,000, To Bank A/c 6,000" }
+      - { id: b, text: "No entry" }
+      - { id: c, text: "Bank A/c Dr 6,000, To Customer A/c 6,000" }
+      - { id: d, text: "Cash A/c Dr 6,000, To Customer A/c 6,000" }
+    correct: c
+    explanation: >-
+      The bank has received the money, so the bank column is debited, and the customer who paid is credited.
+      The entry is made in the cash book now that the firm knows about it.
+
+  # style: direct fact
+  - id: 6a140000-5103-4000-8000-000000000006
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 2
+    stem: "Bank charges of 350 appear in the passbook but not in the cash book. The firm should:"
+    options:
+      - { id: a, text: "Debit the bank column" }
+      - { id: b, text: "Credit the bank column and debit bank charges" }
+      - { id: c, text: "Do nothing" }
+      - { id: d, text: "Add 350 to the passbook balance" }
+    correct: b
+    explanation: >-
+      The bank has taken 350 from the account. The firm records it by crediting the bank column and debiting
+      the bank charges account.
+
+  # style: odd one out
+  - id: 6a140000-5103-4000-8000-000000000007
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 2
+    stem: "Which of these requires NO entry in the cash book?"
+    options:
+      - { id: a, text: "Cheque issued but not yet presented" }
+      - { id: b, text: "Interest credited by the bank" }
+      - { id: c, text: "Bank charges" }
+      - { id: d, text: "Dishonour of a cheque deposited earlier" }
+    correct: a
+    explanation: >-
+      A cheque issued and not yet presented was already recorded when issued. The other three are items that
+      the bank knew first and the firm must now record.
+
+  # style: direct fact
+  - id: 6a140000-5103-4000-8000-000000000008
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 2
+    stem: "A cheque deposited by the firm is returned unpaid by the bank. In the firm's books, this requires:"
+    options:
+      - { id: a, text: "Debiting the bank and crediting the customer" }
+      - { id: b, text: "Crediting sales" }
+      - { id: c, text: "Debiting bad debts and crediting the bank" }
+      - { id: d, text: "Debiting the customer and crediting the bank" }
+    correct: d
+    explanation: >-
+      The customer's debt revives, so the customer is debited. The bank column is credited because the money
+      never reached the bank.
+
+  # style: direct fact
+  - id: 6a140000-5103-4000-8000-000000000009
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 2
+    stem: "A cheque deposited but not yet credited by the bank is deducted from which balance to reach the passbook balance?"
+    options:
+      - { id: a, text: "The corrected cash book balance" }
+      - { id: b, text: "The passbook balance" }
+      - { id: c, text: "The overdraft only" }
+      - { id: d, text: "Neither" }
+    correct: a
+    explanation: >-
+      Going from the cash book to the passbook, the deposit already added in the cash book but not yet added
+      by the bank must be deducted. Going the other way, it is added to the passbook balance.
+
+  # style: direct fact
+  - id: 6a140000-5103-4000-8000-000000000010
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 2
+    stem: "Interest of 900 credited by the bank on the firm's deposit is shown in the passbook but not in the cash book. The cash book entry is:"
+    options:
+      - { id: a, text: "Interest A/c Dr, To Bank A/c" }
+      - { id: b, text: "Bank A/c Dr, To Interest received A/c" }
+      - { id: c, text: "Bank A/c Dr, To Capital A/c" }
+      - { id: d, text: "No entry" }
+    correct: b
+    explanation: >-
+      Interest earned is an income. The bank column is debited, because the balance has increased, and
+      interest received is credited.
+
+  # style: statement
+  - id: 6a140000-5103-4000-8000-000000000011
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 2
+    stem: "Consider these. (1) An unpresented cheque causes an error in the cash book. (2) The reconciliation statement reconciles the two balances on one date. Which is correct?"
+    options:
+      - { id: a, text: "Only 1" }
+      - { id: b, text: "Only 2" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      An unpresented cheque is a timing difference and not an error. The reconciliation statement does bring
+      the two balances into agreement on a given date. Only statement 2 is correct.
+
+  # style: application
+  - id: 6a140000-5103-4000-8000-000000000012
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 2
+    stem: "The cash book shows a debit balance of 20,000. Nothing else is different except that a cheque of 3,000 issued has not been presented. What is the passbook balance?"
+    options:
+      - { id: a, text: "17,000 credit" }
+      - { id: b, text: "20,000 credit" }
+      - { id: c, text: "26,000 credit" }
+      - { id: d, text: "23,000 credit" }
+    correct: d
+    explanation: >-
+      The bank has not yet deducted the 3,000. Passbook balance = 20,000 + 3,000 = 23,000 credit, favourable.
+
+  # style: numerical
+  - id: 6a140000-5103-4000-8000-000000000013
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 3
+    stem: "Cash book balance is 35,000 debit. Cheques issued but not presented are 7,000 and cheques deposited but not yet credited are 4,000. What is the passbook balance?"
+    options:
+      - { id: a, text: "32,000 credit" }
+      - { id: b, text: "46,000 credit" }
+      - { id: c, text: "38,000 credit" }
+      - { id: d, text: "28,000 credit" }
+    correct: c
+    explanation: >-
+      Passbook = 35,000 + 7,000 - 4,000 = 38,000. The unpresented cheques have not reduced the passbook, so
+      they are added, and the uncredited deposits have not increased it, so they are deducted.
+
+  # style: numerical
+  - id: 6a140000-5103-4000-8000-000000000014
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 3
+    stem: "The passbook shows a credit balance of 60,000. Cheques issued but not presented total 10,000 and cheques deposited but not yet credited total 6,000. What is the cash book balance?"
+    options:
+      - { id: a, text: "64,000" }
+      - { id: b, text: "56,000" }
+      - { id: c, text: "76,000" }
+      - { id: d, text: "44,000" }
+    correct: b
+    explanation: >-
+      Cash book = Passbook - unpresented cheques + uncredited deposits = 60,000 - 10,000 + 6,000 = 56,000
+      debit.
+
+  # style: numerical
+  - id: 6a140000-5103-4000-8000-000000000015
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 3
+    stem: "Cash book bank balance is 20,000 debit. The passbook shows interest credited of 600 and bank charges of 250 that the cash book does not show. What is the corrected cash book balance?"
+    options:
+      - { id: a, text: "20,350" }
+      - { id: b, text: "20,850" }
+      - { id: c, text: "19,650" }
+      - { id: d, text: "19,400" }
+    correct: a
+    explanation: >-
+      Add the interest and deduct the charges: 20,000 + 600 - 250 = 20,350.
+
+  # style: numerical
+  - id: 6a140000-5103-4000-8000-000000000016
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 3
+    stem: "Cash book shows an overdraft of 15,000. A cheque of 4,000 issued has not been presented and nothing else differs. What does the passbook show?"
+    options:
+      - { id: a, text: "Overdraft 19,000" }
+      - { id: b, text: "Credit balance 11,000" }
+      - { id: c, text: "Overdraft 15,000" }
+      - { id: d, text: "Overdraft 11,000" }
+    correct: d
+    explanation: >-
+      The bank has not yet deducted the 4,000, so its overdraft is smaller. Working with signs: -15,000 +
+      4,000 = -11,000, an overdraft of 11,000.
+
+  # style: numerical
+  - id: 6a140000-5103-4000-8000-000000000017
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 3
+    stem: "A deposit of 5,400 was entered in the cash book as 4,500. The cash book balance before correction is 22,000 debit. What is the corrected balance?"
+    options:
+      - { id: a, text: "21,100" }
+      - { id: b, text: "22,000" }
+      - { id: c, text: "22,900" }
+      - { id: d, text: "27,400" }
+    correct: c
+    explanation: >-
+      The cash book was short by 900 (5,400 - 4,500). Correct balance = 22,000 + 900 = 22,900.
+
+  # style: application
+  - id: 6a140000-5103-4000-8000-000000000018
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 3
+    stem: "The bank collected a bill of 8,000 for the firm and charged 100 for it. Neither item is in the cash book. What is the net change needed in the cash book balance?"
+    options:
+      - { id: a, text: "Increase of 8,100" }
+      - { id: b, text: "Increase of 7,900" }
+      - { id: c, text: "Decrease of 7,900" }
+      - { id: d, text: "Increase of 8,000" }
+    correct: b
+    explanation: >-
+      The collection of 8,000 raises the balance and the charge of 100 lowers it. Net change = 8,000 - 100 =
+      7,900 increase.
+
+  # style: assertion and reason
+  - id: 6a140000-5103-4000-8000-000000000019
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 3
+    stem: "Assertion (A): When the cash book shows an overdraft, an unpresented cheque makes the passbook overdraft smaller. Reason (R): The bank has not yet deducted the cheque from the account. Choose:"
+    options:
+      - { id: a, text: "A and R true, R explains A" }
+      - { id: b, text: "A and R true, R does not explain A" }
+      - { id: c, text: "A true, R false" }
+      - { id: d, text: "A false, R true" }
+    correct: a
+    explanation: >-
+      Until the cheque is presented, the bank has not taken the money out, so the overdraft in the bank's
+      books is smaller than in the cash book. R is the reason for A.
+
+  # style: match the following
+  - id: 6a140000-5103-4000-8000-000000000020
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 3
+    stem: "Match: P Interest credited by bank; Q Cheque issued, not presented; R Dishonoured cheque; S Bank charges. With: 1 Needs entry, lowers cash book; 2 Needs entry, raises cash book; 3 Timing difference only; 4 Needs entry, lowers cash book and revives customer debt."
+    options:
+      - { id: a, text: "P-1, Q-3, R-4, S-2" }
+      - { id: b, text: "P-2, Q-1, R-3, S-4" }
+      - { id: c, text: "P-3, Q-2, R-1, S-4" }
+      - { id: d, text: "P-2, Q-3, R-4, S-1" }
+    correct: d
+    explanation: >-
+      Interest raises the cash book (2). An unpresented cheque is only a timing difference (3). A dishonoured
+      cheque lowers the balance and revives the customer's debt (4). Bank charges lower the balance (1).
+
+  # style: numerical
+  - id: 6a140000-5103-4000-8000-000000000021
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 4
+    stem: "The cash book shows 45,000 debit. The following are not yet in it: dividend collected by the bank 2,000, bank charges 400, a customer's cheque of 3,000 returned unpaid. Also, cheques issued of 12,000 are unpresented and deposits of 9,000 are uncredited. What is the passbook balance?"
+    options:
+      - { id: a, text: "44,600 credit" }
+      - { id: b, text: "43,600 credit" }
+      - { id: c, text: "46,600 credit" }
+      - { id: d, text: "40,600 credit" }
+    correct: c
+    explanation: >-
+      Corrected cash book = 45,000 + 2,000 - 400 - 3,000 = 43,600. Passbook = 43,600 + 12,000 - 9,000 =
+      46,600.
+
+  # style: numerical
+  - id: 6a140000-5103-4000-8000-000000000022
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 4
+    stem: "The passbook shows 75,000 credit. Cheques issued not presented: 18,000. Cheques deposited not credited: 11,000. The bank credited interest of 1,500 and charged 500, neither recorded in the cash book. What was the cash book balance before the missing entries were made?"
+    options:
+      - { id: a, text: "68,000" }
+      - { id: b, text: "67,000" }
+      - { id: c, text: "69,000" }
+      - { id: d, text: "72,000" }
+    correct: b
+    explanation: >-
+      Corrected cash book = 75,000 - 18,000 + 11,000 = 68,000. This already includes the interest and charges,
+      so the balance before recording them is 68,000 - 1,500 + 500 = 67,000.
+
+  # style: numerical
+  - id: 6a140000-5103-4000-8000-000000000023
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 4
+    stem: "The passbook shows an overdraft of 9,000. Cheques issued not presented are 5,000 and cheques deposited not credited are 8,000. What does the cash book show?"
+    options:
+      - { id: a, text: "Overdraft 6,000" }
+      - { id: b, text: "Overdraft 12,000" }
+      - { id: c, text: "Debit balance 6,000" }
+      - { id: d, text: "Overdraft 22,000" }
+    correct: a
+    explanation: >-
+      Passbook = cash book + unpresented - uncredited. With signs: -9,000 = C + 5,000 - 8,000, so C = -9,000 -
+      5,000 + 8,000 = -6,000, an overdraft of 6,000.
+
+  # style: application
+  - id: 6a140000-5103-4000-8000-000000000024
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 4
+    stem: "A cheque of 2,000 received and deposited was entered on the credit side of the bank column. The cash book shows 30,000 debit before correction. What is the corrected balance?"
+    options:
+      - { id: a, text: "32,000" }
+      - { id: b, text: "28,000" }
+      - { id: c, text: "30,000" }
+      - { id: d, text: "34,000" }
+    correct: d
+    explanation: >-
+      The receipt should have been added but was deducted. The swing is 2,000 + 2,000 = 4,000. Corrected
+      balance = 30,000 + 4,000 = 34,000.
+
+  # style: application
+  - id: 6a140000-5103-4000-8000-000000000025
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 4
+    stem: "Which reason explains why the passbook balance does NOT change when the firm issues a cheque on 30 June that is presented on 3 July?"
+    options:
+      - { id: a, text: "The bank has made an error" }
+      - { id: b, text: "The cash book is wrong" }
+      - { id: c, text: "The cheque is a timing difference until it is presented" }
+      - { id: d, text: "The cheque was dishonoured" }
+    correct: c
+    explanation: >-
+      The bank deducts the money only when the cheque is presented. Until then the cash book and passbook
+      differ by the amount of the cheque, and the difference is cleared when the cheque is paid.
+
+  # style: numerical
+  - id: 6a140000-5103-4000-8000-000000000026
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 5
+    stem: "Cash book balance 18,200 debit. Errors: a deposit of 4,800 was entered as 4,080; a cheque issued for 6,500 was entered as 5,600. Unrecorded bank items: bill collected 7,000; insurance debited under standing order 2,100. Cheques issued not presented 5,000; deposits not credited 3,500. What is the passbook balance?"
+    options:
+      - { id: a, text: "22,920 credit" }
+      - { id: b, text: "24,420 credit" }
+      - { id: c, text: "25,320 credit" }
+      - { id: d, text: "19,200 credit" }
+    correct: b
+    explanation: >-
+      Deposit entered 720 too low: +720. Cheque entered 900 too low as a payment, so balance too high: -900.
+      Corrected cash book = 18,200 + 720 - 900 + 7,000 - 2,100 = 22,920. Passbook = 22,920 + 5,000 - 3,500 =
+      24,420.
+
+  # style: numerical
+  - id: 6a140000-5103-4000-8000-000000000027
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 5
+    stem: "The passbook shows 41,500 credit. The bank wrongly debited the account with 1,000 meant for another customer. Cheques issued not presented 7,500; deposits not credited 4,000; interest of 650 credited by the bank not yet in the cash book. What is the cash book balance before entering the interest?"
+    options:
+      - { id: a, text: "38,350" }
+      - { id: b, text: "39,000" }
+      - { id: c, text: "39,650" }
+      - { id: d, text: "37,350" }
+    correct: a
+    explanation: >-
+      Passbook after correcting the bank's error = 41,500 + 1,000 = 42,500. Corrected cash book = 42,500 -
+      7,500 + 4,000 = 39,000. This includes the interest, so before entering it the balance is 39,000 - 650 =
+      38,350.
+
+  # style: numerical
+  - id: 6a140000-5103-4000-8000-000000000028
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 5
+    stem: "The cash book shows an overdraft of 8,000. Bank charges of 200 are not yet recorded. Cheques issued not presented 5,000; deposits not credited 3,000. What does the passbook show?"
+    options:
+      - { id: a, text: "Overdraft 10,200" }
+      - { id: b, text: "Overdraft 8,200" }
+      - { id: c, text: "Credit balance 6,200" }
+      - { id: d, text: "Overdraft 6,200" }
+    correct: d
+    explanation: >-
+      Corrected cash book = -8,000 - 200 = -8,200. Passbook = -8,200 + 5,000 - 3,000 = -6,200, an overdraft of
+      6,200.
+
+  # style: application
+  - id: 6a140000-5103-4000-8000-000000000029
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 2
+    stem: "A cheque received and deposited on 30 June is credited by the bank on 2 July. In the reconciliation at 30 June, this cheque is:"
+    options:
+      - { id: a, text: "A bank error" }
+      - { id: b, text: "A cheque issued but not presented" }
+      - { id: c, text: "A cheque deposited but not yet credited" }
+      - { id: d, text: "A dishonoured cheque" }
+    correct: c
+    explanation: >-
+      The firm entered the receipt on 30 June, but the bank credited it only after that date. It is a timing
+      difference, to be deducted when working from the cash book to the passbook.
+
+  # style: numerical
+  - id: 6a140000-5103-4000-8000-000000000030
+    topic_id: d5619800-5147-73ae-8a8b-fdc98385525d
+    difficulty: 4
+    stem: "The passbook shows 33,000 credit. The bank wrongly credited 2,500 that belongs to another customer. Cheques issued not presented are 4,000 and cheques deposited not credited are 1,500. What is the cash book balance?"
+    options:
+      - { id: a, text: "33,000" }
+      - { id: b, text: "28,000" }
+      - { id: c, text: "30,500" }
+      - { id: d, text: "23,000" }
+    correct: b
+    explanation: >-
+      Passbook corrected for the bank's error = 33,000 - 2,500 = 30,500. Cash book = 30,500 - 4,000 + 1,500 =
+      28,000.
+
+  # ---------------------------------------------------------------------------
+  # Topic 4: Inventories: valuation and cost
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-5104-4000-8000-000000000001
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 1
+    stem: "Which of these cost formulas is NOT permitted by AS 2 for inventories?"
+    options:
+      - { id: a, text: "First-in, first-out" }
+      - { id: b, text: "Weighted average cost" }
+      - { id: c, text: "Specific identification" }
+      - { id: d, text: "Last-in, first-out" }
+    correct: d
+    explanation: >-
+      AS 2 permits FIFO and weighted average for interchangeable items, and specific identification for items
+      that are not interchangeable. LIFO is not permitted.
+
+  # style: direct fact
+  - id: 6a140000-5104-4000-8000-000000000003
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 1
+    stem: "Net realisable value is:"
+    options:
+      - { id: a, text: "Cost plus profit" }
+      - { id: b, text: "Estimated selling price less estimated cost of completion and cost of making the sale" }
+      - { id: c, text: "Purchase price less trade discount" }
+      - { id: d, text: "Replacement cost" }
+    correct: b
+    explanation: >-
+      NRV is what the business expects to get from the sale after deducting the further costs needed to
+      complete and sell the goods.
+
+  # style: direct fact
+  - id: 6a140000-5104-4000-8000-000000000004
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 1
+    stem: "Raw materials, work in progress and finished goods are all:"
+    options:
+      - { id: a, text: "Components of inventories" }
+      - { id: b, text: "Fixed assets" }
+      - { id: c, text: "Current liabilities" }
+      - { id: d, text: "Intangible assets" }
+    correct: a
+    explanation: >-
+      Inventories include materials, partly finished goods and finished goods held for sale, together with
+      stores and spares.
+
+  # style: direct fact
+  - id: 6a140000-5104-4000-8000-000000000005
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 2
+    stem: "Which of these is excluded from the cost of inventories?"
+    options:
+      - { id: a, text: "Freight inwards" }
+      - { id: b, text: "Import duty that cannot be recovered" }
+      - { id: c, text: "Direct labour of production" }
+      - { id: d, text: "Selling expenses" }
+    correct: d
+    explanation: >-
+      Selling costs are incurred after the goods are ready and are charged to profit and loss. The other items
+      are part of bringing the goods to their present location and condition.
+
+  # style: direct fact
+  - id: 6a140000-5104-4000-8000-000000000006
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 2
+    stem: "How are trade discounts treated when finding the cost of purchase?"
+    options:
+      - { id: a, text: "Added to cost" }
+      - { id: b, text: "Ignored" }
+      - { id: c, text: "Deducted from cost" }
+      - { id: d, text: "Shown as income" }
+    correct: c
+    explanation: >-
+      The cost of purchase is the net price after trade discounts and rebates.
+
+  # style: application
+  - id: 6a140000-5104-4000-8000-000000000007
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 2
+    stem: "Prices have been rising throughout the year. Compared with weighted average, FIFO gives:"
+    options:
+      - { id: a, text: "Lower closing stock and lower profit" }
+      - { id: b, text: "Higher closing stock and higher profit" }
+      - { id: c, text: "Higher closing stock and lower profit" }
+      - { id: d, text: "The same closing stock" }
+    correct: b
+    explanation: >-
+      Under FIFO the closing stock consists of the most recent, higher-priced purchases. A higher closing
+      stock lowers the cost of goods sold and raises profit.
+
+  # style: direct fact
+  - id: 6a140000-5104-4000-8000-000000000008
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 2
+    stem: "In a perpetual inventory system:"
+    options:
+      - { id: a, text: "Stock is counted only at the year end" }
+      - { id: b, text: "Every receipt and issue is recorded so the book balance is always known" }
+      - { id: c, text: "Stock is valued at selling price" }
+      - { id: d, text: "Only purchases are recorded" }
+    correct: b
+    explanation: >-
+      A perpetual system keeps a running balance for each item. Physical checks are still made to find losses
+      and errors.
+
+  # style: application
+  - id: 6a140000-5104-4000-8000-000000000009
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 2
+    stem: "Goods costing 25,000 sent on consignment are lying unsold with the consignee. Whose stock are they?"
+    options:
+      - { id: a, text: "The consignee's" }
+      - { id: b, text: "Nobody's" }
+      - { id: c, text: "The customer's" }
+      - { id: d, text: "The consignor's" }
+    correct: d
+    explanation: >-
+      Ownership stays with the consignor until the consignee sells the goods, so they remain stock of the
+      consignor.
+
+  # style: direct fact
+  - id: 6a140000-5104-4000-8000-000000000010
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 2
+    stem: "Freight inwards on goods purchased for resale is:"
+    options:
+      - { id: a, text: "Charged to profit and loss as a selling cost" }
+      - { id: b, text: "Ignored" }
+      - { id: c, text: "Included in the cost of the goods" }
+      - { id: d, text: "Added to closing stock at selling price" }
+    correct: c
+    explanation: >-
+      Carriage paid to bring the goods to the shop is part of the cost of purchase, so it enters cost and, if
+      the goods are unsold, closing stock.
+
+  # style: odd one out
+  - id: 6a140000-5104-4000-8000-000000000011
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 2
+    stem: "Which of these is NOT inventory in the books of a furniture dealer?"
+    options:
+      - { id: a, text: "Finished chairs held for sale" }
+      - { id: b, text: "Delivery van used to carry goods to customers" }
+      - { id: c, text: "Timber waiting to be used" }
+      - { id: d, text: "Packing material in stores" }
+    correct: b
+    explanation: >-
+      The van is a fixed asset used over several years. The other items are goods for sale or materials and
+      stores consumed in the business.
+
+  # style: statement
+  - id: 6a140000-5104-4000-8000-000000000012
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 2
+    stem: "Consider these. (1) Cost and NRV are compared item by item or for groups of similar items. (2) Selling costs form part of the cost of inventories. Which is correct?"
+    options:
+      - { id: a, text: "Only 1" }
+      - { id: b, text: "Only 2" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      The comparison is made item by item, or for similar items, rather than on the grand total. Selling costs
+      are excluded from cost, so only statement 1 is correct.
+
+  # style: numerical
+  - id: 6a140000-5104-4000-8000-000000000013
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 3
+    stem: "Invoice price of goods is 50,000, trade discount is 8%, freight inwards is 1,200 and insurance in transit is 800. What is the cost?"
+    options:
+      - { id: a, text: "46,000" }
+      - { id: b, text: "52,000" }
+      - { id: c, text: "47,200" }
+      - { id: d, text: "48,000" }
+    correct: d
+    explanation: >-
+      Net price = 50,000 - 4,000 = 46,000. Add freight 1,200 and insurance 800 to get 48,000.
+
+  # style: numerical
+  - id: 6a140000-5104-4000-8000-000000000014
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 3
+    stem: "An item has cost 40,000 and net realisable value 46,000. At what value is it shown in closing stock?"
+    options:
+      - { id: a, text: "46,000" }
+      - { id: b, text: "43,000" }
+      - { id: c, text: "40,000" }
+      - { id: d, text: "6,000" }
+    correct: c
+    explanation: >-
+      Stock is shown at the lower of cost and NRV, so 40,000. The expected gain of 6,000 is not taken until
+      the item is sold.
+
+  # style: numerical
+  - id: 6a140000-5104-4000-8000-000000000015
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 3
+    stem: "Goods cost 25,000. They can be sold for 27,000, but 3,000 of selling expenses will be needed. At what value should they be shown?"
+    options:
+      - { id: a, text: "25,000" }
+      - { id: b, text: "24,000" }
+      - { id: c, text: "27,000" }
+      - { id: d, text: "30,000" }
+    correct: b
+    explanation: >-
+      NRV = 27,000 - 3,000 = 24,000. This is lower than cost of 25,000, so the stock is valued at 24,000.
+
+  # style: numerical
+  - id: 6a140000-5104-4000-8000-000000000016
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 3
+    stem: "Stock record: 200 units at 20 and 300 units at 24 were bought in a period, and 400 units were sold. Using the weighted average cost, what is the value of the closing 100 units?"
+    options:
+      - { id: a, text: "2,240" }
+      - { id: b, text: "2,000" }
+      - { id: c, text: "2,400" }
+      - { id: d, text: "2,200" }
+    correct: a
+    explanation: >-
+      Total cost = 200 × 20 + 300 × 24 = 4,000 + 7,200 = 11,200 for 500 units, an average of 22.40. Closing
+      100 units = 100 × 22.40 = 2,240.
+
+  # style: numerical
+  - id: 6a140000-5104-4000-8000-000000000017
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 3
+    stem: "Opening stock is 50 units at 40. Then 100 units were bought at 44 and 80 units were sold. What is the closing stock value under FIFO?"
+    options:
+      - { id: a, text: "3,000" }
+      - { id: b, text: "3,200" }
+      - { id: c, text: "2,800" }
+      - { id: d, text: "3,080" }
+    correct: d
+    explanation: >-
+      The 80 units sold are 50 at 40 and 30 at 44. The remaining 70 units are all at 44, so 70 × 44 = 3,080.
+
+  # style: assertion and reason
+  - id: 6a140000-5104-4000-8000-000000000018
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 3
+    stem: "Assertion (A): Selling expenses are not included in the cost of inventories. Reason (R): They are incurred after the goods are ready for sale and do not bring the goods to their present location and condition. Choose:"
+    options:
+      - { id: a, text: "A and R true, R explains A" }
+      - { id: b, text: "A and R true, R does not explain A" }
+      - { id: c, text: "A true, R false" }
+      - { id: d, text: "A false, R true" }
+    correct: a
+    explanation: >-
+      Cost covers what is spent to bring the goods to their present place and state. Selling expenses come
+      after that, so they are charged to profit and loss. R explains A.
+
+  # style: match the following
+  - id: 6a140000-5104-4000-8000-000000000019
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 3
+    stem: "Match: P FIFO; Q Weighted average; R Specific identification; S LIFO. With: 1 Closing stock at the latest purchase prices; 2 Closing stock at an average rate; 3 Used for goods that are not interchangeable; 4 Not permitted by AS 2."
+    options:
+      - { id: a, text: "P-2, Q-1, R-3, S-4" }
+      - { id: b, text: "P-1, Q-2, R-3, S-4" }
+      - { id: c, text: "P-1, Q-2, R-4, S-3" }
+      - { id: d, text: "P-3, Q-2, R-1, S-4" }
+    correct: b
+    explanation: >-
+      FIFO values stock at the latest prices (1). Weighted average uses an average rate (2). Specific
+      identification suits goods that are not interchangeable (3). LIFO is not permitted (4).
+
+  # style: numerical
+  - id: 6a140000-5104-4000-8000-000000000020
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 3
+    stem: "Stock counted on 27 March was valued at 80,000 at cost. After that, to 31 March, purchases were 12,000 and sales were 20,000 at a profit of 25% on cost. What is the stock at 31 March?"
+    options:
+      - { id: a, text: "76,000" }
+      - { id: b, text: "72,000" }
+      - { id: c, text: "80,000" }
+      - { id: d, text: "68,000" }
+    correct: a
+    explanation: >-
+      Cost of the sales = 20,000 × 100/125 = 16,000. Stock at 31 March = 80,000 + 12,000 - 16,000 = 76,000.
+
+  # style: numerical
+  - id: 6a140000-5104-4000-8000-000000000021
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 4
+    stem: "Stock counted on 6 April was valued at 2,40,000 at cost. From 1 April to 6 April, purchases were 50,000 and sales were 90,000 at a gross profit of 20% on sales. What is the stock at 31 March?"
+    options:
+      - { id: a, text: "2,18,000" }
+      - { id: b, text: "2,64,000" }
+      - { id: c, text: "2,00,000" }
+      - { id: d, text: "2,62,000" }
+    correct: d
+    explanation: >-
+      Cost of the sales = 90,000 × 80% = 72,000. The stock at 31 March is the counted stock plus the cost of
+      goods sold since, less purchases since: 2,40,000 + 72,000 - 50,000 = 2,62,000.
+
+  # style: numerical
+  - id: 6a140000-5104-4000-8000-000000000022
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 4
+    stem: "Three items: A cost 50,000, NRV 45,000; B cost 30,000, NRV 38,000; C cost 20,000, NRV 18,000. What is the total value of the closing stock applying the lower of cost and NRV item by item?"
+    options:
+      - { id: a, text: "1,00,000" }
+      - { id: b, text: "1,01,000" }
+      - { id: c, text: "93,000" }
+      - { id: d, text: "98,000" }
+    correct: c
+    explanation: >-
+      A: 45,000 (NRV lower); B: 30,000 (cost lower); C: 18,000 (NRV lower). Total = 93,000. Comparing the
+      totals (cost 1,00,000 and NRV 1,01,000) would wrongly give 1,00,000.
+
+  # style: numerical
+  - id: 6a140000-5104-4000-8000-000000000023
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 4
+    stem: "For 8,000 units produced, direct materials are 60,000, direct labour 20,000 and variable overheads 10,000. Fixed overheads for the year were 24,000, with normal capacity of 12,000 units. What is the cost of the 8,000 units?"
+    options:
+      - { id: a, text: "1,14,000" }
+      - { id: b, text: "1,06,000" }
+      - { id: c, text: "90,000" }
+      - { id: d, text: "1,20,000" }
+    correct: b
+    explanation: >-
+      Fixed overhead is absorbed on normal capacity: 24,000 / 12,000 = 2 per unit, so 8,000 × 2 = 16,000 goes
+      into cost. Cost = 60,000 + 20,000 + 10,000 + 16,000 = 1,06,000. The unabsorbed 8,000 is charged to
+      profit and loss.
+
+  # style: numerical
+  - id: 6a140000-5104-4000-8000-000000000024
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 4
+    stem: "During a period, 300 units at 40, 500 units at 44 and 200 units at 50 were available, and 650 units were sold. Using weighted average cost, what is the cost of goods sold?"
+    options:
+      - { id: a, text: "28,600" }
+      - { id: b, text: "29,250" }
+      - { id: c, text: "26,000" }
+      - { id: d, text: "30,000" }
+    correct: a
+    explanation: >-
+      Total cost = 12,000 + 22,000 + 10,000 = 44,000 for 1,000 units, so the average is 44. Cost of goods sold
+      = 650 × 44 = 28,600.
+
+  # style: application
+  - id: 6a140000-5104-4000-8000-000000000025
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 4
+    stem: "A trader has goods costing 12,000 with a customer on sale or return. The customer has not yet approved them. How are they treated at the year end?"
+    options:
+      - { id: a, text: "Excluded and treated as a sale" }
+      - { id: b, text: "Included at selling price" }
+      - { id: c, text: "Ignored" }
+      - { id: d, text: "Included in the trader's closing stock at cost" }
+    correct: d
+    explanation: >-
+      Until the customer approves, the sale is not complete, so the goods remain the trader's stock and are
+      valued at cost.
+
+  # style: numerical
+  - id: 6a140000-5104-4000-8000-000000000026
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 5
+    stem: "Opening stock 200 units at 15. Purchases: 300 units at 16, then 400 units at 18. Sales: 350 units, then 300 units. NRV per unit at year end is 16. Using FIFO, at what value is the closing stock shown?"
+    options:
+      - { id: a, text: "4,500" }
+      - { id: b, text: "3,750" }
+      - { id: c, text: "4,000" }
+      - { id: d, text: "4,200" }
+    correct: c
+    explanation: >-
+      Units sold = 650, taken from 200 at 15, 300 at 16 and 150 at 18. The remaining 250 units are all at 18,
+      costing 4,500. NRV is 250 × 16 = 4,000, which is lower, so the stock is shown at 4,000.
+
+  # style: numerical
+  - id: 6a140000-5104-4000-8000-000000000027
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 5
+    stem: "Stock counted on 20 April was 3,60,000 at cost. From 1 to 20 April: purchases 80,000, of which 5,000 were returned to suppliers; sales 1,50,000, of which 6,000 were returned by customers. Goods are sold at a profit of 25% on cost. What is the stock at 31 March?"
+    options:
+      - { id: a, text: "3,25,200" }
+      - { id: b, text: "4,00,200" }
+      - { id: c, text: "3,19,800" }
+      - { id: d, text: "4,12,000" }
+    correct: b
+    explanation: >-
+      Net sales = 1,50,000 - 6,000 = 1,44,000, and cost = 1,44,000 × 100/125 = 1,15,200. Net purchases =
+      80,000 - 5,000 = 75,000. Stock at 31 March = 3,60,000 + 1,15,200 - 75,000 = 4,00,200.
+
+  # style: numerical
+  - id: 6a140000-5104-4000-8000-000000000028
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 5
+    stem: "Lot X cost 90,000; it needs repairs of 6,000 and can then be sold for 1,00,000 with selling costs of 5,000. Lot Y cost 40,000 and its NRV is 44,000. What is the total closing stock value?"
+    options:
+      - { id: a, text: "1,29,000" }
+      - { id: b, text: "1,30,000" }
+      - { id: c, text: "1,34,000" }
+      - { id: d, text: "1,24,000" }
+    correct: a
+    explanation: >-
+      NRV of lot X = 1,00,000 - 6,000 - 5,000 = 89,000, lower than the cost of 90,000, so X is shown at
+      89,000. Lot Y is shown at its cost of 40,000. Total = 1,29,000.
+
+  # style: direct fact
+  - id: 6a140000-5104-4000-8000-000000000029
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 2
+    stem: "Stores and spares held for use in production are:"
+    options:
+      - { id: a, text: "Fixed assets" }
+      - { id: b, text: "Prepaid expenses" }
+      - { id: c, text: "Investments" }
+      - { id: d, text: "Part of inventories" }
+    correct: d
+    explanation: >-
+      AS 2 includes materials and supplies to be consumed in production as inventories, since they are used up
+      within the operating cycle.
+
+  # style: numerical
+  - id: 6a140000-5104-4000-8000-000000000030
+    topic_id: be81d3a1-c431-75db-8f91-4a9a4ff3164f
+    difficulty: 4
+    stem: "An item cost 18,000 to make so far and could be sold for 20,000. Another 1,500 must be spent to complete it and 1,000 to sell it. At what value should it be shown in closing stock?"
+    options:
+      - { id: a, text: "18,000" }
+      - { id: b, text: "20,000" }
+      - { id: c, text: "17,500" }
+      - { id: d, text: "19,000" }
+    correct: c
+    explanation: >-
+      NRV = 20,000 - 1,500 - 1,000 = 17,500. This is lower than the cost of 18,000, so the item is shown at
+      17,500.
+
+  # ---------------------------------------------------------------------------
+  # Topic 5: Depreciation and Amortisation
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-5105-4000-8000-000000000002
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 1
+    stem: "The term amortisation is used for writing off the cost of:"
+    options:
+      - { id: a, text: "Tangible assets" }
+      - { id: b, text: "Current assets" }
+      - { id: c, text: "Land" }
+      - { id: d, text: "Intangible assets" }
+    correct: d
+    explanation: >-
+      Amortisation is the word used for the gradual write-off of intangible assets such as patents and
+      licences. For tangible assets we say depreciation.
+
+  # style: direct fact
+  - id: 6a140000-5105-4000-8000-000000000003
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 1
+    stem: "Which asset is normally NOT depreciated?"
+    options:
+      - { id: a, text: "Machinery" }
+      - { id: b, text: "Furniture" }
+      - { id: c, text: "Land" }
+      - { id: d, text: "Motor van" }
+    correct: c
+    explanation: >-
+      Land has an unlimited life, so it is not depreciated. Machinery, furniture and vehicles wear out and are
+      depreciated.
+
+  # style: direct fact
+  - id: 6a140000-5105-4000-8000-000000000004
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 1
+    stem: "In the straight-line method, annual depreciation is:"
+    options:
+      - { id: a, text: "Cost divided by life" }
+      - { id: b, text: "Cost less residual value, divided by useful life" }
+      - { id: c, text: "A fixed percentage of the opening book value" }
+      - { id: d, text: "Residual value divided by life" }
+    correct: b
+    explanation: >-
+      The residual value is not consumed, so it is deducted before dividing by the useful life.
+
+  # style: direct fact
+  - id: 6a140000-5105-4000-8000-000000000005
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 2
+    stem: "Depreciation is a:"
+    options:
+      - { id: a, text: "Non-cash expense" }
+      - { id: b, text: "Cash outflow" }
+      - { id: c, text: "Capital receipt" }
+      - { id: d, text: "Contingent liability" }
+    correct: a
+    explanation: >-
+      When depreciation is charged no money leaves the business. It only spreads a cost that was paid earlier.
+
+  # style: direct fact
+  - id: 6a140000-5105-4000-8000-000000000006
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 2
+    stem: "Which of these is an intangible asset?"
+    options:
+      - { id: a, text: "Plant" }
+      - { id: b, text: "Building" }
+      - { id: c, text: "Stock" }
+      - { id: d, text: "Patent" }
+    correct: d
+    explanation: >-
+      A patent has no physical form, so it is intangible. Plant and buildings are tangible, and stock is a
+      current asset.
+
+  # style: direct fact
+  - id: 6a140000-5105-4000-8000-000000000007
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 2
+    stem: "In the written down value method, the percentage is applied on:"
+    options:
+      - { id: a, text: "Original cost every year" }
+      - { id: b, text: "Closing stock" }
+      - { id: c, text: "Opening book value of each year" }
+      - { id: d, text: "Residual value" }
+    correct: c
+    explanation: >-
+      Each year's charge is the fixed percentage of the book value at the start of that year, so the charge
+      reduces from year to year.
+
+  # style: direct fact
+  - id: 6a140000-5105-4000-8000-000000000008
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 2
+    stem: "When depreciation is charged without a provision account, the entry is:"
+    options:
+      - { id: a, text: "Asset A/c Dr, To Depreciation A/c" }
+      - { id: b, text: "Depreciation A/c Dr, To Asset A/c" }
+      - { id: c, text: "Depreciation A/c Dr, To Cash A/c" }
+      - { id: d, text: "Cash A/c Dr, To Depreciation A/c" }
+    correct: b
+    explanation: >-
+      The expense account is debited and the asset account is credited, so the asset appears at its reduced
+      value. No cash is involved.
+
+  # style: direct fact
+  - id: 6a140000-5105-4000-8000-000000000009
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 2
+    stem: "Under the straight-line method, the depreciation charge each year is:"
+    options:
+      - { id: a, text: "Equal" }
+      - { id: b, text: "Falling" }
+      - { id: c, text: "Rising" }
+      - { id: d, text: "Zero in the last year" }
+    correct: a
+    explanation: >-
+      The same amount, (cost - residual value) / life, is charged every year of the asset's life.
+
+  # style: odd one out
+  - id: 6a140000-5105-4000-8000-000000000010
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 2
+    stem: "Which of these is NOT a factor in working out depreciation?"
+    options:
+      - { id: a, text: "Cost of the asset" }
+      - { id: b, text: "Estimated useful life" }
+      - { id: c, text: "Estimated residual value" }
+      - { id: d, text: "Current market price of the owner's shares" }
+    correct: d
+    explanation: >-
+      Depreciation depends on cost, useful life and residual value. The market price of the owner's shares has
+      no link with the asset.
+
+  # style: statement
+  - id: 6a140000-5105-4000-8000-000000000011
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 2
+    stem: "Consider these. (1) Depreciation is charged on land. (2) A change in the estimated useful life is a change in an accounting estimate. Which is correct?"
+    options:
+      - { id: a, text: "Only 1" }
+      - { id: b, text: "Only 2" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      Land has unlimited life and is not depreciated. A change in useful life is an estimate change. Only
+      statement 2 is correct.
+
+  # style: application
+  - id: 6a140000-5105-4000-8000-000000000012
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 2
+    stem: "An asset with a book value of 36,000 is sold for 40,000. The result is:"
+    options:
+      - { id: a, text: "Loss of 4,000" }
+      - { id: b, text: "Profit of 4,000" }
+      - { id: c, text: "Profit of 40,000" }
+      - { id: d, text: "Loss of 36,000" }
+    correct: b
+    explanation: >-
+      Sale price is higher than book value by 4,000, so there is a profit of 4,000 on the sale.
+
+  # style: numerical
+  - id: 6a140000-5105-4000-8000-000000000013
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 3
+    stem: "A machine costs 2,40,000, has an estimated residual value of 40,000 and a life of 10 years. What is the annual straight-line depreciation?"
+    options:
+      - { id: a, text: "20,000" }
+      - { id: b, text: "24,000" }
+      - { id: c, text: "16,000" }
+      - { id: d, text: "4,000" }
+    correct: a
+    explanation: >-
+      Depreciable amount = 2,40,000 - 40,000 = 2,00,000. Annual depreciation = 2,00,000 / 10 = 20,000.
+
+  # style: numerical
+  - id: 6a140000-5105-4000-8000-000000000014
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 3
+    stem: "An asset costing 50,000 is depreciated at 10% on WDV. What is the depreciation for the second year?"
+    options:
+      - { id: a, text: "5,000" }
+      - { id: b, text: "4,000" }
+      - { id: c, text: "5,500" }
+      - { id: d, text: "4,500" }
+    correct: d
+    explanation: >-
+      Year 1: 10% of 50,000 = 5,000, leaving 45,000. Year 2: 10% of 45,000 = 4,500.
+
+  # style: numerical
+  - id: 6a140000-5105-4000-8000-000000000015
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 3
+    stem: "A machine of 2,40,000 was bought on 1 July. It is depreciated at 10% a year on cost by the straight-line method. The year ends on 31 March. What is the depreciation for the first year?"
+    options:
+      - { id: a, text: "24,000" }
+      - { id: b, text: "12,000" }
+      - { id: c, text: "18,000" }
+      - { id: d, text: "6,000" }
+    correct: c
+    explanation: >-
+      The machine is used for 9 months. Depreciation = 2,40,000 × 10% × 9/12 = 18,000.
+
+  # style: numerical
+  - id: 6a140000-5105-4000-8000-000000000016
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 3
+    stem: "A patent bought for 4,50,000 has a useful life of 9 years. What is the annual amortisation by the straight-line method?"
+    options:
+      - { id: a, text: "45,000" }
+      - { id: b, text: "50,000" }
+      - { id: c, text: "40,500" }
+      - { id: d, text: "4,50,000" }
+    correct: b
+    explanation: >-
+      With no residual value, amortisation = 4,50,000 / 9 = 50,000 per year.
+
+  # style: numerical
+  - id: 6a140000-5105-4000-8000-000000000017
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 3
+    stem: "An asset costing 1,00,000 is depreciated at 20% on WDV. What is the book value at the end of the third year?"
+    options:
+      - { id: a, text: "51,200" }
+      - { id: b, text: "40,000" }
+      - { id: c, text: "60,000" }
+      - { id: d, text: "48,800" }
+    correct: a
+    explanation: >-
+      Year 1: 20,000, balance 80,000. Year 2: 16,000, balance 64,000. Year 3: 12,800, balance 51,200.
+
+  # style: assertion and reason
+  - id: 6a140000-5105-4000-8000-000000000018
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 3
+    stem: "Assertion (A): Charging depreciation does not reduce the cash balance. Reason (R): It is a book entry that spreads a cost already paid in an earlier period. Choose:"
+    options:
+      - { id: a, text: "A and R true, R explains A" }
+      - { id: b, text: "A and R true, R does not explain A" }
+      - { id: c, text: "A true, R false" }
+      - { id: d, text: "A false, R true" }
+    correct: a
+    explanation: >-
+      The cash was paid when the asset was bought. Depreciation only distributes that cost to the years of
+      use, so no cash leaves the business when it is charged.
+
+  # style: match the following
+  - id: 6a140000-5105-4000-8000-000000000019
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 3
+    stem: "Match: P Straight-line; Q Written down value; R Amortisation; S Depletion. With: 1 Fixed percentage of opening book value; 2 Equal charge each year; 3 Write-off of intangible assets; 4 Write-off of wasting assets like mines."
+    options:
+      - { id: a, text: "P-1, Q-2, R-3, S-4" }
+      - { id: b, text: "P-2, Q-1, R-4, S-3" }
+      - { id: c, text: "P-2, Q-1, R-3, S-4" }
+      - { id: d, text: "P-3, Q-1, R-2, S-4" }
+    correct: c
+    explanation: >-
+      Straight-line gives an equal charge (2). WDV applies a percentage to the opening book value (1).
+      Amortisation applies to intangibles (3). Depletion applies to wasting assets (4).
+
+  # style: numerical
+  - id: 6a140000-5105-4000-8000-000000000020
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 3
+    stem: "An asset bought for 1,00,000 is depreciated at 10% on cost. After 3 years the book value is sold for 65,000. What is the result of the sale?"
+    options:
+      - { id: a, text: "Profit of 5,000" }
+      - { id: b, text: "Loss of 5,000" }
+      - { id: c, text: "Loss of 35,000" }
+      - { id: d, text: "Nil" }
+    correct: b
+    explanation: >-
+      Depreciation for 3 years = 30,000, so the book value is 70,000. Sale price 65,000 is lower, so the loss
+      is 5,000.
+
+  # style: numerical
+  - id: 6a140000-5105-4000-8000-000000000021
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 4
+    stem: "A machine costing 1,00,000 was bought on 1 April of year 1 and depreciated at 10% on cost (SLM). It is sold on 1 October of year 3 for 72,000. What is the result of the sale?"
+    options:
+      - { id: a, text: "Loss of 3,000" }
+      - { id: b, text: "Profit of 3,000" }
+      - { id: c, text: "Loss of 8,000" }
+      - { id: d, text: "Profit of 2,000" }
+    correct: a
+    explanation: >-
+      Depreciation: year 1, 10,000; year 2, 10,000; year 3 up to 1 October (6 months), 5,000. Total 25,000, so
+      the book value is 75,000. Sale at 72,000 gives a loss of 3,000.
+
+  # style: numerical
+  - id: 6a140000-5105-4000-8000-000000000022
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 4
+    stem: "A machine costing 5,00,000 is depreciated at 15% on WDV. What is the book value at the end of the second year?"
+    options:
+      - { id: a, text: "3,75,000" }
+      - { id: b, text: "4,25,000" }
+      - { id: c, text: "3,50,000" }
+      - { id: d, text: "3,61,250" }
+    correct: d
+    explanation: >-
+      Year 1: 15% of 5,00,000 = 75,000, balance 4,25,000. Year 2: 15% of 4,25,000 = 63,750, balance 3,61,250.
+
+  # style: numerical
+  - id: 6a140000-5105-4000-8000-000000000023
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 4
+    stem: "A machine of 2,00,000 with no residual value and a 10-year life has been depreciated by SLM for 5 years. The remaining life is now estimated at 4 years. What is the annual depreciation from now on?"
+    options:
+      - { id: a, text: "20,000" }
+      - { id: b, text: "50,000" }
+      - { id: c, text: "25,000" }
+      - { id: d, text: "33,333" }
+    correct: c
+    explanation: >-
+      Book value after 5 years = 2,00,000 - 1,00,000 = 1,00,000. Spread over the remaining 4 years gives
+      25,000 a year. The earlier years are not changed because this is a change in estimate.
+
+  # style: application
+  - id: 6a140000-5105-4000-8000-000000000024
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 4
+    stem: "A firm buys an old machine for 50,000, spends 10,000 on repairs before it can be used and 5,000 on installation, and 3,000 on repairs in the second year. It uses 12% SLM on cost with no residual value. What is the annual depreciation?"
+    options:
+      - { id: a, text: "7,200" }
+      - { id: b, text: "7,800" }
+      - { id: c, text: "8,160" }
+      - { id: d, text: "6,000" }
+    correct: b
+    explanation: >-
+      The cost for depreciation is 50,000 + 10,000 + 5,000 = 65,000, because costs to get the asset ready for
+      use are capitalised. Depreciation = 65,000 × 12% = 7,800. Later repairs of 3,000 are revenue.
+
+  # style: numerical
+  - id: 6a140000-5105-4000-8000-000000000025
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 4
+    stem: "A firm uses the provision for depreciation method. Machinery cost 6,00,000 is depreciated at 60,000 a year. What is the net book value after 3 years?"
+    options:
+      - { id: a, text: "4,20,000" }
+      - { id: b, text: "4,80,000" }
+      - { id: c, text: "3,60,000" }
+      - { id: d, text: "1,80,000" }
+    correct: a
+    explanation: >-
+      The machinery stays at cost of 6,00,000 and the provision is 1,80,000 after three years. Net = 6,00,000
+      - 1,80,000 = 4,20,000.
+
+  # style: numerical
+  - id: 6a140000-5105-4000-8000-000000000026
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 5
+    stem: "A firm bought a machine for 4,00,000 on 1 April of year 1 and another for 1,00,000 on 1 October of year 2. It charges depreciation at 10% on WDV, and the year ends on 31 March. What is the total depreciation for year 2?"
+    options:
+      - { id: a, text: "40,000" }
+      - { id: b, text: "36,000" }
+      - { id: c, text: "45,000" }
+      - { id: d, text: "41,000" }
+    correct: d
+    explanation: >-
+      Year 1 depreciation on the first machine = 40,000, so its book value is 3,60,000. Year 2: 10% of
+      3,60,000 = 36,000. The new machine is used for 6 months: 1,00,000 × 10% × 6/12 = 5,000. Total = 41,000.
+
+  # style: numerical
+  - id: 6a140000-5105-4000-8000-000000000027
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 5
+    stem: "A machine costing 1,20,000 was bought on 1 April of year 1 and depreciated at 10% on cost (SLM). It is sold on 30 September of year 3 for 80,000. What is the result of the sale?"
+    options:
+      - { id: a, text: "Loss of 4,000" }
+      - { id: b, text: "Profit of 20,000" }
+      - { id: c, text: "Loss of 10,000" }
+      - { id: d, text: "Loss of 40,000" }
+    correct: c
+    explanation: >-
+      Depreciation: 12,000 + 12,000 + 6,000 (6 months of year 3) = 30,000. Book value = 90,000. Sale price
+      80,000 gives a loss of 10,000.
+
+  # style: numerical
+  - id: 6a140000-5105-4000-8000-000000000028
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 5
+    stem: "A machine costing 1,20,000 was bought on 1 April of year 1 and depreciated for two years by SLM at 10% on cost. At the end of year 2, the firm changes to the WDV method at 25% with effect from the date of purchase. What additional depreciation is charged in the year of change?"
+    options:
+      - { id: a, text: "52,500" }
+      - { id: b, text: "28,500" }
+      - { id: c, text: "22,500" }
+      - { id: d, text: "30,000" }
+    correct: b
+    explanation: >-
+      SLM charged = 12,000 + 12,000 = 24,000. WDV would have charged 25% of 1,20,000 = 30,000, then 25% of
+      90,000 = 22,500, a total of 52,500. Additional depreciation = 52,500 - 24,000 = 28,500, adjusted in the
+      year of change.
+
+  # style: direct fact
+  - id: 6a140000-5105-4000-8000-000000000029
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 2
+    stem: "Residual value of an asset means:"
+    options:
+      - { id: a, text: "The estimated amount recoverable at the end of its useful life" }
+      - { id: b, text: "The cost of the asset" }
+      - { id: c, text: "The market value today" }
+      - { id: d, text: "The amount of depreciation already charged" }
+    correct: a
+    explanation: >-
+      Residual or scrap value is what the business expects to get when it disposes of the asset at the end of
+      its life. It is deducted in the straight-line formula.
+
+  # style: numerical
+  - id: 6a140000-5105-4000-8000-000000000030
+    topic_id: d666929b-1511-72a3-80be-8d8ca907649d
+    difficulty: 4
+    stem: "A machine of 1,20,000 was bought on 1 January. Depreciation is 20% on WDV and the year ends on 31 March. What is the depreciation for the second year?"
+    options:
+      - { id: a, text: "24,000" }
+      - { id: b, text: "23,400" }
+      - { id: c, text: "18,000" }
+      - { id: d, text: "22,800" }
+    correct: d
+    explanation: >-
+      First year, 3 months: 1,20,000 × 20% × 3/12 = 6,000, leaving 1,14,000. Second year: 20% of 1,14,000 =
+      22,800.
+
+  # ---------------------------------------------------------------------------
+  # Topic 6: Bills of Exchange and Promissory Notes
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-5106-4000-8000-000000000001
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 1
+    stem: "A promissory note is:"
+    options:
+      - { id: a, text: "An order to pay money" }
+      - { id: b, text: "An unconditional written promise to pay a fixed sum" }
+      - { id: c, text: "A receipt for money paid" }
+      - { id: d, text: "A guarantee for a loan" }
+    correct: b
+    explanation: >-
+      A promissory note contains an unconditional promise, signed by the maker, to pay a certain sum. An order
+      to pay is a bill of exchange.
+
+  # style: direct fact
+  - id: 6a140000-5106-4000-8000-000000000002
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 1
+    stem: "A bill of exchange contains:"
+    options:
+      - { id: a, text: "An unconditional order to pay a certain sum" }
+      - { id: b, text: "A promise to pay" }
+      - { id: c, text: "A request for credit" }
+      - { id: d, text: "A conditional order" }
+    correct: a
+    explanation: >-
+      A bill of exchange is a written order, signed by the drawer, directing the drawee to pay a fixed sum. It
+      must be unconditional.
+
+  # style: direct fact
+  - id: 6a140000-5106-4000-8000-000000000005
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 2
+    stem: "How many days of grace are allowed for a bill payable after a fixed period?"
+    options:
+      - { id: a, text: "None" }
+      - { id: b, text: "Two" }
+      - { id: c, text: "Three" }
+      - { id: d, text: "Five" }
+    correct: c
+    explanation: >-
+      Three days of grace are added to the stated period to find the legal due date.
+
+  # style: application
+  - id: 6a140000-5106-4000-8000-000000000006
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 2
+    stem: "Ramesh accepts a bill drawn on him by Suresh. In Ramesh's books, the bill is recorded as:"
+    options:
+      - { id: a, text: "Bills payable" }
+      - { id: b, text: "Bills receivable" }
+      - { id: c, text: "Sundry debtor" }
+      - { id: d, text: "Sales" }
+    correct: a
+    explanation: >-
+      Ramesh will have to pay it on the due date, so it is a liability of Ramesh and appears as Bills payable.
+      In Suresh's books it is Bills receivable.
+
+  # style: direct fact
+  - id: 6a140000-5106-4000-8000-000000000007
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 2
+    stem: "In the drawer's books, acceptance of a bill by the debtor is recorded as:"
+    options:
+      - { id: a, text: "Debtor Dr, To Bills receivable A/c" }
+      - { id: b, text: "Bank A/c Dr, To Bills receivable" }
+      - { id: c, text: "Bills payable Dr, To Debtor" }
+      - { id: d, text: "Bills receivable A/c Dr, To Debtor" }
+    correct: d
+    explanation: >-
+      The drawer now holds a bill, an asset, so Bills receivable is debited. The debtor's account is credited,
+      since his debt is now represented by the bill.
+
+  # style: direct fact
+  - id: 6a140000-5106-4000-8000-000000000008
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 2
+    stem: "Discounting a bill means:"
+    options:
+      - { id: a, text: "Cancelling the bill" }
+      - { id: b, text: "Passing the bill to a creditor" }
+      - { id: c, text: "Getting cash from the bank before the due date by paying a charge" }
+      - { id: d, text: "Renewing the bill" }
+    correct: c
+    explanation: >-
+      The holder sells the bill to a bank for less than its face value and receives the cash early. The
+      difference is the discount.
+
+  # style: direct fact
+  - id: 6a140000-5106-4000-8000-000000000009
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 2
+    stem: "For a bill payable at sight, the days of grace are:"
+    options:
+      - { id: a, text: "Three" }
+      - { id: b, text: "Two" }
+      - { id: c, text: "None" }
+      - { id: d, text: "One" }
+    correct: c
+    explanation: >-
+      A bill payable at sight or on demand falls due as soon as it is presented. No days of grace are added.
+
+  # style: direct fact
+  - id: 6a140000-5106-4000-8000-000000000010
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 2
+    stem: "Which instrument needs acceptance by the person who is to pay?"
+    options:
+      - { id: a, text: "Promissory note" }
+      - { id: b, text: "Bill of exchange" }
+      - { id: c, text: "Both" }
+      - { id: d, text: "Neither" }
+    correct: b
+    explanation: >-
+      A bill is an order, so the drawee must accept it by signing. A promissory note is made by the person who
+      is to pay, so acceptance is not needed.
+
+  # style: direct fact
+  - id: 6a140000-5106-4000-8000-000000000011
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 2
+    stem: "Retirement of a bill means:"
+    options:
+      - { id: a, text: "Cancellation by the drawer" }
+      - { id: b, text: "Renewal of the bill" }
+      - { id: c, text: "Dishonour of the bill" }
+      - { id: d, text: "Payment before the due date" }
+    correct: d
+    explanation: >-
+      Retiring a bill means the acceptor pays it before the due date, and a rebate is usually allowed for the
+      earlier payment.
+
+  # style: statement
+  - id: 6a140000-5106-4000-8000-000000000012
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 2
+    stem: "Consider these. (1) The maker of a promissory note is primarily liable to pay. (2) A bill of exchange has only two parties. Which is correct?"
+    options:
+      - { id: a, text: "Only 1" }
+      - { id: b, text: "Only 2" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      The maker of a note makes the promise, so the liability is primarily his. A bill has three parties:
+      drawer, drawee and payee, though drawer and payee may be the same person. Only statement 1 is correct.
+
+  # style: numerical
+  - id: 6a140000-5106-4000-8000-000000000013
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 3
+    stem: "A bill dated 12 March is payable 2 months after date. What is the legal due date?"
+    options:
+      - { id: a, text: "12 May" }
+      - { id: b, text: "15 May" }
+      - { id: c, text: "14 May" }
+      - { id: d, text: "13 May" }
+    correct: b
+    explanation: >-
+      Two months after 12 March is 12 May. Adding 3 days of grace gives 15 May.
+
+  # style: numerical
+  - id: 6a140000-5106-4000-8000-000000000014
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 3
+    stem: "A bill dated 5 February is payable 60 days after date (not a leap year). What is the legal due date?"
+    options:
+      - { id: a, text: "9 April" }
+      - { id: b, text: "6 April" }
+      - { id: c, text: "8 April" }
+      - { id: d, text: "10 April" }
+    correct: a
+    explanation: >-
+      Counting from 6 February: 23 days to 28 February, 31 days in March (54), and 6 days in April (60) gives
+      6 April. With 3 days of grace the legal due date is 9 April.
+
+  # style: numerical
+  - id: 6a140000-5106-4000-8000-000000000015
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 3
+    stem: "A bill of 30,000 is discounted with a bank 3 months before the due date at 10% a year. How much cash does the holder receive?"
+    options:
+      - { id: a, text: "27,000" }
+      - { id: b, text: "30,000" }
+      - { id: c, text: "28,500" }
+      - { id: d, text: "29,250" }
+    correct: d
+    explanation: >-
+      Discount = 30,000 × 10% × 3/12 = 750. Cash received = 30,000 - 750 = 29,250.
+
+  # style: application
+  - id: 6a140000-5106-4000-8000-000000000016
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 3
+    stem: "A bill of 12,000 discounted by the drawer is dishonoured, and the bank charges noting expenses of 100. What is debited to the drawee's account?"
+    options:
+      - { id: a, text: "12,000" }
+      - { id: b, text: "100" }
+      - { id: c, text: "12,100" }
+      - { id: d, text: "11,900" }
+    correct: c
+    explanation: >-
+      The bank recovers the amount of the bill plus the noting charges from the drawer, who now charges the
+      drawee for the total of 12,100.
+
+  # style: application
+  - id: 6a140000-5106-4000-8000-000000000017
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 3
+    stem: "A holds a bill of 8,000 accepted by B, and passes it to C in settlement of a debt of 8,000. The entry in A's books is:"
+    options:
+      - { id: a, text: "Bank Dr 8,000, To Bills receivable 8,000" }
+      - { id: b, text: "C Dr 8,000, To Bills receivable 8,000" }
+      - { id: c, text: "Bills receivable Dr 8,000, To C 8,000" }
+      - { id: d, text: "C Dr 8,000, To B 8,000" }
+    correct: b
+    explanation: >-
+      By endorsing the bill, A pays his debt to C. C is debited, and Bills receivable is credited because A no
+      longer holds the bill.
+
+  # style: assertion and reason
+  - id: 6a140000-5106-4000-8000-000000000018
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 3
+    stem: "Assertion (A): When a discounted bill is dishonoured, the drawer debits the drawee. Reason (R): The bank recovers the amount from the drawer, whose claim on the drawee revives. Choose:"
+    options:
+      - { id: a, text: "A and R true, R explains A" }
+      - { id: b, text: "A and R true, R does not explain A" }
+      - { id: c, text: "A true, R false" }
+      - { id: d, text: "A false, R true" }
+    correct: a
+    explanation: >-
+      Discounting only gives early cash. If the acceptor fails to pay, the bank turns to the holder who
+      discounted it, and that holder then claims the amount from the drawee.
+
+  # style: match the following
+  - id: 6a140000-5106-4000-8000-000000000019
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 3
+    stem: "Match: P Drawer; Q Drawee; R Payee; S Maker of a note. With: 1 The person to whom money is to be paid; 2 The person who gives the order; 3 The person who is ordered to pay; 4 The person who promises to pay."
+    options:
+      - { id: a, text: "P-3, Q-2, R-1, S-4" }
+      - { id: b, text: "P-2, Q-1, R-3, S-4" }
+      - { id: c, text: "P-1, Q-3, R-2, S-4" }
+      - { id: d, text: "P-2, Q-3, R-1, S-4" }
+    correct: d
+    explanation: >-
+      The drawer gives the order (2), the drawee is ordered to pay (3), the payee receives the money (1) and
+      the maker of a note promises to pay (4).
+
+  # style: numerical
+  - id: 6a140000-5106-4000-8000-000000000020
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 3
+    stem: "A bill of 24,000 is retired 3 months before the due date, and a rebate is allowed at 8% a year. How much does the drawee pay?"
+    options:
+      - { id: a, text: "23,040" }
+      - { id: b, text: "24,480" }
+      - { id: c, text: "23,520" }
+      - { id: d, text: "24,000" }
+    correct: c
+    explanation: >-
+      Rebate = 24,000 × 8% × 3/12 = 480. The drawee pays 24,000 - 480 = 23,520.
+
+  # style: numerical
+  - id: 6a140000-5106-4000-8000-000000000021
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 4
+    stem: "A bill of 20,000 is renewed. Interest at 12% a year for 3 months on the old bill is added to the new bill. What is the amount of the new bill?"
+    options:
+      - { id: a, text: "20,000" }
+      - { id: b, text: "20,600" }
+      - { id: c, text: "22,400" }
+      - { id: d, text: "20,060" }
+    correct: b
+    explanation: >-
+      Interest = 20,000 × 12% × 3/12 = 600. The new bill is 20,000 + 600 = 20,600.
+
+  # style: statement
+  - id: 6a140000-5106-4000-8000-000000000022
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 4
+    stem: "Consider these on accommodation bills. (1) There is no trade transaction behind the bill. (2) The discount is always borne by the drawer alone. Which is correct?"
+    options:
+      - { id: a, text: "Only 1" }
+      - { id: b, text: "Only 2" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      An accommodation bill is drawn only to raise money. The discount is shared between the two parties in
+      the agreed ratio, so statement 2 is wrong.
+
+  # style: numerical
+  - id: 6a140000-5106-4000-8000-000000000023
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 4
+    stem: "A bill of 50,000 is discounted with 4 months to run at 9% a year, and it is later dishonoured with noting charges of 200. What is the net cash received on discounting, and what is the amount debited to the drawee on dishonour?"
+    options:
+      - { id: a, text: "47,000 and 50,200" }
+      - { id: b, text: "48,500 and 50,000" }
+      - { id: c, text: "48,800 and 50,200" }
+      - { id: d, text: "48,500 and 50,200" }
+    correct: d
+    explanation: >-
+      Discount = 50,000 × 9% × 4/12 = 1,500, so cash received is 48,500. On dishonour the drawer owes the bank
+      50,000 + 200 = 50,200, and debits the drawee with the same.
+
+  # style: numerical
+  - id: 6a140000-5106-4000-8000-000000000024
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 4
+    stem: "A bill is dated 31 December and is payable 2 months after date (not a leap year). What is the legal due date?"
+    options:
+      - { id: a, text: "28 February" }
+      - { id: b, text: "2 March" }
+      - { id: c, text: "3 March" }
+      - { id: d, text: "1 March" }
+    correct: c
+    explanation: >-
+      Two months after 31 December would be 31 February, which does not exist, so the last day of February (28
+      February) is used. Adding 3 days of grace gives 3 March.
+
+  # style: numerical
+  - id: 6a140000-5106-4000-8000-000000000025
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 4
+    stem: "A bill is drawn payable 45 days after sight and is accepted on 10 August. What is the legal due date?"
+    options:
+      - { id: a, text: "24 September" }
+      - { id: b, text: "27 September" }
+      - { id: c, text: "26 September" }
+      - { id: d, text: "25 September" }
+    correct: b
+    explanation: >-
+      Counting from 11 August: 21 days to 31 August, and 24 days in September gives 45, so 24 September. With
+      3 days of grace the legal due date is 27 September.
+
+  # style: application
+  - id: 6a140000-5106-4000-8000-000000000026
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 4
+    stem: "A drawee retires a bill of 8,000 early and gets a rebate of 80. The entry in the drawee's books is:"
+    options:
+      - { id: a, text: "Bills payable Dr 8,000, To Bank 7,920, To Discount received 80" }
+      - { id: b, text: "Bills payable Dr 8,000, To Bank 8,000" }
+      - { id: c, text: "Bills payable Dr 7,920, To Bank 7,920" }
+      - { id: d, text: "Bank Dr 7,920, Discount allowed Dr 80, To Bills payable 8,000" }
+    correct: a
+    explanation: >-
+      The liability of 8,000 is cleared, 7,920 is paid in cash, and the 80 rebate is a gain to the drawee,
+      credited to discount received.
+
+  # style: numerical
+  - id: 6a140000-5106-4000-8000-000000000027
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 5
+    stem: "A bill of 60,000 discounted by the drawer is dishonoured, and noting charges are 500. The drawee pays 30,000 in cash and accepts a new bill for the balance plus interest at 6% a year for 2 months on the balance. What is the amount of the new bill?"
+    options:
+      - { id: a, text: "30,500" }
+      - { id: b, text: "31,000" }
+      - { id: c, text: "30,305" }
+      - { id: d, text: "30,805" }
+    correct: d
+    explanation: >-
+      Amount due from the drawee = 60,000 + 500 = 60,500. After the cash payment, the balance is 30,500.
+      Interest = 30,500 × 6% × 2/12 = 305. New bill = 30,500 + 305 = 30,805.
+
+  # style: numerical
+  - id: 6a140000-5106-4000-8000-000000000028
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 5
+    stem: "A draws an accommodation bill of 30,000 on B, who accepts it. A discounts it for 29,100, keeps two thirds of the proceeds and gives B the rest. The discount is shared in the same ratio as the proceeds. What does B receive now, and what share of the discount does B bear?"
+    options:
+      - { id: a, text: "19,400 and 600" }
+      - { id: b, text: "9,700 and 600" }
+      - { id: c, text: "9,700 and 300" }
+      - { id: d, text: "10,000 and 300" }
+    correct: c
+    explanation: >-
+      Discount = 900. Proceeds are shared 2:1, so B receives 29,100 / 3 = 9,700. The discount is also shared
+      2:1, so B bears 300 and A bears 600.
+
+  # style: numerical
+  - id: 6a140000-5106-4000-8000-000000000029
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 5
+    stem: "Bills payable on 1 April were 40,000. During the year, bills of 1,20,000 were accepted, bills of 90,000 were paid in cash at maturity, and bills of 10,000 were dishonoured and converted into a debt. What is the closing balance of bills payable?"
+    options:
+      - { id: a, text: "70,000" }
+      - { id: b, text: "60,000" }
+      - { id: c, text: "50,000" }
+      - { id: d, text: "1,60,000" }
+    correct: b
+    explanation: >-
+      Closing balance = opening 40,000 + accepted 1,20,000 - paid 90,000 - dishonoured 10,000 = 60,000.
+
+  # style: direct fact
+  - id: 6a140000-5106-4000-8000-000000000030
+    topic_id: 2b4c5fac-6c98-7239-844b-825c6ea919ce
+    difficulty: 2
+    stem: "Noting charges on a dishonoured bill are paid to:"
+    options:
+      - { id: a, text: "A notary public" }
+      - { id: b, text: "The bank manager" }
+      - { id: c, text: "The drawee's creditor" }
+      - { id: d, text: "The Reserve Bank" }
+    correct: a
+    explanation: >-
+      When a bill is dishonoured, the holder may have the fact officially recorded by a notary public, who
+      charges a fee. These noting charges are normally recovered from the drawee.
+

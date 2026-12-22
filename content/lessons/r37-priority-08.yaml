@@ -1,0 +1,930 @@
+review_status: in_review
+source_citation: "HeyMey original lesson (R37, in review). Written from the official syllabus and standard textbooks."
+lessons:
+  - topic_id: d379b15e-7d5f-7b79-8f7f-346d907a2a1c
+    title: "Basics of Capital Market"
+    reading_minutes: 3
+    body: |
+      # Basics of Capital Market
+
+      ## Core ideas
+      - The capital market deals in long-term funds; the money market deals in short-term funds.
+      - The primary market is where securities are issued for the first time; the secondary market is where they are traded afterwards.
+      - Instruments include equity shares, debentures, bonds and units of mutual funds.
+      - Participants are issuers, investors, intermediaries and regulators.
+
+      ## Worked example
+      A company raises money through an initial public offer. That is a primary market event. When an investor later sells those shares on a stock exchange to another investor, the company receives nothing; this is a secondary market trade.
+
+      ## Common traps
+      - Treating the secondary market as a source of fresh funds for the company.
+      - Mixing up short-term money market tools with long-term capital market tools.
+
+      ## Exam tip
+      Always ask first: who receives the money, the company or another investor?
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: the capital market deals in long-term funds; the money market deals in short-term funds?
+      - Can you explain this in your own words: the primary market is where securities are issued for the first time; the secondary market is where they are traded afterwards?
+      - Can you explain this in your own words: instruments include equity shares, debentures, bonds and units of mutual funds?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: e1992a70-5965-75ee-8a7a-b2d0aa5d3a83
+    title: "Secondary Market in India"
+    reading_minutes: 3
+    body: |
+      # Secondary Market in India
+
+      ## Core ideas
+      - Secondary trading happens on recognised stock exchanges through registered brokers.
+      - Trading is screen based and orders are matched automatically by price and time priority.
+      - After a trade, clearing works out obligations and settlement delivers securities against payment.
+      - Clearing corporations guarantee settlement, which reduces counterparty risk.
+
+      ## Worked example
+      An investor places a buy order through a broker. The exchange system matches it with a sell order at an agreed price. Clearing then fixes who owes what, and on the settlement day securities move to the buyer's demat account and money moves to the seller.
+
+      ## Common traps
+      - Confusing trade date with settlement date.
+      - Forgetting that the broker is a member of the exchange, not the exchange itself.
+
+      ## Exam tip
+      Describe any trade as three steps in order: trading, clearing, settlement.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: secondary trading happens on recognised stock exchanges through registered brokers?
+      - Can you explain this in your own words: trading is screen based and orders are matched automatically by price and time priority?
+      - Can you explain this in your own words: after a trade, clearing works out obligations and settlement delivers securities against payment?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 10b7abb6-943b-72c1-8dea-829641c28098
+    title: "Securities Contracts (Regulation) Act, 1956"
+    reading_minutes: 3
+    body: |
+      # Securities Contracts (Regulation) Act, 1956
+
+      ## Core ideas
+      - The Act regulates dealings in securities and the working of stock exchanges.
+      - Only recognised stock exchanges may operate; recognition is given by the Central Government.
+      - It governs the listing of securities and contracts in them, with rules and byelaws of exchanges.
+      - It also controls certain contracts such as options in securities, as the Act provides.
+
+      ## Worked example
+      A body wants to run a stock exchange for trading shares. It cannot simply start; it must seek recognition under the Act and follow the rules and conditions attached to it. Companies wanting listing must satisfy the exchange's listing conditions.
+
+      ## Common traps
+      - Treating the Act as the law on company incorporation, which is the Companies Act.
+      - Quoting exact section numbers from memory; check them in the bare Act.
+
+      ## Exam tip
+      Link each power in the Act to the actor holding it: Central Government, SEBI or the exchange.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: the Act regulates dealings in securities and the working of stock exchanges?
+      - Can you explain this in your own words: only recognised stock exchanges may operate; recognition is given by the Central Government?
+      - Can you explain this in your own words: it governs the listing of securities and contracts in them, with rules and byelaws of exchanges?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 83d9d16b-eb69-7345-81bc-2165b1f8b371
+    title: "Securities and Exchange Board of India"
+    reading_minutes: 3
+    body: |
+      # Securities and Exchange Board of India
+
+      ## Core ideas
+      - SEBI was set up to protect investors, to develop the securities market and to regulate it.
+      - It became a statutory body under the SEBI Act, 1992.
+      - It has quasi-legislative, quasi-judicial and executive powers.
+      - Appeals against SEBI orders lie to the Securities Appellate Tribunal.
+
+      ## Worked example
+      SEBI frames regulations on public issues (legislative), holds an inquiry into a suspected insider trading case and passes an order (judicial), and inspects a broker's books (executive). Each is a different kind of power used by the same body.
+
+      ## Common traps
+      - Believing SEBI sets exchange prices or guarantees returns.
+      - Mixing up the appellate body with the regulator.
+
+      ## Exam tip
+      In answers, list SEBI's three purposes first, then its three kinds of power.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: sEBI was set up to protect investors, to develop the securities market and to regulate it?
+      - Can you explain this in your own words: it became a statutory body under the SEBI Act, 1992?
+      - Can you explain this in your own words: it has quasi-legislative, quasi-judicial and executive powers?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: fd0582dd-09fb-72c3-82d9-2d3776518914
+    title: "Laws governing Depositories and Depository Participants"
+    reading_minutes: 3
+    body: |
+      # Laws governing Depositories and Depository Participants
+
+      ## Core ideas
+      - A depository holds securities in electronic form, like a bank for shares.
+      - India has two depositories, NSDL and CDSL.
+      - A depository participant acts as the agent of the depository and deals with investors.
+      - The investor opens a demat account through a participant.
+
+      ## Worked example
+      An investor buys shares and wants them held electronically. She opens a demat account with a depository participant. After settlement the shares appear as a credit in her account; the depository records her as beneficial owner.
+
+      ## Common traps
+      - Calling the participant a depository; it is only an agent.
+      - Forgetting that the beneficial owner differs from the registered owner shown in the issuer's records, which is the depository.
+
+      ## Exam tip
+      Remember the chain: issuer, depository, participant, investor.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: a depository holds securities in electronic form, like a bank for shares?
+      - Can you explain this in your own words: india has two depositories, NSDL and CDSL?
+      - Can you explain this in your own words: a depository participant acts as the agent of the depository and deals with investors?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: dd6d5f8b-c251-7f35-86ff-d430fe85cedd
+    title: "Securities Market Intermediaries"
+    reading_minutes: 3
+    body: |
+      # Securities Market Intermediaries
+
+      ## Core ideas
+      - Intermediaries include stock brokers, sub-brokers, merchant bankers, registrars, debenture trustees and portfolio managers.
+      - They must register with SEBI under the relevant regulations.
+      - Each has a defined role and a code of conduct.
+      - SEBI can inspect them and act if rules are broken.
+
+      ## Worked example
+      A company planning a public issue appoints a merchant banker to manage it and a registrar to handle applications and allotment. If the issue includes debentures, a debenture trustee protects the holders. Each needs valid registration.
+
+      ## Common traps
+      - Treating all intermediaries as one category with identical duties.
+      - Overlooking the requirement of registration before acting.
+
+      ## Exam tip
+      Match each intermediary to the stage of the issue or trade where it works.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: intermediaries include stock brokers, sub-brokers, merchant bankers, registrars, debenture trustees and portfolio managers?
+      - Can you explain this in your own words: they must register with SEBI under the relevant regulations?
+      - Can you explain this in your own words: each has a defined role and a code of conduct?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 3d2e1713-d348-7844-8ab2-48def5834ba8
+    title: "International Financial Services Centres Authority (IFSCA)"
+    reading_minutes: 3
+    body: |
+      # International Financial Services Centres Authority (IFSCA)
+
+      ## Core ideas
+      - IFSCA is a unified regulator for financial services in International Financial Services Centres.
+      - It was established under the IFSCA Act, 2019.
+      - The first such centre is GIFT City in Gujarat.
+      - IFSCA regulates banking, capital market, insurance and related activity there, largely in foreign currency.
+
+      ## Worked example
+      A global fund wants to offer services from India but deal in foreign currency. Instead of approaching several regulators, it works with IFSCA inside the centre, which gives one window for permissions.
+
+      ## Common traps
+      - Thinking IFSCA replaces SEBI for the whole country; its remit is the centres.
+      - Treating the centre as part of the domestic tariff area for all purposes.
+
+      ## Exam tip
+      Key phrase: single regulator, foreign currency business, GIFT City.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: iFSCA is a unified regulator for financial services in International Financial Services Centres?
+      - Can you explain this in your own words: it was established under the IFSCA Act, 2019?
+      - Can you explain this in your own words: the first such centre is GIFT City in Gujarat?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 83eb9c66-6361-7913-883d-af628b796ac5
+    title: "Issue of Securities: Concepts"
+    reading_minutes: 3
+    body: |
+      # Issue of Securities: Concepts
+
+      ## Core ideas
+      - Securities can be issued to the public or by private arrangement.
+      - Concepts include public issue, rights issue, bonus issue, private placement and preferential allotment.
+      - An initial public offer is the first sale to the public; a further public offer follows when the company is already listed.
+      - Pricing may be fixed or through book building.
+
+      ## Worked example
+      A listed company offers one new share for every four held to existing shareholders at a set price. That is a rights issue. If it instead gives free shares from its reserves, it is a bonus issue; no money is received in that case.
+
+      ## Common traps
+      - Confusing rights issue with bonus issue.
+      - Assuming every issue is open to the general public.
+
+      ## Exam tip
+      Ask who is offered the securities and whether money comes in.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: securities can be issued to the public or by private arrangement?
+      - Can you explain this in your own words: concepts include public issue, rights issue, bonus issue, private placement and preferential allotment?
+      - Can you explain this in your own words: an initial public offer is the first sale to the public; a further public offer follows when the company is already listed?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 2f216013-6eb2-7b8f-8953-d2402c6454c2
+    title: "Issue and Listing of Non-Convertible Securities"
+    reading_minutes: 3
+    body: |
+      # Issue and Listing of Non-Convertible Securities
+
+      ## Core ideas
+      - Non-convertible securities include debentures and bonds that cannot turn into shares.
+      - They are issued and listed under SEBI regulations for such securities.
+      - A debenture trustee is generally needed to protect holders.
+      - Credit rating and disclosure in an offer document help investors judge risk.
+
+      ## Worked example
+      A company issues secured debentures that pay interest and are repaid on maturity. A credit rating agency rates them, a trustee holds the security for investors, and the debentures are listed on an exchange for trading.
+
+      ## Common traps
+      - Mixing up non-convertible and convertible debentures.
+      - Ignoring the role of the trustee and the rating.
+
+      ## Exam tip
+      Note the four support pieces: rating, trustee, disclosure, listing.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: non-convertible securities include debentures and bonds that cannot turn into shares?
+      - Can you explain this in your own words: they are issued and listed under SEBI regulations for such securities?
+      - Can you explain this in your own words: a debenture trustee is generally needed to protect holders?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: fe64ca5f-f981-79c3-85c9-e1825a5c9649
+    title: "Listing Obligations and Disclosure Requirements"
+    reading_minutes: 3
+    body: |
+      # Listing Obligations and Disclosure Requirements
+
+      ## Core ideas
+      - Listed entities must follow the SEBI Listing Regulations.
+      - Duties include timely disclosure of price sensitive and material events.
+      - Corporate governance rules cover board composition, committees and independent directors.
+      - Periodic filings include financial results and shareholding patterns.
+
+      ## Worked example
+      A listed company signs a major contract that affects its prospects. It must tell the stock exchanges promptly, so the information reaches all investors at once and no one gains an unfair edge.
+
+      ## Common traps
+      - Assuming governance rules apply to unlisted private companies in the same way.
+      - Stating thresholds from memory; check the current regulation text.
+
+      ## Exam tip
+      Group answers under three heads: disclosure, governance, periodic reporting.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: listed entities must follow the SEBI Listing Regulations?
+      - Can you explain this in your own words: duties include timely disclosure of price sensitive and material events?
+      - Can you explain this in your own words: corporate governance rules cover board composition, committees and independent directors?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: a3224d58-0983-7eea-86ac-fddd3ab26255
+    title: "Acquisition of Shares and Takeovers: Concepts"
+    reading_minutes: 3
+    body: |
+      # Acquisition of Shares and Takeovers: Concepts
+
+      ## Core ideas
+      - The Takeover Regulations govern acquiring substantial shares or control in a listed company.
+      - Crossing certain holding levels triggers disclosure and may trigger an open offer to public shareholders.
+      - Control means the right to appoint a majority of directors or direct policy.
+      - The aim is to give shareholders a fair exit when control changes.
+
+      ## Worked example
+      An acquirer buys shares and crosses the prescribed trigger limit. It must announce an open offer so other shareholders can sell at a fair price, instead of being left with a new controller.
+
+      ## Common traps
+      - Thinking an open offer applies only when the acquirer wants more shares.
+      - Quoting exact percentages without checking the current text.
+
+      ## Exam tip
+      Link three ideas: trigger, open offer, fair exit.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: the Takeover Regulations govern acquiring substantial shares or control in a listed company?
+      - Can you explain this in your own words: crossing certain holding levels triggers disclosure and may trigger an open offer to public shareholders?
+      - Can you explain this in your own words: control means the right to appoint a majority of directors or direct policy?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 0111d628-29f6-704d-827e-04ba4c86cd5e
+    title: "Prohibition of Insider Trading"
+    reading_minutes: 3
+    body: |
+      # Prohibition of Insider Trading
+
+      ## Core ideas
+      - Insider trading means dealing in securities while holding unpublished price sensitive information.
+      - An insider includes connected persons and those with access to such information.
+      - Information is price sensitive if it is likely to affect the price materially once public.
+      - Companies must have a code of conduct and a trading window system.
+
+      ## Worked example
+      A finance manager learns that quarterly results will be far above expectations and buys shares before the announcement. This is insider trading even though she never told anyone else.
+
+      ## Common traps
+      - Believing that only company directors can be insiders.
+      - Thinking tipping others is allowed if one does not trade oneself.
+
+      ## Exam tip
+      Test: was the information unpublished, price sensitive, and used in a trade or passed on?
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: insider trading means dealing in securities while holding unpublished price sensitive information?
+      - Can you explain this in your own words: an insider includes connected persons and those with access to such information?
+      - Can you explain this in your own words: information is price sensitive if it is likely to affect the price materially once public?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: dac7d4eb-a99b-7cc3-85bb-60023285fbae
+    title: "Prohibition of Fraudulent and Unfair Trade Practices relating to Securities Market"
+    reading_minutes: 3
+    body: |
+      # Prohibition of Fraudulent and Unfair Trade Practices relating to Securities Market
+
+      ## Core ideas
+      - The regulations prohibit fraud and unfair practices in dealing with securities.
+      - Examples are manipulating prices, false statements to induce trading and misleading advertisements.
+      - Fraud covers acts done to induce another to deal, with or without actual loss.
+      - SEBI can investigate and levy penalties.
+
+      ## Worked example
+      A group buys and sells shares among themselves to show high volumes and lure outsiders into buying. This creates a false market and is a typical manipulative practice that SEBI can act against.
+
+      ## Common traps
+      - Requiring actual loss to a victim before something counts as fraud.
+      - Treating fraud rules as separate from insider trading rules; they are distinct regulations.
+
+      ## Exam tip
+      Always name the act: manipulation, false statement or misleading inducement.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: the regulations prohibit fraud and unfair practices in dealing with securities?
+      - Can you explain this in your own words: examples are manipulating prices, false statements to induce trading and misleading advertisements?
+      - Can you explain this in your own words: fraud covers acts done to induce another to deal, with or without actual loss?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 55318f60-a2a5-7010-8139-acbcecf1fb4f
+    title: "Delisting and Buyback of Securities: Concepts"
+    reading_minutes: 3
+    body: |
+      # Delisting and Buyback of Securities: Concepts
+
+      ## Core ideas
+      - Delisting removes a company's securities from an exchange, voluntarily or compulsorily.
+      - Voluntary delisting follows a process that includes shareholder approval and a price discovery step.
+      - Buyback is a company repurchasing its own shares.
+      - It can be done from free reserves, securities premium or proceeds of other issues, within limits in law.
+
+      ## Worked example
+      A company with surplus cash buys back some shares from shareholders at an offered price. The share count falls and earnings per share generally rise, provided the legal limits are met.
+
+      ## Common traps
+      - Treating a buyback as the same as delisting.
+      - Forgetting that buyback has a prescribed ceiling set by law.
+
+      ## Exam tip
+      Describe buyback by source of funds, limit and method.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: delisting removes a company's securities from an exchange, voluntarily or compulsorily?
+      - Can you explain this in your own words: voluntary delisting follows a process that includes shareholder approval and a price discovery step?
+      - Can you explain this in your own words: buyback is a company repurchasing its own shares?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 600ae3b7-fd42-7c5e-8656-2d6ce2cd9bb1
+    title: "Mutual Funds"
+    reading_minutes: 3
+    body: |
+      # Mutual Funds
+
+      ## Core ideas
+      - A mutual fund pools money from many investors and invests in securities.
+      - Units are issued; value per unit is the net asset value.
+      - A fund has a sponsor, trust, asset management company and custodian.
+      - Schemes may be open ended or close ended, and SEBI regulates them.
+
+      ## Worked example
+      An investor puts in a sum and receives units at the current net asset value. If the fund's holdings rise in value, net asset value rises. If she redeems, she receives the then current value.
+
+      ## Common traps
+      - Believing mutual funds guarantee returns.
+      - Mixing up the roles of trustee and asset management company.
+
+      ## Exam tip
+      Remember: pooled money, units, net asset value, trustee oversight.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: a mutual fund pools money from many investors and invests in securities?
+      - Can you explain this in your own words: units are issued; value per unit is the net asset value?
+      - Can you explain this in your own words: a fund has a sponsor, trust, asset management company and custodian?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 878fc371-291e-74aa-8bba-4a6a93a02d11
+    title: "Collective Investment Schemes"
+    reading_minutes: 3
+    body: |
+      # Collective Investment Schemes
+
+      ## Core ideas
+      - A collective investment scheme pools investor money to be managed on their behalf.
+      - Investors do not control day-to-day management.
+      - Such schemes must be registered and operate under SEBI's regulations.
+      - Unregistered pooling arrangements can be illegal and are acted against.
+
+      ## Worked example
+      A firm asks the public to invest in a plantation, promising returns from sale of produce, and manages the land itself. Investors only contribute money. This resembles a collective investment scheme and needs proper registration.
+
+      ## Common traps
+      - Treating a mutual fund and a collective investment scheme as the same thing.
+      - Assuming any pooling is legal without registration.
+
+      ## Exam tip
+      Spot the features: pooled funds, common management, no investor control.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: a collective investment scheme pools investor money to be managed on their behalf?
+      - Can you explain this in your own words: investors do not control day-to-day management?
+      - Can you explain this in your own words: such schemes must be registered and operate under SEBI's regulations?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 0562c9d7-304e-71cc-87e7-e0c8bb7f5f45
+    title: "Law relating to Foreign Exchange Management"
+    reading_minutes: 3
+    body: |
+      # Law relating to Foreign Exchange Management
+
+      ## Core ideas
+      - The Foreign Exchange Management Act regulates foreign exchange dealing and cross-border payments.
+      - It replaced the earlier Act that criminalised many violations with a civil framework.
+      - Transactions are split into current account and capital account.
+      - The Reserve Bank of India issues the main rules.
+
+      ## Worked example
+      A student remits money abroad for tuition fees. This is a current account transaction and is generally allowed within the rules. Buying property abroad is a capital account matter and subject to more specific conditions.
+
+      ## Common traps
+      - Mixing up the older Act and the present one.
+      - Treating all cross-border payments as freely permitted.
+
+      ## Exam tip
+      First classify the transaction as current or capital, then look at the rule.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: the Foreign Exchange Management Act regulates foreign exchange dealing and cross-border payments?
+      - Can you explain this in your own words: it replaced the earlier Act that criminalised many violations with a civil framework?
+      - Can you explain this in your own words: transactions are split into current account and capital account?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 279a7bd0-3452-7f8e-8017-31d0364ec29e
+    title: "Foreign Direct Investments: Regulations and Policy"
+    reading_minutes: 3
+    body: |
+      # Foreign Direct Investments: Regulations and Policy
+
+      ## Core ideas
+      - Foreign direct investment means investment by non-residents in an Indian company's equity.
+      - Routes are automatic or government approval, depending on the sector.
+      - Policy includes sectoral caps and conditions.
+      - Reporting to the Reserve Bank is needed after investment.
+
+      ## Worked example
+      A foreign company buys shares in an Indian manufacturing company. If the sector falls under the automatic route, no prior approval is needed, but reporting after the transaction is required.
+
+      ## Common traps
+      - Assuming all sectors are open up to 100 percent; check the current policy.
+      - Forgetting post-investment reporting.
+
+      ## Exam tip
+      For any case, ask: which sector, which route, what cap?
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: foreign direct investment means investment by non-residents in an Indian company's equity?
+      - Can you explain this in your own words: routes are automatic or government approval, depending on the sector?
+      - Can you explain this in your own words: policy includes sectoral caps and conditions?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: b9b72d55-7f93-717c-8c62-6e843e27f34a
+    title: "Overseas Direct Investment"
+    reading_minutes: 3
+    body: |
+      # Overseas Direct Investment
+
+      ## Core ideas
+      - Overseas direct investment is investment by Indian residents in foreign entities.
+      - It may be by way of equity or loans to a foreign entity.
+      - The regime sets limits and conditions on size and structure.
+      - Reporting and compliance duties continue after the investment.
+
+      ## Worked example
+      An Indian company sets up a subsidiary abroad and funds it with capital. This is overseas direct investment and must follow the framework under foreign exchange law and be reported through its authorised dealer bank.
+
+      ## Common traps
+      - Mixing up inward investment, which is FDI, with outward investment.
+      - Ignoring annual reporting duties.
+
+      ## Exam tip
+      Direction test: money flowing out of India for a stake abroad equals ODI.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: overseas direct investment is investment by Indian residents in foreign entities?
+      - Can you explain this in your own words: it may be by way of equity or loans to a foreign entity?
+      - Can you explain this in your own words: the regime sets limits and conditions on size and structure?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 95ee101e-4481-7152-8261-40d31175ece6
+    title: "Foreign Trade Policy and Procedure"
+    reading_minutes: 3
+    body: |
+      # Foreign Trade Policy and Procedure
+
+      ## Core ideas
+      - Foreign trade policy is issued under the Foreign Trade (Development and Regulation) Act.
+      - The Director General of Foreign Trade administers it.
+      - Exporters and importers generally need an importer-exporter code.
+      - The policy offers schemes that support exports.
+
+      ## Worked example
+      A new firm wants to export handicrafts. It first obtains the importer-exporter code, follows documentation requirements and may apply for an export promotion scheme if it qualifies.
+
+      ## Common traps
+      - Believing policy is passed by Parliament each period; it is notified by the Government.
+      - Forgetting that licences may be needed for restricted items.
+
+      ## Exam tip
+      Keep the order: Act, policy, procedure, code.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: foreign trade policy is issued under the Foreign Trade (Development and Regulation) Act?
+      - Can you explain this in your own words: the Director General of Foreign Trade administers it?
+      - Can you explain this in your own words: exporters and importers generally need an importer-exporter code?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 8d8686f3-cbb2-71f9-849a-c852c510566d
+    title: "Law relating to Special Economic Zones"
+    reading_minutes: 3
+    body: |
+      # Law relating to Special Economic Zones
+
+      ## Core ideas
+      - Special Economic Zones are designated areas with special rules for export-oriented activity.
+      - They are treated as foreign territory for trade operations and duties.
+      - Units may enjoy specified incentives under the Act.
+      - A Development Commissioner oversees each zone.
+
+      ## Worked example
+      A unit in a zone imports machinery and exports its goods. Because the zone is treated as outside the customs territory for these purposes, certain duties may not apply, subject to the Act and its conditions.
+
+      ## Common traps
+      - Assuming every incentive is permanent; check the current provisions.
+      - Treating a zone as the same as an ordinary industrial estate.
+
+      ## Exam tip
+      Link three words: zone, export, incentive.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: special Economic Zones are designated areas with special rules for export-oriented activity?
+      - Can you explain this in your own words: they are treated as foreign territory for trade operations and duties?
+      - Can you explain this in your own words: units may enjoy specified incentives under the Act?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 80ff65dd-4e12-7769-87c9-728ea0b18e54
+    title: "Law relating to Foreign Contribution Regulation"
+    reading_minutes: 3
+    body: |
+      # Law relating to Foreign Contribution Regulation
+
+      ## Core ideas
+      - FCRA regulates acceptance and use of foreign contributions.
+      - Persons receiving them generally need registration or prior permission.
+      - Contributions go only into the designated bank account.
+      - Certain people, such as election candidates and public servants, are barred from accepting them.
+
+      ## Worked example
+      An NGO receives a donation from abroad. It must hold registration, receive the money in its designated account, use it only for the stated purpose and file returns.
+
+      ## Common traps
+      - Treating foreign contribution as the same as foreign investment.
+      - Using funds for purposes other than those declared.
+
+      ## Exam tip
+      Memorise the control chain: registration, account, purpose, returns.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: fCRA regulates acceptance and use of foreign contributions?
+      - Can you explain this in your own words: persons receiving them generally need registration or prior permission?
+      - Can you explain this in your own words: contributions go only into the designated bank account?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: fd33ad78-0adb-702a-8955-49faac9c5e79
+    title: "Prevention of Money Laundering"
+    reading_minutes: 3
+    body: |
+      # Prevention of Money Laundering
+
+      ## Core ideas
+      - Money laundering is disguising illegal proceeds as legitimate money.
+      - The usual stages are placement, layering and integration.
+      - The Act criminalises the process and allows attachment of proceeds of crime.
+      - Reporting entities must keep records and know their customers.
+
+      ## Worked example
+      A person deposits illegal cash in small amounts into many accounts, moves it between them, then buys property. These are placement, layering and integration in that order.
+
+      ## Common traps
+      - Confusing the predicate offence with the laundering offence.
+      - Forgetting the duty to report suspicious transactions.
+
+      ## Exam tip
+      Use the three-stage model to explain any laundering example.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: money laundering is disguising illegal proceeds as legitimate money?
+      - Can you explain this in your own words: the usual stages are placement, layering and integration?
+      - Can you explain this in your own words: the Act criminalises the process and allows attachment of proceeds of crime?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 27bb3682-6660-7d2e-8048-85f1649c53ce
+    title: "Competition Law"
+    reading_minutes: 3
+    body: |
+      # Competition Law
+
+      ## Core ideas
+      - The Competition Act prohibits anti-competitive agreements and abuse of dominant position.
+      - It regulates combinations such as large mergers.
+      - The Competition Commission of India enforces it.
+      - Cartels fixing price or output are treated very seriously.
+
+      ## Worked example
+      Several rival manufacturers secretly agree on a common price. Customers lose the benefit of competition. This is an anti-competitive agreement and the Commission can investigate it.
+
+      ## Common traps
+      - Treating dominance itself as illegal; only its abuse is prohibited.
+      - Assuming every merger needs approval; thresholds apply.
+
+      ## Exam tip
+      Split answers into three pillars: agreements, dominance, combinations.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: the Competition Act prohibits anti-competitive agreements and abuse of dominant position?
+      - Can you explain this in your own words: it regulates combinations such as large mergers?
+      - Can you explain this in your own words: the Competition Commission of India enforces it?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 5cfedfbf-7db1-7859-83b4-a30707fe813e
+    title: "Law relating to Consumer Protection"
+    reading_minutes: 3
+    body: |
+      # Law relating to Consumer Protection
+
+      ## Core ideas
+      - The Consumer Protection Act protects buyers of goods and services.
+      - Rights include safety, information, choice, being heard and redress.
+      - Disputes go to District, State and National Commissions by value.
+      - Unfair trade practices and defective goods or deficient services are covered.
+
+      ## Worked example
+      A buyer receives a defective appliance and the seller refuses to replace it. The buyer files a complaint before the appropriate Commission and can seek replacement or compensation.
+
+      ## Common traps
+      - Forgetting that pecuniary limits decide the forum; check the current limits.
+      - Assuming that only goods, not services, are covered.
+
+      ## Exam tip
+      Match each right to a real example in the answer.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: the Consumer Protection Act protects buyers of goods and services?
+      - Can you explain this in your own words: rights include safety, information, choice, being heard and redress?
+      - Can you explain this in your own words: disputes go to District, State and National Commissions by value?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 89e663d9-bb65-7c12-8dd6-264ad1242c68
+    title: "Legal Metrology"
+    reading_minutes: 3
+    body: |
+      # Legal Metrology
+
+      ## Core ideas
+      - Legal metrology regulates weights, measures and pre-packaged goods.
+      - Standard units and accurate instruments are required in trade.
+      - Packages must carry declarations such as quantity and price.
+      - Inspectors can check and seize non-compliant items.
+
+      ## Worked example
+      A shop uses a scale that gives less than the true weight. This violates the legal metrology law and may lead to penalty. A packed item without the required declarations is also non-compliant.
+
+      ## Common traps
+      - Treating metrology as a general quality standard law, such as BIS.
+      - Ignoring that rules apply to packaged goods as well.
+
+      ## Exam tip
+      Think: accurate unit, accurate instrument, accurate label.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: legal metrology regulates weights, measures and pre-packaged goods?
+      - Can you explain this in your own words: standard units and accurate instruments are required in trade?
+      - Can you explain this in your own words: packages must carry declarations such as quantity and price?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 0907de1f-a9d0-7dbd-8b14-7c97a2dfc3d6
+    title: "Real Estate Regulation and Development Law"
+    reading_minutes: 3
+    body: |
+      # Real Estate Regulation and Development Law
+
+      ## Core ideas
+      - The Real Estate Act created a regulator in each State and an appellate tribunal.
+      - Projects above a threshold must be registered before sale.
+      - Promoters must deposit a share of buyer money in a separate account.
+      - Agents must also register.
+
+      ## Worked example
+      A builder wants to advertise a new housing project. It must register the project with the State regulator first and place a portion of the collections in a separate account for construction costs.
+
+      ## Common traps
+      - Assuming registration applies to every tiny project; thresholds apply.
+      - Forgetting that agents also need registration.
+
+      ## Exam tip
+      Core pairing: registration for transparency, separate account for protection.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: the Real Estate Act created a regulator in each State and an appellate tribunal?
+      - Can you explain this in your own words: projects above a threshold must be registered before sale?
+      - Can you explain this in your own words: promoters must deposit a share of buyer money in a separate account?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 0976ee28-f60e-719c-8ce9-0c5b1d25bb01
+    title: "Law relating to Patents"
+    reading_minutes: 3
+    body: |
+      # Law relating to Patents
+
+      ## Core ideas
+      - A patent protects an invention that is new, involves an inventive step and is capable of industrial application.
+      - The grant gives exclusive rights for a fixed term.
+      - The application is filed with the Patent Office.
+      - Some subject matter is not patentable under the Act.
+
+      ## Worked example
+      An inventor creates a new method that improves battery life and files an application. If it is new, inventive and useful, a patent may be granted, giving exclusive rights over the invention for the term in the Act.
+
+      ## Common traps
+      - Believing that a mere discovery or idea is patentable.
+      - Confusing a patent with copyright or a trade mark.
+
+      ## Exam tip
+      Test any case against the three conditions: novelty, inventive step, utility.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: a patent protects an invention that is new, involves an inventive step and is capable of industrial application?
+      - Can you explain this in your own words: the grant gives exclusive rights for a fixed term?
+      - Can you explain this in your own words: the application is filed with the Patent Office?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 1bec1a46-e2c0-78f9-8960-fa550d678a74
+    title: "Law relating to Trade Marks"
+    reading_minutes: 3
+    body: |
+      # Law relating to Trade Marks
+
+      ## Core ideas
+      - A trade mark is a sign that distinguishes goods or services of one trader from others.
+      - It can be a name, logo, shape, colour combination or sound if graphically representable.
+      - Registration gives exclusive rights and the right to sue for infringement.
+      - Passing off is a common law remedy for unregistered marks.
+
+      ## Worked example
+      A bakery registers its logo as a trade mark. If a rival uses a deceptively similar logo for bread, the owner can sue for infringement. If the logo was never registered, passing off may still help.
+
+      ## Common traps
+      - Treating registration as optional for infringement claims; it matters for that.
+      - Mixing up trade mark with a trade name or a patent.
+
+      ## Exam tip
+      Key terms: distinctive, registration, infringement, passing off.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: a trade mark is a sign that distinguishes goods or services of one trader from others?
+      - Can you explain this in your own words: it can be a name, logo, shape, colour combination or sound if graphically representable?
+      - Can you explain this in your own words: registration gives exclusive rights and the right to sue for infringement?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 9b2cbc97-4088-7144-8a5a-8590eb24b5cf
+    title: "Law relating to Copyright"
+    reading_minutes: 3
+    body: |
+      # Law relating to Copyright
+
+      ## Core ideas
+      - Copyright protects original literary, artistic, musical and dramatic works, films and sound recordings.
+      - It protects the expression, not the idea.
+      - It arises automatically on creation; registration is not mandatory.
+      - The author is generally the first owner, with exceptions such as work for hire.
+
+      ## Worked example
+      A writer publishes a novel. The text is protected as soon as it is written. Another person may write a book on a similar idea but cannot copy the original wording.
+
+      ## Common traps
+      - Saying copyright protects ideas.
+      - Believing registration is required before protection exists.
+
+      ## Exam tip
+      Remember: expression yes, ideas no, automatic protection.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: copyright protects original literary, artistic, musical and dramatic works, films and sound recordings?
+      - Can you explain this in your own words: it protects the expression, not the idea?
+      - Can you explain this in your own words: it arises automatically on creation; registration is not mandatory?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 02cc6cb2-135a-7be3-8b89-303928971f3e
+    title: "Law relating to Geographical Indications of Goods"
+    reading_minutes: 3
+    body: |
+      # Law relating to Geographical Indications of Goods
+
+      ## Core ideas
+      - A geographical indication identifies goods whose quality or reputation comes from their place of origin.
+      - Examples include Darjeeling tea and Kancheepuram silk.
+      - The Act provides for registration and for authorised users.
+      - Rights are collective, not owned by a single trader.
+
+      ## Worked example
+      Producers in a region known for a special silk register the name as a geographical indication. Only authorised producers from that region may use it, and outsiders using the name can be stopped.
+
+      ## Common traps
+      - Treating a geographical indication as a trade mark owned by one firm.
+      - Assuming it is for services; the Act speaks of goods.
+
+      ## Exam tip
+      Key link: place plus quality equals GI.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: a geographical indication identifies goods whose quality or reputation comes from their place of origin?
+      - Can you explain this in your own words: examples include Darjeeling tea and Kancheepuram silk?
+      - Can you explain this in your own words: the Act provides for registration and for authorised users?
+      - Change one detail in the worked example and say how the answer would differ.
+
+  - topic_id: 46b5ea02-1de9-7b2c-8a9e-33ebfac42904
+    title: "Law relating to Industrial Designs"
+    reading_minutes: 3
+    body: |
+      # Law relating to Industrial Designs
+
+      ## Core ideas
+      - An industrial design is the shape, pattern or ornament applied to an article that appeals to the eye.
+      - It must be new and original and not previously published.
+      - Registration protects it for a fixed period, with renewal options.
+      - It does not cover how the article works, which falls in patent law.
+
+      ## Worked example
+      A company creates a new bottle shape with a distinctive pattern. It registers the design to stop others from copying the appearance, but the way the bottle functions would need a patent.
+
+      ## Common traps
+      - Confusing design protection with patent protection.
+      - Forgetting the novelty requirement.
+
+      ## Exam tip
+      Ask: protects looks, not function.
+
+      ## Quick self-check
+      Cover the page and try to answer from memory.
+      - Can you explain this in your own words: an industrial design is the shape, pattern or ornament applied to an article that appeals to the eye?
+      - Can you explain this in your own words: it must be new and original and not previously published?
+      - Can you explain this in your own words: registration protects it for a fixed period, with renewal options?
+      - Change one detail in the worked example and say how the answer would differ.

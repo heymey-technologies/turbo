@@ -1,0 +1,1231 @@
+# R33 lit-check questions, batch 10. Original questions written for HeyMey. Shown as "practice set, not official".
+set: r33-batch-10
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R33 draft, in review), written from the official syllabus topic names."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-05
+  exam: cs-foundation, cs-professional
+questions:
+  - id: 5e330000-0010-4000-8000-000000000001
+    topic_id: 7d811329-afff-7b14-8eb1-c517c06754e0
+    difficulty: 1
+    stem: "Which Article of the Constitution requires the annual financial statement (the Budget) to be laid before Parliament?"
+    options:
+      - { id: a, text: "Article 108" }
+      - { id: b, text: "Article 112" }
+      - { id: c, text: "Article 266" }
+      - { id: d, text: "Article 280" }
+    correct: b
+    explanation: "Article 112 requires the President to lay the annual financial statement before both Houses for each financial year."
+  - id: 5e330000-0010-4000-8000-000000000002
+    topic_id: 7d811329-afff-7b14-8eb1-c517c06754e0
+    difficulty: 2
+    stem: "In the Union Budget, the fiscal deficit is the gap between:"
+    options:
+      - { id: a, text: "revenue receipts and revenue expenditure" }
+      - { id: b, text: "exports and imports" }
+      - { id: c, text: "tax revenue and non-tax revenue" }
+      - { id: d, text: "total expenditure and total receipts excluding borrowings" }
+    correct: d
+    explanation: "Fiscal deficit shows how much the government must borrow, so it is total expenditure minus total receipts that do not include borrowings."
+  - id: 5e330000-0010-4000-8000-000000000003
+    topic_id: 7d811329-afff-7b14-8eb1-c517c06754e0
+    difficulty: 3
+    stem: "Primary deficit is equal to:"
+    options:
+      - { id: a, text: "fiscal deficit minus interest payments" }
+      - { id: b, text: "revenue deficit minus capital expenditure" }
+      - { id: c, text: "fiscal deficit plus interest payments" }
+      - { id: d, text: "total receipts minus total expenditure" }
+    correct: a
+    explanation: "Primary deficit removes the burden of past borrowing by subtracting interest payments from the fiscal deficit."
+  - id: 5e330000-0010-4000-8000-000000000004
+    topic_id: aeec5365-5562-7149-86e9-3ceb2f5e7ce3
+    difficulty: 1
+    stem: "The money market mainly deals with funds for a period of:"
+    options:
+      - { id: a, text: "more than ten years" }
+      - { id: b, text: "five to ten years" }
+      - { id: c, text: "up to one year" }
+      - { id: d, text: "perpetual funds with no maturity" }
+    correct: c
+    explanation: "The money market trades short-term instruments that mature in up to one year, while long-term funds belong to the capital market."
+  - id: 5e330000-0010-4000-8000-000000000005
+    topic_id: aeec5365-5562-7149-86e9-3ceb2f5e7ce3
+    difficulty: 2
+    stem: "Which of the following instruments is traded in the money market?"
+    options:
+      - { id: a, text: "Equity share" }
+      - { id: b, text: "Debenture with a ten-year maturity" }
+      - { id: c, text: "Preference share" }
+      - { id: d, text: "Treasury bill" }
+    correct: d
+    explanation: "Treasury bills are short-term government securities, so they are a money market instrument."
+  - id: 5e330000-0010-4000-8000-000000000006
+    topic_id: aeec5365-5562-7149-86e9-3ceb2f5e7ce3
+    difficulty: 3
+    stem: "When a company sells its shares to the public for the first time through an initial public offer (IPO), the sale takes place in the:"
+    options:
+      - { id: a, text: "primary market" }
+      - { id: b, text: "secondary market" }
+      - { id: c, text: "call money market" }
+      - { id: d, text: "foreign exchange market" }
+    correct: a
+    explanation: "New securities issued directly by the company to investors are sold in the primary market; later trading among investors is the secondary market."
+  - id: 5e330000-0010-4000-8000-000000000007
+    topic_id: 9cc8af01-fba3-75b4-86f5-34b586c55006
+    difficulty: 1
+    stem: "India's economy is called a mixed economy because:"
+    options:
+      - { id: a, text: "only the government owns all enterprises" }
+      - { id: b, text: "only private firms are allowed to operate" }
+      - { id: c, text: "the public and private sectors operate together" }
+      - { id: d, text: "it has no market prices" }
+    correct: c
+    explanation: "A mixed economy has both public sector and private sector enterprises working side by side."
+  - id: 5e330000-0010-4000-8000-000000000008
+    topic_id: 9cc8af01-fba3-75b4-86f5-34b586c55006
+    difficulty: 2
+    stem: "Manufacturing belongs to which sector of the economy?"
+    options:
+      - { id: a, text: "Primary sector" }
+      - { id: b, text: "Secondary sector" }
+      - { id: c, text: "Tertiary sector" }
+      - { id: d, text: "Quaternary sector" }
+    correct: b
+    explanation: "The secondary sector turns raw materials into finished goods, which is what manufacturing does."
+  - id: 5e330000-0010-4000-8000-000000000009
+    topic_id: 9cc8af01-fba3-75b4-86f5-34b586c55006
+    difficulty: 3
+    stem: "The Goods and Services Tax (GST) came into effect in India on 1 July of the year:"
+    options:
+      - { id: a, text: "2017" }
+      - { id: b, text: "2015" }
+      - { id: c, text: "2019" }
+      - { id: d, text: "2012" }
+    correct: a
+    explanation: "GST was rolled out nationwide on 1 July 2017, replacing many indirect taxes with one tax."
+  - id: 5e330000-0010-4000-8000-000000000010
+    topic_id: e179c45f-c186-7401-8943-f8d5373027b6
+    difficulty: 1
+    stem: "An entrepreneur is best described as a person who:"
+    options:
+      - { id: a, text: "works only for a fixed salary" }
+      - { id: b, text: "only lends money for interest" }
+      - { id: c, text: "organises resources and bears the risk of a new business" }
+      - { id: d, text: "only sells government bonds" }
+    correct: c
+    explanation: "An entrepreneur brings together land, labour and capital to start a venture and accepts its risk and reward."
+  - id: 5e330000-0010-4000-8000-000000000011
+    topic_id: e179c45f-c186-7401-8943-f8d5373027b6
+    difficulty: 2
+    stem: "The Startup India initiative was launched by the Government of India in:"
+    options:
+      - { id: a, text: "2010" }
+      - { id: b, text: "2016" }
+      - { id: c, text: "2005" }
+      - { id: d, text: "2020" }
+    correct: b
+    explanation: "Startup India was launched in January 2016 to support new ventures."
+  - id: 5e330000-0010-4000-8000-000000000012
+    topic_id: e179c45f-c186-7401-8943-f8d5373027b6
+    difficulty: 3
+    stem: "Joseph Schumpeter described the entrepreneur mainly as:"
+    options:
+      - { id: a, text: "a passive investor" }
+      - { id: b, text: "a tax collector" }
+      - { id: c, text: "a salaried clerk" }
+      - { id: d, text: "an innovator who introduces new combinations" }
+    correct: d
+    explanation: "Schumpeter's view is that the entrepreneur's key function is innovation, such as new products, methods or markets."
+  - id: 5e330000-0010-4000-8000-000000000013
+    topic_id: 4b3c5072-2dfa-734f-8dda-a5ecb5dfcfda
+    difficulty: 1
+    stem: "Which of the following is an internal factor of the business environment?"
+    options:
+      - { id: a, text: "Inflation in the economy" }
+      - { id: b, text: "The company's mission and objectives" }
+      - { id: c, text: "Government licensing policy" }
+      - { id: d, text: "A competitor's price cut" }
+    correct: b
+    explanation: "Internal factors lie within the firm and under its control, such as its mission, objectives and management."
+  - id: 5e330000-0010-4000-8000-000000000014
+    topic_id: 4b3c5072-2dfa-734f-8dda-a5ecb5dfcfda
+    difficulty: 2
+    stem: "In a PESTLE analysis, a change in interest rates falls under which factor?"
+    options:
+      - { id: a, text: "Political" }
+      - { id: b, text: "Social" }
+      - { id: c, text: "Technological" }
+      - { id: d, text: "Economic" }
+    correct: d
+    explanation: "Interest rates are part of the economy, so they sit under the Economic factor."
+  - id: 5e330000-0010-4000-8000-000000000015
+    topic_id: 4b3c5072-2dfa-734f-8dda-a5ecb5dfcfda
+    difficulty: 3
+    stem: "Which of the following is part of the macro environment of a business?"
+    options:
+      - { id: a, text: "Demographic changes in the country" }
+      - { id: b, text: "The firm's own employees" }
+      - { id: c, text: "The firm's regular suppliers" }
+      - { id: d, text: "The firm's direct customers" }
+    correct: a
+    explanation: "Demographics affect all businesses in a country and are a macro factor, while suppliers and customers are micro-environment elements."
+  - id: 5e330000-0010-4000-8000-000000000016
+    topic_id: bae96b7a-b34b-73fc-8ee8-b701d97a228e
+    difficulty: 1
+    stem: "Which institution is the central bank of India?"
+    options:
+      - { id: a, text: "SEBI" }
+      - { id: b, text: "NABARD" }
+      - { id: c, text: "Reserve Bank of India" }
+      - { id: d, text: "IRDAI" }
+    correct: c
+    explanation: "The Reserve Bank of India is the country's central bank and issues currency and regulates monetary policy."
+  - id: 5e330000-0010-4000-8000-000000000017
+    topic_id: bae96b7a-b34b-73fc-8ee8-b701d97a228e
+    difficulty: 2
+    stem: "The Securities and Exchange Board of India was given statutory status by the SEBI Act of:"
+    options:
+      - { id: a, text: "1956" }
+      - { id: b, text: "1935" }
+      - { id: c, text: "2002" }
+      - { id: d, text: "1992" }
+    correct: d
+    explanation: "The SEBI Act, 1992 gave SEBI statutory powers to regulate the securities market."
+  - id: 5e330000-0010-4000-8000-000000000018
+    topic_id: bae96b7a-b34b-73fc-8ee8-b701d97a228e
+    difficulty: 3
+    stem: "The Competition Commission of India was set up to:"
+    options:
+      - { id: a, text: "prevent practices that harm competition in markets" }
+      - { id: b, text: "regulate the printing of currency" }
+      - { id: c, text: "issue licences to banks" }
+      - { id: d, text: "fix minimum support prices" }
+    correct: a
+    explanation: "The Competition Act, 2002 created the CCI to stop anti-competitive agreements and abuse of dominant position."
+  - id: 5e330000-0010-4000-8000-000000000019
+    topic_id: 984eb092-0f8a-7800-81d0-f2cb4b23b89f
+    difficulty: 1
+    stem: "The headquarters of the World Trade Organization is in:"
+    options:
+      - { id: a, text: "New York" }
+      - { id: b, text: "Washington, D.C." }
+      - { id: c, text: "Geneva" }
+      - { id: d, text: "Paris" }
+    correct: c
+    explanation: "The WTO has its headquarters in Geneva, Switzerland."
+  - id: 5e330000-0010-4000-8000-000000000020
+    topic_id: 984eb092-0f8a-7800-81d0-f2cb4b23b89f
+    difficulty: 2
+    stem: "Which international body mainly promotes monetary cooperation and gives balance-of-payments support to member countries?"
+    options:
+      - { id: a, text: "World Trade Organization" }
+      - { id: b, text: "International Monetary Fund" }
+      - { id: c, text: "UNESCO" }
+      - { id: d, text: "World Health Organization" }
+    correct: b
+    explanation: "The International Monetary Fund works on global monetary cooperation and lends to countries facing payment difficulties."
+  - id: 5e330000-0010-4000-8000-000000000021
+    topic_id: 984eb092-0f8a-7800-81d0-f2cb4b23b89f
+    difficulty: 3
+    stem: "Foreign direct investment differs from foreign portfolio investment mainly because FDI:"
+    options:
+      - { id: a, text: "gives the investor a lasting interest and control in the enterprise" }
+      - { id: b, text: "is made only in government bonds" }
+      - { id: c, text: "can never be withdrawn" }
+      - { id: d, text: "is made only by Indian residents" }
+    correct: a
+    explanation: "FDI involves a long-term stake with management influence, while portfolio investment is a passive holding of securities."
+  - id: 5e330000-0010-4000-8000-000000000022
+    topic_id: 60fcdc49-1ad6-7c95-8739-891b57457811
+    difficulty: 1
+    stem: "The Environment (Protection) Act was enacted in the year:"
+    options:
+      - { id: a, text: "1974" }
+      - { id: b, text: "1981" }
+      - { id: c, text: "1986" }
+      - { id: d, text: "2002" }
+    correct: c
+    explanation: "The Environment (Protection) Act was passed in 1986, whereas 1974 and 1981 are the Water and Air Acts."
+  - id: 5e330000-0010-4000-8000-000000000023
+    topic_id: 60fcdc49-1ad6-7c95-8739-891b57457811
+    difficulty: 2
+    stem: "The \"polluter pays\" principle means that:"
+    options:
+      - { id: a, text: "the general public pays for all pollution" }
+      - { id: b, text: "the one who causes pollution bears the cost of the damage and its control" }
+      - { id: c, text: "only the government cleans up pollution" }
+      - { id: d, text: "polluters are exempt from liability" }
+    correct: b
+    explanation: "The principle puts the cost of environmental damage on the party that caused it."
+  - id: 5e330000-0010-4000-8000-000000000024
+    topic_id: 60fcdc49-1ad6-7c95-8739-891b57457811
+    difficulty: 3
+    stem: "The National Green Tribunal was established in:"
+    options:
+      - { id: a, text: "1986" }
+      - { id: b, text: "1995" }
+      - { id: c, text: "2005" }
+      - { id: d, text: "2010" }
+    correct: d
+    explanation: "The National Green Tribunal was set up in 2010 under the National Green Tribunal Act to decide environmental cases."
+  - id: 5e330000-0010-4000-8000-000000000025
+    topic_id: b182646b-f3c8-7a57-8fd8-69209e9d96bd
+    difficulty: 1
+    stem: "Artificial intelligence refers to:"
+    options:
+      - { id: a, text: "only manual data entry" }
+      - { id: b, text: "computer systems that perform tasks which normally need human intelligence" }
+      - { id: c, text: "only physical robots in factories" }
+      - { id: d, text: "printed business reports" }
+    correct: b
+    explanation: "AI covers software that can learn, reason or decide, tasks usually done by human intelligence."
+  - id: 5e330000-0010-4000-8000-000000000026
+    topic_id: b182646b-f3c8-7a57-8fd8-69209e9d96bd
+    difficulty: 2
+    stem: "In machine learning, a system improves by:"
+    options:
+      - { id: a, text: "being rewritten by hand for every case" }
+      - { id: b, text: "memorising a fixed rulebook only" }
+      - { id: c, text: "guessing randomly" }
+      - { id: d, text: "learning patterns from data" }
+    correct: d
+    explanation: "Machine learning models find patterns in data and improve their results from it."
+  - id: 5e330000-0010-4000-8000-000000000027
+    topic_id: b182646b-f3c8-7a57-8fd8-69209e9d96bd
+    difficulty: 3
+    stem: "Algorithmic bias in an AI system most commonly arises when:"
+    options:
+      - { id: a, text: "the training data reflects unfair or unbalanced patterns" }
+      - { id: b, text: "the computer is switched off" }
+      - { id: c, text: "the user types too slowly" }
+      - { id: d, text: "the screen is small" }
+    correct: a
+    explanation: "A model learns from its data, so skewed or unfair data produces skewed or unfair outputs."
+  - id: 5e330000-0010-4000-8000-000000000028
+    topic_id: 4fd7f5a1-8486-7e9e-81dd-d4b83678f26f
+    difficulty: 1
+    stem: "Timely and accurate disclosure of company information to stakeholders reflects the principle of:"
+    options:
+      - { id: a, text: "secrecy" }
+      - { id: b, text: "competition" }
+      - { id: c, text: "transparency" }
+      - { id: d, text: "diversification" }
+    correct: c
+    explanation: "Transparency means stakeholders get clear, accurate and timely information about the company."
+  - id: 5e330000-0010-4000-8000-000000000029
+    topic_id: 4fd7f5a1-8486-7e9e-81dd-d4b83678f26f
+    difficulty: 2
+    stem: "The main role of an independent director on a board is to:"
+    options:
+      - { id: a, text: "manage daily production" }
+      - { id: b, text: "hold the promoters' shares" }
+      - { id: c, text: "collect taxes for the company" }
+      - { id: d, text: "bring unbiased judgement to board decisions" }
+    correct: d
+    explanation: "Independent directors have no material link to management or promoters, so they can judge matters objectively."
+  - id: 5e330000-0010-4000-8000-000000000030
+    topic_id: 4fd7f5a1-8486-7e9e-81dd-d4b83678f26f
+    difficulty: 3
+    stem: "Under the Companies Act, 2013, a public company must have at least how many directors?"
+    options:
+      - { id: a, text: "Three" }
+      - { id: b, text: "Two" }
+      - { id: c, text: "Five" }
+      - { id: d, text: "Seven" }
+    correct: a
+    explanation: "A public company needs a minimum of three directors, while a private company needs two."
+  - id: 5e330000-0010-4000-8000-000000000031
+    topic_id: 75a502ec-b8a7-7e5b-8866-6e58c923ea35
+    difficulty: 1
+    stem: "In India, the supreme law of the land is:"
+    options:
+      - { id: a, text: "the Indian Penal Code" }
+      - { id: b, text: "the Contract Act" }
+      - { id: c, text: "the Constitution of India" }
+      - { id: d, text: "the Companies Act" }
+    correct: c
+    explanation: "All other laws must conform to the Constitution, which is therefore the supreme law."
+  - id: 5e330000-0010-4000-8000-000000000032
+    topic_id: 75a502ec-b8a7-7e5b-8866-6e58c923ea35
+    difficulty: 2
+    stem: "The branch of law dealing with offences against society that the State punishes is:"
+    options:
+      - { id: a, text: "contract law" }
+      - { id: b, text: "criminal law" }
+      - { id: c, text: "company law" }
+      - { id: d, text: "property law" }
+    correct: b
+    explanation: "Criminal law defines offences treated as wrongs against society and prescribes punishment by the State."
+  - id: 5e330000-0010-4000-8000-000000000034
+    topic_id: 24f13ef6-aecd-7fd6-8a96-0f4917e1794b
+    difficulty: 1
+    stem: "A company, once incorporated, is treated in law as:"
+    options:
+      - { id: a, text: "the same as its members" }
+      - { id: b, text: "a partnership of its directors" }
+      - { id: c, text: "a separate legal person distinct from its members" }
+      - { id: d, text: "a part of the Government" }
+    correct: c
+    explanation: "Incorporation creates a separate legal entity, a principle settled in Salomon v. Salomon."
+  - id: 5e330000-0010-4000-8000-000000000036
+    topic_id: 24f13ef6-aecd-7fd6-8a96-0f4917e1794b
+    difficulty: 3
+    stem: "The maximum number of members in a private company is generally limited to:"
+    options:
+      - { id: a, text: "50" }
+      - { id: b, text: "100" }
+      - { id: c, text: "500" }
+      - { id: d, text: "200" }
+    correct: d
+    explanation: "The Companies Act, 2013 caps a private company at 200 members, not counting certain employees and ex-employees."
+  - id: 5e330000-0010-4000-8000-000000000037
+    topic_id: e83d56bf-27f9-776b-856b-158cf74c0868
+    difficulty: 1
+    stem: "The Indian Contract Act was passed in:"
+    options:
+      - { id: a, text: "1930" }
+      - { id: b, text: "1872" }
+      - { id: c, text: "1932" }
+      - { id: d, text: "1881" }
+    correct: b
+    explanation: "The Indian Contract Act came into force in 1872."
+  - id: 5e330000-0010-4000-8000-000000000038
+    topic_id: e83d56bf-27f9-776b-856b-158cf74c0868
+    difficulty: 2
+    stem: "Under the Indian Contract Act, a contract is:"
+    options:
+      - { id: a, text: "any promise between friends" }
+      - { id: b, text: "any social invitation" }
+      - { id: c, text: "any written paper" }
+      - { id: d, text: "an agreement enforceable by law" }
+    correct: d
+    explanation: "Section 2(h) defines a contract as an agreement enforceable by law."
+  - id: 5e330000-0010-4000-8000-000000000039
+    topic_id: e83d56bf-27f9-776b-856b-158cf74c0868
+    difficulty: 3
+    stem: "An agreement made with a minor in India is:"
+    options:
+      - { id: a, text: "void from the beginning" }
+      - { id: b, text: "valid and fully enforceable" }
+      - { id: c, text: "voidable at the option of the other party" }
+      - { id: d, text: "valid only if it is oral" }
+    correct: a
+    explanation: "A minor is not competent to contract, so such an agreement is void ab initio, as held in Mohori Bibee v. Dharmodas Ghose."
+  - id: 5e330000-0010-4000-8000-000000000040
+    topic_id: 05afc4ae-c453-743d-835d-f70671ed9617
+    difficulty: 1
+    stem: "The Indian Partnership Act was enacted in:"
+    options:
+      - { id: a, text: "1872" }
+      - { id: b, text: "1956" }
+      - { id: c, text: "1932" }
+      - { id: d, text: "2008" }
+    correct: c
+    explanation: "The Indian Partnership Act was passed in 1932; the LLP Act came in 2008."
+  - id: 5e330000-0010-4000-8000-000000000042
+    topic_id: 05afc4ae-c453-743d-835d-f70671ed9617
+    difficulty: 3
+    stem: "Every LLP must have at least how many designated partners?"
+    options:
+      - { id: a, text: "Two" }
+      - { id: b, text: "Five" }
+      - { id: c, text: "Seven" }
+      - { id: d, text: "One" }
+    correct: a
+    explanation: "An LLP needs a minimum of two designated partners, at least one of whom is resident in India."
+  - id: 5e330000-0010-4000-8000-000000000043
+    topic_id: 42e25905-0f91-7892-800b-aa0e2b5a8153
+    difficulty: 1
+    stem: "The Sale of Goods Act was passed in:"
+    options:
+      - { id: a, text: "1872" }
+      - { id: b, text: "1881" }
+      - { id: c, text: "1930" }
+      - { id: d, text: "2013" }
+    correct: c
+    explanation: "The Sale of Goods Act came into force in 1930."
+  - id: 5e330000-0010-4000-8000-000000000044
+    topic_id: 42e25905-0f91-7892-800b-aa0e2b5a8153
+    difficulty: 2
+    stem: "If a warranty is breached in a contract of sale, the buyer can generally:"
+    options:
+      - { id: a, text: "reject the goods and cancel the contract" }
+      - { id: b, text: "claim damages but not reject the goods" }
+      - { id: c, text: "do nothing at all" }
+      - { id: d, text: "take ownership of the seller's shop" }
+    correct: b
+    explanation: "A warranty is a minor term, so its breach gives a right to damages only, unlike a breach of condition."
+  - id: 5e330000-0010-4000-8000-000000000046
+    topic_id: 069aa5d2-d4ca-74ab-895a-8e02851e167c
+    difficulty: 1
+    stem: "The Negotiable Instruments Act, which covers cheques, was enacted in:"
+    options:
+      - { id: a, text: "1872" }
+      - { id: b, text: "1930" }
+      - { id: c, text: "1881" }
+      - { id: d, text: "1932" }
+    correct: c
+    explanation: "The Negotiable Instruments Act was passed in 1881."
+  - id: 5e330000-0010-4000-8000-000000000048
+    topic_id: 069aa5d2-d4ca-74ab-895a-8e02851e167c
+    difficulty: 3
+    stem: "Dishonour of a cheque for insufficiency of funds is made an offence by Section:"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "73" }
+      - { id: c, text: "118" }
+      - { id: d, text: "138" }
+    correct: d
+    explanation: "Section 138 of the Negotiable Instruments Act makes cheque dishonour for insufficient funds a punishable offence."
+  - id: 5e330000-0010-4000-8000-000000000049
+    topic_id: 674cdea9-8008-7e65-84a8-32d35c2fbab4
+    difficulty: 1
+    stem: "Management is best described as:"
+    options:
+      - { id: a, text: "doing all the work by oneself" }
+      - { id: b, text: "getting work done through people to achieve goals" }
+      - { id: c, text: "only keeping records" }
+      - { id: d, text: "owning a business" }
+    correct: b
+    explanation: "Management is the process of coordinating people and resources to reach set goals."
+  - id: 5e330000-0010-4000-8000-000000000050
+    topic_id: 674cdea9-8008-7e65-84a8-32d35c2fbab4
+    difficulty: 2
+    stem: "Which level of management sets the overall objectives and policies of an organisation?"
+    options:
+      - { id: a, text: "Supervisory level" }
+      - { id: b, text: "Lower level" }
+      - { id: c, text: "Middle level" }
+      - { id: d, text: "Top level" }
+    correct: d
+    explanation: "Top management, such as the board and chief executive, decides objectives and policy."
+  - id: 5e330000-0010-4000-8000-000000000052
+    topic_id: 3480d1f3-84c2-7ee9-8d54-88df7e5fbbbf
+    difficulty: 1
+    stem: "Which function of management comes first?"
+    options:
+      - { id: a, text: "Controlling" }
+      - { id: b, text: "Staffing" }
+      - { id: c, text: "Planning" }
+      - { id: d, text: "Directing" }
+    correct: c
+    explanation: "Planning sets goals and the way to reach them, so the other functions follow from it."
+  - id: 5e330000-0010-4000-8000-000000000053
+    topic_id: 3480d1f3-84c2-7ee9-8d54-88df7e5fbbbf
+    difficulty: 2
+    stem: "Comparing actual performance with set standards and correcting deviations is part of:"
+    options:
+      - { id: a, text: "planning" }
+      - { id: b, text: "staffing" }
+      - { id: c, text: "organising" }
+      - { id: d, text: "controlling" }
+    correct: d
+    explanation: "Controlling measures results against standards and takes corrective action."
+  - id: 5e330000-0010-4000-8000-000000000054
+    topic_id: 3480d1f3-84c2-7ee9-8d54-88df7e5fbbbf
+    difficulty: 3
+    stem: "Motivation, leadership and communication are elements of which function of management?"
+    options:
+      - { id: a, text: "Directing" }
+      - { id: b, text: "Controlling" }
+      - { id: c, text: "Planning" }
+      - { id: d, text: "Organising" }
+    correct: a
+    explanation: "Directing guides and inspires people to work towards the goals, using motivation, leadership and communication."
+  - id: 5e330000-0010-4000-8000-000000000055
+    topic_id: 7ef92c5a-2cf2-7db7-8523-b9af91b15a53
+    difficulty: 1
+    stem: "The principle of unity of command means that each employee:"
+    options:
+      - { id: a, text: "receives orders from several superiors" }
+      - { id: b, text: "has no superior" }
+      - { id: c, text: "receives orders from one superior only" }
+      - { id: d, text: "reports only to subordinates" }
+    correct: c
+    explanation: "Unity of command, one of Fayol's principles, avoids confusion by giving each person one boss."
+  - id: 5e330000-0010-4000-8000-000000000056
+    topic_id: 7ef92c5a-2cf2-7db7-8523-b9af91b15a53
+    difficulty: 2
+    stem: "Time and motion study is associated with:"
+    options:
+      - { id: a, text: "the human relations approach" }
+      - { id: b, text: "scientific management" }
+      - { id: c, text: "bureaucracy theory" }
+      - { id: d, text: "management by objectives" }
+    correct: b
+    explanation: "Taylor used time and motion study to find the one best way of doing a job."
+  - id: 5e330000-0010-4000-8000-000000000057
+    topic_id: 7ef92c5a-2cf2-7db7-8523-b9af91b15a53
+    difficulty: 3
+    stem: "Management by Objectives (MBO) was popularised by:"
+    options:
+      - { id: a, text: "Peter Drucker" }
+      - { id: b, text: "F. W. Taylor" }
+      - { id: c, text: "Henri Fayol" }
+      - { id: d, text: "Elton Mayo" }
+    correct: a
+    explanation: "Peter Drucker introduced MBO in his 1954 book The Practice of Management."
+  - id: 5e330000-0010-4000-8000-000000000058
+    topic_id: f1953a87-095f-74a0-8dc3-0a958cbde4cc
+    difficulty: 1
+    stem: "Under the Companies Act, 2013, a company secretary is classed as:"
+    options:
+      - { id: a, text: "an independent director" }
+      - { id: b, text: "a statutory auditor" }
+      - { id: c, text: "a Key Managerial Personnel" }
+      - { id: d, text: "a promoter" }
+    correct: c
+    explanation: "Section 2(51) lists the company secretary among the Key Managerial Personnel."
+  - id: 5e330000-0010-4000-8000-000000000059
+    topic_id: f1953a87-095f-74a0-8dc3-0a958cbde4cc
+    difficulty: 2
+    stem: "The Institute of Company Secretaries of India was established under the:"
+    options:
+      - { id: a, text: "Companies Act, 2013" }
+      - { id: b, text: "Company Secretaries Act, 1980" }
+      - { id: c, text: "Chartered Accountants Act, 1949" }
+      - { id: d, text: "SEBI Act, 1992" }
+    correct: b
+    explanation: "ICSI is a statutory body created by the Company Secretaries Act, 1980."
+  - id: 5e330000-0010-4000-8000-000000000060
+    topic_id: f1953a87-095f-74a0-8dc3-0a958cbde4cc
+    difficulty: 3
+    stem: "In a SWOT analysis, which pair of factors is external to the organisation?"
+    options:
+      - { id: a, text: "Strengths and weaknesses" }
+      - { id: b, text: "Strengths and opportunities" }
+      - { id: c, text: "Weaknesses and threats" }
+      - { id: d, text: "Opportunities and threats" }
+    correct: d
+    explanation: "Opportunities and threats come from outside the firm, while strengths and weaknesses are internal."
+  - id: 5e330000-0010-4000-8000-000000000061
+    topic_id: d08bad0b-c96c-7009-8736-2d5ef06db8f8
+    difficulty: 1
+    stem: "Corporate governance is best described as:"
+    options:
+      - { id: a, text: "only the audit of accounts" }
+      - { id: b, text: "the system by which companies are directed and controlled" }
+      - { id: c, text: "only tax planning" }
+      - { id: d, text: "only the marketing of products" }
+    correct: b
+    explanation: "Corporate governance covers the rules and practices through which a company is directed and held accountable."
+  - id: 5e330000-0010-4000-8000-000000000062
+    topic_id: d08bad0b-c96c-7009-8736-2d5ef06db8f8
+    difficulty: 2
+    stem: "The agency problem in a company arises from a conflict of interest between:"
+    options:
+      - { id: a, text: "customers and suppliers" }
+      - { id: b, text: "auditors and lenders" }
+      - { id: c, text: "employees and the Government" }
+      - { id: d, text: "shareholders (principals) and managers (agents)" }
+    correct: d
+    explanation: "Managers act for shareholders but may pursue their own interests, which is the agency problem."
+  - id: 5e330000-0010-4000-8000-000000000063
+    topic_id: d08bad0b-c96c-7009-8736-2d5ef06db8f8
+    difficulty: 3
+    stem: "The Cadbury Committee, whose report shaped governance codes worldwide, was set up in:"
+    options:
+      - { id: a, text: "the United Kingdom" }
+      - { id: b, text: "India" }
+      - { id: c, text: "the United States" }
+      - { id: d, text: "Japan" }
+    correct: a
+    explanation: "The Cadbury Committee was formed in the UK in 1991 and reported in 1992 on the financial aspects of corporate governance."
+  - id: 5e330000-0010-4000-8000-000000000064
+    topic_id: a60f4d97-c614-7982-85d0-68908bc1e34a
+    difficulty: 1
+    stem: "Governance norms for listed companies in India are laid down in the:"
+    options:
+      - { id: a, text: "Indian Penal Code" }
+      - { id: b, text: "Sale of Goods Act" }
+      - { id: c, text: "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015" }
+      - { id: d, text: "Banking Regulation Act" }
+    correct: c
+    explanation: "The SEBI LODR Regulations, 2015 set the corporate governance requirements for listed entities."
+  - id: 5e330000-0010-4000-8000-000000000065
+    topic_id: a60f4d97-c614-7982-85d0-68908bc1e34a
+    difficulty: 2
+    stem: "The first SEBI committee on corporate governance, set up in 1999, was chaired by:"
+    options:
+      - { id: a, text: "N. R. Narayana Murthy" }
+      - { id: b, text: "Uday Kotak" }
+      - { id: c, text: "Naresh Chandra" }
+      - { id: d, text: "Kumar Mangalam Birla" }
+    correct: d
+    explanation: "The Kumar Mangalam Birla Committee's recommendations led to Clause 49 of the listing agreement."
+  - id: 5e330000-0010-4000-8000-000000000066
+    topic_id: a60f4d97-c614-7982-85d0-68908bc1e34a
+    difficulty: 3
+    stem: "Under the Companies Act, 2013, which companies must have at least one woman director?"
+    options:
+      - { id: a, text: "Prescribed classes of companies, including listed companies" }
+      - { id: b, text: "Only sole proprietorships" }
+      - { id: c, text: "Only charitable trusts" }
+      - { id: d, text: "Only foreign companies without Indian operations" }
+    correct: a
+    explanation: "Section 149(1) requires prescribed classes of companies, which include listed companies, to appoint at least one woman director."
+  - id: 5e330000-0010-4000-8000-000000000067
+    topic_id: d32200c2-3e3f-730f-8374-e2c22eeda6fb
+    difficulty: 1
+    stem: "A balanced board has a mix of:"
+    options:
+      - { id: a, text: "only relatives of the promoter" }
+      - { id: b, text: "only government nominees" }
+      - { id: c, text: "executive, non-executive and independent directors" }
+      - { id: d, text: "only employees" }
+    correct: c
+    explanation: "A balanced board combines directors who run the business with others who oversee it independently."
+  - id: 5e330000-0010-4000-8000-000000000068
+    topic_id: d32200c2-3e3f-730f-8374-e2c22eeda6fb
+    difficulty: 2
+    stem: "Separating the roles of chairperson and chief executive helps because it:"
+    options:
+      - { id: a, text: "gives one person all the power" }
+      - { id: b, text: "reduces concentration of power and improves board oversight" }
+      - { id: c, text: "removes the need for a board" }
+      - { id: d, text: "raises dividends automatically" }
+    correct: b
+    explanation: "With different people in each role, the chair can oversee management instead of overseeing themselves."
+  - id: 5e330000-0010-4000-8000-000000000069
+    topic_id: d32200c2-3e3f-730f-8374-e2c22eeda6fb
+    difficulty: 3
+    stem: "Which person can qualify as an independent director of a company?"
+    options:
+      - { id: a, text: "A person with no material pecuniary relationship with the company beyond director's remuneration" }
+      - { id: b, text: "A promoter of the company" }
+      - { id: c, text: "A person who was an employee of the company in the last three years" }
+      - { id: d, text: "The company's Managing Director" }
+    correct: a
+    explanation: "Section 149(6) requires independence from the company and promoters, with no material financial ties apart from remuneration as a director."
+  - id: 5e330000-0010-4000-8000-000000000070
+    topic_id: a5fc616c-7dda-796a-882f-0d9fbe8c82fd
+    difficulty: 1
+    stem: "Secretarial Standards SS-1 and SS-2 relate to:"
+    options:
+      - { id: a, text: "audit and taxation" }
+      - { id: b, text: "dividends and bonus shares" }
+      - { id: c, text: "Board meetings and General meetings" }
+      - { id: d, text: "winding up and mergers" }
+    correct: c
+    explanation: "SS-1 deals with meetings of the Board of Directors and SS-2 with General Meetings."
+  - id: 5e330000-0010-4000-8000-000000000071
+    topic_id: a5fc616c-7dda-796a-882f-0d9fbe8c82fd
+    difficulty: 2
+    stem: "Secretarial Standards are issued by:"
+    options:
+      - { id: a, text: "SEBI" }
+      - { id: b, text: "the Institute of Company Secretaries of India" }
+      - { id: c, text: "the Reserve Bank of India" }
+      - { id: d, text: "the Competition Commission of India" }
+    correct: b
+    explanation: "ICSI issues the Secretarial Standards, and the Companies Act makes compliance with them mandatory."
+  - id: 5e330000-0010-4000-8000-000000000072
+    topic_id: a5fc616c-7dda-796a-882f-0d9fbe8c82fd
+    difficulty: 3
+    stem: "Under Section 173, the gap between two consecutive Board meetings must not exceed:"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "60 days" }
+      - { id: c, text: "90 days" }
+      - { id: d, text: "120 days" }
+    correct: d
+    explanation: "Section 173 requires at least four Board meetings a year, with no more than 120 days between two meetings."
+  - id: 5e330000-0010-4000-8000-000000000073
+    topic_id: 90b9cdeb-258a-7bd9-8c72-f9c1118c6a74
+    difficulty: 1
+    stem: "The audit committee mainly oversees:"
+    options:
+      - { id: a, text: "financial reporting and internal controls" }
+      - { id: b, text: "product design" }
+      - { id: c, text: "recruitment of factory workers" }
+      - { id: d, text: "advertising campaigns" }
+    correct: a
+    explanation: "The audit committee reviews financial statements, internal controls and the audit process."
+  - id: 5e330000-0010-4000-8000-000000000074
+    topic_id: 90b9cdeb-258a-7bd9-8c72-f9c1118c6a74
+    difficulty: 2
+    stem: "A Nomination and Remuneration Committee mainly recommends:"
+    options:
+      - { id: a, text: "the dividend rate to shareholders" }
+      - { id: b, text: "audit fees only" }
+      - { id: c, text: "the appointment and remuneration of directors and senior management" }
+      - { id: d, text: "new product prices" }
+    correct: c
+    explanation: "Section 178 gives this committee the task of recommending director appointments and pay policy."
+  - id: 5e330000-0010-4000-8000-000000000075
+    topic_id: 90b9cdeb-258a-7bd9-8c72-f9c1118c6a74
+    difficulty: 3
+    stem: "Section 177 requires an audit committee of at least:"
+    options:
+      - { id: a, text: "one director" }
+      - { id: b, text: "two directors, all of them executive" }
+      - { id: c, text: "five directors" }
+      - { id: d, text: "three directors, with independent directors forming the majority" }
+    correct: d
+    explanation: "The audit committee must have at least three directors, and independent directors must form the majority."
+  - id: 5e330000-0010-4000-8000-000000000076
+    topic_id: 08373a57-8bb1-731d-8183-b6ab6db4f4e4
+    difficulty: 1
+    stem: "Board diversity refers to:"
+    options:
+      - { id: a, text: "a variety of skills, experience, gender and background among directors" }
+      - { id: b, text: "all directors coming from the same family" }
+      - { id: c, text: "a fixed term for every director" }
+      - { id: d, text: "having only auditors on the board" }
+    correct: a
+    explanation: "A diverse board brings different viewpoints and expertise to decisions."
+  - id: 5e330000-0010-4000-8000-000000000077
+    topic_id: 08373a57-8bb1-731d-8183-b6ab6db4f4e4
+    difficulty: 2
+    stem: "A familiarisation programme for new independent directors helps them to:"
+    options:
+      - { id: a, text: "approve their own pay" }
+      - { id: b, text: "run the factory floor" }
+      - { id: c, text: "understand the company, its business and their role" }
+      - { id: d, text: "vote as proxies for shareholders" }
+    correct: c
+    explanation: "Such programmes teach new directors about the company's operations, industry and responsibilities."
+  - id: 5e330000-0010-4000-8000-000000000078
+    topic_id: 08373a57-8bb1-731d-8183-b6ab6db4f4e4
+    difficulty: 3
+    stem: "The annual evaluation of the Board, its committees and individual directors is meant to:"
+    options:
+      - { id: a, text: "pick a new statutory auditor" }
+      - { id: b, text: "assess performance and find areas to improve" }
+      - { id: c, text: "fix the share price" }
+      - { id: d, text: "remove the need for Board meetings" }
+    correct: b
+    explanation: "Board evaluation reviews how well the board works so that weak areas can be improved."
+  - id: 5e330000-0010-4000-8000-000000000079
+    topic_id: 9a3eaaae-bf2c-7a71-8ad3-1f25d44c9b73
+    difficulty: 1
+    stem: "A promoter-driven company is one in which:"
+    options:
+      - { id: a, text: "promoters hold substantial control over decisions" }
+      - { id: b, text: "no one owns any shares" }
+      - { id: c, text: "only the Government owns shares" }
+      - { id: d, text: "there is no board of directors" }
+    correct: a
+    explanation: "In a promoter-driven company the founders or their family hold enough shares to direct the business."
+  - id: 5e330000-0010-4000-8000-000000000080
+    topic_id: 9a3eaaae-bf2c-7a71-8ad3-1f25d44c9b73
+    difficulty: 2
+    stem: "In a professionally managed company:"
+    options:
+      - { id: a, text: "promoters must run every department" }
+      - { id: b, text: "shareholders are barred from voting" }
+      - { id: c, text: "management is largely handled by hired professionals who need not be owners" }
+      - { id: d, text: "there is no board" }
+    correct: c
+    explanation: "Ownership and management are separate, with trained professionals running the business."
+  - id: 5e330000-0010-4000-8000-000000000081
+    topic_id: 9a3eaaae-bf2c-7a71-8ad3-1f25d44c9b73
+    difficulty: 3
+    stem: "A key governance concern in promoter-driven companies is:"
+    options:
+      - { id: a, text: "a lack of any shareholders" }
+      - { id: b, text: "related party transactions that may favour promoters over minority shareholders" }
+      - { id: c, text: "having too many statutory auditors" }
+      - { id: d, text: "too many public holidays" }
+    correct: b
+    explanation: "Strong promoter control can lead to dealings with related parties that harm minority shareholders."
+  - id: 5e330000-0010-4000-8000-000000000082
+    topic_id: 5ad5f8ec-822c-7cb7-8e3d-a15efd56d691
+    difficulty: 1
+    stem: "The Board's Report that accompanies the financial statements is required under Section:"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "10" }
+      - { id: c, text: "100" }
+      - { id: d, text: "134" }
+    correct: d
+    explanation: "Section 134 of the Companies Act, 2013 sets out what the Board's Report must contain."
+  - id: 5e330000-0010-4000-8000-000000000083
+    topic_id: 5ad5f8ec-822c-7cb7-8e3d-a15efd56d691
+    difficulty: 2
+    stem: "Regulation 46 of the SEBI LODR Regulations requires a listed entity to:"
+    options:
+      - { id: a, text: "disclose specified information on its functional website" }
+      - { id: b, text: "close its website every year" }
+      - { id: c, text: "publish only advertisements" }
+      - { id: d, text: "share its website data only with competitors" }
+    correct: a
+    explanation: "Regulation 46 lists the information a listed entity must keep on its website for investors."
+  - id: 5e330000-0010-4000-8000-000000000084
+    topic_id: 5ad5f8ec-822c-7cb7-8e3d-a15efd56d691
+    difficulty: 3
+    stem: "Regulation 30 of the SEBI LODR Regulations deals with:"
+    options:
+      - { id: a, text: "selection of auditors" }
+      - { id: b, text: "dividend tax" }
+      - { id: c, text: "disclosure of material events to stock exchanges" }
+      - { id: d, text: "share buyback pricing" }
+    correct: c
+    explanation: "Regulation 30 requires a listed entity to inform the stock exchanges about material events and information."
+  - id: 5e330000-0010-4000-8000-000000000085
+    topic_id: 0ef2f746-2a0c-7b9c-8de2-b524c10bed4d
+    difficulty: 1
+    stem: "Data governance means:"
+    options:
+      - { id: a, text: "deleting all data" }
+      - { id: b, text: "policies and processes for managing data quality, security and use" }
+      - { id: c, text: "only buying servers" }
+      - { id: d, text: "only printing data" }
+    correct: b
+    explanation: "Data governance sets the rules for how an organisation keeps its data accurate, secure and properly used."
+  - id: 5e330000-0010-4000-8000-000000000086
+    topic_id: 0ef2f746-2a0c-7b9c-8de2-b524c10bed4d
+    difficulty: 2
+    stem: "Under the Digital Personal Data Protection Act, 2023, the person who decides the purpose and means of processing personal data is called a:"
+    options:
+      - { id: a, text: "data principal" }
+      - { id: b, text: "data auditor" }
+      - { id: c, text: "data consumer" }
+      - { id: d, text: "data fiduciary" }
+    correct: d
+    explanation: "The Act calls the entity that decides how and why personal data is processed a data fiduciary; the individual is the data principal."
+  - id: 5e330000-0010-4000-8000-000000000087
+    topic_id: 0ef2f746-2a0c-7b9c-8de2-b524c10bed4d
+    difficulty: 3
+    stem: "The Digital Personal Data Protection Act, 2023 sets up which body to decide on personal data breaches?"
+    options:
+      - { id: a, text: "Data Protection Board of India" }
+      - { id: b, text: "NITI Aayog" }
+      - { id: c, text: "Election Commission of India" }
+      - { id: d, text: "Finance Commission" }
+    correct: a
+    explanation: "The Act establishes the Data Protection Board of India to deal with breaches and complaints."
+  - id: 5e330000-0010-4000-8000-000000000088
+    topic_id: 04baefaa-f6d2-70ce-875b-4bbb41db7821
+    difficulty: 1
+    stem: "An equity shareholder generally has the right to:"
+    options:
+      - { id: a, text: "run the daily operations" }
+      - { id: b, text: "appoint the Managing Director alone" }
+      - { id: c, text: "vote on resolutions at general meetings" }
+      - { id: d, text: "sign the company's cheques" }
+    correct: c
+    explanation: "Voting at general meetings is a basic right of equity shareholders."
+  - id: 5e330000-0010-4000-8000-000000000089
+    topic_id: 04baefaa-f6d2-70ce-875b-4bbb41db7821
+    difficulty: 2
+    stem: "A vigil mechanism under Section 177 allows directors and employees to:"
+    options:
+      - { id: a, text: "vote twice at meetings" }
+      - { id: b, text: "fix the dividend" }
+      - { id: c, text: "appoint auditors" }
+      - { id: d, text: "report genuine concerns" }
+    correct: d
+    explanation: "The vigil or whistle-blower mechanism gives directors and employees a safe way to raise genuine concerns."
+  - id: 5e330000-0010-4000-8000-000000000090
+    topic_id: 04baefaa-f6d2-70ce-875b-4bbb41db7821
+    difficulty: 3
+    stem: "Dividend that remains unclaimed for seven years is transferred to the:"
+    options:
+      - { id: a, text: "Investor Education and Protection Fund" }
+      - { id: b, text: "company's general reserve" }
+      - { id: c, text: "Reserve Bank of India's currency chest" }
+      - { id: d, text: "promoters' account" }
+    correct: a
+    explanation: "Section 125 requires unpaid or unclaimed dividend of seven years to be moved to the Investor Education and Protection Fund."
+  - id: 5e330000-0010-4000-8000-000000000091
+    topic_id: 5151918d-03e0-7ea7-8b23-f5ef49ed3f68
+    difficulty: 1
+    stem: "Business ethics refers to:"
+    options:
+      - { id: a, text: "only profit-making rules" }
+      - { id: b, text: "only tax laws" }
+      - { id: c, text: "moral principles that guide business conduct" }
+      - { id: d, text: "only advertising methods" }
+    correct: c
+    explanation: "Business ethics is the set of moral principles that guide how a business behaves."
+  - id: 5e330000-0010-4000-8000-000000000092
+    topic_id: 5151918d-03e0-7ea7-8b23-f5ef49ed3f68
+    difficulty: 2
+    stem: "A conflict of interest arises when:"
+    options:
+      - { id: a, text: "a director attends every meeting" }
+      - { id: b, text: "a person's personal interest clashes with their duty to the company" }
+      - { id: c, text: "the company earns a profit" }
+      - { id: d, text: "auditors sign the accounts" }
+    correct: b
+    explanation: "A conflict of interest means personal gain could affect a person's judgement in their duty to the company."
+  - id: 5e330000-0010-4000-8000-000000000093
+    topic_id: 5151918d-03e0-7ea7-8b23-f5ef49ed3f68
+    difficulty: 3
+    stem: "The Code for Independent Directors is contained in which Schedule of the Companies Act, 2013?"
+    options:
+      - { id: a, text: "Schedule IV" }
+      - { id: b, text: "Schedule I" }
+      - { id: c, text: "Schedule VII" }
+      - { id: d, text: "Schedule III" }
+    correct: a
+    explanation: "Schedule IV lays down the guidelines of professional conduct and duties for independent directors."
+  - id: 5e330000-0010-4000-8000-000000000094
+    topic_id: 98474720-fd73-7149-8892-7755a5ff29e6
+    difficulty: 1
+    stem: "In ESG, the letters stand for:"
+    options:
+      - { id: a, text: "Economic, Social, Growth" }
+      - { id: b, text: "Energy, Safety, Governance" }
+      - { id: c, text: "Environmental, Social and Governance" }
+      - { id: d, text: "Equity, Stability, Growth" }
+    correct: c
+    explanation: "ESG stands for Environmental, Social and Governance."
+  - id: 5e330000-0010-4000-8000-000000000095
+    topic_id: 98474720-fd73-7149-8892-7755a5ff29e6
+    difficulty: 2
+    stem: "The Business Responsibility and Sustainability Report (BRSR) is a report on:"
+    options:
+      - { id: a, text: "only the company's revenue" }
+      - { id: b, text: "a listed entity's environmental, social and governance performance" }
+      - { id: c, text: "only the company's taxes" }
+      - { id: d, text: "only employee names" }
+    correct: b
+    explanation: "BRSR is the SEBI-prescribed disclosure of a listed company's ESG performance."
+  - id: 5e330000-0010-4000-8000-000000000096
+    topic_id: 98474720-fd73-7149-8892-7755a5ff29e6
+    difficulty: 3
+    stem: "SEBI made BRSR reporting mandatory from FY 2022-23 for:"
+    options:
+      - { id: a, text: "all private companies" }
+      - { id: b, text: "only banks" }
+      - { id: c, text: "only unlisted companies" }
+      - { id: d, text: "the top 1000 listed companies by market capitalisation" }
+    correct: d
+    explanation: "SEBI applied mandatory BRSR to the top 1000 listed companies by market capitalisation from FY 2022-23."
+  - id: 5e330000-0010-4000-8000-000000000097
+    topic_id: 48de4b2c-ea25-7207-87ef-af1d58129b6b
+    difficulty: 1
+    stem: "Which gas is the main greenhouse gas released by burning fossil fuels?"
+    options:
+      - { id: a, text: "Oxygen" }
+      - { id: b, text: "Carbon dioxide" }
+      - { id: c, text: "Nitrogen" }
+      - { id: d, text: "Helium" }
+    correct: b
+    explanation: "Burning coal, oil and gas releases carbon dioxide, the main greenhouse gas from human activity."
+  - id: 5e330000-0010-4000-8000-000000000098
+    topic_id: 48de4b2c-ea25-7207-87ef-af1d58129b6b
+    difficulty: 2
+    stem: "Scope 1 greenhouse gas emissions are:"
+    options:
+      - { id: a, text: "emissions from the use of sold products" }
+      - { id: b, text: "emissions from purchased electricity" }
+      - { id: c, text: "emissions in the supply chain" }
+      - { id: d, text: "direct emissions from sources owned or controlled by the company" }
+    correct: d
+    explanation: "Scope 1 covers direct emissions, such as fuel burnt in the company's own boilers or vehicles."
+  - id: 5e330000-0010-4000-8000-000000000099
+    topic_id: 48de4b2c-ea25-7207-87ef-af1d58129b6b
+    difficulty: 3
+    stem: "The Paris Agreement of 2015 aims to limit the rise in global temperature to:"
+    options:
+      - { id: a, text: "well below 2 degrees Celsius above pre-industrial levels" }
+      - { id: b, text: "10 degrees Celsius above pre-industrial levels" }
+      - { id: c, text: "5 degrees Celsius above pre-industrial levels" }
+      - { id: d, text: "exactly 4 degrees Celsius above pre-industrial levels" }
+    correct: a
+    explanation: "The Paris Agreement's goal is to hold warming well below 2 degrees Celsius and pursue 1.5 degrees."
+  - id: 5e330000-0010-4000-8000-000000000100
+    topic_id: 4f6f1001-ef90-721d-8bf0-b7afc5b9c321
+    difficulty: 1
+    stem: "The Corporate Social Responsibility provisions of the Companies Act, 2013 are contained in Section:"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "73" }
+      - { id: c, text: "135" }
+      - { id: d, text: "177" }
+    correct: c
+    explanation: "Section 135 deals with CSR, including the CSR committee and the spending requirement."
+  - id: 5e330000-0010-4000-8000-000000000101
+    topic_id: 4f6f1001-ef90-721d-8bf0-b7afc5b9c321
+    difficulty: 2
+    stem: "A company covered by Section 135 must spend on CSR in each year at least:"
+    options:
+      - { id: a, text: "10% of turnover" }
+      - { id: b, text: "5% of net worth" }
+      - { id: c, text: "1% of paid-up capital" }
+      - { id: d, text: "2% of the average net profit of the preceding three financial years" }
+    correct: d
+    explanation: "The Board must ensure CSR spending of at least 2% of the average net profit of the previous three financial years."
+  - id: 5e330000-0010-4000-8000-000000000102
+    topic_id: 4f6f1001-ef90-721d-8bf0-b7afc5b9c321
+    difficulty: 3
+    stem: "Which company must comply with the CSR provisions of Section 135?"
+    options:
+      - { id: a, text: "One with a net profit of Rs 6 crore in the preceding financial year" }
+      - { id: b, text: "One with net worth of Rs 450 crore, turnover of Rs 800 crore and net profit of Rs 3 crore" }
+      - { id: c, text: "One with net profit of Rs 4 crore and net worth of Rs 100 crore" }
+      - { id: d, text: "One with turnover of Rs 900 crore and net profit of Rs 2 crore" }
+    correct: a
+    explanation: "CSR applies when any one threshold is met: net worth Rs 500 crore, turnover Rs 1000 crore or net profit Rs 5 crore, and only Rs 6 crore profit crosses one."
+  - id: 5e330000-0010-4000-8000-000000000103
+    topic_id: f5709b36-80b7-7e94-8bc1-8153c40534be
+    difficulty: 1
+    stem: "The Ministry of Corporate Affairs' green initiative of 2011 allowed companies to:"
+    options:
+      - { id: a, text: "stop holding meetings" }
+      - { id: b, text: "print more paper copies" }
+      - { id: c, text: "serve documents to shareholders by electronic mode" }
+      - { id: d, text: "skip audits" }
+    correct: c
+    explanation: "The initiative let companies send notices and annual reports by email, which saves paper."
+  - id: 5e330000-0010-4000-8000-000000000104
+    topic_id: f5709b36-80b7-7e94-8bc1-8153c40534be
+    difficulty: 2
+    stem: "E-voting lets shareholders:"
+    options:
+      - { id: a, text: "vote only by post" }
+      - { id: b, text: "vote on resolutions electronically" }
+      - { id: c, text: "vote only if they attend in person" }
+      - { id: d, text: "vote without holding any shares" }
+    correct: b
+    explanation: "E-voting allows shareholders to cast votes online, which cuts paper and travel."
+  - id: 5e330000-0010-4000-8000-000000000105
+    topic_id: f5709b36-80b7-7e94-8bc1-8153c40534be
+    difficulty: 3
+    stem: "A green bond is a debt instrument whose proceeds are used for:"
+    options:
+      - { id: a, text: "environmentally beneficial projects" }
+      - { id: b, text: "gambling activities" }
+      - { id: c, text: "political donations" }
+      - { id: d, text: "only luxury real estate" }
+    correct: a
+    explanation: "Green bonds raise money specifically to fund projects with environmental benefits, such as renewable energy."
+  - id: 5e330000-0010-4000-8000-000000000106
+    topic_id: d1126d56-acdf-72c6-8a03-c3a927480892
+    difficulty: 1
+    stem: "Proxy advisory firms mainly:"
+    options:
+      - { id: a, text: "print annual reports" }
+      - { id: b, text: "set tax rates" }
+      - { id: c, text: "advise institutional investors on how to vote on resolutions" }
+      - { id: d, text: "appoint company directors" }
+    correct: c
+    explanation: "Proxy advisors study resolutions and recommend voting decisions to institutional shareholders."
+  - id: 5e330000-0010-4000-8000-000000000107
+    topic_id: d1126d56-acdf-72c6-8a03-c3a927480892
+    difficulty: 2
+    stem: "A stewardship code guides:"
+    options:
+      - { id: a, text: "auditors on their fees" }
+      - { id: b, text: "institutional investors on engaging with the companies they invest in" }
+      - { id: c, text: "banks on loan interest" }
+      - { id: d, text: "employees on leave rules" }
+    correct: b
+    explanation: "Stewardship codes set out how institutional investors should monitor and engage with investee companies."
+  - id: 5e330000-0010-4000-8000-000000000108
+    topic_id: d1126d56-acdf-72c6-8a03-c3a927480892
+    difficulty: 3
+    stem: "Which of the following is an external influencer on corporate governance?"
+    options:
+      - { id: a, text: "The audit committee" }
+      - { id: b, text: "The board of directors" }
+      - { id: c, text: "The managing director" }
+      - { id: d, text: "A stock exchange" }
+    correct: d
+    explanation: "Stock exchanges set listing requirements from outside the company, whereas the others sit within it."
+  - id: 5e330000-0010-4000-8000-000000000109
+    topic_id: 6e3f0d2f-c43a-7ec2-874d-4ba51c867237
+    difficulty: 1
+    stem: "A secretarial audit under Section 204 is conducted by:"
+    options:
+      - { id: a, text: "a statutory auditor" }
+      - { id: b, text: "a practising company secretary" }
+      - { id: c, text: "a cost accountant" }
+      - { id: d, text: "the chief executive officer" }
+    correct: b
+    explanation: "Section 204 requires the secretarial audit to be done by a practising company secretary."
+  - id: 5e330000-0010-4000-8000-000000000110
+    topic_id: 6e3f0d2f-c43a-7ec2-874d-4ba51c867237
+    difficulty: 2
+    stem: "The SEBI LODR Regulations require a listed entity to appoint as its compliance officer:"
+    options:
+      - { id: a, text: "any employee" }
+      - { id: b, text: "a chartered accountant only" }
+      - { id: c, text: "an advocate" }
+      - { id: d, text: "a qualified company secretary" }
+    correct: d
+    explanation: "Regulation 6 requires a qualified company secretary to be the compliance officer of a listed entity."
+  - id: 5e330000-0010-4000-8000-000000000111
+    topic_id: 6e3f0d2f-c43a-7ec2-874d-4ba51c867237
+    difficulty: 3
+    stem: "The Secretarial Audit Report (Form MR-3) is annexed to the:"
+    options:
+      - { id: a, text: "Board's Report" }
+      - { id: b, text: "prospectus" }
+      - { id: c, text: "income tax return" }
+      - { id: d, text: "share certificate" }
+    correct: a
+    explanation: "The secretarial auditor's report is attached to the Board's Report."
+  - id: 5e330000-0010-4000-8000-000000000112
+    topic_id: c63ea98e-5ada-79bf-8d3d-77198de9a7ad
+    difficulty: 1
+    stem: "In business, risk means:"
+    options:
+      - { id: a, text: "a certainty of profit" }
+      - { id: b, text: "a company logo" }
+      - { id: c, text: "uncertainty that may affect the achievement of objectives" }
+      - { id: d, text: "office rent" }
+    correct: c
+    explanation: "Risk is the possibility that events will affect a business's ability to reach its objectives."
+  - id: 5e330000-0010-4000-8000-000000000113
+    topic_id: c63ea98e-5ada-79bf-8d3d-77198de9a7ad
+    difficulty: 2
+    stem: "Section 134(3)(n) requires the Board's Report to include a statement on:"
+    options:
+      - { id: a, text: "the employee dress code" }
+      - { id: b, text: "the dividend per share only" }
+      - { id: c, text: "the brand colours" }
+      - { id: d, text: "the development and implementation of a risk management policy" }
+    correct: d
+    explanation: "The Board's Report must say how a risk management policy has been developed and implemented."
+  - id: 5e330000-0010-4000-8000-000000000114
+    topic_id: c63ea98e-5ada-79bf-8d3d-77198de9a7ad
+    difficulty: 3
+    stem: "Which is the correct order of a basic risk management process?"
+    options:
+      - { id: a, text: "Identify, assess, treat, monitor" }
+      - { id: b, text: "Monitor, treat, identify, assess" }
+      - { id: c, text: "Treat, monitor, assess, identify" }
+      - { id: d, text: "Assess, monitor, identify, treat" }
+    correct: a
+    explanation: "Risks must first be identified and assessed before they can be treated, and then they are monitored."
+  - id: 5e330000-0010-4000-8000-000000000115
+    topic_id: 5fa3283c-fb2e-7a2b-85b3-a72a67c88714
+    difficulty: 1
+    stem: "Greenwashing means:"
+    options:
+      - { id: a, text: "cleaning a factory with water" }
+      - { id: b, text: "planting trees on company land" }
+      - { id: c, text: "making misleading claims about a company's environmental credentials" }
+      - { id: d, text: "recycling office paper" }
+    correct: c
+    explanation: "Greenwashing is presenting a company or product as more environmentally friendly than it really is."
+  - id: 5e330000-0010-4000-8000-000000000116
+    topic_id: 5fa3283c-fb2e-7a2b-85b3-a72a67c88714
+    difficulty: 2
+    stem: "In India, ESG rating providers are registered with:"
+    options:
+      - { id: a, text: "the Reserve Bank of India" }
+      - { id: b, text: "SEBI" }
+      - { id: c, text: "IRDAI" }
+      - { id: d, text: "the Competition Commission of India" }
+    correct: b
+    explanation: "SEBI brought ESG rating providers under its regulation in 2023, requiring them to register with it."
+  - id: 5e330000-0010-4000-8000-000000000117
+    topic_id: 5fa3283c-fb2e-7a2b-85b3-a72a67c88714
+    difficulty: 3
+    stem: "The Global Reporting Initiative is known for:"
+    options:
+      - { id: a, text: "its sustainability reporting standards" }
+      - { id: b, text: "setting audit fees" }
+      - { id: c, text: "publishing a stock price index" }
+      - { id: d, text: "fixing income tax slabs" }
+    correct: a
+    explanation: "GRI publishes widely used standards for reporting a company's impact on the environment and society."

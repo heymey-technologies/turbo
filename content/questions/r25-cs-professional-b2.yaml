@@ -1,0 +1,647 @@
+set: r25-cs-professional-b2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 2
+    stem: "Under Section 92 of the Income-tax Act, 1961, income from an international transaction between associated enterprises must be computed having regard to which price?"
+    options:
+      - { id: a, text: "Arm's length price" }
+      - { id: b, text: "Book value of the goods" }
+      - { id: c, text: "Highest market price in the world" }
+      - { id: d, text: "Cost price plus 50 per cent" }
+    correct: a
+    explanation: "Transfer pricing rules require such transactions to be priced as if the parties were unrelated, which is the arm's length price."
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 3
+    stem: "Which of the following is NOT a method for determining arm's length price under the Income-tax Rules?"
+    options:
+      - { id: a, text: "Comparable uncontrolled price method" }
+      - { id: b, text: "Book value method" }
+      - { id: c, text: "Resale price method" }
+      - { id: d, text: "Transactional net margin method" }
+    correct: b
+    explanation: "The prescribed methods are CUP, resale price, cost plus, profit split and transactional net margin. A book value method is not one of them."
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 3
+    stem: "The General Anti-Avoidance Rule (GAAR) is contained in which Chapter of the Income-tax Act, 1961?"
+    options:
+      - { id: a, text: "Chapter VI-A" }
+      - { id: b, text: "Chapter XII" }
+      - { id: c, text: "Chapter X-A" }
+      - { id: d, text: "Chapter XIV" }
+    correct: c
+    explanation: "GAAR is in Chapter X-A (Sections 95 to 102). Chapter VI-A deals with deductions."
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 3
+    stem: "Under Section 40A(3), a business expenditure may be disallowed if a payment above a prescribed limit is made in what manner?"
+    options:
+      - { id: a, text: "By account payee cheque" }
+      - { id: b, text: "By bank transfer" }
+      - { id: c, text: "By demand draft" }
+      - { id: d, text: "In cash" }
+    correct: d
+    explanation: "A cash payment to one person in a day above the limit (generally ₹10,000) is disallowed, to push taxpayers towards traceable banking channels."
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 4
+    stem: "Section 43B allows certain business expenses, such as statutory tax dues and bonus to employees, as a deduction on what basis?"
+    options:
+      - { id: a, text: "On actual payment, irrespective of the accounting method" }
+      - { id: b, text: "On accrual only, even if not paid" }
+      - { id: c, text: "On the date the board approves the budget" }
+      - { id: d, text: "In the year the audit is signed" }
+    correct: a
+    explanation: "Section 43B overrides the accrual method for the listed items, which are allowed only when actually paid, within the time stated in the section."
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 4
+    stem: "Section 14A of the Income-tax Act disallows what?"
+    options:
+      - { id: a, text: "Depreciation on all buildings" }
+      - { id: b, text: "Expenditure incurred in relation to income that does not form part of total income" }
+      - { id: c, text: "Salary paid to the directors" }
+      - { id: d, text: "Interest paid on a business loan" }
+    correct: b
+    explanation: "Expenditure linked to exempt income (for example, exempt dividend) cannot be claimed against taxable income."
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 4
+    stem: "For an amalgamation to be tax neutral under Section 2(1B), shareholders holding at least what share in value of the shares of the amalgamating company must become shareholders of the amalgamated company?"
+    options:
+      - { id: a, text: "Fifty per cent" }
+      - { id: b, text: "Sixty per cent" }
+      - { id: c, text: "Seventy-five per cent" }
+      - { id: d, text: "One hundred per cent" }
+    correct: c
+    explanation: "Shareholders holding not less than three-fourths in value of the shares must become shareholders of the amalgamated company, other than shares already held by it or its nominee."
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 4
+    stem: "A slump sale under Section 50B of the Income-tax Act means which of the following?"
+    options:
+      - { id: a, text: "Sale of one asset at a loss" }
+      - { id: b, text: "Transfer of a whole undertaking for a lump sum without values assigned to individual assets" }
+      - { id: c, text: "Sale of stock at discount in a clearance sale" }
+      - { id: d, text: "Sale of shares on the stock exchange" }
+    correct: b
+    explanation: "A slump sale is the transfer of one or more undertakings as a result of a sale for a lump sum consideration, without separate values for individual assets and liabilities."
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 3
+    stem: "Under Section 7 of the CGST Act, 2017, which of the following is a 'supply'?"
+    options:
+      - { id: a, text: "A sale of goods for consideration in the course of business" }
+      - { id: b, text: "A gift between two neighbours of a small item" }
+      - { id: c, text: "A salary paid by an employer to an employee" }
+      - { id: d, text: "A service by an employee in the course of employment" }
+    correct: a
+    explanation: "Supply includes sale, transfer, barter, exchange, licence, rental, lease or disposal made for consideration in the course or furtherance of business. Services by an employee to the employer are outside GST."
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 3
+    stem: "Under Schedule I of the CGST Act, a supply between related persons made without consideration is treated how?"
+    options:
+      - { id: a, text: "As a supply, if made in the course or furtherance of business" }
+      - { id: b, text: "As never taxable" }
+      - { id: c, text: "As exempt only for companies" }
+      - { id: d, text: "As taxable only if the value exceeds one crore rupees" }
+    correct: a
+    explanation: "Schedule I treats certain activities as supply even without consideration, including supplies between related persons or distinct persons in the course of business."
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 3
+    stem: "Under the reverse charge mechanism in GST, who is liable to pay the tax to the government?"
+    options:
+      - { id: a, text: "The supplier of the goods or services" }
+      - { id: b, text: "The recipient of the goods or services" }
+      - { id: c, text: "The GST Council" }
+      - { id: d, text: "The bank of the supplier" }
+    correct: b
+    explanation: "In a reverse charge, the recipient pays the tax instead of the supplier, as notified under Section 9(3) and 9(4) of the CGST Act."
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 4
+    stem: "Which supplier is NOT eligible for the composition levy under Section 10 of the CGST Act?"
+    options:
+      - { id: a, text: "A small trader making only intra-state supplies" }
+      - { id: b, text: "A small manufacturer making only intra-state supplies" }
+      - { id: c, text: "A person making inter-state outward supplies of goods" }
+      - { id: d, text: "A small restaurant making intra-state supplies" }
+    correct: c
+    explanation: "Section 10(2) bars a composition taxpayer from making inter-state outward supplies of goods."
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 2
+    stem: "Which GST return contains the details of outward supplies made by a registered taxable person?"
+    options:
+      - { id: a, text: "GSTR-1" }
+      - { id: b, text: "GSTR-9" }
+      - { id: c, text: "ITR-6" }
+      - { id: d, text: "Form 26AS" }
+    correct: a
+    explanation: "GSTR-1 reports outward supplies. GSTR-3B is the summary return and GSTR-9 the annual return. ITR-6 and Form 26AS belong to income tax."
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 3
+    stem: "Under Section 17(5) of the CGST Act, input tax credit is blocked for which of the following?"
+    options:
+      - { id: a, text: "Raw material used in manufacture of taxable goods" }
+      - { id: b, text: "Goods or services used for personal consumption" }
+      - { id: c, text: "Machinery used in a taxable business" }
+      - { id: d, text: "Office rent paid for a taxable business" }
+    correct: b
+    explanation: "Section 17(5)(g) blocks credit on goods or services used for personal consumption. Inputs used for taxable business supplies are eligible."
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 3
+    stem: "An e-way bill is generally required for movement of goods where the consignment value exceeds what amount?"
+    options:
+      - { id: a, text: "₹5,000" }
+      - { id: b, text: "₹10,000" }
+      - { id: c, text: "₹25,000" }
+      - { id: d, text: "₹50,000" }
+    correct: d
+    explanation: "Rule 138 requires an e-way bill for consignments above ₹50,000, with some exceptions."
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 4
+    stem: "A taxable person supplying services (not banking or insurance) must issue the tax invoice within how many days of the supply of service?"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "7 days" }
+      - { id: c, text: "60 days" }
+      - { id: d, text: "90 days" }
+    correct: a
+    explanation: "Under Section 31 and the invoice rules, the invoice for services is issued within 30 days from the date of supply. Banking and financial companies get 45 days."
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 4
+    stem: "Which of the following is a condition for claiming input tax credit under Section 16(2) of the CGST Act?"
+    options:
+      - { id: a, text: "The buyer has paid the supplier in cash only" }
+      - { id: b, text: "The buyer is in the same city as the supplier" }
+      - { id: c, text: "The buyer has a tax invoice and has received the goods or services" }
+      - { id: d, text: "The supplier is a government company" }
+    correct: c
+    explanation: "The recipient needs a tax invoice, receipt of the goods or services, tax actually paid to the government by the supplier, and the return filed."
+  - topic_id: 29a4bb4c-ddbc-74e7-88e3-54bc6b63fcea
+    difficulty: 3
+    stem: "Under the IGST Act, which of the following is a zero-rated supply?"
+    options:
+      - { id: a, text: "Export of goods or services" }
+      - { id: b, text: "A local sale in a state" }
+      - { id: c, text: "A supply of exempt goods in India" }
+      - { id: d, text: "Salary paid to staff" }
+    correct: a
+    explanation: "Section 16 of the IGST Act treats exports and supplies to SEZ units or developers as zero-rated, so the supplier can claim credit or refund of tax paid on inputs."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 2
+    stem: "Under Section 54 of the Transfer of Property Act, 1882, what is 'sale'?"
+    options:
+      - { id: a, text: "A transfer of ownership in exchange for a price paid or promised" }
+      - { id: b, text: "A transfer of possession for a fixed rent" }
+      - { id: c, text: "A transfer without any price as a favour" }
+      - { id: d, text: "A transfer only after the death of the owner" }
+    correct: a
+    explanation: "Sale is a transfer of ownership in exchange for a price paid or promised or part-paid and part-promised."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 3
+    stem: "Under Section 54 of the Transfer of Property Act, a sale of tangible immovable property of value ₹100 or more can be made only by what?"
+    options:
+      - { id: a, text: "An oral agreement" }
+      - { id: b, text: "A registered instrument" }
+      - { id: c, text: "A notarised letter" }
+      - { id: d, text: "A payment receipt" }
+    correct: b
+    explanation: "Such a sale must be made by a registered instrument. The old ₹100 limit is why practically every sale of land and buildings is registered."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 4
+    stem: "What is the effect of a contract (agreement) for sale of immovable property, according to Section 54 of the Transfer of Property Act?"
+    options:
+      - { id: a, text: "It transfers ownership to the buyer at once" }
+      - { id: b, text: "It cancels the seller's title" }
+      - { id: c, text: "It does not, by itself, create any interest in or charge on the property" }
+      - { id: d, text: "It makes the buyer the mortgagee" }
+    correct: c
+    explanation: "A contract for sale only sets out terms. Ownership passes through the sale deed."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 3
+    stem: "Under the Indian Partnership Act, 1932, which is true about a partnership deed?"
+    options:
+      - { id: a, text: "A partnership is valid only if the deed is registered" }
+      - { id: b, text: "A partnership can exist without a written deed, but a written deed is advisable" }
+      - { id: c, text: "A partnership can have only one partner" }
+      - { id: d, text: "A partnership deed must be approved by a court" }
+    correct: b
+    explanation: "A partnership arises from agreement, which may be oral. Registration of a firm is optional, though an unregistered firm faces limits on suing."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 2
+    stem: "Section 4 of the Indian Partnership Act, 1932 describes partnership as a relation between persons who have agreed to do what?"
+    options:
+      - { id: a, text: "Hold shares of a public company" }
+      - { id: b, text: "Share the losses of a charity" }
+      - { id: c, text: "Share the profits of a business carried on by all or any of them acting for all" }
+      - { id: d, text: "Employ each other as managers" }
+    correct: c
+    explanation: "The essentials are an agreement, a business, sharing of profits, and mutual agency."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 4
+    stem: "Under the Limited Liability Partnership Act, 2008, the LLP agreement must be filed with the Registrar within how many days of incorporation?"
+    options:
+      - { id: a, text: "15 days" }
+      - { id: b, text: "45 days" }
+      - { id: c, text: "60 days" }
+      - { id: d, text: "30 days" }
+    correct: d
+    explanation: "The LLP agreement is filed in Form 3 within thirty days of the date of incorporation."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 2
+    stem: "Which section of the Companies Act, 2013 deals with the contents of the Memorandum of Association?"
+    options:
+      - { id: a, text: "Section 4" }
+      - { id: b, text: "Section 5" }
+      - { id: c, text: "Section 7" }
+      - { id: d, text: "Section 10" }
+    correct: a
+    explanation: "Section 4 deals with the memorandum, and Section 5 with the articles of association."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 1
+    stem: "What is the main purpose of a non-disclosure agreement (NDA)?"
+    options:
+      - { id: a, text: "To protect confidential information shared between the parties" }
+      - { id: b, text: "To fix the price of goods" }
+      - { id: c, text: "To transfer ownership of land" }
+      - { id: d, text: "To appoint an arbitrator" }
+    correct: a
+    explanation: "An NDA stops a party from using or sharing confidential information received from the other party."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 3
+    stem: "What does a force majeure clause in a contract do?"
+    options:
+      - { id: a, text: "Gives one party the right to cancel at will" }
+      - { id: b, text: "Fixes the rate of interest on late payment" }
+      - { id: c, text: "Names the court which will hear disputes" }
+      - { id: d, text: "Excuses or delays performance when events beyond the parties' control occur" }
+    correct: d
+    explanation: "It deals with events such as floods or war that make performance impossible, and states the effect on obligations."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 3
+    stem: "What is the purpose of a severability clause in an agreement?"
+    options:
+      - { id: a, text: "To end the agreement if any term is held invalid" }
+      - { id: b, text: "To keep the rest of the agreement in force if one term is held invalid" }
+      - { id: c, text: "To allow either party to change terms freely" }
+      - { id: d, text: "To make the agreement last for ever" }
+    correct: b
+    explanation: "A severability clause lets a court strike out an invalid provision while the remaining provisions continue to bind the parties."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 4
+    stem: "Section 74 of the Indian Contract Act, 1872 allows a party who suffers breach to receive what, where the contract names a sum payable on breach?"
+    options:
+      - { id: a, text: "Any amount named, however large" }
+      - { id: b, text: "Nothing at all" }
+      - { id: c, text: "Reasonable compensation not exceeding the amount named" }
+      - { id: d, text: "Double the amount named" }
+    correct: c
+    explanation: "Whether the sum is a liquidated damages clause or a penalty, the court awards only reasonable compensation, capped at the named amount."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 4
+    stem: "Under Section 107 of the Transfer of Property Act, a lease of immovable property for a term not exceeding one year may be made how?"
+    options:
+      - { id: a, text: "Only by a registered instrument" }
+      - { id: b, text: "Only by a court decree" }
+      - { id: c, text: "By a registered instrument or by oral agreement with delivery of possession" }
+      - { id: d, text: "Only by a notarised affidavit" }
+    correct: c
+    explanation: "Leases of up to one year can be made by oral agreement accompanied by delivery of possession, or by a registered instrument."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 3
+    stem: "Which of the following documents is NOT compulsorily registrable and may be registered at the option of the maker?"
+    options:
+      - { id: a, text: "A gift deed of immovable property" }
+      - { id: b, text: "A will" }
+      - { id: c, text: "A sale deed of immovable property worth ₹1 lakh" }
+      - { id: d, text: "A lease of immovable property for more than one year" }
+    correct: b
+    explanation: "A will is optionally registrable under Section 18 of the Registration Act, 1908. The other three are compulsorily registrable under Section 17."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 4
+    stem: "Under Section 23 of the Registration Act, 1908, a document must be presented for registration within how many months from its execution?"
+    options:
+      - { id: a, text: "One month" }
+      - { id: b, text: "Two months" }
+      - { id: c, text: "Three months" }
+      - { id: d, text: "Four months" }
+    correct: d
+    explanation: "A document, other than a will, must be presented within four months from its date of execution."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 2
+    stem: "Under Section 23 of the Indian Contract Act, 1872, an agreement whose object is forbidden by law is what?"
+    options:
+      - { id: a, text: "Valid" }
+      - { id: b, text: "Void" }
+      - { id: c, text: "Voidable at the option of either party" }
+      - { id: d, text: "Valid after notarisation" }
+    correct: b
+    explanation: "The consideration or object of an agreement must be lawful. If it is forbidden by law, the agreement is void."
+  - topic_id: 0da446e9-b9ac-74a3-899d-8f4c5f5a97b2
+    difficulty: 3
+    stem: "A deed poll is a deed that is executed by which of the following?"
+    options:
+      - { id: a, text: "Two or more parties who each take rights" }
+      - { id: b, text: "A single party only" }
+      - { id: c, text: "A court on behalf of the parties" }
+      - { id: d, text: "A registrar on behalf of the State" }
+    correct: b
+    explanation: "A deed poll is made by one party and binds that party, such as a deed for a change of name."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 3
+    stem: "Under Section 432 of the Companies Act, 2013, a party may appear before the Tribunal personally or through whom?"
+    options:
+      - { id: a, text: "A chartered accountant, company secretary, cost accountant or legal practitioner" }
+      - { id: b, text: "Only an advocate" }
+      - { id: c, text: "Only the company secretary" }
+      - { id: d, text: "Any relative of the party" }
+    correct: a
+    explanation: "Section 432 permits representation by a chartered accountant, company secretary, cost accountant or legal practitioner authorised in writing."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 2
+    stem: "Under which section of the Companies Act, 2013 is the National Company Law Tribunal constituted?"
+    options:
+      - { id: a, text: "Section 408" }
+      - { id: b, text: "Section 410" }
+      - { id: c, text: "Section 420" }
+      - { id: d, text: "Section 441" }
+    correct: a
+    explanation: "Section 408 provides for the NCLT and Section 410 for the NCLAT."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 4
+    stem: "An appeal against an order of the NCLT lies to the NCLAT within how many days, extendable by a further period of up to forty-five days?"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "45 days" }
+      - { id: c, text: "60 days" }
+      - { id: d, text: "90 days" }
+    correct: b
+    explanation: "Section 421(3) allows forty-five days from the date of receipt of the order, and the Appellate Tribunal may allow up to forty-five more days if there is sufficient cause."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 4
+    stem: "Under Section 423 of the Companies Act, 2013, an appeal from the NCLAT to the Supreme Court must be filed within how many days of receipt of the order?"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "45 days" }
+      - { id: c, text: "60 days" }
+      - { id: d, text: "120 days" }
+    correct: c
+    explanation: "The appeal on a question of law lies within sixty days, extendable by up to sixty more days for sufficient cause."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 2
+    stem: "What is the purpose of a vakalatnama?"
+    options:
+      - { id: a, text: "It is a decree passed by the court" }
+      - { id: b, text: "It is a document authorising an advocate to act and appear for a party" }
+      - { id: c, text: "It is a fee receipt of the court" }
+      - { id: d, text: "It is a list of witnesses" }
+    correct: b
+    explanation: "A vakalatnama is the written authority by which a party appoints an advocate to appear and act on his behalf."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 4
+    stem: "Under Order VIII Rule 6A of the Code of Civil Procedure, a defendant may do which of the following in his written statement?"
+    options:
+      - { id: a, text: "Raise a counterclaim against the plaintiff" }
+      - { id: b, text: "Withdraw the plaint of the plaintiff" }
+      - { id: c, text: "Appoint the judge of the suit" }
+      - { id: d, text: "Execute the decree" }
+    correct: a
+    explanation: "Order VIII Rule 6A lets the defendant set up a counterclaim in respect of a cause of action accruing before the defence is delivered."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 3
+    stem: "An appeal against an order of the Securities Appellate Tribunal lies to which body, under Section 15Z of the SEBI Act, 1992?"
+    options:
+      - { id: a, text: "The High Court" }
+      - { id: b, text: "The Supreme Court" }
+      - { id: c, text: "The NCLAT" }
+      - { id: d, text: "The Central Government" }
+    correct: b
+    explanation: "Section 15Z gives a right of appeal to the Supreme Court on any question of fact or law, within sixty days."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 4
+    stem: "An appeal against a SEBI order lies to the Securities Appellate Tribunal under Section 15T. Within how many days of receipt of the order must it be filed?"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "45 days" }
+      - { id: c, text: "60 days" }
+      - { id: d, text: "90 days" }
+    correct: b
+    explanation: "Section 15T requires the appeal within forty-five days, which the Tribunal may extend if there is sufficient cause."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 2
+    stem: "The principle of 'audi alteram partem' in a show-cause proceeding means what?"
+    options:
+      - { id: a, text: "No one should be judge in his own case" }
+      - { id: b, text: "Hear the other side before deciding" }
+      - { id: c, text: "A decision should always favour the State" }
+      - { id: d, text: "A party must always appear in person" }
+    correct: b
+    explanation: "Audi alteram partem is the rule of fair hearing. 'Nemo judex in causa sua' is the rule against bias."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 2
+    stem: "The principle 'nemo judex in causa sua' means what?"
+    options:
+      - { id: a, text: "Hear both sides" }
+      - { id: b, text: "Give written reasons only" }
+      - { id: c, text: "No one should be a judge in his own cause" }
+      - { id: d, text: "Every case must be decided in a year" }
+    correct: c
+    explanation: "It is the rule against bias: a decision-maker must not have an interest in the matter being decided."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 3
+    stem: "Section 5 of the Limitation Act, 1963 allows the court to do what?"
+    options:
+      - { id: a, text: "Extend the period for filing an appeal or application if there is sufficient cause for delay" }
+      - { id: b, text: "Extend the limitation for filing every suit" }
+      - { id: c, text: "Dismiss every delayed application automatically" }
+      - { id: d, text: "Abolish the limitation period" }
+    correct: a
+    explanation: "Section 5 permits condonation of delay for appeals and applications, but not for suits."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 3
+    stem: "Under Section 3 of the Limitation Act, 1963, what must a court do with a suit filed after the prescribed period, even if limitation is not raised as a defence?"
+    options:
+      - { id: a, text: "Decree it in full" }
+      - { id: b, text: "Dismiss it" }
+      - { id: c, text: "Transfer it to another court" }
+      - { id: d, text: "Stay it for one year" }
+    correct: b
+    explanation: "Section 3 says that every suit instituted after the prescribed period shall be dismissed, although a defence of limitation has not been set up."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 4
+    stem: "Under Order VII Rule 11 of the Code of Civil Procedure, a plaint is liable to be rejected in which situation?"
+    options:
+      - { id: a, text: "Where it discloses no cause of action" }
+      - { id: b, text: "Where it is typed in a small font" }
+      - { id: c, text: "Where it has more than ten paragraphs" }
+      - { id: d, text: "Where the plaintiff is a company" }
+    correct: a
+    explanation: "Rule 11 lists grounds including no cause of action, undervalued relief, insufficient stamp paper and a suit that appears barred by law."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 4
+    stem: "Under Order IX Rule 13 of the Code of Civil Procedure, a defendant against whom an ex parte decree is passed may apply for what?"
+    options:
+      - { id: a, text: "To set aside the decree on showing sufficient cause for absence" }
+      - { id: b, text: "To increase the amount of the decree" }
+      - { id: c, text: "To remove the judge" }
+      - { id: d, text: "To convert the decree to a sentence" }
+    correct: a
+    explanation: "Rule 13 allows the court to set aside an ex parte decree if the defendant satisfies it that the summons was not duly served or he was prevented by sufficient cause."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 3
+    stem: "Temporary injunctions to preserve the status quo during a suit are governed by which Order of the Code of Civil Procedure?"
+    options:
+      - { id: a, text: "Order VI" }
+      - { id: b, text: "Order XXI" }
+      - { id: c, text: "Order XXXIX" }
+      - { id: d, text: "Order XLVII" }
+    correct: c
+    explanation: "Order XXXIX deals with temporary injunctions and interlocutory orders. Order XXI is about execution and XLVII about review."
+  - topic_id: f198e877-9cfc-7dbd-874f-57bf423e6be7
+    difficulty: 3
+    stem: "How does a company ordinarily appear and act in legal proceedings before an authority?"
+    options:
+      - { id: a, text: "Through a person authorised by a resolution of its Board of Directors" }
+      - { id: b, text: "Through any shareholder, without any authority" }
+      - { id: c, text: "Through the company's bank" }
+      - { id: d, text: "It cannot appear, since it has no body" }
+    correct: a
+    explanation: "A company is an artificial person, so it acts through an officer or representative authorised by a Board resolution."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 2
+    stem: "Under Section 204 of the Companies Act, 2013, secretarial audit must be conducted by whom?"
+    options:
+      - { id: a, text: "A practising company secretary" }
+      - { id: b, text: "A practising chartered accountant" }
+      - { id: c, text: "A practising cost accountant" }
+      - { id: d, text: "Any advocate" }
+    correct: a
+    explanation: "Section 204 requires the Board of listed and prescribed companies to appoint a company secretary in practice to give a secretarial audit report."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 2
+    stem: "In which form is the secretarial audit report given?"
+    options:
+      - { id: a, text: "Form MGT-7" }
+      - { id: b, text: "Form MR-3" }
+      - { id: c, text: "Form AOC-4" }
+      - { id: d, text: "Form DIR-12" }
+    correct: b
+    explanation: "Form MR-3 is the secretarial audit report. MGT-7 is the annual return, AOC-4 the financial statements and DIR-12 the director return."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 3
+    stem: "The secretarial audit report must be annexed to which document?"
+    options:
+      - { id: a, text: "The annual return" }
+      - { id: b, text: "The memorandum of association" }
+      - { id: c, text: "The Board's report" }
+      - { id: d, text: "The audit committee's notice" }
+    correct: c
+    explanation: "Section 204(1) requires the secretarial audit report to be annexed to the Board's report made under Section 134(3)."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 3
+    stem: "Which of these laws is covered by the secretarial audit report in Form MR-3, to the extent of its provisions applicable to the company?"
+    options:
+      - { id: a, text: "Foreign Exchange Management Act, 1999 for FDI, ODI and ECB" }
+      - { id: b, text: "Indian Penal Code, 1860" }
+      - { id: c, text: "Code of Criminal Procedure, 1973" }
+      - { id: d, text: "Indian Evidence Act, 1872" }
+    correct: a
+    explanation: "Form MR-3 covers the Companies Act, SCRA, the Depositories Act, FEMA (to the extent of FDI, ODI and ECB), SEBI laws and other specific laws."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 3
+    stem: "Under Section 118(10) of the Companies Act, 2013, what is the status of Secretarial Standards on meetings and general meetings?"
+    options:
+      - { id: a, text: "Voluntary guidance only" }
+      - { id: b, text: "Mandatory; every company must observe them" }
+      - { id: c, text: "Mandatory only for listed companies" }
+      - { id: d, text: "Mandatory only for government companies" }
+    correct: b
+    explanation: "Section 118(10) says every company shall observe Secretarial Standards issued by the ICSI and approved by the Central Government."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 3
+    stem: "Which section of the Companies Act, 2013 sets out the functions of a company secretary?"
+    options:
+      - { id: a, text: "Section 203" }
+      - { id: b, text: "Section 204" }
+      - { id: c, text: "Section 205" }
+      - { id: d, text: "Section 206" }
+    correct: c
+    explanation: "Section 205 lists the functions of the CS, such as reporting to the Board on compliance and ensuring compliance with secretarial standards. Section 203 is about appointment of KMP."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 4
+    stem: "Under Rule 8A of the Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014, an unlisted company must appoint a whole-time company secretary if its paid-up share capital is at least what amount?"
+    options:
+      - { id: a, text: "₹1 crore" }
+      - { id: b, text: "₹5 crore" }
+      - { id: c, text: "₹10 crore" }
+      - { id: d, text: "₹50 crore" }
+    correct: c
+    explanation: "Under the rules made for Section 203, every company with paid-up share capital of ₹10 crore or more must have a whole-time company secretary, along with listed companies."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 3
+    stem: "Which register is required to be kept under Section 88 of the Companies Act, 2013?"
+    options:
+      - { id: a, text: "Register of members and register of debenture holders" }
+      - { id: b, text: "Register of marriages" }
+      - { id: c, text: "Register of land titles" }
+      - { id: d, text: "Register of motor vehicles" }
+    correct: a
+    explanation: "Section 88 requires a register of members, a register of debenture holders and a register of other security holders."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 3
+    stem: "If the secretarial auditor makes an adverse remark or qualification, what must the Board do?"
+    options:
+      - { id: a, text: "Ignore it" }
+      - { id: b, text: "Give explanations or comments on it in the Board's report" }
+      - { id: c, text: "Replace the auditor at once" }
+      - { id: d, text: "Report it to the police" }
+    correct: b
+    explanation: "Section 134(3)(f) requires the Board's report to explain every qualification, reservation or adverse remark in the secretarial audit report."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 4
+    stem: "Under Regulation 24A of the SEBI LODR Regulations, the annual secretarial compliance report must be submitted to the stock exchanges within how many days of the end of the financial year?"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "60 days" }
+      - { id: c, text: "90 days" }
+      - { id: d, text: "120 days" }
+    correct: b
+    explanation: "A listed entity submits this report within sixty days of the end of the financial year."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 4
+    stem: "Under Regulation 24A of the LODR Regulations, a secretarial audit report of which entity must be annexed to the annual report of a listed entity?"
+    options:
+      - { id: a, text: "Its material unlisted subsidiary" }
+      - { id: b, text: "Its competitor" }
+      - { id: c, text: "Its principal lender" }
+      - { id: d, text: "Its auditor's firm" }
+    correct: a
+    explanation: "A listed entity must annex the secretarial audit report of each material unlisted subsidiary to its annual report."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 3
+    stem: "How long must the minutes of general meetings and Board meetings be preserved, under the Companies (Management and Administration) Rules, 2014?"
+    options:
+      - { id: a, text: "For eight years" }
+      - { id: b, text: "For ten years" }
+      - { id: c, text: "For fifteen years" }
+      - { id: d, text: "Permanently" }
+    correct: d
+    explanation: "Rule 25 requires the minutes of general meetings, Board meetings and committee meetings of a company to be preserved permanently, in physical or electronic form."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 3
+    stem: "Under Section 92, a company's annual return must be filed within how many days of the annual general meeting?"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "60 days" }
+      - { id: c, text: "90 days" }
+      - { id: d, text: "120 days" }
+    correct: b
+    explanation: "Section 92(4) requires filing the annual return in Form MGT-7 within sixty days of the AGM."
+  - topic_id: 5c0528af-794e-7546-89c8-d8c0abf189fb
+    difficulty: 2
+    stem: "How does a secretarial audit differ from a financial audit?"
+    options:
+      - { id: a, text: "It checks compliance with company law, SEBI rules and other laws, rather than the accuracy of accounts" }
+      - { id: b, text: "It checks only the cash balance on the last day" }
+      - { id: c, text: "It is carried out only by the Income-tax Department" }
+      - { id: d, text: "It checks only the quality of products" }
+    correct: a
+    explanation: "A secretarial audit tests compliance with applicable laws, rules and procedures. A financial audit gives an opinion on whether the accounts are true and fair."

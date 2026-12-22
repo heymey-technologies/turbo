@@ -1,0 +1,697 @@
+set: r25-english-b2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 1
+    stem: "Read the passage and answer. Passage: Honey bees live in organised colonies. Worker bees collect nectar from flowers and carry it to the hive, where it is turned into honey. A single colony may hold tens of thousands of bees, yet only one queen lays the eggs. Question: Who lays the eggs in a honey bee colony?"
+    options:
+      - { id: a, text: "The queen" }
+      - { id: b, text: "The worker bees" }
+      - { id: c, text: "Every bee in the colony" }
+      - { id: d, text: "The bees that visit flowers" }
+    correct: a
+    explanation: "The passage says only one queen lays the eggs."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 2
+    stem: "Read the passage and answer. Passage: Honey bees live in organised colonies. Worker bees collect nectar from flowers and carry it to the hive, where it is turned into honey. A single colony may hold tens of thousands of bees, yet only one queen lays the eggs. Question: Where is nectar turned into honey?"
+    options:
+      - { id: a, text: "On the flowers" }
+      - { id: b, text: "In the hive" }
+      - { id: c, text: "In the queen's body" }
+      - { id: d, text: "In the field" }
+    correct: b
+    explanation: "The workers carry nectar to the hive, 'where it is turned into honey'."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 3
+    stem: "Read the passage and answer. Passage: Honey bees live in organised colonies. Worker bees collect nectar from flowers and carry it to the hive, where it is turned into honey. A single colony may hold tens of thousands of bees, yet only one queen lays the eggs. Question: Which is the best title for the passage?"
+    options:
+      - { id: a, text: "The Uses of Honey in Medicine" }
+      - { id: b, text: "How Flowers Make Nectar" }
+      - { id: c, text: "Life in a Honey Bee Colony" }
+      - { id: d, text: "Why Queens Are Dangerous" }
+    correct: c
+    explanation: "The passage describes how a colony is organised and what its members do."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 3
+    stem: "Read the passage and answer. Passage: In many Indian towns, groundwater levels fall every summer. Rainwater harvesting offers a simple remedy. Rain falling on roofs is led through pipes into pits or tanks, from where it either sinks into the ground or is stored for later use. Question: What remedy does the passage suggest for falling groundwater?"
+    options:
+      - { id: a, text: "Digging deeper wells" }
+      - { id: b, text: "Building more dams" }
+      - { id: c, text: "Pumping water from rivers" }
+      - { id: d, text: "Rainwater harvesting" }
+    correct: d
+    explanation: "The second sentence names rainwater harvesting as the simple remedy."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 4
+    stem: "Read the passage and answer. Passage: In many Indian towns, groundwater levels fall every summer. Rainwater harvesting offers a simple remedy. Rain falling on roofs is led through pipes into pits or tanks, from where it either sinks into the ground or is stored for later use. Question: The word 'remedy' is closest in meaning to"
+    options:
+      - { id: a, text: "solution" }
+      - { id: b, text: "disease" }
+      - { id: c, text: "reward" }
+      - { id: d, text: "warning" }
+    correct: a
+    explanation: "A remedy is a way of putting a problem right, that is, a solution."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 2
+    stem: "Read the passage and answer. Passage: In many Indian towns, groundwater levels fall every summer. Rainwater harvesting offers a simple remedy. Rain falling on roofs is led through pipes into pits or tanks, from where it either sinks into the ground or is stored for later use. Question: Which of these is NOT mentioned as a place the harvested water goes?"
+    options:
+      - { id: a, text: "Underground through pits" }
+      - { id: b, text: "A nearby river" }
+      - { id: c, text: "A storage tank" }
+      - { id: d, text: "Stored for later use" }
+    correct: b
+    explanation: "The passage mentions pits, tanks and later use, but never a river."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 3
+    stem: "Read the passage and answer. Passage: Reading a little every day improves vocabulary and concentration. A person who reads twenty pages daily finishes many books in a year. The habit grows slowly, so beginners should choose books they enjoy rather than books they think they ought to read. Question: What does the passage advise beginners to do?"
+    options:
+      - { id: a, text: "Read twenty pages in one hour" }
+      - { id: b, text: "Read only difficult books" }
+      - { id: c, text: "Choose books they enjoy" }
+      - { id: d, text: "Drop every book at once if it is slow" }
+    correct: c
+    explanation: "The last sentence says beginners should choose books they enjoy."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 3
+    stem: "Read the passage and answer. Passage: Reading a little every day improves vocabulary and concentration. A person who reads twenty pages daily finishes many books in a year. The habit grows slowly, so beginners should choose books they enjoy rather than books they think they ought to read. Question: According to the passage, daily reading improves"
+    options:
+      - { id: a, text: "handwriting and speed" }
+      - { id: b, text: "memory and eyesight" }
+      - { id: c, text: "grammar and spelling only" }
+      - { id: d, text: "vocabulary and concentration" }
+    correct: d
+    explanation: "The first sentence names vocabulary and concentration."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 5
+    stem: "Read the passage and answer. Passage: Reading a little every day improves vocabulary and concentration. A person who reads twenty pages daily finishes many books in a year. The habit grows slowly, so beginners should choose books they enjoy rather than books they think they ought to read. Question: The tone of the passage is best described as"
+    options:
+      - { id: a, text: "encouraging" }
+      - { id: b, text: "angry" }
+      - { id: c, text: "humorous" }
+      - { id: d, text: "doubtful" }
+    correct: a
+    explanation: "The writer gently encourages people to build a reading habit."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 2
+    stem: "Read the passage and answer. Passage: Mangrove forests grow along muddy coasts where salt water enters rivers. Their roots rise above the mud and hold the soil together. This protects the coast from erosion and softens the force of storm waves, and many fish breed among the roots. Question: What do the roots of mangroves do?"
+    options:
+      - { id: a, text: "Draw salt out of the sea" }
+      - { id: b, text: "Hold the soil together" }
+      - { id: c, text: "Store fresh water" }
+      - { id: d, text: "Block all river flow" }
+    correct: b
+    explanation: "The passage says the roots 'hold the soil together'."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 3
+    stem: "Read the passage and answer. Passage: Mangrove forests grow along muddy coasts where salt water enters rivers. Their roots rise above the mud and hold the soil together. This protects the coast from erosion and softens the force of storm waves, and many fish breed among the roots. Question: Which benefit of mangroves is stated in the passage?"
+    options:
+      - { id: a, text: "They stop all floods inland" }
+      - { id: b, text: "They make sea water fresh" }
+      - { id: c, text: "They soften the force of storm waves" }
+      - { id: d, text: "They give wood for ships" }
+    correct: c
+    explanation: "The passage says they soften the force of storm waves."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 3
+    stem: "Read the passage and answer. Passage: Mangrove forests grow along muddy coasts where salt water enters rivers. Their roots rise above the mud and hold the soil together. This protects the coast from erosion and softens the force of storm waves, and many fish breed among the roots. Question: Where do mangrove forests grow?"
+    options:
+      - { id: a, text: "On dry sandy deserts" }
+      - { id: b, text: "On high hill slopes" }
+      - { id: c, text: "On rocky mountain tops" }
+      - { id: d, text: "On muddy coasts where salt water enters rivers" }
+    correct: d
+    explanation: "The first sentence gives the place."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 4
+    stem: "Read the passage and answer. Passage: A team succeeds when each member knows the goal and trusts the others. Skill alone is not enough. A group of brilliant players who do not pass the ball often loses to a plainer side that plays together. Question: Which is the main idea of the passage?"
+    options:
+      - { id: a, text: "A team needs trust and a shared goal, not skill alone." }
+      - { id: b, text: "Brilliant players should play alone." }
+      - { id: c, text: "Plain players always win." }
+      - { id: d, text: "Passing the ball is the only skill needed." }
+    correct: a
+    explanation: "The passage argues that skill without trust and cooperation is not enough."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 3
+    stem: "Read the passage and answer. Passage: A team succeeds when each member knows the goal and trusts the others. Skill alone is not enough. A group of brilliant players who do not pass the ball often loses to a plainer side that plays together. Question: Which can be inferred from the passage?"
+    options:
+      - { id: a, text: "Skilled players never lose." }
+      - { id: b, text: "Skilled players who do not cooperate can lose to a less skilled side." }
+      - { id: c, text: "Team members should not trust each other." }
+      - { id: d, text: "Goals do not matter in a team." }
+    correct: b
+    explanation: "The last sentence says brilliant players who do not play together often lose to a plainer side."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 2
+    stem: "Read the passage and answer. Passage: A team succeeds when each member knows the goal and trusts the others. Skill alone is not enough. A group of brilliant players who do not pass the ball often loses to a plainer side that plays together. Question: The word 'plainer' as used here means"
+    options:
+      - { id: a, text: "more dishonest" }
+      - { id: b, text: "more dangerous" }
+      - { id: c, text: "less showy" }
+      - { id: d, text: "older" }
+    correct: c
+    explanation: "'Plainer' contrasts with 'brilliant', so it means simpler and less showy."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 3
+    stem: "Read the passage and answer. Passage: Tea plants grow best on hill slopes where rain is plentiful and water does not collect around the roots. Only the top two leaves and a bud are plucked, and this is done by hand every few days, as the shoots grow back quickly. Question: Why are tea plants grown on hill slopes?"
+    options:
+      - { id: a, text: "The soil there is salty" }
+      - { id: b, text: "There is no rain there" }
+      - { id: c, text: "The sun never shines there" }
+      - { id: d, text: "Water does not collect around the roots" }
+    correct: d
+    explanation: "The passage says slopes have plentiful rain without water collecting at the roots."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 4
+    stem: "Read the passage and answer. Passage: Tea plants grow best on hill slopes where rain is plentiful and water does not collect around the roots. Only the top two leaves and a bud are plucked, and this is done by hand every few days, as the shoots grow back quickly. Question: What is plucked from the tea plant?"
+    options:
+      - { id: a, text: "The top two leaves and a bud" }
+      - { id: b, text: "All the leaves" }
+      - { id: c, text: "The roots" }
+      - { id: d, text: "The flowers and seeds" }
+    correct: a
+    explanation: "The passage says only the top two leaves and a bud are plucked."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 3
+    stem: "Read the passage and answer. Passage: Tea plants grow best on hill slopes where rain is plentiful and water does not collect around the roots. Only the top two leaves and a bud are plucked, and this is done by hand every few days, as the shoots grow back quickly. Question: Why can plucking be done every few days?"
+    options:
+      - { id: a, text: "The leaves never grow" }
+      - { id: b, text: "The shoots grow back quickly" }
+      - { id: c, text: "Machines do the work" }
+      - { id: d, text: "Rain falls every day" }
+    correct: b
+    explanation: "The passage gives the reason: 'the shoots grow back quickly'."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 3
+    stem: "Read the passage and answer. Passage: Most road accidents are caused by human error, not by faulty roads or vehicles. Over-speeding, using a phone while driving and ignoring signals are common mistakes. A driver who stays calm and keeps a safe distance greatly lowers the risk. Question: According to the passage, most road accidents are caused by"
+    options:
+      - { id: a, text: "faulty roads" }
+      - { id: b, text: "faulty vehicles" }
+      - { id: c, text: "human error" }
+      - { id: d, text: "bad weather" }
+    correct: c
+    explanation: "The first sentence says human error, not roads or vehicles."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 2
+    stem: "Read the passage and answer. Passage: Most road accidents are caused by human error, not by faulty roads or vehicles. Over-speeding, using a phone while driving and ignoring signals are common mistakes. A driver who stays calm and keeps a safe distance greatly lowers the risk. Question: Which of these is NOT listed as a common mistake?"
+    options:
+      - { id: a, text: "Over-speeding" }
+      - { id: b, text: "Using a phone while driving" }
+      - { id: c, text: "Ignoring signals" }
+      - { id: d, text: "Keeping a safe distance" }
+    correct: d
+    explanation: "Keeping a safe distance is advised as a precaution, not listed as a mistake."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 3
+    stem: "Read the passage and answer. Passage: Most road accidents are caused by human error, not by faulty roads or vehicles. Over-speeding, using a phone while driving and ignoring signals are common mistakes. A driver who stays calm and keeps a safe distance greatly lowers the risk. Question: In the passage, 'lowers' is closest in meaning to"
+    options:
+      - { id: a, text: "reduces" }
+      - { id: b, text: "drops down" }
+      - { id: c, text: "hides" }
+      - { id: d, text: "delays" }
+    correct: a
+    explanation: "'Greatly lowers the risk' means greatly reduces it."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 5
+    stem: "Read the passage and answer. Passage: A library is more than a room of books. It gives a quiet place to study, free access to newspapers and often a space for young learners to meet. For students who cannot afford many books, it is the first step toward self-education. Question: According to the passage, who gains most from a library?"
+    options:
+      - { id: a, text: "Writers of books" }
+      - { id: b, text: "Students who cannot afford many books" }
+      - { id: c, text: "People who own large homes" }
+      - { id: d, text: "Shopkeepers" }
+    correct: b
+    explanation: "The last sentence says it is the first step toward self-education for such students."
+  - topic_id: fbee8821-ed2b-7c40-8eb7-ef0f22dd9a2a
+    difficulty: 3
+    stem: "Read the passage and answer. Passage: A library is more than a room of books. It gives a quiet place to study, free access to newspapers and often a space for young learners to meet. For students who cannot afford many books, it is the first step toward self-education. Question: Which of these does the passage NOT say a library offers?"
+    options:
+      - { id: a, text: "A quiet place to study" }
+      - { id: b, text: "Free access to newspapers" }
+      - { id: c, text: "Free tutoring by teachers" }
+      - { id: d, text: "A space for young learners to meet" }
+    correct: c
+    explanation: "Tutoring is never mentioned; the other three are stated."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 1
+    stem: "Fill the blank. 'Rain had been falling for hours. The river, already full, soon began to ____ its banks.'"
+    options:
+      - { id: a, text: "overflow" }
+      - { id: b, text: "overtake" }
+      - { id: c, text: "overhear" }
+      - { id: d, text: "overlook" }
+    correct: a
+    explanation: "A full river that keeps rising 'overflows' its banks."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 2
+    stem: "Fill the blank. 'Anita missed the bus; ____, she reached school late.'"
+    options:
+      - { id: a, text: "moreover" }
+      - { id: b, text: "therefore" }
+      - { id: c, text: "however" }
+      - { id: d, text: "instead" }
+    correct: b
+    explanation: "The second clause is a result of the first, so 'therefore' fits."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 3
+    stem: "Fill the blank. 'He was tired. ____ he kept working until midnight.'"
+    options:
+      - { id: a, text: "Because" }
+      - { id: b, text: "Hence" }
+      - { id: c, text: "Still" }
+      - { id: d, text: "So" }
+    correct: c
+    explanation: "The sentence shows contrast; 'Still' means 'even so'."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 3
+    stem: "Fill the blank. 'Plants make food in their leaves ____ the help of sunlight.'"
+    options:
+      - { id: a, text: "in" }
+      - { id: b, text: "on" }
+      - { id: c, text: "by" }
+      - { id: d, text: "with" }
+    correct: d
+    explanation: "The phrase is 'with the help of'."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 4
+    stem: "Fill the blank. 'The new bridge will ____ the two towns and cut travel time.'"
+    options:
+      - { id: a, text: "connect" }
+      - { id: b, text: "convict" }
+      - { id: c, text: "conceal" }
+      - { id: d, text: "consume" }
+    correct: a
+    explanation: "A bridge connects places; the other verbs do not fit."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 2
+    stem: "Fill the blank. 'Although the exam was difficult, most students managed ____ it.'"
+    options:
+      - { id: a, text: "to passing" }
+      - { id: b, text: "to pass" }
+      - { id: c, text: "pass" }
+      - { id: d, text: "passing" }
+    correct: b
+    explanation: "'Manage' is followed by 'to' + base verb."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 3
+    stem: "Fill the blank. 'She is so ____ that she never forgets to help a neighbour.'"
+    options:
+      - { id: a, text: "selfish" }
+      - { id: b, text: "careless" }
+      - { id: c, text: "thoughtful" }
+      - { id: d, text: "hasty" }
+    correct: c
+    explanation: "Someone who always helps others is thoughtful."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 3
+    stem: "Fill the blank. 'Neither the pen ____ the pencil was on the table.'"
+    options:
+      - { id: a, text: "or" }
+      - { id: b, text: "and" }
+      - { id: c, text: "but" }
+      - { id: d, text: "nor" }
+    correct: d
+    explanation: "'Neither' is paired with 'nor'."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 5
+    stem: "Fill the blank. 'Gandhiji's simple life ____ millions of people across the world.'"
+    options:
+      - { id: a, text: "inspired" }
+      - { id: b, text: "inspire" }
+      - { id: c, text: "inspiring" }
+      - { id: d, text: "was inspire" }
+    correct: a
+    explanation: "The sentence needs a simple past verb: 'inspired'."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 2
+    stem: "Fill the blank. 'The market was crowded; ____ we found a quiet corner to talk.'"
+    options:
+      - { id: a, text: "because" }
+      - { id: b, text: "yet" }
+      - { id: c, text: "unless" }
+      - { id: d, text: "since" }
+    correct: b
+    explanation: "'Yet' shows contrast between a crowded market and a quiet corner."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 3
+    stem: "Fill the blank. 'By the time the police arrived, the thief ____.'"
+    options:
+      - { id: a, text: "runs away" }
+      - { id: b, text: "has run away" }
+      - { id: c, text: "had run away" }
+      - { id: d, text: "was ran away" }
+    correct: c
+    explanation: "'By the time' with a past event needs the past perfect: 'had run away'."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 3
+    stem: "Fill the blank. 'Water boils ____ 100 degrees Celsius at sea level.'"
+    options:
+      - { id: a, text: "on" }
+      - { id: b, text: "in" }
+      - { id: c, text: "by" }
+      - { id: d, text: "at" }
+    correct: d
+    explanation: "The preposition 'at' is used with a temperature."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 4
+    stem: "Fill the blank. 'The teacher was pleased ____ the students' progress.'"
+    options:
+      - { id: a, text: "with" }
+      - { id: b, text: "for" }
+      - { id: c, text: "of" }
+      - { id: d, text: "from" }
+    correct: a
+    explanation: "'Pleased with' is the correct collocation."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 3
+    stem: "Fill the blank. 'Good health is a ____ blessing; without it, wealth gives little joy.'"
+    options:
+      - { id: a, text: "tiny" }
+      - { id: b, text: "precious" }
+      - { id: c, text: "temporary" }
+      - { id: d, text: "doubtful" }
+    correct: b
+    explanation: "The sentence praises health, so 'precious' fits."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 2
+    stem: "Fill the blank. 'Please speak ____; the baby is sleeping.'"
+    options:
+      - { id: a, text: "loud" }
+      - { id: b, text: "loudly" }
+      - { id: c, text: "softly" }
+      - { id: d, text: "silent" }
+    correct: c
+    explanation: "An adverb is needed, and the context asks for quiet: 'softly'."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 3
+    stem: "Fill the blank. 'If it ____ tomorrow, we will cancel the picnic.'"
+    options:
+      - { id: a, text: "rained" }
+      - { id: b, text: "would rain" }
+      - { id: c, text: "is raining" }
+      - { id: d, text: "rains" }
+    correct: d
+    explanation: "The first conditional uses the simple present in the 'if' clause."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 4
+    stem: "Fill the blank. 'The scientist worked patiently for years, and her efforts were finally ____ with success.'"
+    options:
+      - { id: a, text: "rewarded" }
+      - { id: b, text: "punished" }
+      - { id: c, text: "ignored" }
+      - { id: d, text: "wasted" }
+    correct: a
+    explanation: "'Finally' and 'success' point to 'rewarded'."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 3
+    stem: "Fill the blank. 'Ramesh is ____ honest man; he never takes what is not his.'"
+    options:
+      - { id: a, text: "a" }
+      - { id: b, text: "an" }
+      - { id: c, text: "the" }
+      - { id: d, text: "some" }
+    correct: b
+    explanation: "'Honest' begins with a vowel sound, so 'an' is used."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 3
+    stem: "Fill the blank. 'The children were ____ to see the elephant for the first time.'"
+    options:
+      - { id: a, text: "bored" }
+      - { id: b, text: "boring" }
+      - { id: c, text: "excited" }
+      - { id: d, text: "excite" }
+    correct: c
+    explanation: "The adjective 'excited' describes how the children felt."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 2
+    stem: "Fill the blank. 'Few people ____ in the old house after the flood; most had moved away.'"
+    options:
+      - { id: a, text: "stays" }
+      - { id: b, text: "staying" }
+      - { id: c, text: "is staying" }
+      - { id: d, text: "stayed" }
+    correct: d
+    explanation: "The past event needs the plural past verb 'stayed'."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 3
+    stem: "Fill the blank. 'Reading widely ____ one's knowledge and widens one's outlook.'"
+    options:
+      - { id: a, text: "enriches" }
+      - { id: b, text: "encloses" }
+      - { id: c, text: "erases" }
+      - { id: d, text: "enforces" }
+    correct: a
+    explanation: "'Enriches' pairs naturally with 'widens'."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 5
+    stem: "Fill the blank. 'He apologised sincerely, ____ she did not forgive him.'"
+    options:
+      - { id: a, text: "so" }
+      - { id: b, text: "but" }
+      - { id: c, text: "or" }
+      - { id: d, text: "because" }
+    correct: b
+    explanation: "The second clause contrasts with the first, so 'but'."
+  - topic_id: 3c510258-00fa-72e6-8c34-78dc89ed2d25
+    difficulty: 3
+    stem: "Fill the blank. 'The match was ____ because of heavy rain.'"
+    options:
+      - { id: a, text: "called on" }
+      - { id: b, text: "called by" }
+      - { id: c, text: "called off" }
+      - { id: d, text: "called up" }
+    correct: c
+    explanation: "'Called off' means cancelled."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 1
+    stem: "Arrange in order. P: He opened the door and stepped inside. Q: Ravi reached his house after a long day. R: The room was dark and silent. S: He switched on the light."
+    options:
+      - { id: a, text: "QPRS" }
+      - { id: b, text: "PQRS" }
+      - { id: c, text: "QRPS" }
+      - { id: d, text: "SQPR" }
+    correct: a
+    explanation: "Ravi reaches home, opens the door, finds the room dark, and then switches on the light."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 2
+    stem: "Arrange in order. P: Then she poured it into a cup. Q: Meera boiled water in a pan. R: Finally, she added a spoon of sugar. S: Next she added tea leaves and let it simmer."
+    options:
+      - { id: a, text: "QPSR" }
+      - { id: b, text: "QSPR" }
+      - { id: c, text: "SQPR" }
+      - { id: d, text: "QSRP" }
+    correct: b
+    explanation: "Boil water, add leaves, pour, and finally add sugar."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 3
+    stem: "Arrange in order. P: As a result, the match was postponed. Q: Heavy rain fell on the stadium all morning. R: The ground became too wet to play on. S: The players waited in the pavilion."
+    options:
+      - { id: a, text: "QRPS" }
+      - { id: b, text: "RQSP" }
+      - { id: c, text: "QRSP" }
+      - { id: d, text: "PQRS" }
+    correct: c
+    explanation: "Rain, wet ground, waiting players, and then the result: 'As a result' comes last."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 3
+    stem: "Arrange in order. P: Therefore, it is wise to wash fruits before eating them. Q: Fruits may carry dust and germs from the market. R: Fruits are a healthy part of every diet. S: Washing removes most of these."
+    options:
+      - { id: a, text: "RSQP" }
+      - { id: b, text: "QRSP" }
+      - { id: c, text: "PRQS" }
+      - { id: d, text: "RQSP" }
+    correct: d
+    explanation: "General statement first, then the problem, the solution and the advice that follows from it."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 4
+    stem: "Arrange in order. P: She went to the bank to deposit the cheque. Q: Sheela received a cheque from her employer. R: The clerk gave her a receipt. S: She filled in a slip and stood in the queue."
+    options:
+      - { id: a, text: "QPSR" }
+      - { id: b, text: "QSPR" }
+      - { id: c, text: "PQSR" }
+      - { id: d, text: "QPRS" }
+    correct: a
+    explanation: "Receive the cheque, go to the bank, fill in a slip and queue, then get the receipt."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 2
+    stem: "Arrange in order. P: The seed gets water and warmth from the soil. Q: A farmer sows a seed in the field. R: A small shoot pushes up through the soil. S: In time, the shoot grows into a plant."
+    options:
+      - { id: a, text: "QRPS" }
+      - { id: b, text: "QPRS" }
+      - { id: c, text: "PQRS" }
+      - { id: d, text: "QPSR" }
+    correct: b
+    explanation: "Sowing comes first, then the seed gets water, a shoot appears and finally becomes a plant."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 3
+    stem: "Arrange in order. P: Then he divided the work among the group. Q: The students decided to clean the park. R: Some collected rubbish while others planted saplings. S: By evening, the park looked fresh and green."
+    options:
+      - { id: a, text: "PQRS" }
+      - { id: b, text: "QRPS" }
+      - { id: c, text: "QPRS" }
+      - { id: d, text: "QPSR" }
+    correct: c
+    explanation: "The decision comes first, then the division of work, then the work, then the result."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 3
+    stem: "Arrange in order. P: Rani put on her raincoat. Q: Dark clouds covered the sky. R: She walked to school without getting wet. S: Soon it began to drizzle."
+    options:
+      - { id: a, text: "QPSR" }
+      - { id: b, text: "PQSR" }
+      - { id: c, text: "SQPR" }
+      - { id: d, text: "QSPR" }
+    correct: d
+    explanation: "Clouds, drizzle, raincoat, and then she walks to school dry."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 5
+    stem: "Arrange in order. P: We waited at the stop for a long time. Q: Everyone hurried to board it. R: The bus finally arrived after twenty minutes. S: The conductor asked us to move in."
+    options:
+      - { id: a, text: "PRQS" }
+      - { id: b, text: "PQRS" }
+      - { id: c, text: "RPQS" }
+      - { id: d, text: "PRSQ" }
+    correct: a
+    explanation: "Waiting, arrival, boarding, and then the conductor's request."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 2
+    stem: "Arrange in order. P: Clouds release the water as rain. Q: The sun heats water in seas and rivers. R: Water vapour cools and forms tiny droplets. S: The droplets gather to form clouds."
+    options:
+      - { id: a, text: "QPRS" }
+      - { id: b, text: "QRSP" }
+      - { id: c, text: "RQSP" }
+      - { id: d, text: "QSRP" }
+    correct: b
+    explanation: "This is the water cycle: heating, cooling into droplets, clouds, then rain."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 3
+    stem: "Arrange in order. P: To begin with, collect all the ingredients. Q: Serve it hot with chutney. R: Mix the flour with water to make a smooth batter. S: Pour the batter on a hot pan and cook both sides."
+    options:
+      - { id: a, text: "PRQS" }
+      - { id: b, text: "RPSQ" }
+      - { id: c, text: "PRSQ" }
+      - { id: d, text: "PSRQ" }
+    correct: c
+    explanation: "Collect, make the batter, cook it, serve it."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 3
+    stem: "Arrange in order. P: Passengers grew restless on the platform. Q: At last, the train steamed into the station. R: The train was late by two hours. S: Everyone rushed towards the coaches."
+    options:
+      - { id: a, text: "PRQS" }
+      - { id: b, text: "RQPS" }
+      - { id: c, text: "PQRS" }
+      - { id: d, text: "RPQS" }
+    correct: d
+    explanation: "The train is late, people get restless, it arrives, and everyone rushes."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 4
+    stem: "Arrange in order. P: He apologised to his friend. Q: Arun lost his temper and shouted at his friend. R: Later he felt ashamed of his behaviour. S: The friend smiled and forgave him."
+    options:
+      - { id: a, text: "QRPS" }
+      - { id: b, text: "QPRS" }
+      - { id: c, text: "RQPS" }
+      - { id: d, text: "QRSP" }
+    correct: a
+    explanation: "The shouting comes first, then shame, then the apology, then forgiveness."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 3
+    stem: "Arrange in order. P: Therefore, always carry a light jacket in the hills. Q: The weather in the hills can change within minutes. R: A sunny morning may turn into a cold, rainy evening. S: Travellers are often caught without warm clothes."
+    options:
+      - { id: a, text: "PQRS" }
+      - { id: b, text: "QRSP" }
+      - { id: c, text: "RQSP" }
+      - { id: d, text: "SQRP" }
+    correct: b
+    explanation: "The general fact comes first, then an example, the consequence, and then the advice after 'Therefore'."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 2
+    stem: "Arrange in order. P: Most plastic bags are used for only a few minutes. Q: Plastic takes hundreds of years to break down. R: So carrying a cloth bag is a small but useful habit. S: Yet they stay in the soil long after that."
+    options:
+      - { id: a, text: "PQSR" }
+      - { id: b, text: "QPSR" }
+      - { id: c, text: "PSQR" }
+      - { id: d, text: "SPQR" }
+    correct: c
+    explanation: "'Yet they stay' must follow the short-use sentence, then the long-time fact, and 'So' gives the conclusion."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 3
+    stem: "Arrange in order. P: A clerk soon came with the forms. Q: Rohit went to the passport office early in the morning. R: He filled them in with care. S: He then handed them over at the counter."
+    options:
+      - { id: a, text: "PQRS" }
+      - { id: b, text: "QRPS" }
+      - { id: c, text: "QPSR" }
+      - { id: d, text: "QPRS" }
+    correct: d
+    explanation: "He goes, gets forms, fills them, and hands them in."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 4
+    stem: "Arrange in order. P: Then he made a list of the topics he found hard. Q: Before the exam, Karan revised his notes once. R: He spent extra time on those topics. S: On the day, he felt calm and prepared."
+    options:
+      - { id: a, text: "QPRS" }
+      - { id: b, text: "QRPS" }
+      - { id: c, text: "PQRS" }
+      - { id: d, text: "QPSR" }
+    correct: a
+    explanation: "Revising, listing hard topics, extra time on them, then feeling prepared."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 3
+    stem: "Arrange in order. P: Raju fell off his bicycle. Q: His mother cleaned the wound and applied medicine. R: He was crying with pain. S: He rode to the lane near the market."
+    options:
+      - { id: a, text: "PSRQ" }
+      - { id: b, text: "SPRQ" }
+      - { id: c, text: "SRPQ" }
+      - { id: d, text: "SPQR" }
+    correct: b
+    explanation: "He rides, falls, cries, and then his mother treats the wound."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 3
+    stem: "Arrange in order. P: Their lives were soon back to normal. Q: A cyclone hit the coastal village at night. R: Volunteers rebuilt the damaged huts within weeks. S: Hundreds of families moved to the relief camp."
+    options:
+      - { id: a, text: "QRSP" }
+      - { id: b, text: "SQRP" }
+      - { id: c, text: "QSRP" }
+      - { id: d, text: "QSPR" }
+    correct: c
+    explanation: "The storm, shelter in the camp, rebuilding, and finally normal life."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 2
+    stem: "Arrange in order. P: Hence, the match ended in a draw. Q: Both teams scored two goals in the first half. R: Neither side could score in the second half. S: The match between the two schools was exciting."
+    options:
+      - { id: a, text: "QSRP" }
+      - { id: b, text: "SRQP" }
+      - { id: c, text: "SQPR" }
+      - { id: d, text: "SQRP" }
+    correct: d
+    explanation: "Introduction first, then the first-half scores, then the second half and the conclusion 'Hence'."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 3
+    stem: "Arrange in order. P: Today it is a busy town with a market and a college. Q: Our town began as a small village by the river. R: A road was built, and traders began to visit. S: Shops and schools slowly followed."
+    options:
+      - { id: a, text: "QRSP" }
+      - { id: b, text: "QSRP" }
+      - { id: c, text: "RQSP" }
+      - { id: d, text: "PQRS" }
+    correct: a
+    explanation: "The story follows time: village, road and traders, shops and schools, and 'Today' last."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 5
+    stem: "Arrange in order. P: She locked the door and left for work. Q: Shalini woke up early and made breakfast. R: She packed her lunch and bag. S: Then she checked that the lights were off."
+    options:
+      - { id: a, text: "QRPS" }
+      - { id: b, text: "QRSP" }
+      - { id: c, text: "RQSP" }
+      - { id: d, text: "QSRP" }
+    correct: b
+    explanation: "Waking, packing, checking the lights, and finally leaving."
+  - topic_id: 94fd8cf8-ee59-7571-856c-775f2323aa97
+    difficulty: 3
+    stem: "Arrange in order. P: That is why many nations protect them. Q: Tigers are at the top of the forest food chain. R: Their numbers fell sharply because of hunting. S: Hence a healthy tiger population shows a healthy forest."
+    options:
+      - { id: a, text: "QRSP" }
+      - { id: b, text: "SQRP" }
+      - { id: c, text: "QSRP" }
+      - { id: d, text: "QPRS" }
+    correct: c
+    explanation: "The chain fact, the 'Hence' conclusion, the fall in numbers, and 'That is why' protection."

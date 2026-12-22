@@ -1,0 +1,701 @@
+review_status: in_review
+source_citation: "HeyMey original lesson (R37, in review). Written from the official syllabus and standard textbooks."
+lessons:
+  - topic_id: 1f0649f5-7838-70f4-8a69-785bfa491def
+    title: "Simplification"
+    reading_minutes: 3
+    body: |
+      # Simplification
+
+      Simplification means reducing a long numerical expression to one value using fixed rules.
+
+      ## Core ideas
+      - Follow BODMAS: brackets, orders (powers and roots), division, multiplication, addition, subtraction.
+      - Division and multiplication have equal rank, so work left to right. The same holds for addition and subtraction.
+      - Open brackets in the order: bar (vinculum), round, curly, square.
+      - Convert mixed fractions to improper fractions before multiplying or dividing.
+      - Use identities such as (a + b)(a - b) = a^2 - b^2 to avoid heavy arithmetic.
+
+      ## Worked example
+      Simplify 48 / 6 x 2 + (15 - 9) x 3.
+      1. Brackets: 15 - 9 = 6.
+      2. Left to right: 48 / 6 = 8, then 8 x 2 = 16.
+      3. Multiply: 6 x 3 = 18.
+      4. Add: 16 + 18 = 34.
+
+      ## Common traps
+      - Doing multiplication before division just because M comes before D in the word.
+      - Dropping a negative sign when a minus sits before a bracket.
+      - Rounding decimals too early.
+
+      ## Exam tip
+      Look at the options first. If they end in different digits, checking only the last digit of your working can save a minute.
+  - topic_id: 9b707e95-3152-7621-8d52-ce93048751b2
+    title: "Percentage"
+    reading_minutes: 3
+    body: |
+      # Percentage
+
+      A percentage is a fraction with denominator 100. "x percent of y" means (x / 100) x y.
+
+      ## Core ideas
+      - Percentage change = (change / original value) x 100.
+      - Always divide by the original value, not the new one.
+      - Successive changes of a% and b% together give a + b + ab/100 percent (use negative values for decreases).
+      - If A is x% more than B, then B is less than A by x / (100 + x) x 100 percent.
+      - Useful fractions: 1/2 = 50%, 1/4 = 25%, 1/5 = 20%, 1/8 = 12.5%.
+
+      ## Worked example
+      A price rises by 20% and then falls by 20%.
+      Net change = 20 - 20 + (20 x -20)/100 = -4.
+      So the final price is 4% below the start, not equal to it.
+
+      ## Common traps
+      - Treating a 20% rise followed by a 20% fall as no change.
+      - Using the new value as the base when finding percentage decrease.
+      - Confusing percentage points with percent: a rate moving from 10% to 12% is 2 percentage points but a 20% rise.
+
+      ## Exam tip
+      Convert percentages to simple fractions early. Working with 1/8 is quicker than 12.5 percent.
+  - topic_id: 81a9cd9a-138d-7a38-8aef-0a88597de8ec
+    title: "HCF and LCM"
+    reading_minutes: 3
+    body: |
+      # Highest Common Factor and Lowest Common Multiple
+
+      HCF is the largest number that divides all the given numbers. LCM is the smallest number that all of them divide.
+
+      ## Core ideas
+      - Prime factorisation: HCF takes the lowest power of each common prime; LCM takes the highest power of every prime present.
+      - For two numbers, HCF x LCM = product of the numbers.
+      - The HCF of fractions is HCF of numerators / LCM of denominators; the LCM is LCM of numerators / HCF of denominators.
+      - Use LCM for "meet again together" problems, and HCF for "largest equal groups or tiles" problems.
+
+      ## Worked example
+      Find HCF and LCM of 36 and 60.
+      36 = 2^2 x 3^2 and 60 = 2^2 x 3 x 5.
+      HCF = 2^2 x 3 = 12.
+      LCM = 2^2 x 3^2 x 5 = 180.
+      Check: 12 x 180 = 2160 = 36 x 60.
+
+      ## Common traps
+      - Mixing up which of the two a word problem needs.
+      - Applying the product rule to three numbers, where it does not hold.
+      - Forgetting that the remainder form "divisible after subtracting r" asks for HCF of differences.
+
+      ## Exam tip
+      Bells ringing together, or traffic lights changing together, always point to LCM.
+  - topic_id: 287d2142-a7b9-7703-87cd-c757810aa45f
+    title: "Ratio and Proportion"
+    reading_minutes: 3
+    body: |
+      # Ratio and Proportion
+
+      A ratio compares two quantities of the same kind. A proportion says two ratios are equal.
+
+      ## Core ideas
+      - a : b is the same as a/b. Multiply or divide both terms by one number to get an equivalent ratio.
+      - If a : b = c : d, then ad = bc (product of extremes equals product of means).
+      - To share a total in the ratio a : b, the parts are a/(a + b) and b/(a + b) of the total.
+      - Compound ratio of a : b and c : d is ac : bd.
+      - Direct proportion: both rise together. Inverse proportion: one rises as the other falls.
+
+      ## Worked example
+      Divide 2400 rupees between Anbu and Mala in the ratio 3 : 5.
+      Total parts = 3 + 5 = 8.
+      One part = 2400 / 8 = 300.
+      Anbu gets 3 x 300 = 900 and Mala gets 5 x 300 = 1500.
+
+      ## Common traps
+      - Adding the same number to both terms and expecting the ratio to stay.
+      - Comparing quantities in different units without converting.
+      - Treating an inverse relation, such as men and days, as direct.
+
+      ## Exam tip
+      When two ratios share a common term, such as A : B and B : C, make that term equal first, then join them into A : B : C.
+  - topic_id: a7f21a9c-b310-743a-830c-7b1b68632e5b
+    title: "Simple Interest"
+    reading_minutes: 3
+    body: |
+      # Simple Interest
+
+      Simple interest is charged only on the original sum, the principal, for the whole period.
+
+      ## Core ideas
+      - SI = P x R x T / 100, where R is the yearly rate in percent and T is time in years.
+      - Amount = Principal + Interest.
+      - Interest grows by the same amount every year, so it is a straight-line growth.
+      - Convert months to years by dividing by 12 and days by 365 before using the formula.
+      - A sum becomes n times itself when R x T = (n - 1) x 100.
+
+      ## Worked example
+      Find the simple interest on 5000 rupees at 8% per year for 3 years.
+      SI = 5000 x 8 x 3 / 100 = 1200.
+      Amount = 5000 + 1200 = 6200.
+
+      Reverse use: if 1200 is the interest on 4000 rupees in 2 years, the rate is 1200 x 100 / (4000 x 2) = 15% per year.
+
+      ## Common traps
+      - Using months directly as T without converting.
+      - Reporting the interest when the question asks for the amount.
+      - Assuming a quoted rate is half-yearly when no such statement is made.
+
+      ## Exam tip
+      If two sums are lent at different rates and times, set the interests equal or compare them using P x R x T directly instead of finding each value.
+  - topic_id: 74c77852-9aec-7fa9-8750-809178e2be06
+    title: "Compound Interest"
+    reading_minutes: 3
+    body: |
+      # Compound Interest
+
+      In compound interest, the interest earned in each period is added to the principal, so the next period earns interest on a bigger sum.
+
+      ## Core ideas
+      - Amount A = P (1 + R/100)^n for yearly compounding over n years.
+      - Compound interest = A - P.
+      - For half-yearly compounding, use rate R/2 and 2n periods. For quarterly, use R/4 and 4n.
+      - For the first year, CI equals SI. From the second year onwards, CI is larger.
+      - Difference between CI and SI for 2 years is P x (R/100)^2.
+
+      ## Worked example
+      Find the compound interest on 10000 rupees at 10% per year for 2 years.
+      A = 10000 x (1.1)^2 = 10000 x 1.21 = 12100.
+      CI = 12100 - 10000 = 2100.
+      Simple interest would be 2000, so the difference is 100, which matches 10000 x (0.1)^2.
+
+      ## Common traps
+      - Forgetting to subtract the principal and giving the amount as the interest.
+      - Using the full rate with doubled periods in half-yearly problems.
+      - Applying the 2-year difference shortcut to 3 years.
+
+      ## Exam tip
+      Use the multiplier idea: a 10% yearly rate means multiplying by 1.1 each period. Repeated multiplication is faster than expanding powers.
+  - topic_id: d82ed3f0-a49d-7ac2-8c44-4fef44a21a6c
+    title: "Area"
+    reading_minutes: 3
+    body: |
+      # Area
+
+      Area measures the surface a flat shape covers, in square units.
+
+      ## Core ideas
+      - Rectangle: length x breadth. Square: side x side.
+      - Triangle: half x base x height. Parallelogram: base x height.
+      - Trapezium: half x (sum of parallel sides) x distance between them.
+      - Circle: pi x r^2, with pi taken as 22/7 when the radius is a multiple of 7.
+      - Rhombus: half x product of diagonals.
+      - Path or border problems: area of outer figure minus area of inner figure.
+
+      ## Worked example
+      A rectangular park is 40 m by 30 m. A path 2 m wide runs around it on the outside. Find the path area.
+      Outer rectangle = (40 + 4) x (30 + 4) = 44 x 34 = 1496 square metres.
+      Park = 40 x 30 = 1200 square metres.
+      Path area = 1496 - 1200 = 296 square metres.
+
+      ## Common traps
+      - Adding the path width once instead of twice (once on each side).
+      - Mixing units, such as metres with centimetres.
+      - Using the slant side instead of the perpendicular height.
+
+      ## Exam tip
+      Write the unit with every line. Converting hectares or square centimetres at the very end is a common source of lost marks.
+  - topic_id: 535b727d-c344-739c-8ca9-bc8085677230
+    title: "Volume"
+    reading_minutes: 3
+    body: |
+      # Volume
+
+      Volume is the space a solid occupies, measured in cubic units. Surface area is measured in square units.
+
+      ## Core ideas
+      - Cuboid: l x b x h. Cube: a^3.
+      - Cylinder: pi r^2 h. Cone: one third of pi r^2 h.
+      - Sphere: four thirds of pi r^3. Hemisphere: two thirds of pi r^3.
+      - A cone and a cylinder of the same base and height: the cone holds one third as much.
+      - 1 cubic metre = 1000 litres, and 1 litre = 1000 cubic centimetres.
+      - When a solid is melted and recast, the volume stays the same.
+
+      ## Worked example
+      A cylindrical tank has radius 7 m and height 5 m. How many litres does it hold?
+      Volume = (22/7) x 7 x 7 x 5 = 770 cubic metres.
+      In litres: 770 x 1000 = 770000.
+
+      ## Common traps
+      - Using the diameter in place of the radius.
+      - Using the slant height of a cone in the volume formula instead of the vertical height.
+      - Forgetting to convert cubic metres to litres.
+
+      ## Exam tip
+      For melting and recasting questions, equate the two volumes and cancel the common pi and numbers before calculating. It cuts the work sharply.
+  - topic_id: 53ebb4c2-0a60-7e7c-8fe0-25e4c6cf47b7
+    title: "Time and Work"
+    reading_minutes: 3
+    body: |
+      # Time and Work
+
+      These problems link the number of workers, the days taken and the work done.
+
+      ## Core ideas
+      - If a person finishes a job in n days, their one-day work is 1/n of the job.
+      - Combined one-day work is the sum of individual one-day works.
+      - More workers means fewer days: workers x days is constant for the same job.
+      - Take the total work as the LCM of the days given. Then each person's daily work is a whole number.
+      - Pipes and cisterns follow the same logic: filling pipes add, emptying pipes subtract.
+
+      ## Worked example
+      A can finish a job in 12 days and B in 18 days. How long together?
+      Let total work = 36 units (LCM of 12 and 18).
+      A does 3 units a day and B does 2 units a day, so together 5 units a day.
+      Time = 36 / 5 = 7.2 days.
+
+      ## Common traps
+      - Adding the days instead of adding the daily work.
+      - Ignoring that a worker leaves partway through.
+      - Treating a leak as a filling pipe.
+
+      ## Exam tip
+      Always pick the LCM as total work. Fractions disappear, and part-time or leaving-early cases become simple subtraction of units.
+  - topic_id: 6823ae94-ce23-716f-817a-a11a8c918a8c
+    title: "Logical Reasoning"
+    reading_minutes: 3
+    body: |
+      # Logical Reasoning
+
+      Logical reasoning tests whether you can reach a valid conclusion from given statements, using only what is stated.
+
+      ## Core ideas
+      - A syllogism has statements and conclusions. Accept a conclusion only if it must follow in every possible case.
+      - "All A are B" does not mean "All B are A".
+      - "Some A are B" is true when at least one A is B, and it also means some B are A.
+      - "No A is B" is a complete separation between the two groups.
+      - Venn diagrams help: draw the most flexible picture, then test each conclusion against all pictures.
+      - For coding and decoding, find the rule on one pair, then verify it on another.
+
+      ## Worked example
+      Statements: All pens are tools. Some tools are red.
+      Conclusion 1: Some pens are red. Conclusion 2: Some red things are tools.
+      The red tools may or may not include pens, so Conclusion 1 need not follow. Conclusion 2 follows from "Some tools are red".
+
+      ## Common traps
+      - Using outside knowledge instead of the statements.
+      - Treating a possible case as a certain case.
+      - Reversing "All" statements.
+
+      ## Exam tip
+      Ask "Can I draw a diagram where this conclusion fails?" If yes, reject it.
+  - topic_id: 4c01650e-fc36-7e87-8e52-51c7d40c16ed
+    title: "Puzzles"
+    reading_minutes: 4
+    body: |
+      # Puzzles
+
+      A puzzle gives several clues about people, places or things and asks you to arrange them in a consistent way.
+
+      ## Core ideas
+      - Decide the layout first: a table for attributes, or a line or circle for seating.
+      - Fill in definite clues first, such as "A sits at the left end".
+      - Use elimination: mark a cross in the table when a clue rules something out.
+      - A negative clue still helps: it removes options for later steps.
+      - In circular seating, note whether people face the centre or face outward, since left and right swap.
+
+      ## Worked example
+      Four friends, Arun, Bala, Chitra and Divya, sit in a row. Arun is at the left end. Chitra is not next to Arun. Bala is next to Divya.
+      Place Arun first. Chitra cannot be second, so she is third or fourth. Bala and Divya must be adjacent, so they take the remaining adjacent seats.
+      If Chitra is third, Bala and Divya cannot be adjacent, so Chitra is fourth, with Bala and Divya in seats two and three. The clues do not fix their order, so a real question would carry one more clue.
+
+      ## Common traps
+      - Guessing a seat before the clues force it.
+      - Reading "left" from your own side rather than the sitting person's.
+      - Not rechecking all clues at the end.
+
+      ## Exam tip
+      Start with the clue that names a fixed position. Everything else is built around it.
+  - topic_id: 5e6887cd-652a-7ac1-8099-db3b49eb597e
+    title: "Dice"
+    reading_minutes: 3
+    body: |
+      # Dice
+
+      Dice questions test spatial reasoning about a standard cube whose faces carry 1 to 6.
+
+      ## Core ideas
+      - On a standard die, opposite faces add to 7: 1 and 6, 2 and 5, 3 and 4.
+      - Two faces that are not opposite are adjacent, and they meet at an edge.
+      - Three faces meeting at a corner are all different, and none is opposite another.
+      - When a die is rolled in an open net, track one face at a time instead of the whole cube.
+      - In a cut-out net, faces that are separated by exactly one square in a straight strip are opposite.
+
+      ## Worked example
+      A die shows 2 on top, 3 in front and 1 on the right. What is on the bottom?
+      The bottom is opposite the top. Opposite of 2 is 5.
+      Also, the face behind is 4 (opposite of 3) and the left is 6 (opposite of 1).
+
+      ## Common traps
+      - Assuming opposite faces are consecutive numbers.
+      - Forgetting that some puzzle dice use a different pairing, which the question states.
+      - Mixing up the view from the top with the view from the front.
+
+      ## Exam tip
+      Always write the three opposite pairs at the start. Each question then becomes a simple lookup.
+  - topic_id: 1c01533b-a56b-72be-8b5b-f3929f8c5380
+    title: "Visual Reasoning"
+    reading_minutes: 3
+    body: |
+      # Visual Reasoning
+
+      Visual reasoning uses shapes, patterns and figures instead of words and numbers.
+
+      ## Core ideas
+      - Figure series: look for rotation, reflection, addition or removal of parts, and a change in shading.
+      - Mirror image flips left and right across a vertical mirror, and top and bottom across a horizontal one.
+      - Water image flips the figure top to bottom, as if reflected in water.
+      - Embedded figures: find a simple shape hidden in a bigger one by checking every size and orientation.
+      - Paper folding and cutting: unfold step by step in reverse, mirroring each cut across the fold line.
+      - Counting figures: count triangles or squares by size, small to large, so none is missed.
+
+      ## Worked example
+      A series shows an arrow turning 90 degrees clockwise each step: up, right, down, ... The next figure is the arrow pointing left.
+      Check one more step: from left it goes back to up, so the pattern repeats every four steps.
+
+      ## Common traps
+      - Mixing up mirror image and water image.
+      - Checking only one feature when two features change together.
+      - Missing larger shapes while counting.
+
+      ## Exam tip
+      Check one feature at a time, such as position, then rotation, then shading. Eliminate options as you go.
+  - topic_id: 43e55aa6-7bd3-7c2c-8efb-f29c5f7cb7ef
+    title: "Alpha-numeric Reasoning"
+    reading_minutes: 3
+    body: |
+      # Alpha-numeric Reasoning
+
+      These questions mix letters and numbers in series, codes and rankings.
+
+      ## Core ideas
+      - Letter positions: A = 1, B = 2 ... Z = 26. The opposite letter of position n is 27 - n (A with Z, B with Y).
+      - Memorise EJOTY (5, 10, 15, 20, 25) as landmarks.
+      - Letter series: look at the gap between successive letters, which may rise, fall or alternate.
+      - Coding: shift each letter by a fixed number, or reverse the word, then apply the same rule to the new word.
+      - Ranking from the left plus from the right: total = left rank + right rank - 1.
+
+      ## Worked example
+      Find the next term: B, D, G, K, ?
+      Gaps are +2, +3, +4, so the next gap is +5.
+      K is the 11th letter, and 11 + 5 = 16, which is P.
+
+      ## Common traps
+      - Counting from the wrong end of the alphabet.
+      - Forgetting to wrap around after Z when the shift goes past 26.
+      - Assuming the gap is constant without checking a third pair.
+
+      ## Exam tip
+      Write the alphabet with numbers once at the top of your rough sheet. Almost every question uses it.
+  - topic_id: ba36c42f-d621-771f-8eb7-242b830eb3c5
+    title: "Number Series"
+    reading_minutes: 3
+    body: |
+      # Number Series
+
+      A number series follows a rule. Your task is to find the rule and the missing term.
+
+      ## Core ideas
+      - Check differences between neighbouring terms first.
+      - If the differences are not constant, check the differences of the differences.
+      - Check ratios when terms grow fast, which suggests multiplication.
+      - Squares (1, 4, 9, 16), cubes (1, 8, 27, 64) and primes (2, 3, 5, 7, 11) appear often, sometimes with +1 or -1.
+      - Alternating series: treat odd and even places as two separate series.
+
+      ## Worked example
+      Find the next term: 3, 7, 15, 31, ?
+      Differences: 4, 8, 16, so the next difference is 32.
+      Next term = 31 + 32 = 63.
+      Another view: each term is double the previous plus 1, and 31 x 2 + 1 = 63. Two views agree.
+
+      ## Common traps
+      - Settling on a rule after seeing only two terms.
+      - Missing an alternating pattern.
+      - Finding an "odd one out" when the rule is itself the puzzle.
+
+      ## Exam tip
+      Confirm the rule on every given term, not just the first few. A rule that explains all terms is the right one.
+  - topic_id: af568766-164f-798c-8ac1-702de515192e
+    title: "Grammar"
+    reading_minutes: 3
+    body: |
+      # Grammar
+
+      Grammar at SSLC standard covers the parts of speech, tenses, concord, voice and speech, and the correct use of articles and prepositions.
+
+      ## Core ideas
+      - Subject and verb must agree: "The list of items is ready" (the subject is list, not items).
+      - Use "a" before a consonant sound and "an" before a vowel sound: a university, an hour.
+      - Simple past describes finished actions; present perfect links the past to now: "I have lived here for ten years".
+      - Passive voice: object becomes subject, and the verb takes the form "be + past participle".
+      - Reported speech shifts tenses back and changes pronouns and time words.
+      - Question tags reverse the polarity: "She sings well, doesn't she?"
+
+      ## Worked example
+      Change to passive: "The teacher praised the students."
+      Passive: "The students were praised by the teacher."
+      The tense stays past, and the verb becomes "were praised" because the new subject is plural.
+
+      ## Common traps
+      - Using "neither of them are" instead of "neither of them is".
+      - Choosing the article by spelling instead of by sound.
+      - Forgetting to change "tomorrow" to "the next day" in reported speech.
+
+      ## Exam tip
+      Read the sentence aloud in your head. Many errors are easier to hear than to see.
+  - topic_id: 20602525-cdb7-7600-8aff-1c8e4abe6ccc
+    title: "Vocabulary"
+    reading_minutes: 3
+    body: |
+      # Vocabulary
+
+      Vocabulary questions test meaning, opposites, word forms and correct use in context.
+
+      ## Core ideas
+      - Synonyms share meaning: abundant and plentiful. Antonyms are opposites: abundant and scarce.
+      - Prefixes change meaning: un-, in-, dis-, mis-, re-. Suffixes change the part of speech: -ness, -ment, -ful.
+      - Homophones sound alike but differ in meaning: site, sight, cite.
+      - Idioms and phrases carry a meaning different from their words: "a piece of cake" means very easy.
+      - One-word substitutes replace a phrase: "a person who writes poems" is a poet.
+      - Learn words in a sentence, not as a bare list.
+
+      ## Worked example
+      Choose the word closest in meaning to "frugal": careless, thrifty, generous, hasty.
+      Frugal means careful with money. The closest word is thrifty.
+      Generous is an antonym, and the other two are unrelated.
+
+      ## Common traps
+      - Choosing a word that looks familiar but is not the closest in meaning.
+      - Mixing up affect and effect, or principal and principle.
+      - Reading an antonym question and picking a synonym.
+
+      ## Exam tip
+      Underline whether the question asks for a synonym or an antonym before you read the options.
+  - topic_id: f4e475fb-f462-76d2-849c-a98afb6ee39e
+    title: "Writing Skills"
+    reading_minutes: 4
+    body: |
+      # Writing Skills
+
+      Writing skills cover short, correct and clear written English: letters, paragraphs, notices and the choice of the right word and order.
+
+      ## Core ideas
+      - A formal letter has sender address, date, receiver address, subject line, salutation, body, and closing.
+      - Keep paragraphs to one idea each, starting with a topic sentence.
+      - Use linking words: however, therefore, moreover.
+      - Punctuation guides meaning: a comma separates items, a full stop ends a statement, an apostrophe shows possession or a contraction.
+      - Sentence order questions: find the opening sentence first, then follow pronouns and linking words.
+
+      ## Worked example
+      Arrange: (P) It was heavy rain. (Q) The match was cancelled. (R) Last Sunday we reached the ground.
+      Opening: R sets the scene. Next P gives the situation, and Q gives the result.
+      Order: R, P, Q.
+
+      ## Common traps
+      - Using a casual tone in a formal letter.
+      - Forgetting the subject line, which many formats expect.
+      - Writing long sentences that mix several ideas.
+
+      ## Exam tip
+      In jumbled-sentence questions, look for a sentence that introduces a person or place with a name. It is usually the first one.
+  - topic_id: 79d128ea-f7c6-79ce-8d64-86850b6b943a
+    title: "Technical Terms"
+    reading_minutes: 3
+    body: |
+      # Technical Terms
+
+      Technical terms are special words used in administration, science, law and everyday office work. Exams ask for their meaning or their Tamil counterpart.
+
+      ## Core ideas
+      - Administrative terms: gazette (official publication), notification, circular, memorandum, tender.
+      - Legal and civic terms: bail, petition, affidavit, plaintiff, defendant.
+      - Science terms often come from Latin or Greek roots, such as "bio" for life and "geo" for earth.
+      - A glossary is a list of such terms with meanings. Learn them in pairs of English and Tamil, with the Tamil written in transliteration, such as arasithazh for gazette.
+      - Related terms often come together: "revenue" and "taxation", "audit" and "accounts".
+
+      ## Worked example
+      Match: Affidavit - a written statement made on oath.
+      Plaintiff - the person who files a case.
+      Defendant - the person against whom the case is filed.
+      Knowing the pairs makes elimination quick when the options mix them up.
+
+      ## Common traps
+      - Mixing up similar terms, such as plaintiff and defendant.
+      - Learning a Tamil term without the English meaning.
+      - Treating a word with a common meaning as only the technical one.
+
+      ## Exam tip
+      Keep a short list of terms met in practice papers. Revising twenty terms a day beats one long cram session.
+  - topic_id: f01ce25a-99c7-73e6-8255-8456da4778d9
+    title: "Reading Comprehension"
+    reading_minutes: 4
+    body: |
+      # Reading Comprehension
+
+      Reading comprehension checks whether you can understand a passage and answer questions based only on it.
+
+      ## Core ideas
+      - Skim first for the topic, then read the questions, then read the passage again for answers.
+      - Main idea questions ask what the whole passage is about, not one detail.
+      - Detail questions can be answered from a single line, so find that line.
+      - Inference questions need a conclusion that the passage supports without stating it.
+      - Vocabulary in context: choose the meaning that fits the sentence, not the most common meaning.
+      - Tone: formal, humorous, critical or neutral, shown by word choice.
+
+      ## Worked example
+      A passage says: "The village library, once empty, now fills every evening as children arrive after school."
+      Question: What has changed? The library has become busier.
+      An inference question might ask what the children like. The passage supports that they enjoy visiting the library, though it never says so directly.
+
+      ## Common traps
+      - Choosing an answer that is true in life but not in the passage.
+      - Picking an option with extreme words such as always or never.
+      - Answering from a first impression without returning to the text.
+
+      ## Exam tip
+      Mark the line number where you found each answer. If two options look right, the line decides.
+  - topic_id: ec0f9aee-5408-7dcb-841c-84a6abf854d7
+    title: "Translation"
+    reading_minutes: 4
+    body: |
+      # Translation
+
+      Translation moves meaning from one language to another, here between Tamil and English.
+
+      ## Core ideas
+      - Translate meaning, not word by word. Keep the natural order of the target language.
+      - English order is subject, verb, object. Tamil order is subject, object, verb.
+      - Check tense, number and respect forms in the source before choosing words.
+      - Idioms rarely translate literally. Use an equivalent idiom or a plain statement of the meaning.
+      - Names of people and places stay as they are, with spelling kept consistent.
+      - In multiple-choice items, choose the option that keeps the full meaning and sounds natural.
+
+      ## Worked example
+      Tamil in transliteration: "Naan innaikku palli-kku sendren."
+      Word order: I today school-to went.
+      Natural English: "I went to school today."
+      The verb ending shows past tense, so the English uses "went", not "go".
+
+      ## Common traps
+      - Copying Tamil word order into English.
+      - Dropping a word, such as the time or place, that carries meaning.
+      - Choosing a fancy option over the plain correct one.
+
+      ## Exam tip
+      First find the verb and its tense in the source. Then match the same tense in the options, which removes most wrong answers.
+  - topic_id: f9a10520-a632-74c8-82f2-7349d049a1ba
+    title: "Literary Works"
+    reading_minutes: 4
+    body: |
+      # Literary Works (SSLC textbooks)
+
+      This unit asks about the prescribed prose, poems and short stories in the SSLC English textbooks: the writer, the theme, and the message.
+
+      ## Core ideas
+      - For every lesson, note the title, the author, the form (poem, story, essay) and the central idea.
+      - Poems: know the rhyme, the poet's feeling, and common devices such as simile, metaphor and personification.
+      - Stories and essays: know the main characters and what they learn or teach.
+      - A simile uses "like" or "as"; a metaphor says one thing is another.
+      - Match authors with lessons in pairs, and revise from the textbook itself, which is the official source.
+
+      ## Worked example
+      Identify the device: "The wind whispered through the trees."
+      The wind is given a human action, whispering. This is personification.
+      A simile would say "The wind was like a whisper through the trees."
+
+      ## Common traps
+      - Mixing up authors of similar lessons.
+      - Confusing metaphor with personification.
+      - Learning only the summary and missing the moral or theme.
+
+      ## Exam tip
+      Make a one-line card per lesson: title, author, form, theme. Revising these cards before the exam is faster than rereading chapters.
+  - topic_id: f7bf5dd3-fabf-7c64-80f3-c211012c6dfe
+    title: "Modern History of India and Indian Culture"
+    reading_minutes: 4
+    body: |
+      # Modern History of India and Indian Culture
+
+      This unit covers India from the arrival of European trading companies to Independence, with the cultural and reform movements that shaped society.
+
+      ## Core ideas
+      - Europeans came to trade, and the English East India Company grew from a trading body into a ruling power in the eighteenth century.
+      - Resistance began early, with local risings, the 1857 revolt, and later organised movements.
+      - The Indian National Congress was founded in 1885, and the freedom movement moved from petitions to mass campaigns under Gandhi.
+      - Social reform movements opposed practices such as child marriage and untouchability, and promoted education.
+      - Tamil Nadu had its own strands: Vellore Mutiny of 1806, Self-Respect Movement, and the Dravidian movements.
+      - Culture covers languages, literature, art, architecture and festivals that continue through these centuries.
+
+      ## Worked example
+      To answer "Why did the freedom movement broaden after 1919?", list causes in order: wartime hardship, the Rowlatt Act, Jallianwala Bagh, then non-cooperation. A clear chain earns more marks than a list of dates.
+
+      ## Common traps
+      - Memorising dates without the cause and effect.
+      - Mixing reformers with their organisations.
+      - Ignoring the Tamil Nadu angle in a state exam.
+
+      ## Exam tip
+      For Mains answers, use a short introduction, three or four causes or points, and a one-line conclusion.
+  - topic_id: 7e7412ed-4a78-7b2f-8650-72e535039799
+    title: "Social Issues in India and Tamil Nadu"
+    reading_minutes: 4
+    body: |
+      # Social Issues in India and Tamil Nadu
+
+      This unit asks about problems in society, their causes, the effects on people and the steps taken to address them.
+
+      ## Core ideas
+      - Major issues include poverty, unemployment, caste discrimination, gender inequality, child labour and health access.
+      - Each issue has causes (history, economy, attitudes), effects (on individuals and the state) and responses (laws, schemes, community action).
+      - Tamil Nadu has a history of social justice policy, noon-meal and education schemes, and strong public health efforts.
+      - Constitutional provisions such as equality, abolition of untouchability, and directive principles guide policy.
+      - Real data should come from official sources such as census and government reports, and should be quoted only when you are sure of it.
+      - Solutions need the state, civil society and the family working together.
+
+      ## Worked example
+      Structure for "Discuss gender inequality in India":
+      1. Introduction: meaning in one line.
+      2. Causes: tradition, limited education, unequal work opportunity.
+      3. Effects: lower participation, health and safety concerns.
+      4. Responses: legal protections, schemes, awareness.
+      5. Conclusion: a balanced way forward.
+
+      ## Common traps
+      - Writing only causes and no solutions.
+      - Quoting figures from memory that may be outdated.
+      - Taking a one-sided or emotional tone.
+
+      ## Exam tip
+      Use a simple cause, effect, response frame for every social issue answer. It keeps the writing organised under time pressure.
+  - topic_id: f453bee0-97b5-71c6-81dc-7ef9cd3552bd
+    title: "Ethics and Integrity"
+    reading_minutes: 4
+    body: |
+      # Ethics and Integrity
+
+      Ethics studies what is right and wrong in conduct. Integrity means acting by your values even when no one is watching.
+
+      ## Core ideas
+      - Values are principles we hold, such as honesty, fairness, compassion and courage.
+      - Ethics in public service means acting for the public good, not for personal gain.
+      - Key public-service values: integrity, objectivity, impartiality, accountability, transparency and empathy.
+      - A conflict of interest arises when a personal benefit could affect official judgment.
+      - Attitude is a settled way of thinking that shapes behaviour, and it can be changed by experience and learning.
+      - Ethical dilemmas arise when two good values pull in different directions.
+
+      ## Worked example
+      An officer is asked by a relative to speed up a licence file.
+      Steps: name the values in conflict (loyalty to family, fairness to others), check the rules, then act by the rule and treat the file in turn.
+      Politely tell the relative the process cannot be skipped, and record the request if the rules require it.
+
+      ## Common traps
+      - Writing a moral lecture instead of a practical answer.
+      - Choosing an action that is legal but ignores fairness.
+      - Ignoring the people affected.
+
+      ## Exam tip
+      In case studies, list the stakeholders, the values involved, the options and your choice with a reason. Keep it short and balanced.

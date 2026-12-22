@@ -1,0 +1,808 @@
+set: r25-tnpsc-gs-a-1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  # Age of Vijayanagara and Bahmani kingdoms
+  - topic_id: c3156598-2f8e-7d8c-8b5c-0666b0b0ecc7
+    difficulty: 2
+    stem: "Harihara and Bukka, who founded the Vijayanagara kingdom in 1336, belonged to which dynasty?"
+    options:
+      - { id: a, text: "Saluva" }
+      - { id: b, text: "Sangama" }
+      - { id: c, text: "Tuluva" }
+      - { id: d, text: "Aravidu" }
+    correct: b
+    explanation: "Vijayanagara had four ruling dynasties in order: Sangama, Saluva, Tuluva and Aravidu. Harihara and Bukka began the first of them, the Sangama dynasty."
+  - topic_id: c3156598-2f8e-7d8c-8b5c-0666b0b0ecc7
+    difficulty: 3
+    stem: "Which city was the first capital of the Bahmani kingdom founded in 1347?"
+    options:
+      - { id: a, text: "Gulbarga" }
+      - { id: b, text: "Bidar" }
+      - { id: c, text: "Bijapur" }
+      - { id: d, text: "Golconda" }
+    correct: a
+    explanation: "Alauddin Hasan Bahman Shah made Gulbarga his capital. The capital was later shifted to Bidar, while Bijapur and Golconda became capitals of separate sultanates after the Bahmani kingdom broke up."
+  - topic_id: c3156598-2f8e-7d8c-8b5c-0666b0b0ecc7
+    difficulty: 4
+    stem: "Consider the following statements about the Battle of Talikota: 1. It was fought in 1565. 2. Krishnadevaraya commanded the Vijayanagara army in this battle. 3. The combined armies of the Deccan Sultanates won the battle. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "1 and 2 only" }
+      - { id: c, text: "2 and 3 only" }
+      - { id: d, text: "1 and 3 only" }
+    correct: d
+    explanation: "Talikota was fought in 1565 and the Deccan Sultanates defeated Vijayanagara. Krishnadevaraya had died in 1529; the Vijayanagara side was led by Aliya Rama Raya, so statement 2 is wrong."
+  - topic_id: c3156598-2f8e-7d8c-8b5c-0666b0b0ecc7
+    difficulty: 3
+    stem: "The Telugu work Amuktamalyada was written by which Vijayanagara ruler?"
+    options:
+      - { id: a, text: "Allasani Peddana" }
+      - { id: b, text: "Krishnadevaraya" }
+      - { id: c, text: "Deva Raya II" }
+      - { id: d, text: "Tenali Ramakrishna" }
+    correct: b
+    explanation: "Krishnadevaraya of the Tuluva dynasty wrote Amuktamalyada. Allasani Peddana and Tenali Ramakrishna were poets at his court, not rulers."
+  - topic_id: c3156598-2f8e-7d8c-8b5c-0666b0b0ecc7
+    difficulty: 4
+    stem: "Mahmud Gawan, the noted minister of the Bahmani kingdom, built a famous madrasa at"
+    options:
+      - { id: a, text: "Gulbarga" }
+      - { id: b, text: "Golconda" }
+      - { id: c, text: "Bidar" }
+      - { id: d, text: "Daulatabad" }
+    correct: c
+    explanation: "Mahmud Gawan built his large madrasa at Bidar, which was the Bahmani capital in his time. Gulbarga was the earlier capital."
+
+  # Agricultural pattern
+  - topic_id: 985d3fb4-f71e-7e55-8944-d92b7f83d837
+    difficulty: 1
+    stem: "Which of the following is a kharif crop?"
+    options:
+      - { id: a, text: "Wheat" }
+      - { id: b, text: "Mustard" }
+      - { id: c, text: "Rice" }
+      - { id: d, text: "Gram" }
+    correct: c
+    explanation: "Kharif crops are sown with the south-west monsoon and need plenty of water, as rice does. Wheat, mustard and gram are rabi crops sown in winter."
+  - topic_id: 985d3fb4-f71e-7e55-8944-d92b7f83d837
+    difficulty: 2
+    stem: "The short summer cropping season that falls between the rabi and kharif seasons is called"
+    options:
+      - { id: a, text: "Kharif" }
+      - { id: b, text: "Zaid" }
+      - { id: c, text: "Samba" }
+      - { id: d, text: "Rabi" }
+    correct: b
+    explanation: "Zaid is the short summer season between the rabi harvest and the kharif sowing, used for crops like watermelon, cucumber and fodder."
+  - topic_id: 985d3fb4-f71e-7e55-8944-d92b7f83d837
+    difficulty: 3
+    stem: "In Tamil Nadu, the main long-duration paddy season, sown around August and harvested around January, is known as"
+    options:
+      - { id: a, text: "Kuruvai" }
+      - { id: b, text: "Navarai" }
+      - { id: c, text: "Thaladi" }
+      - { id: d, text: "Samba" }
+    correct: d
+    explanation: "Samba is the long-duration paddy season of Tamil Nadu (about August to January). Kuruvai is the short-term season that starts in June."
+  - topic_id: 985d3fb4-f71e-7e55-8944-d92b7f83d837
+    difficulty: 3
+    stem: "Slash-and-burn shifting cultivation practised in north-east India is locally called"
+    options:
+      - { id: a, text: "Jhum" }
+      - { id: b, text: "Kuruvai" }
+      - { id: c, text: "Doab" }
+      - { id: d, text: "Khadar" }
+    correct: a
+    explanation: "In north-east India, shifting cultivation is called jhum. A doab is land between two rivers and khadar is new alluvium, so neither is a farming method."
+  - topic_id: 985d3fb4-f71e-7e55-8944-d92b7f83d837
+    difficulty: 2
+    stem: "Which district, watered by the Cauvery delta, is traditionally called the 'rice bowl of Tamil Nadu'?"
+    options:
+      - { id: a, text: "Coimbatore" }
+      - { id: b, text: "Thanjavur" }
+      - { id: c, text: "Madurai" }
+      - { id: d, text: "Tirunelveli" }
+    correct: b
+    explanation: "Thanjavur lies in the fertile Cauvery delta and grows paddy on a very large scale, which earned it the name 'rice bowl of Tamil Nadu'."
+
+  # Calamities, disaster management and climate change
+  - topic_id: 41df019f-7505-71a4-81aa-da0f7434d95a
+    difficulty: 2
+    stem: "Under the Disaster Management Act, 2005, the National Disaster Management Authority is chaired by the"
+    options:
+      - { id: a, text: "President of India" }
+      - { id: b, text: "Prime Minister" }
+      - { id: c, text: "Union Home Minister" }
+      - { id: d, text: "Cabinet Secretary" }
+    correct: b
+    explanation: "The Prime Minister is the ex officio chairperson of the NDMA. At state level the Chief Minister chairs the State Disaster Management Authority."
+  - topic_id: 41df019f-7505-71a4-81aa-da0f7434d95a
+    difficulty: 1
+    stem: "Which instrument records the seismic waves produced by an earthquake?"
+    options:
+      - { id: a, text: "Barograph" }
+      - { id: b, text: "Hygrometer" }
+      - { id: c, text: "Seismograph" }
+      - { id: d, text: "Anemometer" }
+    correct: c
+    explanation: "A seismograph records ground shaking. A barograph records air pressure, a hygrometer measures humidity and an anemometer measures wind speed."
+  - topic_id: 41df019f-7505-71a4-81aa-da0f7434d95a
+    difficulty: 4
+    stem: "Which district of Tamil Nadu suffered the heaviest loss of life in the Indian Ocean tsunami of December 2004?"
+    options:
+      - { id: a, text: "Nagapattinam" }
+      - { id: b, text: "Chennai" }
+      - { id: c, text: "Thoothukudi" }
+      - { id: d, text: "Ramanathapuram" }
+    correct: a
+    explanation: "Nagapattinam, a low-lying coastal district, recorded the largest number of deaths in Tamil Nadu in the 2004 tsunami."
+  - topic_id: 41df019f-7505-71a4-81aa-da0f7434d95a
+    difficulty: 3
+    stem: "The Paris Agreement (2015) aims to hold the rise in global average temperature to well below how many degrees above pre-industrial levels?"
+    options:
+      - { id: a, text: "1 °C" }
+      - { id: b, text: "3 °C" }
+      - { id: c, text: "4 °C" }
+      - { id: d, text: "2 °C" }
+    correct: d
+    explanation: "The Paris Agreement's main goal is to keep warming well below 2 °C, while pursuing efforts to limit it to 1.5 °C."
+  - topic_id: 41df019f-7505-71a4-81aa-da0f7434d95a
+    difficulty: 3
+    stem: "In a tropical cyclone over the Bay of Bengal, the winds blow around the centre in which direction?"
+    options:
+      - { id: a, text: "Clockwise" }
+      - { id: b, text: "Straight outward from the centre" }
+      - { id: c, text: "Only from east to west" }
+      - { id: d, text: "Anticlockwise" }
+    correct: d
+    explanation: "The Bay of Bengal is in the Northern Hemisphere, where the Coriolis effect makes cyclone winds spiral inward anticlockwise. In the Southern Hemisphere they turn clockwise."
+
+  # Centre-state relations and the spirit of federalism
+  - topic_id: 56e1c24a-ebc5-73c5-83ee-f6f17bc1529f
+    difficulty: 2
+    stem: "Under the Indian Constitution, residuary powers of legislation (subjects in none of the three lists) belong to"
+    options:
+      - { id: a, text: "Parliament" }
+      - { id: b, text: "State legislatures" }
+      - { id: c, text: "The President alone" }
+      - { id: d, text: "The Inter-State Council" }
+    correct: a
+    explanation: "Article 248 gives Parliament the power to make laws on any matter not listed in the State or Concurrent Lists, so residuary powers rest with the Union."
+  - topic_id: 56e1c24a-ebc5-73c5-83ee-f6f17bc1529f
+    difficulty: 3
+    stem: "The Rajamannar Committee (1969) on Centre-state relations was appointed by the"
+    options:
+      - { id: a, text: "Union Government" }
+      - { id: b, text: "Government of Kerala" }
+      - { id: c, text: "Government of Tamil Nadu" }
+      - { id: d, text: "Planning Commission" }
+    correct: c
+    explanation: "The Tamil Nadu government appointed the Rajamannar Committee to study Centre-state relations and suggest greater state autonomy. The Sarkaria Commission (1983) was set up by the Union."
+  - topic_id: 56e1c24a-ebc5-73c5-83ee-f6f17bc1529f
+    difficulty: 2
+    stem: "President's Rule in a state on the failure of constitutional machinery is imposed under Article"
+    options:
+      - { id: a, text: "352" }
+      - { id: b, text: "360" }
+      - { id: c, text: "368" }
+      - { id: d, text: "356" }
+    correct: d
+    explanation: "Article 356 covers President's Rule. Article 352 is national emergency, 360 is financial emergency and 368 is the amendment procedure."
+  - topic_id: 56e1c24a-ebc5-73c5-83ee-f6f17bc1529f
+    difficulty: 4
+    stem: "The President may establish an Inter-State Council to promote coordination between states under Article"
+    options:
+      - { id: a, text: "280" }
+      - { id: b, text: "262" }
+      - { id: c, text: "263" }
+      - { id: d, text: "312" }
+    correct: c
+    explanation: "Article 263 provides for the Inter-State Council. Article 262 deals with inter-state river water disputes, 280 with the Finance Commission and 312 with all-India services."
+  - topic_id: 56e1c24a-ebc5-73c5-83ee-f6f17bc1529f
+    difficulty: 3
+    stem: "Consider the following statements: 1. The Finance Commission is constituted under Article 280. 2. In a conflict on a Concurrent List subject, the Union law generally prevails. 3. Residuary powers of legislation rest with the states. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "1 and 2 only" }
+      - { id: c, text: "2 and 3 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: b
+    explanation: "Statements 1 and 2 are correct (Articles 280 and 254). Statement 3 is wrong because residuary powers belong to Parliament under Article 248."
+
+  # Change and continuity in the socio-cultural history of India
+  - topic_id: 0e8a08a6-1627-7012-84d5-e1b6f206c03b
+    difficulty: 2
+    stem: "The Self-Respect Movement, launched in 1925 to oppose caste discrimination, was started by"
+    options:
+      - { id: a, text: "C. N. Annadurai" }
+      - { id: b, text: "E. V. Ramasamy (Periyar)" }
+      - { id: c, text: "Ayothee Thassar" }
+      - { id: d, text: "Ramalinga Adigal" }
+    correct: b
+    explanation: "Periyar E. V. Ramasamy started the Self-Respect Movement in 1925 to promote rational thinking and equality. Annadurai was his follower who later founded the DMK."
+  - topic_id: 0e8a08a6-1627-7012-84d5-e1b6f206c03b
+    difficulty: 3
+    stem: "The international headquarters of the Theosophical Society was set up in 1882 at"
+    options:
+      - { id: a, text: "Adyar" }
+      - { id: b, text: "Pune" }
+      - { id: c, text: "Kolkata" }
+      - { id: d, text: "Varanasi" }
+    correct: a
+    explanation: "The Theosophical Society, founded in New York in 1875, moved its headquarters to Adyar in Chennai in 1882. Annie Besant later led it from there."
+  - topic_id: 0e8a08a6-1627-7012-84d5-e1b6f206c03b
+    difficulty: 4
+    stem: "Consider the following statements: 1. The regulation banning sati was passed in 1829 under Lord William Bentinck. 2. Ishwar Chandra Vidyasagar supported the Hindu Widows' Remarriage Act of 1856. 3. The Arya Samaj was founded by Swami Vivekananda. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1 and 2 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: c
+    explanation: "Statements 1 and 2 are correct. The Arya Samaj was founded in 1875 by Swami Dayananda Saraswati; Vivekananda founded the Ramakrishna Mission."
+  - topic_id: 0e8a08a6-1627-7012-84d5-e1b6f206c03b
+    difficulty: 4
+    stem: "The Sathya Gnana Sabai at Vadalur is associated with which reformer?"
+    options:
+      - { id: a, text: "Vaikunda Swamigal" }
+      - { id: b, text: "Ayothee Thassar" }
+      - { id: c, text: "Narayana Guru" }
+      - { id: d, text: "Ramalinga Adigal" }
+    correct: d
+    explanation: "Ramalinga Adigal (Vallalar) set up the Sathya Gnana Sabai at Vadalur and preached compassion for all living beings beyond caste and ritual."
+  - topic_id: 0e8a08a6-1627-7012-84d5-e1b6f206c03b
+    difficulty: 3
+    stem: "The Alvars, whose hymns kept the Bhakti tradition alive in Tamil Nadu, were devotees of"
+    options:
+      - { id: a, text: "Shiva" }
+      - { id: b, text: "Murugan" }
+      - { id: c, text: "Vishnu" }
+      - { id: d, text: "Shakti" }
+    correct: c
+    explanation: "The twelve Alvars sang in praise of Vishnu, while the sixty-three Nayanmars were devotees of Shiva."
+
+  # Characteristics of Indian culture and unity in diversity
+  - topic_id: 9ffdc563-8ac6-77fe-844a-9636696edfdf
+    difficulty: 2
+    stem: "How many languages are listed in the Eighth Schedule of the Constitution of India?"
+    options:
+      - { id: a, text: "18" }
+      - { id: b, text: "20" }
+      - { id: c, text: "24" }
+      - { id: d, text: "22" }
+    correct: d
+    explanation: "The Eighth Schedule lists 22 languages. The last four (Bodo, Dogri, Maithili and Santali) were added by the 92nd Amendment in 2003."
+  - topic_id: 9ffdc563-8ac6-77fe-844a-9636696edfdf
+    difficulty: 2
+    stem: "Which was the first language declared a classical language by the Government of India, in 2004?"
+    options:
+      - { id: a, text: "Sanskrit" }
+      - { id: b, text: "Tamil" }
+      - { id: c, text: "Telugu" }
+      - { id: d, text: "Kannada" }
+    correct: b
+    explanation: "Tamil was the first language to receive classical status, in 2004. Sanskrit followed in 2005, and Telugu and Kannada in 2008."
+  - topic_id: 9ffdc563-8ac6-77fe-844a-9636696edfdf
+    difficulty: 3
+    stem: "Which of the following pairs of classical dance and state is NOT correctly matched?"
+    options:
+      - { id: a, text: "Kathakali - Kerala" }
+      - { id: b, text: "Kuchipudi - Andhra Pradesh" }
+      - { id: c, text: "Manipuri - Assam" }
+      - { id: d, text: "Odissi - Odisha" }
+    correct: c
+    explanation: "Manipuri comes from Manipur. The classical dance of Assam is Sattriya."
+  - topic_id: 9ffdc563-8ac6-77fe-844a-9636696edfdf
+    difficulty: 4
+    stem: "The national motto 'Satyameva Jayate', written below the State Emblem, is taken from the"
+    options:
+      - { id: a, text: "Mundaka Upanishad" }
+      - { id: b, text: "Rig Veda" }
+      - { id: c, text: "Bhagavad Gita" }
+      - { id: d, text: "Arthashastra" }
+    correct: a
+    explanation: "'Satyameva Jayate' (truth alone triumphs) comes from the Mundaka Upanishad. The emblem itself is adapted from the Lion Capital of Ashoka at Sarnath."
+  - topic_id: 9ffdc563-8ac6-77fe-844a-9636696edfdf
+    difficulty: 2
+    stem: "Pongal in Tamil Nadu, Makar Sankranti in many northern states and Magh Bihu in Assam are all"
+    options:
+      - { id: a, text: "Monsoon festivals" }
+      - { id: b, text: "Harvest festivals" }
+      - { id: c, text: "Festivals of lamps" }
+      - { id: d, text: "Boat festivals" }
+    correct: b
+    explanation: "All three fall in mid-January and celebrate the harvest. Different names for one shared occasion show unity in diversity."
+
+  # Citizenship, fundamental rights, fundamental duties and directive principles
+  - topic_id: 7beeb3a9-d3a2-7db8-8cd1-54df7a9c62c4
+    difficulty: 4
+    stem: "Which Article of the Constitution empowers Parliament to regulate the right of citizenship by law?"
+    options:
+      - { id: a, text: "Article 5" }
+      - { id: b, text: "Article 9" }
+      - { id: c, text: "Article 11" }
+      - { id: d, text: "Article 14" }
+    correct: c
+    explanation: "Part II (Articles 5 to 11) deals with citizenship. Article 11 lets Parliament make laws on citizenship, which it did through the Citizenship Act, 1955."
+  - topic_id: 7beeb3a9-d3a2-7db8-8cd1-54df7a9c62c4
+    difficulty: 3
+    stem: "The Fundamental Duties were added to the Constitution on the recommendation of the"
+    options:
+      - { id: a, text: "Swaran Singh Committee" }
+      - { id: b, text: "Sarkaria Commission" }
+      - { id: c, text: "Balwant Rai Mehta Committee" }
+      - { id: d, text: "Ashok Mehta Committee" }
+    correct: a
+    explanation: "The Swaran Singh Committee recommended Fundamental Duties, and the 42nd Amendment (1976) added them as Article 51A. The Mehta committees dealt with panchayati raj."
+  - topic_id: 7beeb3a9-d3a2-7db8-8cd1-54df7a9c62c4
+    difficulty: 3
+    stem: "After the 44th Amendment (1978), the right to property is"
+    options:
+      - { id: a, text: "A fundamental right under Article 31" }
+      - { id: b, text: "A constitutional right under Article 300A" }
+      - { id: c, text: "A Directive Principle under Article 39" }
+      - { id: d, text: "A fundamental duty under Article 51A" }
+    correct: b
+    explanation: "The 44th Amendment removed property from the Fundamental Rights and placed it in Article 300A. It is still a constitutional right, but not a fundamental one."
+  - topic_id: 7beeb3a9-d3a2-7db8-8cd1-54df7a9c62c4
+    difficulty: 2
+    stem: "Dr B. R. Ambedkar described which Article as the 'heart and soul' of the Constitution?"
+    options:
+      - { id: a, text: "Article 14" }
+      - { id: b, text: "Article 19" }
+      - { id: c, text: "Article 21" }
+      - { id: d, text: "Article 32" }
+    correct: d
+    explanation: "Article 32 lets a person go straight to the Supreme Court to enforce Fundamental Rights. Without it the other rights could not be enforced, so Ambedkar called it the heart and soul."
+  - topic_id: 7beeb3a9-d3a2-7db8-8cd1-54df7a9c62c4
+    difficulty: 2
+    stem: "The idea of Directive Principles of State Policy was borrowed from the Constitution of"
+    options:
+      - { id: a, text: "Ireland" }
+      - { id: b, text: "USA" }
+      - { id: c, text: "Canada" }
+      - { id: d, text: "UK" }
+    correct: a
+    explanation: "The Directive Principles (Part IV, Articles 36 to 51) were modelled on the Irish Constitution. The idea of Fundamental Rights came mainly from the USA."
+
+  # Classification of living organisms
+  - topic_id: 60ac45e7-37fd-7427-85af-088c52d75c09
+    difficulty: 2
+    stem: "Who proposed the five-kingdom classification of living organisms in 1969?"
+    options:
+      - { id: a, text: "Carolus Linnaeus" }
+      - { id: b, text: "R. H. Whittaker" }
+      - { id: c, text: "Charles Darwin" }
+      - { id: d, text: "Gregor Mendel" }
+    correct: b
+    explanation: "R. H. Whittaker grouped organisms into Monera, Protista, Fungi, Plantae and Animalia. Linnaeus had used only two kingdoms, plants and animals."
+  - topic_id: 60ac45e7-37fd-7427-85af-088c52d75c09
+    difficulty: 1
+    stem: "The two-part system of naming organisms (binomial nomenclature) was popularised by"
+    options:
+      - { id: a, text: "Carolus Linnaeus" }
+      - { id: b, text: "Robert Hooke" }
+      - { id: c, text: "Louis Pasteur" }
+      - { id: d, text: "Ernst Haeckel" }
+    correct: a
+    explanation: "Linnaeus gave each organism a genus name and a species name, such as Homo sapiens. This is binomial nomenclature."
+  - topic_id: 60ac45e7-37fd-7427-85af-088c52d75c09
+    difficulty: 2
+    stem: "In the five-kingdom classification, bacteria are placed in the kingdom"
+    options:
+      - { id: a, text: "Protista" }
+      - { id: b, text: "Fungi" }
+      - { id: c, text: "Monera" }
+      - { id: d, text: "Plantae" }
+    correct: c
+    explanation: "Bacteria are prokaryotes (no true nucleus), and all prokaryotes are placed in Monera. Protista holds single-celled eukaryotes like Amoeba."
+  - topic_id: 60ac45e7-37fd-7427-85af-088c52d75c09
+    difficulty: 2
+    stem: "In the scientific name Homo sapiens, the word 'sapiens' refers to the"
+    options:
+      - { id: a, text: "Genus" }
+      - { id: b, text: "Family" }
+      - { id: c, text: "Order" }
+      - { id: d, text: "Species" }
+    correct: d
+    explanation: "The first word of a scientific name is the genus (Homo) and the second is the species (sapiens)."
+  - topic_id: 60ac45e7-37fd-7427-85af-088c52d75c09
+    difficulty: 3
+    stem: "The cell wall of most fungi is made mainly of"
+    options:
+      - { id: a, text: "Chitin" }
+      - { id: b, text: "Cellulose" }
+      - { id: c, text: "Peptidoglycan" }
+      - { id: d, text: "Lignin" }
+    correct: a
+    explanation: "Fungal cell walls contain chitin. Plant cell walls are made of cellulose, and bacterial walls contain peptidoglycan."
+
+  # Communalism and partition
+  - topic_id: 219d31f9-c1fc-7bde-818b-a39fdbb3af20
+    difficulty: 3
+    stem: "Separate electorates for Muslims were first introduced by the"
+    options:
+      - { id: a, text: "Indian Councils Act, 1892" }
+      - { id: b, text: "Indian Councils Act, 1909" }
+      - { id: c, text: "Government of India Act, 1919" }
+      - { id: d, text: "Government of India Act, 1935" }
+    correct: b
+    explanation: "The Indian Councils Act of 1909 (Morley-Minto Reforms) let Muslims elect their own representatives in separate constituencies, which deepened communal politics."
+  - topic_id: 219d31f9-c1fc-7bde-818b-a39fdbb3af20
+    difficulty: 3
+    stem: "In which year did the Muslim League adopt the Lahore Resolution demanding separate states for Muslims?"
+    options:
+      - { id: a, text: "1930" }
+      - { id: b, text: "1942" }
+      - { id: c, text: "1946" }
+      - { id: d, text: "1940" }
+    correct: d
+    explanation: "The Lahore Resolution, later called the Pakistan Resolution, was adopted in March 1940."
+  - topic_id: 219d31f9-c1fc-7bde-818b-a39fdbb3af20
+    difficulty: 4
+    stem: "Consider the following statements: 1. The Mountbatten Plan for partition was announced on 3 June 1947. 2. Cyril Radcliffe headed the commissions that drew the boundary lines. 3. The Cabinet Mission came to India in 1942. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 and 2 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1 and 3 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: a
+    explanation: "Statements 1 and 2 are correct. The Cabinet Mission came in 1946; the mission of 1942 was the Cripps Mission."
+  - topic_id: 219d31f9-c1fc-7bde-818b-a39fdbb3af20
+    difficulty: 4
+    stem: "The Communal Award of 1932, which extended separate electorates to the Depressed Classes, was announced by"
+    options:
+      - { id: a, text: "Lord Irwin" }
+      - { id: b, text: "Ramsay MacDonald" }
+      - { id: c, text: "Lord Linlithgow" }
+      - { id: d, text: "Clement Attlee" }
+    correct: b
+    explanation: "British Prime Minister Ramsay MacDonald announced the Communal Award. Gandhi's fast against it led to the Poona Pact with Ambedkar, which replaced separate electorates for the Depressed Classes with reserved seats."
+
+  # Corruption in public life, Lokpal and Lokayukta
+  - topic_id: 2e84f75f-b51c-7e79-8712-85506bd4a697
+    difficulty: 3
+    stem: "Which body first recommended setting up the Lokpal and Lokayukta institutions in India?"
+    options:
+      - { id: a, text: "Santhanam Committee" }
+      - { id: b, text: "First Administrative Reforms Commission" }
+      - { id: c, text: "Sarkaria Commission" }
+      - { id: d, text: "Punchhi Commission" }
+    correct: b
+    explanation: "The First Administrative Reforms Commission (1966) recommended a Lokpal at the Centre and Lokayuktas in the states. The Santhanam Committee led to the Central Vigilance Commission."
+  - topic_id: 2e84f75f-b51c-7e79-8712-85506bd4a697
+    difficulty: 2
+    stem: "The Lokpal and Lokayuktas Act was passed by Parliament in"
+    options:
+      - { id: a, text: "2005" }
+      - { id: b, text: "2011" }
+      - { id: c, text: "2013" }
+      - { id: d, text: "2016" }
+    correct: c
+    explanation: "The Act is the Lokpal and Lokayuktas Act, 2013. It provides for a Lokpal for the Union and requires each state to set up a Lokayukta."
+  - topic_id: 2e84f75f-b51c-7e79-8712-85506bd4a697
+    difficulty: 3
+    stem: "The Central Vigilance Commission was set up in 1964 on the recommendation of the"
+    options:
+      - { id: a, text: "Santhanam Committee" }
+      - { id: b, text: "Kothari Commission" }
+      - { id: c, text: "Mandal Commission" }
+      - { id: d, text: "Shah Commission" }
+    correct: a
+    explanation: "The Santhanam Committee on prevention of corruption recommended the CVC. It later became a statutory body under the CVC Act, 2003."
+  - topic_id: 2e84f75f-b51c-7e79-8712-85506bd4a697
+    difficulty: 4
+    stem: "Consider the following statements about the Lokpal: 1. It has a chairperson and up to eight members. 2. At least half of its members must be judicial members. 3. A Chief Minister chairs the Lokpal selection committee. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1 and 3 only" }
+      - { id: d, text: "1 and 2 only" }
+    correct: d
+    explanation: "Statements 1 and 2 follow the 2013 Act. The selection committee is chaired by the Prime Minister, so statement 3 is wrong."
+  - topic_id: 2e84f75f-b51c-7e79-8712-85506bd4a697
+    difficulty: 3
+    stem: "The main central law that defines bribery and other offences by public servants is the Prevention of Corruption Act of"
+    options:
+      - { id: a, text: "1964" }
+      - { id: b, text: "1988" }
+      - { id: c, text: "2003" }
+      - { id: d, text: "2013" }
+    correct: b
+    explanation: "The Prevention of Corruption Act, 1988 is the main anti-bribery law for public servants. 1964 is the year the CVC was set up and 2013 is the Lokpal Act."
+
+  # Different modes of agitation in the freedom struggle
+  - topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 1
+    stem: "The Swadeshi Movement, with its boycott of foreign goods, began as a protest against the"
+    options:
+      - { id: a, text: "Rowlatt Act" }
+      - { id: b, text: "Partition of Bengal" }
+      - { id: c, text: "Simon Commission" }
+      - { id: d, text: "Jallianwala Bagh massacre" }
+    correct: b
+    explanation: "Lord Curzon partitioned Bengal in 1905, and the Swadeshi and boycott movement began in protest the same year."
+  - topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 3
+    stem: "Who led the salt satyagraha march from Tiruchirappalli to Vedaranyam in 1930?"
+    options:
+      - { id: a, text: "C. Rajagopalachari" }
+      - { id: b, text: "V. O. Chidambaram" }
+      - { id: c, text: "K. Kamaraj" }
+      - { id: d, text: "S. Satyamurti" }
+    correct: a
+    explanation: "Rajaji led the Vedaranyam salt march in April 1930, the Tamil Nadu counterpart of Gandhi's Dandi March."
+  - topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 3
+    stem: "Who was chosen by Gandhi as the first satyagrahi of the Individual Satyagraha in 1940?"
+    options:
+      - { id: a, text: "Jawaharlal Nehru" }
+      - { id: b, text: "Vallabhbhai Patel" }
+      - { id: c, text: "Vinoba Bhave" }
+      - { id: d, text: "C. Rajagopalachari" }
+    correct: c
+    explanation: "Vinoba Bhave was the first individual satyagrahi in 1940 and Jawaharlal Nehru was the second."
+  - topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 2
+    stem: "Gandhi called off the Non-Cooperation Movement in 1922 after the violent incident at"
+    options:
+      - { id: a, text: "Champaran" }
+      - { id: b, text: "Bardoli" }
+      - { id: c, text: "Dandi" }
+      - { id: d, text: "Chauri Chaura" }
+    correct: d
+    explanation: "In February 1922 a crowd set fire to the police station at Chauri Chaura, killing policemen. Gandhi withdrew the movement because it had turned violent."
+  - topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 4
+    stem: "Consider the following statements: 1. The early Moderates mainly used petitions, prayers and protest meetings. 2. The Quit India resolution was passed in 1942. 3. The Civil Disobedience Movement began with the Dandi March in 1932. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1, 2 and 3" }
+      - { id: d, text: "1 and 2 only" }
+    correct: d
+    explanation: "Statements 1 and 2 are correct. The Dandi March and the Civil Disobedience Movement began in 1930, not 1932."
+
+  # Elections, the judiciary and the rule of law
+  - topic_id: e9ac55e0-6c59-74ff-87d8-4aa8bd35c9f0
+    difficulty: 2
+    stem: "The Election Commission of India is provided for in Article"
+    options:
+      - { id: a, text: "280" }
+      - { id: b, text: "315" }
+      - { id: c, text: "324" }
+      - { id: d, text: "326" }
+    correct: c
+    explanation: "Article 324 vests the conduct of elections to Parliament, state legislatures and the offices of President and Vice-President in the Election Commission. Article 326 provides for adult suffrage."
+  - topic_id: e9ac55e0-6c59-74ff-87d8-4aa8bd35c9f0
+    difficulty: 3
+    stem: "The voting age in India was lowered from 21 to 18 years by which Constitutional Amendment?"
+    options:
+      - { id: a, text: "61st Amendment" }
+      - { id: b, text: "42nd Amendment" }
+      - { id: c, text: "44th Amendment" }
+      - { id: d, text: "73rd Amendment" }
+    correct: a
+    explanation: "The 61st Amendment Act, 1988 reduced the voting age to 18 by amending Article 326."
+  - topic_id: e9ac55e0-6c59-74ff-87d8-4aa8bd35c9f0
+    difficulty: 3
+    stem: "The idea of 'rule of law' in the Indian Constitution is mainly drawn from the constitutional practice of"
+    options:
+      - { id: a, text: "USA" }
+      - { id: b, text: "Britain" }
+      - { id: c, text: "Ireland" }
+      - { id: d, text: "Japan" }
+    correct: b
+    explanation: "Rule of law, explained by the British jurist A. V. Dicey, comes from Britain: no one is above the law and everyone is equal before it. Japan is the source of 'procedure established by law'."
+  - topic_id: e9ac55e0-6c59-74ff-87d8-4aa8bd35c9f0
+    difficulty: 2
+    stem: "A judge of a High Court in India holds office until the age of"
+    options:
+      - { id: a, text: "60 years" }
+      - { id: b, text: "65 years" }
+      - { id: c, text: "70 years" }
+      - { id: d, text: "62 years" }
+    correct: d
+    explanation: "High Court judges retire at 62. Supreme Court judges retire at 65."
+  - topic_id: e9ac55e0-6c59-74ff-87d8-4aa8bd35c9f0
+    difficulty: 4
+    stem: "Consider the following statements: 1. Public interest litigation allows a public-spirited person to approach the court on behalf of others. 2. Judicial review lets courts strike down laws that violate the Constitution. 3. The Election Commission of India conducts elections to panchayats. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 and 2 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: a
+    explanation: "Statements 1 and 2 are correct. Panchayat elections are held by the State Election Commission under Article 243K, not by the Election Commission of India."
+
+  # Elements, compounds, acids, bases and salts
+  - topic_id: aea5ee9a-828e-7f51-8bda-d1668b782a13
+    difficulty: 1
+    stem: "An acid turns blue litmus paper"
+    options:
+      - { id: a, text: "Red" }
+      - { id: b, text: "Green" }
+      - { id: c, text: "Yellow" }
+      - { id: d, text: "Colourless" }
+    correct: a
+    explanation: "Acids turn blue litmus red; bases turn red litmus blue."
+  - topic_id: aea5ee9a-828e-7f51-8bda-d1668b782a13
+    difficulty: 2
+    stem: "Vinegar gets its sour taste mainly from"
+    options:
+      - { id: a, text: "Citric acid" }
+      - { id: b, text: "Lactic acid" }
+      - { id: c, text: "Acetic acid" }
+      - { id: d, text: "Tartaric acid" }
+    correct: c
+    explanation: "Vinegar is a dilute solution of acetic acid. Lemons contain citric acid, curd contains lactic acid and tamarind contains tartaric acid."
+  - topic_id: aea5ee9a-828e-7f51-8bda-d1668b782a13
+    difficulty: 3
+    stem: "Which of the following is a compound?"
+    options:
+      - { id: a, text: "Carbon dioxide" }
+      - { id: b, text: "Air" }
+      - { id: c, text: "Brass" }
+      - { id: d, text: "Nitrogen" }
+    correct: a
+    explanation: "Carbon dioxide has carbon and oxygen chemically joined in a fixed ratio, so it is a compound. Air is a mixture, brass is an alloy (a mixture of copper and zinc) and nitrogen is an element."
+
+  # Employment generation, land reforms and agriculture
+  - topic_id: af67278d-13d1-7839-801b-8c62c7cb461b
+    difficulty: 2
+    stem: "The Mahatma Gandhi National Rural Employment Guarantee Act, 2005 guarantees each rural household how many days of wage employment in a financial year?"
+    options:
+      - { id: a, text: "50 days" }
+      - { id: b, text: "100 days" }
+      - { id: c, text: "150 days" }
+      - { id: d, text: "200 days" }
+    correct: b
+    explanation: "The Act guarantees at least 100 days of unskilled manual work a year to every rural household whose adult members ask for it."
+  - topic_id: af67278d-13d1-7839-801b-8c62c7cb461b
+    difficulty: 2
+    stem: "The Bhoodan (land gift) movement was started in 1951 by"
+    options:
+      - { id: a, text: "Vinoba Bhave" }
+      - { id: b, text: "Jayaprakash Narayan" }
+      - { id: c, text: "Ram Manohar Lohia" }
+      - { id: d, text: "J. C. Kumarappa" }
+    correct: a
+    explanation: "Vinoba Bhave began Bhoodan at Pochampalli in 1951, asking landowners to give land voluntarily to the landless."
+  - topic_id: af67278d-13d1-7839-801b-8c62c7cb461b
+    difficulty: 3
+    stem: "The Green Revolution of the 1960s first produced its biggest gains in the output of"
+    options:
+      - { id: a, text: "Rice" }
+      - { id: b, text: "Pulses" }
+      - { id: c, text: "Wheat" }
+      - { id: d, text: "Cotton" }
+    correct: c
+    explanation: "High-yielding wheat varieties, with irrigation and fertilisers, raised wheat output sharply, mainly in Punjab, Haryana and western Uttar Pradesh. Pulses gained very little."
+  - topic_id: af67278d-13d1-7839-801b-8c62c7cb461b
+    difficulty: 4
+    stem: "Fixing the maximum area of agricultural land that a person or family may own is called"
+    options:
+      - { id: a, text: "Consolidation of holdings" }
+      - { id: b, text: "Tenancy reform" }
+      - { id: c, text: "Land revenue settlement" }
+      - { id: d, text: "Land ceiling" }
+    correct: d
+    explanation: "A land ceiling sets an upper limit on holdings, and surplus land is given to the landless. Consolidation means joining scattered plots into one block."
+  - topic_id: af67278d-13d1-7839-801b-8c62c7cb461b
+    difficulty: 3
+    stem: "When more people work on a farm than are needed, so that removing some of them does not reduce output, the situation is called"
+    options:
+      - { id: a, text: "Seasonal unemployment" }
+      - { id: b, text: "Frictional unemployment" }
+      - { id: c, text: "Structural unemployment" }
+      - { id: d, text: "Disguised unemployment" }
+    correct: d
+    explanation: "In disguised unemployment the extra workers add nothing to output. Seasonal unemployment is lack of work in certain months of the year."
+
+  # Empowerment of women
+  - topic_id: d93eb79f-9fe9-7c1b-8729-79fffb813429
+    difficulty: 2
+    stem: "The 73rd and 74th Constitutional Amendments reserve what minimum share of seats in panchayats and municipalities for women?"
+    options:
+      - { id: a, text: "One-fourth" }
+      - { id: b, text: "One-third" }
+      - { id: c, text: "One-half" }
+      - { id: d, text: "Two-fifths" }
+    correct: b
+    explanation: "The Constitution reserves not less than one-third of seats for women in local bodies. Some states, Tamil Nadu among them, have raised this to one-half by state law."
+  - topic_id: d93eb79f-9fe9-7c1b-8729-79fffb813429
+    difficulty: 3
+    stem: "The National Commission for Women, set up under an Act of 1990, is a"
+    options:
+      - { id: a, text: "Statutory body" }
+      - { id: b, text: "Constitutional body" }
+      - { id: c, text: "Body set up by a cabinet resolution" }
+      - { id: d, text: "Non-governmental organisation" }
+    correct: a
+    explanation: "The NCW was created by the National Commission for Women Act, 1990, a law of Parliament, so it is a statutory body. It is not named in the Constitution."
+  - topic_id: d93eb79f-9fe9-7c1b-8729-79fffb813429
+    difficulty: 3
+    stem: "The Dowry Prohibition Act was passed in"
+    options:
+      - { id: a, text: "1956" }
+      - { id: b, text: "1976" }
+      - { id: c, text: "1961" }
+      - { id: d, text: "2005" }
+    correct: c
+    explanation: "The Dowry Prohibition Act, 1961 makes giving or taking dowry an offence. 2005 is the year of the Protection of Women from Domestic Violence Act."
+  - topic_id: d93eb79f-9fe9-7c1b-8729-79fffb813429
+    difficulty: 4
+    stem: "Which reformer, the first woman legislator in British India, campaigned in the Madras Legislative Council to end the devadasi system?"
+    options:
+      - { id: a, text: "Annie Besant" }
+      - { id: b, text: "Sarojini Naidu" }
+      - { id: c, text: "Moovalur Ramamirtham" }
+      - { id: d, text: "Dr S. Muthulakshmi Reddy" }
+    correct: d
+    explanation: "Dr Muthulakshmi Reddy was nominated to the Madras Legislative Council in the 1920s and pressed for laws against the devadasi system. Moovalur Ramamirtham also fought the system, but from outside the legislature."
+  - topic_id: d93eb79f-9fe9-7c1b-8729-79fffb813429
+    difficulty: 3
+    stem: "The law against sexual harassment of women at the workplace (2013) grew out of guidelines laid down by the Supreme Court in the"
+    options:
+      - { id: a, text: "Kesavananda Bharati case" }
+      - { id: b, text: "Vishaka case" }
+      - { id: c, text: "Minerva Mills case" }
+      - { id: d, text: "Maneka Gandhi case" }
+    correct: b
+    explanation: "In Vishaka v. State of Rajasthan (1997) the Supreme Court issued guidelines on workplace harassment, which Parliament later turned into the 2013 Act."
+
+  # Environmental pollution, climate change and green energy
+  - topic_id: 98772a39-c90c-7adf-8b70-b2b7fe344aa6
+    difficulty: 3
+    stem: "The Montreal Protocol of 1987 aims to phase out"
+    options:
+      - { id: a, text: "Methane emissions from paddy fields" }
+      - { id: b, text: "Ozone-depleting substances such as CFCs" }
+      - { id: c, text: "Plastic waste in the oceans" }
+      - { id: d, text: "Trade in endangered species" }
+    correct: b
+    explanation: "The Montreal Protocol controls chemicals like CFCs that thin the ozone layer. Trade in endangered species is covered by CITES."
+  - topic_id: 98772a39-c90c-7adf-8b70-b2b7fe344aa6
+    difficulty: 3
+    stem: "Muppandal, known for a large cluster of wind farms, is located in which district of Tamil Nadu?"
+    options:
+      - { id: a, text: "Kanyakumari" }
+      - { id: b, text: "Tirunelveli" }
+      - { id: c, text: "Theni" }
+      - { id: d, text: "Coimbatore" }
+    correct: a
+    explanation: "Muppandal is in Kanyakumari district, near the Aralvaimozhi pass, where strong winds funnel through the gap in the Western Ghats."
+  - topic_id: 98772a39-c90c-7adf-8b70-b2b7fe344aa6
+    difficulty: 4
+    stem: "A high Biochemical Oxygen Demand (BOD) in a river indicates"
+    options:
+      - { id: a, text: "Clean water rich in dissolved oxygen" }
+      - { id: b, text: "High salt content in the water" }
+      - { id: c, text: "A heavy load of organic pollutants" }
+      - { id: d, text: "Low water temperature" }
+    correct: c
+    explanation: "BOD is the oxygen microbes need to break down organic matter. More organic waste such as sewage means a higher BOD and less oxygen left for fish."
+  - topic_id: 98772a39-c90c-7adf-8b70-b2b7fe344aa6
+    difficulty: 4
+    stem: "Minamata disease is caused by poisoning from"
+    options:
+      - { id: a, text: "Lead" }
+      - { id: b, text: "Cadmium" }
+      - { id: c, text: "Arsenic" }
+      - { id: d, text: "Mercury" }
+    correct: d
+    explanation: "Minamata disease, first seen in Japan, came from eating fish contaminated with mercury compounds. Cadmium causes itai-itai disease."
+  - topic_id: 98772a39-c90c-7adf-8b70-b2b7fe344aa6
+    difficulty: 3
+    stem: "Which of the following is a greenhouse gas that traps much more heat per molecule than carbon dioxide?"
+    options:
+      - { id: a, text: "Nitrogen" }
+      - { id: b, text: "Oxygen" }
+      - { id: c, text: "Methane" }
+      - { id: d, text: "Argon" }
+    correct: c
+    explanation: "Methane, released from paddy fields, livestock and landfills, has a far higher warming effect per molecule than CO₂. Nitrogen, oxygen and argon are not greenhouse gases."

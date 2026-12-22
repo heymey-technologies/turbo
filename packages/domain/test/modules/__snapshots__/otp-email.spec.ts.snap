@@ -1,0 +1,145 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`OTP email template > delete_account > matches the snapshot (plain text and HTML) 1`] = `
+"Your HeyMey code is 482913.
+
+It confirms deleting your HeyMey account. It expires in 10 minutes.
+
+Did you not ask for this? Ignore this email and nothing changes on your account.
+Never share this code with anyone, including people who say they work at HeyMey.
+
+HeyMey Technologies"
+`;
+
+exports[`OTP email template > delete_account > matches the snapshot (plain text and HTML) 2`] = `
+"<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<title>Your HeyMey code</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f7f1ea;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f7f1ea;">
+<tr><td align="center" style="padding:32px 16px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:480px;">
+    <tr><td align="center" style="padding:0 0 20px 0;font-family:Georgia,'Times New Roman',serif;font-size:28px;line-height:32px;color:#2b1d17;">Hey<span style="font-style:italic;color:#c97258;">Mey</span></td></tr>
+    <tr><td style="background-color:#ffffff;border:1px solid #eadfd3;border-radius:20px;padding:36px 28px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr><td align="center" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;letter-spacing:1.6px;text-transform:uppercase;color:#a0705e;font-weight:600;padding-bottom:10px;">Your one-time code</td></tr>
+        <tr><td align="center" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;line-height:23px;color:#5a4a42;padding-bottom:24px;">It confirms deleting your HeyMey account.</td></tr>
+        <tr><td align="center" style="padding-bottom:24px;">
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+            <td align="center" style="background-color:#fbf3ec;border:1px solid #f0d9cb;border-radius:14px;padding:16px 20px 16px 28px;font-family:Consolas,'SF Mono','Courier New',monospace;font-size:36px;line-height:42px;font-weight:700;letter-spacing:8px;color:#2b1d17;">482913</td>
+          </tr></table>
+        </td></tr>
+        <tr><td align="center" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;line-height:21px;color:#5a4a42;padding-bottom:20px;">Expires in <strong style="color:#2b1d17;">10 minutes</strong>.</td></tr>
+        <tr><td style="border-top:1px solid #f0e6dc;padding-top:20px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#7a6a62;">Never share this code with anyone, including people who say they work at HeyMey.<br><br>Did you not ask for this? Ignore this email and nothing changes on your account.</td></tr>
+      </table>
+    </td></tr>
+    <tr><td align="center" style="padding:20px 8px 0 8px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;color:#a39289;">HeyMey Technologies<br>You are getting this because someone entered your email on HeyMey.</td></tr>
+  </table>
+</td></tr>
+</table>
+</body>
+</html>
+"
+`;
+
+exports[`OTP email template > guardian_action > matches the snapshot (plain text and HTML) 1`] = `
+"Your HeyMey code is 482913.
+
+It confirms an action on the HeyMey account of the young person you look after, such as deleting it. It expires in 10 minutes.
+
+Did you not ask for this? Ignore this email and nothing changes on your account.
+Never share this code with anyone, including people who say they work at HeyMey.
+
+HeyMey Technologies"
+`;
+
+exports[`OTP email template > guardian_action > matches the snapshot (plain text and HTML) 2`] = `
+"<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<title>Your HeyMey code</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f7f1ea;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f7f1ea;">
+<tr><td align="center" style="padding:32px 16px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:480px;">
+    <tr><td align="center" style="padding:0 0 20px 0;font-family:Georgia,'Times New Roman',serif;font-size:28px;line-height:32px;color:#2b1d17;">Hey<span style="font-style:italic;color:#c97258;">Mey</span></td></tr>
+    <tr><td style="background-color:#ffffff;border:1px solid #eadfd3;border-radius:20px;padding:36px 28px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr><td align="center" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;letter-spacing:1.6px;text-transform:uppercase;color:#a0705e;font-weight:600;padding-bottom:10px;">Your one-time code</td></tr>
+        <tr><td align="center" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;line-height:23px;color:#5a4a42;padding-bottom:24px;">It confirms an action on the HeyMey account of the young person you look after, such as deleting it.</td></tr>
+        <tr><td align="center" style="padding-bottom:24px;">
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+            <td align="center" style="background-color:#fbf3ec;border:1px solid #f0d9cb;border-radius:14px;padding:16px 20px 16px 28px;font-family:Consolas,'SF Mono','Courier New',monospace;font-size:36px;line-height:42px;font-weight:700;letter-spacing:8px;color:#2b1d17;">482913</td>
+          </tr></table>
+        </td></tr>
+        <tr><td align="center" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;line-height:21px;color:#5a4a42;padding-bottom:20px;">Expires in <strong style="color:#2b1d17;">10 minutes</strong>.</td></tr>
+        <tr><td style="border-top:1px solid #f0e6dc;padding-top:20px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#7a6a62;">Never share this code with anyone, including people who say they work at HeyMey.<br><br>Did you not ask for this? Ignore this email and nothing changes on your account.</td></tr>
+      </table>
+    </td></tr>
+    <tr><td align="center" style="padding:20px 8px 0 8px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;color:#a39289;">HeyMey Technologies<br>You are getting this because someone entered your email on HeyMey.</td></tr>
+  </table>
+</td></tr>
+</table>
+</body>
+</html>
+"
+`;
+
+exports[`OTP email template > login > matches the snapshot (plain text and HTML) 1`] = `
+"Your HeyMey code is 482913.
+
+Use it to sign in to HeyMey. It expires in 10 minutes.
+
+Did you not ask for this? Ignore this email and nothing changes on your account.
+Never share this code with anyone, including people who say they work at HeyMey.
+
+HeyMey Technologies"
+`;
+
+exports[`OTP email template > login > matches the snapshot (plain text and HTML) 2`] = `
+"<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<title>Your HeyMey code</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f7f1ea;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f7f1ea;">
+<tr><td align="center" style="padding:32px 16px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:480px;">
+    <tr><td align="center" style="padding:0 0 20px 0;font-family:Georgia,'Times New Roman',serif;font-size:28px;line-height:32px;color:#2b1d17;">Hey<span style="font-style:italic;color:#c97258;">Mey</span></td></tr>
+    <tr><td style="background-color:#ffffff;border:1px solid #eadfd3;border-radius:20px;padding:36px 28px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr><td align="center" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;letter-spacing:1.6px;text-transform:uppercase;color:#a0705e;font-weight:600;padding-bottom:10px;">Your one-time code</td></tr>
+        <tr><td align="center" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;line-height:23px;color:#5a4a42;padding-bottom:24px;">Use it to sign in to HeyMey.</td></tr>
+        <tr><td align="center" style="padding-bottom:24px;">
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+            <td align="center" style="background-color:#fbf3ec;border:1px solid #f0d9cb;border-radius:14px;padding:16px 20px 16px 28px;font-family:Consolas,'SF Mono','Courier New',monospace;font-size:36px;line-height:42px;font-weight:700;letter-spacing:8px;color:#2b1d17;">482913</td>
+          </tr></table>
+        </td></tr>
+        <tr><td align="center" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;line-height:21px;color:#5a4a42;padding-bottom:20px;">Expires in <strong style="color:#2b1d17;">10 minutes</strong>.</td></tr>
+        <tr><td style="border-top:1px solid #f0e6dc;padding-top:20px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#7a6a62;">Never share this code with anyone, including people who say they work at HeyMey.<br><br>Did you not ask for this? Ignore this email and nothing changes on your account.</td></tr>
+      </table>
+    </td></tr>
+    <tr><td align="center" style="padding:20px 8px 0 8px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;color:#a39289;">HeyMey Technologies<br>You are getting this because someone entered your email on HeyMey.</td></tr>
+  </table>
+</td></tr>
+</table>
+</body>
+</html>
+"
+`;

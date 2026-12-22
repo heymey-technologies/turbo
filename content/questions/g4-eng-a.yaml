@@ -1,0 +1,3077 @@
+# TNPSC Group 4 questions for Part C General English, topics 1 to 7, written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md).
+# Original HeyMey questions, not copied from any previous-year paper. Shown as "practice set, not official" until verified.
+# Each question's style is noted in the comment above it.
+set: g4-eng-a
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original questions written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md) from the government sources cited in content/lessons/g4-eng-a.yaml. Not taken from any previous-year paper. In review."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-14
+  exam: tnpsc-group-4
+questions:
+  # ---------------------------------------------------------------------------
+  # Topic 1: Grammar: parts of speech and concord
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-3701-4000-8000-000000000001
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 1
+    stem: "In the sentence \"The children played happily\", which word is an adverb?"
+    options:
+      - { id: a, text: "children" }
+      - { id: b, text: "played" }
+      - { id: c, text: "happily" }
+      - { id: d, text: "The" }
+    correct: c
+    explanation: >-
+      "Happily" tells how the children played, so it is an adverb. "Children" is a noun, "played" is a
+      verb and "The" is an article.
+
+  # style: direct fact
+  - id: 6a140000-3701-4000-8000-000000000002
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 1
+    stem: "Which of the following words is a pronoun?"
+    options:
+      - { id: a, text: "Chennai" }
+      - { id: b, text: "quickly" }
+      - { id: c, text: "beautiful" }
+      - { id: d, text: "she" }
+    correct: d
+    explanation: >-
+      "She" stands in for a noun, so it is a pronoun. "Chennai" is a proper noun, "quickly" an adverb and
+      "beautiful" an adjective.
+
+  # style: direct fact
+  - id: 6a140000-3701-4000-8000-000000000003
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 1
+    stem: "In \"Tea and coffee are both hot\", the word \"and\" is a:"
+    options:
+      - { id: a, text: "preposition" }
+      - { id: b, text: "conjunction" }
+      - { id: c, text: "adverb" }
+      - { id: d, text: "interjection" }
+    correct: b
+    explanation: >-
+      "And" joins two words of the same kind, which is the job of a conjunction. A preposition would show
+      a relation such as place or time.
+
+  # style: direct fact
+  - id: 6a140000-3701-4000-8000-000000000004
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 1
+    stem: "A word that shows the relation of a noun to another word, such as \"on\" or \"under\", is called a:"
+    options:
+      - { id: a, text: "conjunction" }
+      - { id: b, text: "pronoun" }
+      - { id: c, text: "preposition" }
+      - { id: d, text: "adjective" }
+    correct: c
+    explanation: >-
+      This is the definition of a preposition. A conjunction joins, a pronoun replaces a noun and an
+      adjective describes a noun.
+
+  # style: application
+  - id: 6a140000-3701-4000-8000-000000000005
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 2
+    stem: "Choose the correct verb. The list of items ___ on the desk."
+    options:
+      - { id: a, text: "are" }
+      - { id: b, text: "is" }
+      - { id: c, text: "were" }
+      - { id: d, text: "have been" }
+    correct: b
+    explanation: >-
+      The subject is the singular noun "list". "Of items" is a phrase and does not change the verb, so the
+      singular "is" is right.
+
+  # style: application
+  - id: 6a140000-3701-4000-8000-000000000006
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 2
+    stem: "Choose the correct verb. Each of the students ___ a prize."
+    options:
+      - { id: a, text: "have won" }
+      - { id: b, text: "were given" }
+      - { id: c, text: "has won" }
+      - { id: d, text: "are winning" }
+    correct: c
+    explanation: >-
+      "Each" is singular, so the verb must be singular. "Has won" is the only singular choice with a clear
+      meaning here.
+
+  # style: direct fact
+  - id: 6a140000-3701-4000-8000-000000000007
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 2
+    stem: "\"Honesty\" is which kind of noun?"
+    options:
+      - { id: a, text: "Proper noun" }
+      - { id: b, text: "Collective noun" }
+      - { id: c, text: "Material noun" }
+      - { id: d, text: "Abstract noun" }
+    correct: d
+    explanation: >-
+      Honesty is a quality that cannot be touched, so it is an abstract noun. A collective noun names a
+      group and a material noun names a substance.
+
+  # style: direct fact
+  - id: 6a140000-3701-4000-8000-000000000008
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 2
+    stem: "\"Furniture\" is best described as which kind of noun?"
+    options:
+      - { id: a, text: "Countable noun" }
+      - { id: b, text: "Uncountable noun" }
+      - { id: c, text: "Proper noun" }
+      - { id: d, text: "Abstract noun" }
+    correct: b
+    explanation: >-
+      We do not say "furnitures" or "two furniture". It is a mass noun, so it is uncountable. We count
+      pieces of furniture instead.
+
+  # style: application
+  - id: 6a140000-3701-4000-8000-000000000009
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 2
+    stem: "Choose the correct verb. Neither of the two answers ___ correct."
+    options:
+      - { id: a, text: "are" }
+      - { id: b, text: "were" }
+      - { id: c, text: "have been" }
+      - { id: d, text: "is" }
+    correct: d
+    explanation: >-
+      "Neither of the two" is singular in concord, so "is" is used.
+
+  # style: application
+  - id: 6a140000-3701-4000-8000-000000000010
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 2
+    stem: "Choose the correct article. My uncle is ___ honest officer."
+    options:
+      - { id: a, text: "a" }
+      - { id: b, text: "an" }
+      - { id: c, text: "the" }
+      - { id: d, text: "no article" }
+    correct: b
+    explanation: >-
+      "Honest" begins with a vowel sound because the h is silent, so "an" is used. The rule follows sound,
+      not spelling.
+
+  # style: direct fact
+  - id: 6a140000-3701-4000-8000-000000000011
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 2
+    stem: "In the sentence \"She is very clever\", the word \"very\" is a(n):"
+    options:
+      - { id: a, text: "adverb" }
+      - { id: b, text: "adjective" }
+      - { id: c, text: "verb" }
+      - { id: d, text: "noun" }
+    correct: a
+    explanation: >-
+      "Very" modifies the adjective "clever" and tells how much. A word that modifies an adjective is an
+      adverb.
+
+  # style: application
+  - id: 6a140000-3701-4000-8000-000000000012
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 2
+    stem: "Choose the correct verb. Mathematics ___ my favourite subject."
+    options:
+      - { id: a, text: "are" }
+      - { id: b, text: "were" }
+      - { id: c, text: "is" }
+      - { id: d, text: "have been" }
+    correct: c
+    explanation: >-
+      Mathematics is plural in form but singular in meaning, because it names one subject. It takes the
+      singular "is".
+
+  # style: application
+  - id: 6a140000-3701-4000-8000-000000000013
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 3
+    stem: "Choose the correct verb. Either the teacher or the students ___ responsible for the mistake."
+    options:
+      - { id: a, text: "is" }
+      - { id: b, text: "are" }
+      - { id: c, text: "was" }
+      - { id: d, text: "has been" }
+    correct: b
+    explanation: >-
+      With "either...or" the verb agrees with the nearer subject. "Students" is plural and nearer, so
+      "are" is right.
+
+  # style: application
+  - id: 6a140000-3701-4000-8000-000000000014
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 3
+    stem: "Choose the correct verb. One of my friends ___ coming today."
+    options:
+      - { id: a, text: "are" }
+      - { id: b, text: "is" }
+      - { id: c, text: "were" }
+      - { id: d, text: "have been" }
+    correct: b
+    explanation: >-
+      The subject is "one", which is singular. "Of my friends" is only a phrase, so "is" is correct.
+
+  # style: statement
+  - id: 6a140000-3701-4000-8000-000000000015
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 3
+    stem: "Consider the statements.\n1. \"Scissors\" takes a plural verb.\n2. \"News\" takes a plural verb.\nWhich of the statements is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Scissors names a pair and takes a plural verb, as in "The scissors are sharp". News is singular in
+      meaning, so statement 2 is wrong.
+
+  # style: match the following
+  - id: 6a140000-3701-4000-8000-000000000016
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 3
+    stem: "Match the words with their parts of speech. A. Beautiful  B. Under  C. Wow  D. Although. 1. Interjection  2. Conjunction  3. Adjective  4. Preposition"
+    options:
+      - { id: a, text: "A-3, B-4, C-1, D-2" }
+      - { id: b, text: "A-4, B-3, C-1, D-2" }
+      - { id: c, text: "A-3, B-4, C-2, D-1" }
+      - { id: d, text: "A-1, B-2, C-3, D-4" }
+    correct: a
+    explanation: >-
+      Beautiful describes a noun, so adjective. Under shows relation, so preposition. Wow is a cry of
+      feeling, so interjection. Although joins clauses, so conjunction.
+
+  # style: direct fact
+  - id: 6a140000-3701-4000-8000-000000000017
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 3
+    stem: "In \"I saw her yesterday\", the word \"her\" is a:"
+    options:
+      - { id: a, text: "possessive adjective" }
+      - { id: b, text: "reflexive pronoun" }
+      - { id: c, text: "demonstrative pronoun" }
+      - { id: d, text: "personal pronoun in the objective case" }
+    correct: d
+    explanation: >-
+      "Her" is the object of "saw" and stands for a woman already known, so it is a personal pronoun in
+      the objective case.
+
+  # style: odd one out / which is not
+  - id: 6a140000-3701-4000-8000-000000000018
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 3
+    stem: "Which of the following is NOT an adverb?"
+    options:
+      - { id: a, text: "quickly" }
+      - { id: b, text: "softly" }
+      - { id: c, text: "carefully" }
+      - { id: d, text: "friendly" }
+    correct: d
+    explanation: >-
+      "Friendly" ends in -ly but is an adjective, as in "a friendly dog". The other three tell how an
+      action is done.
+
+  # style: application
+  - id: 6a140000-3701-4000-8000-000000000019
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 3
+    stem: "Choose the correct verb. The police ___ arrived at the spot."
+    options:
+      - { id: a, text: "has" }
+      - { id: b, text: "have" }
+      - { id: c, text: "is" }
+      - { id: d, text: "was" }
+    correct: b
+    explanation: >-
+      "Police" is always plural in English, so it takes "have".
+
+  # style: application
+  - id: 6a140000-3701-4000-8000-000000000020
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 3
+    stem: "Choose the correct verb. Ten kilometres ___ a long distance to walk."
+    options:
+      - { id: a, text: "are" }
+      - { id: b, text: "were" }
+      - { id: c, text: "is" }
+      - { id: d, text: "have been" }
+    correct: c
+    explanation: >-
+      A distance thought of as one total takes a singular verb, so "is" is correct.
+
+  # style: application
+  - id: 6a140000-3701-4000-8000-000000000021
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 3
+    stem: "Which sentence uses \"fewer\" or \"less\" correctly?"
+    options:
+      - { id: a, text: "There is fewer water in the jug." }
+      - { id: b, text: "I have less problems than before." }
+      - { id: c, text: "There are fewer apples in the basket." }
+      - { id: d, text: "She drank fewer milk today." }
+    correct: c
+    explanation: >-
+      "Fewer" goes with countable plural nouns such as apples. Water and milk are uncountable and need
+      "less"; "problems" is countable and needs "fewer".
+
+  # style: application
+  - id: 6a140000-3701-4000-8000-000000000022
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 4
+    stem: "Choose the correct verb. Not only the manager but also the clerks ___ present at the meeting."
+    options:
+      - { id: a, text: "was" }
+      - { id: b, text: "is" }
+      - { id: c, text: "were" }
+      - { id: d, text: "has been" }
+    correct: c
+    explanation: >-
+      In the "not only...but also" pair, the verb agrees with the nearer subject. "Clerks" is plural, so
+      "were" is right.
+
+  # style: assertion and reason
+  - id: 6a140000-3701-4000-8000-000000000023
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 4
+    stem: "Assertion (A): In \"The committee have disagreed among themselves\", the verb is plural.\nReason (R): The committee is thought of as individual members acting separately."
+    options:
+      - { id: a, text: "Both A and R are true, and R explains A" }
+      - { id: b, text: "Both A and R are true, but R does not explain A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      When members of a group act separately, the collective noun takes a plural verb. R is true and gives
+      the exact reason A is correct.
+
+  # style: application
+  - id: 6a140000-3701-4000-8000-000000000024
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 4
+    stem: "Choose the correct verb. Rice and curry ___ my favourite meal."
+    options:
+      - { id: a, text: "are" }
+      - { id: b, text: "were" }
+      - { id: c, text: "is" }
+      - { id: d, text: "have been" }
+    correct: c
+    explanation: >-
+      "Rice and curry" names one dish, so it is treated as a single idea and takes a singular verb.
+
+  # style: application
+  - id: 6a140000-3701-4000-8000-000000000025
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 4
+    stem: "Choose the correct verb. The principal, along with the teachers, ___ attending the meeting."
+    options:
+      - { id: a, text: "are" }
+      - { id: b, text: "is" }
+      - { id: c, text: "were" }
+      - { id: d, text: "have been" }
+    correct: b
+    explanation: >-
+      "Along with" does not make the subject plural. The subject is "principal", so the singular "is" is
+      used.
+
+  # style: statement
+  - id: 6a140000-3701-4000-8000-000000000026
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 4
+    stem: "Consider the statements.\n1. \"Many a student has failed\" takes a singular verb.\n2. \"A number of students are absent\" takes a plural verb.\n3. \"The number of students are small\" is correct.\nWhich of the statements are correct?"
+    options:
+      - { id: a, text: "1 and 3 only" }
+      - { id: b, text: "1 and 2 only" }
+      - { id: c, text: "2 and 3 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: b
+    explanation: >-
+      Statements 1 and 2 are correct. "The number of" is singular, so "The number of students is small" is
+      the correct form, which makes statement 3 wrong.
+
+  # style: odd one out / which is not
+  - id: 6a140000-3701-4000-8000-000000000027
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 4
+    stem: "Which of the following is NOT a collective noun?"
+    options:
+      - { id: a, text: "crowd" }
+      - { id: b, text: "jury" }
+      - { id: c, text: "herd" }
+      - { id: d, text: "courage" }
+    correct: d
+    explanation: >-
+      Crowd, jury and herd each name a group. Courage is an abstract noun that names a quality.
+
+  # style: application
+  - id: 6a140000-3701-4000-8000-000000000028
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 5
+    stem: "Find the part of the sentence that has an error. Each of the boys / have finished / his work / No error."
+    options:
+      - { id: a, text: "Each of the boys" }
+      - { id: b, text: "have finished" }
+      - { id: c, text: "his work" }
+      - { id: d, text: "No error" }
+    correct: b
+    explanation: >-
+      "Each" is singular, so the verb must be "has finished". The error lies in "have finished".
+
+  # style: application
+  - id: 6a140000-3701-4000-8000-000000000029
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 5
+    stem: "Choose the correct verb. The poet and critic ___ coming to the college tomorrow."
+    options:
+      - { id: a, text: "are" }
+      - { id: b, text: "were" }
+      - { id: c, text: "is" }
+      - { id: d, text: "have been" }
+    correct: c
+    explanation: >-
+      With one article, "poet and critic" names one person who is both, so the verb is singular. Two
+      people would need "the poet and the critic".
+
+  # style: assertion and reason
+  - id: 6a140000-3701-4000-8000-000000000030
+    topic_id: e953ff74-e2a9-754b-8b86-de3d60b3bfd3
+    difficulty: 5
+    stem: "Assertion (A): \"Gulliver's Travels is an interesting book\" uses a singular verb.\nReason (R): The title of a book is treated as one single work."
+    options:
+      - { id: a, text: "Both A and R are true, and R explains A" }
+      - { id: b, text: "Both A and R are true, but R does not explain A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      The title names one work, so it takes a singular verb even though "Travels" looks plural. R gives
+      the correct reason for A.
+
+  # ---------------------------------------------------------------------------
+  # Topic 2: Grammar: tense
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-3702-4000-8000-000000000001
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 1
+    stem: "\"She goes to school daily\" is in which tense?"
+    options:
+      - { id: a, text: "Simple present" }
+      - { id: b, text: "Present continuous" }
+      - { id: c, text: "Simple past" }
+      - { id: d, text: "Present perfect" }
+    correct: a
+    explanation: >-
+      "Goes" shows a regular habit, and "daily" confirms it, so this is the simple present.
+
+  # style: direct fact
+  - id: 6a140000-3702-4000-8000-000000000002
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 1
+    stem: "What is the past form of the verb \"write\"?"
+    options:
+      - { id: a, text: "writed" }
+      - { id: b, text: "written" }
+      - { id: c, text: "wrote" }
+      - { id: d, text: "writing" }
+    correct: c
+    explanation: >-
+      "Wrote" is the simple past of the irregular verb write. "Written" is the past participle and cannot
+      stand alone as a past tense.
+
+  # style: direct fact
+  - id: 6a140000-3702-4000-8000-000000000003
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 1
+    stem: "\"They are playing in the ground\" is in which tense?"
+    options:
+      - { id: a, text: "Simple present" }
+      - { id: b, text: "Present continuous" }
+      - { id: c, text: "Past continuous" }
+      - { id: d, text: "Future simple" }
+    correct: b
+    explanation: >-
+      The pattern is is/am/are plus the -ing form, which is the present continuous. It shows an action in
+      progress now.
+
+  # style: direct fact
+  - id: 6a140000-3702-4000-8000-000000000004
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 1
+    stem: "What is the past participle of \"eat\"?"
+    options:
+      - { id: a, text: "ate" }
+      - { id: b, text: "eating" }
+      - { id: c, text: "eaten" }
+      - { id: d, text: "eats" }
+    correct: c
+    explanation: >-
+      "Eaten" is the past participle, used with have, has or had. "Ate" is the simple past.
+
+  # style: application
+  - id: 6a140000-3702-4000-8000-000000000005
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 2
+    stem: "Choose the correct form. By the time we reached the hall, the programme ___."
+    options:
+      - { id: a, text: "started" }
+      - { id: b, text: "has started" }
+      - { id: c, text: "starts" }
+      - { id: d, text: "had started" }
+    correct: d
+    explanation: >-
+      Two past events are described and the starting came first, so the earlier action takes the past
+      perfect, "had started".
+
+  # style: application
+  - id: 6a140000-3702-4000-8000-000000000006
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 2
+    stem: "Choose the correct form. I ___ in this town since 2020."
+    options:
+      - { id: a, text: "live" }
+      - { id: b, text: "am living" }
+      - { id: c, text: "have lived" }
+      - { id: d, text: "lived" }
+    correct: c
+    explanation: >-
+      "Since 2020" links the past with now, so the present perfect "have lived" is used.
+
+  # style: direct fact
+  - id: 6a140000-3702-4000-8000-000000000007
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 2
+    stem: "Which of the following sentences is in the present perfect tense?"
+    options:
+      - { id: a, text: "She finished her work." }
+      - { id: b, text: "She has finished her work." }
+      - { id: c, text: "She was finishing her work." }
+      - { id: d, text: "She will finish her work." }
+    correct: b
+    explanation: >-
+      The present perfect is formed with has or have and the past participle. Option a is simple past, c
+      is past continuous and d is simple future.
+
+  # style: application
+  - id: 6a140000-3702-4000-8000-000000000008
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 2
+    stem: "Choose the correct form. The sun ___ in the east."
+    options:
+      - { id: a, text: "rise" }
+      - { id: b, text: "is rising" }
+      - { id: c, text: "has risen" }
+      - { id: d, text: "rises" }
+    correct: d
+    explanation: >-
+      A general truth uses the simple present, so "rises" is correct.
+
+  # style: direct fact
+  - id: 6a140000-3702-4000-8000-000000000009
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 2
+    stem: "\"I will be sleeping at ten tonight\" is in which tense?"
+    options:
+      - { id: a, text: "Future perfect" }
+      - { id: b, text: "Future continuous" }
+      - { id: c, text: "Present continuous" }
+      - { id: d, text: "Future perfect continuous" }
+    correct: b
+    explanation: >-
+      Will be plus the -ing form shows an action that will be in progress at a future time, which is the
+      future continuous.
+
+  # style: application
+  - id: 6a140000-3702-4000-8000-000000000010
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 2
+    stem: "Choose the correct form. Look! It ___ heavily."
+    options:
+      - { id: a, text: "rains" }
+      - { id: b, text: "rained" }
+      - { id: c, text: "is raining" }
+      - { id: d, text: "has rained" }
+    correct: c
+    explanation: >-
+      "Look!" points to something happening now, so the present continuous "is raining" fits.
+
+  # style: application
+  - id: 6a140000-3702-4000-8000-000000000011
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 2
+    stem: "Choose the correct form. Water ___ at 100 degrees Celsius at sea level."
+    options:
+      - { id: a, text: "is boiling" }
+      - { id: b, text: "boils" }
+      - { id: c, text: "boiled" }
+      - { id: d, text: "has boiled" }
+    correct: b
+    explanation: >-
+      A scientific fact uses the simple present, so "boils" is right.
+
+  # style: direct fact
+  - id: 6a140000-3702-4000-8000-000000000012
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 2
+    stem: "\"They had left before the guests arrived.\" In which tense is the verb \"had left\"?"
+    options:
+      - { id: a, text: "Past perfect" }
+      - { id: b, text: "Present perfect" }
+      - { id: c, text: "Simple past" }
+      - { id: d, text: "Past continuous" }
+    correct: a
+    explanation: >-
+      Had plus the past participle makes the past perfect, used for the earlier of two past actions.
+
+  # style: application
+  - id: 6a140000-3702-4000-8000-000000000013
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 3
+    stem: "Choose the correct form. I ___ him for five years."
+    options:
+      - { id: a, text: "know" }
+      - { id: b, text: "am knowing" }
+      - { id: c, text: "have known" }
+      - { id: d, text: "was knowing" }
+    correct: c
+    explanation: >-
+      "Know" is a state verb and is not used in the continuous form. "For five years" calls for the
+      present perfect, "have known".
+
+  # style: application
+  - id: 6a140000-3702-4000-8000-000000000014
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 3
+    stem: "Choose the correct form. If it rains tomorrow, we ___ the match."
+    options:
+      - { id: a, text: "cancelled" }
+      - { id: b, text: "would cancel" }
+      - { id: c, text: "cancel" }
+      - { id: d, text: "will cancel" }
+    correct: d
+    explanation: >-
+      In a sentence about a real future possibility, the if-clause takes the present tense and the main
+      clause takes "will".
+
+  # style: application
+  - id: 6a140000-3702-4000-8000-000000000015
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 3
+    stem: "Choose the correct form. He ___ in the library since morning."
+    options:
+      - { id: a, text: "is working" }
+      - { id: b, text: "has been working" }
+      - { id: c, text: "was working" }
+      - { id: d, text: "works" }
+    correct: b
+    explanation: >-
+      "Since morning" shows an action begun in the past that is still going on, so the present perfect
+      continuous is used.
+
+  # style: statement
+  - id: 6a140000-3702-4000-8000-000000000016
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 3
+    stem: "Consider the statements.\n1. \"I am knowing the answer\" is correct.\n2. \"I know the answer\" is correct.\nWhich of the statements is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      Know is a state verb and is not used in the continuous form. Statement 2 is correct and statement 1
+      is wrong.
+
+  # style: match the following
+  - id: 6a140000-3702-4000-8000-000000000017
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 3
+    stem: "Match the sentences with their tenses. A. She writes  B. She is writing  C. She has written  D. She had written. 1. Past perfect  2. Present continuous  3. Simple present  4. Present perfect"
+    options:
+      - { id: a, text: "A-2, B-3, C-4, D-1" }
+      - { id: b, text: "A-3, B-2, C-1, D-4" }
+      - { id: c, text: "A-3, B-2, C-4, D-1" }
+      - { id: d, text: "A-3, B-4, C-2, D-1" }
+    correct: c
+    explanation: >-
+      Writes is the simple present, is writing the present continuous, has written the present perfect and
+      had written the past perfect.
+
+  # style: application
+  - id: 6a140000-3702-4000-8000-000000000018
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 3
+    stem: "Choose the correct form. The train ___ before we reached the station."
+    options:
+      - { id: a, text: "left" }
+      - { id: b, text: "has left" }
+      - { id: c, text: "leaves" }
+      - { id: d, text: "had left" }
+    correct: d
+    explanation: >-
+      The leaving came before the reaching, and both are in the past. The earlier action takes the past
+      perfect.
+
+  # style: application
+  - id: 6a140000-3702-4000-8000-000000000019
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 3
+    stem: "Choose the correct form for a past habit. When I was a child, I ___ to the temple every Friday."
+    options:
+      - { id: a, text: "am used to go" }
+      - { id: b, text: "used to go" }
+      - { id: c, text: "was used go" }
+      - { id: d, text: "use to going" }
+    correct: b
+    explanation: >-
+      "Used to" plus the base verb shows a regular habit in the past that no longer continues.
+
+  # style: odd one out / which is not
+  - id: 6a140000-3702-4000-8000-000000000020
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 3
+    stem: "Which of the following verb forms is NOT in a perfect tense?"
+    options:
+      - { id: a, text: "has gone" }
+      - { id: b, text: "had gone" }
+      - { id: c, text: "will have gone" }
+      - { id: d, text: "is going" }
+    correct: d
+    explanation: >-
+      "Is going" is the present continuous. The other three combine have, has or had with the past
+      participle and so are perfect tenses.
+
+  # style: application
+  - id: 6a140000-3702-4000-8000-000000000021
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 3
+    stem: "Choose the correct form. I ___ my keys, so can you help me find them?"
+    options:
+      - { id: a, text: "lose" }
+      - { id: b, text: "have lost" }
+      - { id: c, text: "was losing" }
+      - { id: d, text: "will lose" }
+    correct: b
+    explanation: >-
+      The loss is a past action whose result matters now, so the present perfect is used.
+
+  # style: application
+  - id: 6a140000-3702-4000-8000-000000000022
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 4
+    stem: "Choose the correct form. By next June, she ___ her degree."
+    options:
+      - { id: a, text: "will complete" }
+      - { id: b, text: "completes" }
+      - { id: c, text: "will have completed" }
+      - { id: d, text: "has completed" }
+    correct: c
+    explanation: >-
+      "By next June" names a future deadline before which the action will be finished, which needs the
+      future perfect.
+
+  # style: application
+  - id: 6a140000-3702-4000-8000-000000000023
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 4
+    stem: "Choose the correct form. While I ___ television, the lights went out."
+    options:
+      - { id: a, text: "watched" }
+      - { id: b, text: "was watching" }
+      - { id: c, text: "have watched" }
+      - { id: d, text: "am watching" }
+    correct: b
+    explanation: >-
+      A long action in progress was interrupted by a short one, so the long action takes the past
+      continuous.
+
+  # style: assertion and reason
+  - id: 6a140000-3702-4000-8000-000000000024
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 4
+    stem: "Assertion (A): \"I have seen him yesterday\" is an incorrect sentence.\nReason (R): The present perfect is not used with a definite past time such as yesterday."
+    options:
+      - { id: a, text: "Both A and R are true, and R explains A" }
+      - { id: b, text: "Both A and R are true, but R does not explain A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      With "yesterday" the simple past, "I saw him yesterday", is needed. R states the rule that makes A
+      true.
+
+  # style: application
+  - id: 6a140000-3702-4000-8000-000000000025
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 4
+    stem: "Choose the correct form. He ___ in Chennai for ten years before he moved to Madurai."
+    options:
+      - { id: a, text: "has lived" }
+      - { id: b, text: "lives" }
+      - { id: c, text: "had lived" }
+      - { id: d, text: "have lived" }
+    correct: c
+    explanation: >-
+      Two past events are compared, and the stay in Chennai ended before the move, so the past perfect is
+      used.
+
+  # style: statement
+  - id: 6a140000-3702-4000-8000-000000000026
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 4
+    stem: "Consider the statements.\n1. \"Hardly had he arrived when it started to rain\" is correct.\n2. \"Hardly he had arrived when it started to rain\" is correct.\nWhich of the statements is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      After "hardly" at the start of a sentence, the auxiliary comes first: "Hardly had he arrived".
+      Statement 2 keeps the normal word order and is wrong.
+
+  # style: application
+  - id: 6a140000-3702-4000-8000-000000000027
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 4
+    stem: "Which of the following is correct?"
+    options:
+      - { id: a, text: "She said that the earth moves round the sun." }
+      - { id: b, text: "She said that the earth had moved round the sun." }
+      - { id: c, text: "She said that the earth will move round the sun." }
+      - { id: d, text: "She said that the earth is moved round the sun." }
+    correct: a
+    explanation: >-
+      A universal truth keeps the present tense even when the reporting verb is in the past, so "moves" is
+      correct.
+
+  # style: application
+  - id: 6a140000-3702-4000-8000-000000000028
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 5
+    stem: "Choose the correct form. No sooner ___ the bell rung than the students rushed out."
+    options:
+      - { id: a, text: "has" }
+      - { id: b, text: "had" }
+      - { id: c, text: "have" }
+      - { id: d, text: "was" }
+    correct: b
+    explanation: >-
+      "No sooner" is followed by the past perfect and then "than", so "had" is the auxiliary.
+
+  # style: application
+  - id: 6a140000-3702-4000-8000-000000000029
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 5
+    stem: "Choose the correct form. It is high time you ___ for work."
+    options:
+      - { id: a, text: "leave" }
+      - { id: b, text: "will leave" }
+      - { id: c, text: "left" }
+      - { id: d, text: "have left" }
+    correct: c
+    explanation: >-
+      After "it is high time" the verb takes the past form, which here shows that the action is already
+      due.
+
+  # style: assertion and reason
+  - id: 6a140000-3702-4000-8000-000000000030
+    topic_id: e5c72008-2968-746f-8cac-0bb858cb4539
+    difficulty: 5
+    stem: "Assertion (A): \"The train leaves at 6 p.m. tomorrow\" uses the simple present for a future event.\nReason (R): The simple present can express a fixed timetable."
+    options:
+      - { id: a, text: "Both A and R are true, and R explains A" }
+      - { id: b, text: "Both A and R are true, but R does not explain A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      Fixed schedules are expressed in the simple present even for future time. R states that rule, so it
+      explains A.
+
+  # ---------------------------------------------------------------------------
+  # Topic 3: Grammar: active voice and passive voice
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-3703-4000-8000-000000000001
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 1
+    stem: "The passive voice is formed with which pattern?"
+    options:
+      - { id: a, text: "Subject + base verb" }
+      - { id: b, text: "A form of \"be\" + past participle" }
+      - { id: c, text: "\"Have\" + present participle" }
+      - { id: d, text: "\"Will\" + base verb only" }
+    correct: b
+    explanation: >-
+      The passive combines a form of be with the past participle of the main verb, for example "is
+      written" or "was built".
+
+  # style: direct fact
+  - id: 6a140000-3703-4000-8000-000000000002
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 1
+    stem: "Which of the following four sentences is written in the passive voice?"
+    options:
+      - { id: a, text: "The boy kicked the ball." }
+      - { id: b, text: "The ball was kicked by the boy." }
+      - { id: c, text: "The boy is kicking the ball." }
+      - { id: d, text: "The boy will kick the ball." }
+    correct: b
+    explanation: >-
+      Only option b has the subject receiving the action, with "was kicked" and an agent after "by". The
+      others have the boy as the doer.
+
+  # style: direct fact
+  - id: 6a140000-3703-4000-8000-000000000003
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 1
+    stem: "In an active sentence, the subject:"
+    options:
+      - { id: a, text: "receives the action" }
+      - { id: b, text: "performs the action" }
+      - { id: c, text: "is always a pronoun" }
+      - { id: d, text: "comes after the verb" }
+    correct: b
+    explanation: >-
+      In the active voice the subject is the doer. The subject that receives the action belongs to the
+      passive voice.
+
+  # style: direct fact
+  - id: 6a140000-3703-4000-8000-000000000004
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 1
+    stem: "What is the passive form of \"The cat chased the mouse\"?"
+    options:
+      - { id: a, text: "The mouse is chased by the cat." }
+      - { id: b, text: "The mouse chased the cat." }
+      - { id: c, text: "The mouse was chased by the cat." }
+      - { id: d, text: "The mouse had chased by the cat." }
+    correct: c
+    explanation: >-
+      The active verb is in the simple past, so the passive uses "was" plus the past participle. Option a
+      changes the tense.
+
+  # style: application
+  - id: 6a140000-3703-4000-8000-000000000005
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 2
+    stem: "Change to passive voice. She writes a letter."
+    options:
+      - { id: a, text: "A letter is written by her." }
+      - { id: b, text: "A letter was written by her." }
+      - { id: c, text: "A letter is being written by her." }
+      - { id: d, text: "A letter has written by her." }
+    correct: a
+    explanation: >-
+      The simple present active becomes is/am/are plus the past participle, so "is written".
+
+  # style: application
+  - id: 6a140000-3703-4000-8000-000000000006
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 2
+    stem: "Change to passive voice. They are building a bridge."
+    options:
+      - { id: a, text: "A bridge is built by them." }
+      - { id: b, text: "A bridge is being built by them." }
+      - { id: c, text: "A bridge was being built by them." }
+      - { id: d, text: "A bridge has been built by them." }
+    correct: b
+    explanation: >-
+      The present continuous passive uses "is being" plus the past participle.
+
+  # style: application
+  - id: 6a140000-3703-4000-8000-000000000007
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 2
+    stem: "Change to active voice. The work has been completed by him."
+    options:
+      - { id: a, text: "He completed the work." }
+      - { id: b, text: "He is completing the work." }
+      - { id: c, text: "He had completed the work." }
+      - { id: d, text: "He has completed the work." }
+    correct: d
+    explanation: >-
+      The present perfect passive "has been completed" corresponds to the active "has completed".
+
+  # style: application
+  - id: 6a140000-3703-4000-8000-000000000008
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 2
+    stem: "Change to passive voice. Ravi will sing a song."
+    options:
+      - { id: a, text: "A song will be sung by Ravi." }
+      - { id: b, text: "A song would sing by Ravi." }
+      - { id: c, text: "A song is sung by Ravi." }
+      - { id: d, text: "A song will sing by Ravi." }
+    correct: a
+    explanation: >-
+      The simple future active becomes "will be" plus the past participle. The past participle of sing is
+      sung.
+
+  # style: application
+  - id: 6a140000-3703-4000-8000-000000000009
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 2
+    stem: "Change to passive voice. The teacher praised the student."
+    options:
+      - { id: a, text: "The student praised the teacher." }
+      - { id: b, text: "The student is praised by the teacher." }
+      - { id: c, text: "The student has been praised by the teacher." }
+      - { id: d, text: "The student was praised by the teacher." }
+    correct: d
+    explanation: >-
+      The active verb is in the simple past, so the passive is "was praised". Option a reverses the roles.
+
+  # style: odd one out / which is not
+  - id: 6a140000-3703-4000-8000-000000000010
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 2
+    stem: "Which of the following sentences cannot be changed into the passive voice?"
+    options:
+      - { id: a, text: "She reads a book." }
+      - { id: b, text: "He sings a song." }
+      - { id: c, text: "The baby sleeps soundly." }
+      - { id: d, text: "They built a house." }
+    correct: c
+    explanation: >-
+      "Sleeps" is an intransitive verb and has no object, so there is nothing to become the subject of a
+      passive sentence.
+
+  # style: direct fact
+  - id: 6a140000-3703-4000-8000-000000000011
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 2
+    stem: "In \"The window was broken by the boy\", what is the agent?"
+    options:
+      - { id: a, text: "The window" }
+      - { id: b, text: "The boy" }
+      - { id: c, text: "Was broken" }
+      - { id: d, text: "By" }
+    correct: b
+    explanation: >-
+      The agent is the doer of the action, here the boy. "By" only introduces the agent.
+
+  # style: application
+  - id: 6a140000-3703-4000-8000-000000000012
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 2
+    stem: "Change to passive voice. He has finished the work."
+    options:
+      - { id: a, text: "The work was finished by him." }
+      - { id: b, text: "The work is finished by him." }
+      - { id: c, text: "The work has been finished by him." }
+      - { id: d, text: "The work had been finished by him." }
+    correct: c
+    explanation: >-
+      Present perfect active becomes "has been" plus the past participle.
+
+  # style: application
+  - id: 6a140000-3703-4000-8000-000000000013
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 3
+    stem: "Change to passive voice. Open the door."
+    options:
+      - { id: a, text: "Let the door be opened." }
+      - { id: b, text: "The door is opened." }
+      - { id: c, text: "The door was opened by you." }
+      - { id: d, text: "The door has opened." }
+    correct: a
+    explanation: >-
+      An order in the passive uses "Let" with "be" and the past participle.
+
+  # style: application
+  - id: 6a140000-3703-4000-8000-000000000014
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 3
+    stem: "Change to passive voice. Who wrote this poem?"
+    options:
+      - { id: a, text: "Who was this poem written?" }
+      - { id: b, text: "By whom was this poem written?" }
+      - { id: c, text: "Whom did write this poem?" }
+      - { id: d, text: "By who this poem was written?" }
+    correct: b
+    explanation: >-
+      "Who" as subject becomes "by whom" in the passive, and the auxiliary comes before the new subject.
+
+  # style: application
+  - id: 6a140000-3703-4000-8000-000000000015
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 3
+    stem: "Change to passive voice. Did she call you?"
+    options:
+      - { id: a, text: "Were you called by her?" }
+      - { id: b, text: "Was you called by her?" }
+      - { id: c, text: "Did you called by her?" }
+      - { id: d, text: "Are you called by her?" }
+    correct: a
+    explanation: >-
+      The simple past question becomes "Were you called by her?" because "you" takes "were".
+
+  # style: match the following
+  - id: 6a140000-3703-4000-8000-000000000016
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 3
+    stem: "Match the tense with its passive pattern. A. Simple past  B. Present continuous  C. Present perfect  D. Simple future. 1. has/have been + past participle  2. will be + past participle  3. was/were + past participle  4. is/am/are being + past participle"
+    options:
+      - { id: a, text: "A-3, B-4, C-1, D-2" }
+      - { id: b, text: "A-3, B-1, C-4, D-2" }
+      - { id: c, text: "A-4, B-3, C-1, D-2" }
+      - { id: d, text: "A-3, B-4, C-2, D-1" }
+    correct: a
+    explanation: >-
+      Simple past uses was or were, present continuous uses is or are being, present perfect uses has or
+      have been and simple future uses will be.
+
+  # style: statement
+  - id: 6a140000-3703-4000-8000-000000000017
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 3
+    stem: "Consider the statements.\n1. Only transitive verbs can be put in the passive voice.\n2. The doer of the action in a passive sentence is introduced by \"by\".\nWhich of the statements is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both statements are correct. A verb needs an object to have a passive, and the agent is introduced
+      by "by".
+
+  # style: application
+  - id: 6a140000-3703-4000-8000-000000000018
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 3
+    stem: "Change to passive voice. The committee elected him president."
+    options:
+      - { id: a, text: "He elected the committee president." }
+      - { id: b, text: "He is elected president by the committee." }
+      - { id: c, text: "He was elected president by the committee." }
+      - { id: d, text: "He has been elected president by the committee." }
+    correct: c
+    explanation: >-
+      The active verb is in the simple past, and the pronoun "him" changes to "he" as the new subject,
+      giving "He was elected president by the committee".
+
+  # style: application
+  - id: 6a140000-3703-4000-8000-000000000019
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 3
+    stem: "Change to passive voice. People speak English all over the world."
+    options:
+      - { id: a, text: "English is spoken all over the world." }
+      - { id: b, text: "English was spoken all over the world." }
+      - { id: c, text: "English speaks all over the world." }
+      - { id: d, text: "English is being spoken by the world." }
+    correct: a
+    explanation: >-
+      "People" is a general doer, so the agent is dropped. The simple present gives "is spoken".
+
+  # style: odd one out / which is not
+  - id: 6a140000-3703-4000-8000-000000000020
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 3
+    stem: "Which of the following sentences is NOT in the passive voice?"
+    options:
+      - { id: a, text: "The letter was posted yesterday." }
+      - { id: b, text: "The cake has been eaten." }
+      - { id: c, text: "The boy is playing in the yard." }
+      - { id: d, text: "The song will be sung by her." }
+    correct: c
+    explanation: >-
+      "Is playing" is the present continuous active. The other three use a form of be with a past
+      participle.
+
+  # style: application
+  - id: 6a140000-3703-4000-8000-000000000021
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 3
+    stem: "Change to passive voice. They will have finished the work by noon."
+    options:
+      - { id: a, text: "The work will have been finished by them by noon." }
+      - { id: b, text: "The work will be finished by them by noon." }
+      - { id: c, text: "The work would have finished by them by noon." }
+      - { id: d, text: "The work has been finished by them by noon." }
+    correct: a
+    explanation: >-
+      Future perfect active becomes "will have been" plus the past participle.
+
+  # style: application
+  - id: 6a140000-3703-4000-8000-000000000022
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 4
+    stem: "Change to passive voice. The manager is going to announce the results."
+    options:
+      - { id: a, text: "The results are going to announce by the manager." }
+      - { id: b, text: "The results were going to be announced by the manager." }
+      - { id: c, text: "The results are going to be announced by the manager." }
+      - { id: d, text: "The results will announce by the manager." }
+    correct: c
+    explanation: >-
+      "Is going to" is kept in the passive as "are going to be" with the past participle. The subject
+      "results" is plural.
+
+  # style: application
+  - id: 6a140000-3703-4000-8000-000000000023
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 4
+    stem: "Change to passive voice. She gave me a book."
+    options:
+      - { id: a, text: "I was gave a book by her." }
+      - { id: b, text: "I was given a book by her." }
+      - { id: c, text: "A book gave me by her." }
+      - { id: d, text: "I gave a book by her." }
+    correct: b
+    explanation: >-
+      With two objects, either can become the subject. Making "me" the subject gives "I was given a book
+      by her", with the past participle given.
+
+  # style: assertion and reason
+  - id: 6a140000-3703-4000-8000-000000000024
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 4
+    stem: "Assertion (A): \"The house was built by him\" is a passive sentence.\nReason (R): In the passive voice the object of the active sentence becomes the subject."
+    options:
+      - { id: a, text: "Both A and R are true, and R explains A" }
+      - { id: b, text: "Both A and R are true, but R does not explain A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      Here the house, the object of "He built the house", has become the subject. R states the rule, so it
+      explains A.
+
+  # style: application
+  - id: 6a140000-3703-4000-8000-000000000025
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 4
+    stem: "Change to passive voice. Why did they cancel the match?"
+    options:
+      - { id: a, text: "Why was the match cancelled by them?" }
+      - { id: b, text: "Why did the match cancelled by them?" }
+      - { id: c, text: "Why the match was cancelled by them?" }
+      - { id: d, text: "Why is the match cancelled by them?" }
+    correct: a
+    explanation: >-
+      The simple past question takes "was" with the new singular subject "the match" and the past
+      participle "cancelled".
+
+  # style: statement
+  - id: 6a140000-3703-4000-8000-000000000026
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 4
+    stem: "Consider the statements.\n1. In \"Ram is liked by everyone\", the verb \"is liked\" is in the passive voice.\n2. \"The tree fell\" can be changed to the passive voice.\nWhich of the statements is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is correct. "Fell" is intransitive and takes no object, so statement 2 is wrong.
+
+  # style: application
+  - id: 6a140000-3703-4000-8000-000000000027
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 4
+    stem: "Change to passive voice. He made her angry."
+    options:
+      - { id: a, text: "She was made angry by him." }
+      - { id: b, text: "She is made angry by him." }
+      - { id: c, text: "She has been made angry by him." }
+      - { id: d, text: "He was made angry by her." }
+    correct: a
+    explanation: >-
+      The simple past active becomes "was made" and the pronoun "her" changes to "she" as the subject.
+
+  # style: application
+  - id: 6a140000-3703-4000-8000-000000000028
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 5
+    stem: "Change to active voice. I was taught English by him."
+    options:
+      - { id: a, text: "He taught English me." }
+      - { id: b, text: "He teaches me English." }
+      - { id: c, text: "He was teaching me English." }
+      - { id: d, text: "He taught me English." }
+    correct: d
+    explanation: >-
+      The passive "was taught" corresponds to the simple past "taught", and the subject "I" becomes the
+      object "me".
+
+  # style: application
+  - id: 6a140000-3703-4000-8000-000000000029
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 5
+    stem: "Choose the best passive form. Someone has stolen my wallet."
+    options:
+      - { id: a, text: "My wallet is stolen by someone." }
+      - { id: b, text: "My wallet had been stolen by someone." }
+      - { id: c, text: "My wallet has been stolen." }
+      - { id: d, text: "My wallet was stolen by someone has." }
+    correct: c
+    explanation: >-
+      The present perfect gives "has been stolen". The agent "someone" is unknown, so it is dropped.
+
+  # style: assertion and reason
+  - id: 6a140000-3703-4000-8000-000000000030
+    topic_id: 9aee64e9-9ecf-76ec-8631-543dafbed66b
+    difficulty: 5
+    stem: "Assertion (A): The passive voice is often used when the doer is unknown or unimportant.\nReason (R): In \"The shop was robbed last night\" the doer is not stated."
+    options:
+      - { id: a, text: "Both A and R are true, and R explains A" }
+      - { id: b, text: "Both A and R are true, but R does not explain A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      The sentence names no robber because the doer is unknown. R gives a real example that supports A and
+      so explains it.
+
+  # ---------------------------------------------------------------------------
+  # Topic 4: Grammar: types of sentences and their transformation
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-3704-4000-8000-000000000001
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 1
+    stem: "A sentence that asks a question is called:"
+    options:
+      - { id: a, text: "assertive" }
+      - { id: b, text: "interrogative" }
+      - { id: c, text: "imperative" }
+      - { id: d, text: "optative" }
+    correct: b
+    explanation: >-
+      An interrogative sentence asks a question and ends with a question mark.
+
+  # style: direct fact
+  - id: 6a140000-3704-4000-8000-000000000002
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 1
+    stem: "\"What a beautiful garden!\" is which kind of sentence?"
+    options:
+      - { id: a, text: "Assertive" }
+      - { id: b, text: "Interrogative" }
+      - { id: c, text: "Exclamatory" }
+      - { id: d, text: "Imperative" }
+    correct: c
+    explanation: >-
+      It expresses strong feeling and ends with an exclamation mark, so it is exclamatory.
+
+  # style: direct fact
+  - id: 6a140000-3704-4000-8000-000000000003
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 1
+    stem: "\"Close the door.\" is which kind of sentence?"
+    options:
+      - { id: a, text: "Optative" }
+      - { id: b, text: "Imperative" }
+      - { id: c, text: "Interrogative" }
+      - { id: d, text: "Assertive" }
+    correct: b
+    explanation: >-
+      It gives a command, with an understood "you" as subject, so it is imperative.
+
+  # style: direct fact
+  - id: 6a140000-3704-4000-8000-000000000004
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 1
+    stem: "\"May God bless you!\" expresses a wish. It is therefore:"
+    options:
+      - { id: a, text: "exclamatory" }
+      - { id: b, text: "imperative" }
+      - { id: c, text: "optative" }
+      - { id: d, text: "assertive" }
+    correct: c
+    explanation: >-
+      A sentence that expresses a wish or prayer is optative.
+
+  # style: direct fact
+  - id: 6a140000-3704-4000-8000-000000000005
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 2
+    stem: "\"The sun rises in the east.\" is which kind of sentence?"
+    options:
+      - { id: a, text: "Interrogative" }
+      - { id: b, text: "Assertive" }
+      - { id: c, text: "Imperative" }
+      - { id: d, text: "Exclamatory" }
+    correct: b
+    explanation: >-
+      It states a fact, so it is assertive (also called declarative).
+
+  # style: application
+  - id: 6a140000-3704-4000-8000-000000000006
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 2
+    stem: "Change to the interrogative form. You are going to school."
+    options:
+      - { id: a, text: "You are going to school?" }
+      - { id: b, text: "Are you going to school?" }
+      - { id: c, text: "Do you going to school?" }
+      - { id: d, text: "Going you are to school?" }
+    correct: b
+    explanation: >-
+      The auxiliary "are" moves in front of the subject to make the question "Are you going to school?".
+
+  # style: application
+  - id: 6a140000-3704-4000-8000-000000000007
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 2
+    stem: "Change to the assertive form. What a pleasant day it is!"
+    options:
+      - { id: a, text: "It is a very pleasant day." }
+      - { id: b, text: "Is it a pleasant day?" }
+      - { id: c, text: "What pleasant day is it." }
+      - { id: d, text: "It was a pleasant day." }
+    correct: a
+    explanation: >-
+      An exclamation with "What" becomes a statement with "very", and the tense stays the same.
+
+  # style: application
+  - id: 6a140000-3704-4000-8000-000000000008
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 2
+    stem: "Which of the following is an imperative sentence?"
+    options:
+      - { id: a, text: "Where is the library?" }
+      - { id: b, text: "Please sit down." }
+      - { id: c, text: "How tall he is!" }
+      - { id: d, text: "She sits on the bench." }
+    correct: b
+    explanation: >-
+      "Please sit down" is a polite request, which is a form of imperative.
+
+  # style: application
+  - id: 6a140000-3704-4000-8000-000000000009
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 2
+    stem: "Which of the following is an interrogative sentence?"
+    options:
+      - { id: a, text: "Where do you live?" }
+      - { id: b, text: "Tell me where you live." }
+      - { id: c, text: "What a lovely place!" }
+      - { id: d, text: "I live in Madurai." }
+    correct: a
+    explanation: >-
+      Only option a asks a question and uses the question form with the auxiliary "do".
+
+  # style: direct fact
+  - id: 6a140000-3704-4000-8000-000000000010
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 2
+    stem: "Which punctuation mark ends an exclamatory sentence?"
+    options:
+      - { id: a, text: "Full stop" }
+      - { id: b, text: "Comma" }
+      - { id: c, text: "Question mark" }
+      - { id: d, text: "Exclamation mark" }
+    correct: d
+    explanation: >-
+      An exclamatory sentence shows strong feeling and ends with an exclamation mark.
+
+  # style: application
+  - id: 6a140000-3704-4000-8000-000000000011
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 2
+    stem: "Change to the exclamatory form. It is a very hot day."
+    options:
+      - { id: a, text: "How hot day it is!" }
+      - { id: b, text: "What hot a day it is!" }
+      - { id: c, text: "What a hot day it is!" }
+      - { id: d, text: "Is it a hot day!" }
+    correct: c
+    explanation: >-
+      With a noun phrase, the exclamation uses "What a" plus the adjective and noun, then the subject and
+      verb.
+
+  # style: direct fact
+  - id: 6a140000-3704-4000-8000-000000000012
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 2
+    stem: "\"Do not make noise.\" is which kind of sentence?"
+    options:
+      - { id: a, text: "Imperative" }
+      - { id: b, text: "Interrogative" }
+      - { id: c, text: "Optative" }
+      - { id: d, text: "Assertive" }
+    correct: a
+    explanation: >-
+      A negative command is still imperative. It begins with "Do not" and has an understood "you".
+
+  # style: application
+  - id: 6a140000-3704-4000-8000-000000000013
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 3
+    stem: "Rewrite using \"too\". He is so weak that he cannot walk."
+    options:
+      - { id: a, text: "He is too weak to walk." }
+      - { id: b, text: "He is too weak that he walks." }
+      - { id: c, text: "He is too weak not to walk." }
+      - { id: d, text: "He is too weak for walk." }
+    correct: a
+    explanation: >-
+      "So...that...cannot" becomes "too...to". The word "not" is not used because "too" already gives the
+      negative sense.
+
+  # style: application
+  - id: 6a140000-3704-4000-8000-000000000014
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 3
+    stem: "Rewrite using \"so...that\". He is too tired to walk."
+    options:
+      - { id: a, text: "He is so tired that he can walk." }
+      - { id: b, text: "He is so tired that he cannot walk." }
+      - { id: c, text: "He is very tired to walk." }
+      - { id: d, text: "He is tired so that he cannot walk." }
+    correct: b
+    explanation: >-
+      "Too...to" has a negative meaning, so the "so...that" form needs "cannot".
+
+  # style: application
+  - id: 6a140000-3704-4000-8000-000000000015
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 3
+    stem: "Choose the sentence with the same meaning. Only God can help us."
+    options:
+      - { id: a, text: "Only God cannot help us." }
+      - { id: b, text: "God can help none of us." }
+      - { id: c, text: "None but God can help us." }
+      - { id: d, text: "No God can help us." }
+    correct: c
+    explanation: >-
+      "None but" means "nobody except", which matches "only". The other options change the meaning.
+
+  # style: application
+  - id: 6a140000-3704-4000-8000-000000000016
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 3
+    stem: "Choose the sentence with the same meaning. No one can deny this truth."
+    options:
+      - { id: a, text: "Everyone must accept this truth." }
+      - { id: b, text: "Everyone may deny this truth." }
+      - { id: c, text: "Some may accept this truth." }
+      - { id: d, text: "No one can accept this truth." }
+    correct: a
+    explanation: >-
+      If no one can deny a truth, then everyone must accept it. Options c and d change the meaning.
+
+  # style: match the following
+  - id: 6a140000-3704-4000-8000-000000000017
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 3
+    stem: "Match the sentences with their kinds. A. How cold it is!  B. Do your work.  C. He plays well.  D. Will you come? 1. Imperative  2. Interrogative  3. Exclamatory  4. Assertive"
+    options:
+      - { id: a, text: "A-3, B-1, C-2, D-4" }
+      - { id: b, text: "A-3, B-1, C-4, D-2" }
+      - { id: c, text: "A-1, B-3, C-4, D-2" }
+      - { id: d, text: "A-3, B-4, C-1, D-2" }
+    correct: b
+    explanation: >-
+      How cold it is is exclamatory, Do your work is imperative, He plays well is assertive and Will you
+      come is interrogative.
+
+  # style: application
+  - id: 6a140000-3704-4000-8000-000000000018
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 3
+    stem: "Choose the sentence with the same meaning. As soon as he came, I left."
+    options:
+      - { id: a, text: "Hardly he had come than I left." }
+      - { id: b, text: "No sooner he came than I left." }
+      - { id: c, text: "No sooner had he come than I left." }
+      - { id: d, text: "Hardly had he come than I left." }
+    correct: c
+    explanation: >-
+      "No sooner" takes the auxiliary first and then "than". With "hardly" the joining word is "when", so
+      option d is wrong.
+
+  # style: application
+  - id: 6a140000-3704-4000-8000-000000000019
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 3
+    stem: "Change to the interrogative form. Nobody can deny it."
+    options:
+      - { id: a, text: "Who can deny it?" }
+      - { id: b, text: "Can nobody deny it?" }
+      - { id: c, text: "Who cannot deny it?" }
+      - { id: d, text: "Can anybody not deny it?" }
+    correct: a
+    explanation: >-
+      A statement with "nobody" can be turned into a rhetorical question with "who" which carries the same
+      meaning.
+
+  # style: statement
+  - id: 6a140000-3704-4000-8000-000000000020
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 3
+    stem: "Consider the statements.\n1. An optative sentence expresses a wish.\n2. An imperative sentence usually has no stated subject.\nWhich of the statements is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both are correct. Optative sentences express wishes or prayers, and imperatives leave out the
+      understood "you".
+
+  # style: odd one out / which is not
+  - id: 6a140000-3704-4000-8000-000000000021
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 3
+    stem: "Which of the following is NOT a kind of sentence classified by purpose?"
+    options:
+      - { id: a, text: "Assertive" }
+      - { id: b, text: "Interrogative" }
+      - { id: c, text: "Compound" }
+      - { id: d, text: "Imperative" }
+    correct: c
+    explanation: >-
+      "Compound" describes the structure of a sentence. Assertive, interrogative and imperative describe
+      its purpose.
+
+  # style: application
+  - id: 6a140000-3704-4000-8000-000000000022
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 4
+    stem: "Change to the exclamatory form. She is very clever."
+    options:
+      - { id: a, text: "What a clever she is!" }
+      - { id: b, text: "How clever she is!" }
+      - { id: c, text: "How she is clever!" }
+      - { id: d, text: "What clever she is!" }
+    correct: b
+    explanation: >-
+      "How" goes before an adjective, and the subject and verb follow. "What" would need a noun.
+
+  # style: application
+  - id: 6a140000-3704-4000-8000-000000000023
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 4
+    stem: "Choose the sentence with the same meaning. He is the best player in the team."
+    options:
+      - { id: a, text: "No other player in the team is as good as he." }
+      - { id: b, text: "He is not a good player in the team." }
+      - { id: c, text: "Every player in the team is as good as he." }
+      - { id: d, text: "No player in the team is good." }
+    correct: a
+    explanation: >-
+      "The best" means no one else is better, which gives "No other...as good as". Options c and d change
+      the meaning.
+
+  # style: assertion and reason
+  - id: 6a140000-3704-4000-8000-000000000024
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 4
+    stem: "Assertion (A): \"Open the window, please\" is an imperative sentence.\nReason (R): Imperative sentences can express requests as well as commands."
+    options:
+      - { id: a, text: "Both A and R are true, and R explains A" }
+      - { id: b, text: "Both A and R are true, but R does not explain A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      The word "please" softens a command into a request but the sentence stays imperative. R states why A
+      is true.
+
+  # style: application
+  - id: 6a140000-3704-4000-8000-000000000025
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 4
+    stem: "Rewrite using \"too\". The tea is so hot that I cannot drink it."
+    options:
+      - { id: a, text: "The tea is too hot to drink it." }
+      - { id: b, text: "The tea is too hot for me to drink." }
+      - { id: c, text: "The tea is too hot that I drink." }
+      - { id: d, text: "The tea is very hot to drink." }
+    correct: b
+    explanation: >-
+      In "too...to" the object "it" is dropped and the doer is shown with "for me".
+
+  # style: statement
+  - id: 6a140000-3704-4000-8000-000000000026
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 4
+    stem: "Consider the statements.\n1. \"Let us go\" is an imperative sentence.\n2. \"Let us go\" can only be addressed to one person.\nWhich of the statements is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      "Let us go" is imperative, so statement 1 is correct. It includes the speaker and the others, so it
+      is addressed to a group and statement 2 is wrong.
+
+  # style: application
+  - id: 6a140000-3704-4000-8000-000000000027
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 4
+    stem: "Choose the negative sentence with the same meaning. Everyone applauded the speech."
+    options:
+      - { id: a, text: "No one applauded the speech." }
+      - { id: b, text: "No one failed to applaud the speech." }
+      - { id: c, text: "Someone applauded the speech." }
+      - { id: d, text: "Everyone did not applaud the speech." }
+    correct: b
+    explanation: >-
+      "No one failed to applaud" keeps the meaning. Option d is ambiguous and weakens the sentence.
+
+  # style: application
+  - id: 6a140000-3704-4000-8000-000000000028
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 5
+    stem: "Change to the assertive form. Alas! I have lost my purse."
+    options:
+      - { id: a, text: "I am very sorry that I have lost my purse." }
+      - { id: b, text: "I am happy that I lost my purse." }
+      - { id: c, text: "Alas, I lost my purse." }
+      - { id: d, text: "I was sorry to have lost purse." }
+    correct: a
+    explanation: >-
+      "Alas" expresses sorrow, so the assertive form states the sorrow directly and keeps the present
+      perfect tense.
+
+  # style: application
+  - id: 6a140000-3704-4000-8000-000000000029
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 5
+    stem: "Rewrite using \"not only...but also\". He is intelligent and hardworking."
+    options:
+      - { id: a, text: "He is not only intelligent also hardworking." }
+      - { id: b, text: "Not only he is intelligent but also hardworking." }
+      - { id: c, text: "He is not only intelligent but also hardworking." }
+      - { id: d, text: "He not only is intelligent but also is hardworking." }
+    correct: c
+    explanation: >-
+      The pair "not only...but also" must join two matching parts, here two adjectives, placed right after
+      the verb.
+
+  # style: assertion and reason
+  - id: 6a140000-3704-4000-8000-000000000030
+    topic_id: a46373bb-da10-7a40-8431-6a7c9b0db760
+    difficulty: 5
+    stem: "Assertion (A): \"What a beautiful painting!\" and \"How beautiful the painting is!\" are both exclamatory.\nReason (R): An exclamation can begin with \"What\" before a noun phrase or with \"How\" before an adjective."
+    options:
+      - { id: a, text: "Both A and R are true, and R explains A" }
+      - { id: b, text: "Both A and R are true, but R does not explain A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      Both sentences show strong feeling with the two common exclamatory patterns. R explains why both are
+      correct.
+
+  # ---------------------------------------------------------------------------
+  # Topic 5: Grammar: main and auxiliary verbs, regular and irregular verbs, infinitives, gerunds and participles
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-3705-4000-8000-000000000001
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 1
+    stem: "In the sentence \"She is reading a book\", the auxiliary verb is:"
+    options:
+      - { id: a, text: "She" }
+      - { id: b, text: "is" }
+      - { id: c, text: "reading" }
+      - { id: d, text: "book" }
+    correct: b
+    explanation: >-
+      "Is" helps the main verb "reading" form the present continuous. "Reading" is the main verb.
+
+  # style: direct fact
+  - id: 6a140000-3705-4000-8000-000000000002
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 1
+    stem: "What is the simple past tense of the verb \"go\"?"
+    options:
+      - { id: a, text: "goed" }
+      - { id: b, text: "gone" }
+      - { id: c, text: "went" }
+      - { id: d, text: "going" }
+    correct: c
+    explanation: >-
+      "Went" is the simple past of the irregular verb go. "Gone" is the past participle.
+
+  # style: direct fact
+  - id: 6a140000-3705-4000-8000-000000000003
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 1
+    stem: "A verb form such as \"to eat\", with \"to\" before the base verb, is called a(n):"
+    options:
+      - { id: a, text: "gerund" }
+      - { id: b, text: "infinitive" }
+      - { id: c, text: "present participle" }
+      - { id: d, text: "modal" }
+    correct: b
+    explanation: >-
+      The form "to" plus the base verb is the infinitive.
+
+  # style: direct fact
+  - id: 6a140000-3705-4000-8000-000000000004
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 1
+    stem: "Which of the following is a modal auxiliary verb?"
+    options:
+      - { id: a, text: "run" }
+      - { id: b, text: "can" }
+      - { id: c, text: "happy" }
+      - { id: d, text: "table" }
+    correct: b
+    explanation: >-
+      "Can" is a modal verb that expresses ability. The others are a verb that is not a modal, an
+      adjective and a noun.
+
+  # style: direct fact
+  - id: 6a140000-3705-4000-8000-000000000005
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 2
+    stem: "What is the past participle of the verb \"break\"?"
+    options:
+      - { id: a, text: "broke" }
+      - { id: b, text: "breaked" }
+      - { id: c, text: "breaking" }
+      - { id: d, text: "broken" }
+    correct: d
+    explanation: >-
+      The three forms are break, broke, broken. "Broke" is the simple past, and "broken" is the past
+      participle.
+
+  # style: direct fact
+  - id: 6a140000-3705-4000-8000-000000000006
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 2
+    stem: "In \"Swimming is good exercise\", the word \"Swimming\" is a:"
+    options:
+      - { id: a, text: "gerund" }
+      - { id: b, text: "present participle" }
+      - { id: c, text: "infinitive" }
+      - { id: d, text: "past participle" }
+    correct: a
+    explanation: >-
+      The -ing word works as a noun and is the subject of the sentence, so it is a gerund.
+
+  # style: direct fact
+  - id: 6a140000-3705-4000-8000-000000000007
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 2
+    stem: "Which of the following is a regular verb?"
+    options:
+      - { id: a, text: "go" }
+      - { id: b, text: "see" }
+      - { id: c, text: "walk" }
+      - { id: d, text: "take" }
+    correct: c
+    explanation: >-
+      "Walk" forms its past tense and participle by adding -ed. Go, see and take are irregular.
+
+  # style: direct fact
+  - id: 6a140000-3705-4000-8000-000000000008
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 2
+    stem: "Which of the following is an irregular verb?"
+    options:
+      - { id: a, text: "play" }
+      - { id: b, text: "cook" }
+      - { id: c, text: "jump" }
+      - { id: d, text: "begin" }
+    correct: d
+    explanation: >-
+      "Begin" changes to began and begun. Play, cook and jump simply add -ed.
+
+  # style: direct fact
+  - id: 6a140000-3705-4000-8000-000000000009
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 2
+    stem: "In \"She likes to dance\", the phrase \"to dance\" is an:"
+    options:
+      - { id: a, text: "gerund" }
+      - { id: b, text: "infinitive" }
+      - { id: c, text: "participle" }
+      - { id: d, text: "auxiliary" }
+    correct: b
+    explanation: >-
+      "To" with the base verb is an infinitive, here the object of "likes".
+
+  # style: direct fact
+  - id: 6a140000-3705-4000-8000-000000000010
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 2
+    stem: "In \"Do you know him?\", the word \"Do\" is a(n):"
+    options:
+      - { id: a, text: "main verb" }
+      - { id: b, text: "modal verb" }
+      - { id: c, text: "auxiliary verb" }
+      - { id: d, text: "gerund" }
+    correct: c
+    explanation: >-
+      "Do" helps to make the question and carries no meaning of its own here. "Know" is the main verb.
+
+  # style: direct fact
+  - id: 6a140000-3705-4000-8000-000000000011
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 2
+    stem: "What are the past tense and past participle of the verb \"cut\"?"
+    options:
+      - { id: a, text: "cut, cut" }
+      - { id: b, text: "cut, cutted" }
+      - { id: c, text: "cutted, cut" }
+      - { id: d, text: "cutted, cutted" }
+    correct: a
+    explanation: >-
+      Cut keeps the same form in all three places: cut, cut, cut.
+
+  # style: direct fact
+  - id: 6a140000-3705-4000-8000-000000000012
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 2
+    stem: "In \"Running water is clean\", the word \"Running\" is a:"
+    options:
+      - { id: a, text: "gerund" }
+      - { id: b, text: "present participle" }
+      - { id: c, text: "infinitive" }
+      - { id: d, text: "past participle" }
+    correct: b
+    explanation: >-
+      "Running" describes the noun "water", so it works as an adjective and is a present participle.
+
+  # style: application
+  - id: 6a140000-3705-4000-8000-000000000013
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 3
+    stem: "Choose the correct form. He is fond of ___ cricket."
+    options:
+      - { id: a, text: "play" }
+      - { id: b, text: "to play" }
+      - { id: c, text: "played" }
+      - { id: d, text: "playing" }
+    correct: d
+    explanation: >-
+      "Fond of" is a preposition, so it is followed by a gerund, "playing".
+
+  # style: application
+  - id: 6a140000-3705-4000-8000-000000000014
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 3
+    stem: "Choose the correct form. She enjoys ___ novels."
+    options:
+      - { id: a, text: "to read" }
+      - { id: b, text: "reading" }
+      - { id: c, text: "read" }
+      - { id: d, text: "to reading" }
+    correct: b
+    explanation: >-
+      "Enjoy" is followed by a gerund.
+
+  # style: application
+  - id: 6a140000-3705-4000-8000-000000000015
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 3
+    stem: "Choose the correct form. I want ___ a doctor."
+    options:
+      - { id: a, text: "become" }
+      - { id: b, text: "becoming" }
+      - { id: c, text: "to become" }
+      - { id: d, text: "became" }
+    correct: c
+    explanation: >-
+      "Want" is followed by an infinitive, "to become".
+
+  # style: application
+  - id: 6a140000-3705-4000-8000-000000000016
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 3
+    stem: "Choose the correct form. His jokes made me ___."
+    options:
+      - { id: a, text: "laugh" }
+      - { id: b, text: "to laugh" }
+      - { id: c, text: "laughing" }
+      - { id: d, text: "laughed" }
+    correct: a
+    explanation: >-
+      "Make" takes a bare infinitive, so "to" is dropped.
+
+  # style: match the following
+  - id: 6a140000-3705-4000-8000-000000000017
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 3
+    stem: "Match the forms with their names. A. to write  B. Writing (as in \"Writing is fun\")  C. written  D. writing (as in \"the writing boy\"). 1. Gerund  2. Past participle  3. Infinitive  4. Present participle"
+    options:
+      - { id: a, text: "A-3, B-4, C-2, D-1" }
+      - { id: b, text: "A-3, B-1, C-2, D-4" }
+      - { id: c, text: "A-1, B-3, C-2, D-4" }
+      - { id: d, text: "A-3, B-1, C-4, D-2" }
+    correct: b
+    explanation: >-
+      To write is an infinitive. Writing as a noun is a gerund. Written is a past participle. Writing as
+      an adjective is a present participle.
+
+  # style: statement
+  - id: 6a140000-3705-4000-8000-000000000018
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 3
+    stem: "Consider the statements.\n1. \"Must\" is a modal verb.\n2. A modal verb takes -s in the third person singular.\nWhich of the statements is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Must is a modal, so statement 1 is correct. Modals do not take -s, as in "She can sing", so
+      statement 2 is wrong.
+
+  # style: application
+  - id: 6a140000-3705-4000-8000-000000000019
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 3
+    stem: "Choose the correct form. She can ___ very well."
+    options:
+      - { id: a, text: "sings" }
+      - { id: b, text: "sing" }
+      - { id: c, text: "singing" }
+      - { id: d, text: "to sing" }
+    correct: b
+    explanation: >-
+      A modal is followed by the base form of the verb, with no -s and no "to".
+
+  # style: odd one out / which is not
+  - id: 6a140000-3705-4000-8000-000000000020
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 3
+    stem: "Which of the following is NOT a modal verb?"
+    options:
+      - { id: a, text: "can" }
+      - { id: b, text: "may" }
+      - { id: c, text: "must" }
+      - { id: d, text: "drive" }
+    correct: d
+    explanation: >-
+      Can, may and must are modals. "Drive" is a main verb.
+
+  # style: application
+  - id: 6a140000-3705-4000-8000-000000000021
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 3
+    stem: "Choose the correct form. You had better ___ a doctor."
+    options:
+      - { id: a, text: "seeing" }
+      - { id: b, text: "to see" }
+      - { id: c, text: "saw" }
+      - { id: d, text: "see" }
+    correct: d
+    explanation: >-
+      "Had better" is followed by a bare infinitive.
+
+  # style: application
+  - id: 6a140000-3705-4000-8000-000000000022
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 4
+    stem: "Choose the correct form. He avoided ___ the question."
+    options:
+      - { id: a, text: "to answer" }
+      - { id: b, text: "answered" }
+      - { id: c, text: "answering" }
+      - { id: d, text: "answer" }
+    correct: c
+    explanation: >-
+      "Avoid" is followed by a gerund.
+
+  # style: application
+  - id: 6a140000-3705-4000-8000-000000000023
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 4
+    stem: "Choose the correct form. The boy ___ on the bench is my brother."
+    options:
+      - { id: a, text: "sit" }
+      - { id: b, text: "sat" }
+      - { id: c, text: "sitting" }
+      - { id: d, text: "sits" }
+    correct: c
+    explanation: >-
+      The participle "sitting" describes the boy, with the same meaning as "who is sitting".
+
+  # style: assertion and reason
+  - id: 6a140000-3705-4000-8000-000000000024
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 4
+    stem: "Assertion (A): In \"She is capable of winning\", the verb \"winning\" is a gerund.\nReason (R): A preposition is followed by a gerund and not an infinitive."
+    options:
+      - { id: a, text: "Both A and R are true, and R explains A" }
+      - { id: b, text: "Both A and R are true, but R does not explain A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      "Of" is a preposition, so "winning" is a gerund. R gives the rule that makes A true.
+
+  # style: application
+  - id: 6a140000-3705-4000-8000-000000000025
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 4
+    stem: "Choose the correct form. The bell has already ___."
+    options:
+      - { id: a, text: "rang" }
+      - { id: b, text: "rung" }
+      - { id: c, text: "ringed" }
+      - { id: d, text: "ringing" }
+    correct: b
+    explanation: >-
+      The perfect tense needs the past participle. The forms are ring, rang, rung.
+
+  # style: statement
+  - id: 6a140000-3705-4000-8000-000000000026
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 4
+    stem: "Consider the statements.\n1. \"He insisted on paying\" uses a gerund after a preposition.\n2. \"She decided to leave\" uses an infinitive after the verb \"decide\".\nWhich of the statements is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both are correct. "On" is a preposition followed by a gerund, and "decide" is followed by a to-
+      infinitive.
+
+  # style: application
+  - id: 6a140000-3705-4000-8000-000000000027
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 4
+    stem: "Choose the correct form. I look forward to ___ you next week."
+    options:
+      - { id: a, text: "see" }
+      - { id: b, text: "seeing" }
+      - { id: c, text: "saw" }
+      - { id: d, text: "seen" }
+    correct: b
+    explanation: >-
+      "To" in "look forward to" is a preposition, so a gerund follows.
+
+  # style: application
+  - id: 6a140000-3705-4000-8000-000000000028
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 5
+    stem: "Choose the correct form. I clearly remember ___ the letter, because I dropped it into the box myself."
+    options:
+      - { id: a, text: "to post" }
+      - { id: b, text: "posting" }
+      - { id: c, text: "post" }
+      - { id: d, text: "to posting" }
+    correct: b
+    explanation: >-
+      "Remember" plus a gerund looks back at an action already done. "Remember to post" would mean not to
+      forget a task.
+
+  # style: application
+  - id: 6a140000-3705-4000-8000-000000000029
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 5
+    stem: "Choose the correct form. She suggested ___ to the beach."
+    options:
+      - { id: a, text: "to go" }
+      - { id: b, text: "go" }
+      - { id: c, text: "going" }
+      - { id: d, text: "gone" }
+    correct: c
+    explanation: >-
+      "Suggest" is followed by a gerund, not an infinitive.
+
+  # style: assertion and reason
+  - id: 6a140000-3705-4000-8000-000000000030
+    topic_id: 0e12206a-45a1-7e86-81be-c1beba75b82e
+    difficulty: 5
+    stem: "Assertion (A): In \"He had been waiting for an hour\", the words \"had\" and \"been\" are auxiliary verbs.\nReason (R): Auxiliary verbs help the main verb show tense and aspect."
+    options:
+      - { id: a, text: "Both A and R are true, and R explains A" }
+      - { id: b, text: "Both A and R are true, but R does not explain A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      Had and been help the main verb "waiting" to form the past perfect continuous. R states the
+      function, so it explains A.
+
+  # ---------------------------------------------------------------------------
+  # Topic 6: Grammar: question tags and sentence patterns
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-3706-4000-8000-000000000001
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 1
+    stem: "Choose the correct question tag. She is a teacher, ___?"
+    options:
+      - { id: a, text: "is she" }
+      - { id: b, text: "isn't she" }
+      - { id: c, text: "does she" }
+      - { id: d, text: "doesn't she" }
+    correct: b
+    explanation: >-
+      A positive statement takes a negative tag, and the tag repeats the auxiliary "is".
+
+  # style: direct fact
+  - id: 6a140000-3706-4000-8000-000000000002
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 1
+    stem: "Choose the correct question tag. They don't play cricket, ___?"
+    options:
+      - { id: a, text: "don't they" }
+      - { id: b, text: "do they" }
+      - { id: c, text: "did they" }
+      - { id: d, text: "are they" }
+    correct: b
+    explanation: >-
+      A negative statement takes a positive tag, and the auxiliary is "do".
+
+  # style: direct fact
+  - id: 6a140000-3706-4000-8000-000000000003
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 1
+    stem: "Choose the correct question tag. You like tea, ___?"
+    options:
+      - { id: a, text: "do you" }
+      - { id: b, text: "aren't you" }
+      - { id: c, text: "don't you" }
+      - { id: d, text: "didn't you" }
+    correct: c
+    explanation: >-
+      The statement is positive and has no auxiliary, so "do" is borrowed and made negative.
+
+  # style: direct fact
+  - id: 6a140000-3706-4000-8000-000000000004
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 1
+    stem: "Choose the correct question tag. He can swim, ___?"
+    options:
+      - { id: a, text: "can he" }
+      - { id: b, text: "can't he" }
+      - { id: c, text: "doesn't he" }
+      - { id: d, text: "won't he" }
+    correct: b
+    explanation: >-
+      The statement is positive with the modal "can", so the tag is "can't he".
+
+  # style: direct fact
+  - id: 6a140000-3706-4000-8000-000000000005
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 2
+    stem: "Choose the correct question tag. You went there yesterday, ___?"
+    options:
+      - { id: a, text: "didn't you" }
+      - { id: b, text: "weren't you" }
+      - { id: c, text: "don't you" }
+      - { id: d, text: "haven't you" }
+    correct: a
+    explanation: >-
+      The verb is in the simple past without an auxiliary, so the tag uses "did" in negative form.
+
+  # style: direct fact
+  - id: 6a140000-3706-4000-8000-000000000006
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 2
+    stem: "Choose the correct question tag. Open the window, ___?"
+    options:
+      - { id: a, text: "do you" }
+      - { id: b, text: "will you" }
+      - { id: c, text: "are you" }
+      - { id: d, text: "can't you" }
+    correct: b
+    explanation: >-
+      An imperative sentence takes the tag "will you".
+
+  # style: direct fact
+  - id: 6a140000-3706-4000-8000-000000000007
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 2
+    stem: "Choose the correct question tag. I am late, ___?"
+    options:
+      - { id: a, text: "am I not" }
+      - { id: b, text: "amn't I" }
+      - { id: c, text: "aren't I" }
+      - { id: d, text: "isn't it" }
+    correct: c
+    explanation: >-
+      The standard tag for "I am" is "aren't I".
+
+  # style: direct fact
+  - id: 6a140000-3706-4000-8000-000000000008
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 2
+    stem: "Choose the correct question tag. Let us go for a walk, ___?"
+    options:
+      - { id: a, text: "will you" }
+      - { id: b, text: "shall we" }
+      - { id: c, text: "don't we" }
+      - { id: d, text: "do we" }
+    correct: b
+    explanation: >-
+      A suggestion beginning with "Let us" takes the tag "shall we".
+
+  # style: direct fact
+  - id: 6a140000-3706-4000-8000-000000000009
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 2
+    stem: "Choose the correct question tag. Ravi has finished his work, ___?"
+    options:
+      - { id: a, text: "hasn't he" }
+      - { id: b, text: "has he" }
+      - { id: c, text: "didn't he" }
+      - { id: d, text: "isn't he" }
+    correct: a
+    explanation: >-
+      The statement is positive and uses the auxiliary "has", so the tag is "hasn't he".
+
+  # style: direct fact
+  - id: 6a140000-3706-4000-8000-000000000010
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 2
+    stem: "Choose the correct question tag. Nobody came to the meeting, ___?"
+    options:
+      - { id: a, text: "didn't they" }
+      - { id: b, text: "did they" }
+      - { id: c, text: "didn't he" }
+      - { id: d, text: "did he" }
+    correct: b
+    explanation: >-
+      "Nobody" makes the statement negative and takes "they" in the tag, so the tag is positive: "did
+      they".
+
+  # style: direct fact
+  - id: 6a140000-3706-4000-8000-000000000011
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 2
+    stem: "What is the sentence pattern of \"Birds fly\"?"
+    options:
+      - { id: a, text: "SVO" }
+      - { id: b, text: "SVC" }
+      - { id: c, text: "SV" }
+      - { id: d, text: "SVOO" }
+    correct: c
+    explanation: >-
+      The sentence has only a subject and a verb, with no object or complement.
+
+  # style: direct fact
+  - id: 6a140000-3706-4000-8000-000000000012
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 2
+    stem: "What is the sentence pattern of \"She gave me a gift\"?"
+    options:
+      - { id: a, text: "SVOO" }
+      - { id: b, text: "SVO" }
+      - { id: c, text: "SVC" }
+      - { id: d, text: "SVOC" }
+    correct: a
+    explanation: >-
+      "Me" is the indirect object and "a gift" is the direct object, so the pattern is SVOO.
+
+  # style: application
+  - id: 6a140000-3706-4000-8000-000000000013
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 3
+    stem: "Choose the correct question tag. There is a book on the table, ___?"
+    options:
+      - { id: a, text: "is it" }
+      - { id: b, text: "isn't it" }
+      - { id: c, text: "isn't there" }
+      - { id: d, text: "is there" }
+    correct: c
+    explanation: >-
+      With "there is", the tag repeats "there", and the positive statement takes a negative tag.
+
+  # style: application
+  - id: 6a140000-3706-4000-8000-000000000014
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 3
+    stem: "Choose the correct question tag. Everyone enjoyed the film, ___?"
+    options:
+      - { id: a, text: "didn't they" }
+      - { id: b, text: "didn't he" }
+      - { id: c, text: "did they" }
+      - { id: d, text: "isn't it" }
+    correct: a
+    explanation: >-
+      "Everyone" takes "they" in the tag. The statement is positive, so the tag is negative.
+
+  # style: application
+  - id: 6a140000-3706-4000-8000-000000000015
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 3
+    stem: "Choose the correct question tag. She seldom visits us, ___?"
+    options:
+      - { id: a, text: "doesn't she" }
+      - { id: b, text: "does she" }
+      - { id: c, text: "isn't she" }
+      - { id: d, text: "didn't she" }
+    correct: b
+    explanation: >-
+      "Seldom" has a negative meaning, so the tag is positive: "does she".
+
+  # style: match the following
+  - id: 6a140000-3706-4000-8000-000000000016
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 3
+    stem: "Match the sentences with their patterns. A. He is a doctor  B. The baby sleeps  C. They elected him captain  D. She wrote a letter. 1. SV  2. SVO  3. SVC  4. SVOC"
+    options:
+      - { id: a, text: "A-3, B-1, C-4, D-2" }
+      - { id: b, text: "A-3, B-1, C-2, D-4" }
+      - { id: c, text: "A-1, B-3, C-4, D-2" }
+      - { id: d, text: "A-3, B-2, C-4, D-1" }
+    correct: a
+    explanation: >-
+      He is a doctor is SVC, The baby sleeps is SV, They elected him captain is SVOC and She wrote a
+      letter is SVO.
+
+  # style: direct fact
+  - id: 6a140000-3706-4000-8000-000000000017
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 3
+    stem: "What is the sentence pattern of \"The soup tastes good\"?"
+    options:
+      - { id: a, text: "SVO" }
+      - { id: b, text: "SVC" }
+      - { id: c, text: "SVOO" }
+      - { id: d, text: "SV" }
+    correct: b
+    explanation: >-
+      "Tastes" is a linking verb here, and "good" describes the subject, so it is a complement. The
+      pattern is SVC.
+
+  # style: statement
+  - id: 6a140000-3706-4000-8000-000000000018
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 3
+    stem: "Consider the statements.\n1. In a question tag, a positive statement takes a negative tag.\n2. The tag for \"I am\" is \"aren't I\".\nWhich of the statements is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both are correct. The two parts of a tag are opposite in sense, and "aren't I" is the standard form
+      for "I am".
+
+  # style: application
+  - id: 6a140000-3706-4000-8000-000000000019
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 3
+    stem: "What is the sentence pattern of \"He made her happy\"?"
+    options:
+      - { id: a, text: "SVO" }
+      - { id: b, text: "SVOO" }
+      - { id: c, text: "SVOC" }
+      - { id: d, text: "SVC" }
+    correct: c
+    explanation: >-
+      "Her" is the object and "happy" describes the object, so it is a complement. The pattern is SVOC.
+
+  # style: odd one out / which is not
+  - id: 6a140000-3706-4000-8000-000000000020
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 3
+    stem: "Which of the following sentences does NOT have the pattern SVC?"
+    options:
+      - { id: a, text: "She is happy." }
+      - { id: b, text: "He became a doctor." }
+      - { id: c, text: "She wrote a letter." }
+      - { id: d, text: "The milk turned sour." }
+    correct: c
+    explanation: >-
+      "She wrote a letter" is SVO because "letter" is an object. In the others a linking verb is followed
+      by a complement.
+
+  # style: direct fact
+  - id: 6a140000-3706-4000-8000-000000000021
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 3
+    stem: "Choose the correct question tag. He used to live here, ___?"
+    options:
+      - { id: a, text: "didn't he" }
+      - { id: b, text: "isn't he" }
+      - { id: c, text: "hasn't he" }
+      - { id: d, text: "wasn't he" }
+    correct: a
+    explanation: >-
+      "Used to" is a past habit and is treated as a simple past, so the tag is "didn't he".
+
+  # style: application
+  - id: 6a140000-3706-4000-8000-000000000022
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 4
+    stem: "Choose the correct question tag. Neither of them came, ___?"
+    options:
+      - { id: a, text: "didn't they" }
+      - { id: b, text: "did they" }
+      - { id: c, text: "didn't he" }
+      - { id: d, text: "did he" }
+    correct: b
+    explanation: >-
+      "Neither" makes the statement negative. The tag is therefore positive, with "they" in common use.
+
+  # style: application
+  - id: 6a140000-3706-4000-8000-000000000023
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 4
+    stem: "Choose the correct question tag. Somebody called you, ___?"
+    options:
+      - { id: a, text: "did they" }
+      - { id: b, text: "didn't he" }
+      - { id: c, text: "didn't they" }
+      - { id: d, text: "wasn't it" }
+    correct: c
+    explanation: >-
+      "Somebody" takes "they" in the tag, and the statement is positive, so the tag is negative.
+
+  # style: assertion and reason
+  - id: 6a140000-3706-4000-8000-000000000024
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 4
+    stem: "Assertion (A): The correct tag for \"Let us start\" is \"shall we\".\nReason (R): \"Let us\" is a suggestion that includes the speaker."
+    options:
+      - { id: a, text: "Both A and R are true, and R explains A" }
+      - { id: b, text: "Both A and R are true, but R does not explain A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      Because the speaker is included in the suggestion, the tag uses "we" with "shall". R explains why A
+      is correct.
+
+  # style: application
+  - id: 6a140000-3706-4000-8000-000000000025
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 4
+    stem: "What is the sentence pattern of \"They elected Mohan president\"?"
+    options:
+      - { id: a, text: "SVO" }
+      - { id: b, text: "SVC" }
+      - { id: c, text: "SVOO" }
+      - { id: d, text: "SVOC" }
+    correct: d
+    explanation: >-
+      "President" describes the object "Mohan" and completes the meaning of the verb, so it is an object
+      complement. The pattern is SVOC.
+
+  # style: statement
+  - id: 6a140000-3706-4000-8000-000000000026
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 4
+    stem: "Consider the statements.\n1. A command takes the tag \"will you\".\n2. The tag for \"I am\" is \"amn't I\" in standard English.\nWhich of the statements is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is correct. The standard tag for "I am" is "aren't I", so statement 2 is wrong.
+
+  # style: application
+  - id: 6a140000-3706-4000-8000-000000000027
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 4
+    stem: "Choose the correct question tag. She hardly speaks to anyone, ___?"
+    options:
+      - { id: a, text: "doesn't she" }
+      - { id: b, text: "does she" }
+      - { id: c, text: "didn't she" }
+      - { id: d, text: "isn't she" }
+    correct: b
+    explanation: >-
+      "Hardly" carries a negative sense, so the tag is positive: "does she".
+
+  # style: application
+  - id: 6a140000-3706-4000-8000-000000000028
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 5
+    stem: "Choose the correct question tag. Few people attended the meeting, ___?"
+    options:
+      - { id: a, text: "didn't they" }
+      - { id: b, text: "did he" }
+      - { id: c, text: "did they" }
+      - { id: d, text: "didn't he" }
+    correct: c
+    explanation: >-
+      "Few" has a negative sense, so the tag is positive. "People" takes "they".
+
+  # style: application
+  - id: 6a140000-3706-4000-8000-000000000029
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 5
+    stem: "Which of the following sentences follows the SVOO pattern?"
+    options:
+      - { id: a, text: "He told me a story." }
+      - { id: b, text: "He told a story." }
+      - { id: c, text: "He became a story teller." }
+      - { id: d, text: "He told me to go." }
+    correct: a
+    explanation: >-
+      In option a, "me" is the indirect object and "a story" is the direct object. The others have a
+      single object or a different structure.
+
+  # style: assertion and reason
+  - id: 6a140000-3706-4000-8000-000000000030
+    topic_id: a720c40f-45df-78df-8681-28a54684aaa2
+    difficulty: 5
+    stem: "Assertion (A): \"He never came late, did he?\" has a correct tag.\nReason (R): The word \"never\" makes the statement negative, so the tag is positive."
+    options:
+      - { id: a, text: "Both A and R are true, and R explains A" }
+      - { id: b, text: "Both A and R are true, but R does not explain A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      The tag "did he" is positive because "never" gives the sentence a negative sense. R states this
+      rule, so it explains A.
+
+  # ---------------------------------------------------------------------------
+  # Topic 7: Grammar: simple, compound and complex sentences; phrases and clauses
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-3707-4000-8000-000000000001
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 1
+    stem: "A group of words that has its own subject and finite verb is called a:"
+    options:
+      - { id: a, text: "phrase" }
+      - { id: b, text: "clause" }
+      - { id: c, text: "noun" }
+      - { id: d, text: "preposition" }
+    correct: b
+    explanation: >-
+      A clause has a subject and a finite verb. A phrase lacks one or both.
+
+  # style: direct fact
+  - id: 6a140000-3707-4000-8000-000000000002
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 1
+    stem: "A group of words without its own subject and finite verb, such as \"in the morning\", is called a:"
+    options:
+      - { id: a, text: "clause" }
+      - { id: b, text: "phrase" }
+      - { id: c, text: "sentence" }
+      - { id: d, text: "paragraph" }
+    correct: b
+    explanation: >-
+      "In the morning" has no finite verb, so it is a phrase.
+
+  # style: direct fact
+  - id: 6a140000-3707-4000-8000-000000000003
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 1
+    stem: "\"The boy ran.\" is which kind of sentence by structure?"
+    options:
+      - { id: a, text: "Compound" }
+      - { id: b, text: "Complex" }
+      - { id: c, text: "Simple" }
+      - { id: d, text: "Compound-complex" }
+    correct: c
+    explanation: >-
+      It has one subject and one verb, which makes a single independent clause. That is a simple sentence.
+
+  # style: direct fact
+  - id: 6a140000-3707-4000-8000-000000000004
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 1
+    stem: "The words \"and\", \"but\" and \"or\" are:"
+    options:
+      - { id: a, text: "subordinating conjunctions" }
+      - { id: b, text: "coordinating conjunctions" }
+      - { id: c, text: "prepositions" }
+      - { id: d, text: "adverbs" }
+    correct: b
+    explanation: >-
+      They join clauses or words of equal rank, so they are coordinating conjunctions.
+
+  # style: direct fact
+  - id: 6a140000-3707-4000-8000-000000000005
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 2
+    stem: "\"I like tea, but she likes coffee.\" is which kind of sentence?"
+    options:
+      - { id: a, text: "Simple" }
+      - { id: b, text: "Complex" }
+      - { id: c, text: "Compound" }
+      - { id: d, text: "Exclamatory" }
+    correct: c
+    explanation: >-
+      Two independent clauses are joined by the coordinating conjunction "but", which makes a compound
+      sentence.
+
+  # style: direct fact
+  - id: 6a140000-3707-4000-8000-000000000006
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 2
+    stem: "\"I stayed at home because it rained.\" is which kind of sentence?"
+    options:
+      - { id: a, text: "Simple" }
+      - { id: b, text: "Compound" }
+      - { id: c, text: "Complex" }
+      - { id: d, text: "Imperative" }
+    correct: c
+    explanation: >-
+      "Because it rained" is a subordinate clause attached to the main clause, which makes the sentence
+      complex.
+
+  # style: direct fact
+  - id: 6a140000-3707-4000-8000-000000000007
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 2
+    stem: "In \"I know that he is honest\", the clause \"that he is honest\" is a:"
+    options:
+      - { id: a, text: "noun clause" }
+      - { id: b, text: "adjective clause" }
+      - { id: c, text: "adverb clause" }
+      - { id: d, text: "main clause" }
+    correct: a
+    explanation: >-
+      It is the object of the verb "know", so it works as a noun.
+
+  # style: direct fact
+  - id: 6a140000-3707-4000-8000-000000000008
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 2
+    stem: "A clause that cannot stand alone as a sentence is called a:"
+    options:
+      - { id: a, text: "main clause" }
+      - { id: b, text: "independent clause" }
+      - { id: c, text: "subordinate clause" }
+      - { id: d, text: "simple clause" }
+    correct: c
+    explanation: >-
+      A subordinate clause depends on a main clause for its meaning.
+
+  # style: direct fact
+  - id: 6a140000-3707-4000-8000-000000000009
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 2
+    stem: "In \"The book is on the table\", the group of words \"on the table\" is a:"
+    options:
+      - { id: a, text: "noun clause" }
+      - { id: b, text: "prepositional phrase" }
+      - { id: c, text: "adverb clause" }
+      - { id: d, text: "conjunction" }
+    correct: b
+    explanation: >-
+      It begins with the preposition "on" and has no finite verb, so it is a prepositional phrase.
+
+  # style: direct fact
+  - id: 6a140000-3707-4000-8000-000000000010
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 2
+    stem: "Which of the following is a subordinating conjunction?"
+    options:
+      - { id: a, text: "and" }
+      - { id: b, text: "but" }
+      - { id: c, text: "although" }
+      - { id: d, text: "or" }
+    correct: c
+    explanation: >-
+      "Although" introduces a subordinate clause. And, but and or are coordinating.
+
+  # style: direct fact
+  - id: 6a140000-3707-4000-8000-000000000011
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 2
+    stem: "A compound sentence contains:"
+    options:
+      - { id: a, text: "only one clause" }
+      - { id: b, text: "two or more independent clauses" }
+      - { id: c, text: "one independent and one subordinate clause" }
+      - { id: d, text: "only phrases" }
+    correct: b
+    explanation: >-
+      A compound sentence joins two or more independent clauses with a coordinating conjunction.
+
+  # style: direct fact
+  - id: 6a140000-3707-4000-8000-000000000012
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 2
+    stem: "In \"The man who lives next door is a doctor\", the clause \"who lives next door\" is a(n):"
+    options:
+      - { id: a, text: "noun clause" }
+      - { id: b, text: "adverb clause" }
+      - { id: c, text: "adjective clause" }
+      - { id: d, text: "main clause" }
+    correct: c
+    explanation: >-
+      It describes the noun "man", so it works as an adjective.
+
+  # style: application
+  - id: 6a140000-3707-4000-8000-000000000013
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 3
+    stem: "Change to a compound sentence. Seeing the tiger, he ran away."
+    options:
+      - { id: a, text: "He saw the tiger and ran away." }
+      - { id: b, text: "When he saw the tiger, he ran away." }
+      - { id: c, text: "He ran away because of the tiger." }
+      - { id: d, text: "He saw the tiger so that he ran away." }
+    correct: a
+    explanation: >-
+      The participial phrase becomes a second independent clause joined by "and". Option b is complex.
+
+  # style: application
+  - id: 6a140000-3707-4000-8000-000000000014
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 3
+    stem: "Change to a complex sentence. Because of his illness, he stayed at home."
+    options:
+      - { id: a, text: "He was ill and stayed at home." }
+      - { id: b, text: "He stayed at home because he was ill." }
+      - { id: c, text: "He stayed at home for his illness." }
+      - { id: d, text: "He was ill, so he stayed home but." }
+    correct: b
+    explanation: >-
+      The phrase "because of his illness" becomes the clause "because he was ill", which is subordinate.
+
+  # style: application
+  - id: 6a140000-3707-4000-8000-000000000015
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 3
+    stem: "In \"When the bell rang, the students left\", which is the subordinate clause?"
+    options:
+      - { id: a, text: "the students left" }
+      - { id: b, text: "When the bell rang" }
+      - { id: c, text: "the bell" }
+      - { id: d, text: "students" }
+    correct: b
+    explanation: >-
+      "When the bell rang" cannot stand alone, so it is the subordinate clause.
+
+  # style: match the following
+  - id: 6a140000-3707-4000-8000-000000000016
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 3
+    stem: "Match the parts with their kinds. A. who won the prize  B. because it rained  C. that she is honest  D. on the table. 1. Noun clause  2. Adverb clause  3. Prepositional phrase  4. Adjective clause"
+    options:
+      - { id: a, text: "A-4, B-2, C-1, D-3" }
+      - { id: b, text: "A-2, B-4, C-1, D-3" }
+      - { id: c, text: "A-4, B-2, C-3, D-1" }
+      - { id: d, text: "A-1, B-2, C-4, D-3" }
+    correct: a
+    explanation: >-
+      Who won the prize describes a noun, so adjective clause. Because it rained gives a reason, so adverb
+      clause. That she is honest is a noun clause. On the table is a phrase.
+
+  # style: statement
+  - id: 6a140000-3707-4000-8000-000000000017
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 3
+    stem: "Consider the statements.\n1. A phrase does not have a subject and a finite verb of its own.\n2. A clause has a subject and a finite verb.\nWhich of the statements is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both statements are correct. They state the basic difference between a phrase and a clause.
+
+  # style: application
+  - id: 6a140000-3707-4000-8000-000000000018
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 3
+    stem: "In \"The book that I bought is interesting\", the clause \"that I bought\" is a(n):"
+    options:
+      - { id: a, text: "noun clause" }
+      - { id: b, text: "adverb clause" }
+      - { id: c, text: "main clause" }
+      - { id: d, text: "adjective clause" }
+    correct: d
+    explanation: >-
+      It describes the noun "book", so it is an adjective (relative) clause.
+
+  # style: application
+  - id: 6a140000-3707-4000-8000-000000000019
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 3
+    stem: "\"Do your work or you will fail.\" is which kind of sentence?"
+    options:
+      - { id: a, text: "Simple" }
+      - { id: b, text: "Compound" }
+      - { id: c, text: "Complex" }
+      - { id: d, text: "Exclamatory" }
+    correct: b
+    explanation: >-
+      Two independent clauses are joined by "or", a coordinating conjunction, so it is a compound
+      sentence.
+
+  # style: odd one out / which is not
+  - id: 6a140000-3707-4000-8000-000000000020
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 3
+    stem: "Which of the following is NOT a subordinating conjunction?"
+    options:
+      - { id: a, text: "because" }
+      - { id: b, text: "although" }
+      - { id: c, text: "unless" }
+      - { id: d, text: "but" }
+    correct: d
+    explanation: >-
+      "But" is a coordinating conjunction. Because, although and unless introduce subordinate clauses.
+
+  # style: application
+  - id: 6a140000-3707-4000-8000-000000000021
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 3
+    stem: "Rewrite as a simple sentence. He is so poor that he cannot buy a book."
+    options:
+      - { id: a, text: "He is too poor to buy a book." }
+      - { id: b, text: "He is poor but cannot buy a book." }
+      - { id: c, text: "He is poor because he cannot buy a book." }
+      - { id: d, text: "He is poor, so he buys no book." }
+    correct: a
+    explanation: >-
+      "So...that...cannot" becomes "too...to", which makes one clause.
+
+  # style: application
+  - id: 6a140000-3707-4000-8000-000000000022
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 4
+    stem: "\"As he was tired, he slept early.\" is which kind of sentence?"
+    options:
+      - { id: a, text: "Simple" }
+      - { id: b, text: "Compound" }
+      - { id: c, text: "Complex" }
+      - { id: d, text: "Compound-complex" }
+    correct: c
+    explanation: >-
+      "As he was tired" is a subordinate clause of reason, joined to the main clause "he slept early".
+      That makes a complex sentence.
+
+  # style: application
+  - id: 6a140000-3707-4000-8000-000000000023
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 4
+    stem: "Combine into one complex sentence. He was ill. He did not come."
+    options:
+      - { id: a, text: "He was ill and he did not come." }
+      - { id: b, text: "Because he was ill, he did not come." }
+      - { id: c, text: "He was ill, but he did not come." }
+      - { id: d, text: "He was ill so did not come." }
+    correct: b
+    explanation: >-
+      "Because" turns the first sentence into a subordinate clause, giving a complex sentence. Options a
+      and c are compound.
+
+  # style: assertion and reason
+  - id: 6a140000-3707-4000-8000-000000000024
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 4
+    stem: "Assertion (A): \"She is clever but she is lazy\" is a compound sentence.\nReason (R): It has two independent clauses joined by a coordinating conjunction."
+    options:
+      - { id: a, text: "Both A and R are true, and R explains A" }
+      - { id: b, text: "Both A and R are true, but R does not explain A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      Both clauses could stand alone and "but" joins them as equals. R states this, so it explains A.
+
+  # style: application
+  - id: 6a140000-3707-4000-8000-000000000025
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 4
+    stem: "In \"Having finished his work, he went home\", the group of words \"Having finished his work\" is a:"
+    options:
+      - { id: a, text: "noun clause" }
+      - { id: b, text: "participial phrase" }
+      - { id: c, text: "adverb clause" }
+      - { id: d, text: "main clause" }
+    correct: b
+    explanation: >-
+      It has no finite verb of its own and is built on a participle, so it is a participial phrase.
+
+  # style: statement
+  - id: 6a140000-3707-4000-8000-000000000026
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 4
+    stem: "Consider the statements.\n1. \"The man who came is my uncle\" is a complex sentence.\n2. A complex sentence has one main clause and at least one subordinate clause.\nWhich of the statements is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      "Who came" is a subordinate clause attached to the main clause, so statement 1 is correct, and
+      statement 2 gives the definition.
+
+  # style: application
+  - id: 6a140000-3707-4000-8000-000000000027
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 4
+    stem: "Identify the noun clause. I do not know where he lives."
+    options:
+      - { id: a, text: "I do not know" }
+      - { id: b, text: "where he lives" }
+      - { id: c, text: "he lives" }
+      - { id: d, text: "do not know where" }
+    correct: b
+    explanation: >-
+      "Where he lives" is the object of the verb "know", so it works as a noun.
+
+  # style: application
+  - id: 6a140000-3707-4000-8000-000000000028
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 5
+    stem: "Change to a compound sentence. Though he was poor, he was honest."
+    options:
+      - { id: a, text: "He was poor although he was honest." }
+      - { id: b, text: "He was poor but he was honest." }
+      - { id: c, text: "He was poor and so he was honest." }
+      - { id: d, text: "Because he was poor, he was honest." }
+    correct: b
+    explanation: >-
+      "Though" gives a contrast, so the compound form uses "but".
+
+  # style: application
+  - id: 6a140000-3707-4000-8000-000000000029
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 5
+    stem: "In \"The teacher said that the exam would be easy\", the main clause is:"
+    options:
+      - { id: a, text: "that the exam would be easy" }
+      - { id: b, text: "The teacher said" }
+      - { id: c, text: "the exam would be easy" }
+      - { id: d, text: "The teacher" }
+    correct: b
+    explanation: >-
+      "That the exam would be easy" is a subordinate noun clause that cannot stand alone. "The teacher
+      said" is the main clause.
+
+  # style: assertion and reason
+  - id: 6a140000-3707-4000-8000-000000000030
+    topic_id: 6016314e-5a1a-77de-8730-57e407b1ca8e
+    difficulty: 5
+    stem: "Assertion (A): In \"To err is human\", the group of words \"To err\" is a noun phrase.\nReason (R): An infinitive phrase can function as a noun."
+    options:
+      - { id: a, text: "Both A and R are true, and R explains A" }
+      - { id: b, text: "Both A and R are true, but R does not explain A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      "To err" is the subject of the sentence, which is a noun function. R states the rule that explains
+      A.
+

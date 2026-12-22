@@ -1,0 +1,807 @@
+set: r25-ugc-net-c2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 8580c116-a6fc-7d85-8133-730349669dfd
+    difficulty: 2
+    stem: "A bibliography differs from a reference list because it may"
+    options:
+      - { id: a, text: "Include works consulted but not cited" }
+      - { id: b, text: "Contain only cited works" }
+      - { id: c, text: "Exclude books" }
+      - { id: d, text: "Be placed before the title page" }
+    correct: a
+    explanation: "A reference list holds only the works cited."
+  - topic_id: 8580c116-a6fc-7d85-8133-730349669dfd
+    difficulty: 2
+    stem: "The term 'ibid.' in a footnote refers to"
+    options:
+      - { id: a, text: "A source not yet cited" }
+      - { id: b, text: "The author's own thesis" }
+      - { id: c, text: "The same source as the immediately preceding note" }
+      - { id: d, text: "The end of the chapter" }
+    correct: c
+    explanation: "It is short for ibidem, meaning in the same place."
+  - topic_id: 8580c116-a6fc-7d85-8133-730349669dfd
+    difficulty: 3
+    stem: "The methodology chapter should be detailed enough that"
+    options:
+      - { id: a, text: "The findings are not needed" }
+      - { id: b, text: "Another researcher could repeat the study" }
+      - { id: c, text: "No limitations need to exist" }
+      - { id: d, text: "References can be omitted" }
+    correct: b
+    explanation: "Replicability is the test of an adequate method description."
+  - topic_id: 8580c116-a6fc-7d85-8133-730349669dfd
+    difficulty: 3
+    stem: "Findings that do not support the hypothesis should be"
+    options:
+      - { id: a, text: "Deleted" }
+      - { id: b, text: "Changed to fit" }
+      - { id: c, text: "Moved to the acknowledgements" }
+      - { id: d, text: "Reported honestly and discussed" }
+    correct: d
+    explanation: "Findings that do not support the hypothesis are still valid results. They should be reported honestly and discussed."
+  - topic_id: 8580c116-a6fc-7d85-8133-730349669dfd
+    difficulty: 3
+    stem: "'et al.' in a citation means"
+    options:
+      - { id: a, text: "And the same place" }
+      - { id: b, text: "Compare" }
+      - { id: c, text: "And others" }
+      - { id: d, text: "See below" }
+    correct: c
+    explanation: "It abbreviates the Latin for 'and others'."
+  - topic_id: 8580c116-a6fc-7d85-8133-730349669dfd
+    difficulty: 3
+    stem: "'op. cit.' is used to refer to"
+    options:
+      - { id: a, text: "A work already cited earlier, though not in the immediately preceding note" }
+      - { id: b, text: "The present page" }
+      - { id: c, text: "An unpublished interview only" }
+      - { id: d, text: "A table in the appendix" }
+    correct: a
+    explanation: "It points back to the work cited before."
+  - topic_id: 8580c116-a6fc-7d85-8133-730349669dfd
+    difficulty: 3
+    stem: "The limitations section of a thesis should"
+    options:
+      - { id: a, text: "Criticise other scholars" }
+      - { id: b, text: "Repeat the abstract" }
+      - { id: c, text: "Hide weaknesses" }
+      - { id: d, text: "State boundaries that affect interpretation of the results" }
+    correct: d
+    explanation: "It helps readers judge how far the findings reach."
+  - topic_id: 8580c116-a6fc-7d85-8133-730349669dfd
+    difficulty: 3
+    stem: "Which sequence is the most usual in a thesis?"
+    options:
+      - { id: a, text: "Results, introduction, method, review, conclusion" }
+      - { id: b, text: "Introduction, review, method, results, conclusion" }
+      - { id: c, text: "Conclusion, method, introduction, results, review" }
+      - { id: d, text: "Method, conclusion, review, introduction, results" }
+    correct: b
+    explanation: "The order follows the logic of the research process."
+  - topic_id: 8580c116-a6fc-7d85-8133-730349669dfd
+    difficulty: 3
+    stem: "Shodhganga is mainly"
+    options:
+      - { id: a, text: "A repository of Indian theses" }
+      - { id: b, text: "A grant for school students" }
+      - { id: c, text: "A plagiarism penalty" }
+      - { id: d, text: "A publisher of novels" }
+    correct: a
+    explanation: "It is the INFLIBNET reservoir of electronic theses and dissertations."
+  - topic_id: 8580c116-a6fc-7d85-8133-730349669dfd
+    difficulty: 4
+    stem: "In the discussion chapter, the researcher should chiefly"
+    options:
+      - { id: a, text: "Present raw data again" }
+      - { id: b, text: "Introduce a new unrelated problem" }
+      - { id: c, text: "Interpret results and relate them to earlier studies" }
+      - { id: d, text: "List the sampled names" }
+    correct: c
+    explanation: "Discussion explains what the results mean."
+  - topic_id: 8580c116-a6fc-7d85-8133-730349669dfd
+    difficulty: 4
+    stem: "Which statement about a synopsis is correct?"
+    options:
+      - { id: a, text: "It is written only after the degree is awarded" }
+      - { id: b, text: "It is a proposal outlining the planned study" }
+      - { id: c, text: "It is the same as the index" }
+      - { id: d, text: "It contains the final results in full" }
+    correct: b
+    explanation: "A synopsis is submitted early to seek approval of the plan."
+  - topic_id: 789be746-927f-76fe-8673-42a64b756544
+    difficulty: 1
+    stem: "In a PhD interview, a research proposal should first make clear"
+    options:
+      - { id: a, text: "The font used" }
+      - { id: b, text: "The number of pages" }
+      - { id: c, text: "The cost of binding" }
+      - { id: d, text: "The research question" }
+    correct: d
+    explanation: "Panels look for a focused question before anything else."
+  - topic_id: 789be746-927f-76fe-8673-42a64b756544
+    difficulty: 1
+    stem: "If you do not know an answer in an interview, the best response is to"
+    options:
+      - { id: a, text: "Invent a confident answer" }
+      - { id: b, text: "Change the topic silently" }
+      - { id: c, text: "Say so honestly and explain how you would find out" }
+      - { id: d, text: "Blame the question" }
+    correct: c
+    explanation: "Honesty and a method of inquiry are valued in researchers."
+  - topic_id: 789be746-927f-76fe-8673-42a64b756544
+    difficulty: 2
+    stem: "A 'research gap' is"
+    options:
+      - { id: a, text: "A question not yet adequately answered by earlier work" }
+      - { id: b, text: "A break taken during fieldwork" }
+      - { id: c, text: "A missing page in a thesis" }
+      - { id: d, text: "A shortfall in attendance" }
+    correct: a
+    explanation: "A research gap is a question that earlier work has not answered adequately, and it justifies the new study."
+  - topic_id: 789be746-927f-76fe-8673-42a64b756544
+    difficulty: 2
+    stem: "Which objective is best stated?"
+    options:
+      - { id: a, text: "To study education" }
+      - { id: b, text: "To improve the world" }
+      - { id: c, text: "To read many books" }
+      - { id: d, text: "To compare recall scores of two revision methods among first-year students" }
+    correct: d
+    explanation: "The best-stated objective is specific, measurable and bounded. Comparing recall scores of two revision methods among first-year students meets all three."
+  - topic_id: 789be746-927f-76fe-8673-42a64b756544
+    difficulty: 3
+    stem: "A feasible proposal is one that"
+    options:
+      - { id: a, text: "Promises to solve every problem in the field" }
+      - { id: b, text: "Can be completed with the available time, data and resources" }
+      - { id: c, text: "Needs no ethical clearance by definition" }
+      - { id: d, text: "Has no timeline" }
+    correct: b
+    explanation: "Feasibility concerns practical possibility."
+  - topic_id: 789be746-927f-76fe-8673-42a64b756544
+    difficulty: 3
+    stem: "Informed consent means participants"
+    options:
+      - { id: a, text: "Agree after understanding the study and their right to withdraw" }
+      - { id: b, text: "Are told only after data collection" }
+      - { id: c, text: "Must take part once enrolled" }
+      - { id: d, text: "Sign blank forms" }
+    correct: a
+    explanation: "Informed consent means participants agree after understanding the study and their right to withdraw. Consent must be knowing and voluntary."
+  - topic_id: 789be746-927f-76fe-8673-42a64b756544
+    difficulty: 3
+    stem: "Which is the best justification for choosing a method?"
+    options:
+      - { id: a, text: "It is the easiest software to open" }
+      - { id: b, text: "A friend used it" }
+      - { id: c, text: "It suits the research question" }
+      - { id: d, text: "It has the longest name" }
+    correct: c
+    explanation: "A method should be chosen because it suits the research question, since the method follows from the question."
+  - topic_id: 789be746-927f-76fe-8673-42a64b756544
+    difficulty: 3
+    stem: "The expected 'significance of the study' describes"
+    options:
+      - { id: a, text: "The p-value already obtained" }
+      - { id: b, text: "Who may benefit and what knowledge it adds" }
+      - { id: c, text: "The viva date" }
+      - { id: d, text: "The page margins" }
+    correct: b
+    explanation: "The significance of the study explains why the work matters, that is, who may benefit and what knowledge it adds."
+  - topic_id: 789be746-927f-76fe-8673-42a64b756544
+    difficulty: 3
+    stem: "A timeline chart that shows tasks as bars across months is a"
+    options:
+      - { id: a, text: "Pie chart" }
+      - { id: b, text: "Histogram" }
+      - { id: c, text: "Ogive" }
+      - { id: d, text: "Gantt chart" }
+    correct: d
+    explanation: "A Gantt chart shows tasks as bars across a timeline, so it displays schedules."
+  - topic_id: 789be746-927f-76fe-8673-42a64b756544
+    difficulty: 3
+    stem: "Which of these is an ethical concern when interviewing vulnerable people?"
+    options:
+      - { id: a, text: "Using long words" }
+      - { id: b, text: "Choosing a large font" }
+      - { id: c, text: "Protecting confidentiality and avoiding harm" }
+      - { id: d, text: "Numbering the pages" }
+    correct: c
+    explanation: "When interviewing vulnerable people, protecting confidentiality and avoiding harm is the ethical concern, since participant welfare comes first."
+  - topic_id: 789be746-927f-76fe-8673-42a64b756544
+    difficulty: 3
+    stem: "A pilot study is mainly done to"
+    options:
+      - { id: a, text: "Test tools and procedures on a small scale" }
+      - { id: b, text: "Replace the main study" }
+      - { id: c, text: "Publish final conclusions" }
+      - { id: d, text: "Avoid sampling" }
+    correct: a
+    explanation: "It reveals problems before full data collection."
+  - topic_id: 789be746-927f-76fe-8673-42a64b756544
+    difficulty: 4
+    stem: "A panel says your topic is too broad. The most useful revision is to"
+    options:
+      - { id: a, text: "Add more objectives" }
+      - { id: b, text: "Remove the research question" }
+      - { id: c, text: "Increase the title length" }
+      - { id: d, text: "Limit the population, variables or period" }
+    correct: d
+    explanation: "Narrowing scope makes the study manageable."
+  - topic_id: 789be746-927f-76fe-8673-42a64b756544
+    difficulty: 4
+    stem: "Which proposal statement is a directional hypothesis?"
+    options:
+      - { id: a, text: "There is some relationship between revision and scores" }
+      - { id: b, text: "Students using spaced revision will score higher than those using massed revision" }
+      - { id: c, text: "Revision will be studied" }
+      - { id: d, text: "Do students revise?" }
+    correct: b
+    explanation: "A directional hypothesis predicts which way the effect goes. The spaced revision statement says which group will score higher."
+  - topic_id: 3e65f989-cf2d-7dff-8f11-9ca2129227bc
+    difficulty: 2
+    stem: "Triangulation in research means"
+    options:
+      - { id: a, text: "Using more than one source or method to check a finding" }
+      - { id: b, text: "Dividing a sample into three equal parts only" }
+      - { id: c, text: "Drawing triangular graphs" }
+      - { id: d, text: "Repeating the title three times" }
+    correct: a
+    explanation: "Agreement across methods strengthens confidence."
+  - topic_id: 3e65f989-cf2d-7dff-8f11-9ca2129227bc
+    difficulty: 2
+    stem: "Grounded theory aims to"
+    options:
+      - { id: a, text: "Test a fixed theory only by experiment" }
+      - { id: b, text: "Write biography" }
+      - { id: c, text: "Develop theory from systematically collected data" }
+      - { id: d, text: "Rank journals" }
+    correct: c
+    explanation: "Grounded theory develops theory from systematically collected data. The theory emerges from the data rather than being tested in advance."
+  - topic_id: 3e65f989-cf2d-7dff-8f11-9ca2129227bc
+    difficulty: 3
+    stem: "Which sequence correctly orders scales from least to most informative?"
+    options:
+      - { id: a, text: "Ratio, interval, ordinal, nominal" }
+      - { id: b, text: "Nominal, ordinal, interval, ratio" }
+      - { id: c, text: "Ordinal, nominal, ratio, interval" }
+      - { id: d, text: "Nominal, interval, ordinal, ratio" }
+    correct: b
+    explanation: "Each later scale adds a property: order, equal intervals, true zero."
+  - topic_id: 3e65f989-cf2d-7dff-8f11-9ca2129227bc
+    difficulty: 3
+    stem: "Content validity concerns whether a test"
+    options:
+      - { id: a, text: "Gives equal marks to all" }
+      - { id: b, text: "Predicts the weather" }
+      - { id: c, text: "Is short" }
+      - { id: d, text: "Covers the domain it claims to measure" }
+    correct: d
+    explanation: "Items must represent the whole content area."
+  - topic_id: 3e65f989-cf2d-7dff-8f11-9ca2129227bc
+    difficulty: 3
+    stem: "The split-half method is used to estimate"
+    options:
+      - { id: a, text: "External validity" }
+      - { id: b, text: "Sample size" }
+      - { id: c, text: "Reliability" }
+      - { id: d, text: "Effect of a confounder" }
+    correct: c
+    explanation: "It checks internal consistency between two halves of a test."
+  - topic_id: 3e65f989-cf2d-7dff-8f11-9ca2129227bc
+    difficulty: 3
+    stem: "Which is a non-parametric test?"
+    options:
+      - { id: a, text: "Mann-Whitney U test" }
+      - { id: b, text: "Independent samples t-test" }
+      - { id: c, text: "One-way ANOVA" }
+      - { id: d, text: "Z-test for means" }
+    correct: a
+    explanation: "It works on ranks without assuming a normal distribution."
+  - topic_id: 3e65f989-cf2d-7dff-8f11-9ca2129227bc
+    difficulty: 3
+    stem: "A case study is most useful for"
+    options:
+      - { id: a, text: "Estimating national averages precisely" }
+      - { id: b, text: "Random assignment of treatments" }
+      - { id: c, text: "Proving universal laws" }
+      - { id: d, text: "In-depth understanding of a single unit" }
+    correct: d
+    explanation: "It examines one person, group or institution closely."
+  - topic_id: 3e65f989-cf2d-7dff-8f11-9ca2129227bc
+    difficulty: 4
+    stem: "If the null hypothesis is false but is not rejected, the error is"
+    options:
+      - { id: a, text: "Type I" }
+      - { id: b, text: "Type II" }
+      - { id: c, text: "A sampling frame error" }
+      - { id: d, text: "No error" }
+    correct: b
+    explanation: "Failing to detect a real effect is a Type II error."
+  - topic_id: 3e65f989-cf2d-7dff-8f11-9ca2129227bc
+    difficulty: 4
+    stem: "With other things fixed, lowering the significance level from 0.05 to 0.01"
+    options:
+      - { id: a, text: "Reduces Type I risk but raises Type II risk" }
+      - { id: b, text: "Reduces both risks" }
+      - { id: c, text: "Raises Type I risk" }
+      - { id: d, text: "Leaves both unchanged" }
+    correct: a
+    explanation: "A stricter criterion makes rejection harder."
+  - topic_id: 3e65f989-cf2d-7dff-8f11-9ca2129227bc
+    difficulty: 3
+    stem: "The list from which a sample is actually drawn is the"
+    options:
+      - { id: a, text: "Sample statistic" }
+      - { id: b, text: "Stratum weight" }
+      - { id: c, text: "Sampling frame" }
+      - { id: d, text: "Research design" }
+    correct: c
+    explanation: "Examples are a voters' list or an enrolment register."
+  - topic_id: 3e65f989-cf2d-7dff-8f11-9ca2129227bc
+    difficulty: 4
+    stem: "A study finds ice cream sales and drowning rise together. The most reasonable explanation is"
+    options:
+      - { id: a, text: "Ice cream causes drowning" }
+      - { id: b, text: "A third factor such as hot weather" }
+      - { id: c, text: "Drowning increases ice cream sales" }
+      - { id: d, text: "The correlation must be zero" }
+    correct: b
+    explanation: "Hot weather raises both, so the link is confounded."
+  - topic_id: 3e65f989-cf2d-7dff-8f11-9ca2129227bc
+    difficulty: 2
+    stem: "Which is a qualitative method of data collection?"
+    options:
+      - { id: a, text: "Chi-square test" }
+      - { id: b, text: "Calculating a mean" }
+      - { id: c, text: "Drawing a random number table" }
+      - { id: d, text: "Focus group discussion" }
+    correct: d
+    explanation: "A focus group gathers views through guided discussion."
+  - topic_id: 3e65f989-cf2d-7dff-8f11-9ca2129227bc
+    difficulty: 5
+    stem: "In a positively skewed unimodal distribution, the usual order is"
+    options:
+      - { id: a, text: "Mean < median < mode" }
+      - { id: b, text: "Median < mode < mean" }
+      - { id: c, text: "Mode < median < mean" }
+      - { id: d, text: "Mean = median = mode" }
+    correct: c
+    explanation: "The long right tail pulls the mean upward."
+  - topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 1
+    stem: "The most important aim of teaching is to"
+    options:
+      - { id: a, text: "Facilitate learning" }
+      - { id: b, text: "Complete the syllabus quickly" }
+      - { id: c, text: "Maintain silence" }
+      - { id: d, text: "Dictate notes" }
+    correct: a
+    explanation: "Teaching succeeds only when learners learn."
+  - topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 2
+    stem: "Which is the highest level of teaching in the memory, understanding and reflective sequence?"
+    options:
+      - { id: a, text: "Memory level" }
+      - { id: b, text: "Understanding level" }
+      - { id: c, text: "Rote level" }
+      - { id: d, text: "Reflective level" }
+    correct: d
+    explanation: "Reflective teaching calls for independent, critical problem solving."
+  - topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 2
+    stem: "Which method is most learner-centred?"
+    options:
+      - { id: a, text: "Lecture" }
+      - { id: b, text: "Project method" }
+      - { id: c, text: "Dictation" }
+      - { id: d, text: "Demonstration without questions" }
+    correct: b
+    explanation: "The project method is the most learner-centred, because learners plan and carry out the work themselves."
+  - topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 2
+    stem: "Formative assessment is mainly carried out"
+    options:
+      - { id: a, text: "During instruction to give feedback" }
+      - { id: b, text: "Only at the end for certification" }
+      - { id: c, text: "Before admission only" }
+      - { id: d, text: "After the learner leaves the institution" }
+    correct: a
+    explanation: "It informs improvement while learning is going on."
+  - topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 3
+    stem: "Comparing a student's score with a fixed standard of mastery is"
+    options:
+      - { id: a, text: "Norm-referenced evaluation" }
+      - { id: b, text: "Sociometry" }
+      - { id: c, text: "Criterion-referenced evaluation" }
+      - { id: d, text: "Diagnostic admission" }
+    correct: c
+    explanation: "Performance is judged against criteria, not against other students."
+  - topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 3
+    stem: "In Bloom's revised taxonomy, the highest cognitive level is"
+    options:
+      - { id: a, text: "Evaluate" }
+      - { id: b, text: "Create" }
+      - { id: c, text: "Analyse" }
+      - { id: d, text: "Apply" }
+    correct: b
+    explanation: "The order is remember, understand, apply, analyse, evaluate, create."
+  - topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 3
+    stem: "Micro-teaching is chiefly a technique for"
+    options:
+      - { id: a, text: "Teaching very small children only" }
+      - { id: b, text: "Teaching microbiology" }
+      - { id: c, text: "Shortening the academic year" }
+      - { id: d, text: "Practising specific teaching skills in a scaled-down setting" }
+    correct: d
+    explanation: "A short lesson to few learners focuses on one skill with feedback."
+  - topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 3
+    stem: "Which test identifies the specific weaknesses of a learner?"
+    options:
+      - { id: a, text: "Summative test" }
+      - { id: b, text: "Aptitude certificate" }
+      - { id: c, text: "Diagnostic test" }
+      - { id: d, text: "Selection test" }
+    correct: c
+    explanation: "Diagnosis locates the source of difficulty."
+  - topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 3
+    stem: "In a flipped classroom,"
+    options:
+      - { id: a, text: "Learners meet content before class and use class time for application" }
+      - { id: b, text: "All tests are removed" }
+      - { id: c, text: "Teachers only lecture longer" }
+      - { id: d, text: "Students study without any material" }
+    correct: a
+    explanation: "In a flipped classroom learners meet the content before class, such as through reading or video, and class time is used for application."
+  - topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 3
+    stem: "SWAYAM is best described as"
+    options:
+      - { id: a, text: "A school mid-day meal plan" }
+      - { id: b, text: "A library building code" }
+      - { id: c, text: "A plagiarism detector" }
+      - { id: d, text: "India's national platform for online courses" }
+    correct: d
+    explanation: "It offers online courses from school to postgraduate level."
+  - topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 3
+    stem: "A good first step when learners show little interest is to"
+    options:
+      - { id: a, text: "Increase punishment" }
+      - { id: b, text: "Link the topic to their experience" }
+      - { id: c, text: "Speak faster" }
+      - { id: d, text: "Skip the topic" }
+    correct: b
+    explanation: "When learners show little interest, linking the topic to their experience helps, since relevance builds motivation."
+  - topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 4
+    stem: "Vygotsky's zone of proximal development refers to tasks a learner can do"
+    options:
+      - { id: a, text: "With guidance but not yet alone" }
+      - { id: b, text: "Without any help" }
+      - { id: c, text: "Not even with help" }
+      - { id: d, text: "Only after adulthood" }
+    correct: a
+    explanation: "It is the space where support produces growth."
+  - topic_id: a5e405eb-29ad-71b3-868c-cb56dc866b6b
+    difficulty: 4
+    stem: "Norm-referenced grading means a student's grade depends on"
+    options:
+      - { id: a, text: "A fixed pass mark alone" }
+      - { id: b, text: "Attendance only" }
+      - { id: c, text: "Performance relative to the group" }
+      - { id: d, text: "The teacher's seniority" }
+    correct: c
+    explanation: "Ranks are set by comparison with others."
+  - topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 1
+    stem: "Research is best described as a process that is"
+    options:
+      - { id: a, text: "Random and personal" }
+      - { id: b, text: "Systematic and objective" }
+      - { id: c, text: "Based only on tradition" }
+      - { id: d, text: "Free of any method" }
+    correct: b
+    explanation: "Planned and unbiased procedure marks research."
+  - topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 2
+    stem: "Which type of research aims to improve one's own classroom practice?"
+    options:
+      - { id: a, text: "Historical research" }
+      - { id: b, text: "Fundamental research" }
+      - { id: c, text: "Library cataloguing" }
+      - { id: d, text: "Action research" }
+    correct: d
+    explanation: "It solves an immediate practical problem."
+  - topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 2
+    stem: "Historical research relies mainly on"
+    options:
+      - { id: a, text: "Laboratory manipulation" }
+      - { id: b, text: "Future projections" }
+      - { id: c, text: "Records and documents of the past" }
+      - { id: d, text: "Random assignment" }
+    correct: c
+    explanation: "Past events can only be studied through surviving evidence."
+  - topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 2
+    stem: "External criticism in historical research checks"
+    options:
+      - { id: a, text: "Authenticity of a document" }
+      - { id: b, text: "Meaning of its statements" }
+      - { id: c, text: "Its literary beauty" }
+      - { id: d, text: "Its price" }
+    correct: a
+    explanation: "Internal criticism then judges accuracy and meaning."
+  - topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 3
+    stem: "The sequence usually followed in scientific method begins with"
+    options:
+      - { id: a, text: "A conclusion" }
+      - { id: b, text: "Publication" }
+      - { id: c, text: "Generalisation" }
+      - { id: d, text: "A problem or observation" }
+    correct: d
+    explanation: "The scientific method usually begins with a problem or observation, since inquiry starts from a felt problem."
+  - topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 3
+    stem: "A seminar is mainly meant for"
+    options:
+      - { id: a, text: "Passive listening to rules" }
+      - { id: b, text: "Discussion around presented papers" }
+      - { id: c, text: "Manual training only" }
+      - { id: d, text: "Administering entrance tests" }
+    correct: b
+    explanation: "A seminar is mainly for discussion around presented papers. Participants present and examine ideas."
+  - topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 3
+    stem: "A workshop differs from a lecture in stressing"
+    options:
+      - { id: a, text: "Hands-on practice" }
+      - { id: b, text: "Silence" }
+      - { id: c, text: "A single speaker's address" }
+      - { id: d, text: "Written examination only" }
+    correct: a
+    explanation: "A workshop stresses hands-on practice, so participants learn by doing. A lecture is a single speaker's address."
+  - topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 3
+    stem: "Which of these is a research ethic?"
+    options:
+      - { id: a, text: "Dropping inconvenient data" }
+      - { id: b, text: "Naming participants without consent" }
+      - { id: c, text: "Reporting results truthfully" }
+      - { id: d, text: "Copying a rival's proposal" }
+    correct: c
+    explanation: "Reporting results truthfully is a research ethic. Dropping data, naming participants without consent and copying are breaches of it."
+  - topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 3
+    stem: "A hypothesis should be"
+    options:
+      - { id: a, text: "Vague" }
+      - { id: b, text: "Testable" }
+      - { id: c, text: "Incapable of rejection" }
+      - { id: d, text: "A restatement of the title" }
+    correct: b
+    explanation: "A hypothesis should be testable, that is, open to empirical check. A vague or unrejectable statement cannot be tested."
+  - topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 3
+    stem: "Which research design studies different age groups at one time?"
+    options:
+      - { id: a, text: "Longitudinal" }
+      - { id: b, text: "Panel" }
+      - { id: c, text: "Time series" }
+      - { id: d, text: "Cross-sectional" }
+    correct: d
+    explanation: "Different people are compared at a single point."
+  - topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 3
+    stem: "A panel study differs from a trend study because it"
+    options:
+      - { id: a, text: "Takes a new sample each time" }
+      - { id: b, text: "Uses no data" }
+      - { id: c, text: "Follows the same individuals over time" }
+      - { id: d, text: "Is done only once" }
+    correct: c
+    explanation: "A panel study follows the same individuals over time, while a trend study takes a new sample each time."
+  - topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 4
+    stem: "Which of these positions is closest to post-positivism?"
+    options:
+      - { id: a, text: "Reality exists but our knowledge of it is fallible" }
+      - { id: b, text: "Truth is whatever authority says" }
+      - { id: c, text: "No observation matters" }
+      - { id: d, text: "Measurement is always perfect" }
+    correct: a
+    explanation: "It keeps realism while admitting uncertainty."
+  - topic_id: 1f676d06-9c3a-7f8a-8428-99af1fcf620f
+    difficulty: 4
+    stem: "Rejecting a document because its paper and ink could not have existed at the claimed date is an example of"
+    options:
+      - { id: a, text: "Internal criticism" }
+      - { id: b, text: "Content analysis" }
+      - { id: c, text: "Triangulation of samples" }
+      - { id: d, text: "External criticism" }
+    correct: d
+    explanation: "It tests genuineness through physical evidence."
+  - topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 2
+    stem: "Read: 'Cities that plant trees along roads report cooler footpaths in summer. Shade lowers surface temperature, and leaves release water vapour.' What is the passage mainly about?"
+    options:
+      - { id: a, text: "How to build footpaths" }
+      - { id: b, text: "How roadside trees cool streets" }
+      - { id: c, text: "Why summers are getting longer" }
+      - { id: d, text: "How leaves make food" }
+    correct: b
+    explanation: "Both sentences explain the cooling effect of trees."
+  - topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 2
+    stem: "Read: 'Roadside trees cool footpaths in two ways. Their shade lowers surface temperature, and their leaves release water vapour.' Which causes of cooling are mentioned?"
+    options:
+      - { id: a, text: "Shade and release of water vapour" }
+      - { id: b, text: "Rain and wind" }
+      - { id: c, text: "Paint and glass" }
+      - { id: d, text: "Soil colour and traffic" }
+    correct: a
+    explanation: "The passage names exactly two causes of cooling: the shade lowering surface temperature and the leaves releasing water vapour."
+  - topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 3
+    stem: "Read: 'The committee praised the plan, but it did not release funds.' What can be inferred?"
+    options:
+      - { id: a, text: "The plan was rejected as foolish" }
+      - { id: b, text: "Funds were doubled" }
+      - { id: c, text: "Approval in words did not lead to financial support" }
+      - { id: d, text: "The committee never saw the plan" }
+    correct: c
+    explanation: "The committee praised the plan but released no funds, so approval in words did not lead to financial support."
+  - topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 3
+    stem: "Read: 'Not every old method is useless, nor is every new one better.' The author's attitude is"
+    options:
+      - { id: a, text: "Hostile to change" }
+      - { id: b, text: "Balanced" }
+      - { id: c, text: "Blindly in favour of novelty" }
+      - { id: d, text: "Indifferent to methods" }
+    correct: b
+    explanation: "The sentence refuses both extremes, since old methods are not all useless and new ones are not all better. So the author is balanced."
+  - topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 2
+    stem: "In 'The scarcity of water forced farmers to change crops', 'scarcity' means"
+    options:
+      - { id: a, text: "Abundance" }
+      - { id: b, text: "Purity" }
+      - { id: c, text: "Distribution" }
+      - { id: d, text: "Shortage" }
+    correct: d
+    explanation: "Scarcity means a shortage, an insufficient supply. Abundance is the opposite."
+  - topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 3
+    stem: "Read: 'Reading widely does not by itself make a good writer; one must also write and revise.' Which statement follows?"
+    options:
+      - { id: a, text: "Reading is harmful to writers" }
+      - { id: b, text: "Revision replaces reading entirely" }
+      - { id: c, text: "Reading alone is not sufficient for good writing" }
+      - { id: d, text: "Good writers never revise" }
+    correct: c
+    explanation: "The author adds practice as a further requirement."
+  - topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 3
+    stem: "Read: 'Although the medicine eased the pain, it did not treat the infection.' The medicine"
+    options:
+      - { id: a, text: "Relieved a symptom without curing the cause" }
+      - { id: b, text: "Cured the infection" }
+      - { id: c, text: "Increased the pain" }
+      - { id: d, text: "Had no effect at all" }
+    correct: a
+    explanation: "The medicine eased the pain but did not treat the infection, so it relieved a symptom without curing the cause."
+  - topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 3
+    stem: "Read: 'The island's birds, having never faced predators, did not flee from the sailors.' The birds stayed because they"
+    options:
+      - { id: a, text: "Were unable to fly in all cases" }
+      - { id: b, text: "Had been trained by sailors" }
+      - { id: c, text: "Were asleep" }
+      - { id: d, text: "Had no experience of danger" }
+    correct: d
+    explanation: "The clause 'having never faced predators' gives the reason."
+  - topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 3
+    stem: "Read: 'Prices fell as soon as the harvest reached the market.' The sentence suggests that"
+    options:
+      - { id: a, text: "Demand had vanished" }
+      - { id: b, text: "Greater supply was linked with lower prices" }
+      - { id: c, text: "The harvest was poor" }
+      - { id: d, text: "Prices were fixed by law" }
+    correct: b
+    explanation: "The harvest reaching the market raised supply, and prices fell, so greater supply was linked with lower prices."
+  - topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 4
+    stem: "Read: 'A map that showed every stone would be as large as the land and of no use to a traveller.' The point is that"
+    options:
+      - { id: a, text: "Useful representations must leave out detail" }
+      - { id: b, text: "Maps should be very large" }
+      - { id: c, text: "Travellers do not need maps" }
+      - { id: d, text: "Stones are the most important features" }
+    correct: a
+    explanation: "A map showing every stone would be as large as the land and useless, so a useful representation must leave out detail."
+  - topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 4
+    stem: "Read: 'He called the report thorough, which, coming from him, was high praise indeed.' It implies that he"
+    options:
+      - { id: a, text: "Disliked the report" }
+      - { id: b, text: "Wrote the report himself" }
+      - { id: c, text: "Rarely praised anything" }
+      - { id: d, text: "Praised every report" }
+    correct: c
+    explanation: "The remark matters because praise from him is unusual."
+  - topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 3
+    stem: "Choose the best title: 'Sleep helps the brain strengthen memories. Students who sleep after study often recall more than those who stay awake.'"
+    options:
+      - { id: a, text: "The cost of beds" }
+      - { id: b, text: "Sleep and memory" }
+      - { id: c, text: "Examination rules" }
+      - { id: d, text: "Why students dislike study" }
+    correct: b
+    explanation: "Both sentences link sleep with remembering."
+  - topic_id: b009476c-df09-744f-8467-f19c95eca3c6
+    difficulty: 4
+    stem: "Read: 'If the bridge had been inspected, the crack would have been found.' The sentence implies that"
+    options:
+      - { id: a, text: "The bridge had no crack" }
+      - { id: b, text: "The inspection found the crack" }
+      - { id: c, text: "An inspection is impossible" }
+      - { id: d, text: "The bridge was not inspected" }
+    correct: d
+    explanation: "An unreal past condition shows it did not happen."
+  - topic_id: 602db4ad-62d5-78ba-86d5-cccd2526cdd8
+    difficulty: 1
+    stem: "The process of putting an idea into words or symbols is"
+    options:
+      - { id: a, text: "Decoding" }
+      - { id: b, text: "Feedback" }
+      - { id: c, text: "Encoding" }
+      - { id: d, text: "Noise" }
+    correct: c
+    explanation: "The sender encodes; the receiver decodes."
+  - topic_id: 602db4ad-62d5-78ba-86d5-cccd2526cdd8
+    difficulty: 1
+    stem: "The receiver's response that returns to the sender is"
+    options:
+      - { id: a, text: "Feedback" }
+      - { id: b, text: "Channel" }
+      - { id: c, text: "Encoding" }
+      - { id: d, text: "Source" }
+    correct: a
+    explanation: "Feedback tells the sender how the message was received."
+  - topic_id: 602db4ad-62d5-78ba-86d5-cccd2526cdd8
+    difficulty: 2
+    stem: "Communication through facial expressions and gestures is"
+    options:
+      - { id: a, text: "Written" }
+      - { id: b, text: "Verbal" }
+      - { id: c, text: "Mass media" }
+      - { id: d, text: "Non-verbal" }
+    correct: d
+    explanation: "Facial expressions and gestures carry meaning without words, so they are non-verbal communication."
+  - topic_id: 602db4ad-62d5-78ba-86d5-cccd2526cdd8
+    difficulty: 2
+    stem: "Loud traffic that disturbs a lecture is an example of"
+    options:
+      - { id: a, text: "Semantic noise" }
+      - { id: b, text: "Physical noise" }
+      - { id: c, text: "Positive feedback" }
+      - { id: d, text: "Encoding" }
+    correct: b
+    explanation: "External sound interferes with reception."

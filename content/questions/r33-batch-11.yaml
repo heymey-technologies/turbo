@@ -1,0 +1,1231 @@
+# R33 lit-check questions, batch 11. Original questions written for HeyMey. Shown as "practice set, not official".
+set: r33-batch-11
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R33 draft, in review), written from the official syllabus topic names."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-05
+  exam: cs-professional
+questions:
+  - id: 5e330000-0011-4000-8000-000000000001
+    topic_id: d461e031-a376-727d-84d8-a0bf2aceec41
+    difficulty: 1
+    stem: "Which body issued the International Integrated Reporting Framework?"
+    options:
+      - { id: a, text: "FASB" }
+      - { id: b, text: "IIRC" }
+      - { id: c, text: "IASB" }
+      - { id: d, text: "PCAOB" }
+    correct: b
+    explanation: "The International Integrated Reporting Council (IIRC) published the Integrated Reporting Framework."
+  - id: 5e330000-0011-4000-8000-000000000002
+    topic_id: d461e031-a376-727d-84d8-a0bf2aceec41
+    difficulty: 2
+    stem: "SEBI made the Business Responsibility and Sustainability Report (BRSR) mandatory for which group of listed entities?"
+    options:
+      - { id: a, text: "The top 100 by market capitalisation" }
+      - { id: b, text: "The top 500 by market capitalisation" }
+      - { id: c, text: "The top 1000 by market capitalisation" }
+      - { id: d, text: "Only unlisted public companies" }
+    correct: c
+    explanation: "BRSR reporting applies to the top 1000 listed entities by market capitalisation."
+  - id: 5e330000-0011-4000-8000-000000000003
+    topic_id: d461e031-a376-727d-84d8-a0bf2aceec41
+    difficulty: 3
+    stem: "Integrated Reporting describes six capitals. Which of these is NOT one of them?"
+    options:
+      - { id: a, text: "Financial capital" }
+      - { id: b, text: "Natural capital" }
+      - { id: c, text: "Human capital" }
+      - { id: d, text: "Political capital" }
+    correct: d
+    explanation: "The six capitals are financial, manufactured, intellectual, human, social and relationship, and natural; political capital is not one of them."
+  - id: 5e330000-0011-4000-8000-000000000004
+    topic_id: 6ef4fee1-d6c4-7b92-81c7-7806f09b614f
+    difficulty: 1
+    stem: "Which document is used to transfer ownership of immovable property from a seller to a buyer on sale?"
+    options:
+      - { id: a, text: "Affidavit" }
+      - { id: b, text: "Legal notice" }
+      - { id: c, text: "Sale deed" }
+      - { id: d, text: "Power of attorney" }
+    correct: c
+    explanation: "A sale deed is the instrument that conveys title to immovable property in a sale."
+  - id: 5e330000-0011-4000-8000-000000000005
+    topic_id: 6ef4fee1-d6c4-7b92-81c7-7806f09b614f
+    difficulty: 2
+    stem: "A written statement of facts that the person making it confirms on oath is called a(n)"
+    options:
+      - { id: a, text: "affidavit" }
+      - { id: b, text: "lease deed" }
+      - { id: c, text: "power of attorney" }
+      - { id: d, text: "gift deed" }
+    correct: a
+    explanation: "An affidavit is a sworn written statement of facts."
+  - id: 5e330000-0011-4000-8000-000000000006
+    topic_id: 6ef4fee1-d6c4-7b92-81c7-7806f09b614f
+    difficulty: 3
+    stem: "In the law of evidence, primary evidence of a document means"
+    options:
+      - { id: a, text: "a certified copy of the document" }
+      - { id: b, text: "a photocopy made from the original" }
+      - { id: c, text: "an oral account of its contents" }
+      - { id: d, text: "the original document itself produced for the court's inspection" }
+    correct: d
+    explanation: "Primary evidence is the document itself; copies and oral accounts are secondary evidence."
+  - id: 5e330000-0011-4000-8000-000000000007
+    topic_id: 921bcbf3-8538-70d4-80be-0a914e18caed
+    difficulty: 1
+    stem: "Which of these is a basic quality of good legal drafting?"
+    options:
+      - { id: a, text: "Ambiguity" }
+      - { id: b, text: "Clarity and precision" }
+      - { id: c, text: "Heavy use of jargon" }
+      - { id: d, text: "Needless repetition" }
+    correct: b
+    explanation: "A draft should say exactly what is intended in clear words, so that it cannot be read in more than one way."
+  - id: 5e330000-0011-4000-8000-000000000008
+    topic_id: 921bcbf3-8538-70d4-80be-0a914e18caed
+    difficulty: 2
+    stem: "In a deed, the recitals that state the background facts usually begin with the word"
+    options:
+      - { id: a, text: "Provided" }
+      - { id: b, text: "Notwithstanding" }
+      - { id: c, text: "Whereas" }
+      - { id: d, text: "Hereafter" }
+    correct: c
+    explanation: "Recitals customarily start with 'Whereas' and set out the background to the document."
+  - id: 5e330000-0011-4000-8000-000000000009
+    topic_id: 921bcbf3-8538-70d4-80be-0a914e18caed
+    difficulty: 3
+    stem: "The rule of ejusdem generis means that"
+    options:
+      - { id: a, text: "general words following specific words are read as limited to things of the same kind" }
+      - { id: b, text: "specific words are ignored if general words follow" }
+      - { id: c, text: "the last clause always overrides the first" }
+      - { id: d, text: "words must be read only in their literal dictionary sense" }
+    correct: a
+    explanation: "Under ejusdem generis, general words that follow a list of specific items take their meaning from that list."
+  - id: 5e330000-0011-4000-8000-000000000010
+    topic_id: 1b5387dc-dc9e-780e-8e20-4a50e50d9c56
+    difficulty: 1
+    stem: "Which Act governs the registration of documents in India?"
+    options:
+      - { id: a, text: "Sale of Goods Act, 1930" }
+      - { id: b, text: "Indian Contract Act, 1872" }
+      - { id: c, text: "Negotiable Instruments Act, 1881" }
+      - { id: d, text: "Registration Act, 1908" }
+    correct: d
+    explanation: "The Registration Act, 1908 lays down which documents must be registered and how."
+  - id: 5e330000-0011-4000-8000-000000000011
+    topic_id: 1b5387dc-dc9e-780e-8e20-4a50e50d9c56
+    difficulty: 2
+    stem: "Under the Transfer of Property Act, 1882, a sale of tangible immovable property worth Rs 100 or more can be made only by"
+    options:
+      - { id: a, text: "an oral agreement" }
+      - { id: b, text: "delivery of possession alone" }
+      - { id: c, text: "a registered instrument" }
+      - { id: d, text: "an unregistered letter" }
+    correct: c
+    explanation: "Section 54 requires a registered instrument for such a sale."
+  - id: 5e330000-0011-4000-8000-000000000012
+    topic_id: 1b5387dc-dc9e-780e-8e20-4a50e50d9c56
+    difficulty: 3
+    stem: "Under the Transfer of Property Act, 1882, a lease of immovable property for a term exceeding one year can be made only by"
+    options:
+      - { id: a, text: "a registered instrument" }
+      - { id: b, text: "an oral agreement" }
+      - { id: c, text: "an unregistered but stamped letter" }
+      - { id: d, text: "the verbal consent of witnesses" }
+    correct: a
+    explanation: "Section 107 requires a registered instrument for a lease from year to year or for a term above one year."
+  - id: 5e330000-0011-4000-8000-000000000014
+    topic_id: e1fde9ea-a2ba-79ac-8cbb-83b88459e132
+    difficulty: 2
+    stem: "Which of these is NOT an essential element of a valid contract under the Indian Contract Act, 1872?"
+    options:
+      - { id: a, text: "Free consent" }
+      - { id: b, text: "Lawful object" }
+      - { id: c, text: "Lawful consideration" }
+      - { id: d, text: "Compulsory registration of every contract" }
+    correct: d
+    explanation: "Only certain contracts need registration; free consent, lawful object and lawful consideration are essential for all valid contracts."
+  - id: 5e330000-0011-4000-8000-000000000015
+    topic_id: e1fde9ea-a2ba-79ac-8cbb-83b88459e132
+    difficulty: 3
+    stem: "Under the Transfer of Property Act, 1882, a gift of immovable property must be made by a registered instrument signed by the donor and attested by"
+    options:
+      - { id: a, text: "no witness" }
+      - { id: b, text: "one witness" }
+      - { id: c, text: "at least two witnesses" }
+      - { id: d, text: "a notary only" }
+    correct: c
+    explanation: "Section 123 requires a registered instrument signed by the donor and attested by at least two witnesses."
+  - id: 5e330000-0011-4000-8000-000000000016
+    topic_id: 129342fc-2fd2-7723-8562-fb3aba72cebf
+    difficulty: 1
+    stem: "What is the main purpose of a non-disclosure agreement?"
+    options:
+      - { id: a, text: "To transfer shares to the other party" }
+      - { id: b, text: "To protect confidential information shared between the parties" }
+      - { id: c, text: "To fix the price of goods" }
+      - { id: d, text: "To appoint an auditor" }
+    correct: b
+    explanation: "An NDA binds the parties not to disclose or misuse confidential information."
+  - id: 5e330000-0011-4000-8000-000000000017
+    topic_id: 129342fc-2fd2-7723-8562-fb3aba72cebf
+    difficulty: 2
+    stem: "A force majeure clause in a commercial contract deals with"
+    options:
+      - { id: a, text: "the rate of interest on delayed payment" }
+      - { id: b, text: "the name of the court only" }
+      - { id: c, text: "events beyond the parties' control that prevent performance" }
+      - { id: d, text: "the freedom of either party to change the price" }
+    correct: c
+    explanation: "Force majeure covers events such as natural disasters that make performance impossible and can excuse or suspend it."
+  - id: 5e330000-0011-4000-8000-000000000018
+    topic_id: 129342fc-2fd2-7723-8562-fb3aba72cebf
+    difficulty: 3
+    stem: "Where a contract names a sum payable on breach, under section 74 of the Indian Contract Act, 1872 the aggrieved party is entitled to"
+    options:
+      - { id: a, text: "double the named sum" }
+      - { id: b, text: "no compensation at all" }
+      - { id: c, text: "any amount the claimant chooses" }
+      - { id: d, text: "reasonable compensation not exceeding the named sum" }
+    correct: d
+    explanation: "Section 74 allows reasonable compensation, capped at the amount named in the contract."
+  - id: 5e330000-0011-4000-8000-000000000019
+    topic_id: 8a3b667e-8a82-7bcb-868e-f1732d5e807a
+    difficulty: 1
+    stem: "Which document of a company states its name, registered office State and objects?"
+    options:
+      - { id: a, text: "Memorandum of Association" }
+      - { id: b, text: "Prospectus" }
+      - { id: c, text: "Share certificate" }
+      - { id: d, text: "Board minutes" }
+    correct: a
+    explanation: "The Memorandum of Association is the charter document containing these clauses."
+  - id: 5e330000-0011-4000-8000-000000000020
+    topic_id: 8a3b667e-8a82-7bcb-868e-f1732d5e807a
+    difficulty: 2
+    stem: "Which document contains the regulations for the internal management of a company?"
+    options:
+      - { id: a, text: "Certificate of incorporation" }
+      - { id: b, text: "Articles of Association" }
+      - { id: c, text: "Prospectus" }
+      - { id: d, text: "Auditor's report" }
+    correct: b
+    explanation: "The Articles of Association set out the rules for managing the company's internal affairs."
+  - id: 5e330000-0011-4000-8000-000000000021
+    topic_id: 8a3b667e-8a82-7bcb-868e-f1732d5e807a
+    difficulty: 3
+    stem: "Under section 101 of the Companies Act, 2013, notice of a general meeting must ordinarily be given at least how many clear days before the meeting?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "14 days" }
+      - { id: c, text: "30 days" }
+      - { id: d, text: "21 days" }
+    correct: d
+    explanation: "A general meeting needs at least 21 clear days' notice, unless shorter notice is validly consented to."
+  - id: 5e330000-0011-4000-8000-000000000022
+    topic_id: a4754fa2-42a4-70bf-8640-d9f538705303
+    difficulty: 1
+    stem: "What is the first task before writing a legal opinion?"
+    options:
+      - { id: a, text: "Quote the fee" }
+      - { id: b, text: "Copy a previous opinion" }
+      - { id: c, text: "Understand the facts and the question put to you" }
+      - { id: d, text: "Send a draft to the opposing party" }
+    correct: c
+    explanation: "A sound opinion rests on a correct understanding of the facts and the exact question asked."
+  - id: 5e330000-0011-4000-8000-000000000023
+    topic_id: a4754fa2-42a4-70bf-8640-d9f538705303
+    difficulty: 2
+    stem: "After stating the facts and framing the issues, an opinion writer should next"
+    options:
+      - { id: a, text: "analyse the relevant law and apply it to the facts" }
+      - { id: b, text: "sign and send the opinion" }
+      - { id: c, text: "repeat the facts a second time" }
+      - { id: d, text: "attach an invoice" }
+    correct: a
+    explanation: "The reasoning step applies the law to the facts before a conclusion is reached."
+  - id: 5e330000-0011-4000-8000-000000000024
+    topic_id: a4754fa2-42a4-70bf-8640-d9f538705303
+    difficulty: 3
+    stem: "If some facts are not available when an opinion is written, the writer should"
+    options:
+      - { id: a, text: "hide the gap and guess" }
+      - { id: b, text: "state clearly the assumptions on which the opinion is based" }
+      - { id: c, text: "refuse to give any reasons" }
+      - { id: d, text: "change the question asked" }
+    correct: b
+    explanation: "Stating assumptions openly lets the reader see when the opinion would change if the facts differ."
+  - id: 5e330000-0011-4000-8000-000000000025
+    topic_id: c86b61cd-b822-790c-8bd4-66b29b8d4127
+    difficulty: 1
+    stem: "Commercial contract management mainly concerns"
+    options:
+      - { id: a, text: "only drafting the first clause" }
+      - { id: b, text: "administering a contract through performance, monitoring and closure" }
+      - { id: c, text: "only collecting stamp duty" }
+      - { id: d, text: "only filing the contract away" }
+    correct: b
+    explanation: "Contract management covers the whole life of a contract after it is made, including performance, monitoring and closure."
+  - id: 5e330000-0011-4000-8000-000000000026
+    topic_id: c86b61cd-b822-790c-8bd4-66b29b8d4127
+    difficulty: 2
+    stem: "A key performance indicator in a service contract is used to"
+    options:
+      - { id: a, text: "fix the stamp duty" }
+      - { id: b, text: "appoint the arbitrator" }
+      - { id: c, text: "measure performance against the agreed standard" }
+      - { id: d, text: "change the governing law" }
+    correct: c
+    explanation: "KPIs give measurable targets against which the supplier's performance is checked."
+  - id: 5e330000-0011-4000-8000-000000000027
+    topic_id: c86b61cd-b822-790c-8bd4-66b29b8d4127
+    difficulty: 3
+    stem: "A variation to an existing contract is best made by"
+    options:
+      - { id: a, text: "the agreement of both parties, recorded in a written amendment" }
+      - { id: b, text: "the unilateral decision of one party" }
+      - { id: c, text: "a passing oral remark" }
+      - { id: d, text: "a change in office timings" }
+    correct: a
+    explanation: "A contract can be varied by mutual agreement, and a written amendment avoids later dispute."
+  - id: 5e330000-0011-4000-8000-000000000028
+    topic_id: 7a154c97-4c5a-7962-87e3-6641680c7a50
+    difficulty: 1
+    stem: "Which is the apex court in India's judicial system?"
+    options:
+      - { id: a, text: "High Court" }
+      - { id: b, text: "National Company Law Tribunal" }
+      - { id: c, text: "Supreme Court" }
+      - { id: d, text: "District Court" }
+    correct: c
+    explanation: "The Supreme Court of India is the highest court."
+  - id: 5e330000-0011-4000-8000-000000000029
+    topic_id: 7a154c97-4c5a-7962-87e3-6641680c7a50
+    difficulty: 2
+    stem: "Which Article of the Constitution empowers High Courts to issue writs?"
+    options:
+      - { id: a, text: "Article 32" }
+      - { id: b, text: "Article 226" }
+      - { id: c, text: "Article 14" }
+      - { id: d, text: "Article 368" }
+    correct: b
+    explanation: "Article 226 gives High Courts power to issue writs; Article 32 is the corresponding remedy before the Supreme Court."
+  - id: 5e330000-0011-4000-8000-000000000030
+    topic_id: 7a154c97-4c5a-7962-87e3-6641680c7a50
+    difficulty: 3
+    stem: "An appeal against an order of the National Company Law Tribunal lies to the"
+    options:
+      - { id: a, text: "Company Law Board" }
+      - { id: b, text: "Securities Appellate Tribunal" }
+      - { id: c, text: "District Court" }
+      - { id: d, text: "National Company Law Appellate Tribunal" }
+    correct: d
+    explanation: "Section 421 of the Companies Act, 2013 provides appeals from NCLT orders to the NCLAT."
+  - id: 5e330000-0011-4000-8000-000000000031
+    topic_id: 025e377d-7fa4-79ca-8c59-a15087a1d5d1
+    difficulty: 1
+    stem: "The document in which a defendant replies to the plaint in a civil suit is the"
+    options:
+      - { id: a, text: "written statement" }
+      - { id: b, text: "decree" }
+      - { id: c, text: "summons" }
+      - { id: d, text: "warrant" }
+    correct: a
+    explanation: "The defendant answers the plaintiff's claims in a written statement."
+  - id: 5e330000-0011-4000-8000-000000000032
+    topic_id: 025e377d-7fa4-79ca-8c59-a15087a1d5d1
+    difficulty: 2
+    stem: "A pleading should contain"
+    options:
+      - { id: a, text: "only the evidence" }
+      - { id: b, text: "the material facts but not the evidence" }
+      - { id: c, text: "only legal arguments" }
+      - { id: d, text: "only a list of witnesses" }
+    correct: b
+    explanation: "Under Order VI of the Code of Civil Procedure, pleadings state material facts and leave the evidence for trial."
+  - id: 5e330000-0011-4000-8000-000000000033
+    topic_id: 025e377d-7fa4-79ca-8c59-a15087a1d5d1
+    difficulty: 3
+    stem: "In an ordinary civil suit under the Code of Civil Procedure, the defendant should file the written statement within how many days of service of summons?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "15 days" }
+      - { id: c, text: "30 days" }
+      - { id: d, text: "60 days" }
+    correct: c
+    explanation: "Order VIII Rule 1 sets 30 days, which the court may extend up to a maximum of 90 days."
+  - id: 5e330000-0011-4000-8000-000000000034
+    topic_id: 30401e99-1ce6-7758-8e83-c0248954890a
+    difficulty: 1
+    stem: "Examination-in-chief of a witness is conducted by"
+    options:
+      - { id: a, text: "the judge" }
+      - { id: b, text: "the party who calls the witness" }
+      - { id: c, text: "the opposing party" }
+      - { id: d, text: "the Registrar" }
+    correct: b
+    explanation: "The party who calls a witness conducts the first round of questioning, called examination-in-chief."
+  - id: 5e330000-0011-4000-8000-000000000035
+    topic_id: 30401e99-1ce6-7758-8e83-c0248954890a
+    difficulty: 2
+    stem: "Cross-examination of a witness is conducted by"
+    options:
+      - { id: a, text: "the party who called the witness" }
+      - { id: b, text: "the court clerk" }
+      - { id: c, text: "the adverse party" }
+      - { id: d, text: "the witness's friend" }
+    correct: c
+    explanation: "The opposing side cross-examines the witness to test the evidence given."
+  - id: 5e330000-0011-4000-8000-000000000036
+    topic_id: 30401e99-1ce6-7758-8e83-c0248954890a
+    difficulty: 3
+    stem: "Under section 432 of the Companies Act, 2013, who may appear on behalf of a party before the Tribunal?"
+    options:
+      - { id: a, text: "Only the Registrar" }
+      - { id: b, text: "Only persons approved by SEBI" }
+      - { id: c, text: "Only retired judges" }
+      - { id: d, text: "A chartered accountant, cost accountant, company secretary or legal practitioner" }
+    correct: d
+    explanation: "Section 432 allows a party to appear personally or through these professionals."
+  - id: 5e330000-0011-4000-8000-000000000037
+    topic_id: fdb8a150-fd2c-7d31-8d50-8cdafc820399
+    difficulty: 1
+    stem: "A petition alleging oppression and mismanagement in a company is filed before the"
+    options:
+      - { id: a, text: "Registrar of Companies" }
+      - { id: b, text: "National Company Law Tribunal" }
+      - { id: c, text: "SEBI" }
+      - { id: d, text: "Competition Commission of India" }
+    correct: b
+    explanation: "Section 241 of the Companies Act, 2013 lets eligible members apply to the NCLT."
+  - id: 5e330000-0011-4000-8000-000000000038
+    topic_id: fdb8a150-fd2c-7d31-8d50-8cdafc820399
+    difficulty: 2
+    stem: "An appeal against an order of the NCLAT lies to the Supreme Court within how many days of receiving the order?"
+    options:
+      - { id: a, text: "15 days" }
+      - { id: b, text: "30 days" }
+      - { id: c, text: "45 days" }
+      - { id: d, text: "60 days" }
+    correct: d
+    explanation: "Section 423 allows an appeal to the Supreme Court within 60 days, extendable on sufficient cause."
+  - id: 5e330000-0011-4000-8000-000000000039
+    topic_id: fdb8a150-fd2c-7d31-8d50-8cdafc820399
+    difficulty: 3
+    stem: "For a company with share capital, which members may apply to the Tribunal for relief against oppression under section 244?"
+    options:
+      - { id: a, text: "At least 100 members or one-tenth of the total members, whichever is less, or members holding one-tenth of the issued share capital" }
+      - { id: b, text: "Any ten members" }
+      - { id: c, text: "Members holding at least half of the shares" }
+      - { id: d, text: "Only members holding three-fourths of the shares" }
+    correct: a
+    explanation: "Section 244 sets the threshold at 100 members or one-tenth of the members, whichever is less, or one-tenth of the issued share capital."
+  - id: 5e330000-0011-4000-8000-000000000041
+    topic_id: fa2ac7cf-b45a-796a-8349-b732aa58ea74
+    difficulty: 2
+    stem: "An appeal to the Securities Appellate Tribunal must be filed within how many days of receiving the SEBI order?"
+    options:
+      - { id: a, text: "45 days" }
+      - { id: b, text: "15 days" }
+      - { id: c, text: "90 days" }
+      - { id: d, text: "120 days" }
+    correct: a
+    explanation: "Section 15T of the SEBI Act, 1992 gives 45 days, which the Tribunal may extend for sufficient cause."
+  - id: 5e330000-0011-4000-8000-000000000043
+    topic_id: a68cadd3-08b8-74c3-8977-55f2e47afa68
+    difficulty: 1
+    stem: "Which body is established under the Competition Act, 2002?"
+    options:
+      - { id: a, text: "Competition Commission of India" }
+      - { id: b, text: "SEBI" }
+      - { id: c, text: "Reserve Bank of India" }
+      - { id: d, text: "IRDAI" }
+    correct: a
+    explanation: "The Competition Commission of India enforces the Competition Act, 2002."
+  - id: 5e330000-0011-4000-8000-000000000044
+    topic_id: a68cadd3-08b8-74c3-8977-55f2e47afa68
+    difficulty: 2
+    stem: "Who is the Adjudicating Authority for corporate persons under the Insolvency and Bankruptcy Code, 2016?"
+    options:
+      - { id: a, text: "High Court" }
+      - { id: b, text: "National Company Law Tribunal" }
+      - { id: c, text: "Securities Appellate Tribunal" }
+      - { id: d, text: "Competition Commission of India" }
+    correct: b
+    explanation: "For companies and other corporate persons, the NCLT is the Adjudicating Authority under the Code."
+  - id: 5e330000-0011-4000-8000-000000000045
+    topic_id: a68cadd3-08b8-74c3-8977-55f2e47afa68
+    difficulty: 3
+    stem: "An appeal against an order of the Competition Commission of India lies to the"
+    options:
+      - { id: a, text: "Securities Appellate Tribunal" }
+      - { id: b, text: "Debt Recovery Tribunal" }
+      - { id: c, text: "High Court" }
+      - { id: d, text: "National Company Law Appellate Tribunal" }
+    correct: d
+    explanation: "Appeals from the CCI go to the NCLAT, which replaced the earlier Competition Appellate Tribunal."
+  - id: 5e330000-0011-4000-8000-000000000046
+    topic_id: bb9f8ed0-6a6e-787d-8700-6b74aff7b7a4
+    difficulty: 1
+    stem: "In a business, compliance means"
+    options:
+      - { id: a, text: "conforming to applicable laws, rules and standards" }
+      - { id: b, text: "maximising profit at any cost" }
+      - { id: c, text: "hiring more staff" }
+      - { id: d, text: "advertising the company's products" }
+    correct: a
+    explanation: "Compliance is following the laws, regulations and standards that apply to the organisation."
+  - id: 5e330000-0011-4000-8000-000000000047
+    topic_id: bb9f8ed0-6a6e-787d-8700-6b74aff7b7a4
+    difficulty: 2
+    stem: "Secretarial Standards under the Companies Act, 2013 are issued by"
+    options:
+      - { id: a, text: "ICAI" }
+      - { id: b, text: "ICSI" }
+      - { id: c, text: "SEBI" }
+      - { id: d, text: "the Registrar of Companies" }
+    correct: b
+    explanation: "The Institute of Company Secretaries of India issues Secretarial Standards, which are approved by the Central Government."
+  - id: 5e330000-0011-4000-8000-000000000048
+    topic_id: bb9f8ed0-6a6e-787d-8700-6b74aff7b7a4
+    difficulty: 3
+    stem: "Secretarial Standard 2 (SS-2) deals with"
+    options:
+      - { id: a, text: "Meetings of the Board of Directors" }
+      - { id: b, text: "Dividend" }
+      - { id: c, text: "Report of the Board of Directors" }
+      - { id: d, text: "General Meetings" }
+    correct: d
+    explanation: "SS-1 covers Board meetings and SS-2 covers general meetings."
+  - id: 5e330000-0011-4000-8000-000000000049
+    topic_id: 8ac19beb-1c7f-7f3d-8648-653f347f60eb
+    difficulty: 1
+    stem: "Section 88 of the Companies Act, 2013 requires a company to maintain a"
+    options:
+      - { id: a, text: "register of charges" }
+      - { id: b, text: "register of loans" }
+      - { id: c, text: "register of members" }
+      - { id: d, text: "register of contracts" }
+    correct: c
+    explanation: "Section 88 requires registers of members, debenture holders and other security holders."
+  - id: 5e330000-0011-4000-8000-000000000050
+    topic_id: 8ac19beb-1c7f-7f3d-8648-653f347f60eb
+    difficulty: 2
+    stem: "Under Secretarial Standard 1, minutes of Board meetings are to be preserved"
+    options:
+      - { id: a, text: "for 3 years" }
+      - { id: b, text: "permanently" }
+      - { id: c, text: "for 8 years" }
+      - { id: d, text: "for 1 year" }
+    correct: b
+    explanation: "Minutes books of Board meetings must be preserved permanently, in physical or electronic form."
+  - id: 5e330000-0011-4000-8000-000000000051
+    topic_id: 8ac19beb-1c7f-7f3d-8648-653f347f60eb
+    difficulty: 3
+    stem: "Under section 118 of the Companies Act, 2013, minutes of a meeting must be entered in the minutes book within how many days of its conclusion?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "60 days" }
+      - { id: c, text: "15 days" }
+      - { id: d, text: "30 days" }
+    correct: d
+    explanation: "Section 118 requires the minutes to be entered in the minutes book within 30 days of the conclusion of the meeting."
+  - id: 5e330000-0011-4000-8000-000000000052
+    topic_id: 0b533e08-5f8e-77c6-842b-6a5a97d987e1
+    difficulty: 1
+    stem: "Which of these is used to sign documents electronically for filing on the MCA portal?"
+    options:
+      - { id: a, text: "Digital Signature Certificate" }
+      - { id: b, text: "Rubber stamp" }
+      - { id: c, text: "Fax copy" }
+      - { id: d, text: "Postal receipt" }
+    correct: a
+    explanation: "Forms filed with the Ministry of Corporate Affairs are signed with a Digital Signature Certificate."
+  - id: 5e330000-0011-4000-8000-000000000053
+    topic_id: 0b533e08-5f8e-77c6-842b-6a5a97d987e1
+    difficulty: 2
+    stem: "A practising company secretary certifies the annual return of a company in Form"
+    options:
+      - { id: a, text: "AOC-4" }
+      - { id: b, text: "DIR-3" }
+      - { id: c, text: "MGT-8" }
+      - { id: d, text: "INC-20A" }
+    correct: c
+    explanation: "Form MGT-8 is the certificate by a practising professional on the annual return."
+  - id: 5e330000-0011-4000-8000-000000000054
+    topic_id: 0b533e08-5f8e-77c6-842b-6a5a97d987e1
+    difficulty: 3
+    stem: "Apart from listed companies, a company's annual return must be certified by a practising company secretary if its paid-up capital is at least ____ or its turnover is at least ____."
+    options:
+      - { id: a, text: "Rs 1 crore; Rs 5 crore" }
+      - { id: b, text: "Rs 10 crore; Rs 50 crore" }
+      - { id: c, text: "Rs 50 crore; Rs 250 crore" }
+      - { id: d, text: "Rs 100 crore; Rs 500 crore" }
+    correct: b
+    explanation: "The proviso to section 92(2) sets the limits at Rs 10 crore paid-up capital or Rs 50 crore turnover."
+  - id: 5e330000-0011-4000-8000-000000000055
+    topic_id: e5754099-7670-7b5d-8998-4c82d0b83d35
+    difficulty: 1
+    stem: "The Institute of Company Secretaries of India is established under the"
+    options:
+      - { id: a, text: "Advocates Act, 1961" }
+      - { id: b, text: "Chartered Accountants Act, 1949" }
+      - { id: c, text: "Cost and Works Accountants Act, 1959" }
+      - { id: d, text: "Company Secretaries Act, 1980" }
+    correct: d
+    explanation: "ICSI is a statutory body created by the Company Secretaries Act, 1980."
+  - id: 5e330000-0011-4000-8000-000000000056
+    topic_id: e5754099-7670-7b5d-8998-4c82d0b83d35
+    difficulty: 2
+    stem: "Where is the headquarters of the Institute of Company Secretaries of India?"
+    options:
+      - { id: a, text: "New Delhi" }
+      - { id: b, text: "Mumbai" }
+      - { id: c, text: "Kolkata" }
+      - { id: d, text: "Chennai" }
+    correct: a
+    explanation: "The Institute of Company Secretaries of India has its headquarters in New Delhi, with regional councils and chapters elsewhere in the country."
+  - id: 5e330000-0011-4000-8000-000000000057
+    topic_id: e5754099-7670-7b5d-8998-4c82d0b83d35
+    difficulty: 3
+    stem: "Under the Company Secretaries Act, 1980, complaints of professional or other misconduct are dealt with by the"
+    options:
+      - { id: a, text: "Peer Review Board" }
+      - { id: b, text: "Board of Discipline and the Disciplinary Committee" }
+      - { id: c, text: "Finance Committee" }
+      - { id: d, text: "Examination Committee" }
+    correct: b
+    explanation: "The Act provides a Board of Discipline and a Disciplinary Committee to inquire into misconduct."
+  - id: 5e330000-0011-4000-8000-000000000058
+    topic_id: a53d63ea-ba29-7296-88ac-97c6c7f18bdf
+    difficulty: 1
+    stem: "Ethics refers to"
+    options:
+      - { id: a, text: "rules of arithmetic" }
+      - { id: b, text: "moral principles that guide what is right and wrong" }
+      - { id: c, text: "rates of tax" }
+      - { id: d, text: "court procedures" }
+    correct: b
+    explanation: "Ethics is the set of moral principles that guide conduct."
+  - id: 5e330000-0011-4000-8000-000000000059
+    topic_id: a53d63ea-ba29-7296-88ac-97c6c7f18bdf
+    difficulty: 2
+    stem: "A professional may disclose a client's confidential information only"
+    options:
+      - { id: a, text: "whenever a friend asks" }
+      - { id: b, text: "when it benefits the professional" }
+      - { id: c, text: "with the client's consent or when the law requires it" }
+      - { id: d, text: "never, even if a court orders it" }
+    correct: c
+    explanation: "The duty of confidentiality yields only to the client's consent or a legal requirement."
+  - id: 5e330000-0011-4000-8000-000000000060
+    topic_id: a53d63ea-ba29-7296-88ac-97c6c7f18bdf
+    difficulty: 3
+    stem: "In professional ethics, the principle of integrity means"
+    options:
+      - { id: a, text: "following whatever is fashionable" }
+      - { id: b, text: "charging high fees" }
+      - { id: c, text: "working long hours" }
+      - { id: d, text: "being straightforward and honest in all professional dealings" }
+    correct: d
+    explanation: "Integrity requires honesty and straightforwardness in professional work."
+  - id: 5e330000-0011-4000-8000-000000000061
+    topic_id: 122557bb-b4d0-779e-877a-9f06c550362e
+    difficulty: 1
+    stem: "Adjudicating officers who decide penalties under the Companies Act, 2013 are appointed by the"
+    options:
+      - { id: a, text: "Central Government" }
+      - { id: b, text: "ICSI" }
+      - { id: c, text: "board of the company" }
+      - { id: d, text: "SEBI" }
+    correct: a
+    explanation: "Section 454 empowers the Central Government to appoint adjudicating officers."
+  - id: 5e330000-0011-4000-8000-000000000062
+    topic_id: 122557bb-b4d0-779e-877a-9f06c550362e
+    difficulty: 2
+    stem: "Under section 447 of the Companies Act, 2013, a person guilty of fraud is punishable with imprisonment of not less than"
+    options:
+      - { id: a, text: "1 month" }
+      - { id: b, text: "2 years" }
+      - { id: c, text: "3 months" }
+      - { id: d, text: "6 months" }
+    correct: d
+    explanation: "Section 447 prescribes imprisonment from six months up to ten years, with a fine."
+  - id: 5e330000-0011-4000-8000-000000000063
+    topic_id: 122557bb-b4d0-779e-877a-9f06c550362e
+    difficulty: 3
+    stem: "Which offences cannot be compounded under section 441 of the Companies Act, 2013?"
+    options:
+      - { id: a, text: "Offences punishable with fine only" }
+      - { id: b, text: "Offences punishable with imprisonment only, or with imprisonment and also fine" }
+      - { id: c, text: "Offences punishable with imprisonment or with fine" }
+      - { id: d, text: "Every offence under the Act, without exception" }
+    correct: b
+    explanation: "Section 441 excludes offences punishable with imprisonment only, or with imprisonment and also fine, from compounding."
+  - id: 5e330000-0011-4000-8000-000000000064
+    topic_id: c05740db-447c-754a-86c8-709d65f71e5b
+    difficulty: 1
+    stem: "An appeal against an order of an adjudicating officer under the Companies Act, 2013 lies to the"
+    options:
+      - { id: a, text: "NCLAT" }
+      - { id: b, text: "Securities Appellate Tribunal" }
+      - { id: c, text: "Regional Director" }
+      - { id: d, text: "Supreme Court" }
+    correct: c
+    explanation: "Section 454(5) provides an appeal to the Regional Director."
+  - id: 5e330000-0011-4000-8000-000000000065
+    topic_id: c05740db-447c-754a-86c8-709d65f71e5b
+    difficulty: 2
+    stem: "Section 245 of the Companies Act, 2013 provides for"
+    options:
+      - { id: a, text: "rotation of auditors" }
+      - { id: b, text: "class action by members and depositors" }
+      - { id: c, text: "corporate social responsibility" }
+      - { id: d, text: "buy-back of shares" }
+    correct: b
+    explanation: "Section 245 lets specified members or depositors file a class action before the Tribunal."
+  - id: 5e330000-0011-4000-8000-000000000066
+    topic_id: c05740db-447c-754a-86c8-709d65f71e5b
+    difficulty: 3
+    stem: "On finding that a company's affairs are conducted in an oppressive manner, the Tribunal may under section 242"
+    options:
+      - { id: a, text: "take no action unless SEBI directs" }
+      - { id: b, text: "pass an order regulating the conduct of the company's affairs in future" }
+      - { id: c, text: "amend the Constitution" }
+      - { id: d, text: "appoint the Registrar as the company's auditor" }
+    correct: b
+    explanation: "Section 242 lets the Tribunal make orders such as regulating the company's future conduct, among other reliefs."
+  - id: 5e330000-0011-4000-8000-000000000067
+    topic_id: b0ac5737-5988-74ef-80d1-210fc5017dc4
+    difficulty: 1
+    stem: "A statutory audit is"
+    options:
+      - { id: a, text: "a voluntary check by a friend" }
+      - { id: b, text: "a casual stock count" }
+      - { id: c, text: "any audit done on a Sunday" }
+      - { id: d, text: "an audit required by law, such as under the Companies Act, 2013" }
+    correct: d
+    explanation: "A statutory audit is one that the law makes compulsory."
+  - id: 5e330000-0011-4000-8000-000000000068
+    topic_id: b0ac5737-5988-74ef-80d1-210fc5017dc4
+    difficulty: 2
+    stem: "A cost audit under section 148 of the Companies Act, 2013 is an audit of"
+    options:
+      - { id: a, text: "the cost records of prescribed companies" }
+      - { id: b, text: "the secretarial records of a company" }
+      - { id: c, text: "income tax returns only" }
+      - { id: d, text: "staff attendance registers" }
+    correct: a
+    explanation: "Section 148 requires prescribed classes of companies to maintain cost records and have them audited."
+  - id: 5e330000-0011-4000-8000-000000000069
+    topic_id: b0ac5737-5988-74ef-80d1-210fc5017dc4
+    difficulty: 3
+    stem: "The main aim of a forensic audit is to"
+    options:
+      - { id: a, text: "prepare the budget" }
+      - { id: b, text: "print the annual report" }
+      - { id: c, text: "investigate suspected fraud and collect evidence for legal proceedings" }
+      - { id: d, text: "set tax rates" }
+    correct: c
+    explanation: "A forensic audit examines records to detect and prove fraud, producing evidence that can be used in proceedings."
+  - id: 5e330000-0011-4000-8000-000000000070
+    topic_id: 075d87fa-2690-7563-8608-f02c138e7d7e
+    difficulty: 1
+    stem: "An audit engagement letter is"
+    options:
+      - { id: a, text: "a letter recording the agreed terms of the audit engagement" }
+      - { id: b, text: "a share certificate" }
+      - { id: c, text: "a bank statement" }
+      - { id: d, text: "an invoice for goods" }
+    correct: a
+    explanation: "The engagement letter sets out the scope, responsibilities and terms agreed between the auditor and the client."
+  - id: 5e330000-0011-4000-8000-000000000071
+    topic_id: 075d87fa-2690-7563-8608-f02c138e7d7e
+    difficulty: 2
+    stem: "After the first auditor, the auditor of a company is appointed by"
+    options:
+      - { id: a, text: "the Registrar of Companies" }
+      - { id: b, text: "the tax officer" }
+      - { id: c, text: "the members at the annual general meeting" }
+      - { id: d, text: "the CEO alone" }
+    correct: c
+    explanation: "Under section 139, members appoint the auditor at the AGM; only the first auditor is appointed by the Board."
+  - id: 5e330000-0011-4000-8000-000000000072
+    topic_id: 075d87fa-2690-7563-8608-f02c138e7d7e
+    difficulty: 3
+    stem: "Under section 139(2) of the Companies Act, 2013, an audit firm may be appointed as auditor of a listed company for a maximum of"
+    options:
+      - { id: a, text: "one term of five years" }
+      - { id: b, text: "three terms of five years" }
+      - { id: c, text: "an unlimited period" }
+      - { id: d, text: "two terms of five consecutive years each" }
+    correct: d
+    explanation: "A firm can hold two consecutive terms of five years, while an individual auditor can hold one term."
+  - id: 5e330000-0011-4000-8000-000000000074
+    topic_id: e16951bf-40f1-773c-8f7a-7229888caa63
+    difficulty: 2
+    stem: "Verification of assets by an auditor means"
+    options:
+      - { id: a, text: "counting staff attendance" }
+      - { id: b, text: "testing employees' skills" }
+      - { id: c, text: "computing income tax" }
+      - { id: d, text: "confirming the existence, ownership and value of the assets" }
+    correct: d
+    explanation: "Verification establishes that assets exist, belong to the entity and are properly valued."
+  - id: 5e330000-0011-4000-8000-000000000075
+    topic_id: e16951bf-40f1-773c-8f7a-7229888caa63
+    difficulty: 3
+    stem: "In auditing, information is material if"
+    options:
+      - { id: a, text: "its omission or misstatement could influence the decisions of users of the financial statements" }
+      - { id: b, text: "it is printed in bold" }
+      - { id: c, text: "it relates only to cash" }
+      - { id: d, text: "it is more than one year old" }
+    correct: a
+    explanation: "Materiality depends on whether leaving out or misstating an item could change users' economic decisions."
+  - id: 5e330000-0011-4000-8000-000000000076
+    topic_id: d1d5b739-5019-7522-810c-90b72af15fc6
+    difficulty: 1
+    stem: "Audit working papers are"
+    options:
+      - { id: a, text: "the auditor's holiday plan" }
+      - { id: b, text: "the company's advertisements" }
+      - { id: c, text: "the auditor's record of procedures performed, evidence obtained and conclusions reached" }
+      - { id: d, text: "the customer list" }
+    correct: c
+    explanation: "Working papers document what the auditor did, found and concluded."
+  - id: 5e330000-0011-4000-8000-000000000077
+    topic_id: d1d5b739-5019-7522-810c-90b72af15fc6
+    difficulty: 2
+    stem: "An audit programme is"
+    options:
+      - { id: a, text: "the auditor's fee schedule" }
+      - { id: b, text: "a detailed list of the audit procedures to be performed" }
+      - { id: c, text: "the share register" }
+      - { id: d, text: "the Board's minutes" }
+    correct: b
+    explanation: "The audit programme sets out the procedures planned to gather the evidence needed."
+  - id: 5e330000-0011-4000-8000-000000000078
+    topic_id: d1d5b739-5019-7522-810c-90b72af15fc6
+    difficulty: 3
+    stem: "Audit evidence should be"
+    options:
+      - { id: a, text: "sufficient and appropriate" }
+      - { id: b, text: "large in volume only" }
+      - { id: c, text: "collected from management only" }
+      - { id: d, text: "oral only" }
+    correct: a
+    explanation: "Sufficiency measures the quantity of evidence and appropriateness measures its relevance and reliability."
+  - id: 5e330000-0011-4000-8000-000000000079
+    topic_id: 50a3e42e-45df-721d-87c1-0369016d0232
+    difficulty: 1
+    stem: "An unmodified audit opinion states that the financial statements"
+    options:
+      - { id: a, text: "are free from every error" }
+      - { id: b, text: "give a true and fair view in all material respects" }
+      - { id: c, text: "are guaranteed by the auditor" }
+      - { id: d, text: "have been approved by the tax officer" }
+    correct: b
+    explanation: "An unmodified opinion says the statements present a true and fair view in all material respects."
+  - id: 5e330000-0011-4000-8000-000000000080
+    topic_id: 50a3e42e-45df-721d-87c1-0369016d0232
+    difficulty: 2
+    stem: "An auditor issues a qualified opinion when the misstatements are"
+    options:
+      - { id: a, text: "only immaterial" }
+      - { id: b, text: "both material and pervasive" }
+      - { id: c, text: "material but not pervasive" }
+      - { id: d, text: "absent altogether" }
+    correct: c
+    explanation: "A qualified opinion fits misstatements that are material but not pervasive; pervasive ones lead to an adverse opinion."
+  - id: 5e330000-0011-4000-8000-000000000081
+    topic_id: 50a3e42e-45df-721d-87c1-0369016d0232
+    difficulty: 3
+    stem: "An auditor gives a disclaimer of opinion when"
+    options:
+      - { id: a, text: "misstatements are trivial" }
+      - { id: b, text: "all evidence has been obtained" }
+      - { id: c, text: "management accepts all the changes" }
+      - { id: d, text: "the auditor cannot obtain sufficient appropriate evidence and the possible effects could be material and pervasive" }
+    correct: d
+    explanation: "Where the auditor cannot get enough evidence and the possible effects are material and pervasive, no opinion can be formed."
+  - id: 5e330000-0011-4000-8000-000000000082
+    topic_id: b31ed4e6-ddae-71ac-87da-642abd4360f8
+    difficulty: 1
+    stem: "Which section of the Companies Act, 2013 provides for secretarial audit?"
+    options:
+      - { id: a, text: "Section 135" }
+      - { id: b, text: "Section 204" }
+      - { id: c, text: "Section 138" }
+      - { id: d, text: "Section 139" }
+    correct: b
+    explanation: "Section 204 deals with secretarial audit for listed and certain other companies."
+  - id: 5e330000-0011-4000-8000-000000000083
+    topic_id: b31ed4e6-ddae-71ac-87da-642abd4360f8
+    difficulty: 2
+    stem: "The secretarial audit report is given in Form"
+    options:
+      - { id: a, text: "MGT-7" }
+      - { id: b, text: "AOC-4" }
+      - { id: c, text: "MR-3" }
+      - { id: d, text: "DIR-12" }
+    correct: c
+    explanation: "Form MR-3 is the prescribed format of the secretarial audit report."
+  - id: 5e330000-0011-4000-8000-000000000084
+    topic_id: b31ed4e6-ddae-71ac-87da-642abd4360f8
+    difficulty: 3
+    stem: "A public unlisted company must get a secretarial audit if its paid-up share capital is at least ____ or its turnover is at least ____."
+    options:
+      - { id: a, text: "Rs 50 crore; Rs 250 crore" }
+      - { id: b, text: "Rs 5 crore; Rs 25 crore" }
+      - { id: c, text: "Rs 1 crore; Rs 5 crore" }
+      - { id: d, text: "Rs 500 crore; Rs 1000 crore" }
+    correct: a
+    explanation: "Rule 9 of the Companies (Appointment and Remuneration of Managerial Personnel) Rules sets these limits."
+  - id: 5e330000-0011-4000-8000-000000000085
+    topic_id: d56242ff-4b25-7db1-80ce-b6def294d8df
+    difficulty: 1
+    stem: "The main purpose of internal audit is to"
+    options:
+      - { id: a, text: "file the company's tax return" }
+      - { id: b, text: "appoint directors" }
+      - { id: c, text: "declare dividends" }
+      - { id: d, text: "give independent assurance and advice to improve risk management, control and governance" }
+    correct: d
+    explanation: "Internal audit evaluates and helps improve an organisation's risk management, controls and governance."
+  - id: 5e330000-0011-4000-8000-000000000086
+    topic_id: d56242ff-4b25-7db1-80ce-b6def294d8df
+    difficulty: 2
+    stem: "Section 138 of the Companies Act, 2013 requires internal audit for"
+    options:
+      - { id: a, text: "every listed company and prescribed classes of unlisted companies" }
+      - { id: b, text: "partnership firms only" }
+      - { id: c, text: "government departments only" }
+      - { id: d, text: "sole proprietors only" }
+    correct: a
+    explanation: "Section 138 applies to listed companies and unlisted companies that cross the prescribed limits."
+  - id: 5e330000-0011-4000-8000-000000000087
+    topic_id: d56242ff-4b25-7db1-80ce-b6def294d8df
+    difficulty: 3
+    stem: "The three Es examined in a performance audit are"
+    options:
+      - { id: a, text: "equity, ethics and empathy" }
+      - { id: b, text: "entry, exit and expiry" }
+      - { id: c, text: "economy, efficiency and effectiveness" }
+      - { id: d, text: "earnings, expenses and estates" }
+    correct: c
+    explanation: "A performance audit tests whether resources were used economically, efficiently and effectively."
+  - id: 5e330000-0011-4000-8000-000000000088
+    topic_id: 22a6d587-4fa1-74e0-8259-10396894c047
+    difficulty: 1
+    stem: "A peer review of a professional's work is carried out by"
+    options:
+      - { id: a, text: "a government tax officer" }
+      - { id: b, text: "a fellow practitioner of the same profession" }
+      - { id: c, text: "a customer of the firm" }
+      - { id: d, text: "a school student" }
+    correct: b
+    explanation: "Peer review means a qualified colleague in the same profession reviews the work."
+  - id: 5e330000-0011-4000-8000-000000000089
+    topic_id: 22a6d587-4fa1-74e0-8259-10396894c047
+    difficulty: 2
+    stem: "Which ICSI body oversees the peer review of practising company secretaries' firms?"
+    options:
+      - { id: a, text: "Finance Committee" }
+      - { id: b, text: "Examination Committee" }
+      - { id: c, text: "Peer Review Board" }
+      - { id: d, text: "Secretarial Standards Board" }
+    correct: c
+    explanation: "The Peer Review Board of ICSI administers the peer review of practice units."
+  - id: 5e330000-0011-4000-8000-000000000090
+    topic_id: 22a6d587-4fa1-74e0-8259-10396894c047
+    difficulty: 3
+    stem: "Under section 28A of the Chartered Accountants Act, 1949, the Central Government constitutes the"
+    options:
+      - { id: a, text: "Quality Review Board" }
+      - { id: b, text: "Securities Appellate Tribunal" }
+      - { id: c, text: "Competition Commission" }
+      - { id: d, text: "Debt Recovery Tribunal" }
+    correct: a
+    explanation: "Section 28A provides for the Quality Review Board, which reviews the quality of services of chartered accountants."
+  - id: 5e330000-0011-4000-8000-000000000091
+    topic_id: 3293c20b-dfd8-7814-896c-b0aef586ba24
+    difficulty: 1
+    stem: "Due diligence is"
+    options:
+      - { id: a, text: "printing the annual report" }
+      - { id: b, text: "paying a bonus to staff" }
+      - { id: c, text: "a routine bank deposit" }
+      - { id: d, text: "an investigation made before a transaction to verify facts and assess risks" }
+    correct: d
+    explanation: "Due diligence checks the facts about the other side before a deal so that risks are known."
+  - id: 5e330000-0011-4000-8000-000000000092
+    topic_id: 3293c20b-dfd8-7814-896c-b0aef586ba24
+    difficulty: 2
+    stem: "Financial due diligence on a target company mainly involves"
+    options:
+      - { id: a, text: "reviewing its financial statements, cash flows and liabilities" }
+      - { id: b, text: "inspecting only its office furniture" }
+      - { id: c, text: "checking its brand colours" }
+      - { id: d, text: "reading newspaper reports" }
+    correct: a
+    explanation: "Financial due diligence tests the quality of earnings, cash flows, assets and liabilities."
+  - id: 5e330000-0011-4000-8000-000000000093
+    topic_id: 3293c20b-dfd8-7814-896c-b0aef586ba24
+    difficulty: 3
+    stem: "Verifying title to property, pending litigation and statutory compliances is mainly part of"
+    options:
+      - { id: a, text: "technical due diligence" }
+      - { id: b, text: "legal due diligence" }
+      - { id: c, text: "commercial due diligence" }
+      - { id: d, text: "financial due diligence" }
+    correct: b
+    explanation: "Legal due diligence examines title, disputes, contracts and compliance with law."
+  - id: 5e330000-0011-4000-8000-000000000094
+    topic_id: 3f7f7ef0-c16b-718c-8c14-77f2b7441864
+    difficulty: 1
+    stem: "Which section of the Companies Act, 2013 deals with corporate social responsibility?"
+    options:
+      - { id: a, text: "Section 123" }
+      - { id: b, text: "Section 134" }
+      - { id: c, text: "Section 135" }
+      - { id: d, text: "Section 149" }
+    correct: c
+    explanation: "Section 135 contains the CSR provisions."
+  - id: 5e330000-0011-4000-8000-000000000095
+    topic_id: 3f7f7ef0-c16b-718c-8c14-77f2b7441864
+    difficulty: 2
+    stem: "A company covered by section 135 must spend at least what share of its average net profit of the preceding three financial years on CSR?"
+    options:
+      - { id: a, text: "1%" }
+      - { id: b, text: "5%" }
+      - { id: c, text: "10%" }
+      - { id: d, text: "2%" }
+    correct: d
+    explanation: "The Board must ensure CSR spending of at least 2% of the average net profit of the preceding three financial years."
+  - id: 5e330000-0011-4000-8000-000000000096
+    topic_id: 3f7f7ef0-c16b-718c-8c14-77f2b7441864
+    difficulty: 3
+    stem: "Which of these conditions in the preceding financial year makes section 135 apply to a company?"
+    options:
+      - { id: a, text: "Net profit of Rs 5 crore or more" }
+      - { id: b, text: "Net profit of Rs 50 lakh" }
+      - { id: c, text: "Turnover of Rs 10 crore" }
+      - { id: d, text: "Net worth of Rs 5 crore" }
+    correct: a
+    explanation: "CSR applies where net worth is Rs 500 crore or more, turnover Rs 1000 crore or more, or net profit Rs 5 crore or more."
+  - id: 5e330000-0011-4000-8000-000000000097
+    topic_id: 09a62580-f42c-77ea-81bc-8337cc54ec13
+    difficulty: 1
+    stem: "Which Act gives citizens a legal right to seek information from public authorities?"
+    options:
+      - { id: a, text: "Indian Evidence Act, 1872" }
+      - { id: b, text: "Right to Information Act, 2005" }
+      - { id: c, text: "Registration Act, 1908" }
+      - { id: d, text: "Indian Contract Act, 1872" }
+    correct: b
+    explanation: "The Right to Information Act, 2005 promotes transparency and accountability in public authorities."
+  - id: 5e330000-0011-4000-8000-000000000098
+    topic_id: 09a62580-f42c-77ea-81bc-8337cc54ec13
+    difficulty: 2
+    stem: "A social audit is"
+    options:
+      - { id: a, text: "an audit of cash balances only" }
+      - { id: b, text: "a tax assessment of an individual" }
+      - { id: c, text: "a review of how a programme performed, with the participation of the people it affects" }
+      - { id: d, text: "a count of closing stock" }
+    correct: c
+    explanation: "A social audit assesses the social performance and impact of a programme with community participation."
+  - id: 5e330000-0011-4000-8000-000000000100
+    topic_id: a3410185-150c-7a79-8542-b1d1a18a0d0c
+    difficulty: 1
+    stem: "Which global professional body sets standards for internal auditors?"
+    options:
+      - { id: a, text: "The Institute of Internal Auditors" }
+      - { id: b, text: "FIFA" }
+      - { id: c, text: "World Trade Organization" }
+      - { id: d, text: "International Cricket Council" }
+    correct: a
+    explanation: "The Institute of Internal Auditors issues the International Standards for the Professional Practice of Internal Auditing."
+  - id: 5e330000-0011-4000-8000-000000000101
+    topic_id: a3410185-150c-7a79-8542-b1d1a18a0d0c
+    difficulty: 2
+    stem: "Which reporting line best protects the independence of internal audit?"
+    options:
+      - { id: a, text: "Reporting only to the department being audited" }
+      - { id: b, text: "Reporting to the audit committee or the Board" }
+      - { id: c, text: "Reporting to a supplier" }
+      - { id: d, text: "Reporting to a competitor" }
+    correct: b
+    explanation: "Reporting to the audit committee or Board keeps internal audit free from influence by the areas it reviews."
+  - id: 5e330000-0011-4000-8000-000000000102
+    topic_id: a3410185-150c-7a79-8542-b1d1a18a0d0c
+    difficulty: 3
+    stem: "A risk-based internal audit"
+    options:
+      - { id: a, text: "gives equal time to every area regardless of risk" }
+      - { id: b, text: "looks only at the past year's figures" }
+      - { id: c, text: "focuses audit effort on the areas with higher risk" }
+      - { id: d, text: "avoids the risky areas" }
+    correct: c
+    explanation: "Risk-based auditing ranks areas by risk and directs more attention to those with the highest exposure."
+  - id: 5e330000-0011-4000-8000-000000000103
+    topic_id: de83d48c-b365-7fce-88f7-3d953f609b79
+    difficulty: 1
+    stem: "A forensic audit differs from a routine audit mainly because it"
+    options:
+      - { id: a, text: "targets suspected fraud and gathers evidence for legal use" }
+      - { id: b, text: "is done only by tax officers" }
+      - { id: c, text: "is always carried out annually" }
+      - { id: d, text: "ignores documents" }
+    correct: a
+    explanation: "Forensic audits are triggered by suspected fraud and aim to build evidence usable in proceedings."
+  - id: 5e330000-0011-4000-8000-000000000105
+    topic_id: de83d48c-b365-7fce-88f7-3d953f609b79
+    difficulty: 3
+    stem: "In digital forensics, chain of custody means"
+    options:
+      - { id: a, text: "a retail supply network" }
+      - { id: b, text: "a list of company directors" }
+      - { id: c, text: "a documented record of who handled the evidence and when" }
+      - { id: d, text: "the sequence of payments in a contract" }
+    correct: c
+    explanation: "Chain of custody records every handover of evidence so its integrity can be shown in court."
+  - id: 5e330000-0011-4000-8000-000000000106
+    topic_id: 18478bd8-aec5-7063-8545-bcea2387225c
+    difficulty: 1
+    stem: "Which Act governs patents in India?"
+    options:
+      - { id: a, text: "Patents Act, 1970" }
+      - { id: b, text: "Copyright Act, 1957" }
+      - { id: c, text: "Trade Marks Act, 1999" }
+      - { id: d, text: "Registration Act, 1908" }
+    correct: a
+    explanation: "The Patents Act, 1970 is the law on patents in India."
+  - id: 5e330000-0011-4000-8000-000000000107
+    topic_id: 18478bd8-aec5-7063-8545-bcea2387225c
+    difficulty: 2
+    stem: "A trade mark registration in India is initially valid for"
+    options:
+      - { id: a, text: "5 years" }
+      - { id: b, text: "10 years" }
+      - { id: c, text: "25 years" }
+      - { id: d, text: "60 years" }
+    correct: b
+    explanation: "Under the Trade Marks Act, 1999 registration lasts 10 years and can be renewed for further periods of 10 years."
+  - id: 5e330000-0011-4000-8000-000000000108
+    topic_id: 18478bd8-aec5-7063-8545-bcea2387225c
+    difficulty: 3
+    stem: "The term of a patent in India is counted from the date of filing of the application, for"
+    options:
+      - { id: a, text: "14 years" }
+      - { id: b, text: "10 years" }
+      - { id: c, text: "30 years" }
+      - { id: d, text: "20 years" }
+    correct: d
+    explanation: "Under the Patents Act, 1970 a patent lasts 20 years from the date of filing."
+  - id: 5e330000-0011-4000-8000-000000000109
+    topic_id: 5d12ecf8-f329-7650-8198-fb2275a740b6
+    difficulty: 1
+    stem: "Which Indian Act gives legal recognition to electronic records and digital signatures?"
+    options:
+      - { id: a, text: "Sale of Goods Act, 1930" }
+      - { id: b, text: "Partnership Act, 1932" }
+      - { id: c, text: "Information Technology Act, 2000" }
+      - { id: d, text: "Registration Act, 1908" }
+    correct: c
+    explanation: "The Information Technology Act, 2000 recognises electronic records and digital signatures and deals with cyber offences."
+  - id: 5e330000-0011-4000-8000-000000000110
+    topic_id: 5d12ecf8-f329-7650-8198-fb2275a740b6
+    difficulty: 2
+    stem: "CERT-In is India's national agency for"
+    options:
+      - { id: a, text: "regulating stock exchanges" }
+      - { id: b, text: "responding to cyber security incidents" }
+      - { id: c, text: "issuing trade marks" }
+      - { id: d, text: "collecting income tax" }
+    correct: b
+    explanation: "The Indian Computer Emergency Response Team handles cyber security incidents under the IT Act, 2000."
+  - id: 5e330000-0011-4000-8000-000000000111
+    topic_id: 5d12ecf8-f329-7650-8198-fb2275a740b6
+    difficulty: 3
+    stem: "Under the Digital Personal Data Protection Act, 2023, the individual to whom the personal data relates is called the"
+    options:
+      - { id: a, text: "Data Fiduciary" }
+      - { id: b, text: "Data Processor" }
+      - { id: c, text: "Consent Manager" }
+      - { id: d, text: "Data Principal" }
+    correct: d
+    explanation: "The Act calls the individual the Data Principal; the entity deciding the purpose of processing is the Data Fiduciary."
+  - id: 5e330000-0011-4000-8000-000000000112
+    topic_id: 31e78713-54df-7537-8419-694fa3e18065
+    difficulty: 1
+    stem: "The CIA triad in information security stands for"
+    options:
+      - { id: a, text: "Control, Inspection, Audit" }
+      - { id: b, text: "Confidentiality, Integrity, Availability" }
+      - { id: c, text: "Cost, Income, Assets" }
+      - { id: d, text: "Code, Input, Access" }
+    correct: b
+    explanation: "The triad names the three core goals of information security."
+  - id: 5e330000-0011-4000-8000-000000000113
+    topic_id: 31e78713-54df-7537-8419-694fa3e18065
+    difficulty: 2
+    stem: "Phishing is"
+    options:
+      - { id: a, text: "a hardware upgrade" }
+      - { id: b, text: "a routine data backup" }
+      - { id: c, text: "disk encryption" }
+      - { id: d, text: "an attempt to steal sensitive information by posing as a trustworthy sender" }
+    correct: d
+    explanation: "Phishing uses fake messages or sites to trick people into revealing passwords or other sensitive data."
+  - id: 5e330000-0011-4000-8000-000000000114
+    topic_id: 31e78713-54df-7537-8419-694fa3e18065
+    difficulty: 3
+    stem: "Asymmetric encryption uses"
+    options:
+      - { id: a, text: "a pair of public and private keys" }
+      - { id: b, text: "one shared key for both parties" }
+      - { id: c, text: "no key at all" }
+      - { id: d, text: "only passwords" }
+    correct: a
+    explanation: "In asymmetric encryption, data locked with one key of the pair can be opened only with the other."
+  - id: 5e330000-0011-4000-8000-000000000115
+    topic_id: 5cde2796-269f-77e8-837f-df0541c8fcc5
+    difficulty: 1
+    stem: "A Permanent Account Number (PAN) is a"
+    options:
+      - { id: a, text: "8-character code" }
+      - { id: b, text: "12-digit number" }
+      - { id: c, text: "10-character alphanumeric code" }
+      - { id: d, text: "16-digit number" }
+    correct: c
+    explanation: "PAN is a 10-character alphanumeric identifier issued by the Income Tax Department."
+  - id: 5e330000-0011-4000-8000-000000000116
+    topic_id: 5cde2796-269f-77e8-837f-df0541c8fcc5
+    difficulty: 2
+    stem: "Tax deducted at source (TDS) is"
+    options:
+      - { id: a, text: "tax refunded after assessment" }
+      - { id: b, text: "tax on gifts only" }
+      - { id: c, text: "tax paid by the recipient after the year ends" }
+      - { id: d, text: "tax deducted by the payer when making certain payments and deposited with the government" }
+    correct: d
+    explanation: "The payer deducts tax at the prescribed rate from specified payments and deposits it with the government."
+  - id: 5e330000-0011-4000-8000-000000000117
+    topic_id: 5cde2796-269f-77e8-837f-df0541c8fcc5
+    difficulty: 3
+    stem: "Transfer pricing rules require international transactions between associated enterprises to be priced at the"
+    options:
+      - { id: a, text: "arm's length price" }
+      - { id: b, text: "highest market price" }
+      - { id: c, text: "cost price" }
+      - { id: d, text: "zero price" }
+    correct: a
+    explanation: "The arm's length price is the price that would be charged between unrelated parties in similar conditions."

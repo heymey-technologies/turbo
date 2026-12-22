@@ -1,0 +1,694 @@
+set: r25-ca-final-1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  # Group 1, Financial reporting: Indian Accounting Standards overview
+  - topic_id: 65d5402d-c564-7c44-8a63-f5b8290d33a0
+    difficulty: 2
+    stem: "Under which section of the Companies Act, 2013 does the Central Government prescribe accounting standards, including Ind AS, for companies?"
+    options:
+      - { id: a, text: "Section 129" }
+      - { id: b, text: "Section 133" }
+      - { id: c, text: "Section 143" }
+      - { id: d, text: "Section 135" }
+    correct: b
+    explanation: "Section 133 lets the Central Government prescribe accounting standards in consultation with the National Financial Reporting Authority. Section 129 deals with financial statements, section 143 with the auditor's powers and section 135 with CSR."
+  - topic_id: 65d5402d-c564-7c44-8a63-f5b8290d33a0
+    difficulty: 1
+    stem: "Indian Accounting Standards (Ind AS) are largely converged with which set of standards?"
+    options:
+      - { id: a, text: "IFRS Standards issued by the IASB" }
+      - { id: b, text: "US GAAP issued by the FASB" }
+      - { id: c, text: "IPSAS issued by the IPSASB" }
+      - { id: d, text: "Standards issued by the GASB" }
+    correct: a
+    explanation: "Ind AS are converged with IFRS Standards of the International Accounting Standards Board, with a few Indian departures called carve-outs."
+  - topic_id: 65d5402d-c564-7c44-8a63-f5b8290d33a0
+    difficulty: 2
+    stem: "Under Phase I of the Ind AS roadmap, mandatory application from accounting periods beginning on or after 1 April 2016 covered companies with a net worth of at least:"
+    options:
+      - { id: a, text: "₹250 crore" }
+      - { id: b, text: "₹100 crore" }
+      - { id: c, text: "₹500 crore" }
+      - { id: d, text: "₹1,000 crore" }
+    correct: c
+    explanation: "Phase I covered companies with net worth of ₹500 crore or more. Listed companies and companies with net worth of ₹250 crore or more came in from 1 April 2017 under Phase II."
+  - topic_id: 65d5402d-c564-7c44-8a63-f5b8290d33a0
+    difficulty: 2
+    stem: "A company started applying Ind AS because it met the net worth criterion. Two years later its net worth falls below the criterion. What happens?"
+    options:
+      - { id: a, text: "It may go back to the earlier AS after three years" }
+      - { id: b, text: "It may switch back to AS with NFRA approval" }
+      - { id: c, text: "It must switch back to AS from the next year" }
+      - { id: d, text: "It must continue to follow Ind AS" }
+    correct: d
+    explanation: "Under the Companies (Indian Accounting Standards) Rules, 2015, once a company follows Ind AS it continues to do so even if it later stops meeting the criteria."
+  - topic_id: 65d5402d-c564-7c44-8a63-f5b8290d33a0
+    difficulty: 1
+    stem: "Which are the two fundamental qualitative characteristics of useful financial information under the Conceptual Framework used with Ind AS?"
+    options:
+      - { id: a, text: "Relevance and faithful representation" }
+      - { id: b, text: "Comparability and verifiability" }
+      - { id: c, text: "Timeliness and understandability" }
+      - { id: d, text: "Prudence and consistency" }
+    correct: a
+    explanation: "Relevance and faithful representation are the fundamental characteristics. Comparability, verifiability, timeliness and understandability only enhance them."
+  - topic_id: 65d5402d-c564-7c44-8a63-f5b8290d33a0
+    difficulty: 3
+    stem: "Which of the following is an enhancing, not a fundamental, qualitative characteristic under the Conceptual Framework?"
+    options:
+      - { id: a, text: "Relevance" }
+      - { id: b, text: "Faithful representation" }
+      - { id: c, text: "Materiality" }
+      - { id: d, text: "Verifiability" }
+    correct: d
+    explanation: "Verifiability is one of the four enhancing characteristics. Materiality is not a separate characteristic; it is an entity-specific aspect of relevance."
+  - topic_id: 65d5402d-c564-7c44-8a63-f5b8290d33a0
+    difficulty: 2
+    stem: "Which of the following is NOT part of a complete set of financial statements under Ind AS 1?"
+    options:
+      - { id: a, text: "Statement of changes in equity" }
+      - { id: b, text: "Statement of cash flows" }
+      - { id: c, text: "Directors' report" }
+      - { id: d, text: "Notes to the financial statements" }
+    correct: c
+    explanation: "Ind AS 1 lists the balance sheet, statement of profit and loss, statement of changes in equity, statement of cash flows, notes and comparatives. The directors' report is required by company law, outside the financial statements."
+  - topic_id: 65d5402d-c564-7c44-8a63-f5b8290d33a0
+    difficulty: 3
+    stem: "Ind AS 1 requires a third balance sheet as at the beginning of the preceding period when:"
+    options:
+      - { id: a, text: "The entity changes an accounting estimate" }
+      - { id: b, text: "A retrospective policy change, restatement or reclassification materially affects that balance sheet" }
+      - { id: c, text: "The entity issues new shares during the year" }
+      - { id: d, text: "The entity reports a net loss for the year" }
+    correct: b
+    explanation: "The extra opening balance sheet is needed only when a retrospective change in policy, restatement or reclassification has a material effect on it. A change in estimate is prospective and does not trigger it."
+  - topic_id: 65d5402d-c564-7c44-8a63-f5b8290d33a0
+    difficulty: 2
+    stem: "Under Ind AS 8, the effect of a change in an accounting estimate is recognised:"
+    options:
+      - { id: a, text: "Prospectively, in the current and future periods affected" }
+      - { id: b, text: "Retrospectively, from the earliest period presented" }
+      - { id: c, text: "By restating all comparative figures" }
+      - { id: d, text: "Directly in opening retained earnings" }
+    correct: a
+    explanation: "A change in estimate reflects new information, so it is applied prospectively. Retrospective treatment is for changes in policy and correction of prior period errors."
+  - topic_id: 65d5402d-c564-7c44-8a63-f5b8290d33a0
+    difficulty: 3
+    stem: "An entity declares an equity dividend after the reporting period but before the financial statements are approved for issue. Under Ind AS 10 the dividend is:"
+    options:
+      - { id: a, text: "Recognised as a liability at the end of the reporting period" }
+      - { id: b, text: "Treated as an adjusting event and charged to profit" }
+      - { id: c, text: "Not recognised as a liability at the reporting date, but disclosed in the notes" }
+      - { id: d, text: "Recognised as a liability if shareholders approve it later" }
+    correct: c
+    explanation: "No obligation existed at the reporting date, so the dividend is not a liability then. Ind AS 10 requires it to be disclosed in the notes."
+  - topic_id: 65d5402d-c564-7c44-8a63-f5b8290d33a0
+    difficulty: 1
+    stem: "Which cost formula is NOT permitted for inventories under Ind AS 2?"
+    options:
+      - { id: a, text: "First-in, first-out (FIFO)" }
+      - { id: b, text: "Weighted average cost" }
+      - { id: c, text: "Specific identification" }
+      - { id: d, text: "Last-in, first-out (LIFO)" }
+    correct: d
+    explanation: "Ind AS 2 allows FIFO and weighted average, and specific identification for items not ordinarily interchangeable. LIFO is not allowed."
+  - topic_id: 65d5402d-c564-7c44-8a63-f5b8290d33a0
+    difficulty: 2
+    stem: "How does Ind AS 113 define fair value?"
+    options:
+      - { id: a, text: "An entity-specific value based on how the entity expects to use the asset" }
+      - { id: b, text: "The price the entity paid to acquire the asset" }
+      - { id: c, text: "The price to sell an asset in an orderly transaction between market participants at the measurement date" }
+      - { id: d, text: "The current cost of replacing the asset with a new one" }
+    correct: c
+    explanation: "Fair value is a market-based exit price: the price received to sell an asset, or paid to transfer a liability, in an orderly transaction between market participants."
+  - topic_id: 65d5402d-c564-7c44-8a63-f5b8290d33a0
+    difficulty: 4
+    stem: "Which of the following is a mandatory exception, rather than an optional exemption, under Ind AS 101 First-time Adoption?"
+    options:
+      - { id: a, text: "Deemed cost for property, plant and equipment" }
+      - { id: b, text: "Business combinations before the transition date" }
+      - { id: c, text: "Cumulative translation differences" }
+      - { id: d, text: "Estimates" }
+    correct: d
+    explanation: "Estimates on transition must be consistent with previous GAAP estimates unless there was an error; this is a mandatory exception. Deemed cost, business combinations and cumulative translation differences are optional exemptions."
+  - topic_id: 65d5402d-c564-7c44-8a63-f5b8290d33a0
+    difficulty: 2
+    stem: "A manufacturing company (not an NBFC) that follows Ind AS prepares its financial statements in the format given in:"
+    options:
+      - { id: a, text: "Division I of Schedule III" }
+      - { id: b, text: "Division II of Schedule III" }
+      - { id: c, text: "Division III of Schedule III" }
+      - { id: d, text: "Schedule II to the Companies Act" }
+    correct: b
+    explanation: "Division I is for companies following AS, Division II for Ind AS companies other than NBFCs, and Division III for NBFCs following Ind AS. Schedule II deals with useful lives for depreciation."
+  - topic_id: 65d5402d-c564-7c44-8a63-f5b8290d33a0
+    difficulty: 3
+    stem: "Ind AS 12 recognises deferred tax on the basis of:"
+    options:
+      - { id: a, text: "Temporary differences between the carrying amount of assets and liabilities and their tax base" }
+      - { id: b, text: "Timing differences between accounting income and taxable income only" }
+      - { id: c, text: "Permanent differences that never reverse" }
+      - { id: d, text: "The difference between advance tax paid and tax payable" }
+    correct: a
+    explanation: "Ind AS 12 follows the balance sheet approach based on temporary differences. The income statement timing-difference approach belongs to the older AS 22."
+  - topic_id: 65d5402d-c564-7c44-8a63-f5b8290d33a0
+    difficulty: 3
+    stem: "An unquoted equity investment is valued using a discounted cash flow model whose significant inputs are the investor's own unobservable projections. In the Ind AS 113 hierarchy this measurement falls in:"
+    options:
+      - { id: a, text: "Level 1" }
+      - { id: b, text: "Level 2" }
+      - { id: c, text: "None, as it is outside the hierarchy" }
+      - { id: d, text: "Level 3" }
+    correct: d
+    explanation: "Level 3 covers measurements that rely on significant unobservable inputs. Level 1 is quoted prices for identical assets, and Level 2 uses other observable inputs."
+  - topic_id: 65d5402d-c564-7c44-8a63-f5b8290d33a0
+    difficulty: 3
+    stem: "A material prior period error is discovered this year. Under Ind AS 8 it is corrected by:"
+    options:
+      - { id: a, text: "Including the full correction in this year's profit or loss" }
+      - { id: b, text: "Restating comparatives for the prior periods presented, or the opening balances of the earliest period presented" }
+      - { id: c, text: "Applying the correction prospectively from this year" }
+      - { id: d, text: "Disclosing the error in the notes without any adjustment" }
+    correct: b
+    explanation: "Ind AS 8 requires retrospective restatement of material prior period errors, unless that is impracticable."
+
+  # Group 1, Advanced auditing and professional ethics: the auditor duties and independence
+  - topic_id: 5af7dd12-88dd-76ab-8b53-1cca14cc8ada
+    difficulty: 1
+    stem: "Under section 139(1) of the Companies Act, 2013, an auditor appointed at an AGM holds office from the conclusion of that meeting until the conclusion of the:"
+    options:
+      - { id: a, text: "Next AGM" }
+      - { id: b, text: "Third AGM" }
+      - { id: c, text: "Sixth AGM" }
+      - { id: d, text: "Fifth AGM" }
+    correct: c
+    explanation: "Holding office until the sixth AGM gives a term of five years."
+  - topic_id: 5af7dd12-88dd-76ab-8b53-1cca14cc8ada
+    difficulty: 2
+    stem: "Under the rotation rule in section 139(2), an individual may be appointed auditor of a listed company for not more than:"
+    options:
+      - { id: a, text: "One term of five consecutive years" }
+      - { id: b, text: "Two terms of five consecutive years" }
+      - { id: c, text: "Three terms of three consecutive years" }
+      - { id: d, text: "One term of ten consecutive years" }
+    correct: a
+    explanation: "An individual auditor gets one term of five consecutive years. An audit firm may get two such terms."
+  - topic_id: 5af7dd12-88dd-76ab-8b53-1cca14cc8ada
+    difficulty: 2
+    stem: "Under section 139(2), an audit firm may be appointed auditor of a company covered by rotation for not more than:"
+    options:
+      - { id: a, text: "One term of five consecutive years" }
+      - { id: b, text: "Two terms of five consecutive years" }
+      - { id: c, text: "Three terms of five consecutive years" }
+      - { id: d, text: "Two terms of three consecutive years" }
+    correct: b
+    explanation: "A firm can serve two terms of five consecutive years, that is ten years, before it must rotate out."
+  - topic_id: 5af7dd12-88dd-76ab-8b53-1cca14cc8ada
+    difficulty: 2
+    stem: "After completing its term under the rotation rule, an audit firm cannot be reappointed as auditor of the same company for:"
+    options:
+      - { id: a, text: "Two years" }
+      - { id: b, text: "Three years" }
+      - { id: c, text: "One year" }
+      - { id: d, text: "Five years" }
+    correct: d
+    explanation: "Section 139(2) provides a cooling-off period of five years after the term ends."
+  - topic_id: 5af7dd12-88dd-76ab-8b53-1cca14cc8ada
+    difficulty: 3
+    stem: "Which of the following can be appointed as the auditor of a company under section 141?"
+    options:
+      - { id: a, text: "A body corporate that is not a limited liability partnership" }
+      - { id: b, text: "An officer or employee of the company" }
+      - { id: c, text: "A limited liability partnership of chartered accountants" }
+      - { id: d, text: "A partner of an employee of the company" }
+    correct: c
+    explanation: "Section 141(3) disqualifies a body corporate other than an LLP, so an LLP of chartered accountants can be appointed. Officers, employees and their partners are disqualified."
+  - topic_id: 5af7dd12-88dd-76ab-8b53-1cca14cc8ada
+    difficulty: 2
+    stem: "Which of these services is NOT in the list of services that section 144 bars a company's statutory auditor from providing to it?"
+    options:
+      - { id: a, text: "Internal audit" }
+      - { id: b, text: "Actuarial services" }
+      - { id: c, text: "Investment banking services" }
+      - { id: d, text: "Taxation services" }
+    correct: d
+    explanation: "Section 144 lists accounting and book keeping, internal audit, design of financial information systems, actuarial, investment advisory, investment banking, outsourced financial services and management services. Taxation services are not on that list."
+  - topic_id: 5af7dd12-88dd-76ab-8b53-1cca14cc8ada
+    difficulty: 3
+    stem: "To remove an auditor before the expiry of the term under section 140(1), a company needs:"
+    options:
+      - { id: a, text: "A resolution of the Board of Directors" }
+      - { id: b, text: "An ordinary resolution of members" }
+      - { id: c, text: "A special resolution after prior approval of the Central Government" }
+      - { id: d, text: "An order of the NCLT in every case" }
+    correct: c
+    explanation: "Removal before the term ends requires the Central Government's prior approval and a special resolution, and the auditor must get a reasonable opportunity of being heard."
+  - topic_id: 5af7dd12-88dd-76ab-8b53-1cca14cc8ada
+    difficulty: 2
+    stem: "An auditor who resigns must file a statement in Form ADT-3 with the company and the Registrar within:"
+    options:
+      - { id: a, text: "30 days of resignation" }
+      - { id: b, text: "15 days of resignation" }
+      - { id: c, text: "60 days of resignation" }
+      - { id: d, text: "90 days of resignation" }
+    correct: a
+    explanation: "Section 140(2) requires the statement, giving the reasons for resignation, within 30 days."
+  - topic_id: 5af7dd12-88dd-76ab-8b53-1cca14cc8ada
+    difficulty: 3
+    stem: "The first auditor of a company other than a government company is appointed by the Board of Directors within how many days of registration?"
+    options:
+      - { id: a, text: "60 days" }
+      - { id: b, text: "30 days" }
+      - { id: c, text: "90 days" }
+      - { id: d, text: "15 days" }
+    correct: b
+    explanation: "Section 139(6) gives the Board 30 days. If the Board fails, the members appoint the first auditor at an extraordinary general meeting within 90 days."
+  - topic_id: 5af7dd12-88dd-76ab-8b53-1cca14cc8ada
+    difficulty: 3
+    stem: "An auditor appointed to fill a casual vacancy caused by the resignation of the previous auditor holds office until:"
+    options:
+      - { id: a, text: "The conclusion of the next AGM" }
+      - { id: b, text: "The end of five years" }
+      - { id: c, text: "The end of the financial year" }
+      - { id: d, text: "The conclusion of the sixth AGM" }
+    correct: a
+    explanation: "Under section 139(8), an auditor appointed to a casual vacancy holds office until the conclusion of the next AGM. When the vacancy arises from resignation, the general meeting must also approve the appointment."
+  - topic_id: 5af7dd12-88dd-76ab-8b53-1cca14cc8ada
+    difficulty: 2
+    stem: "Under section 143(12), an auditor who believes that a fraud above the prescribed amount is being committed against the company by its officers or employees must report it to:"
+    options:
+      - { id: a, text: "SEBI" }
+      - { id: b, text: "The Reserve Bank of India" }
+      - { id: c, text: "The ICAI" }
+      - { id: d, text: "The Central Government" }
+    correct: d
+    explanation: "Frauds above the prescribed amount go to the Central Government. Smaller frauds go to the audit committee or Board."
+  - topic_id: 5af7dd12-88dd-76ab-8b53-1cca14cc8ada
+    difficulty: 2
+    stem: "An audit firm is asked to audit an accounting system that its own consulting team designed and implemented for the client. The main threat to independence is:"
+    options:
+      - { id: a, text: "Advocacy threat" }
+      - { id: b, text: "Self-review threat" }
+      - { id: c, text: "Intimidation threat" }
+      - { id: d, text: "Familiarity threat" }
+    correct: b
+    explanation: "The firm would be checking its own earlier work, which is a self-review threat."
+  - topic_id: 5af7dd12-88dd-76ab-8b53-1cca14cc8ada
+    difficulty: 2
+    stem: "A senior engagement partner has led the audit of the same client for many years. Which threat to independence does this mainly create?"
+    options:
+      - { id: a, text: "Self-review threat" }
+      - { id: b, text: "Advocacy threat" }
+      - { id: c, text: "Familiarity threat" }
+      - { id: d, text: "Intimidation threat" }
+    correct: c
+    explanation: "Long association builds a close relationship, so the partner may become too sympathetic to the client. That is a familiarity threat."
+  - topic_id: 5af7dd12-88dd-76ab-8b53-1cca14cc8ada
+    difficulty: 3
+    stem: "A CA accepts appointment as statutory auditor in place of another CA without first communicating with the previous auditor in writing. Under the Chartered Accountants Act, 1949 this is misconduct under:"
+    options:
+      - { id: a, text: "Clause (8) of Part I of the First Schedule" }
+      - { id: b, text: "Clause (1) of Part I of the Second Schedule" }
+      - { id: c, text: "Clause (10) of Part I of the First Schedule" }
+      - { id: d, text: "Clause (7) of Part I of the Second Schedule" }
+    correct: a
+    explanation: "Clause (8) covers accepting a position previously held by another CA without first communicating with him in writing. Clause (10) of the First Schedule deals with fees, and the Second Schedule clauses cover confidentiality and negligence."
+  - topic_id: 5af7dd12-88dd-76ab-8b53-1cca14cc8ada
+    difficulty: 3
+    stem: "A CA in practice agrees to charge the statutory audit fee as a percentage of the client's profit. Under the Chartered Accountants Act, 1949 this is:"
+    options:
+      - { id: a, text: "Permitted if the basis is written in the engagement letter" }
+      - { id: b, text: "Permitted for small companies only" }
+      - { id: c, text: "Permitted if the Board of the client approves it" }
+      - { id: d, text: "Professional misconduct, as audit fees cannot depend on profits" }
+    correct: d
+    explanation: "Clause (10) of Part I of the First Schedule bars fees based on a percentage of profits or on the findings of the work, except in the limited cases the ICAI regulations permit. Statutory audit is not one of them."
+  - topic_id: 5af7dd12-88dd-76ab-8b53-1cca14cc8ada
+    difficulty: 2
+    stem: "Section 143(1) requires the auditor to inquire into several matters. Which of the following is NOT one of them?"
+    options:
+      - { id: a, text: "Whether loans and advances made on the basis of security are properly secured" }
+      - { id: b, text: "Whether personal expenses have been charged to revenue account" }
+      - { id: c, text: "Whether directors' remuneration is the highest in the industry" }
+      - { id: d, text: "Whether transactions shown merely by book entries are prejudicial to the company" }
+    correct: c
+    explanation: "Section 143(1) covers security for loans, book-entry transactions, personal expenses, asset sales below cost, loans shown as deposits and shares allotted for cash. Comparing pay with the industry is not one of these inquiries."
+  - topic_id: 5af7dd12-88dd-76ab-8b53-1cca14cc8ada
+    difficulty: 4
+    stem: "Under section 141(3)(g), a person cannot be appointed auditor if he is already auditor of more than a specified number of companies (certain classes such as one person companies and small companies are excluded from the count). That number is:"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "20" }
+      - { id: c, text: "25" }
+      - { id: d, text: "30" }
+    correct: b
+    explanation: "The ceiling is twenty companies. One person companies, dormant companies, small companies and certain private companies are excluded when counting."
+
+  # Group 2, Indirect tax laws: GST law basics
+  - topic_id: 7fe307ac-9756-7204-8251-104ddc39500b
+    difficulty: 1
+    stem: "GST was introduced in India through which constitutional amendment?"
+    options:
+      - { id: a, text: "The Constitution (100th Amendment) Act" }
+      - { id: b, text: "The Constitution (101st Amendment) Act, 2016" }
+      - { id: c, text: "The Constitution (102nd Amendment) Act" }
+      - { id: d, text: "The Constitution (99th Amendment) Act" }
+    correct: b
+    explanation: "The Constitution (101st Amendment) Act, 2016 inserted Articles 246A, 269A and 279A and paved the way for GST."
+  - topic_id: 7fe307ac-9756-7204-8251-104ddc39500b
+    difficulty: 2
+    stem: "The GST Council is constituted under which Article of the Constitution?"
+    options:
+      - { id: a, text: "Article 246A" }
+      - { id: b, text: "Article 269A" }
+      - { id: c, text: "Article 279A" }
+      - { id: d, text: "Article 268A" }
+    correct: c
+    explanation: "Article 279A provides for the GST Council. Article 246A gives the power to make GST laws, and Article 269A deals with GST on inter-State supplies."
+  - topic_id: 7fe307ac-9756-7204-8251-104ddc39500b
+    difficulty: 2
+    stem: "Which Article gives Parliament exclusive power to make laws on GST where the supply takes place in the course of inter-State trade or commerce?"
+    options:
+      - { id: a, text: "Article 246A" }
+      - { id: b, text: "Article 279A" }
+      - { id: c, text: "Article 286" }
+      - { id: d, text: "Article 366(12A)" }
+    correct: a
+    explanation: "Article 246A(1) gives Parliament and State Legislatures power over GST, and clause (2) reserves inter-State supplies for Parliament. Article 366(12A) only defines GST."
+  - topic_id: 7fe307ac-9756-7204-8251-104ddc39500b
+    difficulty: 1
+    stem: "An intra-State supply of taxable goods within a State attracts:"
+    options:
+      - { id: a, text: "IGST only" }
+      - { id: b, text: "CGST only" }
+      - { id: c, text: "SGST only" }
+      - { id: d, text: "CGST and SGST" }
+    correct: d
+    explanation: "Intra-State supplies attract both CGST and SGST (or UTGST in a Union territory). IGST applies to inter-State supplies."
+  - topic_id: 7fe307ac-9756-7204-8251-104ddc39500b
+    difficulty: 2
+    stem: "Under the IGST Act, import of goods into India is treated as:"
+    options:
+      - { id: a, text: "An intra-State supply" }
+      - { id: b, text: "A supply in the course of inter-State trade" }
+      - { id: c, text: "An exempt supply" }
+      - { id: d, text: "A non-taxable supply" }
+    correct: b
+    explanation: "Section 7(2) of the IGST Act treats imports as inter-State supplies, so IGST is levied on them along with customs duty."
+  - topic_id: 7fe307ac-9756-7204-8251-104ddc39500b
+    difficulty: 2
+    stem: "Which of the following is listed in Schedule III of the CGST Act as neither a supply of goods nor a supply of services?"
+    options:
+      - { id: a, text: "Services by an employee to the employer in the course of employment" }
+      - { id: b, text: "Permanent transfer of business assets on which ITC was availed" }
+      - { id: c, text: "Supply of goods by a principal to his agent" }
+      - { id: d, text: "A works contract for building a factory" }
+    correct: a
+    explanation: "Schedule III excludes services by an employee to the employer. Items b and c are supplies under Schedule I, and a works contract is a supply of services under Schedule II."
+  - topic_id: 7fe307ac-9756-7204-8251-104ddc39500b
+    difficulty: 3
+    stem: "Which of the following is treated as a supply under Schedule I of the CGST Act even though no consideration is charged?"
+    options:
+      - { id: a, text: "Services by an employee to the employer" }
+      - { id: b, text: "Sale of land" }
+      - { id: c, text: "Goods sent by a company's registered branch in one State to its registered branch in another State" }
+      - { id: d, text: "Free goods given to an unrelated person where no ITC was availed" }
+    correct: c
+    explanation: "Branches registered in different States are distinct persons, and supplies between them in the course of business are covered by Schedule I. Items a and b are in Schedule III."
+  - topic_id: 7fe307ac-9756-7204-8251-104ddc39500b
+    difficulty: 2
+    stem: "Under section 8 of the CGST Act, a composite supply is taxed at the rate applicable to:"
+    options:
+      - { id: a, text: "The supply that attracts the highest rate" }
+      - { id: b, text: "The principal supply" }
+      - { id: c, text: "The supply that attracts the lowest rate" }
+      - { id: d, text: "The average of the rates involved" }
+    correct: b
+    explanation: "A composite supply has naturally bundled items with one principal supply, and the whole is taxed at the principal supply's rate."
+  - topic_id: 7fe307ac-9756-7204-8251-104ddc39500b
+    difficulty: 2
+    stem: "Under section 8 of the CGST Act, a mixed supply is taxed at the rate applicable to:"
+    options:
+      - { id: a, text: "The item in the bundle that attracts the highest rate" }
+      - { id: b, text: "The principal item in the bundle" }
+      - { id: c, text: "The item that attracts the lowest rate" }
+      - { id: d, text: "Each item separately at its own rate" }
+    correct: a
+    explanation: "A mixed supply is a bundle that is not naturally bundled, sold for one price. The law taxes it at the highest rate among the items."
+  - topic_id: 7fe307ac-9756-7204-8251-104ddc39500b
+    difficulty: 2
+    stem: "How is alcoholic liquor for human consumption treated under the CGST Act?"
+    options:
+      - { id: a, text: "Taxed under GST at the highest rate" }
+      - { id: b, text: "Exempt from GST by notification" }
+      - { id: c, text: "Treated as a zero-rated supply" }
+      - { id: d, text: "Kept outside the levy of GST by section 9(1)" }
+    correct: d
+    explanation: "Section 9(1) levies GST on all intra-State supplies except alcoholic liquor for human consumption, so it stays outside GST. States continue to tax it."
+  - topic_id: 7fe307ac-9756-7204-8251-104ddc39500b
+    difficulty: 3
+    stem: "Under section 9(2) of the CGST Act, GST on petroleum crude, high speed diesel, motor spirit, natural gas and aviation turbine fuel is levied:"
+    options:
+      - { id: a, text: "From 1 July 2017" }
+      - { id: b, text: "Only on inter-State supplies of these goods" }
+      - { id: c, text: "From the date the Government notifies on the GST Council's recommendation" }
+      - { id: d, text: "Never, as the Constitution excludes them permanently" }
+    correct: c
+    explanation: "These five products are within GST in law, but tax applies only from a date to be notified on the Council's recommendation."
+  - topic_id: 7fe307ac-9756-7204-8251-104ddc39500b
+    difficulty: 2
+    stem: "Under the reverse charge mechanism, the liability to pay GST is on:"
+    options:
+      - { id: a, text: "The supplier" }
+      - { id: b, text: "The e-commerce operator" }
+      - { id: c, text: "The recipient" }
+      - { id: d, text: "The transporter" }
+    correct: c
+    explanation: "Reverse charge shifts the liability from the supplier to the recipient of the goods or services."
+  - topic_id: 7fe307ac-9756-7204-8251-104ddc39500b
+    difficulty: 3
+    stem: "Which of the following is NOT a condition for availing input tax credit under section 16(2) of the CGST Act?"
+    options:
+      - { id: a, text: "Possession of a tax invoice or debit note" }
+      - { id: b, text: "Receipt of the goods or services" }
+      - { id: c, text: "Tax charged has actually been paid to the Government" }
+      - { id: d, text: "Payment to the supplier within 30 days of the invoice" }
+    correct: d
+    explanation: "Section 16(2) requires the invoice, receipt, payment of the tax to the Government and a return. The payment-to-supplier rule allows 180 days, not 30, and failing it leads to reversal."
+  - topic_id: 7fe307ac-9756-7204-8251-104ddc39500b
+    difficulty: 3
+    stem: "Input tax credit on which of the following is blocked under section 17(5) of the CGST Act?"
+    options:
+      - { id: a, text: "Inputs used to make taxable outward supplies" }
+      - { id: b, text: "Capital goods used in manufacturing taxable goods" }
+      - { id: c, text: "Input services used to make taxable supplies" }
+      - { id: d, text: "Membership of a club" }
+    correct: d
+    explanation: "Section 17(5) blocks credit on club memberships, health and fitness centres and similar items. Inputs, capital goods and input services used for taxable supplies are eligible."
+  - topic_id: 7fe307ac-9756-7204-8251-104ddc39500b
+    difficulty: 3
+    stem: "Under section 49 of the CGST Act, input tax credit of CGST can be used to pay:"
+    options:
+      - { id: a, text: "CGST first, and then IGST" }
+      - { id: b, text: "SGST first, and then IGST" }
+      - { id: c, text: "SGST only" }
+      - { id: d, text: "IGST only" }
+    correct: a
+    explanation: "CGST credit is used first for CGST and then for IGST. It can never be used to pay SGST or UTGST."
+  - topic_id: 7fe307ac-9756-7204-8251-104ddc39500b
+    difficulty: 2
+    stem: "Section 24 of the CGST Act requires certain persons to register whatever their turnover. Which of these is on that list?"
+    options:
+      - { id: a, text: "An agriculturist supplying produce from his own cultivation" }
+      - { id: b, text: "A person making only exempt supplies" }
+      - { id: c, text: "A person making inter-State taxable supplies" }
+      - { id: d, text: "A trader below the threshold making only intra-State supplies" }
+    correct: c
+    explanation: "Section 24 includes persons making inter-State taxable supplies, subject to exemptions notified by the Government. Agriculturists and persons making only exempt supplies are not liable to register."
+  - topic_id: 7fe307ac-9756-7204-8251-104ddc39500b
+    difficulty: 4
+    stem: "Under Schedule II of the CGST Act, a transfer of the right to use goods without transfer of title is treated as:"
+    options:
+      - { id: a, text: "A supply of goods" }
+      - { id: b, text: "A supply of services" }
+      - { id: c, text: "Neither goods nor services" }
+      - { id: d, text: "An exempt supply" }
+    correct: b
+    explanation: "Schedule II says transfer of title in goods is a supply of goods, while transfer of the right to use goods without transferring title is a supply of services."
+
+  # Group 2, Direct tax laws: income-tax basics for advanced study
+  - topic_id: bdae85c6-64b5-7955-852f-34272faa163c
+    difficulty: 1
+    stem: "Under the Income-tax Act, total income is computed under how many heads of income?"
+    options:
+      - { id: a, text: "Four" }
+      - { id: b, text: "Five" }
+      - { id: c, text: "Six" }
+      - { id: d, text: "Seven" }
+    correct: b
+    explanation: "The five heads are Salaries, Income from house property, Profits and gains of business or profession, Capital gains and Income from other sources."
+  - topic_id: bdae85c6-64b5-7955-852f-34272faa163c
+    difficulty: 2
+    stem: "Which of the following is NOT a head of income under the Income-tax Act?"
+    options:
+      - { id: a, text: "Salaries" }
+      - { id: b, text: "Capital gains" }
+      - { id: c, text: "Income from other sources" }
+      - { id: d, text: "Agricultural income" }
+    correct: d
+    explanation: "Agricultural income from India is exempt and is not a head of income. The other three are among the five heads."
+  - topic_id: bdae85c6-64b5-7955-852f-34272faa163c
+    difficulty: 2
+    stem: "For income-tax purposes, a company incorporated in India is:"
+    options:
+      - { id: a, text: "Resident only if its place of effective management is in India" }
+      - { id: b, text: "Resident only if most of its shareholders are resident" }
+      - { id: c, text: "Always resident in India" }
+      - { id: d, text: "Non-resident if its board meets outside India" }
+    correct: c
+    explanation: "An Indian company is resident in every year. The place of effective management test is needed only for companies incorporated outside India."
+  - topic_id: bdae85c6-64b5-7955-852f-34272faa163c
+    difficulty: 3
+    stem: "A company incorporated outside India is resident in India for a year if:"
+    options:
+      - { id: a, text: "Its place of effective management in that year is in India" }
+      - { id: b, text: "It has a branch office in India" }
+      - { id: c, text: "It earns more than half its income from India" }
+      - { id: d, text: "Most of its shareholders are Indian citizens" }
+    correct: a
+    explanation: "A foreign company becomes resident when its place of effective management, where key management and commercial decisions are made in substance, is in India."
+  - topic_id: bdae85c6-64b5-7955-852f-34272faa163c
+    difficulty: 2
+    stem: "A non-resident is taxed in India on:"
+    options:
+      - { id: a, text: "Global income from all sources" }
+      - { id: b, text: "Only salary earned in India" }
+      - { id: c, text: "Income received or deemed received in India, and income that accrues or is deemed to accrue in India" }
+      - { id: d, text: "Only income received in India in foreign currency" }
+    correct: c
+    explanation: "A non-resident's scope is limited to Indian income: income received in India or accruing in India, actually or by deeming. Global income is taxed only for a resident and ordinarily resident person."
+  - topic_id: bdae85c6-64b5-7955-852f-34272faa163c
+    difficulty: 3
+    stem: "For a resident but not ordinarily resident individual, income that accrues and is received outside India is taxable in India only if it is:"
+    options:
+      - { id: a, text: "Remitted to India later in the year" }
+      - { id: b, text: "Derived from a business controlled in, or a profession set up in, India" }
+      - { id: c, text: "Above a fixed amount" }
+      - { id: d, text: "Salary from employment abroad" }
+    correct: b
+    explanation: "An RNOR pays tax on Indian income and on foreign income from a business controlled in or profession set up in India. Other foreign income is outside the scope."
+  - topic_id: bdae85c6-64b5-7955-852f-34272faa163c
+    difficulty: 2
+    stem: "A business loss (other than speculation) that cannot be set off in the year can be carried forward for how many years after the year in which it was first computed?"
+    options:
+      - { id: a, text: "Eight years" }
+      - { id: b, text: "Four years" }
+      - { id: c, text: "Ten years" }
+      - { id: d, text: "Without any limit" }
+    correct: a
+    explanation: "Non-speculative business losses carry forward for eight years and can be set off only against business income."
+  - topic_id: bdae85c6-64b5-7955-852f-34272faa163c
+    difficulty: 2
+    stem: "Unabsorbed depreciation can be carried forward for:"
+    options:
+      - { id: a, text: "Eight years" }
+      - { id: b, text: "Four years" }
+      - { id: c, text: "Any number of years" }
+      - { id: d, text: "Fifteen years" }
+    correct: c
+    explanation: "Unabsorbed depreciation has no time limit and can be set off against any income other than salary in later years."
+  - topic_id: bdae85c6-64b5-7955-852f-34272faa163c
+    difficulty: 3
+    stem: "A long-term capital loss can be set off against:"
+    options:
+      - { id: a, text: "Any capital gain, short-term or long-term" }
+      - { id: b, text: "Business income" }
+      - { id: c, text: "Any income other than salary" }
+      - { id: d, text: "Long-term capital gains only" }
+    correct: d
+    explanation: "Long-term capital loss is set off only against long-term capital gains, both in the same year and when carried forward."
+  - topic_id: bdae85c6-64b5-7955-852f-34272faa163c
+    difficulty: 3
+    stem: "A loss from a speculation business can be carried forward:"
+    options:
+      - { id: a, text: "For four years, and set off only against income from a speculation business" }
+      - { id: b, text: "For eight years, and set off against any business income" }
+      - { id: c, text: "Without limit, against any income" }
+      - { id: d, text: "For four years, against any business income" }
+    correct: a
+    explanation: "Speculation losses are ring-fenced: they carry forward for four years and only speculation income can absorb them."
+  - topic_id: bdae85c6-64b5-7955-852f-34272faa163c
+    difficulty: 2
+    stem: "A short-term capital loss can be set off in the same year against:"
+    options:
+      - { id: a, text: "Short-term capital gains only" }
+      - { id: b, text: "Salary income" }
+      - { id: c, text: "Both short-term and long-term capital gains" }
+      - { id: d, text: "Business income" }
+    correct: c
+    explanation: "A short-term capital loss can absorb both short-term and long-term gains. A capital loss cannot be set off against any other head."
+  - topic_id: bdae85c6-64b5-7955-852f-34272faa163c
+    difficulty: 3
+    stem: "Which loss can be carried forward even if the return for the loss year is filed after the due date?"
+    options:
+      - { id: a, text: "Business loss" }
+      - { id: b, text: "Unabsorbed depreciation" }
+      - { id: c, text: "Speculation loss" }
+      - { id: d, text: "Long-term capital loss" }
+    correct: b
+    explanation: "A return filed by the due date is needed to carry forward business, speculation and capital losses. Loss under house property and unabsorbed depreciation are free of this condition."
+  - topic_id: bdae85c6-64b5-7955-852f-34272faa163c
+    difficulty: 2
+    stem: "Which of the following is a capital asset under the Income-tax Act?"
+    options:
+      - { id: a, text: "Shares held as an investment" }
+      - { id: b, text: "Stock-in-trade of a dealer" }
+      - { id: c, text: "A car held for personal use" }
+      - { id: d, text: "Raw materials held by a manufacturer" }
+    correct: a
+    explanation: "Shares held as investment are capital assets. Stock-in-trade and raw materials are business assets, and movable personal effects such as a personal car are excluded."
+  - topic_id: bdae85c6-64b5-7955-852f-34272faa163c
+    difficulty: 3
+    stem: "Which income of a minor child is NOT clubbed with the income of the parent?"
+    options:
+      - { id: a, text: "Interest on a fixed deposit gifted by the parent" }
+      - { id: b, text: "Dividend on shares gifted by a grandparent" }
+      - { id: c, text: "Rent from a house gifted by an uncle" }
+      - { id: d, text: "Income from manual work done by the child" }
+    correct: d
+    explanation: "Income a minor earns from manual work or from an activity using the child's own skill or talent is not clubbed. Income from assets, whoever gifted them, is clubbed."
+  - topic_id: bdae85c6-64b5-7955-852f-34272faa163c
+    difficulty: 1
+    stem: "Agricultural income from land situated in India is:"
+    options:
+      - { id: a, text: "Exempt from income-tax" }
+      - { id: b, text: "Fully taxable as business income" }
+      - { id: c, text: "Taxable as income from other sources" }
+      - { id: d, text: "Taxable as capital gains" }
+    correct: a
+    explanation: "Agricultural income is exempt. For some individuals and HUFs it is still taken into account to work out the rate of tax on other income."
+  - topic_id: bdae85c6-64b5-7955-852f-34272faa163c
+    difficulty: 3
+    stem: "A partnership firm is treated as non-resident for a year only if:"
+    options:
+      - { id: a, text: "Most of its partners are non-resident" }
+      - { id: b, text: "Most of its business is carried on outside India" }
+      - { id: c, text: "The partnership deed was signed outside India" }
+      - { id: d, text: "The control and management of its affairs is wholly outside India" }
+    correct: d
+    explanation: "A firm is resident unless the control and management of its affairs is situated wholly outside India. Even partial control in India makes it resident."
+  - topic_id: bdae85c6-64b5-7955-852f-34272faa163c
+    difficulty: 4
+    stem: "A non-resident sells land situated in India to another non-resident, and the price is paid outside India. The capital gain is:"
+    options:
+      - { id: a, text: "Not taxable, as payment was made outside India" }
+      - { id: b, text: "Deemed to accrue or arise in India and taxable" }
+      - { id: c, text: "Taxable only if the buyer is resident" }
+      - { id: d, text: "Exempt, as both parties are non-residents" }
+    correct: b
+    explanation: "Income from the transfer of a capital asset situated in India is deemed to accrue or arise in India. Where the payment is made does not matter."

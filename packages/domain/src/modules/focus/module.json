@@ -1,0 +1,27 @@
+{
+  "name": "focus",
+  "summary": "Study Timer: focus sessions, subject stats, daily planner, focus settings.",
+  "owns": [
+    "FocusSession",
+    "StudyTask",
+    "FocusSettings",
+    "Room",
+    "RoomPeer",
+    "RoomSignal",
+    "CalendarFeed",
+    "DistractingApp"
+  ],
+  "responsibilities": [
+    "server-timed focus sessions",
+    "subject-wise daily/weekly/monthly stats",
+    "daily planner and to-dos",
+    "cam study rooms (ADR 0016): up to 6 adults, peer-to-peer video, server relays signalling only and keeps the room timer",
+    "private calendar subscription feed: exam dates and planned study blocks, token stored hashed",
+    "never rewards money"
+  ],
+  "dependsOn": ["audit"],
+  "publishes": [],
+  "buildWeek": 4,
+  "coverageTarget": 80,
+  "founderApprovalRequired": false
+}

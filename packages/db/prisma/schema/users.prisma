@@ -1,0 +1,51 @@
+// Tables owned by the `users` module. No other module may query these (blueprint §34.8).
+
+model User {
+  id                   String    @id @default(uuid(7)) @db.Uuid
+  email                String?   @unique // normalised (lower-case, trimmed); null for a guest until they sign in with email
+  isGuest              Boolean   @default(false) // guest mode (D-2026-11-27): no email, 30-day session, cleaned up when inactive
+  nickname             String?
+  avatarId             Int? // 1-12, one of the built-in avatars (v2: kept on the account, not the device)
+  avatarKey            String? // catalogue key of the avatar picture (CosmeticItem.key). A database trigger gives new accounts a default from the user id; the account can change it (avatars + cosmetics release)
+  district             String? // one of the 38 TN districts; chosen by the user, we never collect location (§23)
+  calmMode             Boolean   @default(false)
+  liteMode             Boolean? // null = auto (<= 3 GB RAM)
+  hideFromLeaderboards Boolean   @default(false)
+  minorUntil           DateTime? @db.Date // set for an approved under-18 account (guardian module): the 18th birthday; restricted until then
+  pausedByGuardianAt   DateTime? // a guardian paused this account; sign-in and API access are refused until resumed
+  createdAt            DateTime  @default(now())
+  updatedAt            DateTime  @updatedAt
+  deletionRequestedAt  DateTime? // 7-day grace (§38.7); signing in clears it
+  deletedAt            DateTime? // personal data erased; row kept only as a tombstone for financial records
+
+  profile  UserProfile?
+  consents Consent[]
+}
+
+/// Onboarding eligibility answers (§17.1 step 2). Saved only after sign-in.
+model UserProfile {
+  userId            String   @id @db.Uuid
+  dateOfBirth       DateTime @db.Date // 18+ checked on write
+  qualification     String // sslc | hsc | iti | diploma | degree | pg
+  degreeSubject     String?
+  community         String? // OC | BC | BCM | MBC_DNC | SC | SCA | ST; null = not asked (non-TN exams, plan v2)
+  pstm              Boolean? // null = not asked
+  specialCategories String[]
+  updatedAt         DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+/// DPDP consent records: one row per purpose per change (append-only). Nothing pre-ticked (§17.1 step 8).
+model Consent {
+  id            String   @id @default(uuid(7)) @db.Uuid
+  userId        String   @db.Uuid
+  purpose       String // core_service | offers_email | product_research | share_with_supporters | share_with_institution
+  granted       Boolean
+  noticeVersion String
+  createdAt     DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, purpose, createdAt])
+}

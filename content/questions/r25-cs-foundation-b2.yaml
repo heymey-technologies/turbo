@@ -1,0 +1,707 @@
+set: r25-cs-foundation-b2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 1
+    stem: "Choose the correct word. She ___ to the office by bus every day."
+    options:
+      - { id: a, text: "go" }
+      - { id: b, text: "goes" }
+      - { id: c, text: "going" }
+      - { id: d, text: "gone" }
+    correct: b
+    explanation: "The subject 'She' is third person singular, so the simple present verb takes -es: goes."
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 2
+    stem: "Choose the correct word. Neither of the two candidates ___ present at the interview."
+    options:
+      - { id: a, text: "were" }
+      - { id: b, text: "are" }
+      - { id: c, text: "was" }
+      - { id: d, text: "have been" }
+    correct: c
+    explanation: "'Neither of' takes a singular verb, so 'was' is correct."
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 1
+    stem: "Choose the word closest in meaning to 'abundant'."
+    options:
+      - { id: a, text: "Rare" }
+      - { id: b, text: "Tiny" }
+      - { id: c, text: "Costly" }
+      - { id: d, text: "Plentiful" }
+    correct: d
+    explanation: "Abundant means existing in large quantity, which is plentiful."
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 2
+    stem: "Choose the word opposite in meaning to 'scarce'."
+    options:
+      - { id: a, text: "Plentiful" }
+      - { id: b, text: "Limited" }
+      - { id: c, text: "Rare" }
+      - { id: d, text: "Few" }
+    correct: a
+    explanation: "Scarce means in short supply. Its opposite is plentiful."
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 2
+    stem: "What is the plural of 'criterion'?"
+    options:
+      - { id: a, text: "Criterions" }
+      - { id: b, text: "Criteria" }
+      - { id: c, text: "Criterias" }
+      - { id: d, text: "Criterium" }
+    correct: b
+    explanation: "Criterion comes from Greek and its plural is criteria."
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 1
+    stem: "Fill in the blank with the correct preposition. He is very good ___ mathematics."
+    options:
+      - { id: a, text: "in" }
+      - { id: b, text: "on" }
+      - { id: c, text: "at" }
+      - { id: d, text: "with" }
+    correct: c
+    explanation: "The usual phrase is 'good at' a subject or skill."
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 2
+    stem: "Fill in the blank. I have been waiting ___ two hours."
+    options:
+      - { id: a, text: "since" }
+      - { id: b, text: "from" }
+      - { id: c, text: "by" }
+      - { id: d, text: "for" }
+    correct: d
+    explanation: "'For' is used with a length of time (two hours). 'Since' is used with a point in time."
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 2
+    stem: "The idiom 'a blessing in disguise' means:"
+    options:
+      - { id: a, text: "Something that seems bad at first but turns out to be good" }
+      - { id: b, text: "A prayer said quietly" }
+      - { id: c, text: "A gift wrapped well" }
+      - { id: d, text: "A hidden enemy" }
+    correct: a
+    explanation: "It describes an apparent misfortune that later brings a benefit."
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 2
+    stem: "One word for 'a person who can speak many languages':"
+    options:
+      - { id: a, text: "Linguist-less" }
+      - { id: b, text: "Orator" }
+      - { id: c, text: "Polyglot" }
+      - { id: d, text: "Narrator" }
+    correct: c
+    explanation: "A polyglot knows and uses several languages."
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 3
+    stem: "Choose the passive form of: 'The clerk wrote the letter.'"
+    options:
+      - { id: a, text: "The letter is written by the clerk." }
+      - { id: b, text: "The letter has written the clerk." }
+      - { id: c, text: "The letter was being written by clerk." }
+      - { id: d, text: "The letter was written by the clerk." }
+    correct: d
+    explanation: "Simple past active becomes 'was/were + past participle' in the passive: was written."
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 2
+    stem: "Which sentence is grammatically correct?"
+    options:
+      - { id: a, text: "He doesn't know the answer." }
+      - { id: b, text: "He don't know the answer." }
+      - { id: c, text: "He not knows the answer." }
+      - { id: d, text: "He doesn't knows the answer." }
+    correct: a
+    explanation: "With 'he', the negative is 'doesn't' followed by the base verb 'know'."
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 2
+    stem: "Fill in the blank with the correct article. She is ___ honest woman."
+    options:
+      - { id: a, text: "a" }
+      - { id: b, text: "an" }
+      - { id: c, text: "the" }
+      - { id: d, text: "no article" }
+    correct: b
+    explanation: "'Honest' begins with a vowel sound (the h is silent), so 'an' is used."
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 3
+    stem: "Choose the correctly spelt word."
+    options:
+      - { id: a, text: "Acommodation" }
+      - { id: b, text: "Accomodation" }
+      - { id: c, text: "Accommodation" }
+      - { id: d, text: "Acommodetion" }
+    correct: c
+    explanation: "Accommodation has double c and double m."
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 3
+    stem: "Change into indirect speech: He said, \"I am tired.\""
+    options:
+      - { id: a, text: "He said that he is tired." }
+      - { id: b, text: "He said that he was tired." }
+      - { id: c, text: "He said that I was tired." }
+      - { id: d, text: "He said that he has been tired." }
+    correct: b
+    explanation: "After a past reporting verb, present tense 'am' changes to past 'was', and 'I' becomes 'he'."
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 2
+    stem: "Fill in the blank. The students left ___ books on the desk."
+    options:
+      - { id: a, text: "there" }
+      - { id: b, text: "they're" }
+      - { id: c, text: "their" }
+      - { id: d, text: "thier" }
+    correct: c
+    explanation: "'Their' shows possession. 'There' is a place and 'they're' means 'they are'."
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 2
+    stem: "Fill in the blank. Each of the members ___ a vote."
+    options:
+      - { id: a, text: "have" }
+      - { id: b, text: "has" }
+      - { id: c, text: "are having" }
+      - { id: d, text: "were having" }
+    correct: b
+    explanation: "The subject is 'each', which is treated as singular, so the verb must be 'has'. The plural members that follow it in the phrase do not change that."
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 3
+    stem: "Read: \"A budget is a plan expressed in money terms. It helps a business control spending. Without one, owners may not know where their money goes.\" What is the main idea?"
+    options:
+      - { id: a, text: "Businesses should avoid spending." }
+      - { id: b, text: "Owners always know where money goes." }
+      - { id: c, text: "A budget helps a business control its spending." }
+      - { id: d, text: "Plans are written in words only." }
+    correct: c
+    explanation: "The passage explains that a budget is a money plan that lets owners control spending."
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 3
+    stem: "Read: \"The shop opens at 9 a.m. on all days. It closes at 6 p.m. on weekdays and at 12 noon on Sunday.\" For how many hours is the shop open on Sunday?"
+    options:
+      - { id: a, text: "3 hours" }
+      - { id: b, text: "6 hours" }
+      - { id: c, text: "9 hours" }
+      - { id: d, text: "12 hours" }
+    correct: a
+    explanation: "On Sunday the shop opens at 9 a.m. and closes at 12 noon, so it is open for 12 − 9 = 3 hours. The 6 p.m. closing time applies only to weekdays."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 1
+    stem: "In a business letter, the part that contains the sender's address and the date at the top is the:"
+    options:
+      - { id: a, text: "Heading (letterhead)" }
+      - { id: b, text: "Salutation" }
+      - { id: c, text: "Complimentary close" }
+      - { id: d, text: "Enclosure" }
+    correct: a
+    explanation: "The heading or letterhead identifies the sender and normally carries the date."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 1
+    stem: "When the name of the receiver is not known, the usual salutation is:"
+    options:
+      - { id: a, text: "Dear Friend" }
+      - { id: b, text: "Dear Sir or Madam" }
+      - { id: c, text: "Hello" }
+      - { id: d, text: "To whom it is" }
+    correct: b
+    explanation: "'Dear Sir or Madam' is the standard formal salutation for an unnamed receiver."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 2
+    stem: "A letter beginning 'Dear Sir' is correctly ended with:"
+    options:
+      - { id: a, text: "Yours sincerely" }
+      - { id: b, text: "Yours lovingly" }
+      - { id: c, text: "Best wishes" }
+      - { id: d, text: "Yours faithfully" }
+    correct: d
+    explanation: "'Yours faithfully' goes with 'Dear Sir/Madam'. 'Yours sincerely' goes with a named person."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 2
+    stem: "A letter beginning 'Dear Mr Sharma' is correctly ended with:"
+    options:
+      - { id: a, text: "Yours faithfully" }
+      - { id: b, text: "Yours sincerely" }
+      - { id: c, text: "Yours obediently" }
+      - { id: d, text: "Thanking you" }
+    correct: b
+    explanation: "When the receiver is named, 'Yours sincerely' is the matching close."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 1
+    stem: "The purpose of a letter of inquiry is to:"
+    options:
+      - { id: a, text: "Place a firm order" }
+      - { id: b, text: "Ask for information about goods, prices or terms" }
+      - { id: c, text: "Complain about damaged goods" }
+      - { id: d, text: "Send a payment reminder" }
+    correct: b
+    explanation: "An inquiry asks a seller for details such as prices, samples and terms."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 2
+    stem: "A quotation sent by a seller is:"
+    options:
+      - { id: a, text: "A complaint about delay" }
+      - { id: b, text: "A request to the buyer to pay" }
+      - { id: c, text: "A statement of price and terms for specified goods" }
+      - { id: d, text: "An order for goods" }
+    correct: c
+    explanation: "A quotation gives the seller's price and terms in reply to an inquiry."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 2
+    stem: "An order letter is written by the:"
+    options:
+      - { id: a, text: "Seller, to accept payment" }
+      - { id: b, text: "Bank, to the customer" }
+      - { id: c, text: "Transporter, to the seller" }
+      - { id: d, text: "Buyer, to request supply of goods" }
+    correct: d
+    explanation: "The buyer places the order and states quantity, quality, price and delivery terms."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 3
+    stem: "A good complaint letter should:"
+    options:
+      - { id: a, text: "State facts clearly and politely and ask for a specific remedy" }
+      - { id: b, text: "Use angry language to get attention" }
+      - { id: c, text: "Hide the details of the order" }
+      - { id: d, text: "Threaten the supplier in the first line" }
+    correct: a
+    explanation: "A polite, factual complaint with a clear request is most likely to get a response."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 2
+    stem: "The subject line of a business letter:"
+    options:
+      - { id: a, text: "Replaces the salutation" }
+      - { id: b, text: "Gives a brief summary of what the letter is about" }
+      - { id: c, text: "Is the signature of the writer" }
+      - { id: d, text: "Is always written at the end" }
+    correct: b
+    explanation: "The subject line tells the reader the topic in a few words and comes after the salutation."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 2
+    stem: "In the full block format of a business letter:"
+    options:
+      - { id: a, text: "Every line begins at the left margin" }
+      - { id: b, text: "Every paragraph is indented" }
+      - { id: c, text: "Only the date is at the left" }
+      - { id: d, text: "All lines are centred" }
+    correct: a
+    explanation: "Full block style aligns all parts of the letter to the left margin."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 1
+    stem: "'Encl.' written at the bottom of a letter means:"
+    options:
+      - { id: a, text: "The letter is cancelled" }
+      - { id: b, text: "The letter is private" }
+      - { id: c, text: "Documents are enclosed with the letter" }
+      - { id: d, text: "A reply is not needed" }
+    correct: c
+    explanation: "Encl. (enclosure) lists the documents sent along with the letter."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 2
+    stem: "A circular is:"
+    options:
+      - { id: a, text: "A letter to one customer only" }
+      - { id: b, text: "A private letter" }
+      - { id: c, text: "A complaint letter" }
+      - { id: d, text: "A message with the same content sent to many people" }
+    correct: d
+    explanation: "A circular is used to pass the same information to many receivers at once."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 2
+    stem: "A job application letter is usually accompanied by:"
+    options:
+      - { id: a, text: "A curriculum vitae (resume)" }
+      - { id: b, text: "A price list" }
+      - { id: c, text: "An invoice" }
+      - { id: d, text: "A balance sheet of the applicant" }
+    correct: a
+    explanation: "The CV gives the employer the applicant's details of education and experience."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 2
+    stem: "A memorandum (memo) is normally used for:"
+    options:
+      - { id: a, text: "Communication with customers" }
+      - { id: b, text: "Internal communication within an organisation" }
+      - { id: c, text: "Communication with the court" }
+      - { id: d, text: "Advertising" }
+    correct: b
+    explanation: "Memos are short internal messages between people in the same organisation."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 2
+    stem: "The minutes of a meeting are:"
+    options:
+      - { id: a, text: "A list of absent members" }
+      - { id: b, text: "The notice of the meeting" }
+      - { id: c, text: "The official written record of the proceedings" }
+      - { id: d, text: "The budget of the meeting" }
+    correct: c
+    explanation: "Minutes record the discussions and decisions taken at a meeting."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 1
+    stem: "An agenda of a meeting is:"
+    options:
+      - { id: a, text: "A list of items to be discussed" }
+      - { id: b, text: "A record of decisions taken" }
+      - { id: c, text: "A list of those who voted" }
+      - { id: d, text: "A summary of the accounts" }
+    correct: a
+    explanation: "The agenda sets out the business to be taken up, in order."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 2
+    stem: "The reference number ('Ref.') on a business letter is mainly used for:"
+    options:
+      - { id: a, text: "Decoration" }
+      - { id: b, text: "Calculating postage" }
+      - { id: c, text: "Showing the writer's rank" }
+      - { id: d, text: "Filing and later reference" }
+    correct: d
+    explanation: "A reference number helps both sides trace and file the correspondence."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 2
+    stem: "'Cc' at the end of a letter means that:"
+    options:
+      - { id: a, text: "The letter is confidential" }
+      - { id: b, text: "A copy has been sent to another person" }
+      - { id: c, text: "The letter is urgent" }
+      - { id: d, text: "The letter is a complaint" }
+    correct: b
+    explanation: "Cc stands for carbon copy, showing others who received the same letter."
+  - topic_id: 237563d4-0591-7f34-85d7-b5a63b410154
+    difficulty: 2
+    stem: "Which is an essential of a valid contract under Section 10?"
+    options:
+      - { id: a, text: "Free consent of the parties" }
+      - { id: b, text: "Registration in every case" }
+      - { id: c, text: "A stamp in every case" }
+      - { id: d, text: "A witness in every case" }
+    correct: a
+    explanation: "Section 10 requires free consent, competent parties, lawful consideration and a lawful object, and the agreement not being declared void."
+  - topic_id: 237563d4-0591-7f34-85d7-b5a63b410154
+    difficulty: 3
+    stem: "An agreement with a minor in India is:"
+    options:
+      - { id: a, text: "Valid" }
+      - { id: b, text: "Voidable at the minor's option" }
+      - { id: c, text: "Void from the beginning" }
+      - { id: d, text: "Valid if a parent was present" }
+    correct: c
+    explanation: "A minor is not competent to contract, and such an agreement is void ab initio (Mohori Bibee v. Dharmodas Ghose)."
+  - topic_id: 237563d4-0591-7f34-85d7-b5a63b410154
+    difficulty: 2
+    stem: "According to Section 2(a), when one person signifies willingness to do or not do something, to obtain the assent of another, he makes a:"
+    options:
+      - { id: a, text: "Consideration" }
+      - { id: b, text: "Proposal (offer)" }
+      - { id: c, text: "Acceptance" }
+      - { id: d, text: "Promise" }
+    correct: b
+    explanation: "Section 2(a) defines a proposal (offer) in this way."
+  - topic_id: 237563d4-0591-7f34-85d7-b5a63b410154
+    difficulty: 3
+    stem: "A valid acceptance must be:"
+    options:
+      - { id: a, text: "Conditional" }
+      - { id: b, text: "Absolute and unqualified" }
+      - { id: c, text: "Partial" }
+      - { id: d, text: "Silent" }
+    correct: b
+    explanation: "Section 7 requires acceptance to be absolute and unqualified, and given in the prescribed or usual manner."
+  - topic_id: 237563d4-0591-7f34-85d7-b5a63b410154
+    difficulty: 3
+    stem: "Under Indian law, consideration can be:"
+    options:
+      - { id: a, text: "Only present" }
+      - { id: b, text: "Only future" }
+      - { id: c, text: "Past, present or future" }
+      - { id: d, text: "Only in cash" }
+    correct: c
+    explanation: "Section 2(d) uses the words 'has done or abstained from doing, does or abstains, or promises', so past, present and future are all covered."
+  - topic_id: 237563d4-0591-7f34-85d7-b5a63b410154
+    difficulty: 2
+    stem: "An agreement not enforceable by law is:"
+    options:
+      - { id: a, text: "Valid" }
+      - { id: b, text: "Voidable" }
+      - { id: c, text: "Contingent" }
+      - { id: d, text: "Void" }
+    correct: d
+    explanation: "Section 2(g) defines a void agreement as one not enforceable by law."
+  - topic_id: 237563d4-0591-7f34-85d7-b5a63b410154
+    difficulty: 3
+    stem: "A contract enforceable at the option of one party but not of the other is:"
+    options:
+      - { id: a, text: "Voidable" }
+      - { id: b, text: "Void" }
+      - { id: c, text: "Illegal" }
+      - { id: d, text: "Unenforceable by both" }
+    correct: a
+    explanation: "Section 2(i) calls such a contract voidable. Contracts made by coercion or fraud are examples."
+  - topic_id: 237563d4-0591-7f34-85d7-b5a63b410154
+    difficulty: 3
+    stem: "Committing or threatening an act forbidden by the Indian Penal Code to force someone into an agreement is covered by Section:"
+    options:
+      - { id: a, text: "Section 15, Coercion" }
+      - { id: b, text: "Section 17, Fraud" }
+      - { id: c, text: "Section 18, Misrepresentation" }
+      - { id: d, text: "Section 73, Damages" }
+    correct: a
+    explanation: "Section 15 defines coercion. The contract is voidable at the option of the party whose consent was so obtained."
+  - topic_id: 237563d4-0591-7f34-85d7-b5a63b410154
+    difficulty: 3
+    stem: "Active concealment of a material fact with intent to deceive another to enter a contract is:"
+    options:
+      - { id: a, text: "Coercion (Section 15)" }
+      - { id: b, text: "Undue influence (Section 16)" }
+      - { id: c, text: "Mistake (Section 20)" }
+      - { id: d, text: "Fraud (Section 17)" }
+    correct: d
+    explanation: "Section 17 lists active concealment of a fact by someone with knowledge or belief of it, as fraud."
+  - topic_id: 237563d4-0591-7f34-85d7-b5a63b410154
+    difficulty: 3
+    stem: "An agreement in restraint of marriage of any person, other than a minor, is:"
+    options:
+      - { id: a, text: "Valid" }
+      - { id: b, text: "Voidable" }
+      - { id: c, text: "Void under Section 26" }
+      - { id: d, text: "Valid if reasonable" }
+    correct: c
+    explanation: "Section 26 makes every agreement in restraint of the marriage of any person, other than a minor, void."
+  - topic_id: 237563d4-0591-7f34-85d7-b5a63b410154
+    difficulty: 3
+    stem: "An agreement in restraint of trade is, as a general rule:"
+    options:
+      - { id: a, text: "Valid" }
+      - { id: b, text: "Voidable" }
+      - { id: c, text: "Enforceable if signed" }
+      - { id: d, text: "Void under Section 27" }
+    correct: d
+    explanation: "Section 27 declares agreements in restraint of lawful trade, profession or business void, with limited exceptions such as sale of goodwill."
+  - topic_id: 237563d4-0591-7f34-85d7-b5a63b410154
+    difficulty: 2
+    stem: "A wagering agreement is, under Section 30:"
+    options:
+      - { id: a, text: "Void" }
+      - { id: b, text: "Valid" }
+      - { id: c, text: "Voidable" }
+      - { id: d, text: "Valid if the amount is small" }
+    correct: a
+    explanation: "Agreements by way of wager are void under Section 30, and no suit lies to recover a wager."
+  - topic_id: 237563d4-0591-7f34-85d7-b5a63b410154
+    difficulty: 4
+    stem: "Obligations resembling a contract, imposed by law without any agreement (Sections 68 to 72), are called:"
+    options:
+      - { id: a, text: "Quasi-contracts" }
+      - { id: b, text: "Void contracts" }
+      - { id: c, text: "Contingent contracts" }
+      - { id: d, text: "Express contracts" }
+    correct: a
+    explanation: "Quasi-contracts arise from law, for example supply of necessaries to a person incapable of contracting."
+  - topic_id: 237563d4-0591-7f34-85d7-b5a63b410154
+    difficulty: 3
+    stem: "A contract to do or not do something if an uncertain future event happens is called a:"
+    options:
+      - { id: a, text: "Void contract" }
+      - { id: b, text: "Quasi-contract" }
+      - { id: c, text: "Contingent contract" }
+      - { id: d, text: "Executed contract" }
+    correct: c
+    explanation: "Section 31 defines a contingent contract as one depending on an event collateral to the contract, which may or may not happen. Insurance is a common example."
+  - topic_id: 237563d4-0591-7f34-85d7-b5a63b410154
+    difficulty: 3
+    stem: "Under Section 4, communication of a proposal is complete when:"
+    options:
+      - { id: a, text: "It is written" }
+      - { id: b, text: "It is posted" }
+      - { id: c, text: "It is thought of" }
+      - { id: d, text: "It comes to the knowledge of the person to whom it is made" }
+    correct: d
+    explanation: "Section 4 says the communication of a proposal is complete when it reaches the knowledge of the offeree."
+  - topic_id: 237563d4-0591-7f34-85d7-b5a63b410154
+    difficulty: 4
+    stem: "Display of goods with price tags in a shop window is generally:"
+    options:
+      - { id: a, text: "An invitation to offer, not an offer" }
+      - { id: b, text: "A binding offer" }
+      - { id: c, text: "A counter-offer" }
+      - { id: d, text: "An acceptance" }
+    correct: a
+    explanation: "It only invites customers to make an offer. The customer's offer is accepted at the counter."
+  - topic_id: 237563d4-0591-7f34-85d7-b5a63b410154
+    difficulty: 3
+    stem: "Under Section 5, a proposal may be revoked:"
+    options:
+      - { id: a, text: "At any time, even after acceptance is complete" }
+      - { id: b, text: "Only after acceptance" }
+      - { id: c, text: "At any time before the acceptance is communicated to the proposer" }
+      - { id: d, text: "Never" }
+    correct: c
+    explanation: "Revocation is possible until the acceptance has been communicated against the proposer."
+  - topic_id: c706ca67-64c3-7b18-8efb-ec15e931a1ab
+    difficulty: 1
+    stem: "A tort is:"
+    options:
+      - { id: a, text: "A civil wrong for which the remedy is usually damages" }
+      - { id: b, text: "A breach of a contract only" }
+      - { id: c, text: "A crime tried only by a jury" }
+      - { id: d, text: "A moral wrong" }
+    correct: a
+    explanation: "A tort is a civil wrong, apart from breach of contract or trust, remedied by unliquidated damages."
+  - topic_id: c706ca67-64c3-7b18-8efb-ec15e931a1ab
+    difficulty: 2
+    stem: "Negligence as a tort requires:"
+    options:
+      - { id: a, text: "Intention to harm" }
+      - { id: b, text: "Duty of care, breach of that duty, and resulting damage" }
+      - { id: c, text: "Only damage" }
+      - { id: d, text: "A written contract" }
+    correct: b
+    explanation: "The elements are a duty of care, a breach of it, and damage caused by the breach."
+  - topic_id: c706ca67-64c3-7b18-8efb-ec15e931a1ab
+    difficulty: 2
+    stem: "Defamation spoken in temporary form is called:"
+    options:
+      - { id: a, text: "Libel" }
+      - { id: b, text: "Slander" }
+      - { id: c, text: "Nuisance" }
+      - { id: d, text: "Trespass" }
+    correct: b
+    explanation: "Slander is spoken defamation; libel is defamation in writing or other permanent form."
+  - topic_id: c706ca67-64c3-7b18-8efb-ec15e931a1ab
+    difficulty: 4
+    stem: "The 'neighbour principle' on duty of care was laid down in:"
+    options:
+      - { id: a, text: "Salomon v. Salomon" }
+      - { id: b, text: "Donoghue v. Stevenson" }
+      - { id: c, text: "Rylands v. Fletcher" }
+      - { id: d, text: "Carlill v. Carbolic Smoke Ball Co." }
+    correct: b
+    explanation: "Donoghue v. Stevenson (1932) established that one must take reasonable care to avoid harming one's neighbour."
+  - topic_id: c706ca67-64c3-7b18-8efb-ec15e931a1ab
+    difficulty: 4
+    stem: "The rule of strict liability for escape of dangerous things from one's land comes from:"
+    options:
+      - { id: a, text: "Donoghue v. Stevenson" }
+      - { id: b, text: "Salomon v. Salomon" }
+      - { id: c, text: "Mohori Bibee v. Dharmodas Ghose" }
+      - { id: d, text: "Rylands v. Fletcher" }
+    correct: d
+    explanation: "Rylands v. Fletcher (1868) held the occupier liable for damage caused by escape of a dangerous thing without proof of negligence."
+  - topic_id: c706ca67-64c3-7b18-8efb-ec15e931a1ab
+    difficulty: 2
+    stem: "The Bharatiya Nyaya Sanhita, 2023 replaced the:"
+    options:
+      - { id: a, text: "Indian Contract Act" }
+      - { id: b, text: "Indian Penal Code, 1860" }
+      - { id: c, text: "Companies Act, 2013" }
+      - { id: d, text: "Constitution" }
+    correct: b
+    explanation: "The BNS replaced the Indian Penal Code, 1860 and came into force on 1 July 2024."
+  - topic_id: c706ca67-64c3-7b18-8efb-ec15e931a1ab
+    difficulty: 2
+    stem: "A crime differs from a tort because a crime is:"
+    options:
+      - { id: a, text: "Always a breach of contract" }
+      - { id: b, text: "A private wrong settled between two persons" }
+      - { id: c, text: "A wrong against society, prosecuted by the State" }
+      - { id: d, text: "Remedied only by damages" }
+    correct: c
+    explanation: "Crimes are public wrongs punished by the State; torts are civil wrongs remedied by damages."
+  - topic_id: c706ca67-64c3-7b18-8efb-ec15e931a1ab
+    difficulty: 3
+    stem: "The case of Salomon v. Salomon & Co. established that a company is:"
+    options:
+      - { id: a, text: "The same as its members" }
+      - { id: b, text: "A partnership" }
+      - { id: c, text: "Owned by the government" }
+      - { id: d, text: "A separate legal entity from its members" }
+    correct: d
+    explanation: "A registered company has its own legal personality apart from its shareholders."
+  - topic_id: c706ca67-64c3-7b18-8efb-ec15e931a1ab
+    difficulty: 3
+    stem: "Under the Companies Act, 2013, the maximum number of members in a private company is:"
+    options:
+      - { id: a, text: "50" }
+      - { id: b, text: "100" }
+      - { id: c, text: "200" }
+      - { id: d, text: "No limit" }
+    correct: c
+    explanation: "Section 2(68) limits a private company to 200 members, excluding employees and former employees who are members."
+  - topic_id: c706ca67-64c3-7b18-8efb-ec15e931a1ab
+    difficulty: 2
+    stem: "In a company limited by shares, the liability of members is limited to:"
+    options:
+      - { id: a, text: "Their entire personal wealth" }
+      - { id: b, text: "The unpaid amount on their shares" }
+      - { id: c, text: "Nothing at all" }
+      - { id: d, text: "The directors' salaries" }
+    correct: b
+    explanation: "A shareholder can be asked only for any amount still unpaid on the shares held."
+  - topic_id: c706ca67-64c3-7b18-8efb-ec15e931a1ab
+    difficulty: 3
+    stem: "The document that states the objects of a company and its relationship with the outside world is the:"
+    options:
+      - { id: a, text: "Prospectus" }
+      - { id: b, text: "Balance sheet" }
+      - { id: c, text: "Memorandum of Association" }
+      - { id: d, text: "Share certificate" }
+    correct: c
+    explanation: "The Memorandum states the company's name, registered office, objects and capital; the Articles contain the internal rules."
+  - topic_id: c706ca67-64c3-7b18-8efb-ec15e931a1ab
+    difficulty: 3
+    stem: "'Perpetual succession' of a company means that:"
+    options:
+      - { id: a, text: "It cannot be wound up" }
+      - { id: b, text: "Its directors never change" }
+      - { id: c, text: "Its profits are fixed" }
+      - { id: d, text: "Its existence continues despite changes in members" }
+    correct: d
+    explanation: "A company continues to exist even when its members die or leave."
+  - topic_id: c706ca67-64c3-7b18-8efb-ec15e931a1ab
+    difficulty: 3
+    stem: "A One Person Company (OPC) under the Companies Act, 2013 has:"
+    options:
+      - { id: a, text: "Only one member" }
+      - { id: b, text: "Two members" }
+      - { id: c, text: "Seven members" }
+      - { id: d, text: "No members" }
+    correct: a
+    explanation: "An OPC is a company with one person as its member."
+  - topic_id: c706ca67-64c3-7b18-8efb-ec15e931a1ab
+    difficulty: 2
+    stem: "'Mens rea' in criminal law means:"
+    options:
+      - { id: a, text: "A guilty act" }
+      - { id: b, text: "A guilty mind (criminal intention)" }
+      - { id: c, text: "A court order" }
+      - { id: d, text: "A punishment" }
+    correct: b
+    explanation: "Mens rea is the mental element of a crime. 'Actus reus' is the guilty act."
+  - topic_id: c706ca67-64c3-7b18-8efb-ec15e931a1ab
+    difficulty: 3
+    stem: "The defence 'volenti non fit injuria' means:"
+    options:
+      - { id: a, text: "Law never acts in vain" }
+      - { id: b, text: "Necessity knows no law" }
+      - { id: c, text: "No harm is done to one who consents" }
+      - { id: d, text: "Ignorance of law is no excuse" }
+    correct: c
+    explanation: "A person who freely consents to take a risk cannot later sue for the harm that results."
+  - topic_id: c706ca67-64c3-7b18-8efb-ec15e931a1ab
+    difficulty: 3
+    stem: "Under the Companies Act, 2013, the minimum number of directors required in a public company is:"
+    options:
+      - { id: a, text: "One" }
+      - { id: b, text: "Two" }
+      - { id: c, text: "Five" }
+      - { id: d, text: "Three" }
+    correct: d
+    explanation: "A public company needs at least three directors, a private company two, and an OPC one."
+  - topic_id: c706ca67-64c3-7b18-8efb-ec15e931a1ab
+    difficulty: 2
+    stem: "Entering another person's land without lawful justification is the tort of:"
+    options:
+      - { id: a, text: "Trespass" }
+      - { id: b, text: "Defamation" }
+      - { id: c, text: "Negligence" }
+      - { id: d, text: "Passing off" }
+    correct: a
+    explanation: "Unlawful entry on another's land is trespass to land."

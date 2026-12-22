@@ -1,0 +1,107 @@
+set: r25-cs-foundation-b5
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 583de014-54d7-7eb9-82af-4480ced731d4
+    difficulty: 2
+    stem: "Which of the following is a feature of effective communication?"
+    options:
+      - { id: a, text: "The receiver understands the message as the sender meant it" }
+      - { id: b, text: "The message uses as many difficult words as possible" }
+      - { id: c, text: "The sender avoids feedback" }
+      - { id: d, text: "The message is as long as possible" }
+    correct: a
+    explanation: "Communication is effective when the meaning received matches the meaning intended."
+  - topic_id: 984290d9-c0fd-7297-8256-8a11b17b9987
+    difficulty: 3
+    stem: "The Gazette of India is best described as:"
+    options:
+      - { id: a, text: "A private newspaper" }
+      - { id: b, text: "The official publication of the Government of India for laws and notifications" }
+      - { id: c, text: "A stock exchange bulletin" }
+      - { id: d, text: "A magazine of the RBI only" }
+    correct: b
+    explanation: "Acts, rules and official notifications are published in the Gazette, which makes it an authentic source."
+  - topic_id: 090f5b2d-72de-73f4-86fe-40d63c280f2c
+    difficulty: 3
+    stem: "The word 'ambiguous' means:"
+    options:
+      - { id: a, text: "Clear and exact" }
+      - { id: b, text: "Open to more than one meaning" }
+      - { id: c, text: "Very large" }
+      - { id: d, text: "Very old" }
+    correct: b
+    explanation: "An ambiguous statement can be understood in more than one way."
+  - topic_id: 6c6dcf14-a996-79e4-80fb-f548667d206d
+    difficulty: 2
+    stem: "In a business letter, the 'body' is the part that:"
+    options:
+      - { id: a, text: "Gives the writer's address" }
+      - { id: b, text: "Contains the main message of the letter" }
+      - { id: c, text: "Lists the enclosures" }
+      - { id: d, text: "Carries the signature" }
+    correct: b
+    explanation: "The body, written after the salutation and subject line, carries the message."
+  - topic_id: 237563d4-0591-7f34-85d7-b5a63b410154
+    difficulty: 3
+    stem: "Under Section 73 of the Indian Contract Act, when a contract is broken, the party who suffers is entitled to receive:"
+    options:
+      - { id: a, text: "Compensation for loss naturally arising from the breach" }
+      - { id: b, text: "Double the contract price in all cases" }
+      - { id: c, text: "Nothing" }
+      - { id: d, text: "Only an apology" }
+    correct: a
+    explanation: "Section 73 gives compensation for loss or damage naturally caused by the breach, or which the parties knew likely to result."
+  - topic_id: c706ca67-64c3-7b18-8efb-ec15e931a1ab
+    difficulty: 3
+    stem: "A private nuisance is:"
+    options:
+      - { id: a, text: "An unlawful interference with a person's use or enjoyment of his land" }
+      - { id: b, text: "A crime against the State only" }
+      - { id: c, text: "A breach of a sale contract" }
+      - { id: d, text: "A tax offence" }
+    correct: a
+    explanation: "Noise, smoke or smell that unreasonably disturbs a neighbour's enjoyment of land is a nuisance."
+  - topic_id: b4bce3a0-d06b-76dd-8d6f-1523cb4dccd2
+    difficulty: 3
+    stem: "Statements: All managers are graduates. Some graduates are engineers. Conclusion: Some managers are engineers. The conclusion:"
+    options:
+      - { id: a, text: "Follows" }
+      - { id: b, text: "Does not follow" }
+      - { id: c, text: "Follows only if all engineers are managers" }
+      - { id: d, text: "Is certainly false" }
+    correct: b
+    explanation: "The graduates who are engineers may not be managers. The two groups may not overlap, so the conclusion is not certain."
+  - topic_id: 96d3da9c-d53d-77df-89cd-2edc18111aff
+    difficulty: 3
+    stem: "Which of these is an instrument of monetary policy?"
+    options:
+      - { id: a, text: "Changing income tax rates" }
+      - { id: b, text: "Changing the repo rate" }
+      - { id: c, text: "Changing government expenditure" }
+      - { id: d, text: "Imposing import duty" }
+    correct: b
+    explanation: "The repo rate is set by the RBI. The other options are fiscal or trade measures."
+  - topic_id: 96d3da9c-d53d-77df-89cd-2edc18111aff
+    difficulty: 3
+    stem: "The Consumer Price Index (CPI) measures changes in:"
+    options:
+      - { id: a, text: "Retail prices of a basket of goods and services bought by consumers" }
+      - { id: b, text: "Share prices" }
+      - { id: c, text: "Wages of workers" }
+      - { id: d, text: "Government revenue" }
+    correct: a
+    explanation: "CPI tracks the retail price of a fixed basket of consumer goods and services and is used to measure inflation."
+  - topic_id: b4e9e5c0-067e-7bb1-8593-d59086c145d6
+    difficulty: 3
+    stem: "When listening to a colleague's presentation, which behaviour shows good listening?"
+    options:
+      - { id: a, text: "Looking at the speaker and noting key points" }
+      - { id: b, text: "Using the phone throughout" }
+      - { id: c, text: "Talking to a neighbour" }
+      - { id: d, text: "Interrupting with unrelated remarks" }
+    correct: a
+    explanation: "Attention and note-taking show respect and help understanding."

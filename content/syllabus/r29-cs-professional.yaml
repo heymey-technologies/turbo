@@ -1,0 +1,768 @@
+# r29-cs-professional: official syllabus, one subject per paper (or per shared topic block). Built by scripts/content/build-syllabus-r29.mjs; edit the data modules, not this file.
+# Every subject is its own verifiable unit with source_url, source_title and retrieved_at. Draft until a reviewer checks it against the official document.
+# Subject names: '<Level> · Group <N> · Paper <N> <Title>' (see content/syllabus/README-r29.md). Topic ids are stable hashes of the topic code.
+exam:
+  code: cs-professional
+  official_syllabus_url: https://www.icsi.edu/new-syllabus-2022
+review_status: in_review
+
+subjects:
+  - code: r29-cs-pro-g1-p1
+    name: "CS Professional · Group 1 · Paper 1 Environmental, Social and Governance (ESG): Principles and Practice"
+    exam: cs-professional
+    level: advanced
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Group 1 Paper 1"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Group 1 Paper 1"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    topics:
+      - id: d08bad0b-c96c-7009-8736-2d5ef06db8f8
+        code: r29-cs-pro-g1-p1.c01-conceptual-framework-of-corporate-governance
+        name: "Part I Governance and Sustainability · Chapter 1 · Conceptual Framework of Corporate Governance"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: a60f4d97-c614-7982-85d0-68908bc1e34a
+        code: r29-cs-pro-g1-p1.c02-legislative-framework-of-corporate-governance-in-ind
+        name: "Part I Governance and Sustainability · Chapter 2 · Legislative Framework of Corporate Governance in India"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: d32200c2-3e3f-730f-8374-e2c22eeda6fb
+        code: r29-cs-pro-g1-p1.c03-board-effectiveness
+        name: "Part I Governance and Sustainability · Chapter 3 · Board Effectiveness"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: a5fc616c-7dda-796a-882f-0d9fbe8c82fd
+        code: r29-cs-pro-g1-p1.c04-board-processes-through-secretarial-standards
+        name: "Part I Governance and Sustainability · Chapter 4 · Board Processes through Secretarial Standards"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 90b9cdeb-258a-7bd9-8c72-f9c1118c6a74
+        code: r29-cs-pro-g1-p1.c05-board-committees
+        name: "Part I Governance and Sustainability · Chapter 5 · Board Committees"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 08373a57-8bb1-731d-8183-b6ab6db4f4e4
+        code: r29-cs-pro-g1-p1.c06-building-better-boards
+        name: "Part I Governance and Sustainability · Chapter 6 · Building Better Boards"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 9a3eaaae-bf2c-7a71-8ad3-1f25d44c9b73
+        code: r29-cs-pro-g1-p1.c07-governance-in-professionally-managed-and-promoter-dr
+        name: "Part I Governance and Sustainability · Chapter 7 · Governance in Professionally Managed and Promoter-driven Companies"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 5ad5f8ec-822c-7cb7-8e3d-a15efd56d691
+        code: r29-cs-pro-g1-p1.c08-board-disclosures-and-website-disclosures
+        name: "Part I Governance and Sustainability · Chapter 8 · Board Disclosures and Website Disclosures"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 0ef2f746-2a0c-7b9c-8de2-b524c10bed4d
+        code: r29-cs-pro-g1-p1.c09-data-governance
+        name: "Part I Governance and Sustainability · Chapter 9 · Data Governance"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 04baefaa-f6d2-70ce-875b-4bbb41db7821
+        code: r29-cs-pro-g1-p1.c10-stakeholders-rights
+        name: "Part I Governance and Sustainability · Chapter 10 · Stakeholders Rights"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 5151918d-03e0-7ea7-8b23-f5ef49ed3f68
+        code: r29-cs-pro-g1-p1.c11-business-ethics
+        name: "Part I Governance and Sustainability · Chapter 11 · Business Ethics"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 98474720-fd73-7149-8892-7755a5ff29e6
+        code: r29-cs-pro-g1-p1.c12-board-s-accountability-on-esg
+        name: "Part I Governance and Sustainability · Chapter 12 · Board's Accountability on ESG"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 48de4b2c-ea25-7207-87ef-af1d58129b6b
+        code: r29-cs-pro-g1-p1.c13-environment
+        name: "Part I Governance and Sustainability · Chapter 13 · Environment"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 4f6f1001-ef90-721d-8bf0-b7afc5b9c321
+        code: r29-cs-pro-g1-p1.c14-csr
+        name: "Part I Governance and Sustainability · Chapter 14 · CSR"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: f5709b36-80b7-7e94-8bc1-8153c40534be
+        code: r29-cs-pro-g1-p1.c15-green-initiatives
+        name: "Part I Governance and Sustainability · Chapter 15 · Green Initiatives"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: d1126d56-acdf-72c6-8a03-c3a927480892
+        code: r29-cs-pro-g1-p1.c16-governance-influencers
+        name: "Part I Governance and Sustainability · Chapter 16 · Governance Influencers"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 6e3f0d2f-c43a-7ec2-874d-4ba51c867237
+        code: r29-cs-pro-g1-p1.c17-empowerment-of-the-company-secretary-profession
+        name: "Part I Governance and Sustainability · Chapter 17 · Empowerment of the Company Secretary Profession"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: c63ea98e-5ada-79bf-8d3d-77198de9a7ad
+        code: r29-cs-pro-g1-p1.c18-risk-management
+        name: "Part II Risk Management · Chapter 18 · Risk Management"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 5fa3283c-fb2e-7a2b-85b3-a72a67c88714
+        code: r29-cs-pro-g1-p1.c19-sustainability-audit-esg-rating-and-emerging-mandate
+        name: "Part III Environment and Sustainability Reporting · Chapter 19 · Sustainability Audit, ESG Rating and Emerging Mandates"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: d461e031-a376-727d-84d8-a0bf2aceec41
+        code: r29-cs-pro-g1-p1.c20-integrated-reporting-framework-gri-framework-and-bus
+        name: "Part III Environment and Sustainability Reporting · Chapter 20 · Integrated Reporting Framework, GRI Framework and Business Responsibility and Sustainability Reporting"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-pro-g1-p2
+    name: "CS Professional · Group 1 · Paper 2 Drafting, Pleadings and Appearances"
+    exam: cs-professional
+    level: advanced
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Group 1 Paper 2"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Group 1 Paper 2"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    topics:
+      - id: 6ef4fee1-d6c4-7b92-81c7-7806f09b614f
+        code: r29-cs-pro-g1-p2.c01-types-of-documents
+        name: "Part I Drafting and Conveyancing · Chapter 1 · Types of Documents"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 921bcbf3-8538-70d4-80be-0a914e18caed
+        code: r29-cs-pro-g1-p2.c02-general-principles-of-drafting
+        name: "Part I Drafting and Conveyancing · Chapter 2 · General Principles of Drafting"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 1b5387dc-dc9e-780e-8e20-4a50e50d9c56
+        code: r29-cs-pro-g1-p2.c03-laws-relating-to-drafting-and-conveyancing
+        name: "Part I Drafting and Conveyancing · Chapter 3 · Laws relating to Drafting and Conveyancing"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: e1fde9ea-a2ba-79ac-8cbb-83b88459e132
+        code: r29-cs-pro-g1-p2.c04-drafting-of-agreements-deeds-and-documents
+        name: "Part I Drafting and Conveyancing · Chapter 4 · Drafting of Agreements, Deeds and Documents"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 129342fc-2fd2-7723-8562-fb3aba72cebf
+        code: r29-cs-pro-g1-p2.c05-drafting-of-commercial-contracts
+        name: "Part I Drafting and Conveyancing · Chapter 5 · Drafting of Commercial Contracts"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 8a3b667e-8a82-7bcb-868e-f1732d5e807a
+        code: r29-cs-pro-g1-p2.c06-documents-under-companies-act-2013
+        name: "Part I Drafting and Conveyancing · Chapter 6 · Documents under Companies Act, 2013"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: a4754fa2-42a4-70bf-8640-d9f538705303
+        code: r29-cs-pro-g1-p2.c07-art-of-opinion-writing
+        name: "Part I Drafting and Conveyancing · Chapter 7 · Art of Opinion Writing"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: c86b61cd-b822-790c-8bd4-66b29b8d4127
+        code: r29-cs-pro-g1-p2.c08-commercial-contract-management
+        name: "Part I Drafting and Conveyancing · Chapter 8 · Commercial Contract Management"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 7a154c97-4c5a-7962-87e3-6641680c7a50
+        code: r29-cs-pro-g1-p2.c09-judicial-and-administrative-framework
+        name: "Part II Pleadings and Appearances · Chapter 9 · Judicial and Administrative Framework"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 025e377d-7fa4-79ca-8c59-a15087a1d5d1
+        code: r29-cs-pro-g1-p2.c10-pleadings
+        name: "Part II Pleadings and Appearances · Chapter 10 · Pleadings"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 30401e99-1ce6-7758-8e83-c0248954890a
+        code: r29-cs-pro-g1-p2.c11-art-of-advocacy-and-appearances
+        name: "Part II Pleadings and Appearances · Chapter 11 · Art of Advocacy and Appearances"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: fdb8a150-fd2c-7d31-8d50-8cdafc820399
+        code: r29-cs-pro-g1-p2.c12-applications-petitions-and-appeals-under-companies-a
+        name: "Part II Pleadings and Appearances · Chapter 12 · Applications, Petitions and Appeals under Companies Act, 2013"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: fa2ac7cf-b45a-796a-8349-b732aa58ea74
+        code: r29-cs-pro-g1-p2.c13-adjudications-and-appeals-under-sebi-laws
+        name: "Part II Pleadings and Appearances · Chapter 13 · Adjudications and Appeals under SEBI Laws"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: a68cadd3-08b8-74c3-8977-55f2e47afa68
+        code: r29-cs-pro-g1-p2.c14-appearance-before-other-regulatory-and-quasi-judicia
+        name: "Part II Pleadings and Appearances · Chapter 14 · Appearance before other Regulatory and Quasi-judicial Authorities"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-pro-g1-p3
+    name: "CS Professional · Group 1 · Paper 3 Compliance Management, Audit and Due Diligence"
+    exam: cs-professional
+    level: advanced
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Group 1 Paper 3"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Group 1 Paper 3"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    topics:
+      - id: bb9f8ed0-6a6e-787d-8700-6b74aff7b7a4
+        code: r29-cs-pro-g1-p3.c01-compliance-framework
+        name: "Part I Compliance Management · Chapter 1 · Compliance Framework"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 8ac19beb-1c7f-7f3d-8648-653f347f60eb
+        code: r29-cs-pro-g1-p3.c02-documentation-and-maintenance-of-records
+        name: "Part I Compliance Management · Chapter 2 · Documentation and Maintenance of Records"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 0b533e08-5f8e-77c6-842b-6a5a97d987e1
+        code: r29-cs-pro-g1-p3.c03-signing-and-certification
+        name: "Part I Compliance Management · Chapter 3 · Signing and Certification"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: e5754099-7670-7b5d-8998-4c82d0b83d35
+        code: r29-cs-pro-g1-p3.c04-legal-framework-governing-company-secretaries
+        name: "Part I Compliance Management · Chapter 4 · Legal Framework Governing Company Secretaries"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: a53d63ea-ba29-7296-88ac-97c6c7f18bdf
+        code: r29-cs-pro-g1-p3.c05-values-ethics-and-professional-conduct
+        name: "Part I Compliance Management · Chapter 5 · Values, Ethics and Professional Conduct"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 122557bb-b4d0-779e-877a-9f06c550362e
+        code: r29-cs-pro-g1-p3.c06-non-compliances-penalties-and-adjudications
+        name: "Part I Compliance Management · Chapter 6 · Non-compliances, Penalties and Adjudications"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: c05740db-447c-754a-86c8-709d65f71e5b
+        code: r29-cs-pro-g1-p3.c07-relief-and-remedies
+        name: "Part I Compliance Management · Chapter 7 · Relief and Remedies"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: b0ac5737-5988-74ef-80d1-210fc5017dc4
+        code: r29-cs-pro-g1-p3.c08-concepts-of-various-audits
+        name: "Part II Audit and Due Diligence · Chapter 8 · Concepts of Various Audits"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 075d87fa-2690-7563-8608-f02c138e7d7e
+        code: r29-cs-pro-g1-p3.c09-audit-engagement
+        name: "Part II Audit and Due Diligence · Chapter 9 · Audit Engagement"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: e16951bf-40f1-773c-8f7a-7229888caa63
+        code: r29-cs-pro-g1-p3.c10-audit-principles-and-techniques
+        name: "Part II Audit and Due Diligence · Chapter 10 · Audit Principles and Techniques"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: d1d5b739-5019-7522-810c-90b72af15fc6
+        code: r29-cs-pro-g1-p3.c11-audit-process-and-documentation
+        name: "Part II Audit and Due Diligence · Chapter 11 · Audit Process and Documentation"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 50a3e42e-45df-721d-87c1-0369016d0232
+        code: r29-cs-pro-g1-p3.c12-forming-an-opinion-and-reporting
+        name: "Part II Audit and Due Diligence · Chapter 12 · Forming an Opinion and Reporting"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: b31ed4e6-ddae-71ac-87da-642abd4360f8
+        code: r29-cs-pro-g1-p3.c13-secretarial-audit
+        name: "Part II Audit and Due Diligence · Chapter 13 · Secretarial Audit"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: d56242ff-4b25-7db1-80ce-b6def294d8df
+        code: r29-cs-pro-g1-p3.c14-internal-audit-and-performance-audit
+        name: "Part II Audit and Due Diligence · Chapter 14 · Internal Audit and Performance Audit"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 22a6d587-4fa1-74e0-8259-10396894c047
+        code: r29-cs-pro-g1-p3.c15-peer-review-audit-and-quality-review-audit
+        name: "Part II Audit and Due Diligence · Chapter 15 · Peer Review Audit and Quality Review Audit"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 3293c20b-dfd8-7814-896c-b0aef586ba24
+        code: r29-cs-pro-g1-p3.c16-due-diligence
+        name: "Part II Audit and Due Diligence · Chapter 16 · Due Diligence"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-pro-g1-p4-1
+    name: "CS Professional · Group 1 · Paper 4.1 CSR and Social Governance (Elective 1)"
+    exam: cs-professional
+    level: advanced
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 1 Paper 4.1"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 1 Paper 4.1"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    notes: "Elective: select one paper out of six. Listed at paper and part level; chapter-level detail is in the official PDF and is queued in MISSING.md."
+    topics:
+      - id: 3f7f7ef0-c16b-718c-8c14-77f2b7441864
+        code: r29-cs-pro-g1-p4-1.p1-corporate-social-responsibility
+        name: "Part I · Corporate Social Responsibility"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 09a62580-f42c-77ea-81bc-8337cc54ec13
+        code: r29-cs-pro-g1-p4-1.p2-social-governance
+        name: "Part II · Social Governance"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-pro-g1-p4-2
+    name: "CS Professional · Group 1 · Paper 4.2 Internal and Forensic Audit (Elective 1)"
+    exam: cs-professional
+    level: advanced
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 1 Paper 4.2"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 1 Paper 4.2"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    notes: "Elective: select one paper out of six. Listed at paper and part level; chapter-level detail is in the official PDF and is queued in MISSING.md."
+    topics:
+      - id: a3410185-150c-7a79-8542-b1d1a18a0d0c
+        code: r29-cs-pro-g1-p4-2.p1-internal-audit
+        name: "Part I · Internal Audit"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: de83d48c-b365-7fce-88f7-3d953f609b79
+        code: r29-cs-pro-g1-p4-2.p2-forensic-audit
+        name: "Part II · Forensic Audit"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-pro-g1-p4-3
+    name: "CS Professional · Group 1 · Paper 4.3 Intellectual Property Rights: Law and Practice (Elective 1)"
+    exam: cs-professional
+    level: advanced
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 1 Paper 4.3"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 1 Paper 4.3"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    notes: "Elective: select one paper out of six. Listed at paper and part level; chapter-level detail is in the official PDF and is queued in MISSING.md."
+    topics:
+      - id: 18478bd8-aec5-7063-8545-bcea2387225c
+        code: r29-cs-pro-g1-p4-3.all-intellectual-property-rights-law-and-practice
+        name: "Whole paper · Intellectual Property Rights: Law and Practice"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-pro-g1-p4-4
+    name: "CS Professional · Group 1 · Paper 4.4 Artificial Intelligence, Data Analytics and Cyber Security: Laws and Practice (Elective 1)"
+    exam: cs-professional
+    level: advanced
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 1 Paper 4.4"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 1 Paper 4.4"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    notes: "Elective: select one paper out of six. Listed at paper and part level; chapter-level detail is in the official PDF and is queued in MISSING.md."
+    topics:
+      - id: 5d12ecf8-f329-7650-8198-fb2275a740b6
+        code: r29-cs-pro-g1-p4-4.p1-legal-and-compliance-perspective
+        name: "Part I · Legal and Compliance Perspective"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 31e78713-54df-7537-8419-694fa3e18065
+        code: r29-cs-pro-g1-p4-4.p2-technological-perspective
+        name: "Part II · Technological Perspective"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-pro-g1-p4-5
+    name: "CS Professional · Group 1 · Paper 4.5 Advanced Direct Tax Laws and Practice (Elective 1)"
+    exam: cs-professional
+    level: advanced
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 1 Paper 4.5"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 1 Paper 4.5"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    notes: "Elective: select one paper out of six. Listed at paper and part level; chapter-level detail is in the official PDF and is queued in MISSING.md."
+    topics:
+      - id: 5cde2796-269f-77e8-837f-df0541c8fcc5
+        code: r29-cs-pro-g1-p4-5.all-advanced-direct-tax-laws-and-practice
+        name: "Whole paper · Advanced Direct Tax Laws and Practice"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-pro-g1-p4-6
+    name: "CS Professional · Group 1 · Paper 4.6 IFSCA: Regulations, Listing and Compliances (Elective 1)"
+    exam: cs-professional
+    level: advanced
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 1 Paper 4.6"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 1 Paper 4.6"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    notes: "Elective: select one paper out of six. Listed at paper and part level; chapter-level detail is in the official PDF and is queued in MISSING.md."
+    topics:
+      - id: c4e00f9a-21c8-73c1-891f-9a2fb2d1a970
+        code: r29-cs-pro-g1-p4-6.all-ifsca-regulations-listing-and-compliances
+        name: "Whole paper · IFSCA: Regulations, Listing and Compliances"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-pro-g2-p5
+    name: "CS Professional · Group 2 · Paper 5 Strategic Management and Corporate Finance"
+    exam: cs-professional
+    level: advanced
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Group 2 Paper 5"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Group 2 Paper 5"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    topics:
+      - id: 3aa08442-b54d-76c1-8993-c40c27fc7ac2
+        code: r29-cs-pro-g2-p5.c01-introduction-to-strategic-management
+        name: "Part I Strategic Management · Chapter 1 · Introduction to Strategic Management"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 8150d081-190e-7b4e-8f5e-306ba6d31bfe
+        code: r29-cs-pro-g2-p5.c02-analyzing-the-external-and-internal-environment
+        name: "Part I Strategic Management · Chapter 2 · Analyzing the External and Internal Environment"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 20b42d91-a182-7faa-8374-e5527f874832
+        code: r29-cs-pro-g2-p5.c03-business-policy-and-formulation-of-functional-strate
+        name: "Part I Strategic Management · Chapter 3 · Business Policy and Formulation of Functional Strategy"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: ade4d509-a407-7c3f-8b98-380fcd62fd85
+        code: r29-cs-pro-g2-p5.c04-strategic-analysis-and-planning
+        name: "Part I Strategic Management · Chapter 4 · Strategic Analysis and Planning"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: cc7a6147-07b1-736b-8e67-f23fa1c172ab
+        code: r29-cs-pro-g2-p5.c05-competitive-positioning
+        name: "Part I Strategic Management · Chapter 5 · Competitive Positioning"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: d6f30975-5a15-7cfc-80b2-fa58434e4dcc
+        code: r29-cs-pro-g2-p5.c06-managing-the-multi-business-firm-and-analyzing-strat
+        name: "Part I Strategic Management · Chapter 6 · Managing the Multi-business Firm and Analyzing Strategic Edge"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: d1e71c82-2eae-7db6-83a2-2ddb2c8f8ce9
+        code: r29-cs-pro-g2-p5.c07-sources-of-corporate-funding
+        name: "Part II Corporate Finance · Chapter 7 · Sources of Corporate Funding"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 1259ca55-4098-7013-81e2-d6fd6726e438
+        code: r29-cs-pro-g2-p5.c08-raising-of-funds-from-equity-and-procedural-aspects
+        name: "Part II Corporate Finance · Chapter 8 · Raising of Funds from Equity and Procedural Aspects"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 130d3b4a-656b-7a0b-8963-b1b568acb6ce
+        code: r29-cs-pro-g2-p5.c09-raising-of-funds-from-debt-and-procedural-aspects
+        name: "Part II Corporate Finance · Chapter 9 · Raising of Funds from Debt and Procedural Aspects"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: e1317ebb-4ea6-7096-89b7-d53c0558ba10
+        code: r29-cs-pro-g2-p5.c10-foreign-funding-institutions
+        name: "Part II Corporate Finance · Chapter 10 · Foreign Funding: Institutions"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 1c39a281-131e-7938-8b9a-3d5698060251
+        code: r29-cs-pro-g2-p5.c11-foreign-funding-instruments-laws-and-procedures
+        name: "Part II Corporate Finance · Chapter 11 · Foreign Funding: Instruments, Laws and Procedures"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 961fcdd3-5cee-70c6-8d3e-9c7daf6b0a7d
+        code: r29-cs-pro-g2-p5.c12-role-of-intermediaries-in-fund-raising
+        name: "Part II Corporate Finance · Chapter 12 · Role of Intermediaries in Fund Raising"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 050ab1c7-4189-74a5-8e3f-e5198ec8ee77
+        code: r29-cs-pro-g2-p5.c13-project-evaluation
+        name: "Part II Corporate Finance · Chapter 13 · Project Evaluation"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-pro-g2-p6
+    name: "CS Professional · Group 2 · Paper 6 Corporate Restructuring, Valuation and Insolvency"
+    exam: cs-professional
+    level: advanced
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Group 2 Paper 6"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Group 2 Paper 6"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    topics:
+      - id: 8a225969-4b49-7903-8798-538dfd6c6e3d
+        code: r29-cs-pro-g2-p6.c01-types-of-corporate-restructuring
+        name: "Part I Corporate Restructuring · Chapter 1 · Types of Corporate Restructuring"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 46bf0738-fe08-7bf4-85a8-27f511007095
+        code: r29-cs-pro-g2-p6.c02-acquisition-of-company-or-business
+        name: "Part I Corporate Restructuring · Chapter 2 · Acquisition of Company or Business"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 11f8ac9d-503b-7745-809b-3176725a0a11
+        code: r29-cs-pro-g2-p6.c03-planning-and-strategy
+        name: "Part I Corporate Restructuring · Chapter 3 · Planning and Strategy"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 6f08f1e7-b4d1-757d-87d2-7f51d8c128ec
+        code: r29-cs-pro-g2-p6.c04-process-of-m-and-a-transactions
+        name: "Part I Corporate Restructuring · Chapter 4 · Process of M&A Transactions"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: caa33a65-64f1-7a16-813f-99ec9639a7b2
+        code: r29-cs-pro-g2-p6.c05-documentation-merger-and-amalgamation
+        name: "Part I Corporate Restructuring · Chapter 5 · Documentation: Merger and Amalgamation"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 84cea981-54c6-7f97-8aaa-71bae81a569f
+        code: r29-cs-pro-g2-p6.c06-accounting-in-corporate-restructuring
+        name: "Part I Corporate Restructuring · Chapter 6 · Accounting in Corporate Restructuring"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: a7d82b92-718c-7741-8aab-c406fd0854ca
+        code: r29-cs-pro-g2-p6.c07-taxation-and-stamp-duty-aspects-of-corporate-restruc
+        name: "Part I Corporate Restructuring · Chapter 7 · Taxation and Stamp Duty Aspects of Corporate Restructuring"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 5caa91a8-4fc1-7306-8fe8-89920648d3bf
+        code: r29-cs-pro-g2-p6.c08-regulation-of-combinations
+        name: "Part I Corporate Restructuring · Chapter 8 · Regulation of Combinations"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: c382ce9b-052f-73bb-8c58-169dac34c19f
+        code: r29-cs-pro-g2-p6.c09-regulatory-approvals-of-scheme
+        name: "Part I Corporate Restructuring · Chapter 9 · Regulatory Approvals of Scheme"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 1785a8a2-3284-78fd-8ed7-dda591706618
+        code: r29-cs-pro-g2-p6.c10-fast-track-mergers
+        name: "Part I Corporate Restructuring · Chapter 10 · Fast Track Mergers"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 090a6ea3-a95f-710d-851c-c350e097ebee
+        code: r29-cs-pro-g2-p6.c11-cross-border-mergers
+        name: "Part I Corporate Restructuring · Chapter 11 · Cross Border Mergers"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 4ce5448c-b506-7c7a-8fa7-1d02d4afd022
+        code: r29-cs-pro-g2-p6.c12-overview-of-business-valuation
+        name: "Part II Valuation · Chapter 12 · Overview of Business Valuation"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: bdb719e2-ecac-728b-86a4-29191dbc3c21
+        code: r29-cs-pro-g2-p6.c13-valuation-of-business-and-assets-for-corporate-restr
+        name: "Part II Valuation · Chapter 13 · Valuation of Business and Assets for Corporate Restructuring"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 94538e5d-38ad-7cc2-88a2-f7d23904e3e0
+        code: r29-cs-pro-g2-p6.c14-insolvency
+        name: "Part III Insolvency, Liquidation and Winding Up · Chapter 14 · Insolvency"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 1a48a3d8-7463-7f90-849d-fbef9ff8425c
+        code: r29-cs-pro-g2-p6.c15-application-for-corporate-insolvency-resolution-proc
+        name: "Part III Insolvency, Liquidation and Winding Up · Chapter 15 · Application for Corporate Insolvency Resolution Process"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 319f94b5-0cd4-7240-88b7-82ebb5371fe3
+        code: r29-cs-pro-g2-p6.c16-role-functions-and-duties-of-ip-irp-and-rp
+        name: "Part III Insolvency, Liquidation and Winding Up · Chapter 16 · Role, Functions and Duties of IP, IRP and RP"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: a6710a68-4de1-7549-879b-fe3071c91612
+        code: r29-cs-pro-g2-p6.c17-resolution-strategies
+        name: "Part III Insolvency, Liquidation and Winding Up · Chapter 17 · Resolution Strategies"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: d99e84c7-760d-7f16-8090-bd216a66db27
+        code: r29-cs-pro-g2-p6.c18-convening-and-conduct-of-meetings-of-committee-of-cr
+        name: "Part III Insolvency, Liquidation and Winding Up · Chapter 18 · Convening and Conduct of Meetings of Committee of Creditors"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: d315fd0c-d28f-705b-87d9-2a4e1e774473
+        code: r29-cs-pro-g2-p6.c19-preparation-and-approval-of-resolution-plan
+        name: "Part III Insolvency, Liquidation and Winding Up · Chapter 19 · Preparation and Approval of Resolution Plan"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: b4ab0e0a-2b9d-7bbd-8ea9-f812f45bb947
+        code: r29-cs-pro-g2-p6.c20-pre-packaged-insolvency-resolution-process
+        name: "Part III Insolvency, Liquidation and Winding Up · Chapter 20 · Pre-packaged Insolvency Resolution Process"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: c3eaae8f-c2ec-75f2-8ed9-b15170a7969e
+        code: r29-cs-pro-g2-p6.c21-cross-border-insolvency
+        name: "Part III Insolvency, Liquidation and Winding Up · Chapter 21 · Cross Border Insolvency"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 98197832-8283-7c05-83d6-7ca1a85ca340
+        code: r29-cs-pro-g2-p6.c22-liquidation-on-or-after-failing-of-resolution-plan
+        name: "Part III Insolvency, Liquidation and Winding Up · Chapter 22 · Liquidation on or after Failing of Resolution Plan"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: a1af44ed-ebb3-76dc-8184-3c97373ec064
+        code: r29-cs-pro-g2-p6.c23-voluntary-liquidation
+        name: "Part III Insolvency, Liquidation and Winding Up · Chapter 23 · Voluntary Liquidation"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: d4d0578b-e82e-75f7-8a44-e50ff243feab
+        code: r29-cs-pro-g2-p6.c24-debt-recovery-and-sarfaesi
+        name: "Part III Insolvency, Liquidation and Winding Up · Chapter 24 · Debt Recovery and SARFAESI"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: e513ab2a-7242-7657-8c8a-6572dbd609b8
+        code: r29-cs-pro-g2-p6.c25-winding-up-by-tribunal-under-the-companies-act-2013
+        name: "Part III Insolvency, Liquidation and Winding Up · Chapter 25 · Winding-up by Tribunal under the Companies Act, 2013"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: c7dbdfea-a74c-766e-87ab-bb20d509207f
+        code: r29-cs-pro-g2-p6.c26-strike-off-and-restoration-of-name-of-the-company-an
+        name: "Part III Insolvency, Liquidation and Winding Up · Chapter 26 · Strike Off and Restoration of Name of the Company and LLP"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 4d471713-817c-76f3-86ab-8ced7bfae533
+        code: r29-cs-pro-g2-p6.c27-rules-relating-to-mediation
+        name: "Part III Insolvency, Liquidation and Winding Up · Chapter 27 · Rules relating to Mediation"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: cca35075-381e-7003-8a7b-9a9ec3d47f02
+        code: r29-cs-pro-g2-p6.c28-international-aspects
+        name: "Part III Insolvency, Liquidation and Winding Up · Chapter 28 · International Aspects"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-pro-g2-p7-1
+    name: "CS Professional · Group 2 · Paper 7.1 Arbitration, Mediation and Conciliation (Elective 2)"
+    exam: cs-professional
+    level: advanced
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 2 Paper 7.1"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 2 Paper 7.1"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    notes: "Elective: select one paper out of five. Listed at paper and part level; chapter-level detail is in the official PDF and is queued in MISSING.md."
+    topics:
+      - id: e0656ae0-3bbd-79c1-817b-ba6899057851
+        code: r29-cs-pro-g2-p7-1.p1-arbitration-and-conciliation
+        name: "Part I · Arbitration and Conciliation"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 22578ce1-6453-7877-803e-6a0fef81e8e9
+        code: r29-cs-pro-g2-p7-1.p2-mediation
+        name: "Part II · Mediation"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-pro-g2-p7-2
+    name: "CS Professional · Group 2 · Paper 7.2 Goods and Services Tax (GST) and Corporate Tax Planning (Elective 2)"
+    exam: cs-professional
+    level: advanced
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 2 Paper 7.2"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 2 Paper 7.2"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    notes: "Elective: select one paper out of five. Listed at paper and part level; chapter-level detail is in the official PDF and is queued in MISSING.md."
+    topics:
+      - id: c217907b-01f0-76c3-8d6f-3a1458e5fb7a
+        code: r29-cs-pro-g2-p7-2.p1-goods-and-services-tax
+        name: "Part I · Goods and Services Tax"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 3bc134af-ed9b-709e-8884-c18c6bfb6e4f
+        code: r29-cs-pro-g2-p7-2.p2-corporate-tax-planning
+        name: "Part II · Corporate Tax Planning"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-pro-g2-p7-3
+    name: "CS Professional · Group 2 · Paper 7.3 Labour Laws and Practice (Elective 2)"
+    exam: cs-professional
+    level: advanced
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 2 Paper 7.3"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 2 Paper 7.3"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    notes: "Elective: select one paper out of five. Listed at paper and part level; chapter-level detail is in the official PDF and is queued in MISSING.md."
+    topics:
+      - id: 9565a596-5954-705f-882c-10df6a473a59
+        code: r29-cs-pro-g2-p7-3.all-labour-laws-and-practice
+        name: "Whole paper · Labour Laws and Practice"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-pro-g2-p7-4
+    name: "CS Professional · Group 2 · Paper 7.4 Banking and Insurance: Laws and Practice (Elective 2)"
+    exam: cs-professional
+    level: advanced
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 2 Paper 7.4"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 2 Paper 7.4"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    notes: "Elective: select one paper out of five. Listed at paper and part level; chapter-level detail is in the official PDF and is queued in MISSING.md."
+    topics:
+      - id: 34a0047e-f0d4-7b18-8411-e614fd5995fe
+        code: r29-cs-pro-g2-p7-4.p1-banking-laws
+        name: "Part I · Banking Laws"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+      - id: 9426755c-9914-7539-8fcb-981a1ded77a1
+        code: r29-cs-pro-g2-p7-4.p2-insurance-laws
+        name: "Part II · Insurance Laws"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+
+  - code: r29-cs-pro-g2-p7-5
+    name: "CS Professional · Group 2 · Paper 7.5 Insolvency and Bankruptcy: Law and Practice (Elective 2)"
+    exam: cs-professional
+    level: advanced
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+    source_title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 2 Paper 7.5"
+    retrieved_at: "2026-12-04T05:11:09Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+        title: "ICSI New Syllabus 2022 (Executive and Professional Programme): Professional Programme Elective 2 Paper 7.5"
+        retrieved_at: "2026-12-04T05:11:09Z"
+    notes: "Elective: select one paper out of five. Listed at paper and part level; chapter-level detail is in the official PDF and is queued in MISSING.md."
+    topics:
+      - id: 7d7744aa-efa0-7a5e-89d8-4491f6c08b73
+        code: r29-cs-pro-g2-p7-5.all-insolvency-and-bankruptcy-law-and-practice
+        name: "Whole paper · Insolvency and Bankruptcy: Law and Practice"
+        level: advanced
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/icsi-new-syllabus-2022-9a82f048.pdf"
+

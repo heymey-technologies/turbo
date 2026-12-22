@@ -1,0 +1,1127 @@
+# CA Foundation Paper 3 Quantitative Aptitude, Part B Logical Reasoning and Part C Statistics (Chapters 9 to 18).
+# Written to the focus-exam lesson standard (docs/content/FOCUS_EXAMS.md). Drafted by Ezhuthu; review by Thirutham.
+# Original lessons written from the official ICAI syllabus lines; every worked example carries full working. In review, not yet verified.
+review_status: in_review
+source_citation: "HeyMey original lesson written to the focus-exam lesson standard from the ICAI syllabus and the references in each lesson. In review, not yet verified."
+source:
+  kind: original
+  citation: "HeyMey original lessons for CA Foundation Paper 3 Parts B and C, written from the official ICAI Foundation syllabus (Prospectus, Paper 3 Quantitative Aptitude). In review."
+  url: "https://resource.cdn.icai.org/92169bos-aps5079-fnd-p3.pdf"
+  retrieved_at: 2026-12-14
+  exam: ca-foundation
+lessons:
+  - topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    title: "Number series, coding and decoding, and odd man out"
+    reading_minutes: 9
+    references:
+      - "ICAI, Prospectus for the Foundation Course, Paper 3 Quantitative Aptitude, Part B Logical Reasoning (syllabus line: number series, coding and decoding, odd man out)"
+      - "ICAI Foundation Course study material, Paper 3, Part B Logical Reasoning"
+      - "NCERT, Mathematics textbooks for Classes 6 to 10, chapters on patterns, squares, cubes and number sequences, Government of India"
+    body: |
+      # Number series, coding and decoding, and odd man out
+
+      ## What this topic covers
+
+      This lesson trains you to spot the rule behind a list of numbers, to read and write simple letter and number codes, and to find the item that does not belong in a group. It maps to the official ICAI syllabus line for Paper 3 Part B: "Number series, coding and decoding and odd man out". Part B carries 20 of the 100 marks in Paper 3, and the paper is objective with negative marking, so speed with accuracy matters.
+
+      ## Core ideas
+
+      ### Number series
+
+      A series is an ordered list of numbers built by one rule. Your job is to find the rule from the first terms, then apply it to the next term. Check the rule against every given term, not just the first two. A rule that fits only some terms is wrong.
+
+      The common rules are these.
+
+      | Rule | How to spot it | Example |
+      |---|---|---|
+      | Constant difference (arithmetic) | Gaps are all equal | 7, 12, 17, 22, 27 |
+      | Constant ratio (geometric) | Each term is a fixed multiple of the last | 3, 6, 12, 24, 48 |
+      | Growing differences | Gaps themselves form a pattern | 2, 6, 12, 20, 30 (gaps 4, 6, 8, 10) |
+      | Squares or cubes, plus or minus a number | Terms sit near perfect squares or cubes | 3, 8, 15, 24, 35 (each is a square minus 1) |
+      | Multiply and add | Each term is the last one times a number, plus a number | 4, 9, 19, 39, 79 (times 2, plus 1) |
+      | Two interleaved series | Odd places follow one rule, even places another | 2, 5, 4, 10, 6, 15 |
+      | Prime numbers or Fibonacci-type | Each term is the sum of the previous two | 1, 1, 2, 3, 5, 8, 13 |
+
+      Perfect squares to memorise: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144. Cubes: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000.
+
+      ### Coding and decoding
+
+      In a coding question a word, number or phrase is changed into a code by a fixed rule. You study the given example, find the rule, and apply it to a new item.
+
+      - **Letter shift.** Every letter moves forward or backward by a fixed number of places. COIN with a shift of +2 becomes EQKP.
+      - **Opposite letter.** A pairs with Z, B with Y, and so on. The position numbers of a pair always add to 27. For example, C (3) pairs with X (24).
+      - **Reverse order.** The letters are written backwards.
+      - **Letter to number.** A = 1, B = 2, ... Z = 26. A word may be coded as the sum or the list of its position numbers.
+      - **Substitution.** One word is swapped for another in a sentence code, so you decode by matching common words across two or three coded sentences.
+
+      Write the alphabet with its numbers once at the start of the exam paper if it helps: A1 B2 C3 D4 E5 F6 G7 H8 I9 J10 K11 L12 M13 N14 O15 P16 Q17 R18 S19 T20 U21 V22 W23 X24 Y25 Z26.
+
+      ### Odd man out
+
+      An odd man out question gives four items. Three share a property and one does not. Check these properties in turn.
+
+      1. Type of number: prime, square, cube, even or odd.
+      2. Divisibility: all multiples of one number except one.
+      3. Digit pattern: digit sum, digit product, reversed digits.
+      4. Category of words: three are fruits and one is a vegetable, or three are anagrams of cities.
+      5. Letter groups: the gaps between letters follow a pattern in three groups and break in one.
+
+      > **Remember:** In odd man out, find the property shared by three items first. The odd one is then the item that fails it.
+
+      ## Worked examples
+
+      **Example 1.** Find the next term: 4, 9, 19, 39, 79, ?
+
+      Working: 4 x 2 + 1 = 9. 9 x 2 + 1 = 19. 19 x 2 + 1 = 39. 39 x 2 + 1 = 79. So next = 79 x 2 + 1 = 159.
+      Shortcut: when the gaps (5, 10, 20, 40) double, the rule is times 2 plus a constant. Time: 30 seconds.
+
+      **Example 2.** Find the next term: 2, 6, 12, 20, 30, ?
+
+      Working: gaps are 4, 6, 8, 10, which go up by 2. The next gap is 12. So next = 30 + 12 = 42.
+      Shortcut: each term is n x (n + 1): 1x2, 2x3, 3x4, 4x5, 5x6, so the next is 6x7 = 42. Time: 30 seconds.
+
+      **Example 3.** Find the next term: 3, 8, 15, 24, 35, ?
+
+      Working: add 1 to each term: 4, 9, 16, 25, 36. These are 2 squared, 3 squared, 4 squared, 5 squared, 6 squared. The next is 7 squared minus 1 = 49 - 1 = 48.
+      Time: 40 seconds.
+
+      **Example 4.** Find the next term: 3, 5, 9, 17, 33, ?
+
+      Working: gaps are 2, 4, 8, 16, so the next gap is 32. Next = 33 + 32 = 65. The same rule is 2 to the power n, plus 1.
+      Time: 30 seconds.
+
+      **Example 5.** In a code each letter is replaced by the letter two places ahead. How is COIN written?
+
+      Working: C (3) + 2 = 5 = E. O (15) + 2 = 17 = Q. I (9) + 2 = 11 = K. N (14) + 2 = 16 = P. So COIN is EQKP.
+
+      **Example 6.** In a code, A pairs with Z, B with Y and so on. Write CAB in this code.
+
+      Working: C (3) pairs with 27 - 3 = 24, which is X. A pairs with Z. B (2) pairs with 25, which is Y. So CAB becomes XZY.
+
+      **Example 7.** Which is the odd one out: 8, 27, 64, 100, 125?
+
+      Working: 8 = 2 cubed, 27 = 3 cubed, 64 = 4 cubed, 125 = 5 cubed. 100 is a square (10 squared) and not a cube. So 100 is the odd one out.
+
+      **Example 8.** If each letter is coded by its position number and the code of a word is the sum of its letters, find the code of BAD.
+
+      Working: B = 2, A = 1, D = 4. Sum = 2 + 1 + 4 = 7.
+
+      ## Common traps
+
+      - Testing a rule on only the first two terms. Always test it on every term.
+      - Mixing up "ahead" and "behind" in a letter shift. Write one example letter first.
+      - Forgetting that the alphabet does not wrap unless the question says so. Z plus 1 needs a stated wrap to give A.
+      - In odd man out, picking the first difference you see. Find the property three items share.
+      - In sentence codes, matching words that appear in only one sentence. Only a word common to two coded sentences can be decoded safely.
+
+      ## How it is asked
+
+      The paper gives short objective items. You may be asked to complete a series, to find a wrong term in a series, to give the code of a given word under a stated rule, to decode a number code, or to pick the odd item from four numbers, words or letter groups.
+
+      ## Quick revision
+
+      - Check differences first, then ratios, then squares and cubes.
+      - Gaps that double suggest times 2 plus a constant.
+      - n x (n + 1) gives 2, 6, 12, 20, 30, 42.
+      - Opposite letters add to 27.
+      - A letter shift of +2 turns C into E.
+      - A number series may be two interleaved series.
+      - Fibonacci type: each term is the sum of the two before.
+      - Always test the rule on every term.
+      - In odd man out, find what three items share.
+      - Write the alphabet with numbers before you start coding questions.
+
+      > **Exam tip:** Give about 40 seconds to a series question; if no rule appears after the difference and ratio checks, move on and come back.
+
+  - topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    title: "Direction tests"
+    reading_minutes: 8
+    references:
+      - "ICAI, Prospectus for the Foundation Course, Paper 3 Quantitative Aptitude, Part B Logical Reasoning (syllabus line: Direction Tests)"
+      - "ICAI Foundation Course study material, Paper 3, Part B Logical Reasoning"
+      - "NCERT, Mathematics, Class 7 and Class 8, chapters on the right-angled triangle and the Pythagoras theorem, Government of India"
+    body: |
+      # Direction tests
+
+      ## What this topic covers
+
+      A direction test describes a person or object moving along several legs and turning at times. You are asked for the final direction faced, the distance from the start, or the direction of the end point from the start. It maps to the official ICAI syllabus line "Direction Tests" in Paper 3 Part B.
+
+      ## Core ideas
+
+      ### The compass
+
+      The four main directions are North (N), East (E), South (S) and West (W). The four in between are North-East (NE), South-East (SE), South-West (SW) and North-West (NW). Draw North at the top of the page, East on the right, South at the bottom and West on the left.
+
+      Going clockwise from North: N, NE, E, SE, S, SW, W, NW, and back to N. Each step is a turn of 45 degrees.
+
+      ### Left and right turns
+
+      Left and right depend on the way the person is facing. Use this table.
+
+      | Facing | Right turn gives | Left turn gives |
+      |---|---|---|
+      | North | East | West |
+      | East | South | North |
+      | South | West | East |
+      | West | North | South |
+
+      A clockwise turn is a right turn. An anticlockwise turn is a left turn. A turn of 90 degrees is a quarter turn, and a turn of 180 degrees makes the person face the opposite way.
+
+      ### Distance and the Pythagoras rule
+
+      When the person walks two legs at right angles, the straight-line distance from the start to the finish is the hypotenuse of a right-angled triangle. Memorise these triples: 3-4-5, 5-12-13, 8-15-17, 7-24-25 and their multiples such as 6-8-10 and 9-12-15, 15-20-25.
+
+      For several legs, add up the east and west legs (east positive, west negative) to get the net east-west distance. Add up the north and south legs the same way to get the net north-south distance. Then apply the Pythagoras rule to those two net distances.
+
+      ### Shadows
+
+      The sun rises in the east, so a morning shadow falls towards the west. In the evening the sun is in the west, so a shadow falls towards the east. At noon in India the sun is nearly overhead and shadows are short. If a person stands facing the sun in the morning, they face east.
+
+      > **Remember:** Draw every question. A small sketch with N at the top removes nearly every error.
+
+      ## Worked examples
+
+      **Example 1.** Ravi walks 5 km north, turns right and walks 12 km. How far is he from the start, and in which direction?
+
+      Working: facing north, a right turn leads east. He is 5 km north and 12 km east of the start. Distance = square root of (25 + 144) = square root of 169 = 13 km. The direction is north-east.
+      Shortcut: 5-12-13 triple. Time: 30 seconds.
+
+      **Example 2.** A man walks 6 m south, turns left and walks 8 m. How far is he from the start?
+
+      Working: facing south, a left turn leads east. Net = 6 m south and 8 m east. Distance = square root of (36 + 64) = 10 m. This is the 6-8-10 triple.
+
+      **Example 3.** A person faces north. He turns 90 degrees clockwise, then 90 degrees anticlockwise, then 135 degrees clockwise. Which direction does he face now?
+
+      Working: North, 90 clockwise gives East. 90 anticlockwise brings him back to North. 135 clockwise from North is South-East (90 gives East, 45 more gives South-East).
+
+      **Example 4.** One morning Mohan stands facing his own shadow. Which direction is he facing, and which direction is on his left?
+
+      Working: in the morning the shadow falls to the west. So Mohan faces west. Facing west, his left hand points south.
+
+      **Example 5.** A walks 3 km west, then 4 km north, then 3 km east. How far is A from the start?
+
+      Working: net east-west = 3 west and 3 east, which is 0. Net north-south = 4 north. So A is 4 km north of the start, at distance 4 km.
+
+      **Example 6.** A walks 15 km east and then 20 km north. Find the distance and direction of the end point from the start.
+
+      Working: distance = square root of (225 + 400) = square root of 625 = 25 km. The end point is to the north-east of the start. The start is south-west of the end point.
+
+      **Example 7.** A walks 10 km east, 4 km north, 6 km west and then 4 km south. Where is A from the start?
+
+      Working: east-west net = 10 east - 6 west = 4 east. North-south net = 4 north - 4 south = 0. So A is 4 km east of the start.
+
+      ## Common traps
+
+      - Treating "turns left" as always meaning west. It depends on the facing direction.
+      - Adding legs that are along different axes. Only add legs along the same line.
+      - Giving the direction of the start from the end when asked for the end from the start. They are opposites.
+      - Using 45 degree turns without a sketch.
+      - Forgetting the final answer may ask for distance, direction or both.
+
+      ## How it is asked
+
+      The paper may give a path in words and ask for the final facing direction, for the distance from the start, for the direction of the start point from the end point, or for a shadow-based direction.
+
+      ## Quick revision
+
+      - Right of North is East, left of North is West.
+      - A 180 degree turn reverses direction.
+      - Morning shadow falls west; evening shadow falls east.
+      - Clockwise is right, anticlockwise is left.
+      - Net distance on each axis comes first, then Pythagoras.
+      - 3-4-5, 5-12-13, 8-15-17 and 7-24-25 are the usual triples.
+      - The start is in the opposite direction from the end.
+      - A 45 degree turn goes halfway between two main directions.
+
+      > **Exam tip:** Sketch with North at the top, mark each leg with an arrow, then compute net distances before you pick an option.
+
+  - topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    title: "Seating arrangements"
+    reading_minutes: 9
+    references:
+      - "ICAI, Prospectus for the Foundation Course, Paper 3 Quantitative Aptitude, Part B Logical Reasoning (syllabus line: Seating Arrangements)"
+      - "ICAI Foundation Course study material, Paper 3, Part B Logical Reasoning"
+    body: |
+      # Seating arrangements
+
+      ## What this topic covers
+
+      A seating question gives clues about who sits where, in a row or around a table, and asks you to find the position of a person or the neighbours of a person. It maps to the official ICAI syllabus line "Seating Arrangements" in Paper 3 Part B. These questions are solved by drawing a diagram and filling it clue by clue.
+
+      ## Core ideas
+
+      ### Linear arrangements
+
+      People sit in one row. Always note which way they face. If the row faces north, each person's left is the west side, so the person on your left is the one standing further west. If the row faces south, left and right swap. A question that says "left end" usually means the left end from the seated people's point of view.
+
+      Counting rules for a row of N people:
+
+      - Position from the right = N + 1 - position from the left.
+      - If a person is a-th from the left and b-th from the right, then N = a + b - 1.
+      - The number of people between two persons whose positions from the same end are p and q (p less than q) is q - p - 1.
+
+      ### Circular arrangements
+
+      People sit around a circle or table.
+
+      - **Facing the centre.** A person's left is the next person in the clockwise direction; their right is the next person in the anticlockwise direction.
+      - **Facing outward.** Left and right swap: the left is anticlockwise and the right is clockwise.
+      - **Opposite.** In a circle of N (even) people, the person opposite position p is at position p + N/2 (modulo N).
+      - **Neighbours.** The two people adjacent to a person are the immediate left and the immediate right.
+
+      The table below summarises the reading rule for people facing the centre.
+
+      | Phrase | Direction round the circle |
+      |---|---|
+      | Immediate left of A | Next one clockwise |
+      | Immediate right of A | Next one anticlockwise |
+      | Second to the left of A | Two places clockwise |
+      | Opposite A | Half way round |
+
+      ### Method
+
+      1. Draw the empty diagram: a row of boxes or a circle with numbered seats.
+      2. Fix the definite clues first (for example "sits at an end" or "sits opposite").
+      3. Place the conditional clues by trying each possibility.
+      4. Check every clue against the final arrangement.
+
+      > **Remember:** Definite clues first, conditional clues last. A negative clue ("A is not next to B") eliminates options rather than placing anyone.
+
+      ## Worked examples
+
+      **Example 1.** Five friends A, B, C, D and E sit in a row facing north. A sits at the left end. B sits next to A. C sits in the middle. D sits to the immediate right of C. Who is at the right end?
+
+      Working: positions 1 to 5 from the left. A = 1. B = 2. C = 3. D is immediate right of C, so D = 4. The remaining seat 5 goes to E. The order is A B C D E. E is at the right end.
+
+      **Example 2.** Six people A, B, C, D, E, F sit around a circle facing the centre. A is opposite D. B is the immediate right of A. C is the immediate left of A. E sits next to D but not next to C. Who sits between B and D?
+
+      Working: number the seats 1 to 6 clockwise. A = 1. D is opposite, so D = 4. Facing the centre, the right of A is the anticlockwise neighbour: seat 6, so B = 6. The left of A is clockwise: seat 2, so C = 2. Seats 3 and 5 remain for E and F. Seat 3 is next to C (seat 2), so E cannot be there, hence E = 5 and F = 3. Between B (6) and D (4) is seat 5, which is E.
+
+      **Example 3.** In a row of 40 students, Ravi is 12th from the left and Mani is 15th from the right. Mani is to the right of Ravi. How many students are between them?
+
+      Working: Mani's position from the left = 40 + 1 - 15 = 26. People between = 26 - 12 - 1 = 13.
+
+      **Example 4.** In a row, Asha is 17th from the left end and 15th from the right end. How many people are in the row?
+
+      Working: N = 17 + 15 - 1 = 31.
+
+      **Example 5.** In a row of 35 students, A is 7th from the left and B is 20th from the left. They swap places. What is A's new position from the right?
+
+      Working: after the swap, A is 20th from the left. From the right = 35 + 1 - 20 = 16th.
+
+      **Example 6.** Eight people sit around a circle facing the centre. P is third to the left of Q. How many people sit between P and Q on the side of P's left count?
+
+      Working: third to the left of Q means three places clockwise from Q. Positions: Q, then 1st left, 2nd left, 3rd left = P. So two people sit between Q and P in that direction. Going the other way round the circle, 8 - 3 - 1 = 4 people sit between them.
+
+      **Example 7.** Four people P, Q, R, S sit in a row facing north. Q is to the right of P. R is to the right of Q. S is not at either end. Who sits at the left end?
+
+      Working: order from the left must have P before Q before R. S is in the middle, so S is in position 2 or 3. With P, Q, R in left to right order and S inserted into the middle: P S Q R or P Q S R. In both P is first. P sits at the left end.
+
+      ## Common traps
+
+      - Mixing the left of a person with the left of the page. Check which way people face.
+      - Forgetting that the left and right swap for people facing outward in a circle.
+      - Counting both end persons when asked "between".
+      - In rows, using N = a + b instead of a + b - 1.
+      - Placing a conditional clue before the definite ones.
+
+      ## How it is asked
+
+      Questions come as a short passage followed by one or two items: who sits where, who is a neighbour of whom, how many sit between two people, or what a person's position is from the other end.
+
+      ## Quick revision
+
+      - Position from right = N + 1 - position from left.
+      - N = a + b - 1 for one person counted from both ends.
+      - People between = difference of positions - 1.
+      - Facing the centre, left is clockwise.
+      - Facing outward, left is anticlockwise.
+      - In a circle of 6, the opposite seat is 3 places on.
+      - Place definite clues first.
+      - Check the final arrangement against every clue.
+
+      > **Exam tip:** Draw numbered seats before you read the clues, then write initials as each clue fixes someone.
+
+  - topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    title: "Blood relations"
+    reading_minutes: 8
+    references:
+      - "ICAI, Prospectus for the Foundation Course, Paper 3 Quantitative Aptitude, Part B Logical Reasoning (syllabus line: Blood Relations)"
+      - "ICAI Foundation Course study material, Paper 3, Part B Logical Reasoning"
+    body: |
+      # Blood relations
+
+      ## What this topic covers
+
+      A blood relation question describes how people in one family are connected and asks how two of them are related. It maps to the official ICAI syllabus line "Blood Relations" in Paper 3 Part B. The skill is to turn a spoken chain such as "my mother's brother's son" into a clean relation word.
+
+      ## Core ideas
+
+      ### The basic relation words
+
+      | Chain | Relation |
+      |---|---|
+      | Mother's or father's father | Grandfather |
+      | Mother's or father's mother | Grandmother |
+      | Mother's or father's brother | Uncle (maternal uncle or paternal uncle) |
+      | Mother's or father's sister | Aunt |
+      | Uncle's or aunt's child | Cousin |
+      | Brother's or sister's son | Nephew |
+      | Brother's or sister's daughter | Niece |
+      | Wife's or husband's brother | Brother-in-law |
+      | Wife's or husband's sister | Sister-in-law |
+      | Son's wife | Daughter-in-law |
+      | Daughter's husband | Son-in-law |
+      | Wife's or husband's mother | Mother-in-law |
+      | Wife's or husband's father | Father-in-law |
+
+      ### How to decode a chain
+
+      Read the statement from the person you are asked about, one link at a time, and replace each pair of links with a single relation. For example "my mother's only daughter" is "me" when the speaker is a woman and "my sister" when the speaker is a man, because the daughter of my mother is either me or my sister.
+
+      Keep these points in mind.
+
+      - **Gender.** Some words show gender (father, sister) and some do not (cousin, parent, sibling, spouse, child, friend). If gender is not given and cannot be worked out, the answer cannot be determined.
+      - **Only.** "Only brother" or "only daughter" tells you there is no other such person, which often removes ambiguity.
+      - **Generations.** Move up one level for a parent, two for a grandparent, down one for a child. Siblings and cousins are on the same level as you.
+      - **Husband and wife.** A husband and wife share children and the same set of in-laws on their own sides.
+
+      ### Coded relations
+
+      Some questions define symbols, for example "A + B means A is the mother of B" and "A - B means A is the brother of B". You then decode a chain of symbols. Translate every symbol into words first, then solve as an ordinary blood relation question.
+
+      > **Remember:** When the question gives no gender for a person, never assume it. Say "cannot be determined" if the options allow it.
+
+      ## Worked examples
+
+      **Example 1.** Pointing to a photograph, Asha says, "He is the son of my mother's only brother." How is the man related to Asha?
+
+      Working: Asha's mother's only brother is Asha's maternal uncle. His son is Asha's cousin. The man is Asha's cousin.
+
+      **Example 2.** Rita introduces a man: "His mother is the only daughter of my mother." How is the man related to Rita?
+
+      Working: the only daughter of Rita's mother is Rita herself. So the man's mother is Rita, and the man is her son.
+
+      **Example 3.** A and B are a married couple. They have two sons C and D and a daughter E. C's wife is F. How is F related to B?
+
+      Working: F is the wife of C, who is the son of A and B. So F is B's daughter-in-law.
+
+      **Example 4.** Pointing to a woman, Mohan says, "She is the daughter of the only son of my grandfather." How is she related to Mohan?
+
+      Working: Mohan's grandfather's only son is Mohan's father, because "only" rules out any uncle. His daughter is Mohan's sister.
+
+      **Example 5.** If X is the brother of Y's mother, how is Y related to X?
+
+      Working: X is Y's maternal uncle. Y is X's nephew or niece, depending on Y's gender. If Y's gender is not given, the answer is "nephew or niece".
+
+      **Example 6.** P is the father of Q. Q is the sister of R. S is the mother of R. How is S related to P?
+
+      Working: Q and R are siblings, so S, the mother of R, is also the mother of Q (if they are full siblings). P is Q's father. So P and S are the parents of the same children and are husband and wife. S is P's wife.
+
+      **Example 7.** A is the brother of B. B is the sister of C. D is the father of A. How is C related to D?
+
+      Working: A, B and C are siblings (A is the brother of B, B is the sister of C). D is the father of A, so D is the father of all three. C is D's son or daughter; the gender of C is not given.
+
+      ## Common traps
+
+      - Assuming a gender for cousin, parent or sibling.
+      - Mixing the father's side with the mother's side. Uncle and aunt exist on both sides.
+      - Forgetting "only", which removes other possible persons.
+      - Confusing sister-in-law (wife's sister, or brother's wife) with sister.
+      - Reading a chain from the wrong end. Start from the person named first.
+
+      ## How it is asked
+
+      The paper may describe a photograph, an introduction or a family with several members, and then ask how two people are related. Coded questions use symbols for relations such as father, mother, brother and sister.
+
+      ## Quick revision
+
+      - Mother's brother is the maternal uncle; father's brother is the paternal uncle.
+      - Uncle's or aunt's child is a cousin.
+      - My mother's only daughter is me or my sister.
+      - Brother's wife is sister-in-law.
+      - Sister's husband is brother-in-law.
+      - Son's wife is daughter-in-law.
+      - Without a gender, say "cannot be determined".
+      - Siblings share the same parents.
+
+      > **Exam tip:** Draw a tiny family tree with squares for males and circles for females; it makes every chain visible.
+
+  - topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    title: "Statistical representation of data and sampling"
+    reading_minutes: 10
+    references:
+      - "ICAI, Prospectus for the Foundation Course, Paper 3 Quantitative Aptitude, Part C Statistics, Chapter 13 (diagrammatic and graphical representation, frequency distributions, sampling)"
+      - "ICAI Foundation Course study material, Paper 3, Part C Statistics"
+      - "NCERT, Mathematics textbooks for Classes 9 and 10, chapters on Statistics, Government of India"
+      - "Ministry of Statistics and Programme Implementation (MoSPI), Government of India, National Sample Survey Office publications on sample surveys"
+    body: |
+      # Statistical representation of data and sampling
+
+      ## What this topic covers
+
+      This lesson covers how raw data is organised into a frequency distribution, how it is drawn as bar diagrams, a histogram, a frequency polygon, an ogive and a pie chart, and how a sample is chosen from a population. It maps to the two units of ICAI Paper 3 Part C, Chapter 13: Unit 1 Statistical Representation of Data and Unit 2 Sampling. Part C carries 40 of the 100 marks in Paper 3.
+
+      ## Core ideas
+
+      ### Raw data and frequency distributions
+
+      Raw data is a list of observations as collected. A **frequency distribution** groups them into classes and counts how many fall in each. Key terms:
+
+      - **Class interval**: a range such as 20-30. **Class limits** are its two ends.
+      - **Class width (size)** = upper limit - lower limit (for exclusive classes).
+      - **Mid-point (class mark)** = (lower limit + upper limit) / 2.
+      - **Exclusive classes** (0-10, 10-20): the upper limit is not counted in that class. **Inclusive classes** (10-19, 20-29): both limits are counted. To make inclusive classes continuous, subtract 0.5 from each lower limit and add 0.5 to each upper limit, so 10-19 becomes 9.5-19.5.
+      - **Relative frequency** = frequency / total frequency.
+      - **Cumulative frequency**: less-than type adds up from the lowest class; more-than type adds down from the highest.
+
+      ### Diagrams and graphs
+
+      | Display | Best used for | Key rule |
+      |---|---|---|
+      | Simple bar diagram | One series over categories or time | Equal bar widths, height shows value |
+      | Multiple or component bar diagram | Comparing parts or groups | Bars grouped or split into segments |
+      | Histogram | Continuous frequency distribution | Bars touch; area is proportional to frequency; with unequal classes plot frequency density |
+      | Frequency polygon | Shape of a distribution | Join mid-points of the tops of histogram bars; close the ends at zero |
+      | Ogive (cumulative frequency curve) | Median, quartiles, counts above or below a value | Plot cumulative frequency against upper limit (less-than) or lower limit (more-than) |
+      | Pie chart | Share of parts in a whole | Angle of a sector = value / total x 360 degrees |
+
+      The two ogives (less-than and more-than) cross at the median. For a histogram with unequal class widths, the height is the **frequency density** = frequency / class width, not the raw frequency.
+
+      ### Sampling
+
+      A **population** (universe) is the whole group under study. A **sample** is a part selected from it. A **census (complete enumeration)** collects data from every unit; a **sample survey** collects it from some.
+
+      | Feature | Complete enumeration | Sample survey |
+      |---|---|---|
+      | Cost and time | High | Lower |
+      | Accuracy | No sampling error, but non-sampling error can be large | Sampling error exists, non-sampling error is usually smaller |
+      | Suitable when | Population is small, or full detail is needed | Population is large, or testing destroys the unit |
+
+      **Types of sampling.**
+
+      - **Probability (random) sampling.** Every unit has a known chance of selection. Types: simple random sampling (lottery or random numbers), systematic sampling (every k-th unit where k = N / n), stratified sampling (population split into similar strata and a random sample from each), cluster sampling (whole groups chosen at random).
+      - **Non-probability sampling.** Selection depends on judgement or convenience: judgement (purposive), convenience and quota sampling.
+
+      **Errors.** *Sampling error* is the gap between the sample result and the true population value; it arises because only part of the population is observed, and it falls as the sample grows. *Non-sampling errors* arise from faulty questionnaires, non-response, wrong recording or processing mistakes; they occur even in a census and do not fall just by enlarging the sample.
+
+      > **Remember:** A bigger sample reduces sampling error, but it cannot fix a biased list or a badly worded question.
+
+      ## Worked examples
+
+      **Example 1.** Classes 10-19, 20-29 and 30-39 are inclusive. Find the true class limits and mid-point of 20-29.
+
+      Working: true limits are 19.5 and 29.5. Width = 10. Mid-point = (20 + 29) / 2 = 24.5, which equals (19.5 + 29.5) / 2.
+
+      **Example 2.** A monthly budget of Rs 12,000 is spent as food 4,800, rent 3,000, education 2,400 and other 1,800. Find the pie chart angles.
+
+      Working: food = 4800 / 12000 x 360 = 144 degrees. Rent = 3000 / 12000 x 360 = 90. Education = 2400 / 12000 x 360 = 72. Other = 1800 / 12000 x 360 = 54. Check: 144 + 90 + 72 + 54 = 360.
+
+      **Example 3.** Classes 0-10, 10-20, 20-40 have frequencies 20, 30, 40. Find the histogram heights.
+
+      Working: widths are 10, 10, 20. Frequency density = 20/10 = 2, 30/10 = 3, 40/20 = 2. The last bar is twice as wide but equal in height to the first.
+
+      **Example 4.** Classes 0-10, 10-20, 20-30, 30-40, 40-50 have frequencies 5, 9, 14, 8, 4. Find the cumulative frequencies and read the median from the ogive.
+
+      Working: cumulative (less than) = 5, 14, 28, 36, 40. N / 2 = 20 falls in the 20-30 class. Median = 20 + (20 - 14) / 14 x 10 = 20 + 4.29 = 24.29 (approximately). This is where the ogive crosses the 20th item.
+
+      **Example 5.** A town has 5,000 households and a sample of 250 is needed by systematic sampling. Find the interval.
+
+      Working: k = N / n = 5000 / 250 = 20. Pick a start at random from 1 to 20 and then take every 20th household.
+
+      **Example 6.** Strata of 2,000, 1,800 and 1,200 households; a stratified sample of 250 is drawn in proportion. Find the sample from each.
+
+      Working: N = 5,000, so the sampling fraction = 250 / 5000 = 5 percent. Samples: 2000 x 0.05 = 100, 1800 x 0.05 = 90, 1200 x 0.05 = 60. Total = 250.
+
+      **Example 7.** In a frequency polygon, which points are joined?
+
+      Working: the mid-points of the class intervals, plotted against their frequencies. Add a class of zero frequency at each end so the polygon touches the axis.
+
+      ## Common traps
+
+      - Plotting raw frequency in a histogram with unequal class widths.
+      - Plotting a less-than ogive against the lower limit. It must be the upper limit.
+      - Confusing a bar diagram (gaps between bars, discrete data) with a histogram (no gaps, continuous data).
+      - Claiming that a larger sample removes non-sampling error.
+      - Forgetting that quota sampling is non-probability.
+
+      ## How it is asked
+
+      Items ask you to name the right diagram for a situation, to compute pie angles or class mid-points, to find a median from a cumulative table, to pick the sampling type for a described method, or to separate sampling from non-sampling errors.
+
+      ## Quick revision
+
+      - Mid-point = (lower + upper) / 2.
+      - Inclusive classes: adjust by 0.5 on each side.
+      - Pie angle = value / total x 360.
+      - Histogram bars touch; use density for unequal widths.
+      - Frequency polygon joins mid-points.
+      - Less-than ogive uses upper limits; more-than ogive uses lower limits.
+      - Two ogives meet at the median.
+      - Systematic interval k = N / n.
+      - Stratified sampling draws from every stratum.
+      - Sampling error falls as the sample grows.
+
+      > **Exam tip:** First decide whether classes are exclusive or inclusive and whether their widths are equal. Most traps in this chapter sit there.
+
+  - topic_id: bf8e91e7-e849-773b-8647-526c5bb4d29b
+    title: "Measures of central tendency and dispersion"
+    reading_minutes: 11
+    references:
+      - "ICAI, Prospectus for the Foundation Course, Paper 3 Quantitative Aptitude, Part C Statistics, Chapter 14 (mean, median, mode, mean deviation, quartiles, quartile deviation, standard deviation, coefficient of variation)"
+      - "ICAI Foundation Course study material, Paper 3, Part C Statistics"
+      - "NCERT, Mathematics, Class 11, chapter on Statistics, Government of India"
+    body: |
+      # Measures of central tendency and dispersion
+
+      ## What this topic covers
+
+      Central tendency gives one value that represents a whole data set: the mean, the median and the mode. Dispersion tells how spread out the data is: mean deviation, quartile deviation, standard deviation and the coefficient of variation. This lesson maps to ICAI Paper 3 Part C Chapter 14.
+
+      ## Core ideas
+
+      ### Averages
+
+      | Measure | Ungrouped data | Grouped data |
+      |---|---|---|
+      | Arithmetic mean | Sum of values / number of values | Sum of f x (mid-point) / sum of f |
+      | Median | Middle value after sorting; for an even count, the average of the two middle values | L + (N/2 - cf) / f x h |
+      | Mode | The value that occurs most often | L + (f1 - f0) / (2 f1 - f0 - f2) x h |
+
+      In the grouped formulas L is the lower limit of the median (or modal) class, cf is the cumulative frequency before the median class, f is the frequency of that class, h is the class width, f1 is the modal class frequency and f0 and f2 are the frequencies just before and after it.
+
+      Useful facts:
+
+      - The mean uses every value, so one extreme value pulls it. The median is not pulled by extremes.
+      - The combined mean of two groups = (n1 x mean1 + n2 x mean2) / (n1 + n2).
+      - For a moderately skewed distribution, Mode = 3 Median - 2 Mean.
+      - If every value is increased by a constant, the mean rises by the same constant. If every value is multiplied by k, the mean is multiplied by k.
+
+      ### Dispersion
+
+      | Measure | Formula | Notes |
+      |---|---|---|
+      | Range | Largest - smallest | Uses only two values |
+      | Quartile deviation (QD) | (Q3 - Q1) / 2 | Ignores the extreme 25 percent on each side |
+      | Coefficient of QD | (Q3 - Q1) / (Q3 + Q1) | Pure number |
+      | Mean deviation (MD) | Sum of absolute deviations from the mean (or median) / n | Smallest when taken about the median |
+      | Standard deviation (SD) | Square root of [sum of (x - mean) squared / n] | Variance is SD squared |
+      | Coefficient of variation (CV) | SD / mean x 100 percent | Compares spread of different data sets |
+
+      For ungrouped data, quartiles are found at the (n + 1) / 4 th and 3 (n + 1) / 4 th positions after sorting; use the average of the two neighbours if the position ends in .5.
+
+      **Effect of change of origin and scale.** Adding a constant to all values does not change SD, MD or QD. Multiplying all values by k multiplies each of them by the absolute value of k. CV is unchanged by multiplication but changes if a constant is added (because the mean changes).
+
+      **Choosing between data sets.** A smaller CV means more consistent (less variable) data, even if its SD is larger.
+
+      > **Remember:** SD is in the same unit as the data; CV has no unit and is a percentage.
+
+      ## Worked examples
+
+      **Example 1.** Find the mean and the mean deviation about the mean of 7, 9, 12, 15, 17.
+
+      Working: mean = 60 / 5 = 12. Absolute deviations: 5, 3, 0, 3, 5; sum = 16. MD = 16 / 5 = 3.2.
+
+      **Example 2.** Find the median of 4, 7, 9, 12, 15, 20.
+
+      Working: six values, so the median is the average of the 3rd and 4th: (9 + 12) / 2 = 10.5.
+
+      **Example 3.** Classes 0-10, 10-20, 20-30, 30-40, 40-50 have frequencies 4, 6, 10, 8, 2 (total 30). Find the mean and the mode.
+
+      Working: mid-points 5, 15, 25, 35, 45. f x mid-point = 20, 90, 250, 280, 90, sum = 730. Mean = 730 / 30 = 24.33. Modal class is 20-30 (f1 = 10, f0 = 6, f2 = 8). Mode = 20 + (10 - 6) / (20 - 6 - 8) x 10 = 20 + 4 / 6 x 10 = 26.67.
+
+      **Example 4.** Find the SD and CV of 2, 4, 4, 4, 5, 5, 7, 9.
+
+      Working: mean = 40 / 8 = 5. Squared deviations: 9, 1, 1, 1, 0, 0, 4, 16, sum = 32. Variance = 32 / 8 = 4. SD = 2. CV = 2 / 5 x 100 = 40 percent.
+
+      **Example 5.** Find Q1, Q3, the quartile deviation and its coefficient for 3, 5, 7, 8, 10, 12, 15, 18, 20.
+
+      Working: n = 9. Q1 is at position 10 / 4 = 2.5, which is (5 + 7) / 2 = 6. Q3 is at position 3 x 10 / 4 = 7.5, which is (15 + 18) / 2 = 16.5. QD = (16.5 - 6) / 2 = 5.25. Coefficient = 10.5 / 22.5 = 0.467.
+
+      **Example 6.** Group A has 20 students with mean 60; group B has 30 students with mean 70. Find the combined mean.
+
+      Working: (20 x 60 + 30 x 70) / 50 = (1200 + 2100) / 50 = 66.
+
+      **Example 7.** For a moderately skewed distribution, the mean is 40 and the median is 38. Estimate the mode.
+
+      Working: mode = 3 x 38 - 2 x 40 = 114 - 80 = 34.
+
+      **Example 8.** Two shops have mean daily sales of Rs 500 with SD Rs 50 and mean Rs 800 with SD Rs 64. Which is more consistent?
+
+      Working: CV of shop 1 = 50 / 500 x 100 = 10 percent. CV of shop 2 = 64 / 800 x 100 = 8 percent. Shop 2 has the smaller CV and is more consistent.
+
+      ## Common traps
+
+      - Dividing by n - 1 when the question says population SD. Follow the formula in the question.
+      - Using the unsorted data to find the median.
+      - Taking MD about the mean when the question says about the median.
+      - Comparing SDs instead of CVs when the means differ widely.
+      - Forgetting that adding a constant leaves SD unchanged.
+
+      ## How it is asked
+
+      Items ask for a mean, a median or a mode from a small list or table, an SD or a CV from a few numbers, a quartile deviation, the effect of a change of origin or scale, or which of two sets is more variable.
+
+      ## Quick revision
+
+      - Mean uses all values; median is the middle; mode is the most common.
+      - Mode = 3 Median - 2 Mean for moderate skew.
+      - Combined mean = (n1 m1 + n2 m2) / (n1 + n2).
+      - QD = (Q3 - Q1) / 2.
+      - Coefficient of QD = (Q3 - Q1) / (Q3 + Q1).
+      - Variance = SD squared.
+      - CV = SD / mean x 100.
+      - Smaller CV means more consistent.
+      - MD is smallest about the median.
+      - Adding a constant leaves SD unchanged.
+
+      > **Exam tip:** For SD of a small set, sum the squared deviations from the mean first; it is faster and less error-prone than the shortcut formula.
+
+  - topic_id: ae3022bd-dfa0-7da0-8dcc-c524a0643754
+    title: "Probability"
+    reading_minutes: 10
+    references:
+      - "ICAI, Prospectus for the Foundation Course, Paper 3 Quantitative Aptitude, Part C Statistics, Chapter 15 (independent and dependent events, mutually exclusive events, total and compound probability, Bayes' theorem)"
+      - "ICAI Foundation Course study material, Paper 3, Part C Statistics"
+      - "NCERT, Mathematics, Class 11 and Class 12, chapters on Probability, Government of India"
+    body: |
+      # Probability
+
+      ## What this topic covers
+
+      Probability measures how likely an event is, from 0 (impossible) to 1 (certain). This lesson covers basic rules, mutually exclusive and independent events, conditional probability, the total probability rule and Bayes' theorem. It maps to ICAI Paper 3 Part C Chapter 15.
+
+      ## Core ideas
+
+      ### Basics
+
+      For equally likely outcomes, P(A) = number of outcomes favourable to A / total number of outcomes. The complement rule is P(not A) = 1 - P(A). Useful sample spaces: one die has 6 outcomes; two dice have 36; one coin has 2 and n coins have 2 to the power n; a pack of cards has 52 cards, 13 in each of four suits, 4 aces, 12 face cards.
+
+      ### Types of events
+
+      - **Mutually exclusive**: A and B cannot happen together, so P(A and B) = 0 and P(A or B) = P(A) + P(B).
+      - **Exhaustive**: together they cover every outcome.
+      - **Independent**: the result of one does not change the chance of the other, so P(A and B) = P(A) x P(B).
+      - **Dependent**: one result changes the other's chance, as in drawing cards without replacement.
+
+      > **Remember:** Mutually exclusive events with non-zero probabilities are never independent. If one happens, the other cannot, so they depend on each other.
+
+      ### Rules
+
+      | Rule | Formula |
+      |---|---|
+      | Addition (general) | P(A or B) = P(A) + P(B) - P(A and B) |
+      | Addition (exclusive) | P(A or B) = P(A) + P(B) |
+      | Multiplication (general) | P(A and B) = P(A) x P(B given A) |
+      | Multiplication (independent) | P(A and B) = P(A) x P(B) |
+      | Conditional | P(A given B) = P(A and B) / P(B) |
+      | At least one | 1 - P(none) |
+
+      ### Total probability and Bayes' theorem
+
+      If events B1, B2, ... , Bn are mutually exclusive and exhaustive (they cover every possibility), then the **total probability** of an event A is P(A) = P(B1) P(A given B1) + P(B2) P(A given B2) + ... .
+
+      **Bayes' theorem** reverses the conditioning: P(Bi given A) = P(Bi) P(A given Bi) / P(A), where the denominator is the total probability above. It turns "how likely is A under each cause" into "how likely is each cause given A".
+
+      ## Worked examples
+
+      **Example 1.** A die is thrown once. Find the probability of an even number or a number greater than 4.
+
+      Working: even = {2, 4, 6}; greater than 4 = {5, 6}. Union = {2, 4, 5, 6}, so P = 4 / 6 = 2 / 3.
+
+      **Example 2.** One card is drawn from a well-shuffled pack of 52. Find P(an ace or a heart).
+
+      Working: P(ace) = 4/52, P(heart) = 13/52, P(ace of hearts) = 1/52. P = 4/52 + 13/52 - 1/52 = 16/52 = 4/13.
+
+      **Example 3.** A and B are independent with P(A) = 0.6 and P(B) = 0.5. Find P(both), P(at least one) and P(neither).
+
+      Working: both = 0.6 x 0.5 = 0.3. At least one = 0.6 + 0.5 - 0.3 = 0.8. Neither = 1 - 0.8 = 0.2, which also equals 0.4 x 0.5 = 0.2.
+
+      **Example 4.** A bag holds 5 red and 3 blue balls. Two are drawn one after the other without replacement. Find P(both red).
+
+      Working: P(first red) = 5/8. After removing one red, 4 red remain among 7. P(second red) = 4/7. P = 5/8 x 4/7 = 20/56 = 5/14.
+
+      **Example 5.** Machine A makes 60 percent of items with 2 percent defective. Machine B makes 40 percent with 5 percent defective. An item is chosen at random. (a) Find P(defective). (b) Given it is defective, find P(it came from A).
+
+      Working: (a) P(D) = 0.6 x 0.02 + 0.4 x 0.05 = 0.012 + 0.020 = 0.032. (b) P(A given D) = 0.012 / 0.032 = 0.375 = 3/8.
+
+      **Example 6.** P(A and B) = 0.2 and P(B) = 0.5. Find P(A given B).
+
+      Working: 0.2 / 0.5 = 0.4.
+
+      **Example 7.** A fair coin is tossed three times. Find P(at least one head).
+
+      Working: P(no head) = (1/2) cubed = 1/8. So P(at least one head) = 1 - 1/8 = 7/8.
+
+      **Example 8.** Two dice are thrown. Find P(sum = 8).
+
+      Working: favourable pairs: (2,6), (3,5), (4,4), (5,3), (6,2) = 5 out of 36. P = 5/36.
+
+      ## Common traps
+
+      - Treating draws without replacement as independent.
+      - Adding probabilities of events that overlap without subtracting the overlap.
+      - Mixing up P(A given B) with P(B given A). Bayes' theorem links them.
+      - Saying that mutually exclusive events are independent.
+      - Forgetting to count both orders, such as red then blue and blue then red.
+
+      ## How it is asked
+
+      Short items give a die, coin, card or ball scenario, an independent or dependent pair, a table of causes and defect rates, or a two-stage Bayes question.
+
+      ## Quick revision
+
+      - P(A) is favourable over total.
+      - P(not A) = 1 - P(A).
+      - Exclusive: add. Independent: multiply.
+      - General addition: subtract the overlap.
+      - Conditional: P(A and B) / P(B).
+      - At least one = 1 - P(none).
+      - Without replacement, the second draw changes.
+      - Total probability sums over all causes.
+      - Bayes: cause times likelihood, over total.
+      - Two dice have 36 outcomes.
+
+      > **Exam tip:** In a Bayes question, build a small table of causes with their prior and likelihood before computing anything.
+
+  - topic_id: 891264ba-df73-78a7-86e2-5b00ae383dcb
+    title: "Theoretical distributions"
+    reading_minutes: 10
+    references:
+      - "ICAI, Prospectus for the Foundation Course, Paper 3 Quantitative Aptitude, Part C Statistics, Chapter 16 (random variables, expectation, Binomial, Poisson and Normal distributions)"
+      - "ICAI Foundation Course study material, Paper 3, Part C Statistics"
+      - "NCERT, Mathematics, Class 12, chapter on Probability (random variables and the Binomial distribution), Government of India"
+    body: |
+      # Theoretical distributions
+
+      ## What this topic covers
+
+      A theoretical distribution is a mathematical model of how the values of a random quantity are spread. This lesson covers random variables, the expectation of a discrete random variable, and basic uses of the Binomial, Poisson and Normal distributions. It maps to ICAI Paper 3 Part C Chapter 16.
+
+      ## Core ideas
+
+      ### Random variables
+
+      A **random variable** is a number decided by chance, such as the number of heads in three tosses. A **discrete** random variable takes separate values (0, 1, 2, ...) and has a probability for each value. A **continuous** random variable can take any value in an interval (height, time, weight) and has probability only over intervals, given by the area under a curve.
+
+      The probabilities of a discrete variable add up to 1. The **expectation** (mean) is E(X) = sum of x times P(x).
+
+      ### Binomial distribution
+
+      Use it when there are n independent trials, each with only two outcomes (success or failure) and a constant probability p of success. Let q = 1 - p.
+
+      - P(X = r) = nCr x p to the power r x q to the power (n - r), where nCr = n! / (r! (n - r)!).
+      - Mean = np. Variance = npq. SD = square root of npq.
+      - The mean is always larger than the variance.
+
+      ### Poisson distribution
+
+      Use it for counts of rare events in a fixed interval of time or space (calls per hour, defects per metre) when events occur independently at a steady average rate lambda.
+
+      - P(X = r) = e to the power (-lambda) x lambda to the power r / r!.
+      - Mean = variance = lambda.
+      - It is the limit of a binomial distribution when n is large and p is small, with lambda = np.
+      - Useful values: e to the power (-1) = 0.3679 and e to the power (-2) = 0.1353.
+
+      ### Normal distribution
+
+      A symmetric bell-shaped curve for a continuous variable, fixed by its mean (mu) and SD (sigma).
+
+      - Mean = median = mode; the curve is symmetric about the mean.
+      - Total area under the curve is 1.
+      - Standardise with z = (x - mu) / sigma; z has mean 0 and SD 1.
+      - Within 1, 2 and 3 SD of the mean lie about 68.27, 95.45 and 99.73 percent of the values.
+
+      | z | Area from 0 to z | P(Z less than z) |
+      |---|---|---|
+      | 1 | 0.3413 | 0.8413 |
+      | 1.5 | 0.4332 | 0.9332 |
+      | 2 | 0.4772 | 0.9772 |
+      | 3 | 0.4987 | 0.9987 |
+
+      > **Remember:** Poisson has one parameter (lambda), Binomial has two (n, p), Normal has two (mean, SD). Binomial and Poisson are discrete; Normal is continuous.
+
+      ## Worked examples
+
+      **Example 1.** X takes the values 0, 1, 2, 3 with probabilities 0.1, 0.3, 0.4, 0.2. Find E(X).
+
+      Working: E(X) = 0 x 0.1 + 1 x 0.3 + 2 x 0.4 + 3 x 0.2 = 0 + 0.3 + 0.8 + 0.6 = 1.7. Check that the probabilities sum to 1: 0.1 + 0.3 + 0.4 + 0.2 = 1.
+
+      **Example 2.** A fair coin is tossed 5 times. Find P(exactly 2 heads).
+
+      Working: n = 5, p = 1/2. P = 5C2 x (1/2) squared x (1/2) cubed = 10 x 1/32 = 10/32 = 0.3125.
+
+      **Example 3.** For a binomial with n = 20 and p = 0.3, find the mean, variance and SD.
+
+      Working: mean = 20 x 0.3 = 6. Variance = 20 x 0.3 x 0.7 = 4.2. SD = square root of 4.2 = 2.05 (approximately).
+
+      **Example 4.** A call centre receives an average of 2 calls per minute (Poisson). Find P(no call in a minute) and P(exactly 1 call).
+
+      Working: lambda = 2. P(0) = e to the power (-2) = 0.1353. P(1) = 2 x e to the power (-2) = 0.2707.
+
+      **Example 5.** Marks are normal with mean 50 and SD 10. Find P(40 less than X less than 60) and P(X greater than 70).
+
+      Working: z for 40 = -1 and z for 60 = 1, so P = 0.3413 + 0.3413 = 0.6826. For 70, z = 2, so P(X greater than 70) = 1 - 0.9772 = 0.0228.
+
+      **Example 6.** An archer hits a target with probability 1/3. In 4 shots find P(exactly 1 hit).
+
+      Working: P = 4C1 x (1/3) x (2/3) cubed = 4 x (1/3) x (8/27) = 32/81.
+
+      **Example 7.** A binomial distribution has mean 6 and variance 4. Find n and p.
+
+      Working: np = 6 and npq = 4, so q = 4/6 = 2/3 and p = 1/3. n = 6 / (1/3) = 18.
+
+      ## Common traps
+
+      - Using the Binomial formula when trials are not independent or p changes.
+      - Writing a Poisson mean different from its variance.
+      - Using the Normal table with the raw value instead of the z-score.
+      - Forgetting the symmetry: P(Z less than 0) = 0.5.
+      - Treating a continuous variable as having non-zero probability at a single point.
+
+      ## How it is asked
+
+      Items give a probability table and ask for E(X); describe a repeated-trial situation and ask for a Binomial probability, mean or variance; ask which distribution fits a given situation; or give a mean and SD and ask for a Normal area.
+
+      ## Quick revision
+
+      - E(X) = sum of x times P(x).
+      - Binomial: mean np, variance npq.
+      - Poisson: mean = variance = lambda.
+      - Normal: symmetric, mean = median = mode.
+      - z = (x - mean) / SD.
+      - 68, 95 and 99.7 percent within 1, 2 and 3 SD.
+      - Poisson approximates Binomial for large n, small p.
+      - Probabilities of a discrete variable sum to 1.
+
+      > **Exam tip:** Name the distribution before you calculate: count of successes in n trials is Binomial, rare events per interval is Poisson, a measured quantity is Normal.
+
+  - topic_id: a5701ee4-2acb-761b-8bed-b77c81e6909e
+    title: "Correlation and regression"
+    reading_minutes: 10
+    references:
+      - "ICAI, Prospectus for the Foundation Course, Paper 3 Quantitative Aptitude, Part C Statistics, Chapter 17 (scatter diagram, Karl Pearson's coefficient, rank correlation, regression lines and coefficients)"
+      - "ICAI Foundation Course study material, Paper 3, Part C Statistics"
+      - "NCERT, Mathematics textbooks for Classes 11 and 12, chapters on Statistics and Probability, Government of India"
+    body: |
+      # Correlation and regression
+
+      ## What this topic covers
+
+      Correlation measures how strongly two variables move together. Regression gives a line for predicting one from the other. This lesson covers the scatter diagram, Karl Pearson's coefficient, rank correlation, regression lines, equations and coefficients. It maps to ICAI Paper 3 Part C Chapter 17.
+
+      ## Core ideas
+
+      ### Scatter diagram
+
+      Plot each pair (x, y) as a point. Points rising from left to right show positive correlation; falling points show negative correlation; a shapeless cloud shows no correlation. The tighter the points hug a line, the stronger the correlation.
+
+      ### Karl Pearson's coefficient of correlation (r)
+
+      r = sum of (x - mean x)(y - mean y) / square root of [sum of (x - mean x) squared x sum of (y - mean y) squared].
+
+      - r lies between -1 and +1. r = +1 is perfect positive, r = -1 perfect negative, r = 0 no linear relationship.
+      - r is unchanged if every x and y is shifted by a constant or multiplied by a positive constant (change of origin and scale).
+      - r measures linear association only, and it does not prove cause and effect.
+      - r squared is the proportion of variation in y explained by the line (the coefficient of determination).
+
+      ### Spearman's rank correlation
+
+      For ranks of two characters over n items, with d the difference in ranks of an item: rho = 1 - 6 x sum of d squared / [n (n squared - 1)]. It lies between -1 and +1 and is used when only rankings are available or the data is qualitative.
+
+      ### Regression
+
+      The regression line of y on x predicts y from x: y - mean y = byx (x - mean x). The line of x on y predicts x from y: x - mean x = bxy (y - mean y).
+
+      | Quantity | Formula |
+      |---|---|
+      | byx | r x (SD of y / SD of x) = sum of (x - mean x)(y - mean y) / sum of (x - mean x) squared |
+      | bxy | r x (SD of x / SD of y) = sum of (x - mean x)(y - mean y) / sum of (y - mean y) squared |
+      | Link | byx x bxy = r squared |
+
+      Key facts:
+
+      - Both regression lines pass through the point (mean x, mean y).
+      - byx and bxy always have the same sign, and r has that sign too.
+      - Their product is r squared, which is at most 1, so both cannot exceed 1 in absolute value; if one is above 1 the other must be below 1.
+      - If r = 0, the two lines are perpendicular; if r = +1 or -1, they coincide.
+      - The arithmetic mean of byx and bxy is at least as large as r in absolute value.
+
+      > **Remember:** Correlation is symmetric in x and y; regression is not. The two regression lines differ unless r is exactly +1 or -1.
+
+      ## Worked examples
+
+      **Example 1.** For x = 1, 2, 3, 4, 5 and y = 2, 4, 5, 4, 5 find r, then the regression line of y on x.
+
+      Working: mean x = 3, mean y = 4. Deviations of x: -2, -1, 0, 1, 2; of y: -2, 0, 1, 0, 1. Sum of products = 4 + 0 + 0 + 0 + 2 = 6. Sum of x deviations squared = 10. Sum of y deviations squared = 4 + 0 + 1 + 0 + 1 = 6. r = 6 / square root of 60 = 0.775. byx = 6 / 10 = 0.6, so y - 4 = 0.6 (x - 3), i.e. y = 0.6x + 2.2. Check: bxy = 6 / 6 = 1, and 0.6 x 1 = 0.6 = r squared.
+
+      **Example 2.** Using Example 1, predict y when x = 6.
+
+      Working: y = 0.6 x 6 + 2.2 = 5.8.
+
+      **Example 3.** Ranks given by two judges to five contestants are (1,2), (2,1), (3,4), (4,3), (5,5). Find rho.
+
+      Working: d = -1, 1, -1, 1, 0; d squared = 1, 1, 1, 1, 0, sum = 4. rho = 1 - 6 x 4 / (5 x 24) = 1 - 24/120 = 0.8.
+
+      **Example 4.** r = 0.8, SD of x = 4, SD of y = 6. Find both regression coefficients.
+
+      Working: byx = 0.8 x 6/4 = 1.2. bxy = 0.8 x 4/6 = 0.533.
+
+      **Example 5.** The regression lines are 3x + 2y = 26 and 6x + y = 31. Find the means and r.
+
+      Working: from the second, y = 31 - 6x. Substitute: 3x + 62 - 12x = 26, so x = 4 and y = 7. Means are (4, 7). Test taking 3x + 2y = 26 as y on x: byx = -1.5. Then 6x + y = 31 as x on y: bxy = -1/6. Product = 0.25, so r squared = 0.25 and r = -0.5 (negative, as both coefficients are negative). The other assignment gives a product 4, which exceeds 1 and is impossible.
+
+      **Example 6.** r between x and y is 0.6. New variables are u = 2x + 5 and v = 3y - 4. Find r between u and v.
+
+      Working: both multipliers are positive, so r is unchanged: 0.6.
+
+      **Example 7.** byx = -0.9 and bxy = -0.4. Find r.
+
+      Working: r squared = 0.36, so r = -0.6, with the sign of the coefficients.
+
+      ## Common traps
+
+      - Taking the sign of r as positive when both coefficients are negative.
+      - Using the wrong regression line to predict. Predict y with y on x.
+      - Treating a high r as proof that x causes y.
+      - Forgetting that multiplying by a negative number flips the sign of r.
+      - In rank correlation, forgetting to rank both series the same way (both highest-first).
+
+      ## How it is asked
+
+      Items give paired data and ask for r or rho; give regression equations and ask for the means, coefficients or r; give r and SDs and ask for a coefficient; or test properties such as the range of r and its behaviour under change of origin and scale.
+
+      ## Quick revision
+
+      - r lies from -1 to +1.
+      - r is unchanged by change of origin and positive scale.
+      - byx x bxy = r squared.
+      - byx = r SDy / SDx.
+      - Regression lines meet at the means.
+      - Same sign for r, byx and bxy.
+      - rho = 1 - 6 sum d squared / [n (n squared - 1)].
+      - If r = 0 the lines are perpendicular.
+      - Correlation does not prove cause.
+
+      > **Exam tip:** Given two regression lines, test both assignments; the product of the two coefficients must be at most 1.
+
+  - topic_id: 435d6966-86b1-74dc-81e5-baac791377d2
+    title: "Index numbers"
+    reading_minutes: 10
+    references:
+      - "ICAI, Prospectus for the Foundation Course, Paper 3 Quantitative Aptitude, Part C Statistics, Chapter 18 (uses, construction problems, methods, BSE Sensex and NSE)"
+      - "ICAI Foundation Course study material, Paper 3, Part C Statistics"
+      - "Ministry of Statistics and Programme Implementation (MoSPI), Government of India, notes on the Consumer Price Index"
+      - "Office of the Economic Adviser, Ministry of Commerce and Industry, Government of India, notes on the Wholesale Price Index"
+      - "BSE Limited and National Stock Exchange of India, published descriptions of the S&P BSE Sensex and the Nifty 50"
+    body: |
+      # Index numbers
+
+      ## What this topic covers
+
+      An index number shows the change in a group of related variables, such as prices or quantities, over time or between places, as a percentage of a base value. This lesson covers uses, construction problems, the main methods and the stock market indices BSE Sensex and NSE Nifty. It maps to ICAI Paper 3 Part C Chapter 18.
+
+      ## Core ideas
+
+      ### Uses
+
+      Index numbers measure changes in the cost of living, help to adjust wages and money values for price changes (deflating), guide policy, and track the general movement of prices (the Wholesale Price Index and the Consumer Price Index) and stock markets.
+
+      ### Problems in construction
+
+      - Purpose and scope: what the index is meant to show.
+      - Choice of base period: it should be a normal period, not too far back.
+      - Selection of items: representative of what people buy.
+      - Collection of prices: from reliable and comparable sources.
+      - Choice of average and of weights: weights reflect the importance of each item.
+
+      ### Methods
+
+      Let p0 and q0 be the base-year price and quantity and p1 and q1 the current-year price and quantity.
+
+      | Method | Formula (price index, as a percentage) |
+      |---|---|
+      | Simple aggregative | sum p1 / sum p0 x 100 |
+      | Simple average of price relatives | average of (p1 / p0 x 100) |
+      | Laspeyres (base-year weights) | sum p1 q0 / sum p0 q0 x 100 |
+      | Paasche (current-year weights) | sum p1 q1 / sum p0 q1 x 100 |
+      | Fisher (geometric mean of Laspeyres and Paasche) | square root of (Laspeyres x Paasche) |
+      | Dorbish-Bowley | (Laspeyres + Paasche) / 2 |
+      | Marshall-Edgeworth | sum p1 (q0 + q1) / sum p0 (q0 + q1) x 100 |
+
+      Laspeyres tends to overstate and Paasche to understate the price rise. Fisher is called the ideal index because it satisfies both the **time reversal test** (P01 x P10 = 1) and the **factor reversal test** (price index x quantity index = value ratio).
+
+      A **quantity index** swaps p and q: Laspeyres quantity index = sum q1 p0 / sum q0 p0 x 100.
+
+      **Deflating.** Real value = money value / price index x 100. For example, a wage of Rs 18,000 at a price index of 150 (base 100) has a real value of 18000 / 150 x 100 = Rs 12,000.
+
+      ### BSE Sensex and NSE Nifty
+
+      The **S&P BSE Sensex** is the index of 30 large and actively traded companies on the BSE (Bombay Stock Exchange). The **Nifty 50** is the index of 50 large companies on the National Stock Exchange (NSE). Both are weighted by free-float market capitalisation (the value of shares available for public trading) and give the general direction of the Indian equity market.
+
+      > **Remember:** Laspeyres uses base-year quantities; Paasche uses current-year quantities. The base year is the one with index 100.
+
+      ## Worked examples
+
+      Use this data for Examples 1 to 6.
+
+      | Item | p0 | p1 | q0 | q1 |
+      |---|---|---|---|---|
+      | A | 10 | 12 | 5 | 6 |
+      | B | 20 | 25 | 10 | 8 |
+      | C | 5 | 6 | 20 | 25 |
+
+      **Example 1.** Find the Laspeyres price index.
+
+      Working: sum p1 q0 = 12x5 + 25x10 + 6x20 = 60 + 250 + 120 = 430. Sum p0 q0 = 10x5 + 20x10 + 5x20 = 50 + 200 + 100 = 350. Index = 430 / 350 x 100 = 122.86.
+
+      **Example 2.** Find the Paasche price index.
+
+      Working: sum p1 q1 = 12x6 + 25x8 + 6x25 = 72 + 200 + 150 = 422. Sum p0 q1 = 10x6 + 20x8 + 5x25 = 60 + 160 + 125 = 345. Index = 422 / 345 x 100 = 122.32.
+
+      **Example 3.** Find the Fisher index.
+
+      Working: square root of (122.86 x 122.32) = square root of about 15,028 = 122.59 (approximately).
+
+      **Example 4.** Find the Marshall-Edgeworth index.
+
+      Working: numerator = 430 + 422 = 852; denominator = 350 + 345 = 695. Index = 852 / 695 x 100 = 122.59.
+
+      **Example 5.** Find the simple average of price relatives.
+
+      Working: relatives are 12/10 x 100 = 120, 25/20 x 100 = 125, 6/5 x 100 = 120. Average = 365 / 3 = 121.67.
+
+      **Example 6.** Find the Laspeyres quantity index for the same data.
+
+      Working: sum q1 p0 = 345 (as above), sum q0 p0 = 350. Index = 345 / 350 x 100 = 98.57.
+
+      **Example 7.** The price index in year 2 is 150 with base year 1 = 100. A worker's money wage rose from Rs 12,000 to Rs 18,000. Has the real wage gone up?
+
+      Working: real wage in year 2 = 18000 / 150 x 100 = Rs 12,000. The real wage is unchanged: the rise in money wage only matched the rise in prices.
+
+      ## Common traps
+
+      - Putting current-year quantities in the Laspeyres formula.
+      - Summing price relatives and forgetting to divide by the number of items.
+      - Saying Fisher is the arithmetic mean of Laspeyres and Paasche. It is the geometric mean.
+      - Using the base-year value in the denominator of the deflating formula.
+      - Reading a change in index points as a change in percent unless the base is 100.
+
+      ## How it is asked
+
+      Items give a small price and quantity table and ask for Laspeyres, Paasche, Fisher or another index, ask which index satisfies a test, ask for a real wage, or ask a short factual item on the Sensex and Nifty.
+
+      ## Quick revision
+
+      - Laspeyres: base-year quantities.
+      - Paasche: current-year quantities.
+      - Fisher is the geometric mean; it passes the time and factor reversal tests.
+      - Dorbish-Bowley is the arithmetic mean of Laspeyres and Paasche.
+      - Base year index is 100.
+      - Real value = money value / index x 100.
+      - Sensex: 30 companies on the BSE.
+      - Nifty 50: 50 companies on the NSE.
+      - Both use free-float market capitalisation weights.
+
+      > **Exam tip:** Fill a four-column table of p0q0, p1q0, p0q1 and p1q1 first; every method needs only those four totals.

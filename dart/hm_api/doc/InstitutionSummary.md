@@ -1,0 +1,23 @@
+# hm_api.model.InstitutionSummary
+
+## Load the model package
+```dart
+import 'package:hm_api/api.dart';
+```
+
+## Properties
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**id** | **String** |  | 
+**name** | **String** |  | 
+**type** | [**InstitutionType**](InstitutionType.md) |  | 
+**status** | [**InstitutionStatus**](InstitutionStatus.md) |  | 
+**contactName** | **String** |  | 
+**contactEmail** | **String** |  | 
+**batches** | **int** |  | 
+**seatsTotal** | **int** |  | 
+**seatsUsed** | **int** |  | 
+
+[[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
+
+

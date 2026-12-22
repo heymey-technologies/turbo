@@ -1,0 +1,3310 @@
+# R35 UGC NET practice questions, part 25. Original questions written for HeyMey. Shown as "practice set, not official".
+set: r35-net-25
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R35 draft, in review), written from the official UGC NET syllabus topic names (NTA, ugcnet.nta.ac.in)."
+  url: https://ugcnet.nta.ac.in/
+  retrieved_at: 2026-12-06
+  exam: ugc-net
+questions:
+  - id: 5e350000-0250-4000-8000-000000000001
+    topic_id: 2f48e269-ccbe-7a8d-829d-c7f9c3418c2e
+    difficulty: 1
+    stem: "Which German article is used with the noun 'Mädchen' (girl)?"
+    options:
+      - { id: a, text: "das" }
+      - { id: b, text: "der" }
+      - { id: c, text: "die" }
+      - { id: d, text: "den" }
+    correct: a
+    explanation: "Nouns ending in the diminutive suffix -chen are neuter in German, so Mädchen takes 'das'."
+  - id: 5e350000-0250-4000-8000-000000000002
+    topic_id: 2f48e269-ccbe-7a8d-829d-c7f9c3418c2e
+    difficulty: 1
+    stem: "Which preposition always takes the dative case in German?"
+    options:
+      - { id: a, text: "durch" }
+      - { id: b, text: "für" }
+      - { id: c, text: "ohne" }
+      - { id: d, text: "mit" }
+    correct: d
+    explanation: "The preposition 'mit' is always followed by the dative; durch, für and ohne take the accusative."
+  - id: 5e350000-0250-4000-8000-000000000003
+    topic_id: 2f48e269-ccbe-7a8d-829d-c7f9c3418c2e
+    difficulty: 1
+    stem: "What is the correct German plural of 'das Buch'?"
+    options:
+      - { id: a, text: "die Buchs" }
+      - { id: b, text: "die Büchen" }
+      - { id: c, text: "die Bücher" }
+      - { id: d, text: "die Buche" }
+    correct: c
+    explanation: "Buch forms its plural with umlaut and -er: Bücher."
+  - id: 5e350000-0250-4000-8000-000000000004
+    topic_id: 2f48e269-ccbe-7a8d-829d-c7f9c3418c2e
+    difficulty: 2
+    stem: "Which sentence has the verb in the correct position of a German subordinate clause introduced by 'weil'?"
+    options:
+      - { id: a, text: "Ich bleibe zu Hause, weil ich bin krank." }
+      - { id: b, text: "Ich bleibe zu Hause, weil ich krank bin." }
+      - { id: c, text: "Ich bleibe zu Hause, weil bin ich krank." }
+      - { id: d, text: "Ich bleibe zu Hause, bin weil ich krank." }
+    correct: b
+    explanation: "In a German subordinate clause the finite verb goes to the end."
+  - id: 5e350000-0250-4000-8000-000000000005
+    topic_id: 2f48e269-ccbe-7a8d-829d-c7f9c3418c2e
+    difficulty: 2
+    stem: "Which auxiliary verb forms the Perfekt of 'fahren' (to travel by vehicle)?"
+    options:
+      - { id: a, text: "sein" }
+      - { id: b, text: "haben" }
+      - { id: c, text: "werden" }
+      - { id: d, text: "können" }
+    correct: a
+    explanation: "Verbs of motion that change place, such as fahren, form the Perfekt with sein: ist gefahren."
+  - id: 5e350000-0250-4000-8000-000000000006
+    topic_id: 2f48e269-ccbe-7a8d-829d-c7f9c3418c2e
+    difficulty: 2
+    stem: "Which case follows the verb 'helfen'?"
+    options:
+      - { id: a, text: "Accusative" }
+      - { id: b, text: "Genitive" }
+      - { id: c, text: "Nominative only" }
+      - { id: d, text: "Dative" }
+    correct: d
+    explanation: "Helfen governs the dative: Ich helfe dir."
+  - id: 5e350000-0250-4000-8000-000000000007
+    topic_id: 2f48e269-ccbe-7a8d-829d-c7f9c3418c2e
+    difficulty: 3
+    stem: "What is the Konjunktiv II form of 'ich habe' used in wishes and irreal conditions?"
+    options:
+      - { id: a, text: "ich habe" }
+      - { id: b, text: "ich hatte" }
+      - { id: c, text: "ich hätte" }
+      - { id: d, text: "ich hab" }
+    correct: c
+    explanation: "Konjunktiv II of haben is hätte, built from the Präteritum stem with umlaut."
+  - id: 5e350000-0250-4000-8000-000000000008
+    topic_id: 2f48e269-ccbe-7a8d-829d-c7f9c3418c2e
+    difficulty: 3
+    stem: "Which adjective ending is correct in 'mit dem alt_ Mann'?"
+    options:
+      - { id: a, text: "-e" }
+      - { id: b, text: "-en" }
+      - { id: c, text: "-er" }
+      - { id: d, text: "-es" }
+    correct: b
+    explanation: "After a definite article in the dative singular masculine, the adjective takes -en."
+  - id: 5e350000-0250-4000-8000-000000000009
+    topic_id: 2f48e269-ccbe-7a8d-829d-c7f9c3418c2e
+    difficulty: 4
+    stem: "Which pair of two-way prepositions answers the question 'Wohin?' with the accusative?"
+    options:
+      - { id: a, text: "in das Zimmer gehen" }
+      - { id: b, text: "in dem Zimmer sein" }
+      - { id: c, text: "im Zimmer liegen" }
+      - { id: d, text: "auf dem Tisch stehen" }
+    correct: a
+    explanation: "Two-way prepositions take the accusative for direction (Wohin?) and the dative for location (Wo?)."
+  - id: 5e350000-0250-4000-8000-000000000010
+    topic_id: 2f48e269-ccbe-7a8d-829d-c7f9c3418c2e
+    difficulty: 4
+    stem: "Which sentence correctly uses the Passiv with a modal verb?"
+    options:
+      - { id: a, text: "Das Fenster muss geöffnet sein werden." }
+      - { id: b, text: "Das Fenster muss werden geöffnet." }
+      - { id: c, text: "Das Fenster wird müssen geöffnet." }
+      - { id: d, text: "Das Fenster muss geöffnet werden." }
+    correct: d
+    explanation: "The modal Passiv is formed as modal verb plus Partizip II plus werden at the end."
+  - id: 5e350000-0250-4000-8000-000000000011
+    topic_id: 433c43c6-075e-7bba-8c60-15dc58bdfba0
+    difficulty: 1
+    stem: "Which form of address is the formal 'you' in German?"
+    options:
+      - { id: a, text: "du" }
+      - { id: b, text: "Sie" }
+      - { id: c, text: "ihr" }
+      - { id: d, text: "er" }
+    correct: b
+    explanation: "'Sie' (capitalised) is the formal address used with strangers and in official settings."
+  - id: 5e350000-0250-4000-8000-000000000012
+    topic_id: 433c43c6-075e-7bba-8c60-15dc58bdfba0
+    difficulty: 1
+    stem: "Which greeting is typical in Southern Germany and Austria?"
+    options:
+      - { id: a, text: "Grüß Gott" }
+      - { id: b, text: "Moin" }
+      - { id: c, text: "Servus Hamburg" }
+      - { id: d, text: "Hallo Welt" }
+    correct: a
+    explanation: "Grüß Gott is a regional greeting of Bavaria and Austria."
+  - id: 5e350000-0250-4000-8000-000000000013
+    topic_id: 433c43c6-075e-7bba-8c60-15dc58bdfba0
+    difficulty: 1
+    stem: "What does the register term 'Umgangssprache' refer to?"
+    options:
+      - { id: a, text: "Legal language" }
+      - { id: b, text: "Poetic metre" }
+      - { id: c, text: "Scientific notation" }
+      - { id: d, text: "Colloquial everyday speech" }
+    correct: d
+    explanation: "Umgangssprache is the informal spoken variety used in daily communication."
+  - id: 5e350000-0250-4000-8000-000000000014
+    topic_id: 433c43c6-075e-7bba-8c60-15dc58bdfba0
+    difficulty: 2
+    stem: "Which is the standard German word for Austrian 'Paradeiser'?"
+    options:
+      - { id: a, text: "Kartoffel" }
+      - { id: b, text: "Gurke" }
+      - { id: c, text: "Tomate" }
+      - { id: d, text: "Zwiebel" }
+    correct: c
+    explanation: "Paradeiser is the Austrian term for the tomato."
+  - id: 5e350000-0250-4000-8000-000000000015
+    topic_id: 433c43c6-075e-7bba-8c60-15dc58bdfba0
+    difficulty: 2
+    stem: "In which situation is Sie plus a title usually appropriate?"
+    options:
+      - { id: a, text: "Talking to a close friend" }
+      - { id: b, text: "A job interview with an unknown manager" }
+      - { id: c, text: "Speaking to a small child" }
+      - { id: d, text: "Chatting with a sibling" }
+    correct: b
+    explanation: "Formal address marks distance and respect in professional contexts."
+  - id: 5e350000-0250-4000-8000-000000000016
+    topic_id: 433c43c6-075e-7bba-8c60-15dc58bdfba0
+    difficulty: 2
+    stem: "What is 'Sprachvariation' in sociolinguistics?"
+    options:
+      - { id: a, text: "Differences in language use by region, group or situation" }
+      - { id: b, text: "A single fixed standard" }
+      - { id: c, text: "Translation between two languages" }
+      - { id: d, text: "A written exam format" }
+    correct: a
+    explanation: "Variation covers dialectal, social and situational differences in language."
+  - id: 5e350000-0250-4000-8000-000000000017
+    topic_id: 433c43c6-075e-7bba-8c60-15dc58bdfba0
+    difficulty: 3
+    stem: "Which language variety is the High German standard usually called?"
+    options:
+      - { id: a, text: "Plattdeutsch" }
+      - { id: b, text: "Jiddisch" }
+      - { id: c, text: "Schwyzerdütsch" }
+      - { id: d, text: "Hochdeutsch" }
+    correct: d
+    explanation: "Hochdeutsch is the standard variety taught and used in media."
+  - id: 5e350000-0250-4000-8000-000000000018
+    topic_id: 433c43c6-075e-7bba-8c60-15dc58bdfba0
+    difficulty: 3
+    stem: "What is 'Code-Switching'?"
+    options:
+      - { id: a, text: "Writing in code" }
+      - { id: b, text: "Memorising vocabulary lists" }
+      - { id: c, text: "Alternating between languages or varieties within a conversation" }
+      - { id: d, text: "Changing a verb tense" }
+    correct: c
+    explanation: "Code-switching is the alternation of two language varieties by a speaker."
+  - id: 5e350000-0250-4000-8000-000000000019
+    topic_id: 433c43c6-075e-7bba-8c60-15dc58bdfba0
+    difficulty: 4
+    stem: "Which concept describes the choice of language style according to the speaker, topic and audience?"
+    options:
+      - { id: a, text: "Dialektgrenze" }
+      - { id: b, text: "Register" }
+      - { id: c, text: "Lautverschiebung" }
+      - { id: d, text: "Wortbildung" }
+    correct: b
+    explanation: "Register describes the situationally appropriate variety of language."
+  - id: 5e350000-0250-4000-8000-000000000020
+    topic_id: 433c43c6-075e-7bba-8c60-15dc58bdfba0
+    difficulty: 4
+    stem: "Which Swiss language feature is typical of Swiss Standard German?"
+    options:
+      - { id: a, text: "The letter ß is not used and ss is written instead" }
+      - { id: b, text: "The use of ß in every word" }
+      - { id: c, text: "No articles" }
+      - { id: d, text: "Verb always first" }
+    correct: a
+    explanation: "Swiss Standard German writes ss instead of ß."
+  - id: 5e350000-0250-4000-8000-000000000021
+    topic_id: 6853a4c7-dc73-7fcf-8c78-763259e78741
+    difficulty: 1
+    stem: "Which four skills form the classic division of language competence?"
+    options:
+      - { id: a, text: "Singing, dancing, cooking, drawing" }
+      - { id: b, text: "Counting, adding, dividing, rounding" }
+      - { id: c, text: "Listening, speaking, reading, writing" }
+      - { id: d, text: "Typing, printing, copying, sending" }
+    correct: c
+    explanation: "The four skills are Hören, Sprechen, Lesen and Schreiben."
+  - id: 5e350000-0250-4000-8000-000000000022
+    topic_id: 6853a4c7-dc73-7fcf-8c78-763259e78741
+    difficulty: 1
+    stem: "Which competence is trained by dictation exercises?"
+    options:
+      - { id: a, text: "Reading speed" }
+      - { id: b, text: "Listening comprehension and spelling" }
+      - { id: c, text: "Public speaking" }
+      - { id: d, text: "Translation" }
+    correct: b
+    explanation: "Dictation links listening with correct orthography."
+  - id: 5e350000-0250-4000-8000-000000000023
+    topic_id: 6853a4c7-dc73-7fcf-8c78-763259e78741
+    difficulty: 1
+    stem: "What does 'Hörverstehen' mean?"
+    options:
+      - { id: a, text: "Listening comprehension" }
+      - { id: b, text: "Reading aloud" }
+      - { id: c, text: "Grammar rules" }
+      - { id: d, text: "Spoken fluency" }
+    correct: a
+    explanation: "Hörverstehen is the ability to understand spoken language."
+  - id: 5e350000-0250-4000-8000-000000000024
+    topic_id: 6853a4c7-dc73-7fcf-8c78-763259e78741
+    difficulty: 2
+    stem: "Which framework defines language levels A1 to C2?"
+    options:
+      - { id: a, text: "Bologna Declaration" }
+      - { id: b, text: "Bloom's taxonomy" }
+      - { id: c, text: "Likert scale" }
+      - { id: d, text: "Common European Framework of Reference (GER)" }
+    correct: d
+    explanation: "The GER (CEFR) sets six proficiency levels from A1 to C2."
+  - id: 5e350000-0250-4000-8000-000000000025
+    topic_id: 6853a4c7-dc73-7fcf-8c78-763259e78741
+    difficulty: 2
+    stem: "At which CEFR level does a learner count as an independent user?"
+    options:
+      - { id: a, text: "A1 to A2" }
+      - { id: b, text: "C1 to C2" }
+      - { id: c, text: "B1 to B2" }
+      - { id: d, text: "Only C2" }
+    correct: c
+    explanation: "Levels B1 and B2 describe the independent user."
+  - id: 5e350000-0250-4000-8000-000000000026
+    topic_id: 6853a4c7-dc73-7fcf-8c78-763259e78741
+    difficulty: 2
+    stem: "What is meant by 'Leseverstehen'?"
+    options:
+      - { id: a, text: "Handwriting" }
+      - { id: b, text: "Reading comprehension" }
+      - { id: c, text: "Pronunciation" }
+      - { id: d, text: "Vocabulary lists" }
+    correct: b
+    explanation: "Leseverstehen is understanding written texts."
+  - id: 5e350000-0250-4000-8000-000000000027
+    topic_id: 6853a4c7-dc73-7fcf-8c78-763259e78741
+    difficulty: 3
+    stem: "Which concept describes the learner's own developing system between the mother tongue and the target language?"
+    options:
+      - { id: a, text: "Interlanguage" }
+      - { id: b, text: "Lingua franca" }
+      - { id: c, text: "Pidgin" }
+      - { id: d, text: "Diglossia" }
+    correct: a
+    explanation: "Interlanguage (Lernersprache) is the transitional system of a learner."
+  - id: 5e350000-0250-4000-8000-000000000028
+    topic_id: 6853a4c7-dc73-7fcf-8c78-763259e78741
+    difficulty: 3
+    stem: "Which text type practises 'Schreibkompetenz' at B2 in exams, as a formal complaint?"
+    options:
+      - { id: a, text: "Poem" }
+      - { id: b, text: "Crossword" }
+      - { id: c, text: "Dictionary entry" }
+      - { id: d, text: "Formal letter" }
+    correct: d
+    explanation: "Formal letters are standard productive writing tasks at higher levels."
+  - id: 5e350000-0250-4000-8000-000000000029
+    topic_id: 6853a4c7-dc73-7fcf-8c78-763259e78741
+    difficulty: 4
+    stem: "Communicative competence was shaped by which scholar's response to Chomsky's notion of competence?"
+    options:
+      - { id: a, text: "Ferdinand de Saussure" }
+      - { id: b, text: "Wilhelm von Humboldt" }
+      - { id: c, text: "Dell Hymes" }
+      - { id: d, text: "Jacob Grimm" }
+    correct: c
+    explanation: "Hymes introduced communicative competence, adding appropriateness of use."
+  - id: 5e350000-0250-4000-8000-000000000030
+    topic_id: 6853a4c7-dc73-7fcf-8c78-763259e78741
+    difficulty: 4
+    stem: "Which approach stresses meaningful use of language over drilling forms?"
+    options:
+      - { id: a, text: "Grammar-translation" }
+      - { id: b, text: "Communicative approach" }
+      - { id: c, text: "Audio-lingual drilling" }
+      - { id: d, text: "Rote memorisation" }
+    correct: b
+    explanation: "The communicative approach prioritises interaction and meaning."
+  - id: 5e350000-0250-4000-8000-000000000031
+    topic_id: 4ff5048a-37f5-730e-8870-f9e094bebc60
+    difficulty: 1
+    stem: "Who wrote the drama 'Faust'?"
+    options:
+      - { id: a, text: "Friedrich Schiller" }
+      - { id: b, text: "Thomas Mann" }
+      - { id: c, text: "Bertolt Brecht" }
+      - { id: d, text: "Johann Wolfgang von Goethe" }
+    correct: d
+    explanation: "Goethe wrote Faust I (1808) and Faust II (1832)."
+  - id: 5e350000-0250-4000-8000-000000000032
+    topic_id: 4ff5048a-37f5-730e-8870-f9e094bebc60
+    difficulty: 1
+    stem: "Which author wrote the novel 'Die Verwandlung' (The Metamorphosis)?"
+    options:
+      - { id: a, text: "Hermann Hesse" }
+      - { id: b, text: "Günter Grass" }
+      - { id: c, text: "Franz Kafka" }
+      - { id: d, text: "Heinrich Böll" }
+    correct: c
+    explanation: "Kafka's Die Verwandlung tells of Gregor Samsa turning into an insect."
+  - id: 5e350000-0250-4000-8000-000000000033
+    topic_id: 4ff5048a-37f5-730e-8870-f9e094bebc60
+    difficulty: 1
+    stem: "Who wrote the play 'Mutter Courage und ihre Kinder'?"
+    options:
+      - { id: a, text: "Gerhart Hauptmann" }
+      - { id: b, text: "Bertolt Brecht" }
+      - { id: c, text: "Max Frisch" }
+      - { id: d, text: "Friedrich Dürrenmatt" }
+    correct: b
+    explanation: "Brecht wrote Mother Courage during the 1930s and 1940s."
+  - id: 5e350000-0250-4000-8000-000000000034
+    topic_id: 4ff5048a-37f5-730e-8870-f9e094bebc60
+    difficulty: 2
+    stem: "Which novel by Thomas Mann is set in a Swiss tuberculosis sanatorium?"
+    options:
+      - { id: a, text: "Der Zauberberg" }
+      - { id: b, text: "Die Blechtrommel" }
+      - { id: c, text: "Der Steppenwolf" }
+      - { id: d, text: "Effi Briest" }
+    correct: a
+    explanation: "Der Zauberberg (The Magic Mountain) is set in Davos."
+  - id: 5e350000-0250-4000-8000-000000000035
+    topic_id: 4ff5048a-37f5-730e-8870-f9e094bebc60
+    difficulty: 2
+    stem: "Which Grass novel opens with Oskar Matzerath refusing to grow?"
+    options:
+      - { id: a, text: "Das Boot" }
+      - { id: b, text: "Der Vorleser" }
+      - { id: c, text: "Homo faber" }
+      - { id: d, text: "Die Blechtrommel" }
+    correct: d
+    explanation: "Die Blechtrommel (The Tin Drum) features Oskar, who stops growing at three."
+  - id: 5e350000-0250-4000-8000-000000000036
+    topic_id: 4ff5048a-37f5-730e-8870-f9e094bebc60
+    difficulty: 2
+    stem: "Which genre did Friedrich Schiller's 'Die Räuber' belong to?"
+    options:
+      - { id: a, text: "Baroque tragedy" }
+      - { id: b, text: "Naturalist play" }
+      - { id: c, text: "Sturm und Drang drama" }
+      - { id: d, text: "Epic theatre" }
+    correct: c
+    explanation: "Die Räuber is a typical Sturm und Drang play."
+  - id: 5e350000-0250-4000-8000-000000000037
+    topic_id: 4ff5048a-37f5-730e-8870-f9e094bebc60
+    difficulty: 3
+    stem: "Which theatre concept by Brecht aims to make audiences think critically instead of identifying emotionally?"
+    options:
+      - { id: a, text: "Katharsis" }
+      - { id: b, text: "Verfremdungseffekt" }
+      - { id: c, text: "Mimesis" }
+      - { id: d, text: "Einfühlung" }
+    correct: b
+    explanation: "Verfremdungseffekt (alienation effect) encourages critical distance."
+  - id: 5e350000-0250-4000-8000-000000000038
+    topic_id: 4ff5048a-37f5-730e-8870-f9e094bebc60
+    difficulty: 3
+    stem: "Which writer wrote 'Die Physiker' (1962)?"
+    options:
+      - { id: a, text: "Friedrich Dürrenmatt" }
+      - { id: b, text: "Max Frisch" }
+      - { id: c, text: "Peter Handke" }
+      - { id: d, text: "Siegfried Lenz" }
+    correct: a
+    explanation: "Dürrenmatt's Die Physiker is a tragicomedy set in a sanatorium."
+  - id: 5e350000-0250-4000-8000-000000000039
+    topic_id: 4ff5048a-37f5-730e-8870-f9e094bebc60
+    difficulty: 4
+    stem: "Which German form is the 'Novelle' as defined by Goethe?"
+    options:
+      - { id: a, text: "A long epic poem" }
+      - { id: b, text: "A satirical sketch" }
+      - { id: c, text: "A diary" }
+      - { id: d, text: "A story of an unheard-of event that has happened" }
+    correct: d
+    explanation: "Goethe defined the Novelle as an unerhörte Begebenheit."
+  - id: 5e350000-0250-4000-8000-000000000040
+    topic_id: 4ff5048a-37f5-730e-8870-f9e094bebc60
+    difficulty: 4
+    stem: "Which novel by Theodor Fontane portrays a young woman trapped in a loveless marriage?"
+    options:
+      - { id: a, text: "Buddenbrooks" }
+      - { id: b, text: "Der grüne Heinrich" }
+      - { id: c, text: "Effi Briest" }
+      - { id: d, text: "Das Parfum" }
+    correct: c
+    explanation: "Effi Briest (1895) is a key realist novel."
+  - id: 5e350000-0250-4000-8000-000000000041
+    topic_id: 81cc3974-de6c-7e83-89db-c0c04a4c60e6
+    difficulty: 1
+    stem: "Which literary epoch is known for the slogan 'Sturm und Drang'?"
+    options:
+      - { id: a, text: "The 1770s" }
+      - { id: b, text: "The 1550s" }
+      - { id: c, text: "The 1930s" }
+      - { id: d, text: "The 1990s" }
+    correct: a
+    explanation: "Sturm und Drang was a movement of the 1770s with Goethe and Schiller."
+  - id: 5e350000-0250-4000-8000-000000000042
+    topic_id: 81cc3974-de6c-7e83-89db-c0c04a4c60e6
+    difficulty: 1
+    stem: "Which movement came directly after Weimar Classicism?"
+    options:
+      - { id: a, text: "Baroque" }
+      - { id: b, text: "Humanism" }
+      - { id: c, text: "Naturalism" }
+      - { id: d, text: "Romanticism" }
+    correct: d
+    explanation: "Romanticism followed Classicism around 1800."
+  - id: 5e350000-0250-4000-8000-000000000043
+    topic_id: 81cc3974-de6c-7e83-89db-c0c04a4c60e6
+    difficulty: 1
+    stem: "Which year saw the end of World War II, marking the start of 'Stunde Null' in literature?"
+    options:
+      - { id: a, text: "1918" }
+      - { id: b, text: "1933" }
+      - { id: c, text: "1945" }
+      - { id: d, text: "1989" }
+    correct: c
+    explanation: "The year 1945 is the symbolic zero hour of post-war German literature."
+  - id: 5e350000-0250-4000-8000-000000000044
+    topic_id: 81cc3974-de6c-7e83-89db-c0c04a4c60e6
+    difficulty: 2
+    stem: "Which group of authors met after the war and became known as 'Gruppe 47'?"
+    options:
+      - { id: a, text: "Baroque poets" }
+      - { id: b, text: "Postwar writers including Böll and Grass" }
+      - { id: c, text: "Weimar classicists" }
+      - { id: d, text: "Romantic brothers" }
+    correct: b
+    explanation: "Gruppe 47 was founded by Hans Werner Richter in 1947."
+  - id: 5e350000-0250-4000-8000-000000000045
+    topic_id: 81cc3974-de6c-7e83-89db-c0c04a4c60e6
+    difficulty: 2
+    stem: "What term describes literature of the Nazi era written abroad by exiled authors?"
+    options:
+      - { id: a, text: "Exilliteratur" }
+      - { id: b, text: "Trümmerliteratur" }
+      - { id: c, text: "Barocklyrik" }
+      - { id: d, text: "Minnesang" }
+    correct: a
+    explanation: "Exilliteratur refers to works written in exile after 1933."
+  - id: 5e350000-0250-4000-8000-000000000046
+    topic_id: 81cc3974-de6c-7e83-89db-c0c04a4c60e6
+    difficulty: 2
+    stem: "Which period is associated with 'Minnesang'?"
+    options:
+      - { id: a, text: "Baroque" }
+      - { id: b, text: "Enlightenment" }
+      - { id: c, text: "Expressionism" }
+      - { id: d, text: "Middle Ages" }
+    correct: d
+    explanation: "Minnesang is medieval courtly love lyric."
+  - id: 5e350000-0250-4000-8000-000000000047
+    topic_id: 81cc3974-de6c-7e83-89db-c0c04a4c60e6
+    difficulty: 3
+    stem: "Which epoch is Lessing's 'Nathan der Weise' part of?"
+    options:
+      - { id: a, text: "Baroque" }
+      - { id: b, text: "Romanticism" }
+      - { id: c, text: "Enlightenment" }
+      - { id: d, text: "Realism" }
+    correct: c
+    explanation: "Nathan der Weise (1779) is a major Enlightenment drama about tolerance."
+  - id: 5e350000-0250-4000-8000-000000000048
+    topic_id: 81cc3974-de6c-7e83-89db-c0c04a4c60e6
+    difficulty: 3
+    stem: "Which artistic movement did Georg Trakl and Gottfried Benn belong to?"
+    options:
+      - { id: a, text: "Biedermeier" }
+      - { id: b, text: "Expressionism" }
+      - { id: c, text: "Naturalism" }
+      - { id: d, text: "Humanism" }
+    correct: b
+    explanation: "Both were important Expressionist poets."
+  - id: 5e350000-0250-4000-8000-000000000049
+    topic_id: 81cc3974-de6c-7e83-89db-c0c04a4c60e6
+    difficulty: 4
+    stem: "Which literary term describes writing about the destroyed postwar cities of Germany?"
+    options:
+      - { id: a, text: "Trümmerliteratur" }
+      - { id: b, text: "Heimatroman" }
+      - { id: c, text: "Bildungsroman" }
+      - { id: d, text: "Schelmenroman" }
+    correct: a
+    explanation: "Trümmerliteratur (rubble literature) dealt with postwar ruin."
+  - id: 5e350000-0250-4000-8000-000000000050
+    topic_id: 81cc3974-de6c-7e83-89db-c0c04a4c60e6
+    difficulty: 4
+    stem: "Which work by Grimmelshausen is a major Baroque picaresque novel?"
+    options:
+      - { id: a, text: "Wilhelm Meister" }
+      - { id: b, text: "Werther" }
+      - { id: c, text: "Maria Stuart" }
+      - { id: d, text: "Simplicissimus" }
+    correct: d
+    explanation: "Der abenteuerliche Simplicissimus (1668) depicts the Thirty Years' War."
+  - id: 5e350000-0250-4000-8000-000000000051
+    topic_id: 74b68288-224d-78d3-842c-8460d2767218
+    difficulty: 1
+    stem: "What does 'Intertextualität' refer to?"
+    options:
+      - { id: a, text: "Text length" }
+      - { id: b, text: "Relations between texts" }
+      - { id: c, text: "Printing method" }
+      - { id: d, text: "Rhyme scheme" }
+    correct: b
+    explanation: "Intertextuality means a text's relation to other texts."
+  - id: 5e350000-0250-4000-8000-000000000052
+    topic_id: 74b68288-224d-78d3-842c-8460d2767218
+    difficulty: 1
+    stem: "Which approach reads literature through the author's life?"
+    options:
+      - { id: a, text: "Biographical approach" }
+      - { id: b, text: "Structuralism" }
+      - { id: c, text: "Reception theory" }
+      - { id: d, text: "Narratology" }
+    correct: a
+    explanation: "Biographical criticism links works to the author's experiences."
+  - id: 5e350000-0250-4000-8000-000000000053
+    topic_id: 74b68288-224d-78d3-842c-8460d2767218
+    difficulty: 1
+    stem: "Who is the founder of Rezeptionsästhetik at the Konstanz school?"
+    options:
+      - { id: a, text: "Roland Barthes" }
+      - { id: b, text: "Sigmund Freud" }
+      - { id: c, text: "Karl Marx" }
+      - { id: d, text: "Hans Robert Jauss" }
+    correct: d
+    explanation: "Jauss, with Iser, developed reception aesthetics."
+  - id: 5e350000-0250-4000-8000-000000000054
+    topic_id: 74b68288-224d-78d3-842c-8460d2767218
+    difficulty: 2
+    stem: "Which concept by Jauss describes the readers' set of expectations?"
+    options:
+      - { id: a, text: "Weltgeist" }
+      - { id: b, text: "Aura" }
+      - { id: c, text: "Erwartungshorizont" }
+      - { id: d, text: "Katharsis" }
+    correct: c
+    explanation: "Erwartungshorizont is the horizon of expectations of readers."
+  - id: 5e350000-0250-4000-8000-000000000055
+    topic_id: 74b68288-224d-78d3-842c-8460d2767218
+    difficulty: 2
+    stem: "Which critical school did Walter Benjamin and Theodor Adorno belong to?"
+    options:
+      - { id: a, text: "Prague Circle" }
+      - { id: b, text: "Frankfurt School" }
+      - { id: c, text: "Vienna Circle" }
+      - { id: d, text: "Konstanz School" }
+    correct: b
+    explanation: "Both are associated with the Frankfurt School of critical theory."
+  - id: 5e350000-0250-4000-8000-000000000056
+    topic_id: 74b68288-224d-78d3-842c-8460d2767218
+    difficulty: 2
+    stem: "Which discipline studies narrative structure, e.g., narrator and focalisation?"
+    options:
+      - { id: a, text: "Narratology" }
+      - { id: b, text: "Phonology" }
+      - { id: c, text: "Lexicography" }
+      - { id: d, text: "Morphology" }
+    correct: a
+    explanation: "Narratology analyses the structure of narrative texts."
+  - id: 5e350000-0250-4000-8000-000000000057
+    topic_id: 74b68288-224d-78d3-842c-8460d2767218
+    difficulty: 3
+    stem: "Who wrote the essay 'Das Kunstwerk im Zeitalter seiner technischen Reproduzierbarkeit'?"
+    options:
+      - { id: a, text: "Theodor Fontane" }
+      - { id: b, text: "Jürgen Habermas" }
+      - { id: c, text: "Hans-Georg Gadamer" }
+      - { id: d, text: "Walter Benjamin" }
+    correct: d
+    explanation: "Benjamin wrote it in 1935 and introduced the notion of aura."
+  - id: 5e350000-0250-4000-8000-000000000058
+    topic_id: 74b68288-224d-78d3-842c-8460d2767218
+    difficulty: 3
+    stem: "Which thinker's main work is 'Wahrheit und Methode'?"
+    options:
+      - { id: a, text: "Martin Heidegger" }
+      - { id: b, text: "Wilhelm Dilthey" }
+      - { id: c, text: "Hans-Georg Gadamer" }
+      - { id: d, text: "Friedrich Schleiermacher" }
+    correct: c
+    explanation: "Gadamer's Wahrheit und Methode (1960) is a key text of philosophical hermeneutics."
+  - id: 5e350000-0250-4000-8000-000000000059
+    topic_id: 74b68288-224d-78d3-842c-8460d2767218
+    difficulty: 4
+    stem: "Which term describes culture analysed as a system of signs and meanings?"
+    options:
+      - { id: a, text: "Phonetics" }
+      - { id: b, text: "Semiotics of culture" }
+      - { id: c, text: "Orthography" }
+      - { id: d, text: "Etymology" }
+    correct: b
+    explanation: "Cultural semiotics treats culture as sign systems."
+  - id: 5e350000-0250-4000-8000-000000000060
+    topic_id: 74b68288-224d-78d3-842c-8460d2767218
+    difficulty: 4
+    stem: "Which concept by Aleida and Jan Assmann describes how societies remember through media and ritual?"
+    options:
+      - { id: a, text: "Kulturelles Gedächtnis" }
+      - { id: b, text: "Sprachspiel" }
+      - { id: c, text: "Weltliteratur" }
+      - { id: d, text: "Lebenswelt" }
+    correct: a
+    explanation: "Kulturelles Gedächtnis (cultural memory) is their central concept."
+  - id: 5e350000-0250-4000-8000-000000000061
+    topic_id: 45a36df5-96b8-76a4-83b8-aef60b228eb3
+    difficulty: 1
+    stem: "What is a 'Phonem'?"
+    options:
+      - { id: a, text: "A word" }
+      - { id: b, text: "A sentence" }
+      - { id: c, text: "The smallest meaning-distinguishing sound unit" }
+      - { id: d, text: "A syllable stress" }
+    correct: c
+    explanation: "A phoneme distinguishes meaning, e.g., Bein vs. Pein."
+  - id: 5e350000-0250-4000-8000-000000000062
+    topic_id: 45a36df5-96b8-76a4-83b8-aef60b228eb3
+    difficulty: 1
+    stem: "Which branch of linguistics studies word formation and inflection?"
+    options:
+      - { id: a, text: "Phonetics" }
+      - { id: b, text: "Morphology" }
+      - { id: c, text: "Pragmatics" }
+      - { id: d, text: "Semantics" }
+    correct: b
+    explanation: "Morphologie studies the structure of words."
+  - id: 5e350000-0250-4000-8000-000000000063
+    topic_id: 45a36df5-96b8-76a4-83b8-aef60b228eb3
+    difficulty: 1
+    stem: "What is a 'Morphem'?"
+    options:
+      - { id: a, text: "The smallest meaning-bearing unit" }
+      - { id: b, text: "A sound" }
+      - { id: c, text: "A text" }
+      - { id: d, text: "A sentence type" }
+    correct: a
+    explanation: "A morpheme is the smallest unit with meaning or grammatical function."
+  - id: 5e350000-0250-4000-8000-000000000064
+    topic_id: 45a36df5-96b8-76a4-83b8-aef60b228eb3
+    difficulty: 2
+    stem: "Which linguist is the founder of structural linguistics?"
+    options:
+      - { id: a, text: "Noam Chomsky" }
+      - { id: b, text: "Wilhelm Wundt" }
+      - { id: c, text: "August Schleicher" }
+      - { id: d, text: "Ferdinand de Saussure" }
+    correct: d
+    explanation: "Saussure's Cours de linguistique générale founded structuralism."
+  - id: 5e350000-0250-4000-8000-000000000065
+    topic_id: 45a36df5-96b8-76a4-83b8-aef60b228eb3
+    difficulty: 2
+    stem: "Which distinction did Saussure draw between the language system and individual speech?"
+    options:
+      - { id: a, text: "Syntax and semantics" }
+      - { id: b, text: "Form and content" }
+      - { id: c, text: "Langue and parole" }
+      - { id: d, text: "Subject and object" }
+    correct: c
+    explanation: "Langue is the system, parole individual use."
+  - id: 5e350000-0250-4000-8000-000000000066
+    topic_id: 45a36df5-96b8-76a4-83b8-aef60b228eb3
+    difficulty: 2
+    stem: "Which branch of linguistics deals with language use in context?"
+    options:
+      - { id: a, text: "Phonology" }
+      - { id: b, text: "Pragmatics" }
+      - { id: c, text: "Morphology" }
+      - { id: d, text: "Etymology" }
+    correct: b
+    explanation: "Pragmatik studies meaning in context and speech acts."
+  - id: 5e350000-0250-4000-8000-000000000067
+    topic_id: 45a36df5-96b8-76a4-83b8-aef60b228eb3
+    difficulty: 3
+    stem: "Which law describes the High German consonant shift?"
+    options:
+      - { id: a, text: "Zweite Lautverschiebung" }
+      - { id: b, text: "Grimm's first law only" }
+      - { id: c, text: "Ablaut" }
+      - { id: d, text: "Umlaut" }
+    correct: a
+    explanation: "The Second Sound Shift separated High German from other West Germanic varieties."
+  - id: 5e350000-0250-4000-8000-000000000068
+    topic_id: 45a36df5-96b8-76a4-83b8-aef60b228eb3
+    difficulty: 3
+    stem: "Which theory of speech acts was developed by Austin and Searle?"
+    options:
+      - { id: a, text: "Generative grammar" }
+      - { id: b, text: "Prototype theory" }
+      - { id: c, text: "Field theory" }
+      - { id: d, text: "Speech act theory" }
+    correct: d
+    explanation: "Austin and Searle analysed utterances as actions."
+  - id: 5e350000-0250-4000-8000-000000000069
+    topic_id: 45a36df5-96b8-76a4-83b8-aef60b228eb3
+    difficulty: 4
+    stem: "Which grammar model introduced deep and surface structure?"
+    options:
+      - { id: a, text: "Valence grammar" }
+      - { id: b, text: "Dependency grammar" }
+      - { id: c, text: "Generative transformational grammar" }
+      - { id: d, text: "Construction grammar" }
+    correct: c
+    explanation: "Chomsky's early generative grammar distinguished deep and surface structure."
+  - id: 5e350000-0250-4000-8000-000000000070
+    topic_id: 45a36df5-96b8-76a4-83b8-aef60b228eb3
+    difficulty: 4
+    stem: "Which German grammarian is associated with Valenzgrammatik (valency grammar)?"
+    options:
+      - { id: a, text: "Noam Chomsky" }
+      - { id: b, text: "Lucien Tesnière" }
+      - { id: c, text: "Leonard Bloomfield" }
+      - { id: d, text: "Roman Jakobson" }
+    correct: b
+    explanation: "Tesnière developed dependency and valency grammar."
+  - id: 5e350000-0250-4000-8000-000000000071
+    topic_id: 3c0229b8-2126-790f-8e3c-1b2c5e361013
+    difficulty: 1
+    stem: "What is the German term for 'translation studies'?"
+    options:
+      - { id: a, text: "Sprachgeschichte" }
+      - { id: b, text: "Literaturkritik" }
+      - { id: c, text: "Phonetik" }
+      - { id: d, text: "Übersetzungswissenschaft" }
+    correct: d
+    explanation: "Übersetzungswissenschaft is the academic study of translation."
+  - id: 5e350000-0250-4000-8000-000000000072
+    topic_id: 3c0229b8-2126-790f-8e3c-1b2c5e361013
+    difficulty: 1
+    stem: "What is the source language in translation?"
+    options:
+      - { id: a, text: "The language translated into" }
+      - { id: b, text: "A dialect" }
+      - { id: c, text: "The language being translated from" }
+      - { id: d, text: "A pidgin" }
+    correct: c
+    explanation: "The source language (Ausgangssprache) is the original text's language."
+  - id: 5e350000-0250-4000-8000-000000000073
+    topic_id: 3c0229b8-2126-790f-8e3c-1b2c5e361013
+    difficulty: 1
+    stem: "What is a 'Zieltext'?"
+    options:
+      - { id: a, text: "The original text" }
+      - { id: b, text: "The translated text" }
+      - { id: c, text: "A dictionary" }
+      - { id: d, text: "An index" }
+    correct: b
+    explanation: "Zieltext is the German term for target text, meaning the translated text. The original is the Ausgangstext."
+  - id: 5e350000-0250-4000-8000-000000000074
+    topic_id: 3c0229b8-2126-790f-8e3c-1b2c5e361013
+    difficulty: 2
+    stem: "Which translator is famous for Luther's principle of translating for the common people?"
+    options:
+      - { id: a, text: "Martin Luther" }
+      - { id: b, text: "Johann Gottfried Herder" }
+      - { id: c, text: "Friedrich Schlegel" }
+      - { id: d, text: "Heinrich Heine" }
+    correct: a
+    explanation: "Luther's Bible translation aimed at natural, spoken German."
+  - id: 5e350000-0250-4000-8000-000000000075
+    topic_id: 3c0229b8-2126-790f-8e3c-1b2c5e361013
+    difficulty: 2
+    stem: "Which theory by Hans Vermeer centres on the purpose of translation?"
+    options:
+      - { id: a, text: "Dekonstruktion" }
+      - { id: b, text: "Strukturalismus" }
+      - { id: c, text: "Narratologie" }
+      - { id: d, text: "Skopostheorie" }
+    correct: d
+    explanation: "Skopos theory holds that purpose determines translation strategy."
+  - id: 5e350000-0250-4000-8000-000000000076
+    topic_id: 3c0229b8-2126-790f-8e3c-1b2c5e361013
+    difficulty: 2
+    stem: "What does 'Äquivalenz' mean in translation?"
+    options:
+      - { id: a, text: "Printing quality" }
+      - { id: b, text: "Length of text" }
+      - { id: c, text: "Correspondence between source and target text" }
+      - { id: d, text: "Page layout" }
+    correct: c
+    explanation: "Equivalence is the relationship between source and target texts."
+  - id: 5e350000-0250-4000-8000-000000000077
+    topic_id: 3c0229b8-2126-790f-8e3c-1b2c5e361013
+    difficulty: 3
+    stem: "Who distinguished 'verfremdende' and 'einbürgernde' translation in 1813?"
+    options:
+      - { id: a, text: "Goethe" }
+      - { id: b, text: "Friedrich Schleiermacher" }
+      - { id: c, text: "Hölderlin" }
+      - { id: d, text: "Kafka" }
+    correct: b
+    explanation: "Schleiermacher contrasted bringing the reader to the author with bringing the author to the reader."
+  - id: 5e350000-0250-4000-8000-000000000078
+    topic_id: 3c0229b8-2126-790f-8e3c-1b2c5e361013
+    difficulty: 3
+    stem: "Which term describes unfaithful similar-looking words in two languages, e.g., German 'Gift' and English 'gift'?"
+    options:
+      - { id: a, text: "False friends" }
+      - { id: b, text: "Loanwords" }
+      - { id: c, text: "Calques" }
+      - { id: d, text: "Idioms" }
+    correct: a
+    explanation: "False friends look similar but differ in meaning; Gift means poison in German."
+  - id: 5e350000-0250-4000-8000-000000000079
+    topic_id: 3c0229b8-2126-790f-8e3c-1b2c5e361013
+    difficulty: 4
+    stem: "Which Katharina Reiß text-type model links translation method to function?"
+    options:
+      - { id: a, text: "Wortfeldtheorie" }
+      - { id: b, text: "Lautgesetz" }
+      - { id: c, text: "Ablauttheorie" }
+      - { id: d, text: "Texttypologie" }
+    correct: d
+    explanation: "Reiß connected informative, expressive and operative texts to translation methods."
+  - id: 5e350000-0250-4000-8000-000000000080
+    topic_id: 3c0229b8-2126-790f-8e3c-1b2c5e361013
+    difficulty: 4
+    stem: "Which translation strategy transfers a foreign word literally part by part?"
+    options:
+      - { id: a, text: "Adaptation" }
+      - { id: b, text: "Omission" }
+      - { id: c, text: "Calque (Lehnübersetzung)" }
+      - { id: d, text: "Paraphrase" }
+    correct: c
+    explanation: "A calque copies a foreign expression element by element."
+  - id: 5e350000-0250-4000-8000-000000000081
+    topic_id: 6918dfb8-77fa-7177-8d86-8380b591f470
+    difficulty: 1
+    stem: "What does 'DaF' stand for?"
+    options:
+      - { id: a, text: "Deutsch als Fremdsprache" }
+      - { id: b, text: "Deutsch als Familie" }
+      - { id: c, text: "Deutsch aus Frankfurt" }
+      - { id: d, text: "Digital als Form" }
+    correct: a
+    explanation: "DaF stands for Deutsch als Fremdsprache, which is German as a foreign language."
+  - id: 5e350000-0250-4000-8000-000000000082
+    topic_id: 6918dfb8-77fa-7177-8d86-8380b591f470
+    difficulty: 1
+    stem: "What is a 'Literaturverzeichnis'?"
+    options:
+      - { id: a, text: "A title page" }
+      - { id: b, text: "A table of contents" }
+      - { id: c, text: "An abstract" }
+      - { id: d, text: "A bibliography" }
+    correct: d
+    explanation: "It lists all sources cited in a scientific paper."
+  - id: 5e350000-0250-4000-8000-000000000083
+    topic_id: 6918dfb8-77fa-7177-8d86-8380b591f470
+    difficulty: 1
+    stem: "Which section of an academic paper states the main question to be examined?"
+    options:
+      - { id: a, text: "Appendix" }
+      - { id: b, text: "Acknowledgements" }
+      - { id: c, text: "Introduction with research question" }
+      - { id: d, text: "Index" }
+    correct: c
+    explanation: "The introduction formulates the research question (Fragestellung)."
+  - id: 5e350000-0250-4000-8000-000000000084
+    topic_id: 6918dfb8-77fa-7177-8d86-8380b591f470
+    difficulty: 2
+    stem: "Which method uses a text and tasks in a communicative classroom, based on real-life goals?"
+    options:
+      - { id: a, text: "Grammar-translation" }
+      - { id: b, text: "Task-based learning" }
+      - { id: c, text: "Rote copying" }
+      - { id: d, text: "Silent way" }
+    correct: b
+    explanation: "Task-based language teaching sets meaningful real-life tasks."
+  - id: 5e350000-0250-4000-8000-000000000085
+    topic_id: 6918dfb8-77fa-7177-8d86-8380b591f470
+    difficulty: 2
+    stem: "What does a 'Zitat' require in scientific writing?"
+    options:
+      - { id: a, text: "A source reference" }
+      - { id: b, text: "A new title" }
+      - { id: c, text: "A footer image" }
+      - { id: d, text: "A longer paragraph" }
+    correct: a
+    explanation: "Quotations must be referenced to avoid plagiarism."
+  - id: 5e350000-0250-4000-8000-000000000086
+    topic_id: 6918dfb8-77fa-7177-8d86-8380b591f470
+    difficulty: 2
+    stem: "What is plagiarism?"
+    options:
+      - { id: a, text: "Citing correctly" }
+      - { id: b, text: "Paraphrasing with source" }
+      - { id: c, text: "Reading widely" }
+      - { id: d, text: "Presenting others' work as your own" }
+    correct: d
+    explanation: "Plagiarism is using others' ideas without acknowledgement."
+  - id: 5e350000-0250-4000-8000-000000000087
+    topic_id: 6918dfb8-77fa-7177-8d86-8380b591f470
+    difficulty: 3
+    stem: "Which didactic principle starts from the learners' own needs and interests?"
+    options:
+      - { id: a, text: "Teacher centredness" }
+      - { id: b, text: "Drill only" }
+      - { id: c, text: "Learner orientation (Lernerorientierung)" }
+      - { id: d, text: "Memorisation" }
+    correct: c
+    explanation: "Learner orientation puts learners' needs at the centre."
+  - id: 5e350000-0250-4000-8000-000000000088
+    topic_id: 6918dfb8-77fa-7177-8d86-8380b591f470
+    difficulty: 3
+    stem: "Which structure do most academic papers follow?"
+    options:
+      - { id: a, text: "Poem, chorus, refrain" }
+      - { id: b, text: "Introduction, main part, conclusion" }
+      - { id: c, text: "Prologue, climax, epilogue only" }
+      - { id: d, text: "Question, joke, answer" }
+    correct: b
+    explanation: "Standard structure: Einleitung, Hauptteil, Schluss."
+  - id: 5e350000-0250-4000-8000-000000000089
+    topic_id: 6918dfb8-77fa-7177-8d86-8380b591f470
+    difficulty: 4
+    stem: "Which learning-theory approach views learners as active constructors of knowledge?"
+    options:
+      - { id: a, text: "Constructivism" }
+      - { id: b, text: "Behaviourism" }
+      - { id: c, text: "Nativism only" }
+      - { id: d, text: "Classical conditioning" }
+    correct: a
+    explanation: "Constructivism sees learning as active meaning-making."
+  - id: 5e350000-0250-4000-8000-000000000090
+    topic_id: 6918dfb8-77fa-7177-8d86-8380b591f470
+    difficulty: 4
+    stem: "What is the purpose of an 'Abstract'?"
+    options:
+      - { id: a, text: "A list of images" }
+      - { id: b, text: "The full text" }
+      - { id: c, text: "A bibliography" }
+      - { id: d, text: "A short summary of the paper" }
+    correct: d
+    explanation: "An abstract summarises aims, method and results."
+  - id: 5e350000-0250-4000-8000-000000000091
+    topic_id: 8231f7e1-2e20-758e-8479-9fd94d90836f
+    difficulty: 1
+    stem: "What is the capital of Germany?"
+    options:
+      - { id: a, text: "Munich" }
+      - { id: b, text: "Berlin" }
+      - { id: c, text: "Frankfurt" }
+      - { id: d, text: "Bonn" }
+    correct: b
+    explanation: "Berlin is the capital and largest city of Germany."
+  - id: 5e350000-0250-4000-8000-000000000092
+    topic_id: 8231f7e1-2e20-758e-8479-9fd94d90836f
+    difficulty: 1
+    stem: "How many federal states (Bundesländer) does Germany have?"
+    options:
+      - { id: a, text: "16" }
+      - { id: b, text: "12" }
+      - { id: c, text: "10" }
+      - { id: d, text: "20" }
+    correct: a
+    explanation: "Germany is a federation of 16 federal states, called Bundesländer."
+  - id: 5e350000-0250-4000-8000-000000000093
+    topic_id: 8231f7e1-2e20-758e-8479-9fd94d90836f
+    difficulty: 1
+    stem: "Which river flows through Cologne?"
+    options:
+      - { id: a, text: "Danube" }
+      - { id: b, text: "Elbe" }
+      - { id: c, text: "Oder" }
+      - { id: d, text: "Rhine" }
+    correct: d
+    explanation: "Cologne lies on the Rhine. The Danube, Elbe and Oder flow through other regions."
+  - id: 5e350000-0250-4000-8000-000000000094
+    topic_id: 8231f7e1-2e20-758e-8479-9fd94d90836f
+    difficulty: 2
+    stem: "In which year did the Berlin Wall fall?"
+    options:
+      - { id: a, text: "1961" }
+      - { id: b, text: "1975" }
+      - { id: c, text: "1989" }
+      - { id: d, text: "2000" }
+    correct: c
+    explanation: "The Berlin Wall fell on 9 November 1989. It had been built in 1961."
+  - id: 5e350000-0250-4000-8000-000000000095
+    topic_id: 8231f7e1-2e20-758e-8479-9fd94d90836f
+    difficulty: 2
+    stem: "What is Germany's national parliament called?"
+    options:
+      - { id: a, text: "Bundesrat only" }
+      - { id: b, text: "Bundestag" }
+      - { id: c, text: "Landtag" }
+      - { id: d, text: "Reichstag 1871" }
+    correct: b
+    explanation: "The Bundestag is the federal parliament; the Bundesrat represents the states."
+  - id: 5e350000-0250-4000-8000-000000000096
+    topic_id: 8231f7e1-2e20-758e-8479-9fd94d90836f
+    difficulty: 2
+    stem: "Which currency does Germany use?"
+    options:
+      - { id: a, text: "Euro" }
+      - { id: b, text: "Mark" }
+      - { id: c, text: "Franc" }
+      - { id: d, text: "Krone" }
+    correct: a
+    explanation: "Germany uses the euro. Euro notes and coins replaced the Deutsche Mark in 2002."
+  - id: 5e350000-0250-4000-8000-000000000097
+    topic_id: 8231f7e1-2e20-758e-8479-9fd94d90836f
+    difficulty: 3
+    stem: "Which city is the seat of the German Federal Constitutional Court?"
+    options:
+      - { id: a, text: "Berlin" }
+      - { id: b, text: "Munich" }
+      - { id: c, text: "Leipzig" }
+      - { id: d, text: "Karlsruhe" }
+    correct: d
+    explanation: "The Bundesverfassungsgericht sits in Karlsruhe."
+  - id: 5e350000-0250-4000-8000-000000000098
+    topic_id: 8231f7e1-2e20-758e-8479-9fd94d90836f
+    difficulty: 3
+    stem: "Which German reunification date is the national holiday?"
+    options:
+      - { id: a, text: "9 November" }
+      - { id: b, text: "1 May" }
+      - { id: c, text: "3 October" }
+      - { id: d, text: "8 May" }
+    correct: c
+    explanation: "The Day of German Unity is celebrated on 3 October."
+  - id: 5e350000-0250-4000-8000-000000000099
+    topic_id: 8231f7e1-2e20-758e-8479-9fd94d90836f
+    difficulty: 4
+    stem: "Which system describes Germany's schooling track leading to university entrance?"
+    options:
+      - { id: a, text: "Hauptschule with Meisterprüfung" }
+      - { id: b, text: "Gymnasium with Abitur" }
+      - { id: c, text: "Realschule only" }
+      - { id: d, text: "Kindergarten" }
+    correct: b
+    explanation: "The Abitur from a Gymnasium qualifies for university study."
+  - id: 5e350000-0250-4000-8000-000000000100
+    topic_id: 8231f7e1-2e20-758e-8479-9fd94d90836f
+    difficulty: 4
+    stem: "Which three countries have German as an official language alongside Germany and Austria?"
+    options:
+      - { id: a, text: "Switzerland, Liechtenstein, Luxembourg" }
+      - { id: b, text: "Poland, Hungary, Italy" }
+      - { id: c, text: "Spain, France, Portugal" }
+      - { id: d, text: "Norway, Sweden, Denmark" }
+    correct: a
+    explanation: "German is official in Switzerland, Liechtenstein and Luxembourg too."
+  - id: 5e350000-0250-4000-8000-000000000101
+    topic_id: 863b1fc1-0384-77cc-8ed1-0dab5231bf3d
+    difficulty: 1
+    stem: "Which English antiquarian proposed the word 'folk-lore' in 1846 in The Athenaeum?"
+    options:
+      - { id: a, text: "Alan Dundes" }
+      - { id: b, text: "Stith Thompson" }
+      - { id: c, text: "William John Thoms" }
+      - { id: d, text: "Jacob Grimm" }
+    correct: c
+    explanation: "Thoms, writing as Ambrose Merton, proposed 'folk-lore' in The Athenaeum in 1846."
+  - id: 5e350000-0250-4000-8000-000000000102
+    topic_id: 863b1fc1-0384-77cc-8ed1-0dab5231bf3d
+    difficulty: 1
+    stem: "Which of the following is a verbal genre of folklore?"
+    options:
+      - { id: a, text: "Quilt" }
+      - { id: b, text: "Proverb" }
+      - { id: c, text: "Barn building" }
+      - { id: d, text: "Folk dance step" }
+    correct: b
+    explanation: "Proverbs are verbal folklore, whereas quilts and buildings are material."
+  - id: 5e350000-0250-4000-8000-000000000103
+    topic_id: 863b1fc1-0384-77cc-8ed1-0dab5231bf3d
+    difficulty: 1
+    stem: "Folklore is typically transmitted mainly through:"
+    options:
+      - { id: a, text: "Oral tradition and imitation" }
+      - { id: b, text: "Printed textbooks only" }
+      - { id: c, text: "Radio broadcasts only" }
+      - { id: d, text: "Legal statutes" }
+    correct: a
+    explanation: "Folklore spreads by word of mouth and practice within groups."
+  - id: 5e350000-0250-4000-8000-000000000104
+    topic_id: 863b1fc1-0384-77cc-8ed1-0dab5231bf3d
+    difficulty: 2
+    stem: "In Alan Dundes's definition, the 'folk' is:"
+    options:
+      - { id: a, text: "Only illiterate peasants" }
+      - { id: b, text: "Only rural people" }
+      - { id: c, text: "Only tribal communities" }
+      - { id: d, text: "Any group sharing at least one common factor" }
+    correct: d
+    explanation: "Dundes argued that any group with a shared linking factor is a folk group."
+  - id: 5e350000-0250-4000-8000-000000000105
+    topic_id: 863b1fc1-0384-77cc-8ed1-0dab5231bf3d
+    difficulty: 2
+    stem: "Which of these is material folklore?"
+    options:
+      - { id: a, text: "Riddle" }
+      - { id: b, text: "Ballad" }
+      - { id: c, text: "Folk architecture" }
+      - { id: d, text: "Tall tale" }
+    correct: c
+    explanation: "Folk architecture is a tangible product of tradition."
+  - id: 5e350000-0250-4000-8000-000000000106
+    topic_id: 863b1fc1-0384-77cc-8ed1-0dab5231bf3d
+    difficulty: 2
+    stem: "The three-part division of folklore into verbal, material and customary is associated with:"
+    options:
+      - { id: a, text: "Max Müller" }
+      - { id: b, text: "Jan Harold Brunvand" }
+      - { id: c, text: "Vladimir Propp" }
+      - { id: d, text: "Franz Boas" }
+    correct: b
+    explanation: "Brunvand classified folklore into verbal, partly verbal and non-verbal forms."
+  - id: 5e350000-0250-4000-8000-000000000107
+    topic_id: 863b1fc1-0384-77cc-8ed1-0dab5231bf3d
+    difficulty: 3
+    stem: "The term 'variant' in folklore means:"
+    options:
+      - { id: a, text: "A differing version of the same item" }
+      - { id: b, text: "A copy error only" }
+      - { id: c, text: "A foreign translation only" }
+      - { id: d, text: "A printed edition" }
+    correct: a
+    explanation: "Each telling of a tale is a variant of a traditional item."
+  - id: 5e350000-0250-4000-8000-000000000108
+    topic_id: 863b1fc1-0384-77cc-8ed1-0dab5231bf3d
+    difficulty: 3
+    stem: "Which term describes folklore items with no fixed author and known to many?"
+    options:
+      - { id: a, text: "Copyright works" }
+      - { id: b, text: "Individual authorship" }
+      - { id: c, text: "Commercial brands" }
+      - { id: d, text: "Anonymity and collective tradition" }
+    correct: d
+    explanation: "Folklore is generally anonymous and communal."
+  - id: 5e350000-0250-4000-8000-000000000109
+    topic_id: 863b1fc1-0384-77cc-8ed1-0dab5231bf3d
+    difficulty: 4
+    stem: "The Aarne-Thompson-Uther index classifies:"
+    options:
+      - { id: a, text: "Folk songs by melody" }
+      - { id: b, text: "Dance steps" }
+      - { id: c, text: "Folktale types" }
+      - { id: d, text: "Medicinal plants" }
+    correct: c
+    explanation: "ATU is the standard international catalogue of folktale types."
+  - id: 5e350000-0250-4000-8000-000000000110
+    topic_id: 863b1fc1-0384-77cc-8ed1-0dab5231bf3d
+    difficulty: 4
+    stem: "Which pair shows the principle of 'multiple existence and variation' in folklore?"
+    options:
+      - { id: a, text: "One authoritative text" }
+      - { id: b, text: "Many versions of one story across regions" }
+      - { id: c, text: "Fixed scripture" }
+      - { id: d, text: "One legal copy" }
+    correct: b
+    explanation: "Multiple existence and variation is a core folklore characteristic."
+  - id: 5e350000-0250-4000-8000-000000000111
+    topic_id: ab319802-2bb7-715d-8db5-e16b130f7e40
+    difficulty: 1
+    stem: "Which brothers collected German folktales in the 19th century?"
+    options:
+      - { id: a, text: "Wright brothers" }
+      - { id: b, text: "Lumière brothers" }
+      - { id: c, text: "Marx brothers" }
+      - { id: d, text: "Grimm brothers" }
+    correct: d
+    explanation: "Jacob and Wilhelm Grimm published Kinder- und Hausmärchen from 1812."
+  - id: 5e350000-0250-4000-8000-000000000112
+    topic_id: ab319802-2bb7-715d-8db5-e16b130f7e40
+    difficulty: 1
+    stem: "The Finnish epic compiled by Elias Lönnrot is:"
+    options:
+      - { id: a, text: "Beowulf" }
+      - { id: b, text: "Iliad" }
+      - { id: c, text: "Kalevala" }
+      - { id: d, text: "Mahabharata" }
+    correct: c
+    explanation: "Lönnrot compiled the Kalevala from oral poetry in the 1830s and 1840s."
+  - id: 5e350000-0250-4000-8000-000000000113
+    topic_id: ab319802-2bb7-715d-8db5-e16b130f7e40
+    difficulty: 1
+    stem: "Which Indian scholar collected tales in 'Folktales of Bengal'?"
+    options:
+      - { id: a, text: "Rabindranath Tagore" }
+      - { id: b, text: "Lal Behari Day" }
+      - { id: c, text: "Ananda Coomaraswamy" }
+      - { id: d, text: "Verrier Elwin" }
+    correct: b
+    explanation: "Lal Behari Day published Folk-Tales of Bengal in 1883."
+  - id: 5e350000-0250-4000-8000-000000000114
+    topic_id: ab319802-2bb7-715d-8db5-e16b130f7e40
+    difficulty: 2
+    stem: "The Folklore Society was founded in London in:"
+    options:
+      - { id: a, text: "1878" }
+      - { id: b, text: "1920" }
+      - { id: c, text: "1950" }
+      - { id: d, text: "1700" }
+    correct: a
+    explanation: "The Folk-Lore Society was established in 1878."
+  - id: 5e350000-0250-4000-8000-000000000115
+    topic_id: ab319802-2bb7-715d-8db5-e16b130f7e40
+    difficulty: 2
+    stem: "The Historic-Geographic (Finnish) method was developed by:"
+    options:
+      - { id: a, text: "Bronisław Malinowski" }
+      - { id: b, text: "Alan Lomax" }
+      - { id: c, text: "Albert Lord" }
+      - { id: d, text: "Julius and Kaarle Krohn" }
+    correct: d
+    explanation: "The Krohns developed the method to trace origin and spread of tales."
+  - id: 5e350000-0250-4000-8000-000000000116
+    topic_id: ab319802-2bb7-715d-8db5-e16b130f7e40
+    difficulty: 2
+    stem: "Who edited 'Folklore of the Santal Parganas' in India's early collections?"
+    options:
+      - { id: a, text: "Stith Thompson" }
+      - { id: b, text: "Franz Boas" }
+      - { id: c, text: "Rev. Cecil Bompas" }
+      - { id: d, text: "Milman Parry" }
+    correct: c
+    explanation: "Bompas published folktales from the Santal Parganas in 1909."
+  - id: 5e350000-0250-4000-8000-000000000117
+    topic_id: ab319802-2bb7-715d-8db5-e16b130f7e40
+    difficulty: 3
+    stem: "Which journal began in 1888 in the US by the American Folklore Society?"
+    options:
+      - { id: a, text: "Folklore" }
+      - { id: b, text: "Journal of American Folklore" }
+      - { id: c, text: "Man in India" }
+      - { id: d, text: "Western Folklore only" }
+    correct: b
+    explanation: "The Journal of American Folklore was founded in 1888."
+  - id: 5e350000-0250-4000-8000-000000000118
+    topic_id: ab319802-2bb7-715d-8db5-e16b130f7e40
+    difficulty: 3
+    stem: "Verrier Elwin is best known in Indian folkloristics for work on:"
+    options:
+      - { id: a, text: "Tribal tales and songs" }
+      - { id: b, text: "Vedic rituals" }
+      - { id: c, text: "Sanskrit grammar" }
+      - { id: d, text: "Mughal painting" }
+    correct: a
+    explanation: "Elwin collected tribal folklore in central India."
+  - id: 5e350000-0250-4000-8000-000000000119
+    topic_id: ab319802-2bb7-715d-8db5-e16b130f7e40
+    difficulty: 4
+    stem: "The 'Romantic Nationalism' phase in folklore valued folk poetry as:"
+    options:
+      - { id: a, text: "Merely childish rhymes" }
+      - { id: b, text: "Evidence of crime" }
+      - { id: c, text: "Foreign influence" }
+      - { id: d, text: "The expression of national spirit" }
+    correct: d
+    explanation: "Herder and others saw folk poetry as the voice of the nation."
+  - id: 5e350000-0250-4000-8000-000000000120
+    topic_id: ab319802-2bb7-715d-8db5-e16b130f7e40
+    difficulty: 4
+    stem: "Johann Gottfried Herder popularised which term for folk songs?"
+    options:
+      - { id: a, text: "Märchen" }
+      - { id: b, text: "Sagen" }
+      - { id: c, text: "Volkslieder" }
+      - { id: d, text: "Ballade" }
+    correct: c
+    explanation: "Herder promoted the concept of Volkslieder as national expression."
+  - id: 5e350000-0250-4000-8000-000000000121
+    topic_id: 638a7175-32f8-7517-8544-6785d40411c7
+    difficulty: 1
+    stem: "A short traditional saying expressing a general truth is called a:"
+    options:
+      - { id: a, text: "Proverb" }
+      - { id: b, text: "Epic" }
+      - { id: c, text: "Ballad" }
+      - { id: d, text: "Novel" }
+    correct: a
+    explanation: "A proverb is a concise traditional statement of wisdom."
+  - id: 5e350000-0250-4000-8000-000000000122
+    topic_id: 638a7175-32f8-7517-8544-6785d40411c7
+    difficulty: 1
+    stem: "A folk narrative believed to be true and set in the past is usually a:"
+    options:
+      - { id: a, text: "Riddle" }
+      - { id: b, text: "Lullaby" }
+      - { id: c, text: "Charm" }
+      - { id: d, text: "Legend" }
+    correct: d
+    explanation: "Legends are told as true accounts about the past."
+  - id: 5e350000-0250-4000-8000-000000000123
+    topic_id: 638a7175-32f8-7517-8544-6785d40411c7
+    difficulty: 1
+    stem: "Folktales whose main characters are animals and which carry a moral are:"
+    options:
+      - { id: a, text: "Epics" }
+      - { id: b, text: "Sagas" }
+      - { id: c, text: "Fables" }
+      - { id: d, text: "Chants" }
+    correct: c
+    explanation: "Animal fables teach a moral through animal characters."
+  - id: 5e350000-0250-4000-8000-000000000124
+    topic_id: 638a7175-32f8-7517-8544-6785d40411c7
+    difficulty: 2
+    stem: "A narrative sung or recited, often telling a story in stanzas, is a:"
+    options:
+      - { id: a, text: "Proverb" }
+      - { id: b, text: "Ballad" }
+      - { id: c, text: "Riddle" }
+      - { id: d, text: "Tongue-twister" }
+    correct: b
+    explanation: "A ballad is a narrative song or poem, often in stanzas, that tells a story. Proverbs, riddles and tongue-twisters do not."
+  - id: 5e350000-0250-4000-8000-000000000125
+    topic_id: 638a7175-32f8-7517-8544-6785d40411c7
+    difficulty: 2
+    stem: "Myths are typically narratives about:"
+    options:
+      - { id: a, text: "Gods and creation, regarded as sacred" }
+      - { id: b, text: "Everyday gossip" }
+      - { id: c, text: "Modern jokes" }
+      - { id: d, text: "Business deals" }
+    correct: a
+    explanation: "Myths explain origins and are held sacred by their tellers."
+  - id: 5e350000-0250-4000-8000-000000000126
+    topic_id: 638a7175-32f8-7517-8544-6785d40411c7
+    difficulty: 2
+    stem: "Which Indian collection is a famous ancient animal-fable work?"
+    options:
+      - { id: a, text: "Arthashastra" }
+      - { id: b, text: "Rig Veda" }
+      - { id: c, text: "Manusmriti" }
+      - { id: d, text: "Panchatantra" }
+    correct: d
+    explanation: "The Panchatantra uses animal stories to teach practical wisdom."
+  - id: 5e350000-0250-4000-8000-000000000127
+    topic_id: 638a7175-32f8-7517-8544-6785d40411c7
+    difficulty: 3
+    stem: "A riddle is best described as:"
+    options:
+      - { id: a, text: "A prayer" }
+      - { id: b, text: "A folk costume" }
+      - { id: c, text: "A traditional question with a hidden answer" }
+      - { id: d, text: "A song for the dead" }
+    correct: c
+    explanation: "A riddle is a traditional question whose answer is hidden in a metaphorical puzzle."
+  - id: 5e350000-0250-4000-8000-000000000128
+    topic_id: 638a7175-32f8-7517-8544-6785d40411c7
+    difficulty: 3
+    stem: "The Tamil term 'villu-p-paattu' denotes:"
+    options:
+      - { id: a, text: "A temple festival" }
+      - { id: b, text: "Bow song, a narrative folk performance" }
+      - { id: c, text: "A harvest dance" }
+      - { id: d, text: "A type of drum only" }
+    correct: b
+    explanation: "Villupattu is a bow-accompanied narrative singing tradition."
+  - id: 5e350000-0250-4000-8000-000000000129
+    topic_id: 638a7175-32f8-7517-8544-6785d40411c7
+    difficulty: 4
+    stem: "Which feature distinguishes a folktale from a legend?"
+    options:
+      - { id: a, text: "Folktales are told as fiction; legends as truth" }
+      - { id: b, text: "Folktales are written" }
+      - { id: c, text: "Legends are always songs" }
+      - { id: d, text: "Folktales have no characters" }
+    correct: a
+    explanation: "Folktales are understood as fiction while legends claim truth."
+  - id: 5e350000-0250-4000-8000-000000000130
+    topic_id: 638a7175-32f8-7517-8544-6785d40411c7
+    difficulty: 4
+    stem: "The formulaic opening 'once upon a time' functions as:"
+    options:
+      - { id: a, text: "A proof of authorship" }
+      - { id: b, text: "A legal clause" }
+      - { id: c, text: "A musical key" }
+      - { id: d, text: "A framing convention that signals fiction" }
+    correct: d
+    explanation: "Opening and closing formulas frame a narration as a tale."
+  - id: 5e350000-0250-4000-8000-000000000131
+    topic_id: 981b3e1b-0f89-7030-8a43-acf4bf1ed659
+    difficulty: 1
+    stem: "The Solar Mythology school was led by:"
+    options:
+      - { id: a, text: "Alan Dundes" }
+      - { id: b, text: "Max Müller" }
+      - { id: c, text: "Roman Jakobson" }
+      - { id: d, text: "Albert Lord" }
+    correct: b
+    explanation: "Müller interpreted myths as allegories of natural phenomena such as the sun."
+  - id: 5e350000-0250-4000-8000-000000000132
+    topic_id: 981b3e1b-0f89-7030-8a43-acf4bf1ed659
+    difficulty: 1
+    stem: "Evolutionary theory in folklore is associated with:"
+    options:
+      - { id: a, text: "Edward Tylor" }
+      - { id: b, text: "Claude Lévi-Strauss" }
+      - { id: c, text: "Vladimir Propp" }
+      - { id: d, text: "Dell Hymes" }
+    correct: a
+    explanation: "Tylor proposed that survivals reflect earlier stages of culture."
+  - id: 5e350000-0250-4000-8000-000000000133
+    topic_id: 981b3e1b-0f89-7030-8a43-acf4bf1ed659
+    difficulty: 1
+    stem: "The idea of 'survivals' means:"
+    options:
+      - { id: a, text: "New inventions" }
+      - { id: b, text: "Foreign import" }
+      - { id: c, text: "Copyrighted works" }
+      - { id: d, text: "Customs remaining from an earlier stage of society" }
+    correct: d
+    explanation: "Survivals are relics of past cultural stages."
+  - id: 5e350000-0250-4000-8000-000000000134
+    topic_id: 981b3e1b-0f89-7030-8a43-acf4bf1ed659
+    difficulty: 2
+    stem: "The Historic-Geographic method aims to:"
+    options:
+      - { id: a, text: "Study only one performance" }
+      - { id: b, text: "Analyse the plot as symbol" }
+      - { id: c, text: "Reconstruct the original form and path of a tale" }
+      - { id: d, text: "Test cultural relativism" }
+    correct: c
+    explanation: "It compares many variants to find an archetype and its diffusion."
+  - id: 5e350000-0250-4000-8000-000000000135
+    topic_id: 981b3e1b-0f89-7030-8a43-acf4bf1ed659
+    difficulty: 2
+    stem: "Theory of 'monogenesis' holds that a tale:"
+    options:
+      - { id: a, text: "Arose independently everywhere" }
+      - { id: b, text: "Originated in one place and spread" }
+      - { id: c, text: "Has no origin" }
+      - { id: d, text: "Was invented in print" }
+    correct: b
+    explanation: "Monogenesis assumes a single origin and diffusion."
+  - id: 5e350000-0250-4000-8000-000000000136
+    topic_id: 981b3e1b-0f89-7030-8a43-acf4bf1ed659
+    difficulty: 2
+    stem: "Which theory argued that similar tales arise independently from common human mind?"
+    options:
+      - { id: a, text: "Polygenesis" }
+      - { id: b, text: "Diffusionism" }
+      - { id: c, text: "Solar myth" }
+      - { id: d, text: "Structuralism" }
+    correct: a
+    explanation: "Polygenesis explains parallels by similar mental processes."
+  - id: 5e350000-0250-4000-8000-000000000137
+    topic_id: 981b3e1b-0f89-7030-8a43-acf4bf1ed659
+    difficulty: 3
+    stem: "Theodor Benfey proposed that most European folktales came from:"
+    options:
+      - { id: a, text: "Greece" }
+      - { id: b, text: "China" }
+      - { id: c, text: "Egypt" }
+      - { id: d, text: "India" }
+    correct: d
+    explanation: "Benfey's Indianist theory traced tales to the Panchatantra and India."
+  - id: 5e350000-0250-4000-8000-000000000138
+    topic_id: 981b3e1b-0f89-7030-8a43-acf4bf1ed659
+    difficulty: 3
+    stem: "Andrew Lang criticised the solar mythologists by using:"
+    options:
+      - { id: a, text: "Textual criticism only" }
+      - { id: b, text: "Linguistics only" }
+      - { id: c, text: "The comparative anthropological method" }
+      - { id: d, text: "Statistics" }
+    correct: c
+    explanation: "Lang used anthropological comparison with so-called savage customs."
+  - id: 5e350000-0250-4000-8000-000000000139
+    topic_id: 981b3e1b-0f89-7030-8a43-acf4bf1ed659
+    difficulty: 4
+    stem: "In the Finnish method, an 'archetype' is:"
+    options:
+      - { id: a, text: "The longest version" }
+      - { id: b, text: "A hypothetical original form of a tale" }
+      - { id: c, text: "The newest version" }
+      - { id: d, text: "A translation" }
+    correct: b
+    explanation: "The archetype is the reconstructed earliest form."
+  - id: 5e350000-0250-4000-8000-000000000140
+    topic_id: 981b3e1b-0f89-7030-8a43-acf4bf1ed659
+    difficulty: 4
+    stem: "James Frazer's 'The Golden Bough' compared:"
+    options:
+      - { id: a, text: "Myth, magic and ritual across cultures" }
+      - { id: b, text: "Dance notations" }
+      - { id: c, text: "Court cases" }
+      - { id: d, text: "Recipes only" }
+    correct: a
+    explanation: "Frazer compared rituals and beliefs globally to describe magic, religion and science."
+  - id: 5e350000-0250-4000-8000-000000000141
+    topic_id: 4589a2ac-affd-7fae-83fb-4cd00f8edffd
+    difficulty: 1
+    stem: "Vladimir Propp analysed Russian fairy tales and identified how many functions?"
+    options:
+      - { id: a, text: "7" }
+      - { id: b, text: "50" }
+      - { id: c, text: "31" }
+      - { id: d, text: "12" }
+    correct: c
+    explanation: "Propp identified 31 functions in Morphology of the Folktale (1928)."
+  - id: 5e350000-0250-4000-8000-000000000142
+    topic_id: 4589a2ac-affd-7fae-83fb-4cd00f8edffd
+    difficulty: 1
+    stem: "Claude Lévi-Strauss is the leading figure of:"
+    options:
+      - { id: a, text: "Solar mythology" }
+      - { id: b, text: "Structural analysis of myth" }
+      - { id: c, text: "Historic-geographic method" }
+      - { id: d, text: "Evolutionism" }
+    correct: b
+    explanation: "Lévi-Strauss analysed myths as structures of binary oppositions."
+  - id: 5e350000-0250-4000-8000-000000000143
+    topic_id: 4589a2ac-affd-7fae-83fb-4cd00f8edffd
+    difficulty: 1
+    stem: "Functionalism in folklore asks:"
+    options:
+      - { id: a, text: "What purposes do traditions serve?" }
+      - { id: b, text: "Where did the tale originate?" }
+      - { id: c, text: "Who first printed it?" }
+      - { id: d, text: "How many pages does it have?" }
+    correct: a
+    explanation: "Functionalism examines the social role of folklore."
+  - id: 5e350000-0250-4000-8000-000000000144
+    topic_id: 4589a2ac-affd-7fae-83fb-4cd00f8edffd
+    difficulty: 2
+    stem: "William Bascom listed which function of folklore?"
+    options:
+      - { id: a, text: "Increasing taxes" }
+      - { id: b, text: "Selling goods" }
+      - { id: c, text: "Replacing laws" }
+      - { id: d, text: "Education and validating culture" }
+    correct: d
+    explanation: "Bascom listed four: amusement, validating culture, education, maintaining conformity."
+  - id: 5e350000-0250-4000-8000-000000000145
+    topic_id: 4589a2ac-affd-7fae-83fb-4cd00f8edffd
+    difficulty: 2
+    stem: "Propp's 'dramatis personae' were:"
+    options:
+      - { id: a, text: "Twelve gods" }
+      - { id: b, text: "Three narrators" }
+      - { id: c, text: "Seven character roles in the tales" }
+      - { id: d, text: "Fifty heroes" }
+    correct: c
+    explanation: "Propp identified seven spheres of action or character roles."
+  - id: 5e350000-0250-4000-8000-000000000146
+    topic_id: 4589a2ac-affd-7fae-83fb-4cd00f8edffd
+    difficulty: 2
+    stem: "Oral-formulaic theory was developed by:"
+    options:
+      - { id: a, text: "Max Müller and Tylor" }
+      - { id: b, text: "Milman Parry and Albert Lord" }
+      - { id: c, text: "Dundes and Propp" }
+      - { id: d, text: "Boas and Benedict" }
+    correct: b
+    explanation: "Parry and Lord studied how oral poets compose using formulas."
+  - id: 5e350000-0250-4000-8000-000000000147
+    topic_id: 4589a2ac-affd-7fae-83fb-4cd00f8edffd
+    difficulty: 3
+    stem: "Contextual approach to folklore stresses:"
+    options:
+      - { id: a, text: "Performance in actual social setting" }
+      - { id: b, text: "Archetype reconstruction" }
+      - { id: c, text: "Printed variants" }
+      - { id: d, text: "Diffusion maps" }
+    correct: a
+    explanation: "The contextual approach studies folklore as used in real situations."
+  - id: 5e350000-0250-4000-8000-000000000148
+    topic_id: 4589a2ac-affd-7fae-83fb-4cd00f8edffd
+    difficulty: 3
+    stem: "Richard Bauman defined folklore performance as:"
+    options:
+      - { id: a, text: "A private silent act" }
+      - { id: b, text: "A printed text" }
+      - { id: c, text: "A museum exhibit" }
+      - { id: d, text: "A mode of communication with accountability to an audience" }
+    correct: d
+    explanation: "Bauman's performance theory emphasises responsibility to an audience."
+  - id: 5e350000-0250-4000-8000-000000000149
+    topic_id: 4589a2ac-affd-7fae-83fb-4cd00f8edffd
+    difficulty: 4
+    stem: "In Lévi-Strauss's analysis, myths work by mediating:"
+    options:
+      - { id: a, text: "Tax records" }
+      - { id: b, text: "Trade routes" }
+      - { id: c, text: "Binary oppositions" }
+      - { id: d, text: "Rhyme schemes" }
+    correct: c
+    explanation: "Myth mediates oppositions such as nature and culture."
+  - id: 5e350000-0250-4000-8000-000000000150
+    topic_id: 4589a2ac-affd-7fae-83fb-4cd00f8edffd
+    difficulty: 4
+    stem: "Alan Dundes introduced which three-level analysis of an item?"
+    options:
+      - { id: a, text: "Plot, motif, tale type" }
+      - { id: b, text: "Text, texture and context" }
+      - { id: c, text: "Sound, rhythm, melody" }
+      - { id: d, text: "Origin, spread, decline" }
+    correct: b
+    explanation: "Dundes distinguished text, texture and context."
+  - id: 5e350000-0250-4000-8000-000000000151
+    topic_id: ba426dc9-17ac-73b0-899f-7691988bf3b0
+    difficulty: 1
+    stem: "The term 'folklife' was introduced to stress:"
+    options:
+      - { id: a, text: "Only songs" }
+      - { id: b, text: "Only crafts" }
+      - { id: c, text: "Only myths" }
+      - { id: d, text: "Everyday traditional ways of living" }
+    correct: d
+    explanation: "Folklife covers the whole traditional way of life of a community."
+  - id: 5e350000-0250-4000-8000-000000000152
+    topic_id: ba426dc9-17ac-73b0-899f-7691988bf3b0
+    difficulty: 1
+    stem: "A festival procession with dance, music and costume is an example of:"
+    options:
+      - { id: a, text: "Written law" }
+      - { id: b, text: "Private diary" }
+      - { id: c, text: "Cultural performance" }
+      - { id: d, text: "A scientific lab" }
+    correct: c
+    explanation: "A festival procession with dance, music and costume is a cultural performance, a public event where a community expresses its traditions."
+  - id: 5e350000-0250-4000-8000-000000000153
+    topic_id: ba426dc9-17ac-73b0-899f-7691988bf3b0
+    difficulty: 1
+    stem: "Which is a traditional performing art of Kerala combining dance and drama?"
+    options:
+      - { id: a, text: "Bharatanatyam only in Gujarat" }
+      - { id: b, text: "Kathakali" }
+      - { id: c, text: "Garba" }
+      - { id: d, text: "Bihu" }
+    correct: b
+    explanation: "Kathakali is a classical dance-drama of Kerala."
+  - id: 5e350000-0250-4000-8000-000000000154
+    topic_id: ba426dc9-17ac-73b0-899f-7691988bf3b0
+    difficulty: 2
+    stem: "Milton Singer's phrase 'cultural performance' includes:"
+    options:
+      - { id: a, text: "Weddings, festivals, recitations" }
+      - { id: b, text: "Only theatre" }
+      - { id: c, text: "Only books" }
+      - { id: d, text: "Only sport" }
+    correct: a
+    explanation: "Singer used it for bounded events with a programme, time and audience."
+  - id: 5e350000-0250-4000-8000-000000000155
+    topic_id: ba426dc9-17ac-73b0-899f-7691988bf3b0
+    difficulty: 2
+    stem: "Ritual as folk performance usually involves:"
+    options:
+      - { id: a, text: "Random action only" }
+      - { id: b, text: "Printed ticketing" }
+      - { id: c, text: "Court procedure" }
+      - { id: d, text: "Symbolic action following traditional form" }
+    correct: d
+    explanation: "Ritual as folk performance follows a traditional form and uses symbolic action rather than random or practical acts."
+  - id: 5e350000-0250-4000-8000-000000000156
+    topic_id: ba426dc9-17ac-73b0-899f-7691988bf3b0
+    difficulty: 2
+    stem: "Which Indian dance is the harvest festival folk dance of Assam?"
+    options:
+      - { id: a, text: "Bhangra" }
+      - { id: b, text: "Garba" }
+      - { id: c, text: "Bihu" }
+      - { id: d, text: "Lavani" }
+    correct: c
+    explanation: "Bihu is performed during Rongali Bihu festivals in Assam."
+  - id: 5e350000-0250-4000-8000-000000000157
+    topic_id: ba426dc9-17ac-73b0-899f-7691988bf3b0
+    difficulty: 3
+    stem: "Folk theatre in Maharashtra known for satirical musical drama is:"
+    options:
+      - { id: a, text: "Yakshagana" }
+      - { id: b, text: "Tamasha" }
+      - { id: c, text: "Nautanki" }
+      - { id: d, text: "Terukkoothu" }
+    correct: b
+    explanation: "Tamasha is a Maharashtrian folk theatre with song and dance."
+  - id: 5e350000-0250-4000-8000-000000000158
+    topic_id: ba426dc9-17ac-73b0-899f-7691988bf3b0
+    difficulty: 3
+    stem: "Yakshagana is a traditional theatre form from:"
+    options:
+      - { id: a, text: "Karnataka" }
+      - { id: b, text: "Punjab" }
+      - { id: c, text: "Assam" }
+      - { id: d, text: "Rajasthan" }
+    correct: a
+    explanation: "Yakshagana is a coastal Karnataka dance-drama."
+  - id: 5e350000-0250-4000-8000-000000000159
+    topic_id: ba426dc9-17ac-73b0-899f-7691988bf3b0
+    difficulty: 4
+    stem: "Victor Turner connected ritual to the concept of:"
+    options:
+      - { id: a, text: "Diffusion" }
+      - { id: b, text: "Archetype" }
+      - { id: c, text: "Variant" }
+      - { id: d, text: "Liminality" }
+    correct: d
+    explanation: "Turner used liminality for the threshold stage in rites of passage."
+  - id: 5e350000-0250-4000-8000-000000000160
+    topic_id: ba426dc9-17ac-73b0-899f-7691988bf3b0
+    difficulty: 4
+    stem: "Arnold van Gennep's 'rites of passage' have which three phases?"
+    options:
+      - { id: a, text: "Birth, life, death only" }
+      - { id: b, text: "Chant, dance, feast" }
+      - { id: c, text: "Separation, transition, incorporation" }
+      - { id: d, text: "Past, present, future" }
+    correct: c
+    explanation: "Van Gennep divided rites into separation, liminal and incorporation phases."
+  - id: 5e350000-0250-4000-8000-000000000161
+    topic_id: 3ad9420d-a376-7722-800a-a7b442cd8d75
+    difficulty: 1
+    stem: "'Public folklore' refers to:"
+    options:
+      - { id: a, text: "Presentation of folk traditions to public audiences" }
+      - { id: b, text: "Secret rituals only" }
+      - { id: c, text: "Private diaries" }
+      - { id: d, text: "Legal contracts" }
+    correct: a
+    explanation: "Public folklore involves festivals, museums and programmes presenting folk culture."
+  - id: 5e350000-0250-4000-8000-000000000162
+    topic_id: 3ad9420d-a376-7722-800a-a7b442cd8d75
+    difficulty: 1
+    stem: "Which is an example of folklore on mass media?"
+    options:
+      - { id: a, text: "A private lullaby" }
+      - { id: b, text: "A legal case" }
+      - { id: c, text: "A family secret" }
+      - { id: d, text: "A radio programme on folk songs" }
+    correct: d
+    explanation: "Radio and TV can present and reshape folk traditions."
+  - id: 5e350000-0250-4000-8000-000000000163
+    topic_id: 3ad9420d-a376-7722-800a-a7b442cd8d75
+    difficulty: 1
+    stem: "A folk festival organised by a government agency is an example of:"
+    options:
+      - { id: a, text: "Fieldwork notes" }
+      - { id: b, text: "Archaeological dig" }
+      - { id: c, text: "Folklore presentation to the public" }
+      - { id: d, text: "Linguistic analysis" }
+    correct: c
+    explanation: "State-organised festivals present folk art to the public."
+  - id: 5e350000-0250-4000-8000-000000000164
+    topic_id: 3ad9420d-a376-7722-800a-a7b442cd8d75
+    difficulty: 2
+    stem: "The term 'fakelore' was coined by:"
+    options:
+      - { id: a, text: "William Thoms" }
+      - { id: b, text: "Richard Dorson" }
+      - { id: c, text: "Alan Lomax" }
+      - { id: d, text: "Albert Lord" }
+    correct: b
+    explanation: "Dorson criticised the commercial fabrication of 'folk' material as fakelore."
+  - id: 5e350000-0250-4000-8000-000000000165
+    topic_id: 3ad9420d-a376-7722-800a-a7b442cd8d75
+    difficulty: 2
+    stem: "'Folklorismus' refers to:"
+    options:
+      - { id: a, text: "Secondary use of folk elements outside their original context" }
+      - { id: b, text: "Original village practice" }
+      - { id: c, text: "Scientific method" }
+      - { id: d, text: "Funeral rites" }
+    correct: a
+    explanation: "Folklorismus is staged or commercial use of folk culture."
+  - id: 5e350000-0250-4000-8000-000000000166
+    topic_id: 3ad9420d-a376-7722-800a-a7b442cd8d75
+    difficulty: 2
+    stem: "Which medium helped spread Indian folk theatre like Nautanki to cinema?"
+    options:
+      - { id: a, text: "Pottery" }
+      - { id: b, text: "Weaving" }
+      - { id: c, text: "Farming" }
+      - { id: d, text: "Film" }
+    correct: d
+    explanation: "Films incorporated folk songs and performances."
+  - id: 5e350000-0250-4000-8000-000000000167
+    topic_id: 3ad9420d-a376-7722-800a-a7b442cd8d75
+    difficulty: 3
+    stem: "Internet memes can be studied as:"
+    options:
+      - { id: a, text: "Only advertising" }
+      - { id: b, text: "Only law" }
+      - { id: c, text: "Contemporary folklore" }
+      - { id: d, text: "Only mathematics" }
+    correct: c
+    explanation: "Memes spread, vary and are shared like folklore."
+  - id: 5e350000-0250-4000-8000-000000000168
+    topic_id: 3ad9420d-a376-7722-800a-a7b442cd8d75
+    difficulty: 3
+    stem: "Which folklorist is known for recording folk music for the Library of Congress?"
+    options:
+      - { id: a, text: "Vladimir Propp" }
+      - { id: b, text: "Alan Lomax" }
+      - { id: c, text: "Stith Thompson" }
+      - { id: d, text: "Max Müller" }
+    correct: b
+    explanation: "Lomax made major field recordings of folk music."
+  - id: 5e350000-0250-4000-8000-000000000169
+    topic_id: 3ad9420d-a376-7722-800a-a7b442cd8d75
+    difficulty: 4
+    stem: "The concern about 'commodification' of folklore is that:"
+    options:
+      - { id: a, text: "Traditions may be altered for sale" }
+      - { id: b, text: "They become free" }
+      - { id: c, text: "They are lost to nobody" }
+      - { id: d, text: "They gain legal protection automatically" }
+    correct: a
+    explanation: "Commodification can change meaning and benefit outsiders."
+  - id: 5e350000-0250-4000-8000-000000000170
+    topic_id: 3ad9420d-a376-7722-800a-a7b442cd8d75
+    difficulty: 4
+    stem: "Urban legends spread today often through:"
+    options:
+      - { id: a, text: "Only parchment" }
+      - { id: b, text: "Only temple inscriptions" }
+      - { id: c, text: "Only royal edicts" }
+      - { id: d, text: "Social media and word of mouth" }
+    correct: d
+    explanation: "Urban legends circulate on social media as well as orally."
+  - id: 5e350000-0250-4000-8000-000000000171
+    topic_id: 984df300-60c5-7642-85fa-73ded5fc187b
+    difficulty: 1
+    stem: "Globalisation affects folklore by:"
+    options:
+      - { id: a, text: "Freezing all customs" }
+      - { id: b, text: "Spreading and transforming traditions" }
+      - { id: c, text: "Banning art" }
+      - { id: d, text: "Ending migration" }
+    correct: b
+    explanation: "Globalisation brings new media and cross-cultural exchange."
+  - id: 5e350000-0250-4000-8000-000000000172
+    topic_id: 984df300-60c5-7642-85fa-73ded5fc187b
+    difficulty: 1
+    stem: "The UNESCO convention concerning folklore protection is on:"
+    options:
+      - { id: a, text: "Intangible Cultural Heritage" }
+      - { id: b, text: "Trade tariffs" }
+      - { id: c, text: "Space law" }
+      - { id: d, text: "Marine fishing" }
+    correct: a
+    explanation: "UNESCO's 2003 Convention safeguards intangible cultural heritage."
+  - id: 5e350000-0250-4000-8000-000000000173
+    topic_id: 984df300-60c5-7642-85fa-73ded5fc187b
+    difficulty: 1
+    stem: "Which is an example of intangible cultural heritage?"
+    options:
+      - { id: a, text: "Highways" }
+      - { id: b, text: "Railways" }
+      - { id: c, text: "Banks" }
+      - { id: d, text: "Oral traditions and performing arts" }
+    correct: d
+    explanation: "Intangible heritage includes oral traditions, performance and rituals."
+  - id: 5e350000-0250-4000-8000-000000000174
+    topic_id: 984df300-60c5-7642-85fa-73ded5fc187b
+    difficulty: 2
+    stem: "Diaspora communities often maintain folklore to:"
+    options:
+      - { id: a, text: "Forget origins" }
+      - { id: b, text: "Replace language" }
+      - { id: c, text: "Preserve identity abroad" }
+      - { id: d, text: "Avoid festivals" }
+    correct: c
+    explanation: "Folklore supports identity among migrants."
+  - id: 5e350000-0250-4000-8000-000000000175
+    topic_id: 984df300-60c5-7642-85fa-73ded5fc187b
+    difficulty: 2
+    stem: "'Hybridity' in culture means:"
+    options:
+      - { id: a, text: "Total isolation" }
+      - { id: b, text: "Mixing of cultural forms" }
+      - { id: c, text: "Purity" }
+      - { id: d, text: "Extinction" }
+    correct: b
+    explanation: "Hybrid forms arise from blending traditions."
+  - id: 5e350000-0250-4000-8000-000000000176
+    topic_id: 984df300-60c5-7642-85fa-73ded5fc187b
+    difficulty: 2
+    stem: "Handicraft markets that sell folk art to tourists reflect:"
+    options:
+      - { id: a, text: "Commercialisation of tradition" }
+      - { id: b, text: "Total decline" }
+      - { id: c, text: "Lack of interest" }
+      - { id: d, text: "Scientific testing" }
+    correct: a
+    explanation: "Tourism can reshape the use of folk art."
+  - id: 5e350000-0250-4000-8000-000000000177
+    topic_id: 984df300-60c5-7642-85fa-73ded5fc187b
+    difficulty: 3
+    stem: "The 'glocal' idea refers to:"
+    options:
+      - { id: a, text: "Only global trade" }
+      - { id: b, text: "Only local trade" }
+      - { id: c, text: "Planetary exploration" }
+      - { id: d, text: "Local traditions interacting with global forces" }
+    correct: d
+    explanation: "Glocalisation combines global and local influences."
+  - id: 5e350000-0250-4000-8000-000000000178
+    topic_id: 984df300-60c5-7642-85fa-73ded5fc187b
+    difficulty: 3
+    stem: "Geographical Indication tags in India protect:"
+    options:
+      - { id: a, text: "Dance steps only" }
+      - { id: b, text: "Poems only" }
+      - { id: c, text: "Place-linked crafts and products" }
+      - { id: d, text: "Languages" }
+    correct: c
+    explanation: "GI tags protect goods tied to a region, including crafts."
+  - id: 5e350000-0250-4000-8000-000000000179
+    topic_id: 984df300-60c5-7642-85fa-73ded5fc187b
+    difficulty: 4
+    stem: "One risk to oral traditions from globalisation is:"
+    options:
+      - { id: a, text: "Increased tradition bearers" }
+      - { id: b, text: "Language shift and loss of transmission" }
+      - { id: c, text: "More storytellers" }
+      - { id: d, text: "Fewer media" }
+    correct: b
+    explanation: "When languages decline, associated oral genres can vanish."
+  - id: 5e350000-0250-4000-8000-000000000180
+    topic_id: 984df300-60c5-7642-85fa-73ded5fc187b
+    difficulty: 4
+    stem: "Digital archives help folklore by:"
+    options:
+      - { id: a, text: "Documenting and sharing recordings" }
+      - { id: b, text: "Erasing tradition" }
+      - { id: c, text: "Banning performance" }
+      - { id: d, text: "Replacing communities" }
+    correct: a
+    explanation: "Digital archives preserve and give access to recordings."
+  - id: 5e350000-0250-4000-8000-000000000181
+    topic_id: 8d95e14f-5d6c-74c7-8b5e-5bf7b8de6d40
+    difficulty: 1
+    stem: "Pongal is a harvest festival chiefly celebrated in:"
+    options:
+      - { id: a, text: "Punjab" }
+      - { id: b, text: "Gujarat" }
+      - { id: c, text: "Tamil Nadu" }
+      - { id: d, text: "Assam" }
+    correct: c
+    explanation: "Pongal marks the harvest in Tamil Nadu in January."
+  - id: 5e350000-0250-4000-8000-000000000182
+    topic_id: 8d95e14f-5d6c-74c7-8b5e-5bf7b8de6d40
+    difficulty: 1
+    stem: "Rangoli or kolam is a:"
+    options:
+      - { id: a, text: "Weapon" }
+      - { id: b, text: "Decorative floor art" }
+      - { id: c, text: "Musical instrument" }
+      - { id: d, text: "Currency" }
+    correct: b
+    explanation: "Kolam and rangoli are floor designs made at thresholds."
+  - id: 5e350000-0250-4000-8000-000000000183
+    topic_id: 8d95e14f-5d6c-74c7-8b5e-5bf7b8de6d40
+    difficulty: 1
+    stem: "Baisakhi is associated with harvest in:"
+    options:
+      - { id: a, text: "Punjab" }
+      - { id: b, text: "Kerala" }
+      - { id: c, text: "Tamil Nadu" }
+      - { id: d, text: "Odisha" }
+    correct: a
+    explanation: "Baisakhi is celebrated in Punjab as the harvest and new year festival."
+  - id: 5e350000-0250-4000-8000-000000000184
+    topic_id: 8d95e14f-5d6c-74c7-8b5e-5bf7b8de6d40
+    difficulty: 2
+    stem: "Teyyam is a ritual performance of:"
+    options:
+      - { id: a, text: "Rajasthan" }
+      - { id: b, text: "Bihar" }
+      - { id: c, text: "Himachal" }
+      - { id: d, text: "North Kerala" }
+    correct: d
+    explanation: "Teyyam is a ritual art of northern Kerala."
+  - id: 5e350000-0250-4000-8000-000000000185
+    topic_id: 8d95e14f-5d6c-74c7-8b5e-5bf7b8de6d40
+    difficulty: 2
+    stem: "Which Rajasthani folk performance uses string puppets?"
+    options:
+      - { id: a, text: "Chhau" }
+      - { id: b, text: "Bhavai" }
+      - { id: c, text: "Kathputli" }
+      - { id: d, text: "Lavani" }
+    correct: c
+    explanation: "Kathputli is Rajasthan's traditional string puppetry."
+  - id: 5e350000-0250-4000-8000-000000000186
+    topic_id: 8d95e14f-5d6c-74c7-8b5e-5bf7b8de6d40
+    difficulty: 2
+    stem: "The martial folk dance Chhau, in its Purulia, Seraikella and Mayurbhanj styles, belongs mainly to:"
+    options:
+      - { id: a, text: "Kerala" }
+      - { id: b, text: "Odisha, Jharkhand and West Bengal" }
+      - { id: c, text: "Punjab" }
+      - { id: d, text: "Gujarat" }
+    correct: b
+    explanation: "Chhau is a martial folk dance of eastern India."
+  - id: 5e350000-0250-4000-8000-000000000187
+    topic_id: 8d95e14f-5d6c-74c7-8b5e-5bf7b8de6d40
+    difficulty: 3
+    stem: "Tholpavakoothu is:"
+    options:
+      - { id: a, text: "Shadow puppetry of Kerala" }
+      - { id: b, text: "A harvest festival" }
+      - { id: c, text: "A boat race" }
+      - { id: d, text: "A food" }
+    correct: a
+    explanation: "Tholpavakoothu uses leather shadow puppets in Kerala temples."
+  - id: 5e350000-0250-4000-8000-000000000188
+    topic_id: 8d95e14f-5d6c-74c7-8b5e-5bf7b8de6d40
+    difficulty: 3
+    stem: "Warli art is a tribal painting from:"
+    options:
+      - { id: a, text: "Bihar" }
+      - { id: b, text: "Kerala" }
+      - { id: c, text: "Punjab" }
+      - { id: d, text: "Maharashtra" }
+    correct: d
+    explanation: "Warli paintings come from the Warli tribe of Maharashtra."
+  - id: 5e350000-0250-4000-8000-000000000189
+    topic_id: 8d95e14f-5d6c-74c7-8b5e-5bf7b8de6d40
+    difficulty: 4
+    stem: "Madhubani painting originates in:"
+    options:
+      - { id: a, text: "Rajasthan" }
+      - { id: b, text: "Gujarat" }
+      - { id: c, text: "Mithila region of Bihar" }
+      - { id: d, text: "Andhra Pradesh" }
+    correct: c
+    explanation: "Madhubani painting comes from the Mithila region of Bihar."
+  - id: 5e350000-0250-4000-8000-000000000190
+    topic_id: 8d95e14f-5d6c-74c7-8b5e-5bf7b8de6d40
+    difficulty: 4
+    stem: "Terukkoothu is a folk theatre form of:"
+    options:
+      - { id: a, text: "Punjab" }
+      - { id: b, text: "Tamil Nadu" }
+      - { id: c, text: "Assam" }
+      - { id: d, text: "Goa" }
+    correct: b
+    explanation: "Terukkoothu is a street theatre form of Tamil Nadu."
+  - id: 5e350000-0250-4000-8000-000000000191
+    topic_id: f92a926f-a2a3-7c92-8953-011611a28002
+    difficulty: 1
+    stem: "Fieldwork in folklore means:"
+    options:
+      - { id: a, text: "Reading only" }
+      - { id: b, text: "Library cataloguing" }
+      - { id: c, text: "Programming" }
+      - { id: d, text: "Collecting data directly from communities" }
+    correct: d
+    explanation: "Fieldwork involves direct engagement with tradition bearers."
+  - id: 5e350000-0250-4000-8000-000000000192
+    topic_id: f92a926f-a2a3-7c92-8953-011611a28002
+    difficulty: 1
+    stem: "An 'informant' is:"
+    options:
+      - { id: a, text: "A government spy" }
+      - { id: b, text: "A printer" }
+      - { id: c, text: "A person who shares traditions with the researcher" }
+      - { id: d, text: "A translator only" }
+    correct: c
+    explanation: "An informant (or consultant) provides cultural information."
+  - id: 5e350000-0250-4000-8000-000000000193
+    topic_id: f92a926f-a2a3-7c92-8953-011611a28002
+    difficulty: 1
+    stem: "Informed consent means:"
+    options:
+      - { id: a, text: "The researcher decides alone" }
+      - { id: b, text: "The participant agrees knowing the purpose" }
+      - { id: c, text: "Payment only" }
+      - { id: d, text: "Publication first" }
+    correct: b
+    explanation: "Informed consent requires clear explanation and voluntary agreement."
+  - id: 5e350000-0250-4000-8000-000000000194
+    topic_id: f92a926f-a2a3-7c92-8953-011611a28002
+    difficulty: 2
+    stem: "Participant observation was popularised by:"
+    options:
+      - { id: a, text: "Bronisław Malinowski" }
+      - { id: b, text: "Max Müller" }
+      - { id: c, text: "Vladimir Propp" }
+      - { id: d, text: "Elias Lönnrot" }
+    correct: a
+    explanation: "Malinowski's Trobriand fieldwork popularised participant observation."
+  - id: 5e350000-0250-4000-8000-000000000195
+    topic_id: f92a926f-a2a3-7c92-8953-011611a28002
+    difficulty: 2
+    stem: "Which tool captures performance for later study?"
+    options:
+      - { id: a, text: "Telescope" }
+      - { id: b, text: "Barometer" }
+      - { id: c, text: "Microscope" }
+      - { id: d, text: "Audio and video recording" }
+    correct: d
+    explanation: "Recording documents voice, gesture and context."
+  - id: 5e350000-0250-4000-8000-000000000196
+    topic_id: f92a926f-a2a3-7c92-8953-011611a28002
+    difficulty: 2
+    stem: "A 'fieldnote' should record:"
+    options:
+      - { id: a, text: "Only the title" }
+      - { id: b, text: "Only price" }
+      - { id: c, text: "Date, place, performer and context" }
+      - { id: d, text: "Only opinions" }
+    correct: c
+    explanation: "A fieldnote should record the date, place, performer and context, so that the item can be understood and checked later. Opinions alone are not enough."
+  - id: 5e350000-0250-4000-8000-000000000197
+    topic_id: f92a926f-a2a3-7c92-8953-011611a28002
+    difficulty: 3
+    stem: "Archives use 'metadata' to:"
+    options:
+      - { id: a, text: "Hide items" }
+      - { id: b, text: "Describe and retrieve recorded items" }
+      - { id: c, text: "Erase tapes" }
+      - { id: d, text: "Translate songs" }
+    correct: b
+    explanation: "Metadata records who, when and where for retrieval."
+  - id: 5e350000-0250-4000-8000-000000000198
+    topic_id: f92a926f-a2a3-7c92-8953-011611a28002
+    difficulty: 3
+    stem: "Research ethics require researchers to:"
+    options:
+      - { id: a, text: "Respect privacy and cultural sensitivity" }
+      - { id: b, text: "Share all secrets" }
+      - { id: c, text: "Ignore consent" }
+      - { id: d, text: "Hide purpose" }
+    correct: a
+    explanation: "Ethical fieldwork respects communities' rights."
+  - id: 5e350000-0250-4000-8000-000000000199
+    topic_id: f92a926f-a2a3-7c92-8953-011611a28002
+    difficulty: 4
+    stem: "The 'emic' perspective is:"
+    options:
+      - { id: a, text: "The outsider's view" }
+      - { id: b, text: "A statistical model" }
+      - { id: c, text: "An archive code" }
+      - { id: d, text: "The insider's view" }
+    correct: d
+    explanation: "Emic refers to the cultural insider's categories."
+  - id: 5e350000-0250-4000-8000-000000000200
+    topic_id: f92a926f-a2a3-7c92-8953-011611a28002
+    difficulty: 4
+    stem: "Digitisation of folklore archives raises concern about:"
+    options:
+      - { id: a, text: "Paper cost only" }
+      - { id: b, text: "Ink colour" }
+      - { id: c, text: "Ownership and access rights" }
+      - { id: d, text: "Shelf size only" }
+    correct: c
+    explanation: "Digital archives must address community rights and consent."
+  - id: 5e350000-0250-4000-8000-000000000201
+    topic_id: 616329c5-1c7f-70de-80df-4a90711bffbd
+    difficulty: 1
+    stem: "The Disaster Management Act in India was enacted in:"
+    options:
+      - { id: a, text: "2005" }
+      - { id: b, text: "1995" }
+      - { id: c, text: "2015" }
+      - { id: d, text: "1985" }
+    correct: a
+    explanation: "India's Disaster Management Act was passed in 2005."
+  - id: 5e350000-0250-4000-8000-000000000202
+    topic_id: 616329c5-1c7f-70de-80df-4a90711bffbd
+    difficulty: 1
+    stem: "A natural phenomenon becomes a disaster when it:"
+    options:
+      - { id: a, text: "Occurs in empty areas" }
+      - { id: b, text: "Is predicted" }
+      - { id: c, text: "Is small" }
+      - { id: d, text: "Causes major loss to vulnerable people" }
+    correct: d
+    explanation: "Disaster arises when hazards meet vulnerability."
+  - id: 5e350000-0250-4000-8000-000000000203
+    topic_id: 616329c5-1c7f-70de-80df-4a90711bffbd
+    difficulty: 1
+    stem: "Which is a natural hazard?"
+    options:
+      - { id: a, text: "Chemical leak" }
+      - { id: b, text: "Industrial fire" }
+      - { id: c, text: "Earthquake" }
+      - { id: d, text: "Nuclear accident" }
+    correct: c
+    explanation: "An earthquake is a natural hazard of geological origin. A chemical leak, industrial fire or nuclear accident is caused by human activity."
+  - id: 5e350000-0250-4000-8000-000000000204
+    topic_id: 616329c5-1c7f-70de-80df-4a90711bffbd
+    difficulty: 2
+    stem: "Risk is commonly expressed as:"
+    options:
+      - { id: a, text: "Cost only" }
+      - { id: b, text: "Hazard times vulnerability divided by capacity" }
+      - { id: c, text: "Hazard minus rain" }
+      - { id: d, text: "Population only" }
+    correct: b
+    explanation: "Risk increases with hazard and vulnerability and decreases with capacity."
+  - id: 5e350000-0250-4000-8000-000000000205
+    topic_id: 616329c5-1c7f-70de-80df-4a90711bffbd
+    difficulty: 2
+    stem: "Which phase comes before a disaster?"
+    options:
+      - { id: a, text: "Mitigation and preparedness" }
+      - { id: b, text: "Relief" }
+      - { id: c, text: "Rehabilitation" }
+      - { id: d, text: "Reconstruction" }
+    correct: a
+    explanation: "Mitigation and preparedness are pre-disaster phases."
+  - id: 5e350000-0250-4000-8000-000000000206
+    topic_id: 616329c5-1c7f-70de-80df-4a90711bffbd
+    difficulty: 2
+    stem: "Which is a man-made disaster?"
+    options:
+      - { id: a, text: "Cyclone" }
+      - { id: b, text: "Tsunami" }
+      - { id: c, text: "Drought" }
+      - { id: d, text: "Industrial gas leak" }
+    correct: d
+    explanation: "Gas leaks result from human or technological failure."
+  - id: 5e350000-0250-4000-8000-000000000207
+    topic_id: 616329c5-1c7f-70de-80df-4a90711bffbd
+    difficulty: 3
+    stem: "The disaster management cycle includes:"
+    options:
+      - { id: a, text: "Only response" }
+      - { id: b, text: "Only relief" }
+      - { id: c, text: "Prevention, preparedness, response, recovery" }
+      - { id: d, text: "Only insurance" }
+    correct: c
+    explanation: "The cycle spans before, during and after phases."
+  - id: 5e350000-0250-4000-8000-000000000208
+    topic_id: 616329c5-1c7f-70de-80df-4a90711bffbd
+    difficulty: 3
+    stem: "Vulnerability refers to:"
+    options:
+      - { id: a, text: "Strength of hazard" }
+      - { id: b, text: "Susceptibility to harm" }
+      - { id: c, text: "Amount of rain" }
+      - { id: d, text: "Policy list" }
+    correct: b
+    explanation: "Vulnerability is how exposed and fragile a community is."
+  - id: 5e350000-0250-4000-8000-000000000209
+    topic_id: 616329c5-1c7f-70de-80df-4a90711bffbd
+    difficulty: 4
+    stem: "Which is a slow-onset disaster?"
+    options:
+      - { id: a, text: "Drought" }
+      - { id: b, text: "Earthquake" }
+      - { id: c, text: "Flash flood" }
+      - { id: d, text: "Landslide" }
+    correct: a
+    explanation: "A drought develops gradually over a long period, so it is a slow-onset disaster. Earthquakes, flash floods and landslides strike suddenly."
+  - id: 5e350000-0250-4000-8000-000000000210
+    topic_id: 616329c5-1c7f-70de-80df-4a90711bffbd
+    difficulty: 4
+    stem: "Resilience is best defined as:"
+    options:
+      - { id: a, text: "Total immunity" }
+      - { id: b, text: "A relief cheque" }
+      - { id: c, text: "A warning bell" }
+      - { id: d, text: "Capacity to absorb shocks and recover" }
+    correct: d
+    explanation: "Resilience is the ability to withstand and recover."
+  - id: 5e350000-0250-4000-8000-000000000211
+    topic_id: 16ce8e52-8003-73e8-8158-da28e8f1409a
+    difficulty: 1
+    stem: "Which is a primary data source in disaster research?"
+    options:
+      - { id: a, text: "Textbook" }
+      - { id: b, text: "Household survey" }
+      - { id: c, text: "Newspaper archive" }
+      - { id: d, text: "Old report" }
+    correct: b
+    explanation: "Primary data are collected first-hand, and a household survey does this. Textbooks, archives and old reports are secondary sources."
+  - id: 5e350000-0250-4000-8000-000000000212
+    topic_id: 16ce8e52-8003-73e8-8158-da28e8f1409a
+    difficulty: 1
+    stem: "Which method uses structured questions to many people?"
+    options:
+      - { id: a, text: "Questionnaire survey" }
+      - { id: b, text: "Case study" }
+      - { id: c, text: "Ethnography only" }
+      - { id: d, text: "Lab test" }
+    correct: a
+    explanation: "A questionnaire survey puts the same structured questions to many people."
+  - id: 5e350000-0250-4000-8000-000000000213
+    topic_id: 16ce8e52-8003-73e8-8158-da28e8f1409a
+    difficulty: 1
+    stem: "In a disaster management research design, a hypothesis is:"
+    options:
+      - { id: a, text: "A final result" }
+      - { id: b, text: "A budget" }
+      - { id: c, text: "A report title" }
+      - { id: d, text: "A testable statement" }
+    correct: d
+    explanation: "A hypothesis is a tentative statement to test."
+  - id: 5e350000-0250-4000-8000-000000000214
+    topic_id: 16ce8e52-8003-73e8-8158-da28e8f1409a
+    difficulty: 2
+    stem: "Sampling means:"
+    options:
+      - { id: a, text: "Studying everyone" }
+      - { id: b, text: "Ignoring data" }
+      - { id: c, text: "Selecting a subset of the population" }
+      - { id: d, text: "Copying data" }
+    correct: c
+    explanation: "Sampling means selecting a subset of the population to study. A sample is meant to represent the population."
+  - id: 5e350000-0250-4000-8000-000000000215
+    topic_id: 16ce8e52-8003-73e8-8158-da28e8f1409a
+    difficulty: 2
+    stem: "Which sampling technique gives each unit equal chance?"
+    options:
+      - { id: a, text: "Purposive sampling" }
+      - { id: b, text: "Simple random sampling" }
+      - { id: c, text: "Snowball sampling" }
+      - { id: d, text: "Quota sampling" }
+    correct: b
+    explanation: "Random sampling gives equal probability."
+  - id: 5e350000-0250-4000-8000-000000000216
+    topic_id: 16ce8e52-8003-73e8-8158-da28e8f1409a
+    difficulty: 2
+    stem: "Qualitative research in disaster studies often uses:"
+    options:
+      - { id: a, text: "Interviews and focus groups" }
+      - { id: b, text: "Only numbers" }
+      - { id: c, text: "Satellite sensors only" }
+      - { id: d, text: "Statistics only" }
+    correct: a
+    explanation: "Qualitative methods explore experience and meaning."
+  - id: 5e350000-0250-4000-8000-000000000217
+    topic_id: 16ce8e52-8003-73e8-8158-da28e8f1409a
+    difficulty: 3
+    stem: "Triangulation means:"
+    options:
+      - { id: a, text: "Using three authors" }
+      - { id: b, text: "Dividing data" }
+      - { id: c, text: "Drawing triangles" }
+      - { id: d, text: "Using several methods or sources to confirm findings" }
+    correct: d
+    explanation: "Triangulation uses several methods or sources to confirm findings, which improves validity."
+  - id: 5e350000-0250-4000-8000-000000000218
+    topic_id: 16ce8e52-8003-73e8-8158-da28e8f1409a
+    difficulty: 3
+    stem: "A pilot study is:"
+    options:
+      - { id: a, text: "The final report" }
+      - { id: b, text: "A hazard map" }
+      - { id: c, text: "A small trial before the main study" }
+      - { id: d, text: "A government order" }
+    correct: c
+    explanation: "A pilot study is a small trial run before the main study, used to test the instruments and procedures."
+  - id: 5e350000-0250-4000-8000-000000000219
+    topic_id: 16ce8e52-8003-73e8-8158-da28e8f1409a
+    difficulty: 4
+    stem: "Participatory Rural Appraisal involves:"
+    options:
+      - { id: a, text: "Remote sensing only" }
+      - { id: b, text: "Communities in analysing their own situation" }
+      - { id: c, text: "Court orders" }
+      - { id: d, text: "Ignoring locals" }
+    correct: b
+    explanation: "PRA uses community participation tools such as maps and calendars."
+  - id: 5e350000-0250-4000-8000-000000000220
+    topic_id: 16ce8e52-8003-73e8-8158-da28e8f1409a
+    difficulty: 4
+    stem: "A 'vulnerability index' combines:"
+    options:
+      - { id: a, text: "Multiple indicators into a score" }
+      - { id: b, text: "Single rainfall value" }
+      - { id: c, text: "Court cases" }
+      - { id: d, text: "Printing cost" }
+    correct: a
+    explanation: "Indices combine indicators of exposure and capacity."
+  - id: 5e350000-0250-4000-8000-000000000221
+    topic_id: e4d7dd6d-f20e-7e61-8e76-8a84c505776b
+    difficulty: 1
+    stem: "The National Disaster Management Authority is headed by:"
+    options:
+      - { id: a, text: "The Chief Justice" }
+      - { id: b, text: "The Speaker" }
+      - { id: c, text: "The Prime Minister" }
+      - { id: d, text: "The Finance Secretary" }
+    correct: c
+    explanation: "The National Disaster Management Authority is chaired by the Prime Minister."
+  - id: 5e350000-0250-4000-8000-000000000222
+    topic_id: e4d7dd6d-f20e-7e61-8e76-8a84c505776b
+    difficulty: 1
+    stem: "State Disaster Management Authority is chaired by the:"
+    options:
+      - { id: a, text: "Governor" }
+      - { id: b, text: "Chief Minister" }
+      - { id: c, text: "Chief Secretary" }
+      - { id: d, text: "DGP" }
+    correct: b
+    explanation: "A State Disaster Management Authority is chaired by the state's Chief Minister."
+  - id: 5e350000-0250-4000-8000-000000000223
+    topic_id: e4d7dd6d-f20e-7e61-8e76-8a84c505776b
+    difficulty: 1
+    stem: "District Disaster Management Authority is chaired by:"
+    options:
+      - { id: a, text: "District Collector or Magistrate" }
+      - { id: b, text: "Police Chief" }
+      - { id: c, text: "Mayor" }
+      - { id: d, text: "Governor" }
+    correct: a
+    explanation: "The DDMA chair is the district collector or magistrate."
+  - id: 5e350000-0250-4000-8000-000000000224
+    topic_id: e4d7dd6d-f20e-7e61-8e76-8a84c505776b
+    difficulty: 2
+    stem: "The Sendai Framework covers the years:"
+    options:
+      - { id: a, text: "2005 to 2015" }
+      - { id: b, text: "1990 to 2000" }
+      - { id: c, text: "2030 to 2050" }
+      - { id: d, text: "2015 to 2030" }
+    correct: d
+    explanation: "Sendai Framework is the 2015 to 2030 global framework."
+  - id: 5e350000-0250-4000-8000-000000000225
+    topic_id: e4d7dd6d-f20e-7e61-8e76-8a84c505776b
+    difficulty: 2
+    stem: "The Hyogo Framework for Action covered:"
+    options:
+      - { id: a, text: "1990 to 2000" }
+      - { id: b, text: "2015 to 2030" }
+      - { id: c, text: "2005 to 2015" }
+      - { id: d, text: "2020 to 2030" }
+    correct: c
+    explanation: "The Hyogo Framework for Action ran from 2005 to 2015. The Sendai Framework succeeded it."
+  - id: 5e350000-0250-4000-8000-000000000226
+    topic_id: e4d7dd6d-f20e-7e61-8e76-8a84c505776b
+    difficulty: 2
+    stem: "National Disaster Response Force was created under:"
+    options:
+      - { id: a, text: "Indian Penal Code" }
+      - { id: b, text: "Disaster Management Act 2005" }
+      - { id: c, text: "Arms Act" }
+      - { id: d, text: "Forest Act" }
+    correct: b
+    explanation: "NDRF was constituted under the 2005 Act."
+  - id: 5e350000-0250-4000-8000-000000000227
+    topic_id: e4d7dd6d-f20e-7e61-8e76-8a84c505776b
+    difficulty: 3
+    stem: "The Yokohama Strategy was adopted in:"
+    options:
+      - { id: a, text: "1994" }
+      - { id: b, text: "2015" }
+      - { id: c, text: "2005" }
+      - { id: d, text: "1980" }
+    correct: a
+    explanation: "The Yokohama Strategy was adopted in 1994, at the first World Conference on Natural Disaster Reduction."
+  - id: 5e350000-0250-4000-8000-000000000228
+    topic_id: e4d7dd6d-f20e-7e61-8e76-8a84c505776b
+    difficulty: 3
+    stem: "Which ministry is the nodal ministry for disaster management in the Government of India?"
+    options:
+      - { id: a, text: "Ministry of Law" }
+      - { id: b, text: "Ministry of Culture" }
+      - { id: c, text: "Ministry of Sport" }
+      - { id: d, text: "Ministry of Home Affairs" }
+    correct: d
+    explanation: "The Ministry of Home Affairs is the nodal ministry for disaster management."
+  - id: 5e350000-0250-4000-8000-000000000229
+    topic_id: e4d7dd6d-f20e-7e61-8e76-8a84c505776b
+    difficulty: 4
+    stem: "The NDMA issues:"
+    options:
+      - { id: a, text: "Court verdicts" }
+      - { id: b, text: "Currency" }
+      - { id: c, text: "National disaster management guidelines" }
+      - { id: d, text: "Passports" }
+    correct: c
+    explanation: "NDMA issues guidelines for different hazards."
+  - id: 5e350000-0250-4000-8000-000000000230
+    topic_id: e4d7dd6d-f20e-7e61-8e76-8a84c505776b
+    difficulty: 4
+    stem: "The Sendai Framework has how many global targets?"
+    options:
+      - { id: a, text: "Two" }
+      - { id: b, text: "Seven" }
+      - { id: c, text: "Twelve" }
+      - { id: d, text: "Twenty" }
+    correct: b
+    explanation: "The Sendai Framework sets seven global targets."
+  - id: 5e350000-0250-4000-8000-000000000231
+    topic_id: 315bf205-0d57-7da9-8f24-56528c2e2e75
+    difficulty: 1
+    stem: "Unplanned urbanisation increases disaster risk because of:"
+    options:
+      - { id: a, text: "Fewer people" }
+      - { id: b, text: "Lower rainfall" }
+      - { id: c, text: "Fewer roads" }
+      - { id: d, text: "Dense settlement in hazard zones" }
+    correct: d
+    explanation: "Unplanned urbanisation puts dense settlement into hazard zones, which raises exposure and so disaster risk."
+  - id: 5e350000-0250-4000-8000-000000000232
+    topic_id: 315bf205-0d57-7da9-8f24-56528c2e2e75
+    difficulty: 1
+    stem: "Poverty increases vulnerability because:"
+    options:
+      - { id: a, text: "Poverty prevents hazards" }
+      - { id: b, text: "Wealth causes cyclones" }
+      - { id: c, text: "Resources to prepare and recover are limited" }
+      - { id: d, text: "Poor have more insurance" }
+    correct: c
+    explanation: "Poverty raises vulnerability because poor households have limited resources to prepare for a hazard and to recover from it."
+  - id: 5e350000-0250-4000-8000-000000000233
+    topic_id: 315bf205-0d57-7da9-8f24-56528c2e2e75
+    difficulty: 1
+    stem: "Which group is typically more vulnerable in disasters?"
+    options:
+      - { id: a, text: "Healthy adults only" }
+      - { id: b, text: "Elderly and disabled" }
+      - { id: c, text: "Emergency staff" }
+      - { id: d, text: "Engineers" }
+    correct: b
+    explanation: "The elderly and disabled are typically more vulnerable in disasters, as they find it harder to evacuate or protect themselves."
+  - id: 5e350000-0250-4000-8000-000000000234
+    topic_id: 315bf205-0d57-7da9-8f24-56528c2e2e75
+    difficulty: 2
+    stem: "Sustainable development aims to:"
+    options:
+      - { id: a, text: "Meet present needs without harming future generations" }
+      - { id: b, text: "Maximise profit only" }
+      - { id: c, text: "Ignore the environment" }
+      - { id: d, text: "Avoid planning" }
+    correct: a
+    explanation: "Sustainable development, as the Brundtland report defines it, meets present needs without harming the ability of future generations to meet theirs."
+  - id: 5e350000-0250-4000-8000-000000000235
+    topic_id: 315bf205-0d57-7da9-8f24-56528c2e2e75
+    difficulty: 2
+    stem: "Gender-sensitive disaster planning recognises:"
+    options:
+      - { id: a, text: "Only men" }
+      - { id: b, text: "Only children" }
+      - { id: c, text: "No differences" }
+      - { id: d, text: "Different needs and roles of women and men" }
+    correct: d
+    explanation: "Gender affects vulnerability and capacity."
+  - id: 5e350000-0250-4000-8000-000000000236
+    topic_id: 315bf205-0d57-7da9-8f24-56528c2e2e75
+    difficulty: 2
+    stem: "Building codes help to:"
+    options:
+      - { id: a, text: "Increase rainfall" }
+      - { id: b, text: "Prevent all earthquakes" }
+      - { id: c, text: "Reduce structural damage" }
+      - { id: d, text: "Increase poverty" }
+    correct: c
+    explanation: "Building codes set construction standards that reduce structural damage and building failure. They cannot prevent earthquakes."
+  - id: 5e350000-0250-4000-8000-000000000237
+    topic_id: 315bf205-0d57-7da9-8f24-56528c2e2e75
+    difficulty: 3
+    stem: "Deforestation upstream raises the risk of:"
+    options:
+      - { id: a, text: "Earthquakes" }
+      - { id: b, text: "Floods and landslides" }
+      - { id: c, text: "Volcanoes" }
+      - { id: d, text: "Eclipses" }
+    correct: b
+    explanation: "Deforestation upstream removes the cover that slows runoff, which raises the risk of floods and landslides."
+  - id: 5e350000-0250-4000-8000-000000000238
+    topic_id: 315bf205-0d57-7da9-8f24-56528c2e2e75
+    difficulty: 3
+    stem: "Informal settlements often lie in:"
+    options:
+      - { id: a, text: "Floodplains and slopes" }
+      - { id: b, text: "Secure hills only" }
+      - { id: c, text: "Planned zones" }
+      - { id: d, text: "Private estates" }
+    correct: a
+    explanation: "Poor households settle in marginal areas."
+  - id: 5e350000-0250-4000-8000-000000000239
+    topic_id: 315bf205-0d57-7da9-8f24-56528c2e2e75
+    difficulty: 4
+    stem: "'Build back better' means:"
+    options:
+      - { id: a, text: "Rebuilding same weaknesses" }
+      - { id: b, text: "Delaying rebuilding" }
+      - { id: c, text: "Moving everyone abroad" }
+      - { id: d, text: "Rebuilding in a way that reduces future risk" }
+    correct: d
+    explanation: "Build back better means rebuilding in a way that reduces future risk. It is a principle of the Sendai Framework."
+  - id: 5e350000-0250-4000-8000-000000000240
+    topic_id: 315bf205-0d57-7da9-8f24-56528c2e2e75
+    difficulty: 4
+    stem: "Dams can create which risk if poorly managed?"
+    options:
+      - { id: a, text: "Earthquake only" }
+      - { id: b, text: "Volcano" }
+      - { id: c, text: "Downstream flood" }
+      - { id: d, text: "Meteor" }
+    correct: c
+    explanation: "A poorly managed dam can release water suddenly and cause flooding downstream."
+  - id: 5e350000-0250-4000-8000-000000000241
+    topic_id: 99e8584b-441a-775e-85db-1d6b3e9c9c03
+    difficulty: 1
+    stem: "CBDRR stands for:"
+    options:
+      - { id: a, text: "Community Based Disaster Risk Reduction" }
+      - { id: b, text: "Central Bank Disaster Relief Report" }
+      - { id: c, text: "Civil Bureau Disaster Review Rule" }
+      - { id: d, text: "Common Bridge Defence Repair" }
+    correct: a
+    explanation: "CBDRR stands for Community Based Disaster Risk Reduction, an approach that places communities at the centre."
+  - id: 5e350000-0250-4000-8000-000000000242
+    topic_id: 99e8584b-441a-775e-85db-1d6b3e9c9c03
+    difficulty: 1
+    stem: "Community participation helps because:"
+    options:
+      - { id: a, text: "Experts are unnecessary" }
+      - { id: b, text: "Hazards disappear" }
+      - { id: c, text: "Costs vanish" }
+      - { id: d, text: "Locals know local hazards" }
+    correct: d
+    explanation: "Community participation helps because local people know their local hazards, which improves planning."
+  - id: 5e350000-0250-4000-8000-000000000243
+    topic_id: 99e8584b-441a-775e-85db-1d6b3e9c9c03
+    difficulty: 1
+    stem: "A community-level early warning is often:"
+    options:
+      - { id: a, text: "Satellite launch" }
+      - { id: b, text: "Court notice" }
+      - { id: c, text: "Siren or mobile alert" }
+      - { id: d, text: "Postal letter only" }
+    correct: c
+    explanation: "A community-level early warning is often a siren or a mobile alert, since these reach many people quickly."
+  - id: 5e350000-0250-4000-8000-000000000244
+    topic_id: 99e8584b-441a-775e-85db-1d6b3e9c9c03
+    difficulty: 2
+    stem: "Village disaster management committees:"
+    options:
+      - { id: a, text: "Replace the state" }
+      - { id: b, text: "Plan and coordinate local preparedness" }
+      - { id: c, text: "Collect tax" }
+      - { id: d, text: "Run elections" }
+    correct: b
+    explanation: "Village disaster management committees plan and coordinate preparedness locally. They support the state and do not replace it."
+  - id: 5e350000-0250-4000-8000-000000000245
+    topic_id: 99e8584b-441a-775e-85db-1d6b3e9c9c03
+    difficulty: 2
+    stem: "Mock drills are used to:"
+    options:
+      - { id: a, text: "Test preparedness" }
+      - { id: b, text: "Cause panic" }
+      - { id: c, text: "Cut budgets" }
+      - { id: d, text: "Close schools" }
+    correct: a
+    explanation: "Mock drills rehearse the response to a disaster, which tests how prepared people and agencies are."
+  - id: 5e350000-0250-4000-8000-000000000246
+    topic_id: 99e8584b-441a-775e-85db-1d6b3e9c9c03
+    difficulty: 2
+    stem: "Indigenous knowledge can help by:"
+    options:
+      - { id: a, text: "Replacing all science" }
+      - { id: b, text: "Ignoring risk" }
+      - { id: c, text: "Raising costs" }
+      - { id: d, text: "Providing traditional warning signs and coping" }
+    correct: d
+    explanation: "Traditional knowledge complements science."
+  - id: 5e350000-0250-4000-8000-000000000247
+    topic_id: 99e8584b-441a-775e-85db-1d6b3e9c9c03
+    difficulty: 3
+    stem: "Social capital in disasters refers to:"
+    options:
+      - { id: a, text: "Bank balance" }
+      - { id: b, text: "Land" }
+      - { id: c, text: "Networks and trust that aid recovery" }
+      - { id: d, text: "Gold" }
+    correct: c
+    explanation: "In disasters, social capital means the networks and trust within a community, and these help people recover."
+  - id: 5e350000-0250-4000-8000-000000000248
+    topic_id: 99e8584b-441a-775e-85db-1d6b3e9c9c03
+    difficulty: 3
+    stem: "Hazard mapping by communities is called:"
+    options:
+      - { id: a, text: "Satellite tasking" }
+      - { id: b, text: "Participatory mapping" }
+      - { id: c, text: "Court mapping" }
+      - { id: d, text: "Taxation" }
+    correct: b
+    explanation: "When local people map hazards, risks and resources themselves, it is called participatory mapping."
+  - id: 5e350000-0250-4000-8000-000000000249
+    topic_id: 99e8584b-441a-775e-85db-1d6b3e9c9c03
+    difficulty: 4
+    stem: "Capacity building includes:"
+    options:
+      - { id: a, text: "Training and resources" }
+      - { id: b, text: "Reducing staff" }
+      - { id: c, text: "Removing plans" }
+      - { id: d, text: "Ignoring practice" }
+    correct: a
+    explanation: "Capacity building strengthens ability to cope."
+  - id: 5e350000-0250-4000-8000-000000000250
+    topic_id: 99e8584b-441a-775e-85db-1d6b3e9c9c03
+    difficulty: 4
+    stem: "Which is a core principle of CBDRR?"
+    options:
+      - { id: a, text: "Top-down control only" }
+      - { id: b, text: "Secrecy" }
+      - { id: c, text: "Exclusion" }
+      - { id: d, text: "Ownership by the community" }
+    correct: d
+    explanation: "A core principle of CBDRR is ownership by the community. The community owns and runs the process."
+  - id: 5e350000-0250-4000-8000-000000000251
+    topic_id: b1676b59-40d7-700b-8077-0b6da4f44225
+    difficulty: 1
+    stem: "After floods, which disease risk rises?"
+    options:
+      - { id: a, text: "Rabies only" }
+      - { id: b, text: "Cholera" }
+      - { id: c, text: "Cataract" }
+      - { id: d, text: "Arthritis" }
+    correct: b
+    explanation: "After floods the risk of cholera rises, because contaminated water spreads it."
+  - id: 5e350000-0250-4000-8000-000000000252
+    topic_id: b1676b59-40d7-700b-8077-0b6da4f44225
+    difficulty: 1
+    stem: "Triage means:"
+    options:
+      - { id: a, text: "Sorting patients by urgency" }
+      - { id: b, text: "Billing" }
+      - { id: c, text: "Transport" }
+      - { id: d, text: "Cleaning" }
+    correct: a
+    explanation: "Triage means sorting patients by the urgency of their needs so that treatment is prioritised."
+  - id: 5e350000-0250-4000-8000-000000000253
+    topic_id: b1676b59-40d7-700b-8077-0b6da4f44225
+    difficulty: 1
+    stem: "First aid is:"
+    options:
+      - { id: a, text: "Surgery" }
+      - { id: b, text: "Drug trial" }
+      - { id: c, text: "A diet" }
+      - { id: d, text: "Immediate help before medical care" }
+    correct: d
+    explanation: "First aid is the immediate help given to a casualty before medical care arrives."
+  - id: 5e350000-0250-4000-8000-000000000254
+    topic_id: b1676b59-40d7-700b-8077-0b6da4f44225
+    difficulty: 2
+    stem: "Post-traumatic stress is a:"
+    options:
+      - { id: a, text: "Skin disease" }
+      - { id: b, text: "Vitamin lack" }
+      - { id: c, text: "Psychological response to trauma" }
+      - { id: d, text: "Bone fracture" }
+    correct: c
+    explanation: "Post-traumatic stress is a psychological response that can follow a traumatic event."
+  - id: 5e350000-0250-4000-8000-000000000255
+    topic_id: b1676b59-40d7-700b-8077-0b6da4f44225
+    difficulty: 2
+    stem: "Safe drinking water in emergencies can be ensured by:"
+    options:
+      - { id: a, text: "Adding salt" }
+      - { id: b, text: "Chlorination or boiling" }
+      - { id: c, text: "Freezing" }
+      - { id: d, text: "Stirring" }
+    correct: b
+    explanation: "Chlorination or boiling makes water safe in an emergency, since disinfection kills pathogens."
+  - id: 5e350000-0250-4000-8000-000000000256
+    topic_id: b1676b59-40d7-700b-8077-0b6da4f44225
+    difficulty: 2
+    stem: "Mass casualty management needs:"
+    options:
+      - { id: a, text: "Coordinated triage and transport" }
+      - { id: b, text: "Individual care only" }
+      - { id: c, text: "No plan" }
+      - { id: d, text: "Delay" }
+    correct: a
+    explanation: "Mass casualty management needs coordinated triage and transport, because individual care alone cannot cope with large numbers."
+  - id: 5e350000-0250-4000-8000-000000000257
+    topic_id: b1676b59-40d7-700b-8077-0b6da4f44225
+    difficulty: 3
+    stem: "Vector-borne disease after floods includes:"
+    options:
+      - { id: a, text: "Diabetes" }
+      - { id: b, text: "Asthma" }
+      - { id: c, text: "Cancer" }
+      - { id: d, text: "Malaria and dengue" }
+    correct: d
+    explanation: "Standing flood water breeds mosquitoes, so malaria and dengue are the vector-borne diseases to expect after floods."
+  - id: 5e350000-0250-4000-8000-000000000258
+    topic_id: b1676b59-40d7-700b-8077-0b6da4f44225
+    difficulty: 3
+    stem: "Psychosocial support aims to:"
+    options:
+      - { id: a, text: "Provide cash only" }
+      - { id: b, text: "Teach maths" }
+      - { id: c, text: "Help people cope emotionally" }
+      - { id: d, text: "Build roads" }
+    correct: c
+    explanation: "Psychosocial support helps people cope emotionally with the stress of a disaster and addresses mental health needs."
+  - id: 5e350000-0250-4000-8000-000000000259
+    topic_id: b1676b59-40d7-700b-8077-0b6da4f44225
+    difficulty: 4
+    stem: "Hospital safety index assesses:"
+    options:
+      - { id: a, text: "Staff salaries" }
+      - { id: b, text: "Structural and functional safety" }
+      - { id: c, text: "Menu" }
+      - { id: d, text: "Bed colour" }
+    correct: b
+    explanation: "The index evaluates preparedness of hospitals."
+  - id: 5e350000-0250-4000-8000-000000000260
+    topic_id: b1676b59-40d7-700b-8077-0b6da4f44225
+    difficulty: 4
+    stem: "During heat waves the most at risk are:"
+    options:
+      - { id: a, text: "Elderly and outdoor workers" }
+      - { id: b, text: "Office staff only" }
+      - { id: c, text: "Cyclists" }
+      - { id: d, text: "Pilots" }
+    correct: a
+    explanation: "During heat waves the elderly and outdoor workers are most at risk, because heat stress hits those who are most exposed."
+  - id: 5e350000-0250-4000-8000-000000000261
+    topic_id: aa9c5fb6-d5be-72b4-8151-550c677ebfe5
+    difficulty: 1
+    stem: "Greenhouse gases cause:"
+    options:
+      - { id: a, text: "Cooling" }
+      - { id: b, text: "Eclipse" }
+      - { id: c, text: "Global warming" }
+      - { id: d, text: "Earthquake" }
+    correct: c
+    explanation: "Greenhouse gases trap heat in the atmosphere, and this causes global warming."
+  - id: 5e350000-0250-4000-8000-000000000262
+    topic_id: aa9c5fb6-d5be-72b4-8151-550c677ebfe5
+    difficulty: 1
+    stem: "Rising sea level threatens:"
+    options:
+      - { id: a, text: "Deserts" }
+      - { id: b, text: "Coastal areas" }
+      - { id: c, text: "Mountains" }
+      - { id: d, text: "Plateaus" }
+    correct: b
+    explanation: "Rising sea level threatens coastal areas, since coastal zones are the ones exposed to flooding and erosion."
+  - id: 5e350000-0250-4000-8000-000000000263
+    topic_id: aa9c5fb6-d5be-72b4-8151-550c677ebfe5
+    difficulty: 1
+    stem: "Mangroves protect coasts by:"
+    options:
+      - { id: a, text: "Reducing wave energy" }
+      - { id: b, text: "Causing storms" }
+      - { id: c, text: "Raising tides" }
+      - { id: d, text: "Blocking rain" }
+    correct: a
+    explanation: "Mangroves protect coasts by reducing wave energy, which acts as a buffer against waves and storm surge."
+  - id: 5e350000-0250-4000-8000-000000000264
+    topic_id: aa9c5fb6-d5be-72b4-8151-550c677ebfe5
+    difficulty: 2
+    stem: "The Intergovernmental Panel on Climate Change assesses:"
+    options:
+      - { id: a, text: "Disaster law" }
+      - { id: b, text: "Sports" }
+      - { id: c, text: "Trade" }
+      - { id: d, text: "Climate science" }
+    correct: d
+    explanation: "The Intergovernmental Panel on Climate Change provides scientific assessments of climate science."
+  - id: 5e350000-0250-4000-8000-000000000265
+    topic_id: aa9c5fb6-d5be-72b4-8151-550c677ebfe5
+    difficulty: 2
+    stem: "Ecosystem-based disaster risk reduction uses:"
+    options:
+      - { id: a, text: "Concrete only" }
+      - { id: b, text: "Fences only" }
+      - { id: c, text: "Natural systems such as wetlands" }
+      - { id: d, text: "Cranes" }
+    correct: c
+    explanation: "Ecosystem-based disaster risk reduction uses natural systems such as wetlands and mangroves to reduce hazards."
+  - id: 5e350000-0250-4000-8000-000000000266
+    topic_id: aa9c5fb6-d5be-72b4-8151-550c677ebfe5
+    difficulty: 2
+    stem: "Climate change adaptation means:"
+    options:
+      - { id: a, text: "Stopping all emissions" }
+      - { id: b, text: "Adjusting to current or expected climate" }
+      - { id: c, text: "Ignoring climate" }
+      - { id: d, text: "Moving planets" }
+    correct: b
+    explanation: "Climate change adaptation means adjusting to the current or expected climate so as to reduce harm."
+  - id: 5e350000-0250-4000-8000-000000000267
+    topic_id: aa9c5fb6-d5be-72b4-8151-550c677ebfe5
+    difficulty: 3
+    stem: "Which gas is the main greenhouse contributor from fossil fuels?"
+    options:
+      - { id: a, text: "Carbon dioxide" }
+      - { id: b, text: "Oxygen" }
+      - { id: c, text: "Nitrogen" }
+      - { id: d, text: "Helium" }
+    correct: a
+    explanation: "CO2 is the main anthropogenic greenhouse gas."
+  - id: 5e350000-0250-4000-8000-000000000268
+    topic_id: aa9c5fb6-d5be-72b4-8151-550c677ebfe5
+    difficulty: 3
+    stem: "Glacial Lake Outburst Floods are linked to:"
+    options:
+      - { id: a, text: "Cyclones" }
+      - { id: b, text: "Earthquakes" }
+      - { id: c, text: "Drought" }
+      - { id: d, text: "Glacier melting" }
+    correct: d
+    explanation: "Glacial Lake Outburst Floods are linked to glacier melting, which forms unstable lakes that can burst."
+  - id: 5e350000-0250-4000-8000-000000000269
+    topic_id: aa9c5fb6-d5be-72b4-8151-550c677ebfe5
+    difficulty: 4
+    stem: "The Paris Agreement aims to limit warming to well below:"
+    options:
+      - { id: a, text: "10 degrees" }
+      - { id: b, text: "5 degrees" }
+      - { id: c, text: "2 degrees Celsius" }
+      - { id: d, text: "0.1 degrees" }
+    correct: c
+    explanation: "The Paris Agreement target is well below 2 degrees above pre-industrial."
+  - id: 5e350000-0250-4000-8000-000000000270
+    topic_id: aa9c5fb6-d5be-72b4-8151-550c677ebfe5
+    difficulty: 4
+    stem: "Wetland loss increases:"
+    options:
+      - { id: a, text: "Earthquakes" }
+      - { id: b, text: "Flood risk" }
+      - { id: c, text: "Volcano" }
+      - { id: d, text: "Tides only" }
+    correct: b
+    explanation: "Wetlands absorb flood water, so their loss increases flood risk."
+  - id: 5e350000-0250-4000-8000-000000000271
+    topic_id: 7fefe55e-be45-743d-8e06-506c5434692a
+    difficulty: 1
+    stem: "GIS stands for:"
+    options:
+      - { id: a, text: "General Insurance Scheme" }
+      - { id: b, text: "Global Income Study" }
+      - { id: c, text: "Geological Index Series" }
+      - { id: d, text: "Geographic Information System" }
+    correct: d
+    explanation: "GIS stands for Geographic Information System, which stores and analyses spatial data."
+  - id: 5e350000-0250-4000-8000-000000000272
+    topic_id: 7fefe55e-be45-743d-8e06-506c5434692a
+    difficulty: 1
+    stem: "Remote sensing collects data:"
+    options:
+      - { id: a, text: "Only by touch" }
+      - { id: b, text: "By drilling" }
+      - { id: c, text: "Without physical contact" }
+      - { id: d, text: "By surveying with chains" }
+    correct: c
+    explanation: "Remote sensing collects data without physical contact, for example by satellite sensing from a distance."
+  - id: 5e350000-0250-4000-8000-000000000273
+    topic_id: 7fefe55e-be45-743d-8e06-506c5434692a
+    difficulty: 1
+    stem: "A satellite image is made of:"
+    options:
+      - { id: a, text: "Atoms" }
+      - { id: b, text: "Pixels" }
+      - { id: c, text: "Bricks" }
+      - { id: d, text: "Pipes" }
+    correct: b
+    explanation: "A digital satellite image is made up of pixels."
+  - id: 5e350000-0250-4000-8000-000000000274
+    topic_id: 7fefe55e-be45-743d-8e06-506c5434692a
+    difficulty: 2
+    stem: "ISRO's Earth observation series is:"
+    options:
+      - { id: a, text: "Resourcesat" }
+      - { id: b, text: "Chandrayaan" }
+      - { id: c, text: "Mangalyaan" }
+      - { id: d, text: "Gaganyaan" }
+    correct: a
+    explanation: "Resourcesat satellites observe Earth resources."
+  - id: 5e350000-0250-4000-8000-000000000275
+    topic_id: 7fefe55e-be45-743d-8e06-506c5434692a
+    difficulty: 2
+    stem: "Flood mapping benefits from which sensor?"
+    options:
+      - { id: a, text: "Thermometer" }
+      - { id: b, text: "Camera flash" }
+      - { id: c, text: "Compass" }
+      - { id: d, text: "Radar" }
+    correct: d
+    explanation: "Radar suits flood mapping because it can see through clouds, which are common during floods."
+  - id: 5e350000-0250-4000-8000-000000000276
+    topic_id: 7fefe55e-be45-743d-8e06-506c5434692a
+    difficulty: 2
+    stem: "A layer in GIS is:"
+    options:
+      - { id: a, text: "A building floor" }
+      - { id: b, text: "A rock layer only" }
+      - { id: c, text: "A thematic dataset" }
+      - { id: d, text: "A paint coat" }
+    correct: c
+    explanation: "A layer in GIS is a thematic dataset. GIS organises data into layers, such as roads or rivers."
+  - id: 5e350000-0250-4000-8000-000000000277
+    topic_id: 7fefe55e-be45-743d-8e06-506c5434692a
+    difficulty: 3
+    stem: "GPS provides:"
+    options:
+      - { id: a, text: "Rainfall" }
+      - { id: b, text: "Position" }
+      - { id: c, text: "Temperature" }
+      - { id: d, text: "Wind" }
+    correct: b
+    explanation: "GPS provides position, that is, location. It does not measure weather."
+  - id: 5e350000-0250-4000-8000-000000000278
+    topic_id: 7fefe55e-be45-743d-8e06-506c5434692a
+    difficulty: 3
+    stem: "Vector data represents features as:"
+    options:
+      - { id: a, text: "Points, lines and polygons" }
+      - { id: b, text: "Pixels only" }
+      - { id: c, text: "Photos" }
+      - { id: d, text: "Sounds" }
+    correct: a
+    explanation: "Vector data represents features as points, lines and polygons, and so stores geometry. Pixels belong to raster data."
+  - id: 5e350000-0250-4000-8000-000000000279
+    topic_id: 7fefe55e-be45-743d-8e06-506c5434692a
+    difficulty: 4
+    stem: "Digital Elevation Models are used for:"
+    options:
+      - { id: a, text: "Currency" }
+      - { id: b, text: "Court" }
+      - { id: c, text: "Languages" }
+      - { id: d, text: "Terrain and flood analysis" }
+    correct: d
+    explanation: "Digital Elevation Models represent ground elevation, so they are used for terrain and flood analysis."
+  - id: 5e350000-0250-4000-8000-000000000280
+    topic_id: 7fefe55e-be45-743d-8e06-506c5434692a
+    difficulty: 4
+    stem: "Spatial resolution refers to:"
+    options:
+      - { id: a, text: "Satellite price" }
+      - { id: b, text: "Orbit time" }
+      - { id: c, text: "Smallest feature detectable" }
+      - { id: d, text: "Colour" }
+    correct: c
+    explanation: "Spatial resolution is the smallest feature a sensor can detect, which relates to pixel size on the ground."
+  - id: 5e350000-0250-4000-8000-000000000281
+    topic_id: 8cb4ff7e-f16a-78b7-8d67-cce1aed64d1f
+    difficulty: 1
+    stem: "Which tool broadcasts alerts via phones?"
+    options:
+      - { id: a, text: "Cell broadcast SMS" }
+      - { id: b, text: "Postal mail" }
+      - { id: c, text: "Telegram" }
+      - { id: d, text: "Pigeon" }
+    correct: a
+    explanation: "Cell broadcast SMS sends alerts to all phones in an area at once."
+  - id: 5e350000-0250-4000-8000-000000000282
+    topic_id: 8cb4ff7e-f16a-78b7-8d67-cce1aed64d1f
+    difficulty: 1
+    stem: "Social media in disasters helps with:"
+    options:
+      - { id: a, text: "Preventing hazards" }
+      - { id: b, text: "Replacing roads" }
+      - { id: c, text: "Banking" }
+      - { id: d, text: "Information sharing" }
+    correct: d
+    explanation: "Social media helps in disasters by sharing information such as alerts and requests for help."
+  - id: 5e350000-0250-4000-8000-000000000283
+    topic_id: 8cb4ff7e-f16a-78b7-8d67-cce1aed64d1f
+    difficulty: 1
+    stem: "Early warning systems need:"
+    options:
+      - { id: a, text: "Only sirens" }
+      - { id: b, text: "Only maps" }
+      - { id: c, text: "Monitoring, forecast, communication" }
+      - { id: d, text: "Only cash" }
+    correct: c
+    explanation: "Early warning systems need monitoring, forecasting and communication, among other elements. Sirens or maps alone are not enough."
+  - id: 5e350000-0250-4000-8000-000000000284
+    topic_id: 8cb4ff7e-f16a-78b7-8d67-cce1aed64d1f
+    difficulty: 2
+    stem: "Which tech sends images from small flying devices?"
+    options:
+      - { id: a, text: "Telex" }
+      - { id: b, text: "Drone" }
+      - { id: c, text: "Dial-up" }
+      - { id: d, text: "Fax" }
+    correct: b
+    explanation: "A drone is a small flying device that sends back images, and it is used to survey damage."
+  - id: 5e350000-0250-4000-8000-000000000285
+    topic_id: 8cb4ff7e-f16a-78b7-8d67-cce1aed64d1f
+    difficulty: 2
+    stem: "IoT sensors in rivers measure:"
+    options:
+      - { id: a, text: "Water level" }
+      - { id: b, text: "Language" }
+      - { id: c, text: "Prices" }
+      - { id: d, text: "Votes" }
+    correct: a
+    explanation: "IoT sensors in rivers measure the water level and send the gauge data on."
+  - id: 5e350000-0250-4000-8000-000000000286
+    topic_id: 8cb4ff7e-f16a-78b7-8d67-cce1aed64d1f
+    difficulty: 2
+    stem: "Artificial intelligence helps by:"
+    options:
+      - { id: a, text: "Replacing responders" }
+      - { id: b, text: "Making floods" }
+      - { id: c, text: "Stopping rain" }
+      - { id: d, text: "Analysing large datasets for prediction" }
+    correct: d
+    explanation: "Artificial intelligence can analyse large datasets to support prediction and forecasting. It supports responders and does not replace them."
+  - id: 5e350000-0250-4000-8000-000000000287
+    topic_id: 8cb4ff7e-f16a-78b7-8d67-cce1aed64d1f
+    difficulty: 3
+    stem: "Big data in disasters is used for:"
+    options:
+      - { id: a, text: "Printing" }
+      - { id: b, text: "Coins" }
+      - { id: c, text: "Pattern analysis" }
+      - { id: d, text: "Tickets" }
+    correct: c
+    explanation: "Big data in disasters is used for pattern analysis, since large datasets can inform decisions."
+  - id: 5e350000-0250-4000-8000-000000000288
+    topic_id: 8cb4ff7e-f16a-78b7-8d67-cce1aed64d1f
+    difficulty: 3
+    stem: "A Common Alerting Protocol is:"
+    options:
+      - { id: a, text: "A banknote" }
+      - { id: b, text: "A standard format for warnings" }
+      - { id: c, text: "A law" }
+      - { id: d, text: "A drill" }
+    correct: b
+    explanation: "The Common Alerting Protocol is a standard format for warning messages, so alerts can be shared across systems."
+  - id: 5e350000-0250-4000-8000-000000000289
+    topic_id: 8cb4ff7e-f16a-78b7-8d67-cce1aed64d1f
+    difficulty: 4
+    stem: "Crowdsourced mapping like OpenStreetMap aids:"
+    options:
+      - { id: a, text: "Rapid damage mapping" }
+      - { id: b, text: "Taxation" }
+      - { id: c, text: "Sports" }
+      - { id: d, text: "Elections" }
+    correct: a
+    explanation: "Crowdsourced mapping such as OpenStreetMap helps with rapid damage mapping, as volunteers map the affected areas."
+  - id: 5e350000-0250-4000-8000-000000000290
+    topic_id: 8cb4ff7e-f16a-78b7-8d67-cce1aed64d1f
+    difficulty: 4
+    stem: "Risk of ICT dependence in disasters:"
+    options:
+      - { id: a, text: "Too much rain" }
+      - { id: b, text: "More roads" }
+      - { id: c, text: "Cheaper food" }
+      - { id: d, text: "Power and network outages" }
+    correct: d
+    explanation: "A risk of depending on ICT in disasters is power and network outages, because infrastructure may fail."
+  - id: 5e350000-0250-4000-8000-000000000291
+    topic_id: 8e23805f-a343-76c7-8480-a18e2b0aae7d
+    difficulty: 1
+    stem: "Incident Command System provides:"
+    options:
+      - { id: a, text: "A budget" }
+      - { id: b, text: "A standard command structure" }
+      - { id: c, text: "A law" }
+      - { id: d, text: "A map" }
+    correct: b
+    explanation: "The Incident Command System provides a standard command structure that organises the response."
+  - id: 5e350000-0250-4000-8000-000000000292
+    topic_id: 8e23805f-a343-76c7-8480-a18e2b0aae7d
+    difficulty: 1
+    stem: "The emergency number in India for all services is:"
+    options:
+      - { id: a, text: "112" }
+      - { id: b, text: "100 only" }
+      - { id: c, text: "108 only" }
+      - { id: d, text: "101 only" }
+    correct: a
+    explanation: "112 is the single emergency number in India for all services."
+  - id: 5e350000-0250-4000-8000-000000000293
+    topic_id: 8e23805f-a343-76c7-8480-a18e2b0aae7d
+    difficulty: 1
+    stem: "Search and rescue aims to:"
+    options:
+      - { id: a, text: "Build roads" }
+      - { id: b, text: "Survey land" }
+      - { id: c, text: "Collect tax" }
+      - { id: d, text: "Locate and save survivors" }
+    correct: d
+    explanation: "Search and rescue aims to locate and save survivors."
+  - id: 5e350000-0250-4000-8000-000000000294
+    topic_id: 8e23805f-a343-76c7-8480-a18e2b0aae7d
+    difficulty: 2
+    stem: "The golden hour refers to:"
+    options:
+      - { id: a, text: "Evening time" }
+      - { id: b, text: "A holiday" }
+      - { id: c, text: "Critical first period for treatment" }
+      - { id: d, text: "A sale" }
+    correct: c
+    explanation: "The golden hour is the critical first period after an injury, when early care greatly improves the chance of survival."
+  - id: 5e350000-0250-4000-8000-000000000295
+    topic_id: 8e23805f-a343-76c7-8480-a18e2b0aae7d
+    difficulty: 2
+    stem: "Emergency Operations Centre is:"
+    options:
+      - { id: a, text: "A bank" }
+      - { id: b, text: "Coordination hub for response" }
+      - { id: c, text: "A school" }
+      - { id: d, text: "A clinic only" }
+    correct: b
+    explanation: "An Emergency Operations Centre is the hub that coordinates response actions."
+  - id: 5e350000-0250-4000-8000-000000000296
+    topic_id: 8e23805f-a343-76c7-8480-a18e2b0aae7d
+    difficulty: 2
+    stem: "Relief camps should provide:"
+    options:
+      - { id: a, text: "Water, food, shelter, sanitation" }
+      - { id: b, text: "Entertainment only" }
+      - { id: c, text: "Weapons" }
+      - { id: d, text: "Lectures" }
+    correct: a
+    explanation: "Relief camps should first provide basic needs, namely water, food, shelter and sanitation."
+  - id: 5e350000-0250-4000-8000-000000000297
+    topic_id: 8e23805f-a343-76c7-8480-a18e2b0aae7d
+    difficulty: 3
+    stem: "The SPHERE standards cover:"
+    options:
+      - { id: a, text: "Sports" }
+      - { id: b, text: "Tax" }
+      - { id: c, text: "Maps" }
+      - { id: d, text: "Minimum humanitarian standards" }
+    correct: d
+    explanation: "The Sphere standards set minimum humanitarian standards for disaster response."
+  - id: 5e350000-0250-4000-8000-000000000298
+    topic_id: 8e23805f-a343-76c7-8480-a18e2b0aae7d
+    difficulty: 3
+    stem: "Damage and needs assessment is done:"
+    options:
+      - { id: a, text: "Years later" }
+      - { id: b, text: "Never" }
+      - { id: c, text: "Soon after the event" }
+      - { id: d, text: "Before the event only" }
+    correct: c
+    explanation: "A damage and needs assessment is done soon after the event, because it guides relief."
+  - id: 5e350000-0250-4000-8000-000000000299
+    topic_id: 8e23805f-a343-76c7-8480-a18e2b0aae7d
+    difficulty: 4
+    stem: "Rehabilitation differs from relief in that it:"
+    options:
+      - { id: a, text: "Gives first aid" }
+      - { id: b, text: "Restores longer-term livelihoods and services" }
+      - { id: c, text: "Warns people" }
+      - { id: d, text: "Stops hazards" }
+    correct: b
+    explanation: "Rehabilitation restores livelihoods and services over the medium to long term. Relief gives immediate help such as first aid."
+  - id: 5e350000-0250-4000-8000-000000000300
+    topic_id: 8e23805f-a343-76c7-8480-a18e2b0aae7d
+    difficulty: 4
+    stem: "Coordination among agencies prevents:"
+    options:
+      - { id: a, text: "Duplication and gaps" }
+      - { id: b, text: "Hazards" }
+      - { id: c, text: "Rain" }
+      - { id: d, text: "Warnings" }
+    correct: a
+    explanation: "Coordination among agencies prevents duplication of effort and gaps in coverage."

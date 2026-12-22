@@ -1,0 +1,1165 @@
+# R33 lit-check questions, batch 16. Original questions written for HeyMey. Shown as "practice set, not official".
+set: r33-batch-16
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R33 draft, in review), written from the official syllabus topic names."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-05
+  exam: tnpsc-group-1
+questions:
+  - id: 5e330000-0016-4000-8000-000000000001
+    topic_id: f1f07c06-73ca-7425-8fb2-b4a9b34ed73b
+    difficulty: 1
+    stem: "Which gas do green plants take in from the air for photosynthesis?"
+    options:
+      - { id: a, text: "Oxygen" }
+      - { id: b, text: "Carbon dioxide" }
+      - { id: c, text: "Nitrogen" }
+      - { id: d, text: "Hydrogen" }
+    correct: b
+    explanation: "Plants use carbon dioxide, water and sunlight to make food and release oxygen."
+  - id: 5e330000-0016-4000-8000-000000000002
+    topic_id: f1f07c06-73ca-7425-8fb2-b4a9b34ed73b
+    difficulty: 2
+    stem: "In a food chain, which organisms are the producers?"
+    options:
+      - { id: a, text: "Herbivores" }
+      - { id: b, text: "Carnivores" }
+      - { id: c, text: "Decomposers" }
+      - { id: d, text: "Green plants" }
+    correct: d
+    explanation: "Green plants make their own food by photosynthesis, so they form the first level of a food chain."
+  - id: 5e330000-0016-4000-8000-000000000003
+    topic_id: f1f07c06-73ca-7425-8fb2-b4a9b34ed73b
+    difficulty: 3
+    stem: "Which group of chemicals is mainly responsible for depleting the stratospheric ozone layer?"
+    options:
+      - { id: a, text: "Chlorofluorocarbons" }
+      - { id: b, text: "Carbon monoxide compounds" }
+      - { id: c, text: "Methane and ethane" }
+      - { id: d, text: "Sulphates" }
+    correct: a
+    explanation: "Chlorofluorocarbons release chlorine atoms in the stratosphere, which break down ozone molecules."
+  - id: 5e330000-0016-4000-8000-000000000004
+    topic_id: 23d69c82-0577-7a16-8026-f17fafe6a0f7
+    difficulty: 1
+    stem: "Where is the headquarters of the Indian Space Research Organisation (ISRO)?"
+    options:
+      - { id: a, text: "Chennai" }
+      - { id: b, text: "Hyderabad" }
+      - { id: c, text: "Bengaluru" }
+      - { id: d, text: "Thiruvananthapuram" }
+    correct: c
+    explanation: "ISRO's headquarters is in Bengaluru, Karnataka."
+  - id: 5e330000-0016-4000-8000-000000000005
+    topic_id: 23d69c82-0577-7a16-8026-f17fafe6a0f7
+    difficulty: 2
+    stem: "Aditya-L1, launched by ISRO in 2023, is a mission to study which body?"
+    options:
+      - { id: a, text: "The Sun" }
+      - { id: b, text: "Mars" }
+      - { id: c, text: "The Moon" }
+      - { id: d, text: "Venus" }
+    correct: a
+    explanation: "Aditya-L1 is India's first space-based solar observatory, placed near the Sun-Earth Lagrange point L1."
+  - id: 5e330000-0016-4000-8000-000000000006
+    topic_id: 23d69c82-0577-7a16-8026-f17fafe6a0f7
+    difficulty: 3
+    stem: "In August 2023, Chandrayaan-3 made a soft landing on the Moon in which region?"
+    options:
+      - { id: a, text: "Near the lunar equator" }
+      - { id: b, text: "On the far side centre" }
+      - { id: c, text: "Near the lunar north pole" }
+      - { id: d, text: "Near the lunar south pole" }
+    correct: d
+    explanation: "The Vikram lander touched down in the Moon's south polar region on 23 August 2023."
+  - id: 5e330000-0016-4000-8000-000000000007
+    topic_id: 63b993c6-704c-7e17-848d-790619a39e49
+    difficulty: 1
+    stem: "Which line of latitude passes almost through the middle of India?"
+    options:
+      - { id: a, text: "Equator" }
+      - { id: b, text: "Tropic of Capricorn" }
+      - { id: c, text: "Tropic of Cancer" }
+      - { id: d, text: "Arctic Circle" }
+    correct: c
+    explanation: "The Tropic of Cancer (23.5 degrees N) crosses eight Indian states and divides the country roughly in half."
+  - id: 5e330000-0016-4000-8000-000000000008
+    topic_id: 63b993c6-704c-7e17-848d-790619a39e49
+    difficulty: 2
+    stem: "The Bhagirathi, a headstream of the Ganga, rises from which glacier?"
+    options:
+      - { id: a, text: "Siachen" }
+      - { id: b, text: "Gangotri" }
+      - { id: c, text: "Zemu" }
+      - { id: d, text: "Pindari" }
+    correct: b
+    explanation: "The Bhagirathi emerges from the Gangotri glacier in Uttarakhand and joins the Alaknanda at Devprayag to form the Ganga."
+  - id: 5e330000-0016-4000-8000-000000000009
+    topic_id: 63b993c6-704c-7e17-848d-790619a39e49
+    difficulty: 3
+    stem: "Which pair of peninsular rivers flows westward into the Arabian Sea through rift valleys?"
+    options:
+      - { id: a, text: "Godavari and Krishna" }
+      - { id: b, text: "Mahanadi and Kaveri" }
+      - { id: c, text: "Narmada and Tapi" }
+      - { id: d, text: "Penna and Vaigai" }
+    correct: c
+    explanation: "Narmada and Tapi flow west along rift valleys and form estuaries instead of deltas."
+  - id: 5e330000-0016-4000-8000-000000000010
+    topic_id: c4aea1d3-b71c-7fe1-8265-0c83ad1cff9d
+    difficulty: 1
+    stem: "The southwest monsoon normally reaches the Indian mainland first in which state?"
+    options:
+      - { id: a, text: "Kerala" }
+      - { id: b, text: "Gujarat" }
+      - { id: c, text: "West Bengal" }
+      - { id: d, text: "Rajasthan" }
+    correct: a
+    explanation: "The monsoon normally sets in over Kerala around the first of June."
+  - id: 5e330000-0016-4000-8000-000000000011
+    topic_id: c4aea1d3-b71c-7fe1-8265-0c83ad1cff9d
+    difficulty: 2
+    stem: "Most of the rainfall on the Tamil Nadu coast comes from which season?"
+    options:
+      - { id: a, text: "Southwest monsoon (June to September)" }
+      - { id: b, text: "Northeast monsoon (October to December)" }
+      - { id: c, text: "Winter western disturbances" }
+      - { id: d, text: "Pre-monsoon mango showers" }
+    correct: b
+    explanation: "The retreating northeast monsoon brings the main rains to coastal Tamil Nadu, which lies in the rain shadow of the Western Ghats in summer."
+  - id: 5e330000-0016-4000-8000-000000000012
+    topic_id: c4aea1d3-b71c-7fe1-8265-0c83ad1cff9d
+    difficulty: 3
+    stem: "Winter rainfall in north-western India is mainly caused by which system?"
+    options:
+      - { id: a, text: "Western disturbances" }
+      - { id: b, text: "Loo winds" }
+      - { id: c, text: "Norwesters" }
+      - { id: d, text: "Tropical cyclones of the Bay of Bengal" }
+    correct: a
+    explanation: "Western disturbances are weather systems from the Mediterranean region that bring winter rain to the north-west."
+  - id: 5e330000-0016-4000-8000-000000000013
+    topic_id: 179389b3-dcfa-78ab-8613-029ccafc9079
+    difficulty: 1
+    stem: "Which river is often called the 'Dakshin Ganga' (Ganga of the South)?"
+    options:
+      - { id: a, text: "Kaveri" }
+      - { id: b, text: "Krishna" }
+      - { id: c, text: "Tungabhadra" }
+      - { id: d, text: "Godavari" }
+    correct: d
+    explanation: "The Godavari is the longest peninsular river and is known as the Dakshin Ganga."
+  - id: 5e330000-0016-4000-8000-000000000014
+    topic_id: 179389b3-dcfa-78ab-8613-029ccafc9079
+    difficulty: 2
+    stem: "The Hirakud Dam is built across which river?"
+    options:
+      - { id: a, text: "Mahanadi" }
+      - { id: b, text: "Damodar" }
+      - { id: c, text: "Krishna" }
+      - { id: d, text: "Sutlej" }
+    correct: a
+    explanation: "Hirakud Dam, in Odisha, is built on the Mahanadi."
+  - id: 5e330000-0016-4000-8000-000000000015
+    topic_id: 179389b3-dcfa-78ab-8613-029ccafc9079
+    difficulty: 3
+    stem: "Which of these is a left-bank tributary of the Ganga?"
+    options:
+      - { id: a, text: "Yamuna" }
+      - { id: b, text: "Son" }
+      - { id: c, text: "Kosi" }
+      - { id: d, text: "Chambal" }
+    correct: c
+    explanation: "The Kosi joins the Ganga from the left (north); the Yamuna and Son join from the right, and Chambal is a tributary of the Yamuna."
+  - id: 5e330000-0016-4000-8000-000000000016
+    topic_id: b4db0978-1bc1-71d7-85e1-6fdbc8b4bfe2
+    difficulty: 1
+    stem: "Which soil, also called regur, is best suited for growing cotton?"
+    options:
+      - { id: a, text: "Black soil" }
+      - { id: b, text: "Red soil" }
+      - { id: c, text: "Laterite soil" }
+      - { id: d, text: "Desert soil" }
+    correct: a
+    explanation: "Black soil holds moisture well and is rich in clay, so it is ideal for cotton."
+  - id: 5e330000-0016-4000-8000-000000000017
+    topic_id: b4db0978-1bc1-71d7-85e1-6fdbc8b4bfe2
+    difficulty: 2
+    stem: "Which is the most widespread soil group in India?"
+    options:
+      - { id: a, text: "Black soil" }
+      - { id: b, text: "Alluvial soil" }
+      - { id: c, text: "Red soil" }
+      - { id: d, text: "Peaty soil" }
+    correct: b
+    explanation: "Alluvial soil, deposited by rivers, covers the largest area of India, mainly in the northern plains."
+  - id: 5e330000-0016-4000-8000-000000000018
+    topic_id: b4db0978-1bc1-71d7-85e1-6fdbc8b4bfe2
+    difficulty: 3
+    stem: "The Jharia area in Jharkhand is best known for which mineral?"
+    options:
+      - { id: a, text: "Gold" }
+      - { id: b, text: "Bauxite" }
+      - { id: c, text: "Coking coal" }
+      - { id: d, text: "Mica" }
+    correct: c
+    explanation: "Jharia is India's best-known coking coal field."
+  - id: 5e330000-0016-4000-8000-000000000020
+    topic_id: c07e78e7-317e-7ca3-84f8-e1cdc90d08cd
+    difficulty: 2
+    stem: "The Golden Quadrilateral highway network connects which four metropolitan cities?"
+    options:
+      - { id: a, text: "Delhi, Mumbai, Chennai, Kolkata" }
+      - { id: b, text: "Delhi, Hyderabad, Bengaluru, Pune" }
+      - { id: c, text: "Mumbai, Ahmedabad, Jaipur, Lucknow" }
+      - { id: d, text: "Chennai, Kochi, Bengaluru, Hyderabad" }
+    correct: a
+    explanation: "The Golden Quadrilateral links Delhi, Mumbai, Chennai and Kolkata."
+  - id: 5e330000-0016-4000-8000-000000000021
+    topic_id: c07e78e7-317e-7ca3-84f8-e1cdc90d08cd
+    difficulty: 3
+    stem: "Which is the longest National Highway in India, running from Srinagar to Kanyakumari?"
+    options:
+      - { id: a, text: "NH 27" }
+      - { id: b, text: "NH 48" }
+      - { id: c, text: "NH 16" }
+      - { id: d, text: "NH 44" }
+    correct: d
+    explanation: "NH 44 runs from Srinagar in the north to Kanyakumari in the south and is the longest national highway."
+  - id: 5e330000-0016-4000-8000-000000000022
+    topic_id: d62b7202-d161-70b0-8488-5bb576a9945d
+    difficulty: 1
+    stem: "How often is the Census of India normally conducted?"
+    options:
+      - { id: a, text: "Every 5 years" }
+      - { id: b, text: "Every 10 years" }
+      - { id: c, text: "Every 15 years" }
+      - { id: d, text: "Every year" }
+    correct: b
+    explanation: "India conducts its Census once every ten years."
+  - id: 5e330000-0016-4000-8000-000000000023
+    topic_id: d62b7202-d161-70b0-8488-5bb576a9945d
+    difficulty: 2
+    stem: "The Toda tribe is found mainly in which hill region?"
+    options:
+      - { id: a, text: "Nilgiri hills" }
+      - { id: b, text: "Aravalli hills" }
+      - { id: c, text: "Garo hills" }
+      - { id: d, text: "Satpura range" }
+    correct: a
+    explanation: "The Todas are a pastoral tribe of the Nilgiri hills in Tamil Nadu."
+  - id: 5e330000-0016-4000-8000-000000000024
+    topic_id: d62b7202-d161-70b0-8488-5bb576a9945d
+    difficulty: 3
+    stem: "According to the 2011 Census, which State (not Union Territory) had the highest population density?"
+    options:
+      - { id: a, text: "Kerala" }
+      - { id: b, text: "Uttar Pradesh" }
+      - { id: c, text: "West Bengal" }
+      - { id: d, text: "Bihar" }
+    correct: d
+    explanation: "Bihar recorded about 1,106 persons per square kilometre in 2011, the highest among States."
+  - id: 5e330000-0016-4000-8000-000000000025
+    topic_id: 3c808d9c-76fa-7557-88d3-b5779afe070b
+    difficulty: 1
+    stem: "Which instrument records the waves produced by an earthquake?"
+    options:
+      - { id: a, text: "Barometer" }
+      - { id: b, text: "Anemometer" }
+      - { id: c, text: "Hygrometer" }
+      - { id: d, text: "Seismograph" }
+    correct: d
+    explanation: "A seismograph records ground motion caused by seismic waves."
+  - id: 5e330000-0016-4000-8000-000000000026
+    topic_id: 3c808d9c-76fa-7557-88d3-b5779afe070b
+    difficulty: 2
+    stem: "Which body is the apex disaster management authority at the national level under the Disaster Management Act, 2005?"
+    options:
+      - { id: a, text: "NITI Aayog" }
+      - { id: b, text: "National Disaster Management Authority" }
+      - { id: c, text: "Election Commission" }
+      - { id: d, text: "Finance Commission" }
+    correct: b
+    explanation: "The 2005 Act created the NDMA, headed by the Prime Minister, to lead national disaster management."
+  - id: 5e330000-0016-4000-8000-000000000027
+    topic_id: 3c808d9c-76fa-7557-88d3-b5779afe070b
+    difficulty: 3
+    stem: "The Paris Agreement on climate change was adopted at which Conference of the Parties?"
+    options:
+      - { id: a, text: "COP 3 (1997)" }
+      - { id: b, text: "COP 15 (2009)" }
+      - { id: c, text: "COP 21 (2015)" }
+      - { id: d, text: "COP 26 (2021)" }
+    correct: c
+    explanation: "The Paris Agreement was adopted at COP 21 in Paris in December 2015."
+  - id: 5e330000-0016-4000-8000-000000000028
+    topic_id: 74a093c8-9cd4-78c3-8737-033ca6f89598
+    difficulty: 1
+    stem: "Chilika, the large brackish water lagoon, is in which state?"
+    options:
+      - { id: a, text: "Odisha" }
+      - { id: b, text: "Kerala" }
+      - { id: c, text: "Tamil Nadu" }
+      - { id: d, text: "Gujarat" }
+    correct: a
+    explanation: "Chilika Lake lies on the coast of Odisha."
+  - id: 5e330000-0016-4000-8000-000000000030
+    topic_id: 74a093c8-9cd4-78c3-8737-033ca6f89598
+    difficulty: 3
+    stem: "Which is the highest peak of the Western Ghats?"
+    options:
+      - { id: a, text: "Doddabetta" }
+      - { id: b, text: "Mahendragiri" }
+      - { id: c, text: "Anamudi" }
+      - { id: d, text: "Mount Abu" }
+    correct: c
+    explanation: "Anamudi in Kerala, at about 2,695 m, is the highest peak of the Western Ghats and of peninsular India."
+  - id: 5e330000-0016-4000-8000-000000000031
+    topic_id: a0f967b8-37cf-7c68-82f6-56a5dc94082b
+    difficulty: 1
+    stem: "The Great Bath is a famous structure of which Indus Valley city?"
+    options:
+      - { id: a, text: "Lothal" }
+      - { id: b, text: "Mohenjo-daro" }
+      - { id: c, text: "Kalibangan" }
+      - { id: d, text: "Dholavira" }
+    correct: b
+    explanation: "The Great Bath was found at Mohenjo-daro."
+  - id: 5e330000-0016-4000-8000-000000000032
+    topic_id: a0f967b8-37cf-7c68-82f6-56a5dc94082b
+    difficulty: 2
+    stem: "Who founded the Mughal Empire in India after winning the First Battle of Panipat in 1526?"
+    options:
+      - { id: a, text: "Akbar" }
+      - { id: b, text: "Humayun" }
+      - { id: c, text: "Sher Shah Suri" }
+      - { id: d, text: "Babur" }
+    correct: d
+    explanation: "Babur defeated Ibrahim Lodi at Panipat in 1526 and began Mughal rule."
+  - id: 5e330000-0016-4000-8000-000000000033
+    topic_id: a0f967b8-37cf-7c68-82f6-56a5dc94082b
+    difficulty: 3
+    stem: "Which Vijayanagara emperor is traditionally credited with writing the Telugu work Amuktamalyada?"
+    options:
+      - { id: a, text: "Krishnadevaraya" }
+      - { id: b, text: "Harihara I" }
+      - { id: c, text: "Bukka I" }
+      - { id: d, text: "Deva Raya II" }
+    correct: a
+    explanation: "Krishnadevaraya of the Tuluva dynasty wrote Amuktamalyada, a Telugu poem."
+  - id: 5e330000-0016-4000-8000-000000000034
+    topic_id: b26e323e-97b7-7d09-8ad6-ce4088a7be72
+    difficulty: 1
+    stem: "Which Mauryan emperor adopted the policy of Dhamma after the Kalinga war?"
+    options:
+      - { id: a, text: "Chandragupta Maurya" }
+      - { id: b, text: "Bindusara" }
+      - { id: c, text: "Ashoka" }
+      - { id: d, text: "Brihadratha" }
+    correct: c
+    explanation: "Ashoka was moved by the suffering of the Kalinga war and promoted Dhamma, a code of moral conduct."
+  - id: 5e330000-0016-4000-8000-000000000035
+    topic_id: b26e323e-97b7-7d09-8ad6-ce4088a7be72
+    difficulty: 2
+    stem: "Which philosophy is associated with the Bhakti saint Ramanuja?"
+    options:
+      - { id: a, text: "Advaita" }
+      - { id: b, text: "Dvaita" }
+      - { id: c, text: "Charvaka" }
+      - { id: d, text: "Vishishtadvaita" }
+    correct: d
+    explanation: "Ramanuja, born in Tamil Nadu, taught qualified non-dualism, called Vishishtadvaita."
+  - id: 5e330000-0016-4000-8000-000000000036
+    topic_id: b26e323e-97b7-7d09-8ad6-ce4088a7be72
+    difficulty: 3
+    stem: "The practice of sati was declared illegal in 1829 during the Governor-Generalship of whom?"
+    options:
+      - { id: a, text: "Lord William Bentinck" }
+      - { id: b, text: "Lord Dalhousie" }
+      - { id: c, text: "Lord Cornwallis" }
+      - { id: d, text: "Lord Curzon" }
+    correct: a
+    explanation: "Lord William Bentinck passed Regulation XVII in 1829, outlawing sati in British India."
+  - id: 5e330000-0016-4000-8000-000000000037
+    topic_id: 9d28b3fd-5561-7cdd-89ab-02f7e7a80346
+    difficulty: 1
+    stem: "The Revolt of 1857 began at which place?"
+    options:
+      - { id: a, text: "Kanpur" }
+      - { id: b, text: "Lucknow" }
+      - { id: c, text: "Jhansi" }
+      - { id: d, text: "Meerut" }
+    correct: d
+    explanation: "Indian soldiers rose against the British at Meerut in May 1857, starting the revolt."
+  - id: 5e330000-0016-4000-8000-000000000038
+    topic_id: 9d28b3fd-5561-7cdd-89ab-02f7e7a80346
+    difficulty: 2
+    stem: "Who was the first president of the Indian National Congress, founded in 1885?"
+    options:
+      - { id: a, text: "Dadabhai Naoroji" }
+      - { id: b, text: "W. C. Bonnerjee" }
+      - { id: c, text: "Gopal Krishna Gokhale" }
+      - { id: d, text: "Surendranath Banerjee" }
+    correct: b
+    explanation: "W. C. Bonnerjee presided over the first session in Bombay in December 1885."
+  - id: 5e330000-0016-4000-8000-000000000039
+    topic_id: 9d28b3fd-5561-7cdd-89ab-02f7e7a80346
+    difficulty: 3
+    stem: "The Vellore Mutiny, an early uprising of Indian soldiers against the East India Company, took place in which year?"
+    options:
+      - { id: a, text: "1757" }
+      - { id: b, text: "1806" }
+      - { id: c, text: "1857" }
+      - { id: d, text: "1885" }
+    correct: b
+    explanation: "Sepoys at Vellore Fort rose in July 1806, over fifty years before the Revolt of 1857."
+  - id: 5e330000-0016-4000-8000-000000000040
+    topic_id: f106c008-1db5-78da-80db-6577a5539042
+    difficulty: 1
+    stem: "Which slogan did Mahatma Gandhi give during the Quit India Movement of 1942?"
+    options:
+      - { id: a, text: "Jai Hind" }
+      - { id: b, text: "Inquilab Zindabad" }
+      - { id: c, text: "Do or Die" }
+      - { id: d, text: "Delhi Chalo" }
+    correct: c
+    explanation: "Gandhi called on Indians to 'Do or Die' in his Quit India speech in Bombay in August 1942."
+  - id: 5e330000-0016-4000-8000-000000000041
+    topic_id: f106c008-1db5-78da-80db-6577a5539042
+    difficulty: 2
+    stem: "Who presided over the 1929 Lahore session of the Congress, which declared Purna Swaraj as its goal?"
+    options:
+      - { id: a, text: "Subhas Chandra Bose" }
+      - { id: b, text: "Motilal Nehru" }
+      - { id: c, text: "Sardar Patel" }
+      - { id: d, text: "Jawaharlal Nehru" }
+    correct: d
+    explanation: "Jawaharlal Nehru presided at Lahore in 1929, where complete independence was declared the goal."
+  - id: 5e330000-0016-4000-8000-000000000042
+    topic_id: f106c008-1db5-78da-80db-6577a5539042
+    difficulty: 3
+    stem: "Which two leaders founded the Swaraj Party in 1923?"
+    options:
+      - { id: a, text: "C. R. Das and Motilal Nehru" }
+      - { id: b, text: "Gandhi and Nehru" }
+      - { id: c, text: "Tilak and Gokhale" }
+      - { id: d, text: "Lajpat Rai and Bipin Chandra Pal" }
+    correct: a
+    explanation: "C. R. Das and Motilal Nehru formed the Swaraj Party to contest council elections and work within the legislatures."
+  - id: 5e330000-0016-4000-8000-000000000043
+    topic_id: 5154dc95-be08-70bd-8826-a3cf7605e748
+    difficulty: 1
+    stem: "The Champaran Satyagraha of 1917 was launched on behalf of farmers forced to grow which crop?"
+    options:
+      - { id: a, text: "Cotton" }
+      - { id: b, text: "Indigo" }
+      - { id: c, text: "Tea" }
+      - { id: d, text: "Opium" }
+    correct: b
+    explanation: "Gandhi led the Champaran farmers against the compulsory cultivation of indigo."
+  - id: 5e330000-0016-4000-8000-000000000044
+    topic_id: 5154dc95-be08-70bd-8826-a3cf7605e748
+    difficulty: 2
+    stem: "Which incident of 1922 led Gandhi to withdraw the Non-Cooperation Movement?"
+    options:
+      - { id: a, text: "Jallianwala Bagh massacre" }
+      - { id: b, text: "Chauri Chaura incident" }
+      - { id: c, text: "Kakori train robbery" }
+      - { id: d, text: "Simon Commission protest" }
+    correct: b
+    explanation: "A mob burned a police station at Chauri Chaura, and Gandhi called off the movement because of the violence."
+  - id: 5e330000-0016-4000-8000-000000000045
+    topic_id: 5154dc95-be08-70bd-8826-a3cf7605e748
+    difficulty: 3
+    stem: "Which 1947 Act of the British Parliament created the two dominions of India and Pakistan?"
+    options:
+      - { id: a, text: "Government of India Act" }
+      - { id: b, text: "Rowlatt Act" }
+      - { id: c, text: "Indian Independence Act" }
+      - { id: d, text: "Indian Councils Act" }
+    correct: c
+    explanation: "The Indian Independence Act, 1947, partitioned British India into India and Pakistan from 15 August 1947."
+  - id: 5e330000-0016-4000-8000-000000000046
+    topic_id: 8d40e864-308a-737e-8693-f5d2f513443a
+    difficulty: 1
+    stem: "Bharatanatyam, a classical dance form, originated in which state?"
+    options:
+      - { id: a, text: "Punjab" }
+      - { id: b, text: "Assam" }
+      - { id: c, text: "Manipur" }
+      - { id: d, text: "Tamil Nadu" }
+    correct: d
+    explanation: "Bharatanatyam developed in the temples of Tamil Nadu."
+  - id: 5e330000-0016-4000-8000-000000000048
+    topic_id: 8d40e864-308a-737e-8693-f5d2f513443a
+    difficulty: 3
+    stem: "Which Articles of the Constitution together guarantee the Right to Freedom of Religion?"
+    options:
+      - { id: a, text: "Articles 14 to 18" }
+      - { id: b, text: "Articles 19 to 22" }
+      - { id: c, text: "Articles 25 to 28" }
+      - { id: d, text: "Articles 29 and 30" }
+    correct: c
+    explanation: "Articles 25 to 28 protect the freedom to profess, practise and propagate religion."
+  - id: 5e330000-0016-4000-8000-000000000049
+    topic_id: 83c87ecb-2190-7b12-80ff-49fea01e3867
+    difficulty: 1
+    stem: "Who wrote 'Gitanjali', for which he received the Nobel Prize in Literature in 1913?"
+    options:
+      - { id: a, text: "Rabindranath Tagore" }
+      - { id: b, text: "Sarojini Naidu" }
+      - { id: c, text: "Premchand" }
+      - { id: d, text: "Subramania Bharati" }
+    correct: a
+    explanation: "Tagore was the first non-European to win the Nobel Prize in Literature."
+  - id: 5e330000-0016-4000-8000-000000000050
+    topic_id: 83c87ecb-2190-7b12-80ff-49fea01e3867
+    difficulty: 2
+    stem: "C. V. Raman won the Nobel Prize in Physics in 1930 for his work on what?"
+    options:
+      - { id: a, text: "Radioactivity" }
+      - { id: b, text: "Scattering of light" }
+      - { id: c, text: "Nuclear fission" }
+      - { id: d, text: "Quantum of energy" }
+    correct: b
+    explanation: "Raman discovered the effect, now called the Raman effect, in the scattering of light."
+  - id: 5e330000-0016-4000-8000-000000000051
+    topic_id: 83c87ecb-2190-7b12-80ff-49fea01e3867
+    difficulty: 3
+    stem: "The mathematician Srinivasa Ramanujan was born in which town of Tamil Nadu?"
+    options:
+      - { id: a, text: "Madurai" }
+      - { id: b, text: "Salem" }
+      - { id: c, text: "Erode" }
+      - { id: d, text: "Tirunelveli" }
+    correct: c
+    explanation: "Ramanujan was born in Erode in 1887 and later lived in Kumbakonam."
+  - id: 5e330000-0016-4000-8000-000000000052
+    topic_id: 895129f4-d1f0-79af-86f6-03e12b24adda
+    difficulty: 1
+    stem: "Which bird is the national bird of India?"
+    options:
+      - { id: a, text: "Peacock" }
+      - { id: b, text: "Sparrow" }
+      - { id: c, text: "Parrot" }
+      - { id: d, text: "Eagle" }
+    correct: a
+    explanation: "The Indian peacock was declared the national bird."
+  - id: 5e330000-0016-4000-8000-000000000053
+    topic_id: 895129f4-d1f0-79af-86f6-03e12b24adda
+    difficulty: 2
+    stem: "India's national emblem is adapted from the Lion Capital of Ashoka found at which place?"
+    options:
+      - { id: a, text: "Sanchi" }
+      - { id: b, text: "Bodh Gaya" }
+      - { id: c, text: "Sarnath" }
+      - { id: d, text: "Nalanda" }
+    correct: c
+    explanation: "The emblem is taken from the Ashokan pillar capital at Sarnath."
+  - id: 5e330000-0016-4000-8000-000000000054
+    topic_id: 895129f4-d1f0-79af-86f6-03e12b24adda
+    difficulty: 3
+    stem: "Who wrote the song 'Vande Mataram', which has the status of India's national song?"
+    options:
+      - { id: a, text: "Rabindranath Tagore" }
+      - { id: b, text: "Muhammad Iqbal" }
+      - { id: c, text: "Subramania Bharati" }
+      - { id: d, text: "Bankim Chandra Chatterjee" }
+    correct: d
+    explanation: "Bankim Chandra Chatterjee wrote it, and it appeared in his novel Anandamath."
+  - id: 5e330000-0016-4000-8000-000000000055
+    topic_id: 51099fc3-a76b-7cfb-881f-ca794a942b02
+    difficulty: 1
+    stem: "According to the Preamble, the Constitution derives its authority from whom?"
+    options:
+      - { id: a, text: "The President" }
+      - { id: b, text: "The Parliament" }
+      - { id: c, text: "The Supreme Court" }
+      - { id: d, text: "The people of India" }
+    correct: d
+    explanation: "The Preamble opens with 'We, the People of India', showing that authority rests with the people."
+  - id: 5e330000-0016-4000-8000-000000000058
+    topic_id: 92d629b6-1cdc-760b-8eb5-6b009d467a2d
+    difficulty: 1
+    stem: "Article 1 of the Constitution describes India as what?"
+    options:
+      - { id: a, text: "A federation of provinces" }
+      - { id: b, text: "A Union of States" }
+      - { id: c, text: "A confederation" }
+      - { id: d, text: "A unitary state" }
+    correct: b
+    explanation: "Article 1 says 'India, that is Bharat, shall be a Union of States'."
+  - id: 5e330000-0016-4000-8000-000000000059
+    topic_id: 92d629b6-1cdc-760b-8eb5-6b009d467a2d
+    difficulty: 2
+    stem: "Which Act of Parliament regulates the acquisition and loss of Indian citizenship?"
+    options:
+      - { id: a, text: "Citizenship Act, 1955" }
+      - { id: b, text: "Representation of the People Act, 1951" }
+      - { id: c, text: "Passport Act, 1967" }
+      - { id: d, text: "Foreigners Act, 1946" }
+    correct: a
+    explanation: "The Citizenship Act, 1955, sets out how citizenship is acquired and ended."
+  - id: 5e330000-0016-4000-8000-000000000060
+    topic_id: 92d629b6-1cdc-760b-8eb5-6b009d467a2d
+    difficulty: 3
+    stem: "Which Article empowers Parliament to make laws on the acquisition and termination of citizenship?"
+    options:
+      - { id: a, text: "Article 5" }
+      - { id: b, text: "Article 9" }
+      - { id: c, text: "Article 11" }
+      - { id: d, text: "Article 14" }
+    correct: c
+    explanation: "Article 11 gives Parliament power to regulate citizenship by law."
+  - id: 5e330000-0016-4000-8000-000000000061
+    topic_id: d0be41d2-3acd-727a-87c6-1027e7e707b8
+    difficulty: 1
+    stem: "In which Part of the Constitution are the Fundamental Rights placed?"
+    options:
+      - { id: a, text: "Part I" }
+      - { id: b, text: "Part III" }
+      - { id: c, text: "Part IV" }
+      - { id: d, text: "Part V" }
+    correct: b
+    explanation: "Fundamental Rights are in Part III, Articles 12 to 35."
+  - id: 5e330000-0016-4000-8000-000000000062
+    topic_id: d0be41d2-3acd-727a-87c6-1027e7e707b8
+    difficulty: 2
+    stem: "Article 21A provides the right to free and compulsory education for children of which age group?"
+    options:
+      - { id: a, text: "3 to 10 years" }
+      - { id: b, text: "6 to 14 years" }
+      - { id: c, text: "6 to 18 years" }
+      - { id: d, text: "5 to 16 years" }
+    correct: b
+    explanation: "The 86th Amendment inserted Article 21A for children aged 6 to 14."
+  - id: 5e330000-0016-4000-8000-000000000063
+    topic_id: d0be41d2-3acd-727a-87c6-1027e7e707b8
+    difficulty: 3
+    stem: "The Fundamental Duties are listed in which Article, added by the 42nd Amendment?"
+    options:
+      - { id: a, text: "Article 36" }
+      - { id: b, text: "Article 40" }
+      - { id: c, text: "Article 44" }
+      - { id: d, text: "Article 51A" }
+    correct: d
+    explanation: "Part IVA, containing Article 51A, was added in 1976 by the 42nd Amendment."
+  - id: 5e330000-0016-4000-8000-000000000065
+    topic_id: 9142f2fb-9c97-7236-84c3-a81b293b6576
+    difficulty: 2
+    stem: "Who appoints the Governor of a State?"
+    options:
+      - { id: a, text: "The Chief Minister" }
+      - { id: b, text: "The President" }
+      - { id: c, text: "The Chief Justice of India" }
+      - { id: d, text: "The Prime Minister alone" }
+    correct: b
+    explanation: "Under Article 155, the Governor is appointed by the President, on the advice of the Union government."
+  - id: 5e330000-0016-4000-8000-000000000066
+    topic_id: 9142f2fb-9c97-7236-84c3-a81b293b6576
+    difficulty: 3
+    stem: "What is the minimum age to be a member of the Rajya Sabha?"
+    options:
+      - { id: a, text: "25 years" }
+      - { id: b, text: "30 years" }
+      - { id: c, text: "35 years" }
+      - { id: d, text: "21 years" }
+    correct: b
+    explanation: "A member of the Rajya Sabha must be at least 30 years old, while 25 is the minimum for the Lok Sabha."
+  - id: 5e330000-0016-4000-8000-000000000068
+    topic_id: b417e4a4-15ff-72da-83c2-5b1674093cab
+    difficulty: 2
+    stem: "The 74th Constitutional Amendment deals with which institutions?"
+    options:
+      - { id: a, text: "Urban local bodies (municipalities)" }
+      - { id: b, text: "Cooperative societies" }
+      - { id: c, text: "State Public Service Commissions" }
+      - { id: d, text: "Village Panchayats" }
+    correct: a
+    explanation: "The 74th Amendment added Part IXA, giving constitutional status to municipalities."
+  - id: 5e330000-0016-4000-8000-000000000070
+    topic_id: c62e8472-0067-7f28-8722-3e6ad4a0eb3e
+    difficulty: 1
+    stem: "How many lists does the Seventh Schedule divide legislative subjects into?"
+    options:
+      - { id: a, text: "Two" }
+      - { id: b, text: "Three" }
+      - { id: c, text: "Four" }
+      - { id: d, text: "Five" }
+    correct: b
+    explanation: "The Union List, State List and Concurrent List make three lists."
+  - id: 5e330000-0016-4000-8000-000000000071
+    topic_id: c62e8472-0067-7f28-8722-3e6ad4a0eb3e
+    difficulty: 2
+    stem: "Which Commission, set up in 1983, examined Centre-State relations?"
+    options:
+      - { id: a, text: "Sarkaria Commission" }
+      - { id: b, text: "Mandal Commission" }
+      - { id: c, text: "Kothari Commission" }
+      - { id: d, text: "Shah Commission" }
+    correct: a
+    explanation: "The Sarkaria Commission reviewed the working of Centre-State relations and reported in 1988."
+  - id: 5e330000-0016-4000-8000-000000000072
+    topic_id: c62e8472-0067-7f28-8722-3e6ad4a0eb3e
+    difficulty: 3
+    stem: "Which Amendment moved 'Education' from the State List to the Concurrent List?"
+    options:
+      - { id: a, text: "7th Amendment" }
+      - { id: b, text: "24th Amendment" }
+      - { id: c, text: "73rd Amendment" }
+      - { id: d, text: "42nd Amendment" }
+    correct: d
+    explanation: "The 42nd Amendment of 1976 transferred education, along with a few other subjects, to the Concurrent List."
+  - id: 5e330000-0016-4000-8000-000000000073
+    topic_id: 023e572c-d6d0-7a55-8a75-99ec6acd4468
+    difficulty: 1
+    stem: "Which Article of the Constitution provides for the Election Commission of India?"
+    options:
+      - { id: a, text: "Article 280" }
+      - { id: b, text: "Article 312" }
+      - { id: c, text: "Article 324" }
+      - { id: d, text: "Article 356" }
+    correct: c
+    explanation: "Article 324 vests the superintendence and conduct of elections in the Election Commission."
+  - id: 5e330000-0016-4000-8000-000000000074
+    topic_id: 023e572c-d6d0-7a55-8a75-99ec6acd4468
+    difficulty: 2
+    stem: "Judges of the Supreme Court of India retire at what age?"
+    options:
+      - { id: a, text: "60 years" }
+      - { id: b, text: "62 years" }
+      - { id: c, text: "70 years" }
+      - { id: d, text: "65 years" }
+    correct: d
+    explanation: "A Supreme Court judge holds office until the age of 65."
+  - id: 5e330000-0016-4000-8000-000000000075
+    topic_id: 023e572c-d6d0-7a55-8a75-99ec6acd4468
+    difficulty: 3
+    stem: "Which Constitutional Amendment lowered the voting age from 21 to 18 years?"
+    options:
+      - { id: a, text: "61st Amendment" }
+      - { id: b, text: "44th Amendment" }
+      - { id: c, text: "52nd Amendment" }
+      - { id: d, text: "91st Amendment" }
+    correct: a
+    explanation: "The 61st Amendment, passed in 1988, reduced the voting age to 18."
+  - id: 5e330000-0016-4000-8000-000000000076
+    topic_id: a2fd8809-94e5-72c3-84d5-1881c84ef85a
+    difficulty: 1
+    stem: "In which year was the Lokpal and Lokayuktas Act passed?"
+    options:
+      - { id: a, text: "2005" }
+      - { id: b, text: "2013" }
+      - { id: c, text: "1988" }
+      - { id: d, text: "2019" }
+    correct: b
+    explanation: "Parliament passed the Lokpal and Lokayuktas Act in 2013."
+  - id: 5e330000-0016-4000-8000-000000000077
+    topic_id: a2fd8809-94e5-72c3-84d5-1881c84ef85a
+    difficulty: 2
+    stem: "Which law is the main Indian statute for punishing corruption by public servants?"
+    options:
+      - { id: a, text: "Right to Information Act, 2005" }
+      - { id: b, text: "Prevention of Corruption Act, 1988" }
+      - { id: c, text: "Companies Act, 2013" }
+      - { id: d, text: "Consumer Protection Act, 2019" }
+    correct: b
+    explanation: "The Prevention of Corruption Act, 1988, defines and punishes bribery and related offences by public servants."
+  - id: 5e330000-0016-4000-8000-000000000078
+    topic_id: a2fd8809-94e5-72c3-84d5-1881c84ef85a
+    difficulty: 3
+    stem: "Which state was the first to establish the institution of Lokayukta by law, in 1971?"
+    options:
+      - { id: a, text: "Tamil Nadu" }
+      - { id: b, text: "Kerala" }
+      - { id: c, text: "Karnataka" }
+      - { id: d, text: "Maharashtra" }
+    correct: d
+    explanation: "Maharashtra enacted the first Lokayukta law in 1971."
+  - id: 5e330000-0016-4000-8000-000000000079
+    topic_id: 5f394d06-4943-70a7-843a-b8f329ec8101
+    difficulty: 1
+    stem: "In which year was the Right to Information Act passed?"
+    options:
+      - { id: a, text: "2005" }
+      - { id: b, text: "1995" }
+      - { id: c, text: "2010" }
+      - { id: d, text: "2000" }
+    correct: a
+    explanation: "The Right to Information Act was passed by Parliament in 2005 and lets citizens ask public authorities for information. The other years do not match this law."
+  - id: 5e330000-0016-4000-8000-000000000080
+    topic_id: 5f394d06-4943-70a7-843a-b8f329ec8101
+    difficulty: 2
+    stem: "Which is the lowest tier of the consumer dispute redressal system under the Consumer Protection Act?"
+    options:
+      - { id: a, text: "National Commission" }
+      - { id: b, text: "State Commission" }
+      - { id: c, text: "District Commission" }
+      - { id: d, text: "Supreme Court" }
+    correct: c
+    explanation: "The system has three tiers, with the District Commission at the base."
+  - id: 5e330000-0016-4000-8000-000000000081
+    topic_id: 5f394d06-4943-70a7-843a-b8f329ec8101
+    difficulty: 3
+    stem: "Under the RTI Act, within how many days must a Public Information Officer normally reply to a request?"
+    options:
+      - { id: a, text: "7 days" }
+      - { id: b, text: "15 days" }
+      - { id: c, text: "60 days" }
+      - { id: d, text: "30 days" }
+    correct: d
+    explanation: "The normal time limit is 30 days, and 48 hours where life or liberty is involved."
+  - id: 5e330000-0016-4000-8000-000000000082
+    topic_id: 3c9936f0-a3e0-7490-8df6-5637f0f3a95e
+    difficulty: 1
+    stem: "Which body recognises political parties as national or State parties in India?"
+    options:
+      - { id: a, text: "Election Commission of India" }
+      - { id: b, text: "Supreme Court" }
+      - { id: c, text: "Parliament" }
+      - { id: d, text: "President of India" }
+    correct: a
+    explanation: "The Election Commission registers parties and grants them national or State status."
+  - id: 5e330000-0016-4000-8000-000000000083
+    topic_id: 3c9936f0-a3e0-7490-8df6-5637f0f3a95e
+    difficulty: 2
+    stem: "What type of party system does India follow?"
+    options:
+      - { id: a, text: "One-party system" }
+      - { id: b, text: "Two-party system" }
+      - { id: c, text: "Multi-party system" }
+      - { id: d, text: "No-party system" }
+    correct: c
+    explanation: "Many national and regional parties contest elections in India, so it has a multi-party system."
+  - id: 5e330000-0016-4000-8000-000000000084
+    topic_id: 3c9936f0-a3e0-7490-8df6-5637f0f3a95e
+    difficulty: 3
+    stem: "The anti-defection law was added to the Constitution as the Tenth Schedule by which Amendment?"
+    options:
+      - { id: a, text: "42nd Amendment" }
+      - { id: b, text: "73rd Amendment" }
+      - { id: c, text: "61st Amendment" }
+      - { id: d, text: "52nd Amendment" }
+    correct: d
+    explanation: "The 52nd Amendment of 1985 inserted the Tenth Schedule on disqualification for defection."
+  - id: 5e330000-0016-4000-8000-000000000085
+    topic_id: 7e88c8a3-1c3e-7df3-8daf-9fc275788d9d
+    difficulty: 1
+    stem: "Which body replaced the Planning Commission in 2015?"
+    options:
+      - { id: a, text: "Finance Commission" }
+      - { id: b, text: "NITI Aayog" }
+      - { id: c, text: "Reserve Bank of India" }
+      - { id: d, text: "SEBI" }
+    correct: b
+    explanation: "NITI Aayog was set up on 1 January 2015 in place of the Planning Commission."
+  - id: 5e330000-0016-4000-8000-000000000086
+    topic_id: 7e88c8a3-1c3e-7df3-8daf-9fc275788d9d
+    difficulty: 2
+    stem: "What type of economy does India have?"
+    options:
+      - { id: a, text: "Purely capitalist" }
+      - { id: b, text: "Purely socialist" }
+      - { id: c, text: "Traditional barter economy" }
+      - { id: d, text: "Mixed economy" }
+    correct: d
+    explanation: "Public and private sectors both operate in India, which makes it a mixed economy."
+  - id: 5e330000-0016-4000-8000-000000000087
+    topic_id: 7e88c8a3-1c3e-7df3-8daf-9fc275788d9d
+    difficulty: 3
+    stem: "The Second Five Year Plan (1956 to 61) stressed rapid industrialisation based on which model?"
+    options:
+      - { id: a, text: "Mahalanobis model" }
+      - { id: b, text: "Gadgil model" }
+      - { id: c, text: "Rolling plan model" }
+      - { id: d, text: "Gandhian model" }
+    correct: a
+    explanation: "P. C. Mahalanobis's model gave priority to heavy and capital goods industries."
+  - id: 5e330000-0016-4000-8000-000000000089
+    topic_id: 1dc960c3-6496-76d4-8551-748fb5cdf46f
+    difficulty: 2
+    stem: "On which date was the Goods and Services Tax (GST) rolled out in India?"
+    options:
+      - { id: a, text: "1 April 2016" }
+      - { id: b, text: "1 January 2018" }
+      - { id: c, text: "1 July 2017" }
+      - { id: d, text: "15 August 2016" }
+    correct: c
+    explanation: "GST was rolled out on 1 July 2017, replacing many earlier indirect taxes with a single tax structure. The other dates are not the roll-out date."
+  - id: 5e330000-0016-4000-8000-000000000090
+    topic_id: 1dc960c3-6496-76d4-8551-748fb5cdf46f
+    difficulty: 3
+    stem: "Which Article provides for the Finance Commission, appointed every five years?"
+    options:
+      - { id: a, text: "Article 280" }
+      - { id: b, text: "Article 148" }
+      - { id: c, text: "Article 266" }
+      - { id: d, text: "Article 324" }
+    correct: a
+    explanation: "Article 280 requires the President to constitute a Finance Commission every five years to recommend sharing of taxes."
+  - id: 5e330000-0016-4000-8000-000000000091
+    topic_id: 98a90092-1e17-75c2-8eba-d37fa4adf342
+    difficulty: 1
+    stem: "Agriculture belongs to which sector of the economy?"
+    options:
+      - { id: a, text: "Secondary sector" }
+      - { id: b, text: "Tertiary sector" }
+      - { id: c, text: "Primary sector" }
+      - { id: d, text: "Quaternary sector" }
+    correct: c
+    explanation: "Agriculture draws directly on natural resources, so it is a primary sector activity."
+  - id: 5e330000-0016-4000-8000-000000000093
+    topic_id: 98a90092-1e17-75c2-8eba-d37fa4adf342
+    difficulty: 3
+    stem: "Who is known as the father of the White Revolution (Operation Flood) in India?"
+    options:
+      - { id: a, text: "M. S. Swaminathan" }
+      - { id: b, text: "Norman Borlaug" }
+      - { id: c, text: "C. Subramaniam" }
+      - { id: d, text: "Verghese Kurien" }
+    correct: d
+    explanation: "Verghese Kurien led Operation Flood, which made India a leading milk producer."
+  - id: 5e330000-0016-4000-8000-000000000094
+    topic_id: a9e5f8bd-e8e7-7aed-8930-f1ba4940340d
+    difficulty: 1
+    stem: "How many days of guaranteed wage employment per rural household does MGNREGA promise in a year?"
+    options:
+      - { id: a, text: "50 days" }
+      - { id: b, text: "100 days" }
+      - { id: c, text: "150 days" }
+      - { id: d, text: "200 days" }
+    correct: b
+    explanation: "MGNREGA guarantees 100 days of unskilled wage work to each rural household that asks for it."
+  - id: 5e330000-0016-4000-8000-000000000095
+    topic_id: a9e5f8bd-e8e7-7aed-8930-f1ba4940340d
+    difficulty: 2
+    stem: "The Pradhan Mantri Jan Dhan Yojana, launched in 2014, mainly aims at what?"
+    options:
+      - { id: a, text: "Free housing" }
+      - { id: b, text: "Crop insurance" }
+      - { id: c, text: "Bank accounts for all households" }
+      - { id: d, text: "Rural road building" }
+    correct: c
+    explanation: "The scheme promotes financial inclusion by giving every household access to a bank account."
+  - id: 5e330000-0016-4000-8000-000000000096
+    topic_id: a9e5f8bd-e8e7-7aed-8930-f1ba4940340d
+    difficulty: 3
+    stem: "In which year did India begin the economic reforms of liberalisation, privatisation and globalisation?"
+    options:
+      - { id: a, text: "1951" }
+      - { id: b, text: "1969" }
+      - { id: c, text: "1980" }
+      - { id: d, text: "1991" }
+    correct: d
+    explanation: "The New Economic Policy of July 1991 started these reforms."
+  - id: 5e330000-0016-4000-8000-000000000097
+    topic_id: 6f3876cd-ed7c-72d8-87b7-ed6ec4fa5bd9
+    difficulty: 1
+    stem: "Which international body publishes the Human Development Index?"
+    options:
+      - { id: a, text: "World Bank" }
+      - { id: b, text: "IMF" }
+      - { id: c, text: "UNDP" }
+      - { id: d, text: "WTO" }
+    correct: c
+    explanation: "The United Nations Development Programme publishes the HDI."
+  - id: 5e330000-0016-4000-8000-000000000098
+    topic_id: 6f3876cd-ed7c-72d8-87b7-ed6ec4fa5bd9
+    difficulty: 2
+    stem: "Which of these is an indicator used in the Human Development Index?"
+    options:
+      - { id: a, text: "Annual rainfall" }
+      - { id: b, text: "Life expectancy at birth" }
+      - { id: c, text: "Forest cover" }
+      - { id: d, text: "Value of exports" }
+    correct: b
+    explanation: "The HDI combines health (life expectancy), education and income per person."
+  - id: 5e330000-0016-4000-8000-000000000099
+    topic_id: 6f3876cd-ed7c-72d8-87b7-ed6ec4fa5bd9
+    difficulty: 3
+    stem: "Which Indian State had the highest literacy rate in the 2011 Census?"
+    options:
+      - { id: a, text: "Tamil Nadu" }
+      - { id: b, text: "Kerala" }
+      - { id: c, text: "Maharashtra" }
+      - { id: d, text: "Goa" }
+    correct: b
+    explanation: "Kerala recorded a literacy rate of about 94 per cent in 2011, the highest among States."
+  - id: 5e330000-0016-4000-8000-000000000100
+    topic_id: fc6f0edb-081d-7705-8737-1089bbc845ec
+    difficulty: 1
+    stem: "Who founded the Self-Respect Movement in Tamil Nadu in 1925?"
+    options:
+      - { id: a, text: "E. V. Ramasamy (Periyar)" }
+      - { id: b, text: "C. N. Annadurai" }
+      - { id: c, text: "K. Kamaraj" }
+      - { id: d, text: "Rajaji" }
+    correct: a
+    explanation: "Periyar E. V. Ramasamy started the Self-Respect Movement to oppose caste discrimination."
+  - id: 5e330000-0016-4000-8000-000000000101
+    topic_id: fc6f0edb-081d-7705-8737-1089bbc845ec
+    difficulty: 2
+    stem: "The Vaikom Satyagraha of 1924 to 1925 was held for which cause?"
+    options:
+      - { id: a, text: "Opposing the salt tax" }
+      - { id: b, text: "Right of lower-caste people to use roads near a temple" }
+      - { id: c, text: "Workers' wages in textile mills" }
+      - { id: d, text: "Freedom for the press" }
+    correct: b
+    explanation: "The protest in Vaikom, Kerala, demanded that people of all castes be allowed to walk on the roads around the temple."
+  - id: 5e330000-0016-4000-8000-000000000102
+    topic_id: fc6f0edb-081d-7705-8737-1089bbc845ec
+    difficulty: 3
+    stem: "The Justice Party (South Indian Liberal Federation) was founded in 1916 by T. M. Nair and which other leader?"
+    options:
+      - { id: a, text: "P. Theagaraya Chetty" }
+      - { id: b, text: "V. O. Chidambaram Pillai" }
+      - { id: c, text: "Subramania Bharati" }
+      - { id: d, text: "S. Satyamurti" }
+    correct: a
+    explanation: "Sir P. Theagaraya Chetty and Dr T. M. Nair led the founding of the Justice Party in Madras."
+  - id: 5e330000-0016-4000-8000-000000000104
+    topic_id: ac10c205-6809-7e7d-8327-fb9c497a4362
+    difficulty: 2
+    stem: "Which Chief Minister of Tamil Nadu is credited with introducing the midday meal scheme in schools in the 1950s?"
+    options:
+      - { id: a, text: "Rajaji" }
+      - { id: b, text: "M. Bhaktavatsalam" }
+      - { id: c, text: "K. Kamaraj" }
+      - { id: d, text: "O. P. Ramaswamy Reddiar" }
+    correct: c
+    explanation: "Kamaraj brought in the midday meal scheme to improve school attendance among poor children."
+  - id: 5e330000-0016-4000-8000-000000000105
+    topic_id: ac10c205-6809-7e7d-8327-fb9c497a4362
+    difficulty: 3
+    stem: "Tamil Nadu's 69 per cent reservation law was placed in which Schedule of the Constitution to protect it from judicial review?"
+    options:
+      - { id: a, text: "Seventh Schedule" }
+      - { id: b, text: "Eighth Schedule" }
+      - { id: c, text: "Tenth Schedule" }
+      - { id: d, text: "Ninth Schedule" }
+    correct: d
+    explanation: "The 76th Amendment of 1994 put the Tamil Nadu reservation Act in the Ninth Schedule."
+  - id: 5e330000-0016-4000-8000-000000000106
+    topic_id: 9b872c74-575d-7bd5-8ac3-1545800a4d06
+    difficulty: 1
+    stem: "Which Tamil Nadu town is best known for knitwear exports?"
+    options:
+      - { id: a, text: "Tiruppur" }
+      - { id: b, text: "Sivakasi" }
+      - { id: c, text: "Karur" }
+      - { id: d, text: "Hosur" }
+    correct: a
+    explanation: "Tiruppur is the main knitwear and hosiery export centre of India."
+  - id: 5e330000-0016-4000-8000-000000000107
+    topic_id: 9b872c74-575d-7bd5-8ac3-1545800a4d06
+    difficulty: 2
+    stem: "Which Tamil Nadu city is called the 'Detroit of India' for its automobile industry?"
+    options:
+      - { id: a, text: "Madurai" }
+      - { id: b, text: "Chennai" }
+      - { id: c, text: "Salem" }
+      - { id: d, text: "Thanjavur" }
+    correct: b
+    explanation: "Chennai and its suburbs host many car and component plants."
+  - id: 5e330000-0016-4000-8000-000000000108
+    topic_id: 9b872c74-575d-7bd5-8ac3-1545800a4d06
+    difficulty: 3
+    stem: "Which Tamil Nadu city is called the 'Manchester of South India' for its textile mills?"
+    options:
+      - { id: a, text: "Tirunelveli" }
+      - { id: b, text: "Vellore" }
+      - { id: c, text: "Coimbatore" }
+      - { id: d, text: "Erode" }
+    correct: c
+    explanation: "Coimbatore has a long history of cotton spinning and textile mills."
+  - id: 5e330000-0016-4000-8000-000000000109
+    topic_id: d6d9d7e7-d156-7988-8242-6808388d658d
+    difficulty: 1
+    stem: "The fertile delta region of Tamil Nadu is formed by which river?"
+    options:
+      - { id: a, text: "Vaigai" }
+      - { id: b, text: "Kaveri" }
+      - { id: c, text: "Palar" }
+      - { id: d, text: "Tamirabarani" }
+    correct: b
+    explanation: "The Kaveri delta around Thanjavur is known as the rice bowl of Tamil Nadu."
+  - id: 5e330000-0016-4000-8000-000000000110
+    topic_id: d6d9d7e7-d156-7988-8242-6808388d658d
+    difficulty: 2
+    stem: "What is the highest peak in Tamil Nadu?"
+    options:
+      - { id: a, text: "Anamudi" }
+      - { id: b, text: "Mahendragiri" }
+      - { id: c, text: "Kodaikanal peak" }
+      - { id: d, text: "Doddabetta" }
+    correct: d
+    explanation: "Doddabetta in the Nilgiris, at about 2,637 m, is the highest peak in Tamil Nadu."
+  - id: 5e330000-0016-4000-8000-000000000111
+    topic_id: d6d9d7e7-d156-7988-8242-6808388d658d
+    difficulty: 3
+    stem: "About how long is the coastline of Tamil Nadu?"
+    options:
+      - { id: a, text: "About 576 km" }
+      - { id: b, text: "About 1,076 km" }
+      - { id: c, text: "About 1,576 km" }
+      - { id: d, text: "About 2,076 km" }
+    correct: b
+    explanation: "Tamil Nadu has a coastline of roughly 1,076 km, the second longest among Indian states after Gujarat."
+  - id: 5e330000-0016-4000-8000-000000000112
+    topic_id: 239f8f95-2831-7dd1-82be-882c1c059dc2
+    difficulty: 1
+    stem: "What does e-Governance mean?"
+    options:
+      - { id: a, text: "Using information and communication technology to deliver government services" }
+      - { id: b, text: "Governing only through elections" }
+      - { id: c, text: "Replacing all officials with machines" }
+      - { id: d, text: "Printing government forms" }
+    correct: a
+    explanation: "e-Governance uses ICT such as websites and apps to provide services and information to citizens."
+  - id: 5e330000-0016-4000-8000-000000000113
+    topic_id: 239f8f95-2831-7dd1-82be-882c1c059dc2
+    difficulty: 2
+    stem: "Which authority issues Aadhaar numbers?"
+    options:
+      - { id: a, text: "Election Commission" }
+      - { id: b, text: "Reserve Bank of India" }
+      - { id: c, text: "Unique Identification Authority of India" }
+      - { id: d, text: "India Post" }
+    correct: c
+    explanation: "UIDAI issues the 12-digit Aadhaar number."
+  - id: 5e330000-0016-4000-8000-000000000114
+    topic_id: 239f8f95-2831-7dd1-82be-882c1c059dc2
+    difficulty: 3
+    stem: "In which year was the Digital India programme launched?"
+    options:
+      - { id: a, text: "2005" }
+      - { id: b, text: "2010" }
+      - { id: c, text: "2013" }
+      - { id: d, text: "2015" }
+    correct: d
+    explanation: "Digital India was launched on 1 July 2015."
+  - id: 5e330000-0016-4000-8000-000000000116
+    topic_id: 4dce8eb9-d2e9-7d92-8863-2a9ebbc560a3
+    difficulty: 2
+    stem: "Who is the author of the Tamil epic Silappatikaram?"
+    options:
+      - { id: a, text: "Thiruvalluvar" }
+      - { id: b, text: "Kamban" }
+      - { id: c, text: "Ilango Adigal" }
+      - { id: d, text: "Auvaiyar" }
+    correct: c
+    explanation: "Silappatikaram is traditionally ascribed to the Chera prince-turned-monk Ilango Adigal."
+  - id: 5e330000-0016-4000-8000-000000000117
+    topic_id: 4dce8eb9-d2e9-7d92-8863-2a9ebbc560a3
+    difficulty: 3
+    stem: "The archaeological site of Keezhadi, known for finds of the Sangam age, is in which district of Tamil Nadu?"
+    options:
+      - { id: a, text: "Sivaganga" }
+      - { id: b, text: "Thanjavur" }
+      - { id: c, text: "Tirunelveli" }
+      - { id: d, text: "Kanchipuram" }
+    correct: a
+    explanation: "Keezhadi lies near Madurai in Sivaganga district, and its excavations revealed an urban settlement of the Sangam period."

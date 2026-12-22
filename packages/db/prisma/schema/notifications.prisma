@@ -1,0 +1,83 @@
+// Tables owned by the `notifications` module. No other module may query these (blueprint §34.8). §19.8 Q78.
+
+model PushToken {
+  id         String    @id @default(uuid(7)) @db.Uuid
+  userId     String    @db.Uuid
+  deviceId   String
+  platform   String // android | ios
+  token      String    @unique
+  createdAt  DateTime  @default(now())
+  lastSeenAt DateTime
+  revokedAt  DateTime?
+
+  @@unique([userId, deviceId])
+}
+
+model AlertPreference {
+  userId             String   @id @db.Uuid
+  studyReminders     Boolean  @default(true)
+  examAlerts         Boolean  @default(true)
+  offers             Boolean  @default(false) // opt-in only
+  socialAlerts       Boolean  @default(true) // new followers
+  quietEnabled       Boolean  @default(true)
+  quietStartMinute   Int // IST minutes after midnight; defaults come from config
+  quietEndMinute     Int
+  morningAlertMinute Int
+  dailyLimit         Int      @default(3)
+  /// Planned nudges: daily | few_week (at most 3 a week) | off. Exam Alerts and people-to-you alerts are separate.
+  nudgeFrequency     String   @default("daily")
+  updatedAt          DateTime @updatedAt
+}
+
+/// Every send decision, including drops. dedupeKey makes send jobs idempotent.
+model SendLog {
+  id          String    @id @default(uuid(7)) @db.Uuid
+  userId      String    @db.Uuid
+  category    String // study | exam | offer | system
+  templateKey String
+  dedupeKey   String    @unique
+  istDay      String
+  /// queued | sent | held_quiet | dropped_budget | dropped_exam_hall | dropped_no_consent | failed
+  status      String
+  createdAt   DateTime  @default(now())
+  sentAt      DateTime?
+  /// Planned nudges (r23) carry their own text and the app route opened on tap.
+  title       String?
+  body        String?
+  route       String?
+  /// Set when the learner taps the notification or its inbox row (open rate per template).
+  openedAt    DateTime?
+
+  @@index([userId, istDay, category])
+  @@index([userId, createdAt])
+  @@index([istDay, templateKey])
+}
+
+/// When a learner last opened a badged place (release 2.1). kind: alerts. Unread = newer than seenAt.
+model BadgeSeen {
+  userId String   @db.Uuid
+  kind   String
+  seenAt DateTime
+
+  @@id([userId, kind])
+}
+
+/// The in-app inbox (release 2.2): one row per thing worth telling a learner, such as a new follower.
+/// dedupeKey makes each event land once (e.g. new_follower:<follower>:<followee>), however often it is replayed.
+model UserNotice {
+  id        String    @id @default(uuid(7)) @db.Uuid
+  userId    String    @db.Uuid
+  kind      String // new_follower | nudge | milestone
+  actorId   String?   @db.Uuid
+  /// App route opened on tap (nudges).
+  route     String?
+  title     String
+  body      String
+  dedupeKey String    @unique
+  createdAt DateTime  @default(now())
+  readAt    DateTime?
+
+  @@index([userId, createdAt])
+  @@index([actorId])
+  @@index([userId, readAt])
+}

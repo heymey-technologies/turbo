@@ -1,0 +1,27 @@
+{
+  "name": "notifications",
+  "summary": "Push tokens, alert preferences, daily alert budget, quiet hours.",
+  "owns": [
+    "PushToken",
+    "AlertPreference",
+    "SendLog",
+    "BadgeSeen",
+    "UserNotice"
+  ],
+  "responsibilities": [
+    "FCM/APNs sending",
+    "max 3 alerts/day (exam alerts separate)",
+    "quiet hours",
+    "offers opt-in only",
+    "planned nudges: inbox row plus push, frequency, open tracking",
+    "FCM HTTP v1 sending"
+  ],
+  "dependsOn": [
+    "users",
+    "liveops"
+  ],
+  "publishes": [],
+  "buildWeek": 2,
+  "coverageTarget": 70,
+  "founderApprovalRequired": false
+}

@@ -1,0 +1,683 @@
+# CS Foundation (CSEET) and CS Executive: practice questions for the opening topics (R23 draft).
+# Original questions written for HeyMey. Not taken from any ICSI paper, coaching institute, app or book.
+# References: ICSI syllabus, Constitution of India, Companies Act, 2013, AS 1. Shown as "practice set, not official".
+set: r23-cs
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R23 draft, in review). Syllabus: ICSI CSEET and CS Executive; Constitution of India; Companies Act, 2013; AS 1."
+  url: https://www.icsi.edu/
+  retrieved_at: 2026-12-01
+  exam: cs-foundation, cs-executive
+questions:
+  # CSEET: Communication basics
+  - id: 5e230000-0201-4000-8000-000000000001
+    topic_id: 583de014-54d7-7eb9-82af-4480ced731d4
+    difficulty: 1
+    stem: "Converting an idea into words or symbols before sending it is called:"
+    options:
+      - { id: a, text: "Decoding" }
+      - { id: b, text: "Encoding" }
+      - { id: c, text: "Feedback" }
+      - { id: d, text: "Noise" }
+    correct: b
+    explanation: "The sender encodes the idea. The receiver later decodes it."
+  - id: 5e230000-0201-4000-8000-000000000002
+    topic_id: 583de014-54d7-7eb9-82af-4480ced731d4
+    difficulty: 1
+    stem: "Which step tells the sender whether the message was understood?"
+    options:
+      - { id: a, text: "Channel" }
+      - { id: b, text: "Encoding" }
+      - { id: c, text: "Feedback" }
+      - { id: d, text: "Ideation" }
+    correct: c
+    explanation: "Feedback is the receiver's response. It completes the cycle and shows whether the meaning got across."
+  - id: 5e230000-0201-4000-8000-000000000003
+    topic_id: 583de014-54d7-7eb9-82af-4480ced731d4
+    difficulty: 1
+    stem: "A sales executive sends a monthly report to the regional manager. This is:"
+    options:
+      - { id: a, text: "Upward communication" }
+      - { id: b, text: "Downward communication" }
+      - { id: c, text: "Horizontal communication" }
+      - { id: d, text: "Grapevine" }
+    correct: a
+    explanation: "Messages from a junior to a senior flow upward."
+  - id: 5e230000-0201-4000-8000-000000000004
+    topic_id: 583de014-54d7-7eb9-82af-4480ced731d4
+    difficulty: 2
+    stem: "The finance head and the marketing head discuss a budget. This is:"
+    options:
+      - { id: a, text: "Downward communication" }
+      - { id: b, text: "Upward communication" }
+      - { id: c, text: "Diagonal communication" }
+      - { id: d, text: "Horizontal communication" }
+    correct: d
+    explanation: "Communication between people at the same level in different departments is horizontal (lateral)."
+  - id: 5e230000-0201-4000-8000-000000000005
+    topic_id: 583de014-54d7-7eb9-82af-4480ced731d4
+    difficulty: 2
+    stem: "The informal channel of communication in an organisation is called the:"
+    options:
+      - { id: a, text: "Chain of command" }
+      - { id: b, text: "Grapevine" }
+      - { id: c, text: "Circular" }
+      - { id: d, text: "Memo" }
+    correct: b
+    explanation: "The grapevine carries informal talk across the organisation. It is quick but can spread rumours."
+  - id: 5e230000-0201-4000-8000-000000000006
+    topic_id: 583de014-54d7-7eb9-82af-4480ced731d4
+    difficulty: 2
+    stem: "A word that the receiver understands differently from the sender is an example of:"
+    options:
+      - { id: a, text: "Semantic barrier" }
+      - { id: b, text: "Physical barrier" }
+      - { id: c, text: "Organisational barrier" }
+      - { id: d, text: "Mechanical barrier" }
+    correct: a
+    explanation: "Semantic barriers come from language: unclear words, jargon or words with more than one meaning."
+  - id: 5e230000-0201-4000-8000-000000000007
+    topic_id: 583de014-54d7-7eb9-82af-4480ced731d4
+    difficulty: 2
+    stem: "'Please reply soon' is changed to 'Please reply by 3 pm on Monday'. Which C of communication improved?"
+    options:
+      - { id: a, text: "Courtesy" }
+      - { id: b, text: "Conciseness" }
+      - { id: c, text: "Concreteness" }
+      - { id: d, text: "Consideration" }
+    correct: c
+    explanation: "Concreteness means specific facts and figures instead of vague words. A clear deadline is concrete."
+  - id: 5e230000-0201-4000-8000-000000000008
+    topic_id: 583de014-54d7-7eb9-82af-4480ced731d4
+    difficulty: 1
+    stem: "Through which element does a message travel from sender to receiver?"
+    options:
+      - { id: a, text: "Noise" }
+      - { id: b, text: "Decoder" }
+      - { id: c, text: "Feedback" }
+      - { id: d, text: "Channel" }
+    correct: d
+    explanation: "The channel is the medium, such as email, a phone call or a face-to-face meeting."
+  - id: 5e230000-0201-4000-8000-000000000009
+    topic_id: 583de014-54d7-7eb9-82af-4480ced731d4
+    difficulty: 3
+    stem: "An employee ignores instructions from a manager he distrusts, though he heard them clearly. The barrier is:"
+    options:
+      - { id: a, text: "Semantic" }
+      - { id: b, text: "Psychological" }
+      - { id: c, text: "Physical" }
+      - { id: d, text: "Technical" }
+    correct: b
+    explanation: "The message arrived intact, but attitude and emotion (distrust) blocked it. That is a psychological barrier."
+  - id: 5e230000-0201-4000-8000-000000000010
+    topic_id: 583de014-54d7-7eb9-82af-4480ced731d4
+    difficulty: 2
+    stem: "Which of these is a written form of business communication?"
+    options:
+      - { id: a, text: "A telephone call" }
+      - { id: b, text: "A face-to-face meeting" }
+      - { id: c, text: "A circular to all staff" }
+      - { id: d, text: "A video conference" }
+    correct: c
+    explanation: "A circular is written. The other three are oral communication, even when technology carries them."
+
+  # CSEET: Sources of law and the Indian legal system
+  - id: 5e230000-0202-4000-8000-000000000001
+    topic_id: 588b4d80-aab4-7cb2-8480-fa689d023edb
+    difficulty: 1
+    stem: "Law made by Parliament or a State Legislature is called:"
+    options:
+      - { id: a, text: "Custom" }
+      - { id: b, text: "Precedent" }
+      - { id: c, text: "Legislation" }
+      - { id: d, text: "Equity" }
+    correct: c
+    explanation: "Legislation is law enacted by a legislature. It is the main source of law in India today."
+  - id: 5e230000-0202-4000-8000-000000000002
+    topic_id: 588b4d80-aab4-7cb2-8480-fa689d023edb
+    difficulty: 2
+    stem: "Under Article 141 of the Constitution, the law declared by the Supreme Court is:"
+    options:
+      - { id: a, text: "Binding only on High Courts" }
+      - { id: b, text: "Binding on all courts within India" }
+      - { id: c, text: "Advisory only" }
+      - { id: d, text: "Binding only on the parties to the case" }
+    correct: b
+    explanation: "Article 141 makes the law declared by the Supreme Court binding on all courts in India."
+  - id: 5e230000-0202-4000-8000-000000000003
+    topic_id: 588b4d80-aab4-7cb2-8480-fa689d023edb
+    difficulty: 2
+    stem: "The part of a judgment that binds later courts is the:"
+    options:
+      - { id: a, text: "Ratio decidendi" }
+      - { id: b, text: "Obiter dictum" }
+      - { id: c, text: "Headnote" }
+      - { id: d, text: "Dissenting opinion" }
+    correct: a
+    explanation: "The ratio decidendi is the legal reason for the decision. Obiter dicta are passing remarks that only persuade."
+  - id: 5e230000-0202-4000-8000-000000000004
+    topic_id: 588b4d80-aab4-7cb2-8480-fa689d023edb
+    difficulty: 1
+    stem: "Which Article of the Constitution establishes the Supreme Court of India?"
+    options:
+      - { id: a, text: "Article 32" }
+      - { id: b, text: "Article 214" }
+      - { id: c, text: "Article 368" }
+      - { id: d, text: "Article 124" }
+    correct: d
+    explanation: "Article 124 establishes the Supreme Court. Article 214 provides High Courts for the States."
+  - id: 5e230000-0202-4000-8000-000000000005
+    topic_id: 588b4d80-aab4-7cb2-8480-fa689d023edb
+    difficulty: 2
+    stem: "Rules made by a government department under powers given by an Act are called:"
+    options:
+      - { id: a, text: "Delegated legislation" }
+      - { id: b, text: "Judicial precedent" }
+      - { id: c, text: "Customary law" }
+      - { id: d, text: "Constitutional amendment" }
+    correct: a
+    explanation: "When Parliament delegates rule-making power to the executive, the rules made are delegated or subordinate legislation."
+  - id: 5e230000-0202-4000-8000-000000000006
+    topic_id: 588b4d80-aab4-7cb2-8480-fa689d023edb
+    difficulty: 2
+    stem: "For a custom to be recognised as law, it must be:"
+    options:
+      - { id: a, text: "Recently started and popular" }
+      - { id: b, text: "Followed by one family only" }
+      - { id: c, text: "Ancient, reasonable, certain and not against public policy" }
+      - { id: d, text: "Written down by a court" }
+    correct: c
+    explanation: "Courts accept a custom only if it is long followed, reasonable, certain and consistent with law and public policy."
+  - id: 5e230000-0202-4000-8000-000000000007
+    topic_id: 588b4d80-aab4-7cb2-8480-fa689d023edb
+    difficulty: 3
+    stem: "Under Article 13, a law that takes away Fundamental Rights is:"
+    options:
+      - { id: a, text: "Valid until Parliament repeals it" }
+      - { id: b, text: "Void to the extent of the inconsistency" }
+      - { id: c, text: "Valid if the President approves it" }
+      - { id: d, text: "Void only in Union Territories" }
+    correct: b
+    explanation: "Article 13 makes such a law void to the extent it conflicts with Part III, so the rest of the law can survive."
+  - id: 5e230000-0202-4000-8000-000000000008
+    topic_id: 588b4d80-aab4-7cb2-8480-fa689d023edb
+    difficulty: 1
+    stem: "India's legal system is mainly based on which tradition?"
+    options:
+      - { id: a, text: "Civil law of France" }
+      - { id: b, text: "Islamic law only" }
+      - { id: c, text: "Socialist law" }
+      - { id: d, text: "Common law of England" }
+    correct: d
+    explanation: "India inherited the English common law tradition, where judicial precedent is an important source of law."
+  - id: 5e230000-0202-4000-8000-000000000009
+    topic_id: 588b4d80-aab4-7cb2-8480-fa689d023edb
+    difficulty: 2
+    stem: "The doctrine that courts should follow earlier decisions on the same point of law is:"
+    options:
+      - { id: a, text: "Stare decisis" }
+      - { id: b, text: "Res judicata" }
+      - { id: c, text: "Ultra vires" }
+      - { id: d, text: "Caveat emptor" }
+    correct: a
+    explanation: "Stare decisis means 'to stand by decided matters'. It is the basis of the system of precedent."
+  - id: 5e230000-0202-4000-8000-000000000010
+    topic_id: 588b4d80-aab4-7cb2-8480-fa689d023edb
+    difficulty: 2
+    stem: "Which Article provides that there shall be a High Court for each State?"
+    options:
+      - { id: a, text: "Article 124" }
+      - { id: b, text: "Article 141" }
+      - { id: c, text: "Article 214" }
+      - { id: d, text: "Article 226" }
+    correct: c
+    explanation: "Article 214 provides a High Court for each State. Article 231 allows Parliament to set up a common High Court for two or more States."
+
+  # CSEET: Basic economic concepts
+  - id: 5e230000-0203-4000-8000-000000000001
+    topic_id: 6067d27a-a251-75e1-83d9-a49aba829377
+    difficulty: 1
+    stem: "The reward for the factor of production 'land' is:"
+    options:
+      - { id: a, text: "Wages" }
+      - { id: b, text: "Rent" }
+      - { id: c, text: "Interest" }
+      - { id: d, text: "Profit" }
+    correct: b
+    explanation: "Land earns rent, labour earns wages, capital earns interest and the entrepreneur earns profit."
+  - id: 5e230000-0203-4000-8000-000000000002
+    topic_id: 6067d27a-a251-75e1-83d9-a49aba829377
+    difficulty: 1
+    stem: "Which factor of production bears the risk of a business?"
+    options:
+      - { id: a, text: "Entrepreneur" }
+      - { id: b, text: "Labour" }
+      - { id: c, text: "Land" }
+      - { id: d, text: "Capital" }
+    correct: a
+    explanation: "The entrepreneur organises the other factors and bears the risk, and profit is the reward for it."
+  - id: 5e230000-0203-4000-8000-000000000003
+    topic_id: 6067d27a-a251-75e1-83d9-a49aba829377
+    difficulty: 1
+    stem: "The law of demand states that, other things being equal:"
+    options:
+      - { id: a, text: "Price and quantity demanded move in the same direction" }
+      - { id: b, text: "Demand does not depend on price" }
+      - { id: c, text: "Supply always equals demand" }
+      - { id: d, text: "Price and quantity demanded move in opposite directions" }
+    correct: d
+    explanation: "When price rises, quantity demanded falls, and when price falls, it rises. The demand curve slopes downward."
+  - id: 5e230000-0203-4000-8000-000000000004
+    topic_id: 6067d27a-a251-75e1-83d9-a49aba829377
+    difficulty: 2
+    stem: "Marginal utilities from four mangoes are 30, 22, 12 and 4. What is the total utility?"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "30" }
+      - { id: c, text: "68" }
+      - { id: d, text: "17" }
+    correct: c
+    explanation: "Total utility is the sum of marginal utilities: 30 + 22 + 12 + 4 = 68."
+  - id: 5e230000-0203-4000-8000-000000000005
+    topic_id: 6067d27a-a251-75e1-83d9-a49aba829377
+    difficulty: 2
+    stem: "As a person eats more units of the same food, each extra unit gives less extra satisfaction. This is the law of:"
+    options:
+      - { id: a, text: "Demand" }
+      - { id: b, text: "Diminishing marginal utility" }
+      - { id: c, text: "Supply" }
+      - { id: d, text: "Increasing returns" }
+    correct: b
+    explanation: "Marginal utility falls as consumption of the same good increases. This is the law of diminishing marginal utility."
+  - id: 5e230000-0203-4000-8000-000000000006
+    topic_id: 6067d27a-a251-75e1-83d9-a49aba829377
+    difficulty: 2
+    stem: "A point inside the production possibility curve shows:"
+    options:
+      - { id: a, text: "Full use of resources" }
+      - { id: b, text: "Output the economy cannot reach" }
+      - { id: c, text: "Economic growth" }
+      - { id: d, text: "Unemployed or inefficiently used resources" }
+    correct: d
+    explanation: "Inside the curve, the economy could produce more of both goods, so some resources are idle or wasted."
+  - id: 5e230000-0203-4000-8000-000000000007
+    topic_id: 6067d27a-a251-75e1-83d9-a49aba829377
+    difficulty: 2
+    stem: "An outward shift of the production possibility curve indicates:"
+    options:
+      - { id: a, text: "Growth in resources or better technology" }
+      - { id: b, text: "A fall in employment" }
+      - { id: c, text: "Higher prices" }
+      - { id: d, text: "A natural disaster" }
+    correct: a
+    explanation: "More resources or improved technology let the economy produce more of both goods, shifting the curve outward."
+  - id: 5e230000-0203-4000-8000-000000000008
+    topic_id: 6067d27a-a251-75e1-83d9-a49aba829377
+    difficulty: 1
+    stem: "Economic resources are called scarce because:"
+    options:
+      - { id: a, text: "They are always expensive" }
+      - { id: b, text: "They are limited compared with wants" }
+      - { id: c, text: "The government controls them" }
+      - { id: d, text: "They cannot be used at all" }
+    correct: b
+    explanation: "Scarcity is relative: resources fall short of the unlimited wants people want to satisfy."
+  - id: 5e230000-0203-4000-8000-000000000009
+    topic_id: 6067d27a-a251-75e1-83d9-a49aba829377
+    difficulty: 3
+    stem: "Marginal utility of the third unit of a good is zero. What is true of total utility at that point?"
+    options:
+      - { id: a, text: "It is zero" }
+      - { id: b, text: "It starts rising faster" }
+      - { id: c, text: "It is at its maximum" }
+      - { id: d, text: "It becomes negative" }
+    correct: c
+    explanation: "Total utility rises while marginal utility is positive and stops rising when marginal utility is zero, so it is at its maximum."
+  - id: 5e230000-0203-4000-8000-000000000010
+    topic_id: 6067d27a-a251-75e1-83d9-a49aba829377
+    difficulty: 1
+    stem: "Interest is the reward for which factor of production?"
+    options:
+      - { id: a, text: "Land" }
+      - { id: b, text: "Labour" }
+      - { id: c, text: "Capital" }
+      - { id: d, text: "Entrepreneur" }
+    correct: c
+    explanation: "Capital earns interest. Land earns rent, labour earns wages and the entrepreneur earns profit."
+
+  # CS Executive: Introduction to law and jurisprudence
+  - id: 5e230000-0301-4000-8000-000000000001
+    topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 1
+    stem: "Who defined law as the command of the sovereign backed by a sanction?"
+    options:
+      - { id: a, text: "Savigny" }
+      - { id: b, text: "John Austin" }
+      - { id: c, text: "Roscoe Pound" }
+      - { id: d, text: "Hans Kelsen" }
+    correct: b
+    explanation: "John Austin of the analytical (positivist) school gave the command theory of law."
+  - id: 5e230000-0301-4000-8000-000000000002
+    topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 2
+    stem: "The idea of 'Volksgeist', that law grows from the spirit of a people, belongs to the:"
+    options:
+      - { id: a, text: "Historical school" }
+      - { id: b, text: "Analytical school" }
+      - { id: c, text: "Sociological school" }
+      - { id: d, text: "Realist school" }
+    correct: a
+    explanation: "Savigny, the leading figure of the historical school, said law develops from the customs and common consciousness of a people."
+  - id: 5e230000-0301-4000-8000-000000000003
+    topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 2
+    stem: "Who described law as a tool of 'social engineering'?"
+    options:
+      - { id: a, text: "John Austin" }
+      - { id: b, text: "Savigny" }
+      - { id: c, text: "Roscoe Pound" }
+      - { id: d, text: "Bentham" }
+    correct: c
+    explanation: "Roscoe Pound of the sociological school saw law as a means of balancing competing interests in society."
+  - id: 5e230000-0301-4000-8000-000000000004
+    topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 2
+    stem: "The 'Grundnorm', or basic norm, is a concept of:"
+    options:
+      - { id: a, text: "Salmond" }
+      - { id: b, text: "Hans Kelsen" }
+      - { id: c, text: "Roscoe Pound" }
+      - { id: d, text: "Savigny" }
+    correct: b
+    explanation: "Kelsen's pure theory of law sees legal norms as a hierarchy that rests on a basic norm, the Grundnorm."
+  - id: 5e230000-0301-4000-8000-000000000005
+    topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 1
+    stem: "The word 'jurisprudence' comes from Latin words meaning:"
+    options:
+      - { id: a, text: "Knowledge of law" }
+      - { id: b, text: "Rule of the king" }
+      - { id: c, text: "Court of justice" }
+      - { id: d, text: "Law of nature" }
+    correct: a
+    explanation: "'Juris prudentia' means knowledge or skill in law."
+  - id: 5e230000-0301-4000-8000-000000000006
+    topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 2
+    stem: "Law that lays down rights and duties, as opposed to the method of enforcing them, is:"
+    options:
+      - { id: a, text: "Procedural law" }
+      - { id: b, text: "Adjective law" }
+      - { id: c, text: "Substantive law" }
+      - { id: d, text: "Customary law" }
+    correct: c
+    explanation: "Substantive law creates rights and duties. Procedural (adjective) law sets out how they are enforced."
+  - id: 5e230000-0301-4000-8000-000000000007
+    topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 2
+    stem: "Which of these is an example of procedural law?"
+    options:
+      - { id: a, text: "Indian Contract Act, 1872" }
+      - { id: b, text: "Code of Civil Procedure, 1908" }
+      - { id: c, text: "Sale of Goods Act, 1930" }
+      - { id: d, text: "Transfer of Property Act, 1882" }
+    correct: b
+    explanation: "The Code of Civil Procedure lays down how civil suits are filed and tried. The others create substantive rights."
+  - id: 5e230000-0301-4000-8000-000000000008
+    topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 1
+    stem: "Who called jurisprudence 'the science of the first principles of the civil law'?"
+    options:
+      - { id: a, text: "Salmond" }
+      - { id: b, text: "Austin" }
+      - { id: c, text: "Kelsen" }
+      - { id: d, text: "Pound" }
+    correct: a
+    explanation: "This is Salmond's definition of jurisprudence."
+  - id: 5e230000-0301-4000-8000-000000000009
+    topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 2
+    stem: "A dispute where a landlord claims unpaid rent from a tenant falls under:"
+    options:
+      - { id: a, text: "Criminal law" }
+      - { id: b, text: "Constitutional law" }
+      - { id: c, text: "International law" }
+      - { id: d, text: "Civil law" }
+    correct: d
+    explanation: "Unpaid rent is a private wrong between two parties, remedied by money, so it is a civil matter."
+  - id: 5e230000-0301-4000-8000-000000000010
+    topic_id: 58cc9358-568f-72b6-8916-547d3afc6338
+    difficulty: 3
+    stem: "The view that some principles of justice stand above any law made by a ruler is held by the:"
+    options:
+      - { id: a, text: "Analytical school" }
+      - { id: b, text: "Natural law school" }
+      - { id: c, text: "Historical school" }
+      - { id: d, text: "Pure theory of law" }
+    correct: b
+    explanation: "Natural law thinkers hold that right reason gives principles higher than man-made law. The analytical school studies law as it is."
+
+  # CS Executive: The Companies Act, 2013 introduction
+  - id: 5e230000-0302-4000-8000-000000000001
+    topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 1
+    stem: "What is the minimum number of persons needed to form a public company under Section 3 of the Companies Act, 2013?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "5" }
+      - { id: c, text: "7" }
+      - { id: d, text: "50" }
+    correct: c
+    explanation: "Section 3 requires 7 or more persons for a public company, 2 or more for a private company and 1 for a One Person Company."
+  - id: 5e230000-0302-4000-8000-000000000002
+    topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 1
+    stem: "A private company can be formed by a minimum of:"
+    options:
+      - { id: a, text: "1 person" }
+      - { id: b, text: "2 persons" }
+      - { id: c, text: "7 persons" }
+      - { id: d, text: "200 persons" }
+    correct: b
+    explanation: "Section 3 needs at least 2 persons for a private company. 200 is the upper limit on members, not the minimum."
+  - id: 5e230000-0302-4000-8000-000000000003
+    topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 2
+    stem: "Which case established that a company is a legal person separate from its members?"
+    options:
+      - { id: a, text: "Mohori Bibee v. Dharmodas Ghose" }
+      - { id: b, text: "Carlill v. Carbolic Smoke Ball Co." }
+      - { id: c, text: "Kesavananda Bharati v. State of Kerala" }
+      - { id: d, text: "Salomon v. Salomon & Co. Ltd." }
+    correct: d
+    explanation: "In Salomon v. Salomon & Co. Ltd. (1897), the House of Lords held that a duly registered company is a separate person from its members."
+  - id: 5e230000-0302-4000-8000-000000000004
+    topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 2
+    stem: "Which document sets out a company's objects and defines its relationship with outsiders?"
+    options:
+      - { id: a, text: "Memorandum of Association" }
+      - { id: b, text: "Articles of Association" }
+      - { id: c, text: "Prospectus" }
+      - { id: d, text: "Annual return" }
+    correct: a
+    explanation: "The Memorandum (Section 4) contains the name, registered office, objects, liability and capital clauses. The Articles cover internal management."
+  - id: 5e230000-0302-4000-8000-000000000005
+    topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 2
+    stem: "Which section of the Companies Act, 2013 deals with the Articles of Association?"
+    options:
+      - { id: a, text: "Section 3" }
+      - { id: b, text: "Section 4" }
+      - { id: c, text: "Section 5" }
+      - { id: d, text: "Section 8" }
+    correct: c
+    explanation: "Section 5 deals with the Articles. Section 4 covers the Memorandum and Section 8 covers companies with charitable objects."
+  - id: 5e230000-0302-4000-8000-000000000006
+    topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 2
+    stem: "Which feature lets a company continue to exist even when all its members change?"
+    options:
+      - { id: a, text: "Limited liability" }
+      - { id: b, text: "Perpetual succession" }
+      - { id: c, text: "Common seal" }
+      - { id: d, text: "Transferability of shares" }
+    correct: b
+    explanation: "Perpetual succession means members may come and go, but the company lives on until it is wound up or struck off."
+  - id: 5e230000-0302-4000-8000-000000000007
+    topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 2
+    stem: "A company formed to promote education, which applies its profits to that object and pays no dividend, is registered under:"
+    options:
+      - { id: a, text: "Section 8" }
+      - { id: b, text: "Section 2(68)" }
+      - { id: c, text: "Section 2(62)" }
+      - { id: d, text: "Section 7" }
+    correct: a
+    explanation: "Section 8 covers companies formed for objects such as commerce, art, science, education, charity and similar purposes, with no dividend to members."
+  - id: 5e230000-0302-4000-8000-000000000008
+    topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 3
+    stem: "Which of these is NOT a feature of a private company under Section 2(68)?"
+    options:
+      - { id: a, text: "It restricts the right to transfer its shares" }
+      - { id: b, text: "It limits its members to 200, with some exceptions" }
+      - { id: c, text: "It prohibits inviting the public to subscribe to its securities" }
+      - { id: d, text: "It must have at least 7 members" }
+    correct: d
+    explanation: "A private company needs only 2 members. Seven is the minimum for a public company."
+  - id: 5e230000-0302-4000-8000-000000000009
+    topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 3
+    stem: "When do courts usually 'lift the corporate veil'?"
+    options:
+      - { id: a, text: "Whenever a company makes a loss" }
+      - { id: b, text: "When the company is used for fraud or to evade the law" }
+      - { id: c, text: "When a director resigns" }
+      - { id: d, text: "When shares are transferred" }
+    correct: b
+    explanation: "Separate personality is the rule. Courts look behind it only in cases such as fraud, evasion of tax or law, or when the company is a sham."
+  - id: 5e230000-0302-4000-8000-000000000010
+    topic_id: 7d67129a-e7b5-76ad-802b-263ba52331a5
+    difficulty: 1
+    stem: "The Companies Act, 2013 replaced which earlier Act?"
+    options:
+      - { id: a, text: "Companies Act, 1913" }
+      - { id: b, text: "Indian Partnership Act, 1932" }
+      - { id: c, text: "Companies Act, 1956" }
+      - { id: d, text: "LLP Act, 2008" }
+    correct: c
+    explanation: "The 2013 Act replaced the Companies Act, 1956. The Partnership Act and LLP Act are still in force."
+
+  # CS Executive: Accounting basics (concepts and conventions)
+  - id: 5e230000-0304-4000-8000-000000000001
+    topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 2
+    stem: "Which three are the fundamental accounting assumptions under AS 1?"
+    options:
+      - { id: a, text: "Going concern, consistency and accrual" }
+      - { id: b, text: "Prudence, materiality and accrual" }
+      - { id: c, text: "Business entity, money measurement and cost" }
+      - { id: d, text: "Going concern, prudence and matching" }
+    correct: a
+    explanation: "AS 1 names going concern, consistency and accrual. If any is not followed, that fact must be disclosed."
+  - id: 5e230000-0304-4000-8000-000000000002
+    topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 1
+    stem: "The assumption that a business will continue operating in the foreseeable future is:"
+    options:
+      - { id: a, text: "Accrual" }
+      - { id: b, text: "Consistency" }
+      - { id: c, text: "Materiality" }
+      - { id: d, text: "Going concern" }
+    correct: d
+    explanation: "Going concern assumes no need to close or sell off the business, so assets are not valued at break-up prices."
+  - id: 5e230000-0304-4000-8000-000000000003
+    topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 2
+    stem: "Salary for March is paid in April. In which period's accounts is it an expense?"
+    options:
+      - { id: a, text: "April, when it is paid" }
+      - { id: b, text: "March, when it was incurred" }
+      - { id: c, text: "Split equally between March and April" }
+      - { id: d, text: "Neither, because it is a liability" }
+    correct: b
+    explanation: "Under accrual, expenses belong to the period in which they are incurred, not when cash is paid."
+  - id: 5e230000-0304-4000-8000-000000000004
+    topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 2
+    stem: "'Anticipate no profit, but provide for all possible losses' describes:"
+    options:
+      - { id: a, text: "Consistency" }
+      - { id: b, text: "Matching" }
+      - { id: c, text: "Prudence (conservatism)" }
+      - { id: d, text: "Materiality" }
+    correct: c
+    explanation: "Prudence avoids overstating income and assets by recognising losses early and profits only when realised."
+  - id: 5e230000-0304-4000-8000-000000000005
+    topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 1
+    stem: "Capital introduced by the owner is shown as a liability of the business because of the:"
+    options:
+      - { id: a, text: "Business entity concept" }
+      - { id: b, text: "Money measurement concept" }
+      - { id: c, text: "Realisation concept" }
+      - { id: d, text: "Cost concept" }
+    correct: a
+    explanation: "The business is treated as separate from its owner, so it owes the capital back to the owner."
+  - id: 5e230000-0304-4000-8000-000000000006
+    topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 2
+    stem: "A firm uses the straight-line method of depreciation every year without change. Which principle does this follow?"
+    options:
+      - { id: a, text: "Prudence" }
+      - { id: b, text: "Consistency" }
+      - { id: c, text: "Going concern" }
+      - { id: d, text: "Dual aspect" }
+    correct: b
+    explanation: "Using the same policy year after year keeps results comparable. That is consistency."
+  - id: 5e230000-0304-4000-8000-000000000007
+    topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 2
+    stem: "Land bought for 20 lakh is still shown at 20 lakh though its market value is now 35 lakh. This follows the:"
+    options:
+      - { id: a, text: "Matching concept" }
+      - { id: b, text: "Accrual concept" }
+      - { id: c, text: "Materiality concept" }
+      - { id: d, text: "Historical cost concept" }
+    correct: d
+    explanation: "Assets are recorded at the price paid. Market value changes are not recorded under the historical cost concept."
+  - id: 5e230000-0304-4000-8000-000000000008
+    topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 3
+    stem: "The cost of goods sold this year is set against this year's sales revenue. This applies the:"
+    options:
+      - { id: a, text: "Matching concept" }
+      - { id: b, text: "Business entity concept" }
+      - { id: c, text: "Going concern concept" }
+      - { id: d, text: "Money measurement concept" }
+    correct: a
+    explanation: "Matching sets the expenses of a period against the revenue of the same period to find the true profit."
+  - id: 5e230000-0304-4000-8000-000000000009
+    topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 2
+    stem: "A stapler costing 150 is written off as an expense rather than shown as an asset. This follows:"
+    options:
+      - { id: a, text: "Consistency" }
+      - { id: b, text: "Materiality" }
+      - { id: c, text: "Going concern" }
+      - { id: d, text: "Dual aspect" }
+    correct: b
+    explanation: "The amount is too small to affect any reader's decision, so treating it as an expense is acceptable under materiality."
+  - id: 5e230000-0304-4000-8000-000000000010
+    topic_id: dfbd7312-3791-7606-838a-e5eb81bdbd8f
+    difficulty: 1
+    stem: "AS 1 is titled:"
+    options:
+      - { id: a, text: "Valuation of Inventories" }
+      - { id: b, text: "Cash Flow Statements" }
+      - { id: c, text: "Disclosure of Accounting Policies" }
+      - { id: d, text: "Revenue Recognition" }
+    correct: c
+    explanation: "AS 1 is Disclosure of Accounting Policies. AS 2 covers inventories, AS 3 cash flow statements and AS 9 revenue recognition."

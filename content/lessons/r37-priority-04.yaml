@@ -1,0 +1,692 @@
+review_status: in_review
+source_citation: "HeyMey original lesson (R37, in review). Written from the official syllabus and standard textbooks."
+lessons:
+  - topic_id: cccf8bb2-fffc-7fa8-847c-d74f044646f2
+    title: "Introduction to Business Economics"
+    reading_minutes: 3
+    body: |
+      # Introduction to Business Economics
+
+      ## Core ideas
+      - Economics studies how scarce resources with alternative uses are allocated to satisfy unlimited wants.
+      - Microeconomics looks at single units such as a firm or consumer; macroeconomics looks at totals such as national output.
+      - Business economics applies economic tools to decisions on pricing, output and cost.
+      - Opportunity cost is the value of the next best alternative given up.
+
+      ## Worked example
+      A firm can use one hour of machine time to make either 10 shirts or 6 jackets. If it chooses shirts, the opportunity cost of the 10 shirts is the 6 jackets not made. Decisions look right only when the gain beats this forgone value. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Treating opportunity cost as money actually paid; it can be a forgone benefit.
+      - Mixing up positive economics (what is) with normative economics (what ought to be).
+      - Assuming scarcity means poverty; it means limited resources relative to wants.
+
+      ## Exam tip
+      Classify each statement as micro or macro by asking whether it concerns one unit or the whole economy. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: b0cc1d72-c7f3-7d65-8f84-02fbe238f3b6
+    title: "Theory of Demand and Supply"
+    reading_minutes: 3
+    body: |
+      # Theory of Demand and Supply
+
+      ## Core ideas
+      - The law of demand: other things equal, a fall in price raises quantity demanded.
+      - A price change moves us along the demand curve; a change in income, tastes or related prices shifts the curve.
+      - The law of supply: a higher price raises quantity supplied; input costs and technology shift supply.
+      - Price elasticity of demand measures how strongly quantity responds to price.
+
+      ## Worked example
+      Suppose price rises by 10% and quantity demanded falls by 20%. Elasticity is 20 divided by 10, which is 2 in magnitude, so demand is elastic. Total revenue falls when price rises in this case. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Calling a price-driven change in quantity a 'shift' of the curve.
+      - Forgetting that elasticity is a ratio of percentage changes, not of absolute changes.
+      - Treating necessities and luxuries alike; necessities tend to be less elastic.
+
+      ## Exam tip
+      Before answering, decide whether the cause is the good's own price (movement) or another factor (shift). Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: 5449a300-77e5-7010-8655-17392ad8bbfd
+    title: "Theory of Production and Cost"
+    reading_minutes: 3
+    body: |
+      # Theory of Production and Cost
+
+      ## Core ideas
+      - Production converts inputs into output; the short run has at least one fixed factor, the long run has none.
+      - The law of variable proportions: adding a variable input to a fixed one eventually gives diminishing marginal product.
+      - Total cost is fixed cost plus variable cost; average cost is total cost divided by output.
+      - Returns to scale describe how output changes when all inputs change in the same proportion.
+
+      ## Worked example
+      A workshop has one machine and adds workers. The first workers raise output sharply, later ones add less each, as they crowd the machine. That falling extra output is diminishing marginal product, and it makes marginal cost rise. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Confusing diminishing returns (one input varied) with decreasing returns to scale (all inputs varied).
+      - Thinking fixed cost changes with output in the short run; it does not.
+      - Reading average cost and marginal cost as the same thing.
+
+      ## Exam tip
+      Marginal cost cuts average cost at its lowest point; remember this crossing for graph questions. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: b104f5fd-f102-73a1-84b0-58a4e84ad71d
+    title: "Price Determination in Different Markets"
+    reading_minutes: 3
+    body: |
+      # Price Determination in Different Markets
+
+      ## Core ideas
+      - Perfect competition has many sellers, a homogeneous product and free entry; the firm is a price taker.
+      - A monopoly has a single seller and barriers to entry, so it is a price maker.
+      - Monopolistic competition has many sellers with differentiated products; oligopoly has few interdependent sellers.
+      - A profit-maximising firm produces where marginal cost equals marginal revenue, with marginal cost rising.
+
+      ## Worked example
+      Under perfect competition price is fixed by the market, so marginal revenue equals price. The firm expands output until marginal cost reaches that price. A monopolist faces a falling demand curve, so its marginal revenue lies below price. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Saying a monopolist can charge any price; demand still limits it.
+      - Assuming oligopoly firms act independently; they watch each other's moves.
+      - Forgetting that free entry removes abnormal profit in the long run under competition.
+
+      ## Exam tip
+      For market questions, list the four features first: number of sellers, product type, entry, and control over price. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: d958ee9d-d15c-7d1a-8867-bff73c5fa0bf
+    title: "Determination of National Income"
+    reading_minutes: 3
+    body: |
+      # Determination of National Income
+
+      ## Core ideas
+      - National income measures the value of final goods and services produced in a country over a period.
+      - It can be measured by the output, income or expenditure approach, which should agree in principle.
+      - GDP counts output within the territory; GNP adds net factor income from abroad.
+      - In a simple model, equilibrium income is where aggregate demand equals aggregate output.
+
+      ## Worked example
+      A baker buys flour worth 40 and sells bread worth 100. Counting both 40 and 100 would double count. Only the value added, 60, enters national income, or equivalently only the final bread at 100. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Adding intermediate goods and so counting the same value twice.
+      - Including transfer payments such as pensions as production.
+      - Mistaking nominal GDP for real GDP; real GDP removes the effect of price changes.
+
+      ## Exam tip
+      Always check whether a question asks about market prices or factor cost, and gross or net. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: 58d7016c-1d1f-78b7-8417-03454d844a7b
+    title: "Business Cycles"
+    reading_minutes: 3
+    body: |
+      # Business Cycles
+
+      ## Core ideas
+      - A business cycle is the recurring rise and fall of economic activity around a long-run trend.
+      - Its phases are expansion, peak, contraction (recession) and trough.
+      - Causes include changes in investment, consumer spending, credit conditions and external shocks.
+      - Policy tools such as government spending and interest rate changes aim to smooth the cycle.
+
+      ## Worked example
+      In an expansion, employment and output rise and firms invest more. After the peak, demand weakens, inventories pile up and output falls. At the trough the fall stops, and recovery begins as spending revives. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Treating a single weak quarter as a full recession.
+      - Assuming all sectors move together; some are less cyclical than others.
+      - Confusing trend growth with the cyclical swing around it.
+
+      ## Exam tip
+      Learn the phases in order and one feature of each; sequencing questions are common. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: 2fb9ef84-da47-7f6a-87db-0ba3fbc9a82b
+    title: "Public Finance"
+    reading_minutes: 3
+    body: |
+      # Public Finance
+
+      ## Core ideas
+      - Public finance studies government revenue, expenditure and debt.
+      - The classic functions of the budget are allocation, distribution and stabilisation.
+      - Public goods are non-rival and non-excludable, so markets under-provide them.
+      - Taxes can be direct, where the burden is on the person taxed, or indirect, where it can be passed on.
+
+      ## Worked example
+      A street light helps everyone nearby and one person's use does not reduce another's. No one can be excluded, so private firms would not supply it. The government provides it and funds it through taxes. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Calling a free good a public good; the test is rivalry and excludability.
+      - Mixing up the fiscal deficit with the revenue deficit; check the official definitions.
+      - Assuming a tax is direct just because it is large.
+
+      ## Exam tip
+      Link each budget function to a short example; it makes recall easy. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: e7b2289f-5aab-7071-89c0-d8e1b90cf107
+    title: "Money Market"
+    reading_minutes: 3
+    body: |
+      # Money Market
+
+      ## Core ideas
+      - The money market deals in short-term funds, usually up to one year.
+      - Common instruments include treasury bills, commercial paper, certificates of deposit and call money.
+      - The central bank regulates liquidity and sets the policy framework.
+      - Money market instruments are valued for liquidity and low risk.
+
+      ## Worked example
+      A bank has surplus cash overnight, and another bank is short. The first lends to the second in the call money market for a day and earns interest. Both sides manage liquidity without long-term commitment. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Placing long-term bonds in the money market; that belongs to the capital market.
+      - Forgetting that rates here follow the central bank's policy stance.
+      - Confusing a treasury bill (government, short-term) with a government bond.
+
+      ## Exam tip
+      Sort instruments by issuer and maturity; many MCQs test exactly that. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: 29af2a8b-0d78-795f-8bdc-1d95540c7120
+    title: "International Trade"
+    reading_minutes: 3
+    body: |
+      # International Trade
+
+      ## Core ideas
+      - Trade arises because countries differ in costs and resources.
+      - Absolute advantage means producing more with the same resources; comparative advantage means a lower opportunity cost.
+      - Both countries can gain from trade even if one is better at everything.
+      - Tariffs and quotas restrict imports; the balance of payments records a country's external transactions.
+
+      ## Worked example
+      Country A makes either 10 cloth or 5 wheat; country B makes 4 cloth or 4 wheat. A gives up 0.5 wheat per cloth, B gives up 1. A has the comparative advantage in cloth, so A should specialise in cloth and trade. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Using absolute advantage to decide who specialises in what.
+      - Treating the trade balance as the whole balance of payments.
+      - Assuming protection costs nothing; it raises domestic prices.
+
+      ## Exam tip
+      Compute opportunity costs for both goods before naming the advantage. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: 96591be6-061a-72bc-89b3-41df438d339c
+    title: "Indian Economy"
+    reading_minutes: 3
+    body: |
+      # Indian Economy
+
+      ## Core ideas
+      - India is a mixed economy with public and private sectors.
+      - Economic planning gave way to market-oriented reforms from 1991, covering liberalisation, privatisation and globalisation.
+      - Agriculture, industry and services are the three sectors; services contribute the largest share of output.
+      - Planning in India moved from the Planning Commission to NITI Aayog.
+
+      ## Worked example
+      After 1991 licensing was relaxed and trade barriers were lowered. Firms could enter many industries and import inputs with fewer controls. Check the latest official survey for current figures before quoting any number. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Quoting sector shares or growth numbers from memory; use the latest official data.
+      - Mixing up the dates of reforms and institutions.
+      - Calling India a socialist economy in the pure sense; it is mixed.
+
+      ## Exam tip
+      Know the sequence of key institutions and reforms, and cite figures only from current official sources. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: 8feebeff-1b64-781d-84ab-c9a90f8fb5bf
+    title: "Process of Formulation of Accounting Standards, Ind AS and IFRS; Convergence versus Adoption; Carve-outs"
+    reading_minutes: 3
+    body: |
+      # Process of Formulation of Accounting Standards, Ind AS and IFRS; Convergence versus Adoption; Carve-outs
+
+      ## Core ideas
+      - Accounting standards bring uniformity and comparability to financial statements.
+      - In India the standard-setting body is the Institute of Chartered Accountants of India; standards are notified under company law.
+      - IFRS are issued internationally; Ind AS are Indian standards converged with them.
+      - Convergence means aligning with IFRS while allowing changes; adoption means taking them as issued.
+
+      ## Worked example
+      Where Indian conditions differ, Ind AS may depart from IFRS. Such departures are called carve-outs. A company applying Ind AS follows the Indian text, not the IFRS text word for word. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Treating convergence and adoption as the same.
+      - Assuming every entity must apply Ind AS; applicability depends on criteria in the rules.
+      - Forgetting that carve-outs are deliberate and listed in the standards.
+
+      ## Exam tip
+      Define the three terms in one line each; theory questions reward crisp contrasts. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: b258adb5-f731-78ef-87dc-7c0b5a76271c
+    title: "Framework for Preparation and Presentation of Financial Statements"
+    reading_minutes: 3
+    body: |
+      # Framework for Preparation and Presentation of Financial Statements
+
+      ## Core ideas
+      - The framework sets out the concepts behind financial statements; it does not override a specific standard.
+      - Objective: provide useful information to investors, lenders and other creditors.
+      - Qualitative characteristics include relevance and faithful representation, enhanced by comparability, verifiability, timeliness and understandability.
+      - Elements are assets, liabilities, equity, income and expenses.
+
+      ## Worked example
+      A machine is expected to give economic benefits for years and is controlled by the entity because of a past purchase. It fits the definition of an asset. A loan to be repaid from future cash is a liability. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Thinking the framework overrides an accounting standard.
+      - Mixing up the fundamental and enhancing characteristics.
+      - Defining an asset by ownership alone; control and future benefit matter.
+
+      ## Exam tip
+      Learn the element definitions word by word in your own phrasing; classification questions test them. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: ccad611b-6852-7d0a-8408-ec138abb0f80
+    title: "Applicability and Application of Accounting Standards (AS 1 to AS 29)"
+    reading_minutes: 3
+    body: |
+      # Applicability and Application of Accounting Standards (AS 1 to AS 29)
+
+      ## Core ideas
+      - Accounting Standards in the AS series apply to entities that do not follow Ind AS.
+      - Applicability depends on the size and type of the entity, so entities are grouped in classes.
+      - Smaller entities may get exemptions or relaxations in some standards.
+      - Each standard has a scope, a definition section and recognition and disclosure rules.
+
+      ## Worked example
+      Before applying a standard, ask three questions: does the entity fall under Ind AS or AS, which class is it in, and does the standard's scope cover this item. Only then do you apply the measurement rules. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Applying AS where Ind AS is required.
+      - Ignoring the scope paragraph and the exemptions for smaller entities.
+      - Using the criteria from memory; check the current notified thresholds in the official text.
+
+      ## Exam tip
+      Write a quick applicability checklist at the start of every standard-based answer. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: 38a81d6b-a1e8-7f04-81cb-a5f8c28b6603
+    title: "Company Accounts"
+    reading_minutes: 3
+    body: |
+      # Company Accounts
+
+      ## Core ideas
+      - Company accounts cover share capital issue, forfeiture, reissue and redemption, plus debentures.
+      - Shares may be issued at par, at premium or at a discount where law allows.
+      - Final accounts follow the format prescribed by company law.
+      - Profit-related topics include managerial remuneration and the treatment of reserves.
+
+      ## Worked example
+      Shares of face value 10 are issued at 12. The 2 above face value is credited to securities premium, not to share capital. Premium can be used only for the purposes the law permits. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Crediting premium to the profit and loss account.
+      - Forgetting calls in arrear and calls in advance in the balance sheet note.
+      - Ignoring the formats; marks go for correct headings and notes.
+
+      ## Exam tip
+      Do the journal entries first, then present the statements; it reduces arithmetic slips. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: 15f54f6b-b550-7076-8641-699ac2729ef5
+    title: "Accounting for Branches including Foreign Branches"
+    reading_minutes: 3
+    body: |
+      # Accounting for Branches including Foreign Branches
+
+      ## Core ideas
+      - A branch may keep full books or be run on a dependent basis from head office.
+      - Under the debtors method, a branch account shows stock, debtors, expenses and cash sent.
+      - Under the stock and debtors system, goods sent may be invoiced at cost or at invoice price.
+      - Foreign branches need translation of their figures into the reporting currency.
+
+      ## Worked example
+      If goods are sent at invoice price above cost, the extra amount is a loading. Unsold stock and goods in transit must be reduced by the loading so profit is not overstated. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Forgetting to remove the loading from closing stock.
+      - Mixing up the exchange rates used for monetary and non-monetary items.
+      - Treating goods sent to branch as a sale to outsiders.
+
+      ## Exam tip
+      State which method you are using at the start of the answer; it makes your workings easier to follow. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: ffe30656-b180-7a9f-812e-c9c4050d9afb
+    title: "Preliminary (Companies Act, 2013)"
+    reading_minutes: 3
+    body: |
+      # Preliminary (Companies Act, 2013)
+
+      ## Core ideas
+      - A company is an artificial legal person with a separate legal identity and perpetual succession.
+      - Types include public, private and one person company, and companies limited by shares or guarantee.
+      - The corporate veil protects members but can be lifted in cases of fraud or improper use.
+      - Definitions in the Act, such as 'officer' and 'small company', carry exam weight.
+
+      ## Worked example
+      Mr A owns nearly all shares of a company. The company owes money to a supplier. The supplier sues the company, not Mr A, because the company is a separate person. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Thinking members are liable for company debts beyond unpaid share money.
+      - Believing the veil can never be lifted.
+      - Quoting thresholds from memory; check the current figures in the Act and rules.
+
+      ## Exam tip
+      Learn the landmark idea of separate personality and one example of lifting the veil. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: e06c3ae0-6a9e-7c50-8020-5a8e17359979
+    title: "Incorporation of Company and Matters Incidental thereto"
+    reading_minutes: 3
+    body: |
+      # Incorporation of Company and Matters Incidental thereto
+
+      ## Core ideas
+      - Incorporation is done by filing the memorandum, the articles and the required declarations with the Registrar.
+      - The memorandum states the name, registered office, objects and capital; the articles govern internal management.
+      - The certificate of incorporation is conclusive proof of valid incorporation.
+      - Pre-incorporation contracts cannot bind the company until it adopts them as the law permits.
+
+      ## Worked example
+      Promoters sign a lease before the company exists. The company cannot be sued on it as a party at that stage. After incorporation, the position depends on the law on specific relief and adoption, so check the current text. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Mixing up what goes in the memorandum and in the articles.
+      - Forgetting that the doctrine of ultra vires limits acts beyond the objects.
+      - Treating promoters as agents of a company that does not yet exist.
+
+      ## Exam tip
+      Make a two-column table of memorandum versus articles and revise it before the exam. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: 236715d0-4e3f-7429-8808-1afa6c86855b
+    title: "Prospectus and Allotment of Securities"
+    reading_minutes: 3
+    body: |
+      # Prospectus and Allotment of Securities
+
+      ## Core ideas
+      - A prospectus is a document that invites the public to subscribe for securities.
+      - It must contain the information required by law, and misstatements create liability.
+      - Allotment must follow rules on minimum subscription and application money; check the current text.
+      - Private placement is a separate route to raise funds from selected persons.
+
+      ## Worked example
+      A company's prospectus overstates its order book. An investor buys shares and suffers loss. The persons responsible may face civil and criminal consequences for the misstatement. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Calling every offer document a prospectus.
+      - Ignoring the difference between public offer and private placement.
+      - Quoting limits and timelines without checking the current rules.
+
+      ## Exam tip
+      For liability questions, name who is liable and the kind of liability (civil or criminal). Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: 182d4950-5c9f-7a2e-8165-ef32055c3d17
+    title: "Share Capital and Debentures"
+    reading_minutes: 3
+    body: |
+      # Share Capital and Debentures
+
+      ## Core ideas
+      - Share capital can be equity or preference; the Act sets rules on the types.
+      - Shares can be issued at par or premium, with restrictions on discount.
+      - Debentures are debt instruments; the debenture holder is a creditor, not a member.
+      - Alteration and reduction of capital follow set procedures.
+
+      ## Worked example
+      A shareholder holds equity shares and a lender holds debentures. In winding up the lender is paid before the shareholder. Dividends go to shareholders, while debentures earn interest whether or not profits exist. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Treating debenture holders as owners with voting rights.
+      - Mixing up the conditions for sweat equity and bonus shares.
+      - Giving procedure steps for reduction of capital from memory; verify in the Act.
+
+      ## Exam tip
+      Compare shares and debentures in a table on rights, return and risk. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: a998c16d-36ab-7bba-8d43-0a863d2a09a5
+    title: "Acceptance of Deposits by Companies"
+    reading_minutes: 3
+    body: |
+      # Acceptance of Deposits by Companies
+
+      ## Core ideas
+      - A deposit generally means money received by a company, with some exclusions defined by rules.
+      - Companies may accept deposits only as the Act and rules allow.
+      - Conditions can include limits, a deposit insurance or repayment arrangement, and filing returns.
+      - Contravention attracts penalty.
+
+      ## Worked example
+      A company borrows from a bank. This is not a deposit in the ordinary sense, because the rules exclude such borrowings. A company taking money from the public for a fixed term is a more likely deposit case. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Treating every borrowing as a deposit.
+      - Mixing the rules for public and private companies.
+      - Quoting limits and percentages without checking the current rules.
+
+      ## Exam tip
+      Learn the list of exclusions with one example each; MCQs often ask whether an item is a deposit. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: 04a3b642-8b5c-7a79-8a90-48f8df0058cc
+    title: "Registration of Charges"
+    reading_minutes: 3
+    body: |
+      # Registration of Charges
+
+      ## Core ideas
+      - A charge is a security interest created over a company's property to secure a debt.
+      - Charges must be registered with the Registrar within the time the Act allows.
+      - Registration gives public notice to other creditors.
+      - Unregistered charges have limited effect against a liquidator and other creditors.
+
+      ## Worked example
+      A company mortgages its land to a bank but nobody files the charge. Later the company is wound up. Other creditors may argue the charge is void against them, although the debt itself stays valid. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Believing the loan becomes invalid without registration.
+      - Forgetting that the company must keep its own register of charges.
+      - Using time limits from memory; check the current rules.
+
+      ## Exam tip
+      Remember: registration protects the lender against third parties; it does not create the debt. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: ed693240-0903-738c-87e4-6ae6640fd0ea
+    title: "Management and Administration"
+    reading_minutes: 3
+    body: |
+      # Management and Administration
+
+      ## Core ideas
+      - This chapter covers the register of members, annual return, general meetings and resolutions.
+      - Resolutions can be ordinary or special; the difference lies in the required majority.
+      - Notice, quorum and proxy rules apply to meetings.
+      - Board decisions and general meeting decisions have separate spheres.
+
+      ## Worked example
+      A matter needs a special resolution. The notice must say so, and the votes in favour must exceed the prescribed fraction of votes cast. A simple majority is then not enough. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Mixing up ordinary and special resolutions.
+      - Ignoring the notice requirement and its content.
+      - Giving the majority and notice figures without verifying the current text.
+
+      ## Exam tip
+      For each type of resolution, note the majority, one example and the filing duty. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: 4ed395a3-ff9f-7ffb-8d9a-fca7dbc71a65
+    title: "Declaration and Payment of Dividend"
+    reading_minutes: 3
+    body: |
+      # Declaration and Payment of Dividend
+
+      ## Core ideas
+      - Dividend is a share of profit distributed to members.
+      - It can generally be paid out of current profits or accumulated profits, subject to conditions.
+      - Interim dividend can be declared by the board; final dividend needs members' approval.
+      - Unpaid dividend must be handled under the Act's special account and transfer rules.
+
+      ## Worked example
+      The board declares an interim dividend during the year. The final dividend recommended at year end is approved at the annual general meeting. The two are separate declarations. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Paying dividend out of capital.
+      - Forgetting the time limit for payment after declaration; check the current provision.
+      - Treating an interim dividend as needing shareholder approval first.
+
+      ## Exam tip
+      Draw a timeline of declaration, payment and transfer to the unpaid account. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: 363fa818-3493-76b9-8017-cf9f72369775
+    title: "Accounts of Companies"
+    reading_minutes: 3
+    body: |
+      # Accounts of Companies
+
+      ## Core ideas
+      - Companies must keep books of account at the registered office or another place allowed.
+      - Financial statements include the balance sheet, profit and loss statement and notes, in the prescribed format.
+      - The board's report accompanies the financial statements.
+      - Consolidation applies where the company has subsidiaries.
+
+      ## Worked example
+      The board approves the financial statements, and they are signed by the persons the Act names. They then go to auditors and members. Missing steps lead to penalties. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Confusing the board's report with the auditor's report.
+      - Forgetting the duty to keep books for the period the law sets.
+      - Quoting time limits without checking the current text.
+
+      ## Exam tip
+      Map each document to who prepares it and who signs it. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: e07440a5-f159-719e-8b1f-dc976ee072bc
+    title: "Audit and Auditors"
+    reading_minutes: 3
+    body: |
+      # Audit and Auditors
+
+      ## Core ideas
+      - The auditor gives an independent opinion on whether financial statements give a true and fair view.
+      - Appointment, rotation and removal follow the Act's procedure.
+      - Certain persons are disqualified from being auditors.
+      - The auditor reports on the matters the Act and standards require.
+
+      ## Worked example
+      A partner of the company's director is proposed as auditor. Because of the independence rule, this relationship can disqualify the appointment. Check the exact list of disqualifications in the Act. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Mixing up auditor appointment with removal procedure.
+      - Ignoring the rotation rules for listed and large companies.
+      - Treating the auditor as responsible for preparing the accounts.
+
+      ## Exam tip
+      List disqualifications and duties separately; this avoids overlap in answers. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: 7045df75-3acd-768d-8956-552946b9cf88
+    title: "Companies Incorporated Outside India"
+    reading_minutes: 3
+    body: |
+      # Companies Incorporated Outside India
+
+      ## Core ideas
+      - A foreign company is one incorporated outside India that has a place of business in India.
+      - It must file documents with the Registrar within the time set by law.
+      - It must display its name and country of incorporation at its Indian place of business.
+      - It must file accounts and keep a registered address for service.
+
+      ## Worked example
+      A foreign firm opens a liaison office in India. Whether it counts as having a place of business depends on its activities. If it does, the filing and display duties apply. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Assuming such a company is governed only by its home law.
+      - Forgetting the filing of financial statements.
+      - Mixing up the duties with those for Indian companies.
+
+      ## Exam tip
+      Remember the short checklist: file, display, keep an address, submit accounts. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: 79c6af28-8e29-72c9-8f57-4fc8ff599cf6
+    title: "The Limited Liability Partnership Act, 2008"
+    reading_minutes: 3
+    body: |
+      # The Limited Liability Partnership Act, 2008
+
+      ## Core ideas
+      - An LLP is a body corporate with a separate legal identity and perpetual succession.
+      - Partners have limited liability, but a partner remains liable for their own wrongful acts.
+      - An LLP agreement governs mutual rights and duties; the Act supplies defaults where it is silent.
+      - It needs at least two partners and designated partners.
+
+      ## Worked example
+      A partner commits fraud while acting for the LLP. The LLP is liable, and the wrongdoing partner is personally liable for the fraud, while innocent partners are protected beyond their agreed contribution. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Treating an LLP as an ordinary partnership with unlimited liability.
+      - Ignoring designated partner duties.
+      - Quoting filing and fee details from memory.
+
+      ## Exam tip
+      Compare LLP, partnership and company on liability and legal status in one table. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: 90914bf2-9c22-7cfa-88aa-7a48288958f3
+    title: "The General Clauses Act, 1897"
+    reading_minutes: 3
+    body: |
+      # The General Clauses Act, 1897
+
+      ## Core ideas
+      - The Act gives common definitions and rules for interpreting central Acts and regulations.
+      - It defines terms such as 'person', 'month', 'year' and 'good faith'.
+      - It explains the effect of repeal and amendment.
+      - It covers how time is computed and how documents are served.
+
+      ## Worked example
+      If an Act says 'month' without definition, the General Clauses Act gives it meaning as a calendar month. Likewise, service by registered post is treated as made when the letter would normally arrive. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Thinking the Act creates new rights; it supports interpretation.
+      - Mixing up definitions with their numbered sections; check the Act when unsure.
+      - Forgetting that a contrary intention in a statute overrides these rules.
+
+      ## Exam tip
+      Make a short list of defined words and the meaning of each. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: 17bce64d-16a6-7581-8133-337bcc4d64fa
+    title: "Interpretation of Statutes"
+    reading_minutes: 3
+    body: |
+      # Interpretation of Statutes
+
+      ## Core ideas
+      - Courts interpret statutes to find the intention of the legislature.
+      - The literal rule gives words their plain meaning.
+      - The golden rule modifies the plain meaning to avoid absurdity.
+      - The mischief rule asks what defect the law was meant to cure.
+
+      ## Worked example
+      A law bans 'vehicles' in a park. A literal reading may ban an ambulance in an emergency, which seems absurd. A court applying the golden or purposive approach may read in an exception. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Using the mischief rule where plain words are clear.
+      - Forgetting aids such as the title, preamble and marginal notes.
+      - Mixing up internal aids with external aids.
+
+      ## Exam tip
+      Learn each rule with a one-line test question and one case example from your study text. Revise by writing the core ideas from memory, then check each against your official text.
+
+  - topic_id: de94f3b6-97be-7492-8656-9f128f01a4cf
+    title: "The Foreign Exchange Management Act, 1999"
+    reading_minutes: 3
+    body: |
+      # The Foreign Exchange Management Act, 1999
+
+      ## Core ideas
+      - FEMA governs foreign exchange transactions and aims to facilitate external trade and payments.
+      - It replaced the earlier, stricter control law and treats most contraventions as civil.
+      - Transactions are divided into current account and capital account.
+      - The Reserve Bank and the central government make rules and regulations.
+
+      ## Worked example
+      A resident pays for imported goods. This is a current account transaction and is usually allowed, subject to rules. Buying property abroad is a capital account matter with its own restrictions. Try changing one detail of this example and predict how the answer changes.
+
+      ## Common traps
+      - Assuming every foreign exchange breach is a crime.
+      - Mixing up current and capital account transactions.
+      - Citing limits and permissions from memory; check the current notifications.
+
+      ## Exam tip
+      Sort examples into current or capital account; this is a favourite exam question. Revise by writing the core ideas from memory, then check each against your official text.

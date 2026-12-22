@@ -1,0 +1,18 @@
+# hm_api.model.QuestionForReviewSource
+
+## Load the model package
+```dart
+import 'package:hm_api/api.dart';
+```
+
+## Properties
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**citation** | **String** |  | 
+**url** | **String** |  | 
+**kind** | **String** |  | 
+**answerKeySource** | **String** |  | 
+
+[[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
+
+

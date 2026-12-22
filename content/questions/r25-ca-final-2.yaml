@@ -1,0 +1,694 @@
+set: r25-ca-final-2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  # Group 1, Financial reporting: group accounting and consolidation
+  - topic_id: 134417d5-bd45-7e75-8fa3-b50bb5baec5e
+    difficulty: 2
+    stem: "Under Ind AS 110, which of the following is NOT one of the three elements of control?"
+    options:
+      - { id: a, text: "Power over the investee" }
+      - { id: b, text: "Exposure, or rights, to variable returns from the investee" }
+      - { id: c, text: "Ability to use power to affect the amount of returns" }
+      - { id: d, text: "Holding more than half of the investee's share capital" }
+    correct: d
+    explanation: "Control rests on power, exposure to variable returns and the link between them. A majority shareholding is often evidence of power, but it is not itself one of the three elements."
+  - topic_id: 134417d5-bd45-7e75-8fa3-b50bb5baec5e
+    difficulty: 3
+    stem: "Under Ind AS 103, non-controlling interest in an acquiree that is a present ownership interest is measured at the acquisition date at:"
+    options:
+      - { id: a, text: "Fair value only" }
+      - { id: b, text: "Its proportionate share of identifiable net assets only" }
+      - { id: c, text: "Fair value or proportionate share of identifiable net assets, chosen for each business combination" }
+      - { id: d, text: "Its share of the acquiree's book value of equity" }
+    correct: c
+    explanation: "Ind AS 103 gives a choice for each business combination between fair value and the proportionate share of the acquiree's identifiable net assets."
+  - topic_id: 134417d5-bd45-7e75-8fa3-b50bb5baec5e
+    difficulty: 3
+    stem: "P Ltd acquires 80% of S Ltd for ₹1,000 lakh. The fair value of S Ltd's identifiable net assets is ₹1,100 lakh. NCI is measured at its proportionate share of net assets. Goodwill is:"
+    options:
+      - { id: a, text: "₹120 lakh" }
+      - { id: b, text: "₹100 lakh" }
+      - { id: c, text: "₹220 lakh" }
+      - { id: d, text: "₹160 lakh" }
+    correct: a
+    explanation: "NCI = 20% × 1,100 = 220. Goodwill = 1,000 + 220 − 1,100 = ₹120 lakh."
+  - topic_id: 134417d5-bd45-7e75-8fa3-b50bb5baec5e
+    difficulty: 4
+    stem: "P Ltd acquires 80% of S Ltd for ₹1,000 lakh. S Ltd's identifiable net assets have a fair value of ₹1,100 lakh, and P Ltd measures NCI at its fair value of ₹260 lakh. Goodwill is:"
+    options:
+      - { id: a, text: "₹120 lakh" }
+      - { id: b, text: "₹140 lakh" }
+      - { id: c, text: "₹160 lakh" }
+      - { id: d, text: "₹260 lakh" }
+    correct: c
+    explanation: "Goodwill = consideration + NCI − net assets = 1,000 + 260 − 1,100 = ₹160 lakh. The fair value method puts goodwill attributable to NCI on the balance sheet as well."
+  - topic_id: 134417d5-bd45-7e75-8fa3-b50bb5baec5e
+    difficulty: 3
+    stem: "Under Ind AS 103, where there is clear evidence of the reasons for a bargain purchase, the gain is:"
+    options:
+      - { id: a, text: "Recognised in profit or loss on the acquisition date" }
+      - { id: b, text: "Recognised in OCI and accumulated in equity as capital reserve" }
+      - { id: c, text: "Deducted from goodwill on other acquisitions" }
+      - { id: d, text: "Deferred and amortised over five years" }
+    correct: b
+    explanation: "This is an Indian carve-out. With clear evidence, the gain goes to OCI and is accumulated as capital reserve; without it, the gain goes directly to capital reserve in equity."
+  - topic_id: 134417d5-bd45-7e75-8fa3-b50bb5baec5e
+    difficulty: 3
+    stem: "An acquirer pays legal and due diligence fees for a business combination. Under Ind AS 103 these costs are:"
+    options:
+      - { id: a, text: "Added to goodwill" }
+      - { id: b, text: "Capitalised as part of the cost of investment in the consolidated accounts" }
+      - { id: c, text: "Deducted from non-controlling interest" }
+      - { id: d, text: "Expensed when incurred, except costs of issuing debt or equity" }
+    correct: d
+    explanation: "Acquisition-related costs are expensed. Costs of issuing debt or equity securities follow Ind AS 32 and Ind AS 109 instead."
+  - topic_id: 134417d5-bd45-7e75-8fa3-b50bb5baec5e
+    difficulty: 3
+    stem: "P Ltd sells goods costing ₹400 to its 80% subsidiary S Ltd for ₹500. Half the goods remain in S Ltd's inventory at year end. The unrealised profit eliminated in the consolidated financial statements is:"
+    options:
+      - { id: a, text: "₹50" }
+      - { id: b, text: "₹40" }
+      - { id: c, text: "₹100" }
+      - { id: d, text: "₹10" }
+    correct: a
+    explanation: "Profit on the goods still held = (500 − 400) × 1/2 = ₹50. Ind AS 110 eliminates intra-group profit in full, and on a downstream sale all of it is borne by the parent."
+  - topic_id: 134417d5-bd45-7e75-8fa3-b50bb5baec5e
+    difficulty: 4
+    stem: "S Ltd, an 80% subsidiary, sells goods to its parent and ₹50 of profit remains unrealised in the parent's inventory at year end. How much of the elimination is attributed to the non-controlling interest?"
+    options:
+      - { id: a, text: "Nil" }
+      - { id: b, text: "₹10" }
+      - { id: c, text: "₹40" }
+      - { id: d, text: "₹50" }
+    correct: b
+    explanation: "On an upstream sale the profit sits in the subsidiary's results, so the full ₹50 is eliminated and NCI bears its 20% share, ₹10."
+  - topic_id: 134417d5-bd45-7e75-8fa3-b50bb5baec5e
+    difficulty: 3
+    stem: "A parent sells part of its holding in a subsidiary but keeps control. Under Ind AS 110 the transaction is accounted for as:"
+    options:
+      - { id: a, text: "A sale with gain or loss in profit or loss" }
+      - { id: b, text: "An adjustment to goodwill" }
+      - { id: c, text: "An equity transaction with owners" }
+      - { id: d, text: "A transfer to OCI that is later reclassified" }
+    correct: c
+    explanation: "Changes in ownership that do not change control are transactions with owners in their capacity as owners. The difference goes to equity attributable to the parent, with no gain in profit or loss."
+  - topic_id: 134417d5-bd45-7e75-8fa3-b50bb5baec5e
+    difficulty: 4
+    stem: "When a parent loses control of a subsidiary but keeps a 25% interest, the retained interest is initially measured at:"
+    options:
+      - { id: a, text: "Its share of the former subsidiary's net assets" }
+      - { id: b, text: "Fair value at the date control is lost" }
+      - { id: c, text: "The original cost of the shares" }
+      - { id: d, text: "Nil, as the investment is written off" }
+    correct: b
+    explanation: "Ind AS 110 remeasures any retained interest at fair value when control is lost, and the resulting gain or loss is part of profit or loss."
+  - topic_id: 134417d5-bd45-7e75-8fa3-b50bb5baec5e
+    difficulty: 2
+    stem: "Under Ind AS 28, an investor is presumed to have significant influence if it holds, directly or indirectly, voting power in the investee of at least:"
+    options:
+      - { id: a, text: "10%" }
+      - { id: b, text: "20%" }
+      - { id: c, text: "26%" }
+      - { id: d, text: "51%" }
+    correct: b
+    explanation: "Holding 20% or more of the voting power creates a rebuttable presumption of significant influence."
+  - topic_id: 134417d5-bd45-7e75-8fa3-b50bb5baec5e
+    difficulty: 1
+    stem: "In consolidated financial statements, an investment in an associate is accounted for using:"
+    options:
+      - { id: a, text: "The equity method" }
+      - { id: b, text: "Proportionate consolidation" }
+      - { id: c, text: "Line-by-line consolidation" }
+      - { id: d, text: "The cost model" }
+    correct: a
+    explanation: "Ind AS 28 requires the equity method for associates and joint ventures."
+  - topic_id: 134417d5-bd45-7e75-8fa3-b50bb5baec5e
+    difficulty: 3
+    stem: "Under Ind AS 111, a joint arrangement in which the parties with joint control have rights to the net assets of the arrangement is a:"
+    options:
+      - { id: a, text: "Joint operation" }
+      - { id: b, text: "Associate" }
+      - { id: c, text: "Structured entity" }
+      - { id: d, text: "Joint venture" }
+    correct: d
+    explanation: "Rights to net assets make it a joint venture, accounted for using the equity method. In a joint operation, parties have rights to the assets and obligations for the liabilities."
+  - topic_id: 134417d5-bd45-7e75-8fa3-b50bb5baec5e
+    difficulty: 3
+    stem: "When a subsidiary's reporting date differs from the parent's, Ind AS 110 allows its financial statements to be used for consolidation only if the difference is not more than:"
+    options:
+      - { id: a, text: "Three months" }
+      - { id: b, text: "Six months" }
+      - { id: c, text: "One month" }
+      - { id: d, text: "Twelve months" }
+    correct: a
+    explanation: "The gap cannot exceed three months, and significant transactions in between must be adjusted for."
+  - topic_id: 134417d5-bd45-7e75-8fa3-b50bb5baec5e
+    difficulty: 4
+    stem: "Two subsidiaries of the same parent merge, and control stays with the parent before and after. Under Appendix C of Ind AS 103 this business combination is accounted for using:"
+    options:
+      - { id: a, text: "The acquisition method at fair values" }
+      - { id: b, text: "The equity method" }
+      - { id: c, text: "The pooling of interests method" }
+      - { id: d, text: "The purchase method with goodwill amortised" }
+    correct: c
+    explanation: "Common control combinations use pooling of interests: assets and liabilities are taken at carrying amounts, and no new goodwill is recognised."
+  - topic_id: 134417d5-bd45-7e75-8fa3-b50bb5baec5e
+    difficulty: 3
+    stem: "Under Ind AS 103, the measurement period for adjusting provisional amounts in a business combination cannot exceed:"
+    options:
+      - { id: a, text: "Six months from the acquisition date" }
+      - { id: b, text: "The end of the financial year of acquisition" }
+      - { id: c, text: "Two years from the acquisition date" }
+      - { id: d, text: "One year from the acquisition date" }
+    correct: d
+    explanation: "The measurement period ends when the acquirer has the information it needs, but no later than one year after the acquisition date."
+  - topic_id: 134417d5-bd45-7e75-8fa3-b50bb5baec5e
+    difficulty: 5
+    stem: "P Ltd holds 30% of S Ltd, equity accounted at ₹300. It buys another 40% for ₹600 and gains control. The fair value of the original 30% on that date is ₹450. How is the original 30% treated?"
+    options:
+      - { id: a, text: "Remeasured to ₹450, with a ₹150 gain in profit or loss" }
+      - { id: b, text: "Remeasured to ₹450, with a ₹150 gain in OCI" }
+      - { id: c, text: "Carried forward at ₹300 with no gain" }
+      - { id: d, text: "Remeasured, with a ₹300 gain in profit or loss" }
+    correct: a
+    explanation: "In a step acquisition the previously held interest is remeasured at acquisition-date fair value. The gain of 450 − 300 = ₹150 on an equity-accounted interest goes to profit or loss."
+
+  # Group 1, Financial reporting: Ind AS on assets, revenue and leases
+  - topic_id: cdca2995-3f2b-7ab5-8393-0c7694273f2f
+    difficulty: 2
+    stem: "Which is the correct order of the five steps of revenue recognition under Ind AS 115?"
+    options:
+      - { id: a, text: "Contract, transaction price, performance obligations, allocation, recognition" }
+      - { id: b, text: "Contract, performance obligations, transaction price, allocation, recognition" }
+      - { id: c, text: "Performance obligations, contract, allocation, transaction price, recognition" }
+      - { id: d, text: "Transaction price, contract, performance obligations, recognition, allocation" }
+    correct: b
+    explanation: "Identify the contract, identify the performance obligations, determine the transaction price, allocate it, and recognise revenue as each obligation is satisfied."
+  - topic_id: cdca2995-3f2b-7ab5-8393-0c7694273f2f
+    difficulty: 3
+    stem: "Under Ind AS 115, variable consideration is included in the transaction price only to the extent that it is:"
+    options:
+      - { id: a, text: "Probable that it will be received" }
+      - { id: b, text: "Virtually certain to be received" }
+      - { id: c, text: "Highly probable that a significant reversal of cumulative revenue will not occur" }
+      - { id: d, text: "More likely than not to be earned" }
+    correct: c
+    explanation: "This is the constraint on variable consideration. It stops entities from recognising revenue that they may later have to reverse in a significant amount."
+  - topic_id: cdca2995-3f2b-7ab5-8393-0c7694273f2f
+    difficulty: 3
+    stem: "A contract for ₹90,000 covers product A (stand-alone selling price ₹60,000) and service B (stand-alone selling price ₹40,000). How much of the price is allocated to product A?"
+    options:
+      - { id: a, text: "₹54,000" }
+      - { id: b, text: "₹60,000" }
+      - { id: c, text: "₹50,000" }
+      - { id: d, text: "₹45,000" }
+    correct: a
+    explanation: "Allocation follows relative stand-alone selling prices: 90,000 × 60,000 ÷ 1,00,000 = ₹54,000."
+  - topic_id: cdca2995-3f2b-7ab5-8393-0c7694273f2f
+    difficulty: 3
+    stem: "Under Ind AS 115, an entity need not adjust for a significant financing component if, at contract inception, it expects the gap between transfer of the goods and payment to be:"
+    options:
+      - { id: a, text: "Six months or less" }
+      - { id: b, text: "Two years or less" }
+      - { id: c, text: "Three months or less" }
+      - { id: d, text: "One year or less" }
+    correct: d
+    explanation: "The practical expedient applies where the period between transfer and payment is one year or less."
+  - topic_id: cdca2995-3f2b-7ab5-8393-0c7694273f2f
+    difficulty: 3
+    stem: "A company pays a sales commission that it would not have incurred without winning a three-year contract, and expects to recover it. Under Ind AS 115 the commission is:"
+    options:
+      - { id: a, text: "Always expensed when paid" }
+      - { id: b, text: "Recognised as an asset and amortised over the contract" }
+      - { id: c, text: "Added to revenue from the contract" }
+      - { id: d, text: "Deducted from the transaction price" }
+    correct: b
+    explanation: "Incremental costs of obtaining a contract that are expected to be recovered are capitalised. Expensing is an option only when the amortisation period would be one year or less."
+  - topic_id: cdca2995-3f2b-7ab5-8393-0c7694273f2f
+    difficulty: 2
+    stem: "Which of the following is an optional recognition exemption for lessees under Ind AS 116?"
+    options:
+      - { id: a, text: "Short-term leases of 12 months or less with no purchase option" }
+      - { id: b, text: "All leases of land" }
+      - { id: c, text: "Leases with variable lease payments" }
+      - { id: d, text: "All leases of buildings" }
+    correct: a
+    explanation: "Lessees may choose not to recognise right-of-use assets for short-term leases and leases of low-value assets. Land and buildings get no such exemption."
+  - topic_id: cdca2995-3f2b-7ab5-8393-0c7694273f2f
+    difficulty: 4
+    stem: "A lessee must pay ₹10,000 at the end of each year for 3 years. The discount rate is 10%, and the 3-year annuity factor at 10% is 2.4869. The lease liability at commencement is:"
+    options:
+      - { id: a, text: "₹30,000" }
+      - { id: b, text: "₹27,355" }
+      - { id: c, text: "₹24,869" }
+      - { id: d, text: "₹22,607" }
+    correct: c
+    explanation: "Payments are made in arrears, so the liability is the present value of an ordinary annuity: 10,000 × 2.4869 = ₹24,869. ₹27,355 would be the answer if payments were made at the start of each year."
+  - topic_id: cdca2995-3f2b-7ab5-8393-0c7694273f2f
+    difficulty: 4
+    stem: "A lease liability is ₹24,869. The lessee pays initial direct costs of ₹1,000 and receives a lease incentive of ₹500 from the lessor. There are no restoration costs. The right-of-use asset at commencement is:"
+    options:
+      - { id: a, text: "₹24,869" }
+      - { id: b, text: "₹25,369" }
+      - { id: c, text: "₹25,869" }
+      - { id: d, text: "₹26,369" }
+    correct: b
+    explanation: "ROU asset = lease liability + initial direct costs − lease incentives = 24,869 + 1,000 − 500 = ₹25,369."
+  - topic_id: cdca2995-3f2b-7ab5-8393-0c7694273f2f
+    difficulty: 2
+    stem: "Under Ind AS 16, depreciation of an item of property, plant and equipment begins when:"
+    options:
+      - { id: a, text: "The purchase invoice is received" }
+      - { id: b, text: "The asset is first used for commercial production" }
+      - { id: c, text: "The next financial year starts" }
+      - { id: d, text: "The asset is available for use" }
+    correct: d
+    explanation: "Depreciation starts when the asset is in the location and condition needed to operate as management intends, even if it is not yet in use."
+  - topic_id: cdca2995-3f2b-7ab5-8393-0c7694273f2f
+    difficulty: 3
+    stem: "Under the revaluation model of Ind AS 16, an increase in carrying amount on revaluation is:"
+    options:
+      - { id: a, text: "Always recognised in profit or loss" }
+      - { id: b, text: "Credited directly to retained earnings" }
+      - { id: c, text: "Recognised in OCI as revaluation surplus, except to the extent it reverses an earlier decrease charged to profit or loss" }
+      - { id: d, text: "Recognised as deferred income" }
+    correct: c
+    explanation: "A revaluation gain goes to OCI. The part that reverses an earlier revaluation loss on the same asset recognised in profit or loss is credited to profit or loss."
+  - topic_id: cdca2995-3f2b-7ab5-8393-0c7694273f2f
+    difficulty: 2
+    stem: "Under Ind AS 36, the recoverable amount of an asset is:"
+    options:
+      - { id: a, text: "The lower of fair value less costs of disposal and value in use" }
+      - { id: b, text: "The higher of fair value less costs of disposal and value in use" }
+      - { id: c, text: "Value in use only" }
+      - { id: d, text: "Carrying amount less accumulated depreciation" }
+    correct: b
+    explanation: "An asset is worth the better of selling it or using it, so the recoverable amount is the higher of the two."
+  - topic_id: cdca2995-3f2b-7ab5-8393-0c7694273f2f
+    difficulty: 3
+    stem: "A machine has a carrying amount of ₹500. Its fair value less costs of disposal is ₹380 and its value in use is ₹420. The impairment loss is:"
+    options:
+      - { id: a, text: "₹80" }
+      - { id: b, text: "₹120" }
+      - { id: c, text: "₹100" }
+      - { id: d, text: "Nil" }
+    correct: a
+    explanation: "Recoverable amount is the higher figure, ₹420. Impairment = 500 − 420 = ₹80."
+  - topic_id: cdca2995-3f2b-7ab5-8393-0c7694273f2f
+    difficulty: 3
+    stem: "Under Ind AS 36, an impairment loss recognised for goodwill:"
+    options:
+      - { id: a, text: "Is reversed if the recoverable amount later increases" }
+      - { id: b, text: "Is reversed through OCI" }
+      - { id: c, text: "Is not reversed in a later period" }
+      - { id: d, text: "Can be reversed only within one year" }
+    correct: c
+    explanation: "Goodwill impairment is never reversed, because any later increase would be internally generated goodwill, which cannot be recognised."
+  - topic_id: cdca2995-3f2b-7ab5-8393-0c7694273f2f
+    difficulty: 2
+    stem: "Under Ind AS 38, expenditure incurred in the research phase of an internal project is:"
+    options:
+      - { id: a, text: "Capitalised as an intangible asset" }
+      - { id: b, text: "Capitalised if future benefits are probable" }
+      - { id: c, text: "Deferred and written off over five years" }
+      - { id: d, text: "Recognised as an expense when incurred" }
+    correct: d
+    explanation: "Research costs are always expensed. Only development costs that meet all the Ind AS 38 criteria can be capitalised."
+  - topic_id: cdca2995-3f2b-7ab5-8393-0c7694273f2f
+    difficulty: 3
+    stem: "After initial recognition, investment property under Ind AS 40 is measured using:"
+    options:
+      - { id: a, text: "The fair value model, with changes in profit or loss" }
+      - { id: b, text: "The cost model, with fair value disclosed in the notes" }
+      - { id: c, text: "The revaluation model, with changes in OCI" }
+      - { id: d, text: "A choice between cost and fair value models" }
+    correct: b
+    explanation: "Ind AS 40 permits only the cost model, which differs from IAS 40. Fair value must still be disclosed."
+  - topic_id: cdca2995-3f2b-7ab5-8393-0c7694273f2f
+    difficulty: 4
+    stem: "Which of the following, on its own, does NOT make revenue recognisable over time under Ind AS 115?"
+    options:
+      - { id: a, text: "The customer receives and consumes the benefits as the entity performs" }
+      - { id: b, text: "The entity's performance creates an asset that the customer controls as it is created" }
+      - { id: c, text: "The asset has no alternative use and the entity has an enforceable right to payment for work done" }
+      - { id: d, text: "The contract spans more than one reporting period" }
+    correct: d
+    explanation: "Revenue is recognised over time only when one of the three criteria in options a to c is met. A long contract that meets none of them is recognised at a point in time."
+  - topic_id: cdca2995-3f2b-7ab5-8393-0c7694273f2f
+    difficulty: 4
+    stem: "An online platform arranges hotel rooms for travellers. The hotel provides the room, and the platform never controls the room before it is transferred. It keeps a commission from each booking. Under Ind AS 115 the platform's revenue is:"
+    options:
+      - { id: a, text: "The net commission, as it acts as an agent" }
+      - { id: b, text: "The gross room price, as it acts as principal" }
+      - { id: c, text: "The gross room price, with the hotel's share shown as cost" }
+      - { id: d, text: "Nil until the traveller completes the stay" }
+    correct: a
+    explanation: "The platform does not control the service before transfer, so it is an agent and recognises only its commission."
+
+  # Group 1, Advanced financial management: derivatives and risk management
+  - topic_id: a34d2180-3eec-7e40-8325-5cea4ea0b853
+    difficulty: 2
+    stem: "Which feature distinguishes a futures contract from a forward contract?"
+    options:
+      - { id: a, text: "Futures are customised contracts traded over the counter" }
+      - { id: b, text: "Futures are standardised, exchange-traded and marked to market daily" }
+      - { id: c, text: "Forwards are settled through daily margin payments" }
+      - { id: d, text: "Futures carry higher counterparty risk than forwards" }
+    correct: b
+    explanation: "Futures trade on an exchange in standard sizes, with a clearing house and daily mark-to-market. Forwards are private, customised and usually settled at maturity."
+  - topic_id: a34d2180-3eec-7e40-8325-5cea4ea0b853
+    difficulty: 1
+    stem: "The buyer of a call option has:"
+    options:
+      - { id: a, text: "The right, but not the obligation, to buy the underlying at the strike price" }
+      - { id: b, text: "The obligation to buy the underlying at the strike price" }
+      - { id: c, text: "The right, but not the obligation, to sell the underlying at the strike price" }
+      - { id: d, text: "The obligation to sell the underlying at the strike price" }
+    correct: a
+    explanation: "A call gives its holder a right to buy. The seller (writer) carries the obligation."
+  - topic_id: a34d2180-3eec-7e40-8325-5cea4ea0b853
+    difficulty: 3
+    stem: "A share trades at ₹120. A call option on it with a strike price of ₹100 has a premium of ₹25. The time value of the option is:"
+    options:
+      - { id: a, text: "₹20" }
+      - { id: b, text: "₹5" }
+      - { id: c, text: "₹25" }
+      - { id: d, text: "₹45" }
+    correct: b
+    explanation: "Intrinsic value = 120 − 100 = ₹20. Time value = premium − intrinsic value = 25 − 20 = ₹5."
+  - topic_id: a34d2180-3eec-7e40-8325-5cea4ea0b853
+    difficulty: 3
+    stem: "For European options on a non-dividend share, the spot price is ₹110, the present value of the strike price is ₹100 and the put premium is ₹5. Using put-call parity, the call premium is:"
+    options:
+      - { id: a, text: "₹5" }
+      - { id: b, text: "₹10" }
+      - { id: c, text: "₹15" }
+      - { id: d, text: "₹25" }
+    correct: c
+    explanation: "Put-call parity: C + PV(X) = P + S. So C = 5 + 110 − 100 = ₹15."
+  - topic_id: a34d2180-3eec-7e40-8325-5cea4ea0b853
+    difficulty: 3
+    stem: "A share with no dividends trades at ₹1,000. The risk-free rate is 12% per annum. Using simple interest, the fair price of a 3-month futures contract is:"
+    options:
+      - { id: a, text: "₹1,000" }
+      - { id: b, text: "₹1,030" }
+      - { id: c, text: "₹1,120" }
+      - { id: d, text: "₹1,012" }
+    correct: b
+    explanation: "Under cost of carry, F = S × (1 + r × t) = 1,000 × (1 + 0.12 × 3/12) = ₹1,030."
+  - topic_id: a34d2180-3eec-7e40-8325-5cea4ea0b853
+    difficulty: 3
+    stem: "A fund holds an equity portfolio worth ₹1 crore with a beta of 1.2. Index futures trade at 20,000 with a lot size of 50. To hedge fully against a market fall, the fund should:"
+    options:
+      - { id: a, text: "Sell 12 futures contracts" }
+      - { id: b, text: "Buy 12 futures contracts" }
+      - { id: c, text: "Sell 10 futures contracts" }
+      - { id: d, text: "Buy 10 futures contracts" }
+    correct: a
+    explanation: "One contract is worth 20,000 × 50 = ₹10 lakh. Contracts = (1 crore × 1.2) ÷ 10 lakh = 12. A long portfolio is hedged by selling futures."
+  - topic_id: a34d2180-3eec-7e40-8325-5cea4ea0b853
+    difficulty: 3
+    stem: "The spot rate is ₹80.00 per US dollar. Annual interest rates are 8% in India and 4% in the US. Using interest rate parity, the 1-year forward rate is approximately:"
+    options:
+      - { id: a, text: "₹77.04" }
+      - { id: b, text: "₹83.20" }
+      - { id: c, text: "₹83.08" }
+      - { id: d, text: "₹86.40" }
+    correct: c
+    explanation: "Forward = Spot × (1 + home rate) ÷ (1 + foreign rate) = 80 × 1.08 ÷ 1.04 = ₹83.08. The rupee trades at a forward discount because its interest rate is higher."
+  - topic_id: a34d2180-3eec-7e40-8325-5cea4ea0b853
+    difficulty: 2
+    stem: "Translation exposure arises from:"
+    options:
+      - { id: a, text: "Settling a foreign currency receivable" }
+      - { id: b, text: "A long-term change in competitive position" }
+      - { id: c, text: "A change in interest rates on domestic loans" }
+      - { id: d, text: "Restating the financial statements of foreign operations into the reporting currency" }
+    correct: d
+    explanation: "Translation (accounting) exposure comes from converting a foreign subsidiary's accounts for consolidation. Settling a receivable is transaction exposure."
+  - topic_id: a34d2180-3eec-7e40-8325-5cea4ea0b853
+    difficulty: 3
+    stem: "Economic exposure to exchange rates refers to:"
+    options:
+      - { id: a, text: "Gain or loss on a specific contracted foreign currency transaction" }
+      - { id: b, text: "The effect of unexpected exchange rate changes on a firm's future operating cash flows and value" }
+      - { id: c, text: "The accounting effect of translating foreign subsidiaries" }
+      - { id: d, text: "The risk of a change in domestic interest rates" }
+    correct: b
+    explanation: "Economic exposure is about how currency changes alter future cash flows and competitiveness, even for firms with no foreign currency contracts."
+  - topic_id: a34d2180-3eec-7e40-8325-5cea4ea0b853
+    difficulty: 3
+    stem: "An Indian exporter will receive US$1,00,000 in 6 months. To use a money market hedge, the exporter should now:"
+    options:
+      - { id: a, text: "Borrow the present value of the dollar receivable in USD, convert it to rupees at spot and invest the rupees" }
+      - { id: b, text: "Borrow rupees, convert them to dollars at spot and invest in USD" }
+      - { id: c, text: "Buy US dollars forward for 6 months" }
+      - { id: d, text: "Buy a call option on US dollars" }
+    correct: a
+    explanation: "The dollar loan is repaid from the receivable, so the rupee amount is fixed today. Option b would suit an importer with a dollar payable."
+  - topic_id: a34d2180-3eec-7e40-8325-5cea4ea0b853
+    difficulty: 3
+    stem: "An Indian importer has to pay euros in three months and expects the rupee to weaken against the euro. Under leading and lagging, the importer should:"
+    options:
+      - { id: a, text: "Delay the payment as long as possible" }
+      - { id: b, text: "Sell euros forward" }
+      - { id: c, text: "Pay the euros early" }
+      - { id: d, text: "Buy a put option on euros" }
+    correct: c
+    explanation: "If the euro is expected to cost more rupees later, paying early (leading) locks in today's cheaper rate."
+  - topic_id: a34d2180-3eec-7e40-8325-5cea4ea0b853
+    difficulty: 2
+    stem: "In a plain vanilla interest rate swap:"
+    options:
+      - { id: a, text: "Principal amounts are exchanged at the start and at maturity" }
+      - { id: b, text: "Fixed-rate interest is exchanged for floating-rate interest on a notional principal" }
+      - { id: c, text: "Payments in two different currencies are exchanged" }
+      - { id: d, text: "Both parties pay a fixed rate to each other" }
+    correct: b
+    explanation: "Only interest flows on a notional principal change hands, usually netted. Exchanging principal in two currencies describes a currency swap."
+  - topic_id: a34d2180-3eec-7e40-8325-5cea4ea0b853
+    difficulty: 4
+    stem: "A company buys a 3×6 FRA at 7% per annum on a notional ₹10 crore. On the settlement date the reference rate is 8% per annum. The settlement amount the company receives, discounted at the reference rate for 3 months, is approximately:"
+    options:
+      - { id: a, text: "₹2,50,000" }
+      - { id: b, text: "₹2,43,902" }
+      - { id: c, text: "₹10,00,000" }
+      - { id: d, text: "₹2,45,098" }
+    correct: d
+    explanation: "Interest difference = (8% − 7%) × 10 crore × 3/12 = ₹2,50,000. It is paid at the start of the period, so discount it: 2,50,000 ÷ (1 + 0.08 × 3/12) = 2,50,000 ÷ 1.02 = ₹2,45,098."
+  - topic_id: a34d2180-3eec-7e40-8325-5cea4ea0b853
+    difficulty: 4
+    stem: "A share at ₹100 can move to ₹120 or ₹90 in one period. The risk-free rate is 5% for the period. Using the one-period binomial model, the value of a call with a strike price of ₹100 is approximately:"
+    options:
+      - { id: a, text: "₹9.52" }
+      - { id: b, text: "₹10.00" }
+      - { id: c, text: "₹6.67" }
+      - { id: d, text: "₹20.00" }
+    correct: a
+    explanation: "Risk-neutral probability p = (1.05 − 0.90) ÷ (1.20 − 0.90) = 0.5. Call payoffs are 20 and 0, so value = (0.5 × 20) ÷ 1.05 = ₹9.52."
+  - topic_id: a34d2180-3eec-7e40-8325-5cea4ea0b853
+    difficulty: 2
+    stem: "The delta of a long call option lies between:"
+    options:
+      - { id: a, text: "−1 and 0" }
+      - { id: b, text: "1 and 2" }
+      - { id: c, text: "0 and 1" }
+      - { id: d, text: "−2 and −1" }
+    correct: c
+    explanation: "A call gains value as the share price rises, but by less than one rupee per rupee of share price, so its delta is between 0 and 1. A long put has delta between −1 and 0."
+  - topic_id: a34d2180-3eec-7e40-8325-5cea4ea0b853
+    difficulty: 2
+    stem: "A futures trader's margin account balance falls below the maintenance margin. On the margin call, the trader must deposit enough to:"
+    options:
+      - { id: a, text: "Bring the balance back to the maintenance margin" }
+      - { id: b, text: "Cover the entire contract value" }
+      - { id: c, text: "Do nothing until the contract expires" }
+      - { id: d, text: "Bring the balance back to the initial margin" }
+    correct: d
+    explanation: "The variation margin restores the account to the initial margin level, not just to the maintenance level."
+  - topic_id: a34d2180-3eec-7e40-8325-5cea4ea0b853
+    difficulty: 4
+    stem: "A borrower with a floating-rate loan buys an interest rate cap and sells an interest rate floor. This combination is called:"
+    options:
+      - { id: a, text: "A straddle" }
+      - { id: b, text: "A swaption" }
+      - { id: c, text: "A forward rate agreement" }
+      - { id: d, text: "An interest rate collar" }
+    correct: d
+    explanation: "A collar keeps the borrowing cost within a band. Premium received on the floor offsets the cost of the cap."
+
+  # Group 1, Advanced financial management: portfolio management and mergers
+  - topic_id: 2657ac83-e940-7f95-897f-045b371651c9
+    difficulty: 2
+    stem: "The risk-free rate is 6%, the expected market return is 12% and a share's beta is 1.5. Under CAPM, the required return on the share is:"
+    options:
+      - { id: a, text: "15%" }
+      - { id: b, text: "18%" }
+      - { id: c, text: "12%" }
+      - { id: d, text: "9%" }
+    correct: a
+    explanation: "Required return = Rf + β(Rm − Rf) = 6 + 1.5 × (12 − 6) = 15%."
+  - topic_id: 2657ac83-e940-7f95-897f-045b371651c9
+    difficulty: 2
+    stem: "Which risk can be reduced by holding a well-diversified portfolio?"
+    options:
+      - { id: a, text: "Market risk" }
+      - { id: b, text: "Unsystematic risk" }
+      - { id: c, text: "Interest rate risk that affects all securities" }
+      - { id: d, text: "Inflation risk across the economy" }
+    correct: b
+    explanation: "Unsystematic risk is specific to a company or industry and averages out across many holdings. Systematic risks affect the whole market and remain."
+  - topic_id: 2657ac83-e940-7f95-897f-045b371651c9
+    difficulty: 3
+    stem: "A portfolio earns 14% with a standard deviation of 16%. The risk-free rate is 6%. Its Sharpe ratio is:"
+    options:
+      - { id: a, text: "0.40" }
+      - { id: b, text: "0.875" }
+      - { id: c, text: "0.50" }
+      - { id: d, text: "8.00" }
+    correct: c
+    explanation: "Sharpe ratio = (Rp − Rf) ÷ σp = (14 − 6) ÷ 16 = 0.50."
+  - topic_id: 2657ac83-e940-7f95-897f-045b371651c9
+    difficulty: 3
+    stem: "A portfolio earns 14% and has a beta of 0.8. The risk-free rate is 6%. Its Treynor ratio is:"
+    options:
+      - { id: a, text: "6.4%" }
+      - { id: b, text: "17.5%" }
+      - { id: c, text: "8.0%" }
+      - { id: d, text: "10.0%" }
+    correct: d
+    explanation: "Treynor ratio = (Rp − Rf) ÷ β = (14 − 6) ÷ 0.8 = 10%."
+  - topic_id: 2657ac83-e940-7f95-897f-045b371651c9
+    difficulty: 4
+    stem: "A fund earned 15% with a beta of 1.2. The risk-free rate is 6% and the market return is 13%. Jensen's alpha is:"
+    options:
+      - { id: a, text: "−0.6%" }
+      - { id: b, text: "0.6%" }
+      - { id: c, text: "1.6%" }
+      - { id: d, text: "2.0%" }
+    correct: b
+    explanation: "Expected return = 6 + 1.2 × (13 − 6) = 14.4%. Alpha = 15 − 14.4 = 0.6%."
+  - topic_id: 2657ac83-e940-7f95-897f-045b371651c9
+    difficulty: 4
+    stem: "A portfolio has 50% in A (standard deviation 10%) and 50% in B (standard deviation 20%). The correlation between A and B is zero. The portfolio standard deviation is approximately:"
+    options:
+      - { id: a, text: "11.18%" }
+      - { id: b, text: "15.00%" }
+      - { id: c, text: "12.50%" }
+      - { id: d, text: "5.00%" }
+    correct: a
+    explanation: "Variance = 0.5² × 10² + 0.5² × 20² + 0 = 25 + 100 = 125. Standard deviation = √125 ≈ 11.18%."
+  - topic_id: 2657ac83-e940-7f95-897f-045b371651c9
+    difficulty: 3
+    stem: "Shares A (standard deviation 10%) and B (standard deviation 20%) are perfectly negatively correlated. What proportion should be invested in A to build a zero-risk portfolio?"
+    options:
+      - { id: a, text: "1/3" }
+      - { id: b, text: "1/2" }
+      - { id: c, text: "2/3" }
+      - { id: d, text: "3/4" }
+    correct: c
+    explanation: "With correlation −1, weight of A = σB ÷ (σA + σB) = 20 ÷ 30 = 2/3."
+  - topic_id: 2657ac83-e940-7f95-897f-045b371651c9
+    difficulty: 2
+    stem: "The Security Market Line plots expected return against:"
+    options:
+      - { id: a, text: "Standard deviation" }
+      - { id: b, text: "Variance" }
+      - { id: c, text: "Correlation with the risk-free asset" }
+      - { id: d, text: "Beta" }
+    correct: d
+    explanation: "The SML uses beta, which measures systematic risk. The Capital Market Line uses standard deviation and applies only to efficient portfolios."
+  - topic_id: 2657ac83-e940-7f95-897f-045b371651c9
+    difficulty: 1
+    stem: "Two cement manufacturers merge. This is an example of a:"
+    options:
+      - { id: a, text: "Vertical merger" }
+      - { id: b, text: "Conglomerate merger" }
+      - { id: c, text: "Horizontal merger" }
+      - { id: d, text: "Reverse merger" }
+    correct: c
+    explanation: "A horizontal merger joins firms in the same line of business at the same stage of production."
+  - topic_id: 2657ac83-e940-7f95-897f-045b371651c9
+    difficulty: 3
+    stem: "A Ltd (EPS ₹10) acquires B Ltd (EPS ₹6, 10 lakh shares). The swap ratio is based on EPS. How many shares does A Ltd issue?"
+    options:
+      - { id: a, text: "6 lakh" }
+      - { id: b, text: "10 lakh" }
+      - { id: c, text: "16.67 lakh" }
+      - { id: d, text: "4 lakh" }
+    correct: a
+    explanation: "Swap ratio = 6 ÷ 10 = 0.6 share of A for each share of B. Shares issued = 10 lakh × 0.6 = 6 lakh."
+  - topic_id: 2657ac83-e940-7f95-897f-045b371651c9
+    difficulty: 4
+    stem: "A Ltd: earnings ₹100 lakh, 10 lakh shares, market price ₹100. B Ltd: earnings ₹30 lakh, 5 lakh shares, market price ₹60. A Ltd acquires B Ltd on a market price swap ratio, and synergy adds ₹13 lakh of earnings. The post-merger EPS is:"
+    options:
+      - { id: a, text: "₹10.00" }
+      - { id: b, text: "₹11.00" }
+      - { id: c, text: "₹10.40" }
+      - { id: d, text: "₹11.92" }
+    correct: b
+    explanation: "Swap ratio = 60 ÷ 100 = 0.6, so A issues 5 × 0.6 = 3 lakh shares. EPS = (100 + 30 + 13) ÷ (10 + 3) = 143 ÷ 13 = ₹11.00."
+  - topic_id: 2657ac83-e940-7f95-897f-045b371651c9
+    difficulty: 3
+    stem: "A target facing a hostile bid invites a friendly company to acquire it on better terms. This defence is called:"
+    options:
+      - { id: a, text: "Pac-man defence" }
+      - { id: b, text: "Crown jewel defence" }
+      - { id: c, text: "White knight" }
+      - { id: d, text: "Greenmail" }
+    correct: c
+    explanation: "A white knight is a friendly acquirer brought in to rescue the target from a hostile bidder."
+  - topic_id: 2657ac83-e940-7f95-897f-045b371651c9
+    difficulty: 3
+    stem: "A target sells its most valuable division so that it becomes less attractive to a hostile bidder. This defence is called:"
+    options:
+      - { id: a, text: "Crown jewel defence" }
+      - { id: b, text: "Poison pill" }
+      - { id: c, text: "Golden parachute" }
+      - { id: d, text: "White squire" }
+    correct: a
+    explanation: "The crown jewels are the assets the bidder wants most. Selling them removes the reason for the bid."
+  - topic_id: 2657ac83-e940-7f95-897f-045b371651c9
+    difficulty: 3
+    stem: "A profitable unlisted company merges into a smaller listed company so that the combined business becomes listed. This is generally called a:"
+    options:
+      - { id: a, text: "Horizontal merger" }
+      - { id: b, text: "Conglomerate merger" }
+      - { id: c, text: "Demerger" }
+      - { id: d, text: "Reverse merger" }
+    correct: d
+    explanation: "In a reverse merger the larger or healthier business merges into the smaller entity, here to obtain a listing."
+  - topic_id: 2657ac83-e940-7f95-897f-045b371651c9
+    difficulty: 4
+    stem: "A Ltd: earnings ₹200 lakh, 20 lakh shares. B Ltd: earnings ₹60 lakh, 10 lakh shares. The merger brings synergy earnings of ₹20 lakh. What is the maximum swap ratio (shares of A per share of B) A Ltd can offer without diluting its EPS?"
+    options:
+      - { id: a, text: "0.60" }
+      - { id: b, text: "0.80" }
+      - { id: c, text: "0.75" }
+      - { id: d, text: "1.25" }
+    correct: b
+    explanation: "A's EPS is ₹10. Combined earnings = 200 + 60 + 20 = 280, so total shares can be at most 28 lakh. A can issue 8 lakh shares for 10 lakh B shares, a ratio of 0.80."
+  - topic_id: 2657ac83-e940-7f95-897f-045b371651c9
+    difficulty: 3
+    stem: "A Ltd (value ₹1,000 crore) buys B Ltd (value ₹400 crore) for ₹450 crore in cash. The combined firm is worth ₹1,500 crore. The NPV of the acquisition to A Ltd's shareholders is:"
+    options:
+      - { id: a, text: "₹100 crore" }
+      - { id: b, text: "₹150 crore" }
+      - { id: c, text: "₹50 crore" }
+      - { id: d, text: "−₹50 crore" }
+    correct: c
+    explanation: "Synergy = 1,500 − (1,000 + 400) = 100. Premium paid = 450 − 400 = 50. NPV = 100 − 50 = ₹50 crore."
+  - topic_id: 2657ac83-e940-7f95-897f-045b371651c9
+    difficulty: 2
+    stem: "An investor puts 40% in a share with beta 1.5 and 60% in a share with beta 0.5. The portfolio beta is:"
+    options:
+      - { id: a, text: "1.0" }
+      - { id: b, text: "1.1" }
+      - { id: c, text: "0.8" }
+      - { id: d, text: "0.9" }
+    correct: d
+    explanation: "Portfolio beta is the weighted average: 0.4 × 1.5 + 0.6 × 0.5 = 0.6 + 0.3 = 0.9."

@@ -1,0 +1,19 @@
+{
+  "name": "engagement",
+  "summary": "Learner engagement: notification planner and templates, personal profile signals, next best action, milestones and surprise bonus.",
+  "owns": [
+    "NotifyTemplate",
+    "EngagementProfile",
+    "Milestone"
+  ],
+  "responsibilities": [
+    "pick at most one meaningful nudge per learner per day from real state",
+    "next best action with reasons",
+    "milestones and bounded Points surprise bonus"
+  ],
+  "dependsOn": [],
+  "publishes": [],
+  "buildWeek": 4,
+  "coverageTarget": 90,
+  "founderApprovalRequired": false
+}

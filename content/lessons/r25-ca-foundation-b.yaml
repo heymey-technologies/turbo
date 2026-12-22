@@ -1,0 +1,603 @@
+review_status: in_review
+source_citation: "HeyMey original lesson (R25, in review)."
+lessons:
+  - topic_id: 3d2f8720-ab3c-78e4-8994-a4a59a614a34
+    title: "Bank Reconciliation Statement"
+    reading_minutes: 3
+    body: |
+      # Bank Reconciliation Statement
+
+      ## What it is
+      A Bank Reconciliation Statement (BRS) explains why the balance in your cash book differs from the balance in the bank's passbook (statement) on the same date. It is not a ledger account. It is a statement prepared to find the reasons for the gap and to confirm both records are right.
+
+      ## Why the two balances differ
+      - Cheques issued but not yet presented to the bank.
+      - Cheques deposited but not yet cleared.
+      - Bank charges, interest and direct credits (for example a customer paying straight into your account) that you have not yet recorded.
+      - Errors in either book.
+
+      ## Key ideas
+      - Items that are only timing differences (uncleared cheques) need no entry in the cash book.
+      - Items the bank has recorded but you have not (charges, interest, direct deposits) must be entered in the cash book.
+      - Start from a known balance and add or subtract items to reach the other balance.
+
+      ## Worked example
+      Balance as per cash book: ₹10,000 (debit).
+      Cheque issued ₹2,000 not yet presented. Cheque deposited ₹1,500 not yet cleared.
+      Starting with the cash book balance: add back the cheque issued not presented (+2,000) and subtract the cheque deposited not cleared (−1,500).
+      Balance as per passbook = 10,000 + 2,000 − 1,500 = ₹10,500.
+
+      ## Common traps
+      - Changing the sign when starting from an overdraft balance. A debit cash book balance means money in bank; a credit balance means an overdraft.
+      - Adjusting the cash book for uncleared cheques. They are timing items only.
+      - Forgetting that the effect of each item reverses when you go from the passbook to the cash book.
+
+      ## Exam tip
+      Write the starting balance with its type (favourable or overdraft) first, then go down the list of items one at a time and tick each one off.
+  - topic_id: 76a13068-d248-7892-88af-859c99e4c3c8
+    title: "Depreciation and Inventories"
+    reading_minutes: 3
+    body: |
+      # Depreciation and Inventories
+
+      ## What it is
+      Depreciation spreads the cost of a fixed asset over its useful life. Inventory valuation decides how much unsold stock to carry forward in the balance sheet. Both affect profit.
+
+      ## Key ideas for depreciation
+      - Straight-line method: (cost − scrap value) ÷ life, the same amount every year.
+      - Written-down value method: a fixed percentage on the opening book value, so the charge falls each year.
+      - Depreciation is a non-cash charge. It reduces profit but not cash.
+
+      ## Key ideas for inventories
+      - Inventories are valued at cost or net realisable value, whichever is lower.
+      - Cost includes purchase price and costs of bringing goods to their present location and condition.
+      - Cost formulas: FIFO (first in, first out) and weighted average. LIFO is not allowed by the Indian standard.
+
+      ## Worked example
+      A machine costs ₹1,00,000 and has a scrap value of ₹10,000 and a life of 5 years.
+      Straight-line charge = (1,00,000 − 10,000) ÷ 5 = ₹18,000 a year.
+      On a 20% WDV basis the first year charge is ₹20,000 and the second year is 20% of ₹80,000 = ₹16,000.
+
+      ## Common traps
+      - Using cost instead of book value as the base under WDV.
+      - Forgetting scrap value in straight-line.
+      - Applying net realisable value only when it is higher. The rule picks the lower figure.
+
+      ## Exam tip
+      For stock questions, list each receipt and issue in order. Under FIFO the closing stock is made of the latest purchases.
+  - topic_id: 0bb77b29-e94f-740a-8c4f-afc29d5c1d62
+    title: "Partnership Accounts"
+    reading_minutes: 3
+    body: |
+      # Partnership Accounts
+
+      ## What it is
+      Partnership accounts record how profits are shared and how changes in the firm, such as admission, retirement and death of a partner, are handled.
+
+      ## Key ideas
+      - Without an agreement, partners share profits equally and get no salary or interest on capital. Interest on a partner's loan is 6% a year.
+      - Interest on drawings is charged to the partner and is credited to the profit and loss appropriation account.
+      - Sacrificing ratio = old share − new share. It is used on admission.
+      - Gaining ratio = new share − old share. It is used on retirement or death.
+      - Goodwill is the extra value of a firm's reputation. Methods: average profit, super profit, capitalisation.
+      - Revaluation profit or loss goes to the old partners in the old ratio.
+
+      ## Worked example
+      A and B share profits 3:2. C is admitted for 1/5, taking equally from both.
+      Each gives up 1/10. New shares: A = 3/5 − 1/10 = 1/2, B = 2/5 − 1/10 = 3/10, C = 1/5.
+      New ratio = 5:3:2.
+
+      ## Common traps
+      - Mixing up sacrifice and gain.
+      - Sharing revaluation profit in the new ratio.
+      - Forgetting that average time on drawings depends on when the money is withdrawn.
+
+      ## Exam tip
+      Write the old and new shares as fractions with a common denominator before subtracting. It avoids almost every arithmetic slip.
+  - topic_id: 8031c487-dc55-7b18-8401-284af68c1ffc
+    title: "Company Accounts"
+    reading_minutes: 3
+    body: |
+      # Company Accounts
+
+      ## What it is
+      Company accounts cover how a company raises money by issuing shares and debentures, and what happens when shares are forfeited or reissued.
+
+      ## Key ideas
+      - Share capital is called up in stages: application, allotment and calls.
+      - Shares issued above face value create a Securities Premium, which cannot be treated as profit. It can be used for purposes listed in Section 52, such as writing off preliminary expenses.
+      - Forfeiture: when a shareholder fails to pay a call, the shares can be cancelled. Share Capital is debited with the amount called up, and the amount paid is credited to Share Forfeiture Account.
+      - On reissue, any discount cannot exceed the forfeiture balance for those shares. The balance left goes to Capital Reserve.
+      - Debentures: discount or premium on redemption is a loss on issue.
+
+      ## Worked example
+      100 shares of ₹10, fully called, are forfeited after ₹6 was paid. They are reissued at ₹8.
+      Discount = ₹2. Gain = (6 − 2) × 100 = ₹400, transferred to Capital Reserve.
+
+      ## Common traps
+      - Debiting Share Capital with only the amount paid instead of the amount called up.
+      - Treating premium as income.
+      - Treating pre-incorporation profits as revenue profit. They are capital profits.
+
+      ## Exam tip
+      Draw a small table of called up, paid and unpaid per share before posting any forfeiture entry.
+  - topic_id: 5f5d0cbf-95f8-71a3-807a-29c10dcbc5e5
+    title: "Indian Partnership Act, 1932"
+    reading_minutes: 3
+    body: |
+      # Indian Partnership Act, 1932
+
+      ## What it is
+      The Act governs ordinary partnerships in India. Section 4 defines a partnership as the relation between persons who agree to share profits of a business carried on by all or any of them acting for all.
+
+      ## Key ideas
+      - The ordinary firm can have at most 50 partners, as set under the Companies Act, 2013 and its Rules.
+      - Each partner is both agent and principal, so the acts of one bind the others.
+      - Liability is joint and several and extends to personal assets (Section 25).
+      - Registration is optional. If the firm is not registered, it cannot sue third parties on contract (Section 69).
+      - A minor may be admitted to the benefits, but not as a full partner. He has six months after majority to decide.
+      - Holding out (Section 28): someone who presents himself as a partner can be held liable as one.
+      - Without a contract, profits are shared equally and a partner's advance beyond capital earns 6% a year.
+
+      ## Memory hook
+      Think PARTNER: Profits shared, Agency mutual, Risk unlimited, Termination by death unless contract says otherwise, No registration needed, Equal shares by default, Rights under contract.
+
+      ## Common traps
+      - Believing registration is compulsory.
+      - Thinking a minor is liable personally beyond his share in the firm.
+      - Forgetting that death dissolves the firm unless the contract says otherwise (Section 42).
+
+      ## Exam tip
+      In case-law questions, first ask whether the persons truly share profits of a business and act as agents for one another.
+  - topic_id: e97ac7b6-eb51-7ea4-8cd7-dad5a7b3ce1b
+    title: "Limited Liability Partnership Act, 2008"
+    reading_minutes: 3
+    body: |
+      # Limited Liability Partnership Act, 2008
+
+      ## What it is
+      An LLP combines the flexibility of a partnership with the limited liability of a company. It is a body corporate with a legal personality separate from its partners.
+
+      ## Key ideas
+      - At least two partners are required. There is no upper limit.
+      - At least two designated partners who are individuals. At least one must be resident in India. Resident means staying in India for at least 120 days in the financial year.
+      - The LLP is formed by filing an incorporation document with the Registrar.
+      - The name must end with LLP or Limited Liability Partnership.
+      - An LLP agreement governs mutual rights. If there is none, the First Schedule applies.
+      - Partners are liable only up to their agreed contribution, except in cases of fraud.
+      - Perpetual succession: the LLP continues despite changes in partners.
+      - Annual return is filed within 60 days of the end of the financial year.
+
+      ## Memory hook
+      LLP = Legal person + Limited liability + Partnership flexibility.
+
+      ## Common traps
+      - Thinking partners are personally liable for the LLP's debts. Only a partner's own wrongful acts expose him to personal liability.
+      - Confusing the minimum of two partners with the seven needed for a public company.
+      - Assuming a partner's death ends the LLP.
+
+      ## Exam tip
+      When asked which law applies to an LLP, remember it is the LLP Act first, with the Partnership Act not applicable.
+  - topic_id: d315e7c6-9325-76e4-80a1-e267b18ca465
+    title: "Companies Act, 2013"
+    reading_minutes: 3
+    body: |
+      # Companies Act, 2013
+
+      ## What it is
+      The Companies Act, 2013 governs the formation, management and winding up of companies in India. A company is an artificial legal person, separate from its members.
+
+      ## Key ideas
+      - Types: private company (2 to 200 members), public company (at least 7 members) and One Person Company (one member who is an Indian citizen and resident).
+      - Memorandum of Association states the company's name, registered office, objects, liability and capital. Acts beyond the objects clause are ultra vires and void.
+      - Articles of Association hold the rules for internal management.
+      - Directors: at least 3 in a public company, 2 in a private company and 1 in an OPC. The maximum is 15 unless a special resolution is passed.
+      - An Annual General Meeting must be held so that no more than 15 months pass between two meetings.
+      - Ordinary resolution needs a simple majority. A special resolution needs votes in favour at least three times those against.
+
+      ## Memory hook
+      7 for Public, 2 for Private, 1 for OPC.
+
+      ## Common traps
+      - Confusing the Memorandum with the Articles.
+      - Thinking a private company can invite the public to subscribe for its shares. It cannot.
+      - Counting 50 or 100 as the private company limit. It is 200.
+
+      ## Exam tip
+      Tabulate the minimum members and directors for each company type once, and revise the table before the exam.
+  - topic_id: 35c35da6-0fee-7997-88c3-f3d65ac20a23
+    title: "Equations, Inequalities, Sequences and Series"
+    reading_minutes: 4
+    body: |
+      # Equations, Inequalities, Sequences and Series
+
+      ## What it is
+      This topic covers solving linear and quadratic equations, inequalities, and the progressions AP and GP.
+
+      ## Key ideas
+      - Quadratic ax² + bx + c = 0: sum of roots = −b/a, product = c/a, discriminant D = b² − 4ac. If D > 0 two real roots, D = 0 equal roots, D < 0 no real roots.
+      - Inequality: when you multiply or divide by a negative number, the sign flips.
+      - AP: nth term = a + (n − 1)d. Sum of n terms = n/2 [2a + (n − 1)d].
+      - GP: nth term = a rⁿ⁻¹. Sum of n terms = a(rⁿ − 1)/(r − 1). Sum to infinity = a/(1 − r), only if |r| < 1.
+
+      ## Worked example
+      GP 6, 2, 2/3, ...: a = 6, r = 1/3. Sum to infinity = 6 ÷ (2/3) = 9.
+      AP 2, 4, 6, ...: sum of 10 terms = 5 × (4 + 18) = 110.
+
+      ## Common traps
+      - Forgetting to flip the inequality sign when dividing by a negative.
+      - Using the infinite-sum formula when |r| ≥ 1.
+      - Mixing up n and n − 1 in the nth term formula.
+
+      ## Exam tip
+      For simultaneous equations, add or subtract the equations first. It is faster than substitution.
+  - topic_id: 84ea8e2b-1850-798f-8732-4ae66717c867
+    title: "Permutations, Combinations and Sets"
+    reading_minutes: 3
+    body: |
+      # Permutations, Combinations and Sets
+
+      ## What it is
+      Permutations count arrangements, where order matters. Combinations count selections, where order does not matter. Sets describe collections and the relations between them.
+
+      ## Key ideas
+      - n! = n × (n − 1) × ... × 1.
+      - ⁿPᵣ = n!/(n − r)!. ⁿCᵣ = n!/(r!(n − r)!). Also ⁿCᵣ = ⁿCₙ₋ᵣ.
+      - Arrangements with repeated letters: n!/(p! q! ...).
+      - A set of n elements has 2ⁿ subsets.
+      - n(A ∪ B) = n(A) + n(B) − n(A ∩ B).
+      - A − B contains elements in A but not in B.
+
+      ## Worked example
+      How many ways can the letters of LEVEL be arranged? Five letters with L twice and E twice: 5!/(2! × 2!) = 30.
+      A committee of 3 with exactly 2 women from 5 men and 4 women: ⁴C₂ × ⁵C₁ = 6 × 5 = 30.
+
+      ## Common traps
+      - Using permutation when order does not matter.
+      - Forgetting to divide for repeated items.
+      - Double counting the overlap in union problems.
+
+      ## Exam tip
+      Ask first, does the order matter? If a different order gives a new outcome, it is a permutation.
+  - topic_id: a8b333c2-de8f-769c-8cd6-8ba4fbed8b91
+    title: "Central Tendency and Dispersion"
+    reading_minutes: 3
+    body: |
+      # Central Tendency and Dispersion
+
+      ## What it is
+      Measures of central tendency give a typical value of the data. Measures of dispersion show how spread out the values are.
+
+      ## Key ideas
+      - Mean = sum ÷ number of items. Median = middle value after sorting. Mode = most frequent value.
+      - Empirical relation: Mode = 3 Median − 2 Mean.
+      - Geometric mean of two numbers = √(ab). Harmonic mean of two numbers = 2ab/(a + b).
+      - Range = largest − smallest. Variance = mean of squared deviations. Standard deviation = √variance.
+      - Coefficient of variation = (SD ÷ mean) × 100. A smaller CV means more consistent data.
+      - Adding a constant to all values changes the mean but not the SD. Multiplying by a constant scales the SD by that constant.
+
+      ## Worked example
+      Data 2, 4, 6, 8: mean = 5. Squared deviations 9, 1, 1, 9 sum to 20. Variance = 20/4 = 5.
+      Mean 50 and SD 10 give CV = 20%.
+
+      ## Common traps
+      - Forgetting to sort before finding the median.
+      - Dividing by n − 1 when the question gives a population.
+      - Comparing SDs directly when the means differ greatly. Use CV.
+
+      ## Exam tip
+      Learn the three formulas with the constants: GM and HM for two numbers, plus the mode relation. They appear often.
+  - topic_id: e766e0fa-753f-7ac8-812b-a1cadfd9da42
+    title: "Probability and Distributions"
+    reading_minutes: 3
+    body: |
+      # Probability and Distributions
+
+      ## What it is
+      Probability measures how likely an event is, from 0 (impossible) to 1 (certain). Distributions describe the probabilities of all possible outcomes.
+
+      ## Key ideas
+      - P(A) = favourable outcomes ÷ total outcomes. P(not A) = 1 − P(A).
+      - Mutually exclusive events: P(A ∪ B) = P(A) + P(B).
+      - Independent events: P(A ∩ B) = P(A) × P(B).
+      - Conditional probability: P(A | B) = P(A ∩ B)/P(B).
+      - Binomial: mean = np, variance = npq, where q = 1 − p.
+      - Poisson: mean = variance.
+      - Normal: bell-shaped, symmetric about the mean, total area 1. Mean = median = mode.
+
+      ## Worked example
+      Two dice are thrown. Sum of 7 can occur in 6 ways out of 36, so P = 1/6.
+      Binomial with n = 20, p = 0.2: mean = 4 and variance = 20 × 0.2 × 0.8 = 3.2.
+
+      ## Common traps
+      - Treating events as independent when they are exclusive. Exclusive events with positive probabilities are never independent.
+      - Forgetting q in the binomial variance.
+      - Adding probabilities when you should multiply.
+
+      ## Exam tip
+      Write down whether the question says and (multiply, independent) or or (add, exclusive) before computing.
+  - topic_id: 19441d07-668e-7c5c-8693-af43ffcb86ea
+    title: "Correlation and Regression"
+    reading_minutes: 3
+    body: |
+      # Correlation and Regression
+
+      ## What it is
+      Correlation measures the strength and direction of a linear relationship between two variables. Regression gives an equation to estimate one variable from the other.
+
+      ## Key ideas
+      - Karl Pearson's r lies between −1 and +1. r = 0 means no linear relation.
+      - r is unchanged by change of origin and scale.
+      - Spearman's rank correlation: ρ = 1 − 6Σd²/(n(n² − 1)).
+      - Regression coefficients: b_yx = r σy/σx and b_xy = r σx/σy. Their product equals r².
+      - r and both regression coefficients have the same sign.
+      - Both regression lines pass through (mean of X, mean of Y).
+      - Correlation does not prove cause and effect.
+
+      ## Worked example
+      b_yx = 1.2 and b_xy = 0.3, both positive: r² = 0.36, so r = 0.6.
+      Rank correlation with n = 5 and Σd² = 10: ρ = 1 − 60/120 = 0.5.
+
+      ## Common traps
+      - Using the wrong sign for r when taking a square root. Use the sign of the regression coefficients.
+      - Believing r = 0 means no relationship at all.
+      - Using the Y-on-X line to estimate X.
+
+      ## Exam tip
+      If the regression coefficients have opposite signs or their product exceeds 1, the data given is inconsistent.
+  - topic_id: a0f2d6fb-312e-712a-8372-98043376313e
+    title: "Index Numbers"
+    reading_minutes: 3
+    body: |
+      # Index Numbers
+
+      ## What it is
+      An index number shows the change in a variable, such as price, over time relative to a base year, whose index is taken as 100.
+
+      ## Key ideas
+      - Simple aggregative index = ΣP₁/ΣP₀ × 100.
+      - Laspeyres uses base-year quantities: Σp₁q₀/Σp₀q₀ × 100.
+      - Paasche uses current-year quantities: Σp₁q₁/Σp₀q₁ × 100.
+      - Fisher's ideal index is the geometric mean of Laspeyres and Paasche.
+      - Time reversal test: P₀₁ × P₁₀ = 1. Factor reversal test: P₀₁ × Q₀₁ = Σp₁q₁/Σp₀q₀.
+      - Real wage = money wage ÷ cost of living index × 100.
+
+      ## Worked example
+      Laspeyres = 108 and Paasche = 75: Fisher = √(108 × 75) = √8100 = 90.
+      Money wage ₹15,000 with CPI 150 gives a real wage of ₹10,000.
+
+      ## Common traps
+      - Swapping the quantity base in Laspeyres and Paasche.
+      - Forgetting to multiply by 100.
+      - Claiming Laspeyres passes the reversal tests. Only Fisher's index does.
+
+      ## Exam tip
+      Remember L for Last (base) year quantities, P for Present year quantities.
+  - topic_id: 7b6b9b4e-b0fb-737e-8fe7-544e1cd0a1a7
+    title: "Theory of Production and Cost"
+    reading_minutes: 3
+    body: |
+      # Theory of Production and Cost
+
+      ## What it is
+      This topic explains how output depends on inputs and how costs change as output changes.
+
+      ## Key ideas
+      - Short run: at least one factor is fixed. Long run: all factors are variable.
+      - Law of diminishing returns: adding more of a variable factor to fixed factors eventually reduces marginal product.
+      - Returns to scale: constant, increasing or decreasing when all inputs change together.
+      - Total cost = fixed cost + variable cost. Average cost = TC/Q. Marginal cost = change in TC for one more unit.
+      - MC cuts average cost at the minimum of average cost. MP cuts AP at the maximum of AP.
+      - Economies of scale lower long-run average cost.
+
+      ## Worked example
+      TC = ₹500 at 50 units and ₹540 at 52 units. MC = 40/2 = ₹20.
+      TC = ₹900, TVC = ₹600 gives TFC = ₹300.
+
+      ## Common traps
+      - Treating diminishing returns as the same thing as decreasing returns to scale.
+      - Including fixed cost in marginal cost.
+      - Thinking average cost is minimum where MC is minimum.
+
+      ## Exam tip
+      Draw a quick sketch of the U-shaped AC and MC curves. The crossing point settles several questions at once.
+  - topic_id: 65b2c709-1217-7f65-8c50-16fac10a25b6
+    title: "Price Determination in Markets"
+    reading_minutes: 3
+    body: |
+      # Price Determination in Markets
+
+      ## What it is
+      Price and output depend on the market structure, that is, how many sellers there are and how similar their products are.
+
+      ## Key ideas
+      - Perfect competition: many sellers, identical product, free entry. Firms are price takers and AR = MR = price. Profit is maximum where MR = MC. In the long run, firms earn normal profit.
+      - Monopoly: a single seller with no close substitutes. The firm is a price maker and MR is below AR.
+      - Monopolistic competition: many sellers of differentiated products, such as soap brands.
+      - Oligopoly: a few sellers, with mutual interdependence. The kinked demand curve explains price rigidity.
+      - Price discrimination: different prices for the same product to different buyers.
+
+      ## Memory hook
+      Compete (many, same), Monopoly (one), Monopolistic (many, different), Oligopoly (few, watching).
+
+      ## Common traps
+      - Saying a monopolist can set both price and quantity freely. Demand limits the choice.
+      - Thinking perfect competition gives abnormal profit in the long run.
+      - Confusing monopolistic competition with monopoly.
+
+      ## Exam tip
+      Start by asking how many sellers there are and whether the product is identical. That identifies the market.
+  - topic_id: b5051b8d-db9d-780c-8de0-e5a8162598c7
+    title: "Business Cycles"
+    reading_minutes: 3
+    body: |
+      # Business Cycles
+
+      ## What it is
+      A business cycle is the recurring rise and fall of overall economic activity, measured by output, income and employment.
+
+      ## Key ideas
+      - Four phases: expansion, peak, contraction (recession) and trough.
+      - Expansion: output, employment and investment rise. Near the peak inflation pressure is highest.
+      - Contraction: output and employment fall. Unemployment is highest near the trough.
+      - Cycles recur, but their length and strength are not fixed.
+      - Expansionary fiscal policy (more spending or lower taxes) fights recession. Tight monetary policy (higher interest rates) cools an overheated boom.
+
+      ## Memory hook
+      Up, Top, Down, Bottom: expansion, peak, contraction, trough.
+
+      ## Common traps
+      - Believing cycles are exactly periodic.
+      - Mixing up the peak (highest) with the trough (lowest).
+      - Applying the wrong policy: cutting rates in a boom fuels inflation.
+
+      ## Exam tip
+      For policy questions, first decide whether the economy is overheating or weak. The policy answer follows from that.
+  - topic_id: eab0247c-7c23-7e31-8dff-9132bd99d423
+    title: "Business and Commercial Knowledge"
+    reading_minutes: 3
+    body: |
+      # Business and Commercial Knowledge
+
+      ## What it is
+      This topic covers forms of business organisation, the sectors of an economy, trade and the services that support trade.
+
+      ## Key ideas
+      - Forms: sole proprietorship (one owner, unlimited liability), partnership, Hindu Undivided Family business (run by the Karta), co-operative society (one member, one vote) and company.
+      - Sectors: primary (agriculture, mining), secondary (manufacturing) and tertiary (services).
+      - Commerce = trade + aids to trade. Aids to trade include banking, insurance, transport, warehousing and communication.
+      - Insurance rests on utmost good faith.
+      - A crossed cheque is paid only through a bank account.
+      - A bill of lading is issued by the carrier in sea transport and is a document of title.
+      - Wholesalers link manufacturers and retailers.
+
+      ## Memory hook
+      Primary takes from nature, secondary makes, tertiary serves.
+
+      ## Common traps
+      - Counting insurance as trade rather than as an aid to trade.
+      - Confusing a bill of lading with a bill of exchange.
+      - Thinking co-operative voting follows shareholding.
+
+      ## Exam tip
+      Match each term with its one-line definition in a small table and revise it daily. Most questions are direct definitions.
+  - topic_id: 2ec78297-91ae-7db0-8ffe-abaaead50080
+    title: "Logical Reasoning"
+    reading_minutes: 3
+    body: |
+      # Logical Reasoning
+
+      ## What it is
+      Logical reasoning tests pattern spotting, coding, relations, directions, ranking and simple deductions.
+
+      ## Key ideas
+      - Series: look at differences, ratios, squares, cubes, or products such as n(n + 1).
+      - Coding: find the rule on a known word, then apply it to the new word.
+      - Blood relations: build a small family tree.
+      - Directions: draw the path and use the Pythagoras theorem for the straight-line distance.
+      - Ranking: rank from bottom = total − rank from top + 1.
+      - Syllogisms: draw circles for each statement.
+      - Clock: each hour mark is 30°, each minute mark is 6°.
+
+      ## Worked example
+      Series 2, 6, 12, 20, 30: these are 1×2, 2×3, 3×4, 4×5, 5×6, so the next is 6×7 = 42.
+      A man walks 3 km east and 4 km north: distance = √(9 + 16) = 5 km.
+
+      ## Common traps
+      - Stopping at the first pattern that fits two terms.
+      - Forgetting the +1 in ranking from the other end.
+      - Mixing up father's brother (uncle) with mother's brother (maternal uncle) in relation questions.
+
+      ## Exam tip
+      Spend at most a minute on a series. If no pattern appears, skip and come back.
+  - topic_id: 1a0cd985-5483-752d-840f-2985898394de
+    title: "Mathematics of Finance"
+    reading_minutes: 3
+    body: |
+      # Mathematics of Finance
+
+      ## What it is
+      This topic covers simple and compound interest, present and future values, depreciation, annuities and perpetuities.
+
+      ## Key ideas
+      - Simple interest = P × R × T / 100.
+      - Compound amount = P (1 + r)ⁿ, where r is the rate per period and n the number of periods.
+      - For two years, CI − SI = P (R/100)².
+      - Half-yearly compounding: use half the annual rate and double the number of years.
+      - Present value = future value ÷ (1 + r)ⁿ.
+      - Perpetuity: present value = payment ÷ rate.
+      - Straight-line depreciation = (cost − scrap) ÷ life.
+      - A sinking fund builds a sum for replacing an asset or repaying a debt.
+
+      ## Worked example
+      ₹10,000 at 10% for 2 years: amount = 10,000 × 1.1 × 1.1 = ₹12,100, so CI = ₹2,100. SI = ₹2,000, so the difference is ₹100.
+      A perpetuity paying ₹5,000 at 10% has value ₹50,000.
+
+      ## Common traps
+      - Using the annual rate when interest is compounded half-yearly.
+      - Reporting the amount when asked for the interest.
+      - Confusing a perpetuity's formula with that of a single payment.
+
+      ## Exam tip
+      Write the rate per period and the number of periods first. Then the formula is a single step.
+  - topic_id: ac281cf5-ea7b-7595-84e4-63364e1e5ba5
+    title: "Accounting for Special Transactions"
+    reading_minutes: 3
+    body: |
+      # Accounting for Special Transactions
+
+      ## What it is
+      Special transactions include consignment, joint venture, sale on approval and hire purchase. Each has its own account treatment.
+
+      ## Key ideas
+      - Consignment: the consignor sends goods to a consignee, who sells as an agent. Ownership stays with the consignor. The consignee earns commission, and del credere commission if he bears bad debts.
+      - Unsold stock is valued at cost plus a proportion of the consignor's direct expenses. A normal loss is absorbed by the remaining units.
+      - Account sales is the consignee's statement to the consignor.
+      - Joint venture: two or more persons share profit in an agreed ratio.
+      - Sale on approval: the sale is recorded on approval or when the time limit lapses.
+      - Hire purchase: possession passes at once, ownership after the last instalment. Interest = total payments − cash price.
+
+      ## Worked example
+      100 units cost ₹50 each and freight is ₹500. Cost per unit = 50 + 5 = ₹55. If 20 units are unsold, stock = ₹1,100.
+      A joint venture profit of ₹30,000 shared 2:1 gives ₹20,000 and ₹10,000.
+
+      ## Common traps
+      - Treating a consignment as a sale.
+      - Including the consignee's selling expenses in stock value.
+      - Treating a normal loss as a separate expense.
+
+      ## Exam tip
+      Always compute cost per unit first. Most consignment problems use it three times.
+  - topic_id: 23f5f0cc-3a81-768b-81f4-231a2d756cdc
+    title: "CA Foundation Mock Test Practice"
+    reading_minutes: 3
+    body: |
+      # CA Foundation Mock Test Practice
+
+      ## What it is
+      A mock test lets you rehearse the real exam under timed conditions. CA Foundation covers accounting, business laws, quantitative aptitude and business economics.
+
+      ## How to use a mock
+      - Take it at the same time of day as the real paper.
+      - Attempt it in one sitting without breaks or books.
+      - Do a first pass on the questions you are sure of, then return to the harder ones.
+      - Check the marking scheme beforehand. Some papers carry negative marks, so avoid wild guesses.
+
+      ## Review loop
+      - Mark each wrong answer as a concept gap, a calculation slip or a time problem.
+      - Revise the concept for gaps. Redo the sum for slips.
+      - Keep a short list of formulas you forgot and read it before the next mock.
+
+      ## Quick refresher
+      - Accounts: sacrificing ratio = old share − new share; straight-line depreciation = (cost − scrap) ÷ life.
+      - Law: a contract is an agreement enforceable by law.
+      - Quant: mean = sum ÷ n; CI − SI for two years = P(R/100)².
+      - Economics: law of demand, price and quantity move in opposite directions.
+
+      ## Common traps
+      - Spending too long on one question.
+      - Leaving easy marks because the paper looked hard.
+      - Reviewing only wrong answers and ignoring lucky guesses.
+
+      ## Exam tip
+      Divide the time by marks. If a question uses more than its share, move on and return later.

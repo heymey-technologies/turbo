@@ -1,0 +1,1495 @@
+# R35 UGC NET practice questions, batch 01. Original questions written for HeyMey. Shown as "practice set, not official".
+set: r35-net-01
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R35 draft, in review), written from the official UGC NET syllabus topic names (ugcnet.nta.ac.in, ugc.gov.in)."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-06
+  exam: ugc-net
+questions:
+  - id: 5e350000-0001-4000-8000-000000000001
+    topic_id: b8e558a2-71e1-7e0f-8753-55cf15e425c6
+    difficulty: 1
+    stem: "The measure of central tendency that is the most frequently occurring value in a data set is the:"
+    options:
+      - { id: a, text: "Mean" }
+      - { id: b, text: "Mode" }
+      - { id: c, text: "Median" }
+      - { id: d, text: "Range" }
+    correct: b
+    explanation: "The mode is the value that appears most often."
+  - id: 5e350000-0001-4000-8000-000000000002
+    topic_id: b8e558a2-71e1-7e0f-8753-55cf15e425c6
+    difficulty: 1
+    stem: "Standard deviation is a measure of:"
+    options:
+      - { id: a, text: "Central tendency" }
+      - { id: b, text: "Probability" }
+      - { id: c, text: "Dispersion" }
+      - { id: d, text: "Association between two variables" }
+    correct: c
+    explanation: "Standard deviation shows how widely values are spread around the mean."
+  - id: 5e350000-0001-4000-8000-000000000003
+    topic_id: b8e558a2-71e1-7e0f-8753-55cf15e425c6
+    difficulty: 1
+    stem: "The hypothesis that states there is no difference or no effect is called the:"
+    options:
+      - { id: a, text: "Alternative hypothesis" }
+      - { id: b, text: "Working hypothesis" }
+      - { id: c, text: "Directional hypothesis" }
+      - { id: d, text: "Null hypothesis" }
+    correct: d
+    explanation: "The null hypothesis assumes no difference or no relationship, and the test tries to reject it."
+  - id: 5e350000-0001-4000-8000-000000000004
+    topic_id: b8e558a2-71e1-7e0f-8753-55cf15e425c6
+    difficulty: 2
+    stem: "The value of the Karl Pearson correlation coefficient always lies between:"
+    options:
+      - { id: a, text: "-1 and +1" }
+      - { id: b, text: "0 and 1" }
+      - { id: c, text: "0 and 100" }
+      - { id: d, text: "-infinity and +infinity" }
+    correct: a
+    explanation: "Perfect negative correlation is -1 and perfect positive correlation is +1, so no value falls outside this range."
+  - id: 5e350000-0001-4000-8000-000000000006
+    topic_id: b8e558a2-71e1-7e0f-8753-55cf15e425c6
+    difficulty: 2
+    stem: "Which of the following is a non-probability sampling method?"
+    options:
+      - { id: a, text: "Simple random sampling" }
+      - { id: b, text: "Stratified random sampling" }
+      - { id: c, text: "Quota sampling" }
+      - { id: d, text: "Systematic random sampling" }
+    correct: c
+    explanation: "In quota sampling the researcher picks units to fill set quotas, so chance does not decide selection."
+  - id: 5e350000-0001-4000-8000-000000000007
+    topic_id: b8e558a2-71e1-7e0f-8753-55cf15e425c6
+    difficulty: 2
+    stem: "The median of the values 2, 4, 6, 8 and 20 is:"
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "4" }
+      - { id: c, text: "20" }
+      - { id: d, text: "6" }
+    correct: d
+    explanation: "The middle value of the ordered data is 6, while 8 is the mean."
+  - id: 5e350000-0001-4000-8000-000000000008
+    topic_id: b8e558a2-71e1-7e0f-8753-55cf15e425c6
+    difficulty: 3
+    stem: "The geometric mean of the two regression coefficients bxy and byx equals, in magnitude, the:"
+    options:
+      - { id: a, text: "Correlation coefficient" }
+      - { id: b, text: "Coefficient of variation" }
+      - { id: c, text: "Coefficient of determination" }
+      - { id: d, text: "Standard error of estimate" }
+    correct: a
+    explanation: "The correlation coefficient r is the square root of the product bxy times byx."
+  - id: 5e350000-0001-4000-8000-000000000009
+    topic_id: b8e558a2-71e1-7e0f-8753-55cf15e425c6
+    difficulty: 3
+    stem: "In a normal distribution, about what percentage of values lie within one standard deviation of the mean?"
+    options:
+      - { id: a, text: "50%" }
+      - { id: b, text: "68%" }
+      - { id: c, text: "95%" }
+      - { id: d, text: "99.7%" }
+    correct: b
+    explanation: "About 68% of values lie within one standard deviation, about 95% within two and about 99.7% within three."
+  - id: 5e350000-0001-4000-8000-000000000010
+    topic_id: b8e558a2-71e1-7e0f-8753-55cf15e425c6
+    difficulty: 3
+    stem: "The chi-square test of independence is used to test:"
+    options:
+      - { id: a, text: "The difference between the means of two small samples" }
+      - { id: b, text: "The equality of two population variances" }
+      - { id: c, text: "Association between two categorical variables" }
+      - { id: d, text: "The trend in a time series" }
+    correct: c
+    explanation: "The test compares observed and expected frequencies in a contingency table of categorical variables."
+  - id: 5e350000-0001-4000-8000-000000000011
+    topic_id: b5e92c2b-8287-71fd-8197-576697bc557c
+    difficulty: 1
+    stem: "The father of scientific management is:"
+    options:
+      - { id: a, text: "Henri Fayol" }
+      - { id: b, text: "Elton Mayo" }
+      - { id: c, text: "F. W. Taylor" }
+      - { id: d, text: "Max Weber" }
+    correct: c
+    explanation: "Frederick Winslow Taylor introduced time and motion study and scientific methods of work."
+  - id: 5e350000-0001-4000-8000-000000000012
+    topic_id: b5e92c2b-8287-71fd-8197-576697bc557c
+    difficulty: 1
+    stem: "The fourteen principles of management were given by:"
+    options:
+      - { id: a, text: "F. W. Taylor" }
+      - { id: b, text: "Elton Mayo" }
+      - { id: c, text: "Peter Drucker" }
+      - { id: d, text: "Henri Fayol" }
+    correct: d
+    explanation: "Henri Fayol, a French mining engineer, listed fourteen general principles of administration."
+  - id: 5e350000-0001-4000-8000-000000000013
+    topic_id: b5e92c2b-8287-71fd-8197-576697bc557c
+    difficulty: 1
+    stem: "The process of searching for and attracting suitable candidates to apply for jobs is called:"
+    options:
+      - { id: a, text: "Recruitment" }
+      - { id: b, text: "Selection" }
+      - { id: c, text: "Induction" }
+      - { id: d, text: "Placement" }
+    correct: a
+    explanation: "Recruitment builds the pool of applicants, and selection then chooses from that pool."
+  - id: 5e350000-0001-4000-8000-000000000014
+    topic_id: b5e92c2b-8287-71fd-8197-576697bc557c
+    difficulty: 2
+    stem: "The Hawthorne experiments were conducted under the leadership of:"
+    options:
+      - { id: a, text: "F. W. Taylor" }
+      - { id: b, text: "Elton Mayo" }
+      - { id: c, text: "Douglas McGregor" }
+      - { id: d, text: "Victor Vroom" }
+    correct: b
+    explanation: "Elton Mayo's studies at the Hawthorne plant showed the importance of social and human factors at work."
+  - id: 5e350000-0001-4000-8000-000000000015
+    topic_id: b5e92c2b-8287-71fd-8197-576697bc557c
+    difficulty: 2
+    stem: "According to Herzberg's two-factor theory, which of the following is a hygiene factor?"
+    options:
+      - { id: a, text: "Achievement" }
+      - { id: b, text: "Recognition" }
+      - { id: c, text: "Company policy" }
+      - { id: d, text: "The work itself" }
+    correct: c
+    explanation: "Hygiene factors such as company policy and pay prevent dissatisfaction, while achievement and recognition are motivators."
+  - id: 5e350000-0001-4000-8000-000000000016
+    topic_id: b5e92c2b-8287-71fd-8197-576697bc557c
+    difficulty: 2
+    stem: "McGregor's Theory X assumes that the average employee:"
+    options:
+      - { id: a, text: "Seeks responsibility willingly" }
+      - { id: b, text: "Is self-directed and creative" }
+      - { id: c, text: "Finds work as natural as play" }
+      - { id: d, text: "Dislikes work and must be closely controlled" }
+    correct: d
+    explanation: "Theory X takes a negative view of workers, whereas Theory Y takes a positive view."
+  - id: 5e350000-0001-4000-8000-000000000017
+    topic_id: b5e92c2b-8287-71fd-8197-576697bc557c
+    difficulty: 2
+    stem: "Span of control refers to the:"
+    options:
+      - { id: a, text: "Number of subordinates a manager can effectively supervise" }
+      - { id: b, text: "Total number of employees in the organisation" }
+      - { id: c, text: "Number of levels in the hierarchy" }
+      - { id: d, text: "Range of products a firm makes" }
+    correct: a
+    explanation: "A narrow span means few subordinates per manager and a wide span means many."
+  - id: 5e350000-0001-4000-8000-000000000018
+    topic_id: b5e92c2b-8287-71fd-8197-576697bc557c
+    difficulty: 3
+    stem: "In Vroom's expectancy theory, valence refers to:"
+    options:
+      - { id: a, text: "The belief that effort will lead to performance" }
+      - { id: b, text: "The strength of a person's preference for an outcome" }
+      - { id: c, text: "The belief that performance will lead to a reward" }
+      - { id: d, text: "The actual reward given by the employer" }
+    correct: b
+    explanation: "Valence is how much a person values an outcome, while expectancy and instrumentality are the two beliefs about effort and reward."
+  - id: 5e350000-0001-4000-8000-000000000019
+    topic_id: b5e92c2b-8287-71fd-8197-576697bc557c
+    difficulty: 3
+    stem: "In Maslow's hierarchy of needs, the level directly above safety needs is:"
+    options:
+      - { id: a, text: "Esteem needs" }
+      - { id: b, text: "Self-actualisation needs" }
+      - { id: c, text: "Social or belonging needs" }
+      - { id: d, text: "Physiological needs" }
+    correct: c
+    explanation: "The order is physiological, safety, social, esteem and then self-actualisation."
+  - id: 5e350000-0001-4000-8000-000000000020
+    topic_id: b5e92c2b-8287-71fd-8197-576697bc557c
+    difficulty: 3
+    stem: "The performance appraisal method in which each employee is compared with every other employee in turn is called:"
+    options:
+      - { id: a, text: "Critical incident method" }
+      - { id: b, text: "Management by objectives" }
+      - { id: c, text: "Behaviourally anchored rating scale" }
+      - { id: d, text: "Paired comparison" }
+    correct: d
+    explanation: "Paired comparison ranks employees by comparing them two at a time."
+  - id: 5e350000-0001-4000-8000-000000000021
+    topic_id: a7bad567-c557-76fd-8640-f9e9157f133e
+    difficulty: 1
+    stem: "The Reserve Bank of India was established in the year:"
+    options:
+      - { id: a, text: "1949" }
+      - { id: b, text: "1969" }
+      - { id: c, text: "1991" }
+      - { id: d, text: "1935" }
+    correct: d
+    explanation: "The RBI began operations on 1 April 1935 and was nationalised in 1949."
+  - id: 5e350000-0001-4000-8000-000000000022
+    topic_id: a7bad567-c557-76fd-8640-f9e9157f133e
+    difficulty: 1
+    stem: "Currency notes of Rs 2 and above in India are issued by the:"
+    options:
+      - { id: a, text: "Reserve Bank of India" }
+      - { id: b, text: "State Bank of India" }
+      - { id: c, text: "NABARD" }
+      - { id: d, text: "SEBI" }
+    correct: a
+    explanation: "The RBI has the sole right to issue bank notes in India, apart from the one rupee note, which the Government issues."
+  - id: 5e350000-0001-4000-8000-000000000024
+    topic_id: a7bad567-c557-76fd-8640-f9e9157f133e
+    difficulty: 2
+    stem: "The Cash Reserve Ratio is the percentage of a bank's net demand and time liabilities that must be kept:"
+    options:
+      - { id: a, text: "In government securities with the bank itself" }
+      - { id: b, text: "As gold in the bank's vault" }
+      - { id: c, text: "As balances with the RBI" }
+      - { id: d, text: "With other commercial banks" }
+    correct: c
+    explanation: "Banks hold the CRR with the RBI, and it earns no interest for them."
+  - id: 5e350000-0001-4000-8000-000000000025
+    topic_id: a7bad567-c557-76fd-8640-f9e9157f133e
+    difficulty: 2
+    stem: "NABARD was established in the year:"
+    options:
+      - { id: a, text: "1969" }
+      - { id: b, text: "1975" }
+      - { id: c, text: "1990" }
+      - { id: d, text: "1982" }
+    correct: d
+    explanation: "NABARD was set up on 12 July 1982 as the apex institution for agriculture and rural credit."
+  - id: 5e350000-0001-4000-8000-000000000026
+    topic_id: a7bad567-c557-76fd-8640-f9e9157f133e
+    difficulty: 2
+    stem: "The insurance sector in India is regulated by:"
+    options:
+      - { id: a, text: "IRDAI" }
+      - { id: b, text: "SEBI" }
+      - { id: c, text: "PFRDA" }
+      - { id: d, text: "NABARD" }
+    correct: a
+    explanation: "The Insurance Regulatory and Development Authority of India regulates insurers."
+  - id: 5e350000-0001-4000-8000-000000000027
+    topic_id: a7bad567-c557-76fd-8640-f9e9157f133e
+    difficulty: 2
+    stem: "The Basel III framework mainly sets international standards for:"
+    options:
+      - { id: a, text: "Insurance premium rates" }
+      - { id: b, text: "Bank capital, leverage and liquidity" }
+      - { id: c, text: "Stock exchange listing" }
+      - { id: d, text: "Double taxation of banks" }
+    correct: b
+    explanation: "Basel III strengthens bank capital and liquidity requirements after the 2008 crisis."
+  - id: 5e350000-0001-4000-8000-000000000028
+    topic_id: a7bad567-c557-76fd-8640-f9e9157f133e
+    difficulty: 3
+    stem: "The Monetary Policy Committee of the RBI has how many members?"
+    options:
+      - { id: a, text: "Five" }
+      - { id: b, text: "Seven" }
+      - { id: c, text: "Six" }
+      - { id: d, text: "Nine" }
+    correct: c
+    explanation: "Three members come from the RBI and three external members are appointed by the Government."
+  - id: 5e350000-0001-4000-8000-000000000030
+    topic_id: a7bad567-c557-76fd-8640-f9e9157f133e
+    difficulty: 3
+    stem: "The Statutory Liquidity Ratio must be maintained by banks in the form of:"
+    options:
+      - { id: a, text: "Cash, gold or approved securities held by the bank itself" }
+      - { id: b, text: "Cash balances with the RBI only" }
+      - { id: c, text: "Shares of listed companies" }
+      - { id: d, text: "Loans to priority sectors" }
+    correct: a
+    explanation: "The SLR is held with the bank itself as liquid assets, unlike the CRR, which is kept with the RBI."
+  - id: 5e350000-0001-4000-8000-000000000031
+    topic_id: e088a8f9-e170-7dfe-8005-7b5a0c7b8bcb
+    difficulty: 1
+    stem: "Which of the following is NOT one of the four Ps of the marketing mix?"
+    options:
+      - { id: a, text: "Profit" }
+      - { id: b, text: "Price" }
+      - { id: c, text: "Place" }
+      - { id: d, text: "Promotion" }
+    correct: a
+    explanation: "The four Ps are product, price, place and promotion."
+  - id: 5e350000-0001-4000-8000-000000000032
+    topic_id: e088a8f9-e170-7dfe-8005-7b5a0c7b8bcb
+    difficulty: 1
+    stem: "Dividing a market into groups of buyers with similar needs is called:"
+    options:
+      - { id: a, text: "Positioning" }
+      - { id: b, text: "Market segmentation" }
+      - { id: c, text: "Branding" }
+      - { id: d, text: "Packaging" }
+    correct: b
+    explanation: "Segmentation splits a large market into smaller groups so that each can be served better."
+  - id: 5e350000-0001-4000-8000-000000000033
+    topic_id: e088a8f9-e170-7dfe-8005-7b5a0c7b8bcb
+    difficulty: 1
+    stem: "A name, term, symbol or design that identifies a seller's goods and sets them apart from others is a:"
+    options:
+      - { id: a, text: "Label" }
+      - { id: b, text: "Warranty" }
+      - { id: c, text: "Brand" }
+      - { id: d, text: "Package" }
+    correct: c
+    explanation: "A brand identifies a seller's product and differentiates it from competitors."
+  - id: 5e350000-0001-4000-8000-000000000034
+    topic_id: e088a8f9-e170-7dfe-8005-7b5a0c7b8bcb
+    difficulty: 2
+    stem: "The stage of the product life cycle in which sales rise rapidly and profits begin to grow is:"
+    options:
+      - { id: a, text: "Introduction" }
+      - { id: b, text: "Maturity" }
+      - { id: c, text: "Decline" }
+      - { id: d, text: "Growth" }
+    correct: d
+    explanation: "In the growth stage the product gains acceptance and sales climb quickly."
+  - id: 5e350000-0001-4000-8000-000000000035
+    topic_id: e088a8f9-e170-7dfe-8005-7b5a0c7b8bcb
+    difficulty: 2
+    stem: "Penetration pricing means:"
+    options:
+      - { id: a, text: "Setting a low initial price to win market share quickly" }
+      - { id: b, text: "Setting a high initial price and lowering it later" }
+      - { id: c, text: "Setting the price equal to competitors' prices" }
+      - { id: d, text: "Adding a fixed mark-up to cost" }
+    correct: a
+    explanation: "Skimming does the opposite, with a high initial price that falls over time."
+  - id: 5e350000-0001-4000-8000-000000000037
+    topic_id: e088a8f9-e170-7dfe-8005-7b5a0c7b8bcb
+    difficulty: 2
+    stem: "A zero-level channel of distribution is one in which:"
+    options:
+      - { id: a, text: "A wholesaler sits between producer and retailer" }
+      - { id: b, text: "Only a retailer is used" }
+      - { id: c, text: "The manufacturer sells directly to the consumer" }
+      - { id: d, text: "An agent and a wholesaler both operate" }
+    correct: c
+    explanation: "Zero-level means no intermediary, as in direct selling or factory outlets."
+  - id: 5e350000-0001-4000-8000-000000000038
+    topic_id: e088a8f9-e170-7dfe-8005-7b5a0c7b8bcb
+    difficulty: 3
+    stem: "The AIDA model of promotion stands for:"
+    options:
+      - { id: a, text: "Awareness, Interest, Demand, Acquisition" }
+      - { id: b, text: "Attention, Information, Demand, Approval" }
+      - { id: c, text: "Appeal, Interest, Decision, Action" }
+      - { id: d, text: "Attention, Interest, Desire, Action" }
+    correct: d
+    explanation: "AIDA describes the stages a buyer passes through from first notice to purchase."
+  - id: 5e350000-0001-4000-8000-000000000039
+    topic_id: e088a8f9-e170-7dfe-8005-7b5a0c7b8bcb
+    difficulty: 3
+    stem: "In Ansoff's matrix, selling new products in new markets is called:"
+    options:
+      - { id: a, text: "Diversification" }
+      - { id: b, text: "Market penetration" }
+      - { id: c, text: "Market development" }
+      - { id: d, text: "Product development" }
+    correct: a
+    explanation: "Diversification is the riskiest of the four growth strategies because both product and market are new."
+  - id: 5e350000-0001-4000-8000-000000000040
+    topic_id: e088a8f9-e170-7dfe-8005-7b5a0c7b8bcb
+    difficulty: 3
+    stem: "Under the marketing concept, an organisation achieves its goals mainly by:"
+    options:
+      - { id: a, text: "Producing goods at the lowest possible cost" }
+      - { id: b, text: "Satisfying customer needs better than competitors" }
+      - { id: c, text: "Selling aggressively what it already makes" }
+      - { id: d, text: "Improving product quality alone" }
+    correct: b
+    explanation: "The marketing concept starts from customer needs, whereas the production and selling concepts start from the firm."
+  - id: 5e350000-0001-4000-8000-000000000041
+    topic_id: ef91eaf3-5ef4-72ee-87f3-9a83c4e20508
+    difficulty: 1
+    stem: "The Indian Contract Act was enacted in the year:"
+    options:
+      - { id: a, text: "1930" }
+      - { id: b, text: "1872" }
+      - { id: c, text: "1956" }
+      - { id: d, text: "2013" }
+    correct: b
+    explanation: "The Indian Contract Act came into force in 1872."
+  - id: 5e350000-0001-4000-8000-000000000042
+    topic_id: ef91eaf3-5ef4-72ee-87f3-9a83c4e20508
+    difficulty: 1
+    stem: "The Sale of Goods Act in India was enacted in the year:"
+    options:
+      - { id: a, text: "1872" }
+      - { id: b, text: "1881" }
+      - { id: c, text: "1930" }
+      - { id: d, text: "1986" }
+    correct: c
+    explanation: "The Sale of Goods Act, 1930 governs contracts for the sale of goods."
+  - id: 5e350000-0001-4000-8000-000000000043
+    topic_id: ef91eaf3-5ef4-72ee-87f3-9a83c4e20508
+    difficulty: 1
+    stem: "The minimum number of members needed to form a public company under the Companies Act, 2013 is:"
+    options:
+      - { id: a, text: "Two" }
+      - { id: b, text: "Three" }
+      - { id: c, text: "Five" }
+      - { id: d, text: "Seven" }
+    correct: d
+    explanation: "A public company needs at least seven members, while a private company needs two."
+  - id: 5e350000-0001-4000-8000-000000000044
+    topic_id: ef91eaf3-5ef4-72ee-87f3-9a83c4e20508
+    difficulty: 2
+    stem: "Dishonour of a cheque for insufficient funds is dealt with under which section of the Negotiable Instruments Act, 1881?"
+    options:
+      - { id: a, text: "Section 138" }
+      - { id: b, text: "Section 118" }
+      - { id: c, text: "Section 125" }
+      - { id: d, text: "Section 4" }
+    correct: a
+    explanation: "Section 138 makes dishonour of a cheque for insufficient funds an offence, subject to notice and time limits."
+  - id: 5e350000-0001-4000-8000-000000000045
+    topic_id: ef91eaf3-5ef4-72ee-87f3-9a83c4e20508
+    difficulty: 2
+    stem: "Which authority was set up under the Consumer Protection Act, 2019 to protect consumer rights as a class?"
+    options:
+      - { id: a, text: "Competition Commission of India" }
+      - { id: b, text: "Central Consumer Protection Authority" }
+      - { id: c, text: "SEBI" }
+      - { id: d, text: "National Company Law Tribunal" }
+    correct: b
+    explanation: "The Act created the Central Consumer Protection Authority to regulate matters affecting consumers as a class."
+  - id: 5e350000-0001-4000-8000-000000000046
+    topic_id: ef91eaf3-5ef4-72ee-87f3-9a83c4e20508
+    difficulty: 2
+    stem: "An agreement without consideration is generally void, but it is valid when it is:"
+    options:
+      - { id: a, text: "Made orally between two friends" }
+      - { id: b, text: "Made with a minor, without writing" }
+      - { id: c, text: "Made out of natural love and affection between near relatives, in writing and registered" }
+      - { id: d, text: "Made by a person of unsound mind" }
+    correct: c
+    explanation: "Section 25 of the Contract Act allows this exception, among a few others."
+  - id: 5e350000-0001-4000-8000-000000000047
+    topic_id: ef91eaf3-5ef4-72ee-87f3-9a83c4e20508
+    difficulty: 2
+    stem: "The Competition Commission of India was established under the:"
+    options:
+      - { id: a, text: "MRTP Act, 1969" }
+      - { id: b, text: "Companies Act, 2013" }
+      - { id: c, text: "SEBI Act, 1992" }
+      - { id: d, text: "Competition Act, 2002" }
+    correct: d
+    explanation: "The Competition Act, 2002 replaced the MRTP Act and created the Commission."
+  - id: 5e350000-0001-4000-8000-000000000048
+    topic_id: ef91eaf3-5ef4-72ee-87f3-9a83c4e20508
+    difficulty: 3
+    stem: "A contingent contract is one whose performance depends on:"
+    options:
+      - { id: a, text: "The happening or non-happening of an event collateral to the contract" }
+      - { id: b, text: "The consent of a third party's agent" }
+      - { id: c, text: "An order of a court" }
+      - { id: d, text: "The payment of consideration in advance" }
+    correct: a
+    explanation: "Section 31 of the Contract Act defines it as a contract to do or not do something if an uncertain collateral event occurs."
+  - id: 5e350000-0001-4000-8000-000000000049
+    topic_id: ef91eaf3-5ef4-72ee-87f3-9a83c4e20508
+    difficulty: 3
+    stem: "Under the Sale of Goods Act, the doctrine of caveat emptor means:"
+    options:
+      - { id: a, text: "Let the seller beware" }
+      - { id: b, text: "Let the buyer beware" }
+      - { id: c, text: "Let the court decide" }
+      - { id: d, text: "Goods once sold cannot be returned" }
+    correct: b
+    explanation: "Under the general rule the buyer must examine goods for himself, subject to the exceptions in the Act."
+  - id: 5e350000-0001-4000-8000-000000000050
+    topic_id: ef91eaf3-5ef4-72ee-87f3-9a83c4e20508
+    difficulty: 3
+    stem: "The document that states the objects of a company and defines its relationship with outsiders is the:"
+    options:
+      - { id: a, text: "Articles of Association" }
+      - { id: b, text: "Prospectus" }
+      - { id: c, text: "Memorandum of Association" }
+      - { id: d, text: "Certificate of incorporation" }
+    correct: c
+    explanation: "The Memorandum fixes the company's objects and powers, while the Articles govern its internal management."
+  - id: 5e350000-0001-4000-8000-000000000051
+    topic_id: becc6382-b628-7872-8963-005a839ad516
+    difficulty: 1
+    stem: "Arranging one's financial affairs within the law to reduce tax liability is called:"
+    options:
+      - { id: a, text: "Tax evasion" }
+      - { id: b, text: "Smuggling" }
+      - { id: c, text: "Tax planning" }
+      - { id: d, text: "Money laundering" }
+    correct: c
+    explanation: "Tax planning uses legal provisions such as deductions and exemptions."
+  - id: 5e350000-0001-4000-8000-000000000052
+    topic_id: becc6382-b628-7872-8963-005a839ad516
+    difficulty: 1
+    stem: "Which of the following is a head of income for computing total income?"
+    options:
+      - { id: a, text: "Wealth tax receipts" }
+      - { id: b, text: "Customs revenue" }
+      - { id: c, text: "GST collections" }
+      - { id: d, text: "Profits and gains of business or profession" }
+    correct: d
+    explanation: "Business or profession is one of the heads under which income is classified, along with salaries, house property, capital gains and other sources."
+  - id: 5e350000-0001-4000-8000-000000000053
+    topic_id: becc6382-b628-7872-8963-005a839ad516
+    difficulty: 1
+    stem: "Deliberately concealing income or giving false information to reduce tax is called:"
+    options:
+      - { id: a, text: "Tax evasion" }
+      - { id: b, text: "Tax planning" }
+      - { id: c, text: "Tax management" }
+      - { id: d, text: "Tax exemption" }
+    correct: a
+    explanation: "Tax evasion is illegal and can attract penalty and prosecution."
+  - id: 5e350000-0001-4000-8000-000000000054
+    topic_id: becc6382-b628-7872-8963-005a839ad516
+    difficulty: 2
+    stem: "One of the basic conditions for an individual to be resident in India is a stay in India of:"
+    options:
+      - { id: a, text: "30 days in the previous year" }
+      - { id: b, text: "182 days or more in the previous year" }
+      - { id: c, text: "90 days in the previous year" }
+      - { id: d, text: "270 days in the previous year" }
+    correct: b
+    explanation: "A stay of 182 days or more in the previous year makes an individual resident."
+  - id: 5e350000-0001-4000-8000-000000000055
+    topic_id: becc6382-b628-7872-8963-005a839ad516
+    difficulty: 2
+    stem: "Profit from the sale of a capital asset is taxed under the head:"
+    options:
+      - { id: a, text: "Salaries" }
+      - { id: b, text: "Income from house property" }
+      - { id: c, text: "Capital gains" }
+      - { id: d, text: "Income from other sources" }
+    correct: c
+    explanation: "Gains from transferring a capital asset are classified under capital gains."
+  - id: 5e350000-0001-4000-8000-000000000056
+    topic_id: becc6382-b628-7872-8963-005a839ad516
+    difficulty: 2
+    stem: "Minimum Alternate Tax applies to a company when:"
+    options:
+      - { id: a, text: "It has made a loss in its books" }
+      - { id: b, text: "It has no taxable income at all" }
+      - { id: c, text: "Its turnover is below a prescribed limit" }
+      - { id: d, text: "Its tax under normal provisions is less than the prescribed percentage of its book profit" }
+    correct: d
+    explanation: "MAT makes sure companies with large book profits but low taxable income still pay a minimum tax."
+  - id: 5e350000-0001-4000-8000-000000000057
+    topic_id: becc6382-b628-7872-8963-005a839ad516
+    difficulty: 2
+    stem: "Tax on salary income is deducted at source by the:"
+    options:
+      - { id: a, text: "Employer" }
+      - { id: b, text: "Employee" }
+      - { id: c, text: "Income tax officer" }
+      - { id: d, text: "Statutory auditor" }
+    correct: a
+    explanation: "The employer deducts tax on salary at the average rate of the estimated annual tax."
+  - id: 5e350000-0001-4000-8000-000000000058
+    topic_id: becc6382-b628-7872-8963-005a839ad516
+    difficulty: 3
+    stem: "Advance tax is payable:"
+    options:
+      - { id: a, text: "After the assessment is completed" }
+      - { id: b, text: "In instalments during the year in which the income is earned" }
+      - { id: c, text: "Only at the end of the year" }
+      - { id: d, text: "After scrutiny is completed" }
+    correct: b
+    explanation: "Taxpayers liable to advance tax pay it in instalments within the financial year."
+  - id: 5e350000-0001-4000-8000-000000000059
+    topic_id: becc6382-b628-7872-8963-005a839ad516
+    difficulty: 3
+    stem: "A long-term capital loss can be set off only against:"
+    options:
+      - { id: a, text: "Business income" }
+      - { id: b, text: "Income from salary" }
+      - { id: c, text: "Long-term capital gains" }
+      - { id: d, text: "Short-term capital gains" }
+    correct: c
+    explanation: "A long-term capital loss cannot be set off against short-term gains or any other head."
+  - id: 5e350000-0001-4000-8000-000000000060
+    topic_id: becc6382-b628-7872-8963-005a839ad516
+    difficulty: 3
+    stem: "Tax avoidance differs from tax evasion because avoidance:"
+    options:
+      - { id: a, text: "Involves hiding income" }
+      - { id: b, text: "Involves false documents" }
+      - { id: c, text: "Is always punishable with imprisonment" }
+      - { id: d, text: "Uses legal means, though it may defeat the intent of the law" }
+    correct: d
+    explanation: "Avoidance works within the letter of the law, while evasion breaks the law."
+  - id: 5e350000-0001-4000-8000-000000000061
+    topic_id: 3741a9c9-78f5-71c5-8427-04c0f279cc67
+    difficulty: 1
+    stem: "How many edges does a complete graph on 5 vertices have?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "15" }
+      - { id: c, text: "20" }
+      - { id: d, text: "10" }
+    correct: d
+    explanation: "A complete graph on n vertices has n(n-1)/2 edges, which is 10 for n = 5."
+  - id: 5e350000-0001-4000-8000-000000000063
+    topic_id: 3741a9c9-78f5-71c5-8427-04c0f279cc67
+    difficulty: 1
+    stem: "A compound proposition that is true for every assignment of truth values is called a:"
+    options:
+      - { id: a, text: "Contradiction" }
+      - { id: b, text: "Tautology" }
+      - { id: c, text: "Contingency" }
+      - { id: d, text: "Converse" }
+    correct: b
+    explanation: "A tautology is always true, and a contradiction is always false."
+  - id: 5e350000-0001-4000-8000-000000000064
+    topic_id: 3741a9c9-78f5-71c5-8427-04c0f279cc67
+    difficulty: 2
+    stem: "The number of distinct arrangements of the letters of the word LEVEL is:"
+    options:
+      - { id: a, text: "60" }
+      - { id: b, text: "120" }
+      - { id: c, text: "30" }
+      - { id: d, text: "15" }
+    correct: c
+    explanation: "There are 5 letters with L twice and E twice, so 5!/(2! x 2!) = 30."
+  - id: 5e350000-0001-4000-8000-000000000065
+    topic_id: 3741a9c9-78f5-71c5-8427-04c0f279cc67
+    difficulty: 2
+    stem: "The chromatic number of a bipartite graph that has at least one edge is:"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "3" }
+      - { id: c, text: "4" }
+      - { id: d, text: "2" }
+    correct: d
+    explanation: "A bipartite graph can be coloured with two colours, and an edge forces at least two."
+  - id: 5e350000-0001-4000-8000-000000000066
+    topic_id: 3741a9c9-78f5-71c5-8427-04c0f279cc67
+    difficulty: 2
+    stem: "A relation that is reflexive, symmetric and transitive is called:"
+    options:
+      - { id: a, text: "An equivalence relation" }
+      - { id: b, text: "A partial order" }
+      - { id: c, text: "A total order" }
+      - { id: d, text: "A function" }
+    correct: a
+    explanation: "Equivalence relations partition a set into equivalence classes."
+  - id: 5e350000-0001-4000-8000-000000000067
+    topic_id: 3741a9c9-78f5-71c5-8427-04c0f279cc67
+    difficulty: 2
+    stem: "The feasible region of a linear programming problem is:"
+    options:
+      - { id: a, text: "A concave set" }
+      - { id: b, text: "A convex set" }
+      - { id: c, text: "Always unbounded" }
+      - { id: d, text: "Always a single point" }
+    correct: b
+    explanation: "The feasible region is an intersection of half-spaces, which is always convex."
+  - id: 5e350000-0001-4000-8000-000000000068
+    topic_id: 3741a9c9-78f5-71c5-8427-04c0f279cc67
+    difficulty: 3
+    stem: "A connected planar graph has 6 vertices and 9 edges. The number of faces, including the outer face, is:"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "6" }
+      - { id: c, text: "5" }
+      - { id: d, text: "3" }
+    correct: c
+    explanation: "Euler's formula V - E + F = 2 gives F = 2 - 6 + 9 = 5."
+  - id: 5e350000-0001-4000-8000-000000000069
+    topic_id: 3741a9c9-78f5-71c5-8427-04c0f279cc67
+    difficulty: 3
+    stem: "A graph has 10 vertices and every vertex has degree 3. The number of edges is:"
+    options:
+      - { id: a, text: "30" }
+      - { id: b, text: "13" }
+      - { id: c, text: "10" }
+      - { id: d, text: "15" }
+    correct: d
+    explanation: "The sum of degrees is 30 and each edge is counted twice, so there are 15 edges."
+  - id: 5e350000-0001-4000-8000-000000000070
+    topic_id: 3741a9c9-78f5-71c5-8427-04c0f279cc67
+    difficulty: 3
+    stem: "A non-degenerate basic feasible solution of a transportation problem with m sources and n destinations has how many basic variables?"
+    options:
+      - { id: a, text: "m + n - 1" }
+      - { id: b, text: "m + n" }
+      - { id: c, text: "m x n" }
+      - { id: d, text: "m + n + 1" }
+    correct: a
+    explanation: "One of the m + n balance equations is redundant, so the rank is m + n - 1."
+  - id: 5e350000-0001-4000-8000-000000000071
+    topic_id: 0d434af2-0103-7bbf-8ca5-e78348cb507c
+    difficulty: 1
+    stem: "The ALU of a processor performs:"
+    options:
+      - { id: a, text: "Arithmetic and logic operations" }
+      - { id: b, text: "Permanent storage of programs" }
+      - { id: c, text: "Control of printers only" }
+      - { id: d, text: "Display of output" }
+    correct: a
+    explanation: "The arithmetic logic unit carries out calculations and logical comparisons."
+  - id: 5e350000-0001-4000-8000-000000000072
+    topic_id: 0d434af2-0103-7bbf-8ca5-e78348cb507c
+    difficulty: 1
+    stem: "The smallest unit of data in a computer is the:"
+    options:
+      - { id: a, text: "Byte" }
+      - { id: b, text: "Bit" }
+      - { id: c, text: "Nibble" }
+      - { id: d, text: "Word" }
+    correct: b
+    explanation: "A bit is a single binary digit, 0 or 1, and it is the smallest unit of data. A byte is eight bits."
+  - id: 5e350000-0001-4000-8000-000000000073
+    topic_id: 0d434af2-0103-7bbf-8ca5-e78348cb507c
+    difficulty: 1
+    stem: "Which of the following is volatile memory?"
+    options:
+      - { id: a, text: "ROM" }
+      - { id: b, text: "Hard disk" }
+      - { id: c, text: "RAM" }
+      - { id: d, text: "Magnetic tape" }
+    correct: c
+    explanation: "RAM loses its contents when power is switched off."
+  - id: 5e350000-0001-4000-8000-000000000074
+    topic_id: 0d434af2-0103-7bbf-8ca5-e78348cb507c
+    difficulty: 2
+    stem: "Cache memory is placed between the CPU and main memory to:"
+    options:
+      - { id: a, text: "Increase the size of main memory" }
+      - { id: b, text: "Store the operating system permanently" }
+      - { id: c, text: "Convert analog signals to digital" }
+      - { id: d, text: "Reduce the average time taken to access data" }
+    correct: d
+    explanation: "Cache is small and fast, and it holds recently used data."
+  - id: 5e350000-0001-4000-8000-000000000075
+    topic_id: 0d434af2-0103-7bbf-8ca5-e78348cb507c
+    difficulty: 2
+    stem: "Instruction pipelining mainly improves:"
+    options:
+      - { id: a, text: "Throughput, by overlapping the execution of instructions" }
+      - { id: b, text: "The latency of a single instruction" }
+      - { id: c, text: "The size of main memory" }
+      - { id: d, text: "The word length of the processor" }
+    correct: a
+    explanation: "Pipelining completes more instructions per unit time, though each instruction still takes about as long."
+  - id: 5e350000-0001-4000-8000-000000000076
+    topic_id: 0d434af2-0103-7bbf-8ca5-e78348cb507c
+    difficulty: 2
+    stem: "How many address lines are needed to address a 64 KB byte-addressable memory?"
+    options:
+      - { id: a, text: "14" }
+      - { id: b, text: "18" }
+      - { id: c, text: "16" }
+      - { id: d, text: "64" }
+    correct: c
+    explanation: "64 KB is 2 to the power 16 bytes, so 16 address lines are needed."
+  - id: 5e350000-0001-4000-8000-000000000077
+    topic_id: 0d434af2-0103-7bbf-8ca5-e78348cb507c
+    difficulty: 2
+    stem: "A feature typical of RISC processors is:"
+    options:
+      - { id: a, text: "A large number of complex addressing modes" }
+      - { id: b, text: "Variable-length instructions" }
+      - { id: c, text: "Predominantly microprogrammed control" }
+      - { id: d, text: "Fixed-length instructions with a load-store architecture" }
+    correct: d
+    explanation: "RISC designs keep instructions simple and only load and store instructions access memory."
+  - id: 5e350000-0001-4000-8000-000000000078
+    topic_id: 0d434af2-0103-7bbf-8ca5-e78348cb507c
+    difficulty: 3
+    stem: "A direct-mapped cache has 64 lines. Memory block number 130 maps to cache line:"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "130" }
+      - { id: c, text: "66" }
+      - { id: d, text: "0" }
+    correct: a
+    explanation: "The line is the block number modulo the number of lines: 130 mod 64 = 2."
+  - id: 5e350000-0001-4000-8000-000000000079
+    topic_id: 0d434af2-0103-7bbf-8ca5-e78348cb507c
+    difficulty: 3
+    stem: "Booth's algorithm is used for:"
+    options:
+      - { id: a, text: "Division of unsigned numbers" }
+      - { id: b, text: "Multiplication of signed binary numbers" }
+      - { id: c, text: "Addition of floating-point numbers" }
+      - { id: d, text: "Memory address translation" }
+    correct: b
+    explanation: "Booth's algorithm multiplies two's complement numbers by recoding the multiplier."
+  - id: 5e350000-0001-4000-8000-000000000080
+    topic_id: 0d434af2-0103-7bbf-8ca5-e78348cb507c
+    difficulty: 3
+    stem: "The clock cycle time of a processor running at 2 GHz is:"
+    options:
+      - { id: a, text: "2 ns" }
+      - { id: b, text: "5 ns" }
+      - { id: c, text: "0.5 ns" }
+      - { id: d, text: "0.25 ns" }
+    correct: c
+    explanation: "Cycle time is the reciprocal of frequency, so 1 / (2 x 10^9) s = 0.5 ns."
+  - id: 5e350000-0001-4000-8000-000000000081
+    topic_id: 1db5e6d0-3825-7ab1-89e3-19aeefe16453
+    difficulty: 1
+    stem: "Which of the following is an object-oriented programming language?"
+    options:
+      - { id: a, text: "Machine code" }
+      - { id: b, text: "Java" }
+      - { id: c, text: "Assembly language" }
+      - { id: d, text: "FORTRAN 77" }
+    correct: b
+    explanation: "Java is object-oriented, because programs are built from classes and objects. Machine code, assembly language and FORTRAN 77 are not object-oriented."
+  - id: 5e350000-0001-4000-8000-000000000082
+    topic_id: 1db5e6d0-3825-7ab1-89e3-19aeefe16453
+    difficulty: 1
+    stem: "Which loop in C checks its condition after executing the loop body?"
+    options:
+      - { id: a, text: "for" }
+      - { id: b, text: "while" }
+      - { id: c, text: "do-while" }
+      - { id: d, text: "switch" }
+    correct: c
+    explanation: "A do-while loop always runs its body at least once."
+  - id: 5e350000-0001-4000-8000-000000000083
+    topic_id: 1db5e6d0-3825-7ab1-89e3-19aeefe16453
+    difficulty: 1
+    stem: "In computer graphics, the smallest addressable element of a display screen is a:"
+    options:
+      - { id: a, text: "Vertex" }
+      - { id: b, text: "Polygon" }
+      - { id: c, text: "Scan line" }
+      - { id: d, text: "Pixel" }
+    correct: d
+    explanation: "A pixel is the smallest picture element that can be controlled on a raster display."
+  - id: 5e350000-0001-4000-8000-000000000084
+    topic_id: 1db5e6d0-3825-7ab1-89e3-19aeefe16453
+    difficulty: 2
+    stem: "Which of the following is a functional programming language?"
+    options:
+      - { id: a, text: "Haskell" }
+      - { id: b, text: "C" }
+      - { id: c, text: "Pascal" }
+      - { id: d, text: "COBOL" }
+    correct: a
+    explanation: "Haskell is a purely functional language."
+  - id: 5e350000-0001-4000-8000-000000000085
+    topic_id: 1db5e6d0-3825-7ab1-89e3-19aeefe16453
+    difficulty: 2
+    stem: "Bresenham's algorithm is used in computer graphics to:"
+    options:
+      - { id: a, text: "Fill polygons with colour gradients" }
+      - { id: b, text: "Draw lines using only integer calculations" }
+      - { id: c, text: "Clip text to a window" }
+      - { id: d, text: "Rotate three-dimensional objects" }
+    correct: b
+    explanation: "It decides which pixels lie closest to a line using integer additions and comparisons."
+  - id: 5e350000-0001-4000-8000-000000000086
+    topic_id: 1db5e6d0-3825-7ab1-89e3-19aeefe16453
+    difficulty: 2
+    stem: "In call by reference, the called function receives:"
+    options:
+      - { id: a, text: "A copy of the argument's value" }
+      - { id: b, text: "Only the type of the argument" }
+      - { id: c, text: "The address of the actual argument" }
+      - { id: d, text: "A constant value" }
+    correct: c
+    explanation: "Because the function works on the address, changes affect the original variable."
+  - id: 5e350000-0001-4000-8000-000000000087
+    topic_id: 1db5e6d0-3825-7ab1-89e3-19aeefe16453
+    difficulty: 2
+    stem: "Translating a point (x, y) by (tx, ty) in 2D gives the point:"
+    options:
+      - { id: a, text: "(x * tx, y * ty)" }
+      - { id: b, text: "(x - ty, y - tx)" }
+      - { id: c, text: "(tx, ty)" }
+      - { id: d, text: "(x + tx, y + ty)" }
+    correct: d
+    explanation: "Translation adds the displacement to each coordinate."
+  - id: 5e350000-0001-4000-8000-000000000088
+    topic_id: 1db5e6d0-3825-7ab1-89e3-19aeefe16453
+    difficulty: 3
+    stem: "The Cohen-Sutherland algorithm is used for:"
+    options:
+      - { id: a, text: "Line clipping" }
+      - { id: b, text: "Hidden surface removal" }
+      - { id: c, text: "Anti-aliasing" }
+      - { id: d, text: "Shading of surfaces" }
+    correct: a
+    explanation: "It uses region codes to decide whether a line is inside, outside or partly inside a clipping window."
+  - id: 5e350000-0001-4000-8000-000000000089
+    topic_id: 1db5e6d0-3825-7ab1-89e3-19aeefe16453
+    difficulty: 3
+    stem: "In C, an int pointer p holds the address 1000 and an int occupies 4 bytes. The expression p + 1 holds the address:"
+    options:
+      - { id: a, text: "1001" }
+      - { id: b, text: "1004" }
+      - { id: c, text: "1008" }
+      - { id: d, text: "1000" }
+    correct: b
+    explanation: "Pointer arithmetic moves by the size of the pointed-to type."
+  - id: 5e350000-0001-4000-8000-000000000090
+    topic_id: 1db5e6d0-3825-7ab1-89e3-19aeefe16453
+    difficulty: 3
+    stem: "In a language with static (lexical) scoping, a free variable in a function is resolved using:"
+    options:
+      - { id: a, text: "The environment of the caller at run time" }
+      - { id: b, text: "The most recent assignment executed" }
+      - { id: c, text: "The environment in which the function is defined" }
+      - { id: d, text: "Only the global variables" }
+    correct: c
+    explanation: "Static scoping is fixed by the program text, not by the call sequence."
+  - id: 5e350000-0001-4000-8000-000000000091
+    topic_id: 4108cb84-6cb1-7e30-8adf-b82dd461b7bf
+    difficulty: 1
+    stem: "SQL stands for:"
+    options:
+      - { id: a, text: "Simple Query Language" }
+      - { id: b, text: "Sequential Query Logic" }
+      - { id: c, text: "Structured Query Language" }
+      - { id: d, text: "Standard Question Language" }
+    correct: c
+    explanation: "SQL is the standard language for relational databases."
+  - id: 5e350000-0001-4000-8000-000000000092
+    topic_id: 4108cb84-6cb1-7e30-8adf-b82dd461b7bf
+    difficulty: 1
+    stem: "Which statement about a primary key is true?"
+    options:
+      - { id: a, text: "It may contain duplicate values" }
+      - { id: b, text: "It may contain NULL values" }
+      - { id: c, text: "A table can have two primary keys" }
+      - { id: d, text: "It uniquely identifies each row and cannot be NULL" }
+    correct: d
+    explanation: "A table has only one primary key, and its values are unique and not null."
+  - id: 5e350000-0001-4000-8000-000000000093
+    topic_id: 4108cb84-6cb1-7e30-8adf-b82dd461b7bf
+    difficulty: 1
+    stem: "Which SQL command is used to retrieve data from a table?"
+    options:
+      - { id: a, text: "SELECT" }
+      - { id: b, text: "INSERT" }
+      - { id: c, text: "UPDATE" }
+      - { id: d, text: "DELETE" }
+    correct: a
+    explanation: "SELECT reads rows from one or more tables."
+  - id: 5e350000-0001-4000-8000-000000000094
+    topic_id: 4108cb84-6cb1-7e30-8adf-b82dd461b7bf
+    difficulty: 2
+    stem: "A relation is in first normal form when:"
+    options:
+      - { id: a, text: "It has no partial dependency" }
+      - { id: b, text: "All its attributes contain atomic values" }
+      - { id: c, text: "It has no transitive dependency" }
+      - { id: d, text: "Every determinant is a candidate key" }
+    correct: b
+    explanation: "First normal form forbids repeating groups and multi-valued attributes."
+  - id: 5e350000-0001-4000-8000-000000000095
+    topic_id: 4108cb84-6cb1-7e30-8adf-b82dd461b7bf
+    difficulty: 2
+    stem: "In the ACID properties of transactions, the letter I stands for:"
+    options:
+      - { id: a, text: "Integrity" }
+      - { id: b, text: "Indexing" }
+      - { id: c, text: "Isolation" }
+      - { id: d, text: "Inheritance" }
+    correct: c
+    explanation: "ACID stands for atomicity, consistency, isolation and durability."
+  - id: 5e350000-0001-4000-8000-000000000096
+    topic_id: 4108cb84-6cb1-7e30-8adf-b82dd461b7bf
+    difficulty: 2
+    stem: "Which join returns all rows from the left table and the matching rows from the right table?"
+    options:
+      - { id: a, text: "Inner join" }
+      - { id: b, text: "Cross join" }
+      - { id: c, text: "Natural join" }
+      - { id: d, text: "Left outer join" }
+    correct: d
+    explanation: "Unmatched left rows appear with NULL values for the right table's columns."
+  - id: 5e350000-0001-4000-8000-000000000097
+    topic_id: 4108cb84-6cb1-7e30-8adf-b82dd461b7bf
+    difficulty: 2
+    stem: "Which of the following is a DDL command?"
+    options:
+      - { id: a, text: "CREATE" }
+      - { id: b, text: "INSERT" }
+      - { id: c, text: "UPDATE" }
+      - { id: d, text: "DELETE" }
+    correct: a
+    explanation: "CREATE defines a structure, while INSERT, UPDATE and DELETE change data and are DML commands."
+  - id: 5e350000-0001-4000-8000-000000000098
+    topic_id: 4108cb84-6cb1-7e30-8adf-b82dd461b7bf
+    difficulty: 3
+    stem: "A relation is in BCNF if, for every non-trivial functional dependency X -> Y:"
+    options:
+      - { id: a, text: "Y is a prime attribute" }
+      - { id: b, text: "X is a superkey" }
+      - { id: c, text: "X is a proper subset of a candidate key" }
+      - { id: d, text: "Y is a subset of X" }
+    correct: b
+    explanation: "Allowing Y to be prime is the extra freedom that 3NF has and BCNF does not."
+  - id: 5e350000-0001-4000-8000-000000000099
+    topic_id: 4108cb84-6cb1-7e30-8adf-b82dd461b7bf
+    difficulty: 3
+    stem: "A schedule is conflict serializable if its precedence graph:"
+    options:
+      - { id: a, text: "Has a cycle" }
+      - { id: b, text: "Has exactly one node" }
+      - { id: c, text: "Has no cycle" }
+      - { id: d, text: "Is complete" }
+    correct: c
+    explanation: "An acyclic precedence graph means the schedule is equivalent to some serial schedule."
+  - id: 5e350000-0001-4000-8000-000000000100
+    topic_id: 4108cb84-6cb1-7e30-8adf-b82dd461b7bf
+    difficulty: 3
+    stem: "The rule 'if X -> Y and Y -> Z then X -> Z' among Armstrong's axioms is called:"
+    options:
+      - { id: a, text: "Reflexivity" }
+      - { id: b, text: "Augmentation" }
+      - { id: c, text: "Decomposition" }
+      - { id: d, text: "Transitivity" }
+    correct: d
+    explanation: "This is the transitivity rule for functional dependencies."
+  - id: 5e350000-0001-4000-8000-000000000101
+    topic_id: d0c52455-f9b5-70a3-8060-51e0133c0bef
+    difficulty: 1
+    stem: "Which of the following is system software?"
+    options:
+      - { id: a, text: "Word processor" }
+      - { id: b, text: "Spreadsheet" }
+      - { id: c, text: "Web browser" }
+      - { id: d, text: "Operating system" }
+    correct: d
+    explanation: "An operating system manages hardware and provides services to application programs."
+  - id: 5e350000-0001-4000-8000-000000000102
+    topic_id: d0c52455-f9b5-70a3-8060-51e0133c0bef
+    difficulty: 1
+    stem: "An assembler translates:"
+    options:
+      - { id: a, text: "Assembly language programs into machine code" }
+      - { id: b, text: "Machine code into assembly language" }
+      - { id: c, text: "Binary files into text documents" }
+      - { id: d, text: "Source files into video files" }
+    correct: a
+    explanation: "Assembly language is a symbolic form of machine code, and the assembler converts it to binary."
+  - id: 5e350000-0001-4000-8000-000000000103
+    topic_id: d0c52455-f9b5-70a3-8060-51e0133c0bef
+    difficulty: 1
+    stem: "Deadlock is a situation in which:"
+    options:
+      - { id: a, text: "The CPU stays idle by choice" }
+      - { id: b, text: "Two or more processes wait indefinitely for resources held by one another" }
+      - { id: c, text: "A process finishes earlier than expected" }
+      - { id: d, text: "Memory is freed too quickly" }
+    correct: b
+    explanation: "In a deadlock none of the processes involved can proceed."
+  - id: 5e350000-0001-4000-8000-000000000104
+    topic_id: d0c52455-f9b5-70a3-8060-51e0133c0bef
+    difficulty: 2
+    stem: "Which of the following is NOT a necessary condition for deadlock?"
+    options:
+      - { id: a, text: "Mutual exclusion" }
+      - { id: b, text: "Hold and wait" }
+      - { id: c, text: "Resources can be forcibly taken away (preemption)" }
+      - { id: d, text: "Circular wait" }
+    correct: c
+    explanation: "No preemption is a necessary condition, so allowing preemption breaks deadlock."
+  - id: 5e350000-0001-4000-8000-000000000105
+    topic_id: d0c52455-f9b5-70a3-8060-51e0133c0bef
+    difficulty: 2
+    stem: "Round robin CPU scheduling uses a fixed:"
+    options:
+      - { id: a, text: "Priority number" }
+      - { id: b, text: "Deadline" }
+      - { id: c, text: "Page size" }
+      - { id: d, text: "Time quantum" }
+    correct: d
+    explanation: "Each process runs for at most one time quantum before the next process gets the CPU."
+  - id: 5e350000-0001-4000-8000-000000000106
+    topic_id: d0c52455-f9b5-70a3-8060-51e0133c0bef
+    difficulty: 2
+    stem: "Paging avoids:"
+    options:
+      - { id: a, text: "External fragmentation" }
+      - { id: b, text: "Internal fragmentation" }
+      - { id: c, text: "Thrashing" }
+      - { id: d, text: "Page faults" }
+    correct: a
+    explanation: "Memory is divided into equal-size frames, so no unusable gaps appear between allocations, though the last page may waste space."
+  - id: 5e350000-0001-4000-8000-000000000107
+    topic_id: d0c52455-f9b5-70a3-8060-51e0133c0bef
+    difficulty: 2
+    stem: "Thrashing occurs when a system:"
+    options:
+      - { id: a, text: "Runs out of disk space" }
+      - { id: b, text: "Spends more time swapping pages than executing processes" }
+      - { id: c, text: "Has too few processes" }
+      - { id: d, text: "Uses a very large time quantum" }
+    correct: b
+    explanation: "Too many page faults leave very little CPU time for useful work."
+  - id: 5e350000-0001-4000-8000-000000000108
+    topic_id: d0c52455-f9b5-70a3-8060-51e0133c0bef
+    difficulty: 3
+    stem: "Belady's anomaly can occur with which page replacement algorithm?"
+    options:
+      - { id: a, text: "LRU" }
+      - { id: b, text: "Optimal" }
+      - { id: c, text: "FIFO" }
+      - { id: d, text: "Both LRU and Optimal" }
+    correct: c
+    explanation: "With FIFO, adding more frames can sometimes increase the number of page faults."
+  - id: 5e350000-0001-4000-8000-000000000109
+    topic_id: d0c52455-f9b5-70a3-8060-51e0133c0bef
+    difficulty: 3
+    stem: "The Banker's algorithm is used for:"
+    options:
+      - { id: a, text: "Page replacement" }
+      - { id: b, text: "CPU scheduling" }
+      - { id: c, text: "Disk scheduling" }
+      - { id: d, text: "Deadlock avoidance" }
+    correct: d
+    explanation: "It grants a request only if the system stays in a safe state."
+  - id: 5e350000-0001-4000-8000-000000000110
+    topic_id: d0c52455-f9b5-70a3-8060-51e0133c0bef
+    difficulty: 3
+    stem: "In the bounded-buffer producer-consumer solution with N slots, the counting semaphore 'empty' is initialised to:"
+    options:
+      - { id: a, text: "N" }
+      - { id: b, text: "0" }
+      - { id: c, text: "1" }
+      - { id: d, text: "N + 1" }
+    correct: a
+    explanation: "At the start all N slots of the buffer are empty, so the counting semaphore empty is initialised to N."
+  - id: 5e350000-0001-4000-8000-000000000111
+    topic_id: a5cbdf1a-57f1-7680-80c4-8d8602bc6fab
+    difficulty: 1
+    stem: "Which software process model is a linear, sequential model?"
+    options:
+      - { id: a, text: "Waterfall model" }
+      - { id: b, text: "Spiral model" }
+      - { id: c, text: "Prototyping model" }
+      - { id: d, text: "Agile model" }
+    correct: a
+    explanation: "The waterfall model moves through phases one after another."
+  - id: 5e350000-0001-4000-8000-000000000112
+    topic_id: a5cbdf1a-57f1-7680-80c4-8d8602bc6fab
+    difficulty: 1
+    stem: "SRS stands for:"
+    options:
+      - { id: a, text: "Software Resource Standard" }
+      - { id: b, text: "Software Requirements Specification" }
+      - { id: c, text: "System Release Schedule" }
+      - { id: d, text: "Software Review Summary" }
+    correct: b
+    explanation: "The SRS records what the software must do."
+  - id: 5e350000-0001-4000-8000-000000000113
+    topic_id: a5cbdf1a-57f1-7680-80c4-8d8602bc6fab
+    difficulty: 1
+    stem: "In black box testing, the tester:"
+    options:
+      - { id: a, text: "Examines every path in the code" }
+      - { id: b, text: "Needs the full source code" }
+      - { id: c, text: "Checks behaviour against requirements without looking at the internal code" }
+      - { id: d, text: "Reviews only the documents" }
+    correct: c
+    explanation: "Black box tests use inputs and expected outputs only."
+  - id: 5e350000-0001-4000-8000-000000000114
+    topic_id: a5cbdf1a-57f1-7680-80c4-8d8602bc6fab
+    difficulty: 2
+    stem: "A control flow graph has 9 edges, 7 nodes and one connected component. Its cyclomatic complexity is:"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "16" }
+      - { id: c, text: "3" }
+      - { id: d, text: "4" }
+    correct: d
+    explanation: "Cyclomatic complexity is V(G) = E - N + 2P = 9 - 7 + 2 = 4."
+  - id: 5e350000-0001-4000-8000-000000000115
+    topic_id: a5cbdf1a-57f1-7680-80c4-8d8602bc6fab
+    difficulty: 2
+    stem: "A good software design has:"
+    options:
+      - { id: a, text: "High cohesion and low coupling" }
+      - { id: b, text: "Low cohesion and high coupling" }
+      - { id: c, text: "High cohesion and high coupling" }
+      - { id: d, text: "Low cohesion and low coupling" }
+    correct: a
+    explanation: "Modules should do one job well and depend little on other modules."
+  - id: 5e350000-0001-4000-8000-000000000116
+    topic_id: a5cbdf1a-57f1-7680-80c4-8d8602bc6fab
+    difficulty: 2
+    stem: "The main feature that distinguishes the spiral model is:"
+    options:
+      - { id: a, text: "A strictly sequential flow" }
+      - { id: b, text: "Explicit risk analysis in each iteration" }
+      - { id: c, text: "No prototypes at all" }
+      - { id: d, text: "Documentation only at the end" }
+    correct: b
+    explanation: "Boehm's spiral model adds risk analysis to every cycle."
+  - id: 5e350000-0001-4000-8000-000000000117
+    topic_id: a5cbdf1a-57f1-7680-80c4-8d8602bc6fab
+    difficulty: 2
+    stem: "Which of the following is a white-box testing technique?"
+    options:
+      - { id: a, text: "Equivalence partitioning" }
+      - { id: b, text: "Boundary value analysis" }
+      - { id: c, text: "Basis path testing" }
+      - { id: d, text: "Use case testing" }
+    correct: c
+    explanation: "Basis path testing uses the program's control flow, so the tester must see the code."
+  - id: 5e350000-0001-4000-8000-000000000118
+    topic_id: a5cbdf1a-57f1-7680-80c4-8d8602bc6fab
+    difficulty: 3
+    stem: "Basic COCOMO estimates:"
+    options:
+      - { id: a, text: "The number of defects from test cases" }
+      - { id: b, text: "Cost from the number of programmers alone" }
+      - { id: c, text: "The cyclomatic complexity of modules" }
+      - { id: d, text: "Effort and development time from the size of the software in KLOC" }
+    correct: d
+    explanation: "The model uses size in thousands of lines of code as its main input."
+  - id: 5e350000-0001-4000-8000-000000000119
+    topic_id: a5cbdf1a-57f1-7680-80c4-8d8602bc6fab
+    difficulty: 3
+    stem: "Function point analysis measures the size of software based on:"
+    options:
+      - { id: a, text: "The functionality delivered to the user" }
+      - { id: b, text: "Lines of code written" }
+      - { id: c, text: "Number of modules compiled" }
+      - { id: d, text: "Execution time" }
+    correct: a
+    explanation: "Function points count inputs, outputs, inquiries, files and interfaces."
+  - id: 5e350000-0001-4000-8000-000000000120
+    topic_id: a5cbdf1a-57f1-7680-80c4-8d8602bc6fab
+    difficulty: 3
+    stem: "Regression testing is done to check that:"
+    options:
+      - { id: a, text: "The software meets the user's acceptance criteria" }
+      - { id: b, text: "Recent changes have not broken previously working features" }
+      - { id: c, text: "The system handles peak load" }
+      - { id: d, text: "The code compiles on other platforms" }
+    correct: b
+    explanation: "It re-runs earlier tests after a change."
+  - id: 5e350000-0001-4000-8000-000000000121
+    topic_id: 163ff80d-ca7b-7732-8aee-f67463ec613d
+    difficulty: 1
+    stem: "A stack follows which order of access?"
+    options:
+      - { id: a, text: "FIFO" }
+      - { id: b, text: "LIFO" }
+      - { id: c, text: "Random" }
+      - { id: d, text: "Sorted" }
+    correct: b
+    explanation: "The last element pushed is the first to be popped."
+  - id: 5e350000-0001-4000-8000-000000000122
+    topic_id: 163ff80d-ca7b-7732-8aee-f67463ec613d
+    difficulty: 1
+    stem: "Which data structure is normally used to implement breadth-first search?"
+    options:
+      - { id: a, text: "Stack" }
+      - { id: b, text: "Binary heap" }
+      - { id: c, text: "Queue" }
+      - { id: d, text: "Hash table" }
+    correct: c
+    explanation: "BFS visits nodes level by level, so it needs first-in first-out order."
+  - id: 5e350000-0001-4000-8000-000000000123
+    topic_id: 163ff80d-ca7b-7732-8aee-f67463ec613d
+    difficulty: 1
+    stem: "Binary search requires the array to be:"
+    options:
+      - { id: a, text: "Of prime length" }
+      - { id: b, text: "Stored as a linked list" }
+      - { id: c, text: "Of even length" }
+      - { id: d, text: "Sorted" }
+    correct: d
+    explanation: "Halving the search range only works if the elements are ordered."
+  - id: 5e350000-0001-4000-8000-000000000124
+    topic_id: 163ff80d-ca7b-7732-8aee-f67463ec613d
+    difficulty: 2
+    stem: "The worst-case time complexity of quicksort is:"
+    options:
+      - { id: a, text: "O(n^2)" }
+      - { id: b, text: "O(n log n)" }
+      - { id: c, text: "O(n)" }
+      - { id: d, text: "O(log n)" }
+    correct: a
+    explanation: "A poor pivot, such as always the smallest element, gives quadratic time."
+  - id: 5e350000-0001-4000-8000-000000000125
+    topic_id: 163ff80d-ca7b-7732-8aee-f67463ec613d
+    difficulty: 2
+    stem: "The inorder traversal of a binary search tree visits the keys in:"
+    options:
+      - { id: a, text: "Descending order" }
+      - { id: b, text: "Ascending order" }
+      - { id: c, text: "Level order" }
+      - { id: d, text: "Random order" }
+    correct: b
+    explanation: "Left subtree, node, right subtree gives sorted keys."
+  - id: 5e350000-0001-4000-8000-000000000126
+    topic_id: 163ff80d-ca7b-7732-8aee-f67463ec613d
+    difficulty: 2
+    stem: "The maximum number of nodes at level k of a binary tree, with the root at level 0, is:"
+    options:
+      - { id: a, text: "2k" }
+      - { id: b, text: "k^2" }
+      - { id: c, text: "2^k" }
+      - { id: d, text: "2^(k+1)" }
+    correct: c
+    explanation: "Each level can hold twice as many nodes as the one above."
+  - id: 5e350000-0001-4000-8000-000000000127
+    topic_id: 163ff80d-ca7b-7732-8aee-f67463ec613d
+    difficulty: 2
+    stem: "Dijkstra's algorithm solves:"
+    options:
+      - { id: a, text: "The minimum spanning tree problem" }
+      - { id: b, text: "Topological sorting" }
+      - { id: c, text: "Shortest paths in graphs with negative cycles" }
+      - { id: d, text: "The single-source shortest path problem with non-negative edge weights" }
+    correct: d
+    explanation: "It repeatedly picks the nearest unvisited vertex, which needs non-negative weights."
+  - id: 5e350000-0001-4000-8000-000000000128
+    topic_id: 163ff80d-ca7b-7732-8aee-f67463ec613d
+    difficulty: 3
+    stem: "In a hash table with chaining, the worst-case search time when all keys hash to the same slot is:"
+    options:
+      - { id: a, text: "O(n)" }
+      - { id: b, text: "O(1)" }
+      - { id: c, text: "O(log n)" }
+      - { id: d, text: "O(n log n)" }
+    correct: a
+    explanation: "All n keys sit in one chain, which must be scanned."
+  - id: 5e350000-0001-4000-8000-000000000129
+    topic_id: 163ff80d-ca7b-7732-8aee-f67463ec613d
+    difficulty: 3
+    stem: "The recurrence T(n) = 2T(n/2) + n has the solution:"
+    options:
+      - { id: a, text: "O(n)" }
+      - { id: b, text: "O(n log n)" }
+      - { id: c, text: "O(n^2)" }
+      - { id: d, text: "O(log n)" }
+    correct: b
+    explanation: "By the master theorem the work is balanced across levels, giving n log n."
+  - id: 5e350000-0001-4000-8000-000000000130
+    topic_id: 163ff80d-ca7b-7732-8aee-f67463ec613d
+    difficulty: 3
+    stem: "In an AVL tree the balance factor of every node is:"
+    options:
+      - { id: a, text: "0 or 1 only" }
+      - { id: b, text: "Any value from -2 to 2" }
+      - { id: c, text: "-1, 0 or 1" }
+      - { id: d, text: "Always 0" }
+    correct: c
+    explanation: "AVL trees keep the heights of left and right subtrees within one of each other."
+  - id: 5e350000-0001-4000-8000-000000000131
+    topic_id: 5bc09a9c-99e3-7998-810f-db9b6362004a
+    difficulty: 1
+    stem: "The class of languages accepted by finite automata is:"
+    options:
+      - { id: a, text: "Context-sensitive languages" }
+      - { id: b, text: "Recursively enumerable languages" }
+      - { id: c, text: "Regular languages" }
+      - { id: d, text: "Context-free languages that are not regular" }
+    correct: c
+    explanation: "Finite automata and regular expressions describe exactly the regular languages."
+  - id: 5e350000-0001-4000-8000-000000000132
+    topic_id: 5bc09a9c-99e3-7998-810f-db9b6362004a
+    difficulty: 1
+    stem: "The first phase of a compiler is:"
+    options:
+      - { id: a, text: "Syntax analysis" }
+      - { id: b, text: "Code generation" }
+      - { id: c, text: "Code optimisation" }
+      - { id: d, text: "Lexical analysis" }
+    correct: d
+    explanation: "The lexical analyser reads the source text and groups characters into tokens."
+  - id: 5e350000-0001-4000-8000-000000000133
+    topic_id: 5bc09a9c-99e3-7998-810f-db9b6362004a
+    difficulty: 1
+    stem: "The output of the lexical analyser is a stream of:"
+    options:
+      - { id: a, text: "Tokens" }
+      - { id: b, text: "Parse trees" }
+      - { id: c, text: "Machine instructions" }
+      - { id: d, text: "Object files" }
+    correct: a
+    explanation: "Tokens such as identifiers, keywords and operators are passed to the parser."
+  - id: 5e350000-0001-4000-8000-000000000134
+    topic_id: 5bc09a9c-99e3-7998-810f-db9b6362004a
+    difficulty: 2
+    stem: "A pushdown automaton recognises:"
+    options:
+      - { id: a, text: "Only regular languages" }
+      - { id: b, text: "Context-free languages" }
+      - { id: c, text: "Only decidable languages that are not context-free" }
+      - { id: d, text: "Languages of unrestricted grammars only" }
+    correct: b
+    explanation: "Pushdown automata accept exactly the context-free languages."
+  - id: 5e350000-0001-4000-8000-000000000135
+    topic_id: 5bc09a9c-99e3-7998-810f-db9b6362004a
+    difficulty: 2
+    stem: "In the name LL(1), the first L stands for:"
+    options:
+      - { id: a, text: "Leftmost derivation" }
+      - { id: b, text: "Left recursion" }
+      - { id: c, text: "Scanning the input from left to right" }
+      - { id: d, text: "A lookahead of length one" }
+    correct: c
+    explanation: "The second L is for leftmost derivation and the 1 is the lookahead."
+  - id: 5e350000-0001-4000-8000-000000000136
+    topic_id: 5bc09a9c-99e3-7998-810f-db9b6362004a
+    difficulty: 2
+    stem: "The regular expression (a|b)*abb generates strings that:"
+    options:
+      - { id: a, text: "Begin with abb" }
+      - { id: b, text: "Contain only the letter a" }
+      - { id: c, text: "Have equal numbers of a and b" }
+      - { id: d, text: "End with abb" }
+    correct: d
+    explanation: "Any string of a's and b's followed by abb ends in abb."
+  - id: 5e350000-0001-4000-8000-000000000137
+    topic_id: 5bc09a9c-99e3-7998-810f-db9b6362004a
+    difficulty: 2
+    stem: "A context-free grammar is ambiguous if some string has:"
+    options:
+      - { id: a, text: "More than one parse tree" }
+      - { id: b, text: "No parse tree" }
+      - { id: c, text: "Exactly one parse tree" }
+      - { id: d, text: "An infinite length" }
+    correct: a
+    explanation: "Two different parse trees for one string make a grammar ambiguous."
+  - id: 5e350000-0001-4000-8000-000000000138
+    topic_id: 5bc09a9c-99e3-7998-810f-db9b6362004a
+    difficulty: 3
+    stem: "The halting problem for Turing machines is:"
+    options:
+      - { id: a, text: "Decidable" }
+      - { id: b, text: "Undecidable" }
+      - { id: c, text: "Regular" }
+      - { id: d, text: "Solvable in polynomial time" }
+    correct: b
+    explanation: "No algorithm can decide for every program and input whether the program halts."
+  - id: 5e350000-0001-4000-8000-000000000139
+    topic_id: 5bc09a9c-99e3-7998-810f-db9b6362004a
+    difficulty: 3
+    stem: "Which of the following languages is NOT regular?"
+    options:
+      - { id: a, text: "a*b*" }
+      - { id: b, text: "(ab)*" }
+      - { id: c, text: "{ a^n b^n | n >= 0 }" }
+      - { id: d, text: "a*" }
+    correct: c
+    explanation: "A finite automaton cannot count to match the number of a's with the number of b's, as the pumping lemma shows."
+  - id: 5e350000-0001-4000-8000-000000000140
+    topic_id: 5bc09a9c-99e3-7998-810f-db9b6362004a
+    difficulty: 3
+    stem: "Type 0 grammars in the Chomsky hierarchy generate:"
+    options:
+      - { id: a, text: "Regular languages" }
+      - { id: b, text: "Context-free languages" }
+      - { id: c, text: "Context-sensitive languages" }
+      - { id: d, text: "Recursively enumerable languages" }
+    correct: d
+    explanation: "Unrestricted grammars are equivalent to Turing machines."

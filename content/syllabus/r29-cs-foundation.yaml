@@ -1,0 +1,231 @@
+# r29-cs-foundation: official syllabus, one subject per paper (or per shared topic block). Built by scripts/content/build-syllabus-r29.mjs; edit the data modules, not this file.
+# Every subject is its own verifiable unit with source_url, source_title and retrieved_at. Draft until a reviewer checks it against the official document.
+# Subject names: '<Level> · Group <N> · Paper <N> <Title>' (see content/syllabus/README-r29.md). Topic ids are stable hashes of the topic code.
+exam:
+  code: cs-foundation
+  official_syllabus_url: https://www.icsi.edu/cseet-academics
+review_status: in_review
+
+subjects:
+  - code: r29-cs-eet-p1
+    name: "CS Foundation (CSEET) · Paper 1 Business Communication"
+    exam: cs-foundation
+    level: basics
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+    source_title: "ICSI Syllabus for Restructured CSEET (from June 2026 session): Paper 1 Business Communication (100 marks, subjective)"
+    retrieved_at: "2026-12-04T05:11:13Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+        title: "ICSI Syllabus for Restructured CSEET (from June 2026 session): Paper 1 Business Communication (100 marks, subjective)"
+        retrieved_at: "2026-12-04T05:11:13Z"
+    topics:
+      - id: 833f3a8b-5c28-7570-8d43-9a1af587a702
+        code: r29-cs-eet-p1.t01-essentials-of-good-english
+        name: "Topic 1 · Essentials of Good English"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 54792094-4020-7e30-82f2-b53e18b50f06
+        code: r29-cs-eet-p1.t02-communication
+        name: "Topic 2 · Communication"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: a75161bf-8e56-78c7-8041-65ce9a035b10
+        code: r29-cs-eet-p1.t03-business-correspondence
+        name: "Topic 3 · Business Correspondence"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 9a89e027-2e03-775a-8895-de41c4d9ce5c
+        code: r29-cs-eet-p1.t04-common-business-terminologies
+        name: "Topic 4 · Common Business Terminologies"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+
+  - code: r29-cs-eet-p2
+    name: "CS Foundation (CSEET) · Paper 2 Fundamentals of Accounting"
+    exam: cs-foundation
+    level: basics
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+    source_title: "ICSI Syllabus for Restructured CSEET (from June 2026 session): Paper 2 Fundamentals of Accounting (100 marks, subjective)"
+    retrieved_at: "2026-12-04T05:11:13Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+        title: "ICSI Syllabus for Restructured CSEET (from June 2026 session): Paper 2 Fundamentals of Accounting (100 marks, subjective)"
+        retrieved_at: "2026-12-04T05:11:13Z"
+    topics:
+      - id: d4660fb8-e6f3-7832-8ef4-6d5675fc47b9
+        code: r29-cs-eet-p2.t01-basic-concepts-and-principles-of-accounting
+        name: "Topic 1 · Basic Concepts and Principles of Accounting"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 84e1945c-ffa9-7516-8ac2-3e9c3760c38e
+        code: r29-cs-eet-p2.t02-accounting-process
+        name: "Topic 2 · Accounting Process"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 2e8eaf37-6885-7400-8904-50e7c9e58f42
+        code: r29-cs-eet-p2.t03-bank-reconciliation-statement
+        name: "Topic 3 · Bank Reconciliation Statement"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 18547d79-39f1-7406-80ef-5f217ac2fab4
+        code: r29-cs-eet-p2.t04-depreciation-and-amortization
+        name: "Topic 4 · Depreciation and Amortization"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 37365bba-9d12-7360-87aa-c1432129a536
+        code: r29-cs-eet-p2.t05-preparation-of-final-accounts-for-sole-proprietorshi
+        name: "Topic 5 · Preparation of Final Accounts for Sole Proprietorship"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: c8de85c6-fa9a-7ab1-85a7-bfc6efa0ee71
+        code: r29-cs-eet-p2.t06-partnership-and-llp-accounts
+        name: "Topic 6 · Partnership and LLP Accounts"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: a2de023d-bc40-73b7-8016-deb8715b12f0
+        code: r29-cs-eet-p2.t07-introduction-to-company-accounts
+        name: "Topic 7 · Introduction to Company Accounts"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: b8a4330f-e707-7cd3-800a-72db1da0761b
+        code: r29-cs-eet-p2.t08-accounting-for-non-profit-organizations
+        name: "Topic 8 · Accounting for Non-Profit Organizations"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+
+  - code: r29-cs-eet-p3
+    name: "CS Foundation (CSEET) · Paper 3 Economic and Business Environment"
+    exam: cs-foundation
+    level: basics
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+    source_title: "ICSI Syllabus for Restructured CSEET (from June 2026 session): Paper 3 Economic and Business Environment (100 marks, subjective)"
+    retrieved_at: "2026-12-04T05:11:13Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+        title: "ICSI Syllabus for Restructured CSEET (from June 2026 session): Paper 3 Economic and Business Environment (100 marks, subjective)"
+        retrieved_at: "2026-12-04T05:11:13Z"
+    topics:
+      - id: d3924cb4-4e7e-7cad-80f0-ff90c94b3fc1
+        code: r29-cs-eet-p3.t01-basics-of-demand-and-supply-and-forms-of-market-comp
+        name: "Part A Economics · Topic 1 · Basics of Demand and Supply and Forms of Market Competition"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 10ca4fb7-3c22-75f7-8a10-e96a2386ba0f
+        code: r29-cs-eet-p3.t02-national-income-accounting-and-related-concepts
+        name: "Part A Economics · Topic 2 · National Income Accounting and Related Concepts"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 7d811329-afff-7b14-8eb1-c517c06754e0
+        code: r29-cs-eet-p3.t03-indian-union-budget
+        name: "Part A Economics · Topic 3 · Indian Union Budget"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: aeec5365-5562-7149-86e9-3ceb2f5e7ce3
+        code: r29-cs-eet-p3.t04-indian-financial-markets
+        name: "Part A Economics · Topic 4 · Indian Financial Markets"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 9cc8af01-fba3-75b4-86f5-34b586c55006
+        code: r29-cs-eet-p3.t05-indian-economy
+        name: "Part A Economics · Topic 5 · Indian Economy"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: e179c45f-c186-7401-8943-f8d5373027b6
+        code: r29-cs-eet-p3.t06-entrepreneurship-scenario
+        name: "Part B Business Environment · Topic 6 · Entrepreneurship Scenario"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 4b3c5072-2dfa-734f-8dda-a5ecb5dfcfda
+        code: r29-cs-eet-p3.t07-business-environment
+        name: "Part B Business Environment · Topic 7 · Business Environment"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: bae96b7a-b34b-73fc-8ee8-b701d97a228e
+        code: r29-cs-eet-p3.t08-key-government-institutions
+        name: "Part B Business Environment · Topic 8 · Key Government Institutions"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 984eb092-0f8a-7800-81d0-f2cb4b23b89f
+        code: r29-cs-eet-p3.t09-global-environment
+        name: "Part B Business Environment · Topic 9 · Global Environment"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 60fcdc49-1ad6-7c95-8739-891b57457811
+        code: r29-cs-eet-p3.t10-environmental-governance
+        name: "Part B Business Environment · Topic 10 · Environmental Governance"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: b182646b-f3c8-7a57-8fd8-69209e9d96bd
+        code: r29-cs-eet-p3.t11-ai-and-business-environment
+        name: "Part B Business Environment · Topic 11 · AI and Business Environment"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 4fd7f5a1-8486-7e9e-81dd-d4b83678f26f
+        code: r29-cs-eet-p3.t12-elements-of-corporate-governance
+        name: "Part B Business Environment · Topic 12 · Elements of Corporate Governance"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+
+  - code: r29-cs-eet-p4
+    name: "CS Foundation (CSEET) · Paper 4 Business Laws and Management"
+    exam: cs-foundation
+    level: basics
+    source_url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+    source_title: "ICSI Syllabus for Restructured CSEET (from June 2026 session): Paper 4 Business Laws and Management (100 marks, OMR)"
+    retrieved_at: "2026-12-04T05:11:13Z"
+    sources:
+      - url: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+        title: "ICSI Syllabus for Restructured CSEET (from June 2026 session): Paper 4 Business Laws and Management (100 marks, OMR)"
+        retrieved_at: "2026-12-04T05:11:13Z"
+    topics:
+      - id: 75a502ec-b8a7-7e5b-8866-6e58c923ea35
+        code: r29-cs-eet-p4.t01-introduction-to-law
+        name: "Part A Business Laws · Topic 1 · Introduction to Law"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 24f13ef6-aecd-7fd6-8a96-0f4917e1794b
+        code: r29-cs-eet-p4.t02-elements-of-company-law
+        name: "Part A Business Laws · Topic 2 · Elements of Company Law"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: e83d56bf-27f9-776b-856b-158cf74c0868
+        code: r29-cs-eet-p4.t03-elements-of-law-of-contracts
+        name: "Part A Business Laws · Topic 3 · Elements of Law of Contracts"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 05afc4ae-c453-743d-835d-f70671ed9617
+        code: r29-cs-eet-p4.t04-elements-of-law-relating-to-partnership-and-limited
+        name: "Part A Business Laws · Topic 4 · Elements of Law relating to Partnership and Limited Liability Partnership"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 42e25905-0f91-7892-800b-aa0e2b5a8153
+        code: r29-cs-eet-p4.t05-elements-of-law-relating-to-sale-of-goods
+        name: "Part A Business Laws · Topic 5 · Elements of Law relating to Sale of Goods"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 069aa5d2-d4ca-74ab-895a-8e02851e167c
+        code: r29-cs-eet-p4.t06-elements-of-law-relating-to-negotiable-instruments
+        name: "Part A Business Laws · Topic 6 · Elements of Law relating to Negotiable Instruments"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 674cdea9-8008-7e65-84a8-32d35c2fbab4
+        code: r29-cs-eet-p4.t07-introduction-to-management
+        name: "Part B Business Management · Topic 7 · Introduction to Management"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 3480d1f3-84c2-7ee9-8d54-88df7e5fbbbf
+        code: r29-cs-eet-p4.t08-functions-of-management
+        name: "Part B Business Management · Topic 8 · Functions of Management"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: 7ef92c5a-2cf2-7db7-8523-b9af91b15a53
+        code: r29-cs-eet-p4.t09-principles-of-management-and-modern-approaches
+        name: "Part B Business Management · Topic 9 · Principles of Management and Modern Approaches"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+      - id: f1953a87-095f-74a0-8dc3-0a958cbde4cc
+        code: r29-cs-eet-p4.t10-management-knowledge-for-company-secretaries
+        name: "Part B Business Management · Topic 10 · Management Knowledge for Company Secretaries"
+        level: basics
+        source: "https://icsis3-console.icsi.edu:9002/icsi-prod/media/cms_uploads/restructured-syllabus-cseet-with-cover-7018cfdc.pdf"
+

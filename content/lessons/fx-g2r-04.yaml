@@ -1,0 +1,1165 @@
+# TNPSC Group 2 and 2A lessons, mains Unit IV science, batch 04 (atomic and nuclear physics, diodes and transistors, broadcasting, electrochemistry and batteries, fuels, polymers, medicinal chemistry, plant genetic engineering, crop improvement and tissue culture).
+# Written to the focus-exam lesson standard (docs/content/FOCUS_EXAMS.md). In review, not verified.
+review_status: in_review
+source_citation: "HeyMey original lesson written to the focus-exam lesson standard from the government sources in each lesson's references. In review, not yet verified."
+lessons:
+  - topic_id: ac2d8540-66b0-7efb-8af6-146fac6c7265
+    title: "Atomic and nuclear physics and applications of nuclear energy"
+    reading_minutes: 10
+    references:
+      - "NCERT Physics textbook, Class 12, chapters on Atoms and Nuclei, National Council of Educational Research and Training, Government of India"
+      - "Samacheer Kalvi, Physics textbook for Class 12, chapters on atomic and nuclear physics, Government of Tamil Nadu"
+      - "Department of Atomic Energy, Government of India, pages on the three-stage nuclear power programme (dae.gov.in)"
+      - "Nuclear Power Corporation of India Limited, pages on operating reactors including Kudankulam and Kalpakkam (npcil.nic.in)"
+      - "Atomic Energy Regulatory Board, Government of India, pages on nuclear and radiation safety (aerb.gov.in)"
+    body: |
+      # Atomic and nuclear physics and applications of nuclear energy
+
+      ## What this topic covers
+
+      This lesson explains how the model of the atom developed, what holds a nucleus together, how radioactivity, fission and fusion release energy, how a reactor works, and how India uses nuclear energy. It maps to Unit IV of the TNPSC Group 2 and 2A mains, the line on atomic and nuclear physics and applications of nuclear energy. The mains papers are descriptive, so the lesson ends with answer-writing guidance.
+
+      ## Core ideas
+
+      ### Models of the atom
+
+      - **Thomson (1897 electron, plum-pudding model):** electrons sit inside a positive sphere.
+      - **Rutherford (1911):** in the alpha-particle scattering experiment with thin gold foil, most alpha particles passed straight through, a few were deflected through large angles and very few bounced back. So the atom has a tiny, dense, positive **nucleus** with electrons far outside.
+      - **Bohr (1913):** electrons move only in fixed orbits with fixed energies. Light is emitted or absorbed when an electron jumps between orbits, with energy equal to the difference between the two levels. The model explains the hydrogen spectrum well but not larger atoms.
+      - **Chadwick (1932)** discovered the **neutron**, which explained why nuclei weigh more than their protons alone.
+
+      ### The nucleus
+
+      - Mass number A = protons + neutrons; atomic number Z = protons. Neutrons = A - Z.
+      - **Isotopes** have the same Z and different A (for example uranium-235 and uranium-238).
+      - **Mass defect** is the difference between the sum of the masses of the separate nucleons and the mass of the nucleus. By E = mc^2 the mass defect gives the **binding energy**. An atomic mass unit (1 u) is equivalent to about 931 MeV.
+      - Binding energy per nucleon is highest near iron. Very heavy nuclei release energy when they split (fission) and very light nuclei release energy when they join (fusion).
+
+      ### Radioactivity
+
+      Discovered by Becquerel in 1896; Marie and Pierre Curie isolated polonium and radium.
+
+      | Radiation | What it is | Penetration |
+      |---|---|---|
+      | Alpha | Helium nucleus (2 protons, 2 neutrons) | Stopped by paper |
+      | Beta | Fast electron (or positron) | Stopped by thin aluminium |
+      | Gamma | High-energy electromagnetic radiation | Needs thick lead or concrete |
+
+      Radioactive decay is random for one nucleus but follows a pattern for many: the number left after n half-lives is N0 / 2^n. The SI unit of activity is the becquerel (one decay per second).
+
+      ### Nuclear fission
+
+      A heavy nucleus such as uranium-235 absorbs a slow neutron, splits into two medium nuclei and releases two or three neutrons plus about 200 MeV of energy. Hahn and Strassmann found fission in 1938. If each fission causes more than one further fission, a **chain reaction** results. It is uncontrolled in an atom bomb and controlled in a reactor.
+
+      ### The reactor
+
+      | Part | Job | Example |
+      |---|---|---|
+      | Fuel | Provides fissile nuclei | Natural or enriched uranium; mixed oxide |
+      | Moderator | Slows neutrons so that they are captured | Heavy water, graphite, light water |
+      | Control rods | Absorb neutrons to hold the reaction steady | Cadmium, boron |
+      | Coolant | Carries heat to make steam | Heavy water, light water, liquid sodium |
+      | Shield | Stops radiation | Thick concrete and steel |
+
+      ### Nuclear fusion
+
+      Light nuclei such as hydrogen isotopes join to form helium and release energy. It needs temperatures of millions of degrees, as in the Sun. A hydrogen bomb uses fusion; controlled fusion for power is still experimental.
+
+      ### India's nuclear energy programme
+
+      Homi Jehangir Bhabha planned a **three-stage programme** to use India's small uranium but large thorium reserves.
+
+      1. Stage 1: pressurised heavy water reactors using natural uranium, producing plutonium.
+      2. Stage 2: fast breeder reactors using plutonium, which also breed uranium-233 from thorium.
+      3. Stage 3: reactors using thorium and uranium-233.
+
+      Nuclear power plants are operated by the Nuclear Power Corporation of India Limited (NPCIL) and are regulated for safety by the Atomic Energy Regulatory Board (AERB). Tarapur was the first atomic power station.
+
+      ### Other applications
+
+      - Medicine: cobalt-60 for cancer therapy, iodine-131 for thyroid, technetium-99m for imaging.
+      - Agriculture: radiation-bred crop varieties, and food preservation.
+      - Industry and science: radiography of welds, carbon-14 dating, tracers.
+
+      ### Risks and safety
+
+      Spent fuel remains radioactive for a long time and needs shielded storage and reprocessing. Plants use several barriers (fuel cladding, pressure vessel, containment building). Accidents such as Chernobyl (1986) and Fukushima (2011) shaped safety rules.
+
+      ## Dates and milestones
+
+      | Item | Detail |
+      |---|---|
+      | Rutherford gold-foil experiment | 1911 (nucleus) |
+      | Bohr model | 1913 |
+      | Neutron | Chadwick, 1932 |
+      | Fission | Hahn and Strassmann, 1938 |
+      | Atomic Energy Commission, India | 1948 |
+      | Department of Atomic Energy | 1954 |
+
+      ## Tamil Nadu angle
+
+      Tamil Nadu hosts two major nuclear sites. The **Kudankulam Nuclear Power Plant** in Tirunelveli district uses VVER reactors built with Russian cooperation. At **Kalpakkam** near Chennai are the Madras Atomic Power Station and the Indira Gandhi Centre for Atomic Research, which works on fast breeder reactor technology. Local concerns about safety, fisherfolk livelihoods and waste have been part of the public debate.
+
+      ## Worked examples
+
+      ### Sample 1: half-life
+
+      A sample has a half-life of 8 days. What fraction remains after 24 days? Number of half-lives = 24 / 8 = 3. Fraction = (1/2)^3 = **1/8**.
+
+      ### Sample 2: mass defect
+
+      A nucleus has a mass defect of 0.02 u. Energy released = 0.02 x 931 = **18.62 MeV**.
+
+      ### Sample 3: neutrons
+
+      Uranium-235 has Z = 92. Neutrons = 235 - 92 = **143**.
+
+      ## Answer-writing guide
+
+      For a 10-mark answer on "nuclear energy: benefits and concerns", use this structure.
+
+      1. **Introduction (2 lines):** define fission and the idea of a controlled chain reaction.
+      2. **Body:** how a reactor works (fuel, moderator, control rods, coolant); India's three-stage programme and why thorium matters; uses beyond power.
+      3. **Concerns:** waste, accident risk, cost, public acceptance, and the role of AERB.
+      4. **Conclusion:** a balanced line, for example that nuclear power gives steady low-carbon electricity if safety and waste management are strong.
+
+      Add one Tamil Nadu example (Kudankulam or Kalpakkam) and a labelled diagram of a reactor to earn marks.
+
+      ## Common traps
+
+      - Fission splits heavy nuclei; fusion joins light nuclei.
+      - The moderator slows neutrons; control rods absorb them.
+      - Gamma rays are not particles of matter; they are electromagnetic waves.
+      - Isotopes differ in neutrons, not protons.
+      - Natural uranium is mostly uranium-238; only about 0.7 percent is uranium-235.
+
+      ## How it is asked
+
+      - Direct questions on scientists and models, and on reactor parts.
+      - Statement questions swapping fission and fusion, or moderator and control rod.
+      - Short numericals on half-life and mass defect.
+      - Descriptive questions on the three-stage programme or on benefits and risks.
+
+      ## Quick revision
+
+      - Rutherford: nucleus (1911). Chadwick: neutron (1932). Hahn and Strassmann: fission (1938).
+      - 1 u = 931 MeV.
+      - Alpha is a helium nucleus, beta is an electron, gamma is electromagnetic.
+      - Moderator slows; control rods absorb; coolant removes heat.
+      - India: three stages, natural uranium, plutonium, thorium.
+      - Kudankulam and Kalpakkam in Tamil Nadu.
+
+      ## Exam tip
+
+      > **Exam tip:** For a mains answer, draw one neat reactor sketch and link the three-stage programme to India's thorium reserves; most answers skip both.
+
+  - topic_id: 0944cd23-5b7e-7eb7-8539-331b4c7ea401
+    title: "Diodes and transistors and their applications"
+    reading_minutes: 10
+    references:
+      - "NCERT Physics textbook, Class 12, chapter on Semiconductor Electronics: Materials, Devices and Simple Circuits, National Council of Educational Research and Training, Government of India"
+      - "Samacheer Kalvi, Physics textbook for Class 12, chapter on semiconductor electronics, Government of Tamil Nadu"
+      - "Department of Science and Technology, Government of India, science communication pages on semiconductors and electronics (dst.gov.in)"
+    body: |
+      # Diodes and transistors and their applications
+
+      ## What this topic covers
+
+      This lesson explains the p-n junction diode, rectifiers, the Zener diode, LED, photodiode and solar cell, and the transistor as amplifier and switch. It maps to Unit IV of the TNPSC Group 2 and 2A mains, the line on diodes and transistors and their applications. Because the mains papers are descriptive, it ends with answer-writing guidance.
+
+      ## Core ideas
+
+      ### Semiconductors
+
+      Pure silicon and germanium are **intrinsic** semiconductors. Doping gives **n-type** material (extra electrons, from a Group 15 impurity such as phosphorus) or **p-type** material (holes, from a Group 13 impurity such as boron). Both types stay electrically neutral overall.
+
+      ### The p-n junction diode
+
+      When p-type and n-type material are joined, electrons and holes diffuse across and recombine, leaving a **depletion region** with no free carriers and a built-in potential barrier (about 0.7 V for silicon and 0.3 V for germanium).
+
+      - **Forward bias** (p side to positive terminal): the barrier shrinks, the depletion region narrows and current flows once the applied voltage passes the barrier.
+      - **Reverse bias:** the barrier grows and only a tiny leakage current flows.
+
+      So a diode conducts in one direction only. Its graph of current against voltage is not a straight line, so it is a non-ohmic device.
+
+      ### Rectifiers
+
+      A rectifier converts alternating current into direct current.
+
+      | Type | Diodes | Output | Output frequency (50 Hz input) |
+      |---|---|---|---|
+      | Half-wave | 1 | One half of each cycle | 50 Hz |
+      | Full-wave | 2 (centre-tapped) or 4 (bridge) | Both halves, same direction | 100 Hz |
+
+      A capacitor filter smooths the pulsating output into nearly steady direct current.
+
+      ### Special diodes
+
+      - **Zener diode:** heavily doped; works in reverse breakdown at a fixed Zener voltage, so it is used as a **voltage regulator**.
+      - **Light emitting diode (LED):** gives light when forward biased; efficient, long-lived, used in displays, bulbs and indicators.
+      - **Photodiode:** works in reverse bias; its current changes with light, so it detects light, as in remote-control receivers and optical communication.
+      - **Solar cell:** a junction without external bias that turns light into a voltage and current.
+
+      ### The transistor
+
+      A bipolar junction transistor has three regions: **emitter** (heavily doped), **base** (thin and lightly doped) and **collector**. There are two types, **n-p-n** and **p-n-p**. It was invented in 1947 at Bell Laboratories by Bardeen, Brattain and Shockley, who won the Nobel Prize in Physics in 1956.
+
+      For normal action the emitter-base junction is forward biased and the collector-base junction is reverse biased.
+
+      - Emitter current I_E = I_B + I_C.
+      - Current gain (common emitter) beta = I_C / I_B.
+      - Common-base gain alpha = I_C / I_E, always slightly less than 1.
+
+      ### Applications of transistors
+
+      - **Amplifier:** a small base current controls a large collector current, so a weak signal becomes strong. Used in radios, public address systems and hearing aids.
+      - **Switch:** with no base current the transistor is off (cut-off); with enough base current it is fully on (saturation). This on-off action builds logic gates and memory in digital circuits.
+      - **Oscillator:** generates a repeating signal, used in clocks and transmitters.
+      - **Integrated circuits:** millions of transistors on a chip run computers and mobile phones.
+
+      Compared with the older vacuum tubes, transistors are small, need no heater, use less power, last longer and switch faster.
+
+      ## Dates and milestones
+
+      | Item | Detail |
+      |---|---|
+      | Transistor invented | 1947, Bell Laboratories |
+      | Nobel Prize for transistor | 1956 |
+      | Blue LED Nobel Prize | 2014 (Akasaki, Amano, Nakamura) |
+
+      ## Tamil Nadu angle
+
+      Chennai and its neighbourhood are a major hub for electronics manufacturing in India, with large electronics clusters on the Chennai-Sriperumbudur-Oragadam belt. Learners can link the topic to the state's push in electronics and semiconductor design.
+
+      ## Worked examples
+
+      ### Sample 1: current gain
+
+      In a transistor, I_B = 40 microamperes and beta = 100. I_C = beta x I_B = 100 x 40 = 4,000 microamperes = **4 mA**. I_E = I_B + I_C = 4.04 mA.
+
+      ### Sample 2: alpha
+
+      I_C = 4.9 mA and I_E = 5 mA. alpha = 4.9 / 5 = **0.98**.
+
+      ### Sample 3: ripple frequency
+
+      A full-wave rectifier is fed from a 50 Hz mains supply. The output pulses repeat **100 times** per second, so the ripple frequency is 100 Hz.
+
+      ## Answer-writing guide
+
+      For "Explain the working of a p-n junction diode and its uses" (10 marks):
+
+      1. **Introduction:** what a diode is, with doping and the junction.
+      2. **Body:** depletion region, forward and reverse bias, with a small labelled diagram and the current-voltage graph.
+      3. **Applications:** rectifier, Zener regulator, LED, photodiode, solar cell, each with one line.
+      4. **Conclusion:** one line linking diodes and transistors to modern electronics.
+
+      ## Common traps
+
+      - Forward bias means p to positive; students swap this.
+      - Zener diodes work in reverse breakdown by design.
+      - Alpha is below 1; beta is much greater than 1.
+      - A full-wave rectifier doubles the ripple frequency; it does not double the voltage.
+      - The base is thin and lightly doped.
+
+      ## How it is asked
+
+      - Direct questions on bias, Zener use and LED.
+      - Short numericals on beta, alpha and I_E.
+      - Descriptive questions on rectifiers or on the transistor as switch and amplifier.
+
+      ## Quick revision
+
+      - Barrier: silicon 0.7 V, germanium 0.3 V.
+      - Forward bias narrows the depletion region.
+      - Half-wave 50 Hz; full-wave 100 Hz at 50 Hz mains.
+      - Zener: regulator; photodiode: reverse bias; LED: forward bias.
+      - I_E = I_B + I_C; beta = I_C / I_B.
+      - Transistor: 1947.
+
+      ## Exam tip
+
+      > **Exam tip:** Write the bias rule in one line (forward: p to positive) and label the three regions of the transistor in your diagram; examiners look for both.
+
+  - topic_id: 3518dc11-3086-7827-8c2e-961962f93716
+    title: "Broadcasting technology"
+    reading_minutes: 10
+    references:
+      - "NCERT Physics textbook, Class 12, chapter on Communication Systems, National Council of Educational Research and Training, Government of India"
+      - "Samacheer Kalvi, Physics textbook for Class 12, chapter on communication systems, Government of Tamil Nadu"
+      - "Prasar Bharati, Broadcasting Corporation of India, pages on All India Radio and Doordarshan (prasarbharati.gov.in)"
+      - "Ministry of Information and Broadcasting, Government of India, annual reports and pages on radio, television and community radio (mib.gov.in)"
+      - "Indian Space Research Organisation, pages on the INSAT and GSAT communication satellite systems (isro.gov.in)"
+    body: |
+      # Broadcasting technology
+
+      ## What this topic covers
+
+      This lesson explains how radio and television programmes are sent to many receivers at once: signals, modulation, radio and television bands, satellites and cable, digital broadcasting and the Indian public broadcaster. It maps to Unit IV of the TNPSC Group 2 and 2A mains, the line on broadcasting technology. It ends with answer-writing guidance for descriptive questions.
+
+      ## Core ideas
+
+      ### Broadcasting and its parts
+
+      Broadcasting is one-to-many transmission of audio or video through radio waves, cable or satellite. A system has a **studio** that produces the programme, a **transmitter** that places the signal on a carrier wave, a **medium** (air, cable or satellite) and **receivers** (radio, television, set-top box).
+
+      ### Why modulation is needed
+
+      Speech and music have low frequencies (about 20 Hz to 20 kHz) and cannot travel far or share space. They are placed on a high-frequency **carrier** wave, which allows short antennas, long range and many stations at different frequencies.
+
+      - **Amplitude modulation (AM):** carrier height varies with the signal. Simple and long range; more affected by noise.
+      - **Frequency modulation (FM):** carrier frequency varies with the signal. Clear sound with less noise; shorter range because VHF waves travel mostly in line of sight. FM broadcasting uses about 88 to 108 MHz.
+      - **Digital modulation:** the signal is converted into bits. Digital radio and digital television use it.
+
+      Wavelength = speed of light / frequency. For example a 100 MHz FM station has a wavelength of 3 x 10^8 / 10^8 = 3 m.
+
+      ### Radio wave propagation
+
+      | Mode | Used for | Idea |
+      |---|---|---|
+      | Ground (surface) wave | Medium wave AM | Follows Earth's surface |
+      | Sky wave | Short wave | Reflected by the ionosphere; long distance |
+      | Space (line-of-sight) wave | FM, TV | Straight path; limited by the horizon, so tall towers are used |
+
+      Medium-wave AM uses roughly 530 to 1,700 kHz.
+
+      ### Television
+
+      A television camera converts the picture into an electrical signal by scanning it line by line. The receiver reconstructs the picture. India uses the PAL colour system for analogue television. Television signals need a much larger bandwidth (about 6 MHz per channel) than speech in AM (about 10 kHz), which is why television uses very high or ultra-high frequencies.
+
+      ### Satellite, cable and DTH
+
+      - **Satellite broadcasting:** programmes are sent up to a **geostationary satellite**, about 36,000 km above the equator, that orbits once in 24 hours and appears fixed in the sky. It sends them back to a wide area. India's INSAT and GSAT series serve this purpose.
+      - **Cable television:** programmes travel by coaxial or optical cable to homes.
+      - **Direct-to-Home (DTH):** a small dish and set-top box receive the satellite signal directly.
+      - **Digital broadcasting:** compresses programmes so that more channels fit in the same bandwidth and gives better picture and sound.
+
+      ### Community and public broadcasting
+
+      All India Radio (AIR) and Doordarshan are the public broadcasters, run by **Prasar Bharati**, a statutory autonomous body. Community radio stations are low-power local FM stations run by non-profit organisations, such as universities and farm science centres, to serve a small area.
+
+      ## Dates and milestones
+
+      | Item | Detail |
+      |---|---|
+      | Name All India Radio adopted | 1936 |
+      | Doordarshan began (experimental, Delhi) | 15 September 1959 |
+      | Colour television in India | 1982 (Asian Games, Delhi) |
+      | Prasar Bharati | Act of 1990; came into force in 1997 |
+
+      ## Tamil Nadu angle
+
+      All India Radio and Doordarshan have stations in Chennai, and Doordarshan has a Tamil channel serving the state. Several community radio stations run from universities and agricultural science centres in Tamil Nadu, giving local information on farming, health and weather.
+
+      ## Worked examples
+
+      ### Sample 1: wavelength
+
+      A radio station broadcasts at 90 MHz. Wavelength = 3 x 10^8 / (90 x 10^6) = **3.33 m**.
+
+      ### Sample 2: frequency from wavelength
+
+      A medium-wave station has wavelength 300 m. Frequency = 3 x 10^8 / 300 = 10^6 Hz = **1 MHz**.
+
+      ### Sample 3: line of sight
+
+      A tall transmitting antenna has bigger coverage because the horizon moves farther. So FM and television towers are built high.
+
+      ## Answer-writing guide
+
+      For "Discuss the evolution and role of broadcasting in India" (10 marks):
+
+      1. **Introduction:** define broadcasting and name the two public broadcasters.
+      2. **Body:** technology (AM, FM, television, satellite, DTH, digital); the institutions (AIR, Doordarshan, Prasar Bharati, private and community radio).
+      3. **Role:** education, news, agriculture, disaster warnings and entertainment.
+      4. **Challenges:** digital divide, content regulation, local-language reach.
+      5. **Conclusion:** one forward-looking line on digital and community broadcasting.
+
+      ## Common traps
+
+      - AM changes the amplitude; FM changes the frequency.
+      - FM is less noisy but has shorter range than AM.
+      - Geostationary satellites orbit at about 36,000 km, over the equator.
+      - Prasar Bharati is the body; AIR and Doordarshan are its services.
+      - Colour television arrived in 1982, not 1959.
+
+      ## How it is asked
+
+      - Direct questions on AM and FM, on institutions and on dates.
+      - Wavelength and frequency numericals.
+      - Descriptive questions on the role of public broadcasting or community radio.
+
+      ## Quick revision
+
+      - Modulation puts the signal on a carrier.
+      - FM band about 88 to 108 MHz; medium wave about 530 to 1,700 kHz.
+      - Wavelength = c / frequency.
+      - Geostationary orbit about 36,000 km.
+      - Doordarshan 1959; colour 1982; Prasar Bharati 1997.
+
+      ## Exam tip
+
+      > **Exam tip:** Mention one example of community radio and one of DTH in the answer to show up-to-date understanding and not just textbook modulation.
+
+  - topic_id: 8cbc8ccc-3340-7793-8ef8-0721992eb20a
+    title: "Electrochemical cells, electrodes, batteries and the lithium-ion battery"
+    reading_minutes: 10
+    references:
+      - "NCERT Chemistry textbook, Class 12, chapter on Electrochemistry, National Council of Educational Research and Training, Government of India"
+      - "Samacheer Kalvi, Chemistry textbook for Class 12, chapter on electrochemistry, Government of Tamil Nadu"
+      - "The Nobel Prize in Chemistry 2019, scientific background on lithium-ion batteries, The Royal Swedish Academy of Sciences (nobelprize.org)"
+      - "Ministry of Heavy Industries, Government of India, pages on the Production Linked Incentive scheme for advanced chemistry cell battery storage (heavyindustries.gov.in)"
+    body: |
+      # Electrochemical cells, electrodes, batteries and the lithium-ion battery
+
+      ## What this topic covers
+
+      This lesson explains how chemical energy becomes electrical energy in a cell, what electrode potentials mean, the main types of batteries and how the lithium-ion battery works. It maps to Unit IV of the TNPSC Group 2 and 2A mains, the line on electrochemical cells, electrodes, batteries and the lithium-ion battery. It ends with answer-writing guidance.
+
+      ## Core ideas
+
+      ### Galvanic (voltaic) cell
+
+      A galvanic cell turns the energy of a spontaneous redox reaction into electrical energy. Two half-cells are joined by a wire and a **salt bridge**.
+
+      - **Anode:** oxidation happens; electrons are released (negative terminal in a galvanic cell).
+      - **Cathode:** reduction happens; electrons are taken up (positive terminal).
+      - Electrons flow in the wire from anode to cathode; conventional current is taken to flow the other way.
+      - The **salt bridge** completes the circuit with moving ions and keeps each half-cell electrically neutral.
+
+      **Daniell cell:** Zn | Zn2+ || Cu2+ | Cu. Zinc is oxidised at the anode (Zn becomes Zn2+ and two electrons) and copper ions are reduced at the cathode. Its standard EMF is **1.10 V**.
+
+      ### Electrode potential
+
+      The standard hydrogen electrode (SHE) is given 0.00 V by convention. A more positive standard reduction potential means a stronger tendency to be reduced.
+
+      | Half-reaction | Standard reduction potential (V) |
+      |---|---|
+      | Zn2+ + 2e- gives Zn | -0.76 |
+      | Cu2+ + 2e- gives Cu | +0.34 |
+      | Ag+ + e- gives Ag | +0.80 |
+
+      **EMF of cell = E(cathode) - E(anode)**, both as reduction potentials. A cell has a positive EMF when the reaction is spontaneous. The Nernst equation relates the potential to concentrations.
+
+      ### Electrolytic cells and Faraday's laws
+
+      In an **electrolytic cell** electricity drives a non-spontaneous reaction (electroplating, extraction of aluminium). Here the anode is positive and the cathode is negative.
+
+      - First law: mass deposited is proportional to the charge passed.
+      - Second law: for the same charge, masses of different substances deposited are proportional to their equivalent weights.
+      - One faraday = about 96,500 coulombs per mole of electrons.
+
+      ### Batteries
+
+      | Type | Example | Features |
+      |---|---|---|
+      | Primary (not rechargeable) | Dry (Leclanche) cell, alkaline cell | About 1.5 V per cell; discarded after use |
+      | Secondary (rechargeable) | Lead-acid battery, nickel-cadmium, lithium-ion | Reaction can be reversed by charging |
+      | Fuel cell | Hydrogen-oxygen fuel cell | Reactants supplied continuously; product is water |
+
+      **Lead-acid battery:** lead anode, lead dioxide cathode, dilute sulphuric acid electrolyte; about 2 V per cell, so six cells make a 12 V car battery. On discharge both plates become lead sulphate and the acid is used up; during charging the reaction reverses.
+
+      ### The lithium-ion battery
+
+      Lithium is the lightest metal and has a very negative standard potential, so it stores much energy for its mass.
+
+      - **Anode:** graphite that holds lithium ions between its layers.
+      - **Cathode:** a lithium metal oxide such as lithium cobalt oxide or lithium iron phosphate.
+      - **Electrolyte:** lithium salt in an organic solvent, with a separator between electrodes.
+      - **Discharging:** lithium ions move from the anode through the electrolyte to the cathode while electrons flow through the external circuit to power the device. **Charging** reverses this.
+      - Nominal voltage is about 3.6 to 3.7 V per cell. No memory effect, high energy density and many charge cycles.
+      - Cautions: overcharging, heat and damage can cause fires, so batteries have a management circuit. Recycling is important.
+
+      The 2019 Nobel Prize in Chemistry went to John Goodenough, M. Stanley Whittingham and Akira Yoshino for developing lithium-ion batteries.
+
+      ### Uses and policy
+
+      Mobile phones, laptops, electric vehicles and grid storage use lithium-ion cells. India has a Production Linked Incentive scheme for advanced chemistry cell batteries to build domestic manufacturing.
+
+      ## Dates and milestones
+
+      | Item | Detail |
+      |---|---|
+      | Daniell cell | 1836 |
+      | Lead-acid battery | Gaston Plante, 1859 |
+      | Nobel Prize for lithium-ion batteries | 2019 |
+
+      ## Tamil Nadu angle
+
+      Tamil Nadu is a major centre for electric vehicle assembly, with factories around Chennai, Hosur and Krishnagiri. The CSIR-Central Electrochemical Research Institute at Karaikudi in Tamil Nadu is a national laboratory working on batteries, corrosion and electroplating.
+
+      ## Worked examples
+
+      ### Sample 1: EMF
+
+      Zn (E = -0.76 V) and Ag (E = +0.80 V). EMF = 0.80 - (-0.76) = **1.56 V**, with zinc as anode.
+
+      ### Sample 2: Faraday
+
+      A current of 2 A passes for 1,930 s through copper sulphate solution. Charge = 3,860 C. Moles of electrons = 3,860 / 96,500 = 0.04. Each Cu2+ takes 2 electrons, so moles of Cu = 0.02. Mass = 0.02 x 63.5 = **1.27 g**.
+
+      ### Sample 3: battery cells
+
+      A 12 V lead-acid battery has 6 cells of 2 V each in series.
+
+      ## Answer-writing guide
+
+      For "Explain the working of a lithium-ion battery and its importance" (10 marks):
+
+      1. **Introduction:** a rechargeable cell using lithium ions moving between electrodes.
+      2. **Body:** anode, cathode, electrolyte, separator; discharge and charge directions; a labelled diagram with arrows for ion and electron flow.
+      3. **Advantages and limitations:** energy density, no memory effect, versus cost, heating and recycling.
+      4. **Importance:** electric vehicles, renewable energy storage, electronics; link to the Production Linked Incentive scheme.
+
+      ## Common traps
+
+      - Oxidation is at the anode in both galvanic and electrolytic cells; only the sign changes.
+      - EMF uses reduction potentials: cathode minus anode.
+      - Lithium ions, not electrons, move through the electrolyte.
+      - Lead-acid cells are about 2 V, not 1.5 V.
+      - A fuel cell does not store its reactants; they are fed continuously.
+
+      ## How it is asked
+
+      - Direct questions on anode and cathode, salt bridge and Daniell cell.
+      - EMF and Faraday numericals.
+      - Questions matching cell types with examples.
+      - Descriptive answers on the lithium-ion battery.
+
+      ## Quick revision
+
+      - Anode oxidation, cathode reduction.
+      - Daniell cell 1.10 V.
+      - EMF = E(cathode) - E(anode).
+      - Faraday constant about 96,500 C/mol.
+      - Lead-acid 2 V per cell; dry cell 1.5 V; Li-ion about 3.7 V.
+      - Nobel Prize 2019: Goodenough, Whittingham, Yoshino.
+
+      ## Exam tip
+
+      > **Exam tip:** Draw the lithium-ion cell with arrows showing both the ion path and the electron path during discharge; this single diagram secures marks.
+
+  - topic_id: 09dc1e8c-e722-7b10-86e0-88dea06945a2
+    title: "Fuels: LPG, natural gas and water gas"
+    reading_minutes: 10
+    references:
+      - "NCERT Chemistry textbooks, Classes 9 to 12, chapters on carbon compounds, combustion and fuels, National Council of Educational Research and Training, Government of India"
+      - "Samacheer Kalvi, Chemistry and Science textbooks, chapters on fuels and hydrocarbons, Government of Tamil Nadu"
+      - "Ministry of Petroleum and Natural Gas, Government of India, pages on LPG, PNG and CNG and on the Pradhan Mantri Ujjwala Yojana (mopng.gov.in)"
+      - "Petroleum Planning and Analysis Cell, Ministry of Petroleum and Natural Gas, publications on natural gas and LPG (ppac.gov.in)"
+    body: |
+      # Fuels: LPG, natural gas and water gas
+
+      ## What this topic covers
+
+      This lesson explains what makes a good fuel, then LPG, natural gas (CNG and PNG), water gas and related gaseous fuels, with their composition, preparation, uses and safety. It maps to Unit IV of the TNPSC Group 2 and 2A mains, the line on fuels: LPG, natural gas and water gas. It ends with answer-writing guidance.
+
+      ## Core ideas
+
+      ### What is a fuel?
+
+      A fuel is a substance that burns in air to give useful heat. A good fuel has a high **calorific value** (heat given per unit mass or volume), a suitable ignition temperature, easy transport and storage, low smoke and low harmful emissions, and moderate cost. Gaseous fuels burn cleanly, mix well with air, are easy to control and leave no ash.
+
+      ### Liquefied Petroleum Gas (LPG)
+
+      - **Composition:** mainly propane and butane (with small amounts of propylene and butylene), obtained from refining crude oil and from natural gas processing.
+      - **Storage:** kept as a liquid in steel cylinders under moderate pressure; it turns to gas when the valve opens.
+      - **Odour:** the gas is odourless, so a strong-smelling compound, **ethyl mercaptan**, is added to detect leaks.
+      - **Properties:** high calorific value (about 50 MJ/kg), burns cleanly. It is heavier than air, so a leak collects near the floor.
+      - **Uses:** cooking, heating, industrial burners, and as an auto fuel (autogas).
+      - **Safety:** keep the cylinder upright, open windows if there is a leak, do not switch on a spark, and close the regulator.
+
+      ### Natural gas
+
+      - **Composition:** mostly methane (roughly 80 to 95 percent) with ethane, propane, butane and small amounts of carbon dioxide, nitrogen and hydrogen sulphide.
+      - **Occurrence:** found with petroleum or alone in underground reservoirs. It is lighter than air.
+      - **Compressed Natural Gas (CNG):** natural gas compressed to a high pressure (about 200 bar) for use in vehicles. It gives less pollution than petrol or diesel.
+      - **Piped Natural Gas (PNG):** supplied to homes and industry by pipeline for cooking and heating.
+      - **LNG:** natural gas cooled to a liquid (about minus 162 degrees Celsius) for sea transport.
+      - **Uses:** fuel for power plants, fertiliser plants (hydrogen for ammonia), vehicles and homes; raw material for chemicals.
+      - **Combustion:** CH4 + 2O2 gives CO2 + 2H2O.
+
+      ### Water gas
+
+      - **Composition:** a mixture of carbon monoxide and hydrogen (CO + H2), about equal volumes.
+      - **Preparation:** steam is passed over red-hot coke at about 1,000 degrees Celsius: C + H2O gives CO + H2. The reaction takes in heat, so the coke cools and has to be heated again by blowing air.
+      - **Properties:** burns with a blue flame; calorific value is moderate. Carbon monoxide is poisonous.
+      - **Uses:** fuel and as a source of hydrogen, and with more hydrogen as **synthesis gas** for making methanol and other chemicals.
+
+      ### Related gaseous fuels
+
+      | Fuel | Composition | Note |
+      |---|---|---|
+      | Producer gas | CO and nitrogen (from air passed over hot coke) | Low calorific value; cheap industrial fuel |
+      | Coal gas | Hydrogen, methane, CO | By-product of heating coal in the absence of air |
+      | Biogas | Methane and carbon dioxide | From anaerobic decay of dung and plant waste |
+
+      ### Fuel policy
+
+      The Pradhan Mantri Ujjwala Yojana (launched in 2016) gives LPG connections to poor households to replace firewood and cow dung, cutting indoor smoke.
+
+      ## Dates and milestones
+
+      | Item | Detail |
+      |---|---|
+      | Pradhan Mantri Ujjwala Yojana | Launched 1 May 2016 |
+      | LNG temperature | About minus 162 degrees Celsius |
+
+      ## Tamil Nadu angle
+
+      Tamil Nadu has LNG import capacity at Ennore near Chennai, and gas pipelines and city gas distribution networks supply PNG and CNG in several districts. Natural gas fields are tapped in the Cauvery basin, and gas is also used in power stations in the delta region.
+
+      ## Worked examples
+
+      ### Sample 1: stoichiometry
+
+      How much carbon dioxide forms from 8 g of methane? CH4 = 16 g/mol; CO2 = 44 g/mol; one mole CH4 gives one mole CO2. 8 g is 0.5 mol, so CO2 = 0.5 x 44 = **22 g**.
+
+      ### Sample 2: water gas
+
+      12 g of carbon (one mole) reacts with steam. It gives 1 mol CO and 1 mol H2, which is a total of **2 mol of gas** (about 44.8 L at standard temperature and pressure).
+
+      ### Sample 3: leak detection
+
+      LPG is odourless, so ethyl mercaptan is added. The smell warns the user, who should not light a match.
+
+      ## Answer-writing guide
+
+      For "Compare LPG, CNG and water gas as fuels" (10 marks):
+
+      1. **Introduction:** what makes a good fuel.
+      2. **Body:** a table with composition, source, calorific value, uses and safety for the three.
+      3. **Environment:** LPG and CNG burn cleanly; carbon monoxide in water gas is toxic.
+      4. **Policy:** Ujjwala Yojana and city gas distribution.
+      5. **Conclusion:** gaseous fuels cut smoke and indoor pollution when handled safely.
+
+      ## Common traps
+
+      - LPG is propane and butane; natural gas is mainly methane.
+      - LPG is heavier than air; natural gas (methane) is lighter than air.
+      - Water gas is CO + H2; producer gas is CO + N2.
+      - CNG is compressed gas; LNG is liquefied gas.
+      - Ethyl mercaptan is added to LPG, not to water gas.
+
+      ## How it is asked
+
+      - Direct questions on composition and preparation.
+      - Statement questions on CNG, LNG and PNG.
+      - Small stoichiometry numericals.
+      - Descriptive questions comparing fuels or on clean cooking policy.
+
+      ## Quick revision
+
+      - LPG: propane + butane; ethyl mercaptan added.
+      - Natural gas: mainly methane; CNG, PNG, LNG.
+      - Water gas: CO + H2 from steam on red-hot coke.
+      - Producer gas: CO + N2.
+      - Biogas: methane and carbon dioxide.
+
+      ## Exam tip
+
+      > **Exam tip:** Give the equation C + H2O gives CO + H2 and CH4 + 2O2 gives CO2 + 2H2O in your answer; examiners reward the chemistry, not only the uses.
+
+  - topic_id: 6903e4b7-b334-7ffd-8d7d-412db1229c16
+    title: "Polymers: thermoplastics, thermosetting plastics, PVC, PET, Nylon 66 and Teflon"
+    reading_minutes: 10
+    references:
+      - "NCERT Chemistry textbook, Class 12, chapter on Polymers, National Council of Educational Research and Training, Government of India"
+      - "Samacheer Kalvi, Chemistry textbook for Class 12, chapter on polymers, Government of Tamil Nadu"
+      - "Ministry of Environment, Forest and Climate Change, Government of India, Plastic Waste Management Rules, 2016 and amendments (moef.gov.in)"
+      - "Central Pollution Control Board, Government of India, pages on plastic waste management (cpcb.nic.in)"
+    body: |
+      # Polymers: thermoplastics, thermosetting plastics, PVC, PET, Nylon 66 and Teflon
+
+      ## What this topic covers
+
+      This lesson explains what polymers are, how addition and condensation polymerisation differ, the two classes of plastics, and the structure, uses and properties of PVC, PET, Nylon 66 and Teflon, along with plastic waste. It maps to Unit IV of the TNPSC Group 2 and 2A mains, the line on polymers: thermoplastics, thermosetting plastics, PVC, PET, Nylon 66 and Teflon. It ends with answer-writing guidance.
+
+      ## Core ideas
+
+      ### Polymers and monomers
+
+      A **polymer** is a very large molecule made by joining many small repeating units called **monomers**. The reaction is **polymerisation**. Natural polymers include starch, cellulose, proteins and natural rubber; synthetic polymers include plastics, synthetic fibres and synthetic rubber.
+
+      ### Addition and condensation polymerisation
+
+      | Type | How it happens | Examples |
+      |---|---|---|
+      | Addition | Unsaturated monomers (with a double bond) add to each other; no by-product | Polythene, PVC, Teflon, polystyrene |
+      | Condensation | Monomers with two reactive groups join, giving off a small molecule such as water | Nylon 66, PET (terylene), Bakelite |
+
+      ### Thermoplastics and thermosetting plastics
+
+      | Feature | Thermoplastics | Thermosetting plastics |
+      |---|---|---|
+      | On heating | Soften, can be remoulded | Harden permanently; cannot be remoulded |
+      | Structure | Linear or slightly branched chains | Heavily cross-linked network |
+      | Recycling | Easier | Difficult |
+      | Examples | Polythene, PVC, PET, nylon, Teflon, polystyrene | Bakelite, melamine-formaldehyde, urea-formaldehyde |
+
+      Bakelite is made from phenol and formaldehyde and is used for electrical switches and handles because it is hard and a poor conductor of heat and electricity.
+
+      ### PVC (polyvinyl chloride)
+
+      - Monomer: vinyl chloride (CH2=CHCl); an addition polymer; thermoplastic.
+      - Properties: tough, durable, resistant to chemicals and water; can be made rigid or flexible by adding plasticisers.
+      - Uses: water pipes, electrical cable insulation, flooring, raincoats.
+      - Concern: burning releases hydrogen chloride; the vinyl chloride monomer is hazardous.
+
+      ### PET (polyethylene terephthalate)
+
+      - Monomers: ethylene glycol and terephthalic acid; a condensation polymer; thermoplastic; also known as polyester (terylene or Dacron as fibre).
+      - Properties: strong, light, transparent, good barrier to gases.
+      - Uses: bottles for water and soft drinks, food containers, polyester fabric.
+      - Recycling: it is widely recycled into fibre and new bottles, and its resin code is 1.
+
+      ### Nylon 66
+
+      - Monomers: hexamethylenediamine (6 carbons) and adipic acid (6 carbons), hence "66"; a condensation polymer (polyamide) formed with loss of water.
+      - Developed by Wallace Carothers at DuPont in the 1930s.
+      - Properties: strong, elastic, resists abrasion, low moisture absorption.
+      - Uses: textiles, ropes, fishing nets, tyre cords, parachutes, gears and bearings.
+
+      ### Teflon (PTFE)
+
+      - Monomer: tetrafluoroethylene (CF2=CF2); an addition polymer; thermoplastic in the broad sense but it does not melt easily.
+      - Properties: very high chemical resistance, high melting range, very low friction, non-stick.
+      - Uses: non-stick cookware coating, gaskets, seals, chemical-plant linings.
+      - Discovered by Roy Plunkett at DuPont in 1938.
+
+      ### Plastic and the environment
+
+      Most plastics do not degrade for a very long time, so they fill landfills and drains, break into microplastics and harm animals. India's Plastic Waste Management Rules (2016, amended later) require segregation, extended producer responsibility and limits on thin carry bags and certain single-use plastics. Reduce, reuse and recycle are the key actions.
+
+      ## Dates and milestones
+
+      | Item | Detail |
+      |---|---|
+      | Bakelite, first fully synthetic plastic | About 1907 |
+      | Nylon 66 | Developed in the 1930s |
+      | Teflon discovery | 1938 |
+      | Plastic Waste Management Rules | 2016 |
+
+      ## Tamil Nadu angle
+
+      Tamil Nadu banned selected single-use plastics from 1 January 2019, and its "Meendum Manjappai" campaign promotes cloth bags again. Textile centres such as Tiruppur use large amounts of synthetic fibres like polyester and nylon.
+
+      ## Worked examples
+
+      ### Sample 1: classification
+
+      Classify PVC, Bakelite, Nylon 66 and Teflon: PVC and Teflon are addition polymers and thermoplastics; Nylon 66 is a condensation polymer and thermoplastic; Bakelite is a condensation polymer and thermosetting.
+
+      ### Sample 2: degree of polymerisation
+
+      A polythene sample has molar mass 28,000 g/mol. The monomer ethene is 28 g/mol. Number of monomer units = 28,000 / 28 = **1,000**.
+
+      ### Sample 3: by-product
+
+      In forming Nylon 66, each amide link formed gives off one molecule of water, which marks condensation polymerisation.
+
+      ## Answer-writing guide
+
+      For "Distinguish thermoplastics and thermosetting plastics with examples, and discuss plastic waste" (10 marks):
+
+      1. **Introduction:** define polymer, monomer and plastic.
+      2. **Body:** a two-column table (behaviour on heating, structure, examples) and short notes on PVC, PET, Nylon 66 and Teflon with monomer, type and use.
+      3. **Issue:** plastic pollution and microplastics.
+      4. **Way forward:** reduce, reuse, recycle, extended producer responsibility and alternatives.
+
+      ## Common traps
+
+      - Thermosetting plastics cannot be softened again; thermoplastics can.
+      - PET and Nylon 66 are condensation polymers; PVC and Teflon are addition polymers.
+      - Nylon 66 is not made from caprolactam; that is nylon 6.
+      - Teflon is made from tetrafluoroethylene, not vinyl chloride.
+      - Bakelite is a thermosetting plastic.
+
+      ## How it is asked
+
+      - Direct questions on monomers and uses.
+      - Match-the-following of polymer and monomer.
+      - Questions that classify polymers by type.
+      - Descriptive answers on plastic pollution.
+
+      ## Quick revision
+
+      - Thermoplastic: softens; thermosetting: sets permanently.
+      - PVC: vinyl chloride; PET: ethylene glycol + terephthalic acid; Nylon 66: hexamethylenediamine + adipic acid; Teflon: tetrafluoroethylene.
+      - Addition: no by-product; condensation: water lost.
+      - Bakelite: phenol + formaldehyde.
+
+      ## Exam tip
+
+      > **Exam tip:** Present polymers as a table with monomer, type of polymerisation and use; it is quick to write and covers what the examiner looks for.
+
+  - topic_id: dff60ef3-81b0-75c4-83f7-5e19b59bf9d3
+    title: "Medicinal chemistry: analgesics and antibiotics"
+    reading_minutes: 10
+    references:
+      - "NCERT Chemistry textbook, Class 12, chapter on Chemistry in Everyday Life, National Council of Educational Research and Training, Government of India"
+      - "Samacheer Kalvi, Chemistry textbook for Class 12, chapter on chemistry in everyday life, Government of Tamil Nadu"
+      - "Indian Council of Medical Research, Government of India, pages and guidelines on antimicrobial resistance (icmr.gov.in)"
+      - "Ministry of Health and Family Welfare, Government of India, National Action Plan on Antimicrobial Resistance (mohfw.gov.in)"
+      - "World Health Organization, fact sheet on antimicrobial resistance (who.int)"
+    body: |
+      # Medicinal chemistry: analgesics and antibiotics
+
+      ## What this topic covers
+
+      This lesson explains what drugs are, how analgesics relieve pain (narcotic and non-narcotic), how antibiotics kill or stop bacteria, key examples and the problem of antibiotic resistance. It maps to Unit IV of the TNPSC Group 2 and 2A mains, the line on medicinal chemistry: analgesics and antibiotics. It ends with answer-writing guidance.
+
+      ## Core ideas
+
+      ### Drugs and medicines
+
+      A **drug** is a chemical that affects the body's functions and is used to prevent, treat or diagnose disease. Medicines act on **targets** such as enzymes and receptors. Drugs are classified by effect (analgesic, antibiotic, antacid, antihistamine), by chemical structure or by target. A drug that works at the right dose can turn harmful in excess.
+
+      ### Analgesics (pain relievers)
+
+      Analgesics reduce pain without causing loss of consciousness or damaging the nervous system.
+
+      **1. Non-narcotic analgesics**
+      - **Aspirin (acetylsalicylic acid):** made from salicylic acid and acetic anhydride. It relieves pain, lowers fever (antipyretic), reduces inflammation, and in low doses thins the blood by preventing platelets from sticking (used to reduce the risk of heart attacks). Side effects: stomach irritation and bleeding.
+      - **Paracetamol (acetaminophen):** relieves pain and fever but has little anti-inflammatory effect and is gentle on the stomach. An overdose damages the liver.
+      - **Ibuprofen:** pain, fever and inflammation (an NSAID).
+
+      **2. Narcotic analgesics**
+      - **Morphine and codeine** (from the opium poppy) act on the nervous system, give strong relief from severe pain such as in surgery or terminal cancer, but cause drowsiness and dependence. They are legally controlled and used only on prescription.
+
+      ### Antibiotics
+
+      An **antibiotic** is a substance made by a micro-organism, or a derivative of it, that kills or stops the growth of other micro-organisms (mainly bacteria). It does not work against viruses, so it is useless for the common cold and flu.
+
+      | Term | Meaning |
+      |---|---|
+      | Bactericidal | Kills bacteria (penicillin, ofloxacin) |
+      | Bacteriostatic | Stops bacteria from growing (tetracycline, erythromycin, chloramphenicol) |
+      | Narrow spectrum | Acts on a few kinds of bacteria (penicillin G) |
+      | Broad spectrum | Acts on many kinds (tetracycline, chloramphenicol, ofloxacin) |
+
+      **Key discoveries**
+      - **Penicillin:** discovered in 1928 by Alexander Fleming from the mould *Penicillium notatum*. Howard Florey and Ernst Chain developed it into a medicine; the three shared the 1945 Nobel Prize in Physiology or Medicine. It blocks the building of bacterial cell walls.
+      - **Streptomycin:** discovered by Selman Waksman's group in 1943 from a soil bacterium; effective against tuberculosis.
+      - **Chloramphenicol:** broad spectrum, used for typhoid in the past.
+
+      ### Antibiotic resistance
+
+      Bacteria change so that antibiotics no longer kill them. Causes: using antibiotics for viral illness, not completing the course, taking them without a prescription, and heavy use in animals. Resistant infections cost more and kill more. The response includes taking antibiotics only on a doctor's prescription, completing the course, hygiene, vaccination, and national action plans.
+
+      ### Antiseptics and disinfectants
+
+      Antiseptics (such as dilute iodine solution and dilute hydrogen peroxide) are applied on living tissue; disinfectants (such as chlorine in water and phenol in higher concentration) are used on objects and surfaces.
+
+      ## Dates and milestones
+
+      | Item | Detail |
+      |---|---|
+      | Penicillin discovered | 1928, Alexander Fleming |
+      | Nobel Prize for penicillin | 1945 |
+      | Streptomycin | 1943 |
+
+      ## Tamil Nadu angle
+
+      Tamil Nadu runs a large public health network and the Tamil Nadu Medical Services Corporation buys and distributes essential medicines to government hospitals. The state has been a pioneer in a centralised procurement system for medicines. Chennai has major pharmaceutical research and manufacturing units.
+
+      ## Worked examples
+
+      ### Sample 1: classification
+
+      Classify: aspirin, morphine, penicillin, tetracycline. Aspirin is a non-narcotic analgesic; morphine is a narcotic analgesic; penicillin is a bactericidal antibiotic (narrow spectrum); tetracycline is a broad-spectrum, bacteriostatic antibiotic.
+
+      ### Sample 2: dose
+
+      A tablet contains 500 mg paracetamol. A patient takes 4 tablets in a day. Total = 4 x 500 = **2,000 mg (2 g)**.
+
+      ### Sample 3: misuse
+
+      A patient with the flu takes an antibiotic. It will not help, because flu is caused by a virus, and it adds to resistance.
+
+      ## Answer-writing guide
+
+      For "Discuss the role of antibiotics and the challenge of antimicrobial resistance" (10 marks):
+
+      1. **Introduction:** define antibiotic and mention penicillin (1928).
+      2. **Body:** types (bactericidal and bacteriostatic; narrow and broad spectrum) with examples.
+      3. **Challenge:** causes of resistance such as misuse, overuse, incomplete courses and use in animals.
+      4. **Measures:** prescription-only sale, completing the course, surveillance, new drug research, public awareness, and the National Action Plan on antimicrobial resistance.
+      5. **Conclusion:** one line on responsible use.
+
+      ## Common traps
+
+      - Antibiotics do not act on viruses.
+      - Paracetamol lowers fever and pain but is not a strong anti-inflammatory.
+      - Narcotic analgesics (morphine, codeine) are different from non-narcotic ones (aspirin, paracetamol).
+      - Penicillin was discovered by Fleming, but developed as a drug by Florey and Chain.
+      - Bactericidal kills; bacteriostatic inhibits growth.
+
+      ## How it is asked
+
+      - Direct questions on examples and discoverers.
+      - Match-the-following of drug and class.
+      - Statement questions on resistance.
+      - Descriptive questions on antibiotic misuse.
+
+      ## Quick revision
+
+      - Analgesics: narcotic (morphine, codeine) and non-narcotic (aspirin, paracetamol, ibuprofen).
+      - Aspirin: acetylsalicylic acid; antiplatelet at low dose.
+      - Penicillin: Fleming 1928; Nobel 1945.
+      - Antibiotics fail against viruses.
+      - Resistance grows with misuse.
+
+      ## Exam tip
+
+      > **Exam tip:** Always add the line "antibiotics only on prescription and complete the course" to any answer on antibiotics; it connects chemistry with public health.
+
+  - topic_id: ce52cd9c-ec59-7098-8fce-2156c751305a
+    title: "Biotechnology: plant genetic engineering and genetically modified crops"
+    reading_minutes: 10
+    references:
+      - "NCERT Biology textbook, Class 12, chapters on Biotechnology: Principles and Processes and Biotechnology and its Applications, National Council of Educational Research and Training, Government of India"
+      - "Samacheer Kalvi, Biology textbook for Class 12, chapters on principles and applications of biotechnology, Government of Tamil Nadu"
+      - "Genetic Engineering Appraisal Committee, Ministry of Environment, Forest and Climate Change, Government of India (moef.gov.in)"
+      - "Department of Biotechnology, Ministry of Science and Technology, Government of India, biosafety guidelines (dbtindia.gov.in)"
+      - "Convention on Biological Diversity, Cartagena Protocol on Biosafety, United Nations (bch.cbd.int)"
+    body: |
+      # Biotechnology: plant genetic engineering and genetically modified crops
+
+      ## What this topic covers
+
+      This lesson explains how a gene is moved into a plant, the tools used, the main genetically modified (GM) crops, their benefits and risks, and how India regulates them. It maps to Unit IV of the TNPSC Group 2 and 2A mains, the line on biotechnology: plant genetic engineering and genetically modified crops. It ends with answer-writing guidance.
+
+      ## Core ideas
+
+      ### Genetic engineering
+
+      Genetic engineering (recombinant DNA technology) is changing an organism by adding, removing or altering genes. A **transgenic** plant carries a gene from another species. The steps are:
+
+      1. Identify and isolate the useful gene.
+      2. Cut the gene and the **vector** with the same **restriction enzyme** (molecular scissors).
+      3. Join them with **DNA ligase** (molecular glue) to make recombinant DNA.
+      4. Put the recombinant DNA into plant cells.
+      5. Select the cells that took it up, using a **selectable marker** (for example antibiotic or herbicide resistance).
+      6. Grow whole plants from those cells by **tissue culture** and test them.
+
+      ### Methods of gene transfer in plants
+
+      - **Agrobacterium-mediated transfer:** the soil bacterium *Agrobacterium tumefaciens* naturally moves a piece of its **Ti (tumour-inducing) plasmid**, the **T-DNA**, into plant cells. Scientists replace the tumour-causing genes in T-DNA with the useful gene (disarmed Ti plasmid). It works best in dicots such as cotton and tomato.
+      - **Gene gun (biolistics):** tiny gold or tungsten particles coated with DNA are fired into cells. It also works in cereals.
+      - **Other methods:** electroporation and microinjection.
+
+      ### GM crops and traits
+
+      | Trait | Gene or example | Benefit |
+      |---|---|---|
+      | Insect resistance | **Bt cotton**, *cry* genes from *Bacillus thuringiensis* make a protein toxic to certain insects such as the bollworm | Less insecticide spraying |
+      | Herbicide tolerance | Glyphosate-tolerant crops | Easier weed control |
+      | Improved nutrition | **Golden Rice**, with genes for making beta-carotene (provitamin A) | Helps fight vitamin A deficiency |
+      | Longer shelf life | Flavr Savr tomato (1994), the first commercial GM food | Slower softening |
+      | Stress tolerance | Drought- or salt-tolerant varieties (under research) | Stable yield |
+
+      ### GM crops in India
+
+      - **Bt cotton** is the only GM crop approved for commercial cultivation in India; it was approved in **2002** by the Genetic Engineering Appraisal Committee (GEAC).
+      - Bt brinjal was cleared by GEAC in 2009 but the Ministry of Environment put a moratorium on its release in 2010.
+      - The **GEAC**, under the Ministry of Environment, Forest and Climate Change, approves environmental release of GM organisms. The Department of Biotechnology frames biosafety guidelines. Food safety aspects are looked at under the Food Safety and Standards Authority of India.
+      - India is a party to the **Cartagena Protocol on Biosafety** (adopted in 2000), which governs safe handling and transboundary movement of living modified organisms.
+
+      ### Benefits and concerns
+
+      **Benefits:** higher yield through less pest loss, lower pesticide use, better nutrition, tolerance to stress, longer shelf life.
+
+      **Concerns:** possible effect on non-target organisms and biodiversity, gene flow to wild relatives, pests becoming resistant, allergenicity and food safety questions, patents and seed costs for farmers, and public trust. Responses include biosafety testing, refuges (planting non-Bt crops nearby), labelling, and independent monitoring.
+
+      ## Dates and milestones
+
+      | Item | Detail |
+      |---|---|
+      | Flavr Savr tomato | 1994 |
+      | Cartagena Protocol | Adopted 2000 |
+      | Bt cotton approved in India | 2002 |
+      | Moratorium on Bt brinjal | 2010 |
+
+      ## Tamil Nadu angle
+
+      Cotton is grown in several Tamil Nadu districts and Bt cotton hybrids are widely used there. Tamil Nadu Agricultural University at Coimbatore carries out plant biotechnology research, and the state has debated GM food, with several farmer groups favouring caution and organic farming.
+
+      ## Worked examples
+
+      ### Sample 1: vector and enzyme
+
+      To insert a gene into a plasmid, cut both with the same restriction enzyme so that they get matching sticky ends, then join with DNA ligase.
+
+      ### Sample 2: refuge
+
+      A farmer plants 20 percent of his cotton field with non-Bt cotton. Insects that feed there stay susceptible, which slows the development of resistance to the Bt toxin.
+
+      ### Sample 3: matching
+
+      Match: Agrobacterium - Ti plasmid; gene gun - gold particles coated with DNA; Golden Rice - provitamin A.
+
+      ## Answer-writing guide
+
+      For "Discuss the benefits and concerns of GM crops in India" (10 marks):
+
+      1. **Introduction:** define GM crop and mention Bt cotton as the only approved commercial GM crop.
+      2. **Body:** how a gene is transferred; examples of traits.
+      3. **Benefits and concerns** in two short lists.
+      4. **Regulation:** GEAC, DBT, Cartagena Protocol.
+      5. **Conclusion:** science-based, case-by-case approval with biosafety and transparent labelling.
+
+      ## Common traps
+
+      - Bt in Bt cotton stands for *Bacillus thuringiensis*.
+      - Restriction enzymes cut DNA; ligase joins it.
+      - Agrobacterium uses the Ti plasmid.
+      - Bt cotton is the only commercial GM crop in India, not Bt brinjal.
+      - Golden Rice gives provitamin A, not iron.
+
+      ## How it is asked
+
+      - Direct questions on vectors, enzymes and the first GM food.
+      - Statement questions on Bt cotton and regulators.
+      - Descriptive questions on benefits and concerns.
+
+      ## Quick revision
+
+      - Restriction enzyme cuts; ligase joins; vector carries.
+      - Agrobacterium: Ti plasmid, T-DNA.
+      - Gene gun: DNA-coated metal particles.
+      - Bt cotton: 2002, GEAC.
+      - Golden Rice: beta-carotene.
+
+      ## Exam tip
+
+      > **Exam tip:** Give a balanced answer: name two benefits, two concerns and the regulator GEAC; one-sided answers lose marks in descriptive papers.
+
+  - topic_id: d0a9c468-3e70-7c17-8998-902d2d060fd5
+    title: "Biotechnology: crop improvement and plant tissue culture"
+    reading_minutes: 10
+    references:
+      - "NCERT Biology textbook, Class 12, chapter on Strategies for Enhancement in Food Production, National Council of Educational Research and Training, Government of India"
+      - "Samacheer Kalvi, Biology textbook for Class 12, chapters on plant breeding and plant tissue culture, Government of Tamil Nadu"
+      - "Indian Council of Agricultural Research, Government of India, pages on crop improvement and varieties (icar.org.in)"
+      - "Department of Biotechnology, Ministry of Science and Technology, Government of India, pages on plant tissue culture and biotechnology parks (dbtindia.gov.in)"
+    body: |
+      # Biotechnology: crop improvement and plant tissue culture
+
+      ## What this topic covers
+
+      This lesson explains how crops are improved (selection, hybridisation, mutation breeding, polyploidy, biofortification), the Green Revolution, and plant tissue culture with its methods and uses. It maps to Unit IV of the TNPSC Group 2 and 2A mains, the line on biotechnology: crop improvement and plant tissue culture. It ends with answer-writing guidance.
+
+      ## Core ideas
+
+      ### Conventional crop improvement
+
+      Plant breeding aims at higher yield, better quality, and resistance to disease, pests, drought and salt.
+
+      1. **Collection of variability:** gather wild and cultivated varieties (germplasm).
+      2. **Selection of parents** with desired traits.
+      3. **Hybridisation:** cross-pollinate parents to combine traits (often the most time-consuming step).
+      4. **Selection and testing** of the progeny over several generations.
+      5. **Release and seed multiplication** after field trials.
+
+      Other methods:
+      - **Mutation breeding:** radiation or chemicals create new traits; for example, mutant varieties of rice and pulses have been released in India.
+      - **Polyploidy breeding:** extra sets of chromosomes give larger cells, as in seedless watermelon (triploid).
+      - **Biofortification:** breeding crops with higher vitamins, proteins or minerals (for example protein-rich maize and vitamin A-rich carrot varieties).
+      - **Single-cell protein** from algae, fungi or bacteria as a protein source.
+
+      ### The Green Revolution
+
+      High-yielding dwarf wheat developed by Norman Borlaug, and later dwarf rice such as IR8, with fertiliser, irrigation and assured prices, raised food grain production in India from the 1960s. **M. S. Swaminathan**, born in Kumbakonam, Tamil Nadu, led India's effort and is called the Father of the Green Revolution in India. The revolution also raised concerns of soil degradation, heavy water and chemical use and regional imbalance, so the emphasis now is on sustainable and climate-resilient farming.
+
+      ### Plant tissue culture
+
+      Growing plant cells, tissues or organs in sterile conditions on a nutrient medium. It rests on **totipotency**: the ability of a living plant cell to grow into a whole plant.
+
+      - **Explant:** the piece of plant used (leaf, stem tip, meristem).
+      - **Medium:** the Murashige and Skoog (MS) medium has minerals, sugar (usually sucrose), vitamins and plant hormones; agar makes it a gel.
+      - **Hormones:** the **auxin to cytokinin ratio** steers growth. A high auxin level encourages roots, a high cytokinin level encourages shoots, and a balanced level gives a **callus** (an undifferentiated mass of cells).
+      - **Sterile conditions:** the medium is sterilised in an autoclave (about 121 degrees Celsius), and work is done in a laminar air-flow cabinet.
+      - **Stages:** culture initiation, multiplication, rooting, then **hardening** (acclimatisation) and transfer to soil.
+
+      ### Applications
+
+      | Technique | Use |
+      |---|---|
+      | Micropropagation | Large numbers of identical plants quickly (banana, orchids, sugarcane, ornamentals) |
+      | Meristem culture | Virus-free plants from the shoot tip, which usually has no virus |
+      | Anther or pollen culture | Haploid plants, which, when doubled, give pure lines quickly |
+      | Somatic hybridisation | Fusing protoplasts of two species, as in pomato (potato and tomato) |
+      | Somaclonal variation | Useful variants appear in cultures |
+      | Artificial seeds | Embryos coated in a gel |
+      | Secondary metabolites | Producing medicines or flavours from cell cultures |
+      | Conservation | Storing rare plants as cultures |
+
+      ### Genetic engineering links
+
+      Transformed cells are grown into whole plants by tissue culture, which is why it underpins GM crops.
+
+      ## Dates and milestones
+
+      | Item | Detail |
+      |---|---|
+      | Murashige and Skoog medium | 1962 |
+      | Green Revolution in India | From the mid-1960s |
+      | M. S. Swaminathan Research Foundation, Chennai | Established 1988 |
+
+      ## Tamil Nadu angle
+
+      M. S. Swaminathan was born at Kumbakonam, and the M. S. Swaminathan Research Foundation in Chennai works on sustainable agriculture and biodiversity. Tamil Nadu Agricultural University, Coimbatore, has released many improved crop varieties, and banana tissue culture plants are widely used in the state's growing regions.
+
+      ## Worked examples
+
+      ### Sample 1: hormone ratio
+
+      A culture medium has high cytokinin and low auxin. Result: **shoots** develop. If the ratio is reversed, **roots** develop.
+
+      ### Sample 2: multiplication
+
+      A culture produces 5 new shoots from each explant every 4 weeks. Starting with 1 explant, after 8 weeks (two cycles) there are 5 x 5 = **25 shoots**.
+
+      ### Sample 3: ploidy
+
+      A triploid plant has 3 sets of chromosomes. If one set has 11 chromosomes, the triploid has 33.
+
+      ## Answer-writing guide
+
+      For "Explain plant tissue culture and its importance in agriculture" (10 marks):
+
+      1. **Introduction:** define tissue culture and totipotency.
+      2. **Body:** explant, medium, hormones, sterile conditions and stages; a flow diagram: explant, callus, shoot, root, hardening.
+      3. **Applications:** micropropagation, meristem culture for virus-free plants, haploid production, somatic hybrids, conservation.
+      4. **Limitations:** cost, contamination, skilled labour.
+      5. **Conclusion:** link to food and income security.
+
+      ## Common traps
+
+      - High auxin gives roots; high cytokinin gives shoots.
+      - Meristem culture gives virus-free plants; it does not make plants virus-resistant.
+      - Totipotency is the ability of one cell to make a whole plant.
+      - Somaclonal variation means variation arising in cultures; micropropagation aims at identical copies.
+      - Dwarf wheat is linked to Borlaug; Swaminathan led its adoption in India.
+
+      ## How it is asked
+
+      - Direct questions on terms and hormones.
+      - Statement questions on meristem culture and somatic hybrids.
+      - Short numericals on multiplication or ploidy.
+      - Descriptive questions on applications.
+
+      ## Quick revision
+
+      - Totipotency; explant; callus; MS medium.
+      - Auxin for roots, cytokinin for shoots.
+      - Meristem culture: virus-free plants.
+      - Anther culture: haploids.
+      - Pomato: somatic hybrid.
+      - Swaminathan: Green Revolution in India.
+
+      ## Exam tip
+
+      > **Exam tip:** Draw a flow diagram from explant to callus to shoot to root to hardening; a labelled flow earns marks quickly in a ten-mark answer.
+

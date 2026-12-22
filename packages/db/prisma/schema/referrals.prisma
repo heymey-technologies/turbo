@@ -1,0 +1,23 @@
+// Tables owned by the `referrals` module (plan v2 Phase 4). No other module may query these (blueprint §34.8).
+// Rewards are Points only, written through the economy API (FW-030). Nothing here is worth money.
+
+model ReferralCode {
+  userId    String   @id @db.Uuid
+  code      String   @unique // 7 chars, no look-alike letters (0/O, 1/I/L)
+  createdAt DateTime @default(now())
+}
+
+model Referral {
+  id                  String    @id @default(uuid(7)) @db.Uuid
+  referrerId          String    @db.Uuid
+  inviteeId           String    @unique @db.Uuid // one referrer per user
+  code                String
+  claimedAt           DateTime  @default(now())
+  qualifiedAt         DateTime? // the invitee studied on 3 different IST days
+  inviteeRewardedAt   DateTime?
+  referrerRewardedAt  DateTime? // stays null while the referrer is over the monthly cap; paid on a later check
+  referrerRewardMonth String? // IST month key (YYYY-MM) the referrer reward counted against
+
+  @@index([referrerId, claimedAt])
+  @@index([referrerId, referrerRewardMonth])
+}

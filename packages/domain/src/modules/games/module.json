@@ -1,0 +1,33 @@
+{
+  "name": "games",
+  "summary": "Spin, Slot, Duel, Clue Poker, District Quest, Memory Pits, Tiger Trap; odds; leagues.",
+  "owns": [
+    "GameRoom",
+    "GameResult",
+    "OddsConfig (versioned)",
+    "League",
+    "Trophy",
+    "DailySpin",
+    "ConfidenceDuel"
+  ],
+  "responsibilities": [
+    "Server-authoritative rooms",
+    "CSPRNG spin/slot with versioned odds stored per outcome",
+    "ranked cap 10/day for everyone",
+    "games sleep 12-5 AM IST",
+    "bots never give ranked trophies",
+    "Daily Spin: one free spin per IST day, Points prizes only, odds served from the draw table",
+    "solo Confidence Duel: server-graded calibration scoring, daily Points cap"
+  ],
+  "dependsOn": [
+    "content",
+    "economy",
+    "liveops"
+  ],
+  "publishes": [
+    "games.match_finished"
+  ],
+  "buildWeek": 3,
+  "coverageTarget": 90,
+  "founderApprovalRequired": true
+}

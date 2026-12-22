@@ -1,0 +1,318 @@
+review_status: in_review
+source_citation: HeyMey original lesson (R25, in review).
+lessons:
+  - topic_id: 759b8bd3-62d6-7440-8f9b-72c9c69a9123
+    title: Corporate and economic laws
+    reading_minutes: 2
+    body: |
+      # Corporate and economic laws
+
+      ## Board and committees
+      A company may have up to 15 directors without a special resolution. Listed public companies need at least one third independent directors. The Board ordinarily meets four times a year with gaps of not more than 120 days. Section 166 lists directors' duties.
+
+      ## Members' remedies
+      Section 241 deals with oppression and mismanagement; Section 245 with class actions. Both go to the NCLT, with appeals to the NCLAT.
+
+      ## Economic laws
+      - Competition Act: Section 3 agreements, Section 4 abuse of dominance.
+      - FEMA, 1999: foreign exchange.
+      - PMLA, 2002: money laundering.
+      - IBC, 2016: insolvency; Section 7 financial creditor, Section 9 operational creditor, Section 14 moratorium, Section 53 priority.
+
+      ## Memory hook
+      "7, 9, 14, 53": start, start, stay, share.
+
+      ## Common traps
+      - Dominance is not an offence; its abuse is.
+      - Operational creditors do not ordinarily vote in the committee of creditors.
+
+      ## Exam tip
+      Structure answers as provision, facts, application and conclusion. Check later amendments in current official study material.
+
+      ## Quick check
+      For each problem, name the Act, the authority that hears it and the person entitled to apply. Missing any one of these usually means the answer is incomplete.
+
+      ## Try it yourself
+      Build a one page chart with each Act, its purpose, the main authority and two key sections. Revise it often, and test yourself by covering one column at a time.
+  - topic_id: 7a103335-5cdf-79f1-88c3-aeb15f6f68a6
+    title: Strategic financial management
+    reading_minutes: 2
+    body: |
+      # Strategic financial management
+
+      ## Risk and return
+      Required return = Rf + beta × (Rm − Rf). Sharpe uses standard deviation; Treynor uses beta. Jensen's alpha is actual minus required return. Diversification removes unsystematic risk.
+
+      ## Derivatives
+      A call is a right to buy and a put a right to sell. The buyer's loss is limited to the premium. Futures are standardised and marked to market daily.
+
+      ## Foreign exchange
+      Forward rate by interest parity = spot × (1 + home rate) ÷ (1 + foreign rate). An exporter sells foreign currency forward; an importer buys it forward.
+
+      ## Bonds and shares
+      Bond prices move opposite to yields. Constant growth value = next dividend ÷ (required return − growth).
+
+      ## Worked example
+      Next dividend 5, return 15%, growth 10%. Value is 5 ÷ 0.05 = 100.
+
+      ## Common traps
+      - Use next year's dividend, not the one just paid.
+      - Match the interest period with the forward period.
+      - Quote direction matters in parity formulas.
+
+      ## Exam tip
+      Draw a payoff table at two or three prices for option strategies.
+
+      ## Quick check
+      A currency with the higher interest rate should trade at a forward discount. If your answer shows the opposite, the ratio is upside down.
+
+      ## Try it yourself
+      Practise a hedge comparison: forward cover against doing nothing at two possible spot rates. State which outcome each choice protects against and what it gives up.
+  - topic_id: 2c9be7f4-a527-7c6d-8c13-611b3e474ae9
+    title: Direct tax laws and international taxation
+    reading_minutes: 2
+    body: |
+      # Direct tax laws and international taxation
+
+      ## Basic ideas
+      A residence country usually taxes worldwide income; a source country taxes income arising within it. When both tax the same person on the same income, juridical double taxation arises.
+
+      ## Relief
+      - **Exemption method:** foreign income left out.
+      - **Credit method:** foreign tax set off, usually limited to home tax on that income.
+
+      ## Treaties
+      The OECD and UN models guide treaties; the UN model favours source taxation more. Permanent establishment decides taxing of business profits.
+
+      ## Transfer pricing
+      Related party dealings follow the arm's length principle. Methods include comparable uncontrolled price, resale price, cost plus, profit split and transactional net margin.
+
+      ## Anti-avoidance
+      BEPS actions, GAAR and principal purpose tests counter abuse.
+
+      ## Worked example
+      Foreign income 200, foreign tax 20%, home rate 30%. Home tax is 60, credit 40, balance 20.
+
+      ## Common traps
+      - Planning is lawful; evasion is not.
+      - Credit does not usually refund excess foreign tax.
+
+      ## Exam tip
+      Indian direct tax law has been rewritten recently. Take section numbers, rates and thresholds only from the official material for your attempt.
+
+      ## Quick check
+      In any cross border question, first fix residence, then source, then the treaty, then relief.
+
+      ## Try it yourself
+      Prepare a table of the transfer pricing methods with the situation each suits. Then take a short related party case, choose a method and justify the choice in three lines.
+  - topic_id: 5cf729a5-d679-7353-8302-52de6f8e5486
+    title: Strategic cost management
+    reading_minutes: 2
+    body: |
+      # Strategic cost management
+
+      ## What it is
+      It uses cost information to build competitive advantage.
+
+      ## Tools
+      - Target cost = target price − target profit.
+      - Life cycle costing covers design to disposal.
+      - Kaizen seeks small continuous reductions.
+      - ABC and ABM link cost to activities and act on them.
+      - Theory of constraints improves the bottleneck; throughput is sales less direct material.
+      - Learning curve: average time falls by a fixed ratio each time output doubles.
+
+      ## Decisions
+      Use relevant costs. Material regularly used is costed at replacement cost; surplus material with no other use at scrap value. Maximum profit is where marginal revenue equals marginal cost.
+
+      ## Worked example
+      First unit 200 hours with a 90% curve. Average for 2 units is 180, so total is 360 and the second unit takes 160 hours.
+
+      ## Common traps
+      - Average time and total time are different.
+      - A non-binding constraint has a zero shadow price.
+
+      ## Exam tip
+      End numerical answers with a clear recommendation and one strategic point, such as quality, capacity or customer effect.
+
+      ## Quick check
+      In throughput ranking, divide by minutes on the bottleneck only. Time on other machines does not limit output and should not affect the ranking.
+
+      ## Try it yourself
+      Take a product you know and list its value added and non value added activities. Suggest how one wasteful activity could be reduced and what cost driver would show the improvement.
+  - topic_id: 8d30450b-80c2-706e-8eec-3ef3aa590f94
+    title: Cost and management audit
+    reading_minutes: 2
+    body: |
+      # Cost and management audit
+
+      ## Cost audit
+      Section 148 of the Companies Act, 2013 covers cost records and audit. A cost accountant in practice is appointed by the Board. Shareholders ratify the remuneration. The statutory financial auditor cannot be the cost auditor. The report goes to the Board, and the company furnishes it with explanations to the Central Government within 30 days of receipt.
+
+      ## Management and other audits
+      - Management audit appraises management effectiveness.
+      - Operational audit reviews procedures.
+      - Performance audit looks at economy, efficiency and effectiveness.
+      - Propriety audit asks whether spending was prudent.
+
+      ## Professional conduct
+      Keep independence and scepticism. Watch for self-review, familiarity, self-interest, advocacy and intimidation threats.
+
+      ## Worked example
+      Capacity 80,000 units, actual 60,000. Utilisation is 75%.
+
+      ## Common traps
+      - Cost audit applies to prescribed companies, not every company.
+      - Reconciliation explains differences; it does not remove them.
+
+      ## Exam tip
+      Support each observation with quantity, value, cause and a suggested action. Confirm thresholds and forms in the current Rules.
+
+      ## Quick check
+      When a question describes a doubtful relationship, name the threat first and then suggest a safeguard. This order keeps the answer focused and complete.
+
+      ## Try it yourself
+      Draft three short observations from imaginary data on capacity, wastage and reconciliation. For each, state the figure, the likely cause and the action the Board could consider.
+  - topic_id: cba95af1-3b40-73c4-8ade-d7365427f0c0
+    title: Corporate financial reporting
+    reading_minutes: 2
+    body: |
+      # Corporate financial reporting
+
+      ## Key Ind AS
+      - 115: revenue in five steps: contract, obligations, price, allocation, recognition.
+      - 116: lessee recognises a right-of-use asset and lease liability, with limited exemptions.
+      - 103: acquisition method for business combinations.
+      - 110: control and consolidation.
+      - 28: equity method for associates.
+      - 36: impairment when carrying amount exceeds recoverable amount.
+      - 12: deferred tax on temporary differences.
+      - 37: provisions and contingencies.
+
+      ## Recoverable amount
+      It is the higher of fair value less costs of disposal and value in use.
+
+      ## Worked example
+      Carrying amount 900, fair value less costs 780, value in use 820. Recoverable amount is 820 and the loss is 80.
+
+      ## Common traps
+      - Goodwill is tested for impairment, not amortised.
+      - Contingent assets are not recognised.
+      - Defined benefit remeasurements go to other comprehensive income.
+
+      ## Exam tip
+      In consolidation, set out net assets at acquisition, goodwill, non-controlling interest and group reserves as separate workings.
+
+      ## Quick check
+      Check that the consolidated balance sheet removes the investment account and balances between group companies. If either remains, an elimination has been missed somewhere. Redo the elimination entry before changing any other figure.
+
+      ## Try it yourself
+      Solve one problem each on revenue allocation, lease recognition, impairment, deferred tax and consolidation. After each, write which standard applied and why, in a single sentence.
+  - topic_id: 766df85d-e4f1-74eb-83ae-dbf38ff9e162
+    title: Indirect tax laws and practice
+    reading_minutes: 2
+    body: |
+      # Indirect tax laws and practice
+
+      ## GST framework
+      Supply is the taxable event (Section 7 defines it; Section 9 levies CGST). Section 15 gives value, Section 16 input tax credit and Section 17(5) blocked credit. Time of supply is in Sections 12 and 13. Place of supply rules are in the IGST Act.
+
+      ## Procedure
+      Section 31 invoices, Section 39 returns, Section 54 refunds, Section 107 first appeals.
+
+      ## Customs
+      Section 12 of the Customs Act levies duty and Section 14 governs value. Classification follows the Customs Tariff Act. Drawback and warehousing relieve or defer duty.
+
+      ## Trade remedies
+      Anti-dumping counters unfairly low prices, countervailing duty counters subsidies and safeguard duty meets import surges.
+
+      ## Worked example
+      Price 80,000, packing 3,000, invoice discount 2,000. Taxable value is 81,000.
+
+      ## Common traps
+      - GST charged is not part of value.
+      - Composition taxpayers cannot take input credit.
+
+      ## Exam tip
+      Rates, limits and procedures change often. Use the figures given in the question and the amendments notified for your attempt.
+
+      ## Quick check
+      Work in order: supply, classification, place, time, value, rate, credit. Writing these seven words in the margin helps to avoid skipping a step.
+
+      ## Try it yourself
+      Make a two column sheet for GST and customs showing charge, valuation, time and refund provisions. Compare them side by side so that you do not mix one law with the other.
+  - topic_id: ad42f867-ada6-768d-86db-d6ca5c5afbe1
+    title: Elective paper
+    reading_minutes: 2
+    body: |
+      # Elective paper
+
+      ## What it is
+      The elective lets you study one specialised area in more depth, such as risk management or valuation. Check which electives your attempt offers and study the one you registered for.
+
+      ## Common foundations
+      - **Risk responses:** avoid, reduce, transfer, accept.
+      - **Residual risk:** what remains after controls.
+      - **Expected loss:** probability × amount.
+      - **Valuation:** discount free cash flow to the firm at WACC; to equity at cost of equity.
+      - **EVA:** NOPAT − capital employed × WACC.
+      - **Enterprise value:** equity value plus net debt.
+      - **Synergy:** combined value above the separate values.
+
+      ## Assurance ideas
+      COSO components are control environment, risk assessment, control activities, information and communication, and monitoring. The fraud triangle is pressure, opportunity and rationalisation.
+
+      ## Worked example
+      NOPAT 50, capital 300, WACC 12%. EVA is 50 − 36 = 14.
+
+      ## Common traps
+      - Do not mix firm cash flows with cost of equity.
+      - Insurance transfers financial effect, not the event.
+
+      ## Exam tip
+      Link theory to the case and give a recommendation with its main assumption.
+
+      ## Quick check
+      In a valuation answer, state whether your result is enterprise value or equity value. Mixing the two is one of the easiest ways to lose marks.
+
+      ## Try it yourself
+      Pick a listed risk, estimate its probability and impact, choose a response and describe the residual risk. Then say who should own it and how often it should be reviewed.
+  - topic_id: afd77663-bfc9-7f06-8bfb-b21edef9614f
+    title: CMA Final practice
+    reading_minutes: 2
+    body: |
+      # CMA Final practice
+
+      ## What it is
+      Mixed revision of law, finance, tax, cost, audit, reporting and the elective.
+
+      ## How to practise
+      1. Solve a mixed set against the clock.
+      2. Note guesses and slow questions.
+      3. Rework each wrong numerical without looking at the solution.
+      4. Return after a week and test the same ideas again.
+
+      ## Recall list
+      - CAPM: Rf + beta × market premium.
+      - Impairment: carrying amount above recoverable amount.
+      - Throughput: sales less direct material.
+      - Cost audit: Section 148.
+      - Insolvency moratorium: Section 14.
+      - Target cost: price less profit.
+
+      ## Worked example
+      Cash flow of 100 with probability 0.3 and 200 with probability 0.7 has an expected value of 170.
+
+      ## Common traps
+      - Using an old provision that has since been amended.
+      - Skipping the conclusion in a case answer.
+      - Mixing rupees, thousands and lakhs.
+
+      ## Exam tip
+      Read the official syllabus and pattern for your attempt. Give first priority to questions you can finish fully, and leave time to review units and signs. Verify current law and rates from official sources close to the exam.
+
+      ## Quick check
+      Keep one page of repeated mistakes and read it before each mock.
+
+      ## Try it yourself
+      Add to it after every mock, and cross out an item only after you have handled it correctly twice.

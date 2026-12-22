@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="HeyMey — India's first gamified government-exam prep app for Tamil Nadu aspirants. Study smarter, play to learn, climb the Career Ladder.">
+<title>HeyMey — Product Presentation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@700;800&family=Noto+Sans+Tamil:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0F1230;--ink:#1A1E45;--ivory:#FFF8EC;
+  --gold:#F2B33D;--gold2:#C8963E;--gold3:#F6D27A;
+  --teal:#0FA3A3;--orange:#FF8A3D;--red:#E2453C;--green:#2FA866;
+  --border:rgba(255,255,255,.12);
+  --shadow:0 6px 28px rgba(15,18,48,.28);
+  --display:'Sora',system-ui,sans-serif;
+  --body:'Plus Jakarta Sans',system-ui,sans-serif;
+  --ta:'Noto Sans Tamil',var(--body);
+  --r:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#08091a;font-family:var(--body);color:#fff;overflow:hidden}
+.vp{position:fixed;inset:0 0 56px 0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.stage{width:1280px;height:720px;flex:none;position:relative;overflow:hidden;border-radius:18px;box-shadow:0 24px 100px rgba(0,0,0,.7);transform-origin:center center;background:var(--night)}
+.track{display:flex;height:100%;transition:transform .6s cubic-bezier(.65,0,.25,1)}
+.slide{width:1280px;height:720px;flex:none;position:relative;padding:52px 72px 60px;background:var(--night);display:flex;flex-direction:column;overflow:hidden}
+.slide::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 700px 400px at 110% -10%,rgba(242,179,61,.07),transparent),radial-gradient(ellipse 500px 400px at -10% 110%,rgba(15,163,163,.06),transparent)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+h2{font-family:var(--display);font-weight:800;font-size:40px;line-height:1.08;letter-spacing:-1px;color:#fff;margin-bottom:8px;max-width:1000px}
+h3{font-size:18px;font-weight:700;color:#fff;margin-bottom:4px}
+p,li{font-size:16px;line-height:1.5;color:rgba(255,255,255,.72)}
+.lead{font-size:20px;line-height:1.5;color:rgba(255,255,255,.8);max-width:800px}
+.sm{font-size:13.5px;line-height:1.45}
+.mark{color:var(--gold)}
+.body{flex:1;display:flex;gap:30px;min-height:0;margin-top:14px}
+.foot{position:absolute;left:72px;right:72px;bottom:18px;display:flex;justify-content:space-between;font-size:12px;color:rgba(255,255,255,.3)}
+
+/* Cards */
+.card{background:rgba(255,255,255,.06);border:1px solid var(--border);border-radius:var(--r);padding:20px 24px}
+.card.gold-bg{background:linear-gradient(135deg,rgba(242,179,61,.15),rgba(200,150,62,.08));border-color:rgba(242,179,61,.3)}
+.card.teal-bg{background:rgba(15,163,163,.1);border-color:rgba(15,163,163,.25)}
+
+/* Chips */
+.chip{display:inline-flex;align-items:center;gap:5px;padding:5px 13px;border-radius:999px;font-size:12px;font-weight:700;background:rgba(242,179,61,.16);color:var(--gold);border:1px solid rgba(242,179,61,.3);white-space:nowrap}
+.chip.t{background:rgba(15,163,163,.16);color:var(--teal);border-color:rgba(15,163,163,.3)}
+.chip.g{background:rgba(47,168,102,.16);color:var(--green);border-color:rgba(47,168,102,.3)}
+.chip.w{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.18)}
+.chip.r{background:rgba(226,69,60,.16);color:#ff7070;border-color:rgba(226,69,60,.3)}
+
+/* Lists */
+ul.clean{list-style:none}
+ul.clean li{padding-left:22px;position:relative;margin-bottom:9px}
+ul.clean li::before{content:"✦";position:absolute;left:0;color:var(--gold);font-size:11px;top:4px}
+
+/* Grid */
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+
+/* Animations */
+.rise{opacity:0;transform:translateY(16px)}
+.slide.active .rise{animation:rise .6s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:var(--d,0s)}
+@keyframes rise{to{opacity:1;transform:none}}
+
+/* Progress bars */
+.hbar{margin-bottom:16px}
+.hbar .t{display:flex;justify-content:space-between;font-size:14px;color:rgba(255,255,255,.8);margin-bottom:5px}
+.hbar .t b{font-family:var(--display);font-size:18px;color:var(--gold)}
+.hbar .b{height:13px;background:rgba(255,255,255,.07);border-radius:8px;overflow:hidden}
+.hbar .b i{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,var(--gold2),var(--gold3));transform-origin:left;transform:scaleX(0)}
+.slide.active .hbar .b i{animation:growx .9s .3s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes growx{to{transform:scaleX(1)}}
+
+/* Tables */
+table{border-collapse:collapse;width:100%}
+td,th{text-align:left;padding:8px 12px;font-size:13px;border-bottom:1px solid rgba(255,255,255,.07);vertical-align:middle;color:rgba(255,255,255,.65)}
+th{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.3);font-weight:700}
+td:first-child{font-weight:600;color:#fff}
+.tbl-card{background:rgba(255,255,255,.04);border-radius:16px;border:1px solid var(--border);overflow:hidden}
+.mx th,.mx td{text-align:center;padding:7px}
+.mx th:first-child,.mx td:first-child{text-align:left;width:34%}
+.mx td.me{background:rgba(242,179,61,.1)}.mx th.me{background:linear-gradient(135deg,var(--gold2),var(--gold3));color:var(--night);font-weight:800}
+.d1,.d2,.d3{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:middle}
+.d1{background:var(--green)}.d2{background:rgba(242,179,61,.65)}.d3{background:rgba(255,255,255,.15);border:1.5px solid rgba(255,255,255,.25)}
+
+/* Pipe steps */
+.pipe{display:flex;flex-direction:column;gap:8px}
+.pipe .st{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:14px;padding:11px 16px;position:relative}
+.pipe .st .n{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold3));color:var(--night);font-weight:800;display:grid;place-items:center;flex:none;font-size:13px}
+.pipe .st h3{font-size:15px;margin:0}.pipe .st p{font-size:13px}
+.pipe .st:not(:last-child)::after{content:"↓";position:absolute;left:25px;bottom:-12px;font-size:10px;color:var(--gold);z-index:2}
+
+/* Timeline */
+.tl-wrap{display:flex;position:relative;margin-top:24px}
+.tl-wrap::before{content:"";position:absolute;left:6%;right:6%;top:16px;height:2px;background:rgba(255,255,255,.09);border-radius:2px}
+.tl-node{flex:1;text-align:center;position:relative}
+.tl-dot{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold3));color:var(--night);font-weight:800;display:grid;place-items:center;margin:0 auto 9px;box-shadow:0 0 0 4px var(--night),0 0 0 6px rgba(242,179,61,.25);font-size:13px}
+.tl-node h3{font-size:14px;margin:0;color:#fff}.tl-node .d{font-size:11px;color:rgba(255,255,255,.35);margin-bottom:4px}
+.tl-box{margin:0 5px;background:rgba(255,255,255,.05);border:1px solid var(--border);border-radius:11px;padding:8px 9px;font-size:12px;line-height:1.4;color:rgba(255,255,255,.6)}
+.tl-box b{display:block;color:#fff;font-size:12.5px;margin-bottom:2px}
+
+/* Funnel */
+.fun{display:flex;flex-direction:column;gap:10px}
+.fun .f{border-radius:14px;padding:12px 18px;display:flex;justify-content:space-between;align-items:center}
+.fun .f b{font-family:var(--display);font-size:22px;white-space:nowrap;font-weight:800}
+.fun .f span{font-size:13px;opacity:.9}
+.f1{background:linear-gradient(135deg,#1e257a,#2a34a8);width:100%}
+.f2{background:linear-gradient(135deg,#0c5f5f,#0fa3a3);width:88%}
+.f3{background:linear-gradient(135deg,var(--gold2),var(--gold3));width:74%;color:var(--night)}
+
+/* Scenario bars */
+.bars{display:flex;align-items:flex-end;gap:18px;height:220px;padding:0 4px;border-bottom:1px solid rgba(255,255,255,.1)}
+.bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.bar .v{font-family:var(--display);font-weight:800;font-size:18px;margin-bottom:4px;color:#fff}
+.bar i{display:block;width:100%;border-radius:9px 9px 0 0;transform-origin:bottom;transform:scaleY(0)}
+.slide.active .bar i{animation:growy .9s .3s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes growy{to{transform:scaleY(1)}}
+.bar.s i{background:rgba(255,255,255,.13)}.bar.b i{background:linear-gradient(180deg,var(--teal),#0c7e7e)}
+.bar.a i{background:linear-gradient(180deg,var(--orange),#c86820)}.bar.goal i{background:linear-gradient(180deg,var(--gold2),var(--gold3))}
+.bl{display:flex;gap:18px;padding:5px 4px 0}.bl div{flex:1;text-align:center;font-size:11.5px;color:rgba(255,255,255,.45);line-height:1.3}
+
+/* Gantt */
+.gantt{display:grid;grid-template-columns:195px repeat(6,1fr);gap:5px;align-items:center}
+.gantt .h{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.3);font-weight:700;text-align:center}
+.gantt .lab{font-size:13px;color:rgba(255,255,255,.75);font-weight:500}
+.gantt .bar2{height:18px;border-radius:9px;background:linear-gradient(90deg,var(--gold2),var(--gold3));font-size:10px;color:var(--night);display:flex;align-items:center;padding:0 9px;font-weight:700;white-space:nowrap;overflow:hidden}
+.bar2.t{background:linear-gradient(90deg,var(--teal),#0c7e7e);color:#fff}
+.bar2.i{background:linear-gradient(90deg,#5e4fa2,#8b6fbd);color:#fff}
+.bar2.g{background:rgba(255,255,255,.1);color:rgba(255,255,255,.55)}
+
+/* Ladder */
+.ladder{display:flex;flex-direction:column;gap:5px}
+.rung{display:flex;align-items:center;gap:12px;padding:7px 14px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07)}
+.rung.active{background:rgba(242,179,61,.1);border-color:rgba(242,179,61,.28)}
+.rung .lv{font-family:var(--display);font-weight:800;font-size:12px;color:var(--gold);width:22px;flex:none}
+.rung .title{font-size:13px;font-weight:600;color:#fff;flex:1}
+.rung .bar{height:5px;border-radius:5px;background:linear-gradient(90deg,var(--gold2),var(--gold3))}
+
+/* Map lamp grid */
+.map-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:7px;margin-top:12px}
+.map-lamp{width:38px;height:48px;border-radius:9px;display:grid;place-items:center;font-size:18px}
+.map-lamp.lit{background:rgba(255,138,61,.14);border:1.5px solid rgba(255,138,61,.45)}
+.map-lamp.steady{background:rgba(15,163,163,.14);border:1.5px solid rgba(15,163,163,.45)}
+.map-lamp.gold-lamp{background:rgba(242,179,61,.18);border:1.5px solid rgba(242,179,61,.55)}
+.map-lamp.dim{background:rgba(255,255,255,.03);border:1.5px solid rgba(255,255,255,.1)}
+
+/* Price card */
+.price-card{border-radius:16px;padding:16px 20px;position:relative;overflow:hidden}
+.price-card .badge{position:absolute;top:12px;right:12px;background:var(--gold);color:var(--night);font-size:10px;font-weight:800;padding:3px 9px;border-radius:999px}
+.price-card .amount{font-family:var(--display);font-size:30px;font-weight:800;color:var(--gold);margin:5px 0 2px}
+.price-card .sub{font-size:11px;color:rgba(255,255,255,.4)}
+
+/* Title slide */
+.s-title{justify-content:center}
+.s-title .big{font-family:var(--display);font-weight:800;font-size:90px;line-height:.95;letter-spacing:-4px;background:linear-gradient(135deg,#fff 30%,var(--gold3));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.tagline{font-size:26px;color:rgba(255,255,255,.6);font-weight:500;margin:12px 0 20px}
+
+/* Donut */
+.donut{width:170px;height:170px;border-radius:50%;background:conic-gradient(var(--gold) 0 35%,var(--teal) 35% 55%,var(--orange) 55% 75%,#5e4fa2 75% 85%,rgba(255,255,255,.15) 85% 100%);display:grid;place-items:center;flex:none}
+.donut::after{content:"Funds";width:106px;height:106px;border-radius:50%;background:var(--night);display:grid;place-items:center;font-size:12px;color:rgba(255,255,255,.4);font-weight:600}
+.lg{display:flex;align-items:center;gap:9px;font-size:13px;margin-bottom:6px;color:rgba(255,255,255,.75)}
+.lg i{width:12px;height:12px;border-radius:3px;flex:none}.lg b{margin-left:auto;font-weight:700;color:#fff}
+
+/* Controls */
+.controls{position:fixed;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;justify-content:center;gap:14px;color:rgba(255,255,255,.45);font-size:13px;background:rgba(8,9,26,.92);backdrop-filter:blur(10px);z-index:30;border-top:1px solid rgba(255,255,255,.07)}
+.controls button{background:rgba(255,255,255,.07);color:#fff;border:1px solid rgba(255,255,255,.13);border-radius:999px;min-width:36px;height:30px;font-size:15px;cursor:pointer;padding:0 11px;transition:all .18s}
+.controls button:hover{background:var(--gold);color:var(--night);border-color:var(--gold)}
+.controls .hint{opacity:.4;font-size:11px}
+.counter{font-size:12px;color:rgba(255,255,255,.35)}
+.prog{position:fixed;left:0;top:0;height:3px;background:linear-gradient(90deg,var(--gold2),var(--gold3));width:0;transition:width .4s;z-index:40}
+
+/* Agenda */
+.agenda{position:fixed;left:0;top:0;bottom:56px;width:290px;background:rgba(8,10,28,.96);backdrop-filter:blur(16px);color:#fff;transform:translateX(-100%);transition:transform .3s;z-index:20;overflow:auto;padding:18px 14px;font-size:13px;border-right:1px solid rgba(255,255,255,.07)}
+.agenda.open{transform:none}
+.agenda h4{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.28);margin-bottom:10px}
+.agenda a{display:flex;gap:9px;padding:6px 9px;border-radius:9px;color:rgba(255,255,255,.65);text-decoration:none;cursor:pointer;line-height:1.3;transition:background .18s}
+.agenda a:hover,.agenda a.cur{background:rgba(242,179,61,.1);color:#fff}
+.agenda a span{color:rgba(255,255,255,.28);width:20px;flex:none;font-size:11px}
+
+/* Game badge */
+.game-badge{border-radius:14px;padding:14px 18px;text-align:center;flex:1}
+.game-badge .icon{font-size:32px;margin-bottom:7px}
+.game-badge h3{font-size:14px;margin-bottom:3px}
+.game-badge p{font-size:12px;color:rgba(255,255,255,.5)}
+
+@media print{
+  @page{size:1280px 720px;margin:0}
+  html,body{overflow:visible;height:auto;background:#fff}
+  .controls,.prog,.agenda{display:none}
+  .vp{position:static;display:block;overflow:visible}
+  .stage{transform:none!important;width:1280px;height:auto;border-radius:0;box-shadow:none;overflow:visible}
+  .track{display:block;transform:none!important;width:1280px!important}
+  .slide{page-break-after:always;break-after:page}
+  .rise,.bar i,.hbar .b i{opacity:1!important;transform:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<nav class="agenda" id="agenda" aria-label="Slide list"><h4>All Slides</h4></nav>
+
+<div class="vp" id="vp">
+<div class="stage" id="stage">
+<div class="track" id="track">
+
+<!-- SLIDE 1: TITLE -->
+<section class="slide s-title" data-title="Welcome to HeyMey">
+  <div style="position:absolute;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(242,179,61,.11),transparent 70%);top:-110px;right:-70px;pointer-events:none"></div>
+  <div style="position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(15,163,163,.09),transparent 70%);bottom:-70px;left:-50px;pointer-events:none"></div>
+  <div style="display:flex;align-items:center;gap:56px;width:100%">
+    <div class="rise pop" style="--d:.1s;flex:none">
+      <svg width="150" height="184" viewBox="0 0 100 122" fill="none">
+        <path d="M50 6C55 28 90 48 90 82c0 24-18 40-40 40S10 106 10 82C10 52 40 36 50 6Z" fill="url(#g1)"/>
+        <path d="M50 46C54 62 72 72 72 90c0 12-10 20-22 20S28 102 28 90C28 76 44 68 50 46Z" fill="#FCD38A" opacity=".6"/>
+        <ellipse cx="38" cy="88" rx="6" ry="7" fill="#0F1230"/>
+        <ellipse cx="62" cy="88" rx="6" ry="7" fill="#0F1230"/>
+        <circle cx="40" cy="85.5" r="2" fill="#fff"/>
+        <circle cx="64" cy="85.5" r="2" fill="#fff"/>
+        <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6D27A"/><stop offset="1" stop-color="#C8963E"/></linearGradient></defs>
+      </svg>
+    </div>
+    <div>
+      <div class="eyebrow rise" style="--d:.2s">Tamil Nadu · Government Exam Prep · 2026</div>
+      <div class="big rise" style="--d:.3s">Hey<span style="-webkit-text-fill-color:var(--gold)">Mey</span></div>
+      <div class="tagline rise" style="--d:.4s">Prepare for the government job you deserve.<br>Play your way there.</div>
+      <p class="lead rise" style="--d:.5s;max-width:660px">HeyMey turns your 1–3 year government-exam preparation into a game you want to come back to — every single day.</p>
+      <div class="rise" style="--d:.65s;display:flex;gap:9px;margin-top:20px;flex-wrap:wrap">
+        <span class="chip">🏆 Gamified Learning</span>
+        <span class="chip t">📱 Mobile App</span>
+        <span class="chip g">✅ Free to Start</span>
+        <span class="chip w">🎯 TNPSC Group 4 &amp; Group 2</span>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>HeyMey · heymey.app</span><span>For partners &amp; marketers · October 2026</span></div>
+</section>
+
+<!-- SLIDE 2: THE PROBLEM -->
+<section class="slide" data-title="The problem">
+  <div class="eyebrow">The challenge</div>
+  <h2 class="rise">Millions compete. Only a few hundred get selected.</h2>
+  <div class="body" style="gap:40px;margin-top:14px">
+    <div style="flex:1.15">
+      <h3 style="margin-bottom:12px;font-size:15px;color:rgba(255,255,255,.55)">Candidates per 1 government post</h3>
+      <div class="hbar rise" style="--d:.15s">
+        <div class="t"><span>TNPSC Group 4 · 2025<br><span class="sm" style="color:rgba(255,255,255,.38)">1.38 crore people · 3,935 posts</span></span><b>≈ 353</b></div>
+        <div class="b"><i style="width:70%"></i></div>
+      </div>
+      <div class="hbar rise" style="--d:.25s">
+        <div class="t"><span>Group 2 / 2A · Sep 2024<br><span class="sm" style="color:rgba(255,255,255,.38)">5.83 lakh people · 2,540 posts</span></span><b>≈ 230</b></div>
+        <div class="b"><i style="width:46%"></i></div>
+      </div>
+      <div class="hbar rise" style="--d:.35s">
+        <div class="t"><span>Group 2 / 2A · Sep 2025<br><span class="sm" style="color:rgba(255,255,255,.38)">~4.2 lakh people · only 828 posts</span></span><b>≈ 500</b></div>
+        <div class="b"><i style="width:100%"></i></div>
+      </div>
+      <div class="card rise" style="--d:.5s;margin-top:10px;background:rgba(226,69,60,.09);border-color:rgba(226,69,60,.22);padding:12px 16px">
+        <p class="sm" style="color:rgba(255,255,255,.78)">⚠️ Posts are <b style="color:#ff7070">shrinking</b>. Candidates are <b style="color:#ff7070">growing</b>. Guessing how ready you are is no longer an option.</p>
+      </div>
+    </div>
+    <div style="flex:1">
+      <h3 style="margin-bottom:10px;font-size:15px;color:rgba(255,255,255,.55)">What aspirants use today — and why it fails</h3>
+      <div class="tbl-card rise" style="--d:.2s">
+        <table>
+          <tr><th>Tool</th><th>Cost</th><th>Gap</th></tr>
+          <tr><td>Coaching centre</td><td>₹10k–15k</td><td>Fixed schedule, not personal</td></tr>
+          <tr><td>Test series</td><td>₹349–649</td><td>Score, no fix guidance</td></tr>
+          <tr><td>Free quiz apps</td><td>₹0</td><td>Many questions, no readiness map</td></tr>
+          <tr><td>YouTube / Telegram</td><td>₹0</td><td>Unverified, zero tracking</td></tr>
+          <tr><td>Notebooks</td><td>₹0</td><td>Great start, abandoned in weeks</td></tr>
+        </table>
+      </div>
+      <div class="card rise" style="--d:.55s;margin-top:10px;padding:12px 16px;background:rgba(242,179,61,.07);border-color:rgba(242,179,61,.22)">
+        <p class="sm"><span class="mark">👉</span> No single tool answers honestly: <b style="color:#fff">"Am I actually ready?"</b> — HeyMey does.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Source: TNPSC press releases, Dinamalar, Careers360 · HeyMey calculations</span><span>2 / 20</span></div>
+</section>
+
+<!-- SLIDE 3: WHO WE SERVE -->
+<section class="slide" data-title="Who we serve">
+  <div class="eyebrow">Our user</div>
+  <h2 class="rise">One student, studying alone, on a phone, with big dreams.</h2>
+  <div class="body" style="gap:30px;margin-top:14px">
+    <div class="card rise" style="--d:.1s;flex:.85;align-self:flex-start;background:rgba(26,30,69,.55);border-color:rgba(242,179,61,.18)">
+      <div class="chip" style="margin-bottom:12px">👤 Typical HeyMey User</div>
+      <ul class="clean">
+        <li><b style="color:#fff">Age 20–32</b>, 10th pass to graduate</li>
+        <li>Tier-2 or Tier-3 town in <b style="color:#fff">Tamil Nadu</b></li>
+        <li><b style="color:#fff">Mid-range Android</b>, sometimes slow 4G</li>
+        <li>Studies <b style="color:#fff">2–4 hours a day</b>, mostly alone</li>
+        <li>Often a <b style="color:#fff">repeat attempter</b></li>
+        <li>Pays by <b style="color:#fff">UPI</b>, budget-conscious</li>
+      </ul>
+    </div>
+    <div style="flex:1.4;display:flex;flex-direction:column;gap:12px">
+      <h3 class="rise" style="--d:.2s;font-size:15px;color:rgba(255,255,255,.55)">What they actually need — and don't get today</h3>
+      <div class="grid g2 rise" style="--d:.3s">
+        <div class="card" style="padding:14px 16px"><div style="font-size:26px;margin-bottom:5px">🗺️</div><h3 style="font-size:14px">A clear study map</h3><p class="sm">Know exactly what to study next</p></div>
+        <div class="card" style="padding:14px 16px"><div style="font-size:26px;margin-bottom:5px">📊</div><h3 style="font-size:14px">Honest readiness</h3><p class="sm">"Am I ready?" with evidence</p></div>
+        <div class="card" style="padding:14px 16px"><div style="font-size:26px;margin-bottom:5px">🔁</div><h3 style="font-size:14px">A reason to return</h3><p class="sm">Something to open the app tomorrow</p></div>
+        <div class="card" style="padding:14px 16px"><div style="font-size:26px;margin-bottom:5px">💬</div><h3 style="font-size:14px">Doubt help, any time</h3><p class="sm">Instant explanation in simple English</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Profile validated in closed beta</span><span>3 / 20</span></div>
+</section>
+
+<!-- SLIDE 4: WHAT IS HEYMEY -->
+<section class="slide" data-title="What HeyMey is">
+  <div class="eyebrow">The big idea</div>
+  <h2 class="rise">Your syllabus becomes a glowing map. Your rank climbs like a game. Your memory actually sticks.</h2>
+  <div class="body" style="gap:30px;margin-top:14px;align-items:center">
+    <div style="flex:1">
+      <div class="card rise" style="--d:.15s;padding:18px 22px;margin-bottom:12px;background:rgba(255,138,61,.07);border-color:rgba(255,138,61,.28)">
+        <div style="display:flex;align-items:center;gap:14px"><span style="font-size:38px">🗺️</span><div><h3>Study Map</h3><p class="sm">Your official syllabus split into topics called <b style="color:var(--gold)">lamps</b>. Light them, keep them steady, turn them gold.</p></div></div>
+      </div>
+      <div class="card rise" style="--d:.25s;padding:18px 22px;margin-bottom:12px;background:rgba(15,163,163,.07);border-color:rgba(15,163,163,.28)">
+        <div style="display:flex;align-items:center;gap:14px"><span style="font-size:38px">🏆</span><div><h3>Career Ladder</h3><p class="sm">As lamps grow, you climb from Aspirant → Village Officer → Tahsildar → Collector → <b style="color:var(--teal)">Chief Secretary</b>.</p></div></div>
+      </div>
+      <div class="card rise" style="--d:.35s;padding:18px 22px;background:rgba(242,179,61,.07);border-color:rgba(242,179,61,.28)">
+        <div style="display:flex;align-items:center;gap:14px"><span style="font-size:38px">⚡</span><div><h3>Games that teach</h3><p class="sm">Daily Spin, Squad Battles, Clue Poker, District Quest — every game uses <b style="color:var(--gold)">real exam questions</b>.</p></div></div>
+      </div>
+    </div>
+    <div style="flex:1">
+      <div class="card gold-bg rise" style="--d:.2s;padding:20px">
+        <div class="eyebrow" style="margin-bottom:8px">How a lamp works</div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="display:flex;align-items:center;gap:12px">
+            <div style="width:40px;height:40px;border-radius:50%;background:rgba(255,138,61,.28);border:2px solid var(--orange);display:grid;place-items:center;font-size:18px;flex:none">🔥</div>
+            <div><b style="color:#fff;display:block;font-size:14px">Lit</b><span class="sm">You learned the topic — finished the lesson and passed a 3-question check.</span></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px">
+            <div style="width:40px;height:40px;border-radius:50%;background:rgba(15,163,163,.28);border:2px solid var(--teal);display:grid;place-items:center;font-size:18px;flex:none">💡</div>
+            <div><b style="color:#fff;display:block;font-size:14px">Steady</b><span class="sm">You still remember it — passed a recall check after a gap (1 → 3 → 7 → 21 days).</span></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px">
+            <div style="width:40px;height:40px;border-radius:50%;background:rgba(242,179,61,.28);border:2px solid var(--gold);display:grid;place-items:center;font-size:18px;flex:none">⭐</div>
+            <div><b style="color:#fff;display:block;font-size:14px">Gold</b><span class="sm">You're exam-ready — passed a timed, exam-level set with 80%+.</span></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;opacity:.65">
+            <div style="width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.05);border:2px solid rgba(255,255,255,.18);display:grid;place-items:center;font-size:18px;flex:none">🌑</div>
+            <div><b style="color:rgba(255,255,255,.65);display:block;font-size:14px">Dimming</b><span class="sm">Haven't revised in a while — the lamp slowly fades to remind you. Relight in 2–5 min.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>HeyMey · Product Overview</span><span>4 / 20</span></div>
+</section>
+
+<!-- SLIDE 5: STUDY MAP -->
+<section class="slide" data-title="The Study Map">
+  <div class="eyebrow">Feature spotlight</div>
+  <h2 class="rise">Your whole syllabus — visible, trackable, one lamp at a time.</h2>
+  <div class="body" style="gap:36px;margin-top:14px;align-items:flex-start">
+    <div style="flex:1">
+      <p class="rise" style="--d:.1s;margin-bottom:14px">The <b style="color:var(--gold)">Study Map</b> shows your official syllabus as glowing islands (subjects) and lamps on a path (topics). At a glance you see exactly where you stand.</p>
+      <div class="card rise" style="--d:.2s;padding:14px 18px;margin-bottom:10px">
+        <h3 style="font-size:14px;margin-bottom:8px">Example — TNPSC Group 4</h3>
+        <div style="display:flex;gap:18px;flex-wrap:wrap;margin-bottom:12px">
+          <div style="text-align:center"><div style="font-size:20px;font-weight:800;color:var(--gold)">42</div><div class="sm" style="color:rgba(255,255,255,.45)">Polity lamps</div></div>
+          <div style="text-align:center"><div style="font-size:20px;font-weight:800;color:var(--teal)">38</div><div class="sm" style="color:rgba(255,255,255,.45)">History lamps</div></div>
+          <div style="text-align:center"><div style="font-size:20px;font-weight:800;color:var(--orange)">35</div><div class="sm" style="color:rgba(255,255,255,.45)">Aptitude lamps</div></div>
+          <div style="text-align:center"><div style="font-size:20px;font-weight:800;color:var(--green)">30</div><div class="sm" style="color:rgba(255,255,255,.45)">Science lamps</div></div>
+        </div>
+        <div class="map-grid">
+          <div class="map-lamp gold-lamp">⭐</div><div class="map-lamp gold-lamp">⭐</div><div class="map-lamp gold-lamp">⭐</div>
+          <div class="map-lamp steady">💡</div><div class="map-lamp steady">💡</div><div class="map-lamp steady">💡</div>
+          <div class="map-lamp lit">🔥</div><div class="map-lamp lit">🔥</div><div class="map-lamp lit">🔥</div><div class="map-lamp lit">🔥</div>
+          <div class="map-lamp dim" style="opacity:.5">🌑</div><div class="map-lamp dim" style="opacity:.5">🌑</div>
+          <div class="map-lamp dim"></div><div class="map-lamp dim"></div>
+        </div>
+        <div style="display:flex;gap:14px;margin-top:9px;flex-wrap:wrap">
+          <span class="sm" style="color:rgba(255,138,61,.85)">🔥 Lit</span>
+          <span class="sm" style="color:rgba(15,163,163,.85)">💡 Steady</span>
+          <span class="sm" style="color:rgba(242,179,61,.85)">⭐ Gold</span>
+          <span class="sm" style="color:rgba(255,255,255,.3)">🌑 Dimming</span>
+        </div>
+      </div>
+    </div>
+    <div style="flex:1;display:flex;flex-direction:column;gap:12px">
+      <div class="card rise" style="--d:.3s;padding:16px 20px;background:rgba(15,163,163,.07);border-color:rgba(15,163,163,.25)">
+        <h3 style="font-size:14px;margin-bottom:8px">✨ What makes this unique</h3>
+        <ul class="clean">
+          <li class="sm">See the <b style="color:#fff">whole syllabus</b> at once — no guessing what you've missed</li>
+          <li class="sm">Dimming lamps remind you to <b style="color:#fff">revise before you forget</b></li>
+          <li class="sm">Relighting takes <b style="color:#fff">2–5 minutes</b></li>
+          <li class="sm">Multi-exam? Shared topics show <b style="color:#fff">one lamp with multiple colours</b></li>
+        </ul>
+      </div>
+      <div class="card rise" style="--d:.4s;padding:16px 20px">
+        <h3 style="font-size:14px;margin-bottom:7px">📋 The Relight habit</h3>
+        <p class="sm">Every morning: <span class="chip" style="font-size:10px;padding:2px 9px">Relight 4 lamps · 8 min</span></p>
+        <p class="sm" style="margin-top:7px">This is <b style="color:#fff">spaced repetition</b> — the most proven memory method. HeyMey builds it automatically into your day.</p>
+      </div>
+      <div class="card gold-bg rise" style="--d:.5s;padding:14px 18px">
+        <p class="sm">📚 State Board textbooks are mapped to each lamp — you know which chapter, which pages. <b style="color:var(--gold)">No more searching.</b></p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>HeyMey Study Map</span><span>5 / 20</span></div>
+</section>
+
+<!-- SLIDE 6: CAREER LADDER -->
+<section class="slide" data-title="Career Ladder">
+  <div class="eyebrow">Your rank</div>
+  <h2 class="rise">From Aspirant to Chief Secretary — every lamp you light lifts you higher.</h2>
+  <div class="body" style="gap:36px;margin-top:14px;align-items:center">
+    <div style="flex:1">
+      <p class="rise" style="--d:.1s;margin-bottom:14px">The <b style="color:var(--gold)">Career Ladder</b> climbs only from your lamps — never from purchases. Only study earns your rank.</p>
+      <div class="ladder rise" style="--d:.2s">
+        <div class="rung"><span class="lv">11</span><span class="title">🏛️ Chief Secretary</span><div class="bar" style="width:100%"></div></div>
+        <div class="rung"><span class="lv">10</span><span class="title">Secretary</span><div class="bar" style="width:90%"></div></div>
+        <div class="rung active"><span class="lv">9</span><span class="title">⭐ District Collector</span><div class="bar" style="width:78%"></div></div>
+        <div class="rung"><span class="lv">8</span><span class="title">Deputy Collector</span><div class="bar" style="width:64%"></div></div>
+        <div class="rung"><span class="lv">7</span><span class="title">Tahsildar</span><div class="bar" style="width:52%"></div></div>
+        <div class="rung"><span class="lv">6</span><span class="title">Deputy Tahsildar</span><div class="bar" style="width:40%"></div></div>
+        <div class="rung"><span class="lv">5</span><span class="title">Section Officer</span><div class="bar" style="width:30%"></div></div>
+        <div class="rung"><span class="lv">2</span><span class="title">Typist / Junior Asst / Village Officer</span><div class="bar" style="width:18%"></div></div>
+        <div class="rung"><span class="lv">1</span><span class="title">Aspirant (everyone starts here)</span><div class="bar" style="width:6%"></div></div>
+      </div>
+    </div>
+    <div style="flex:1;display:flex;flex-direction:column;gap:12px">
+      <div class="card gold-bg rise" style="--d:.3s;padding:18px 22px">
+        <h3 style="font-size:15px;margin-bottom:8px">🎖️ What happens when you rank up</h3>
+        <ul class="clean">
+          <li class="sm">A <b style="color:#fff">brass seal stamps</b> your new title with a celebration</li>
+          <li class="sm">A <b style="color:var(--gold)">shareable Rank Card</b> — post it on WhatsApp, Instagram</li>
+          <li class="sm">Your Squad cheers your new rank</li>
+          <li class="sm">Unlock new <b style="color:#fff">cosmetics</b>: lamp styles, map themes</li>
+        </ul>
+      </div>
+      <div class="card rise" style="--d:.4s;padding:18px 22px">
+        <h3 style="font-size:15px;margin-bottom:8px">💬 Users say</h3>
+        <div style="padding:12px;background:rgba(255,255,255,.04);border-radius:10px;border-left:3px solid var(--gold);margin-bottom:8px">
+          <p class="sm">"I was an Aspirant for 2 months. Yesterday I became a Village Officer. My whole family celebrated."</p>
+        </div>
+        <div style="padding:12px;background:rgba(255,255,255,.04);border-radius:10px;border-left:3px solid var(--teal)">
+          <p class="sm">"The Career Ladder makes me feel like I'm actually going somewhere, not just studying in circles."</p>
+        </div>
+      </div>
+      <div class="card rise" style="--d:.5s;padding:12px 16px;background:rgba(255,255,255,.03)">
+        <p class="sm">⚠️ These are game titles for motivation. Every rank card says: <i style="color:rgba(255,255,255,.45)">"Game title. Not an official designation."</i></p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>HeyMey Career Ladder</span><span>6 / 20</span></div>
+</section>
+
+<!-- SLIDE 7: DAILY LOOP -->
+<section class="slide" data-title="The daily habit loop">
+  <div class="eyebrow">Daily habit</div>
+  <h2 class="rise">15 to 60 minutes a day. No guilt. No pressure. Just progress.</h2>
+  <div class="body" style="gap:30px;margin-top:14px;align-items:flex-start">
+    <div style="flex:1.15">
+      <div class="pipe rise" style="--d:.1s">
+        <div class="st"><div class="n">1</div><div><h3>Smart alert</h3><p class="sm">Only if something real needs attention: "4 Polity lamps are dimming." No spam.</p></div></div>
+        <div class="st"><div class="n">2</div><div><h3>Check in (1 tap)</h3><p class="sm">Open HeyMey, tap check-in. Miss a day? The track just waits — no reset, no guilt.</p></div></div>
+        <div class="st"><div class="n">3</div><div><h3>Today Card</h3><p class="sm">One clear task: "Polity Unit 4 (40 min) + relight 4 lamps (8 min)". No overwhelm.</p></div></div>
+        <div class="st"><div class="n">4</div><div><h3>Lamps light up</h3><p class="sm">Study → lamps light → rank bar moves → real progress every session.</p></div></div>
+        <div class="st"><div class="n">5</div><div><h3>Game unlocks 🎮</h3><p class="sm">After one real study task, today's game unlocks. Play Daily Spin, Squad Battle, or Clue Poker.</p></div></div>
+        <div class="st"><div class="n">6</div><div><h3>Evening recall</h3><p class="sm">Quick checks → lamps turn Steady → memory locks in.</p></div></div>
+      </div>
+    </div>
+    <div style="flex:1;display:flex;flex-direction:column;gap:12px">
+      <div class="card gold-bg rise" style="--d:.2s;padding:18px 22px">
+        <h3 style="font-size:15px;margin-bottom:8px">🛡️ Designed against guilt</h3>
+        <ul class="clean">
+          <li class="sm"><b style="color:#fff">Revision Shield</b> forgives one missed day a month</li>
+          <li class="sm">Notifications name your <b style="color:#fff">real weak topic</b> — never "study now!"</li>
+          <li class="sm">Pause for a week — return to <b style="color:#fff">exactly where you left off</b></li>
+          <li class="sm"><b style="color:#fff">Sunday Report</b> explains your week in plain, kind words</li>
+        </ul>
+      </div>
+      <div class="card teal-bg rise" style="--d:.3s;padding:18px 22px">
+        <h3 style="font-size:15px;margin-bottom:8px">📅 A full week</h3>
+        <div style="display:flex;flex-direction:column;gap:5px">
+          <div style="display:flex;justify-content:space-between;font-size:12.5px;padding:4px 0;border-bottom:1px solid rgba(255,255,255,.09)"><span>Mon / Thu</span><span style="color:var(--gold)">Squad Battle prep day</span></div>
+          <div style="display:flex;justify-content:space-between;font-size:12.5px;padding:4px 0;border-bottom:1px solid rgba(255,255,255,.09)"><span>Tue / Fri</span><span style="color:var(--gold)">Squad Battle ⚔️</span></div>
+          <div style="display:flex;justify-content:space-between;font-size:12.5px;padding:4px 0;border-bottom:1px solid rgba(255,255,255,.09)"><span>Wednesday</span><span style="color:var(--teal)">Clue Poker Night 🃏</span></div>
+          <div style="display:flex;justify-content:space-between;font-size:12.5px;padding:4px 0;border-bottom:1px solid rgba(255,255,255,.09)"><span>Sat – Sun</span><span style="color:var(--orange)">District Quest 🎲 + News Hunt</span></div>
+          <div style="display:flex;justify-content:space-between;font-size:12.5px;padding:4px 0"><span>Every day</span><span style="color:rgba(255,255,255,.5)">Daily Spin or Lucky Slot 🎡</span></div>
+        </div>
+      </div>
+      <div class="card rise" style="--d:.45s;padding:12px 16px">
+        <p class="sm">🎮 Games only unlock <b style="color:#fff">after a real study task</b>. Play is the reward for studying.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>HeyMey Daily Loop</span><span>7 / 20</span></div>
+</section>
+
+<!-- SLIDE 8: GAMES -->
+<section class="slide" data-title="Games that teach">
+  <div class="eyebrow">Play to learn</div>
+  <h2 class="rise">Every game uses real exam questions. Fun that actually prepares you.</h2>
+  <div class="grid g3 rise" style="--d:.15s;margin-top:14px;gap:12px;flex:1">
+    <div class="game-badge card" style="background:rgba(255,138,61,.07);border-color:rgba(255,138,61,.22)">
+      <div class="icon">🎡</div><h3>Daily Spin</h3>
+      <p>1 free spin. Earn a 2nd by relighting lamps. Win Points, cosmetics, Revision Shields. Odds shown openly.</p>
+      <div class="chip" style="margin-top:9px;font-size:10px;padding:2px 9px">Odd days</div>
+    </div>
+    <div class="game-badge card" style="background:rgba(242,179,61,.07);border-color:rgba(242,179,61,.22)">
+      <div class="icon">🎰</div><h3>Lucky Slot</h3>
+      <p>Symbols match? Answer 3 bonus questions. <b style="color:var(--gold)">Knowledge multiplies the prize</b> — luck opens the door, you decide.</p>
+      <div class="chip" style="margin-top:9px;font-size:10px;padding:2px 9px">Even days</div>
+    </div>
+    <div class="game-badge card" style="background:rgba(15,163,163,.07);border-color:rgba(15,163,163,.22)">
+      <div class="icon">🃏</div><h3>Clue Poker</h3>
+      <p>2–6 players. Hidden answer. Hint cards reveal clues — bluff, bet, and answer correctly to win.</p>
+      <div class="chip t" style="margin-top:9px;font-size:10px;padding:2px 9px">Wednesday nights</div>
+    </div>
+    <div class="game-badge card" style="background:rgba(47,168,102,.07);border-color:rgba(47,168,102,.22)">
+      <div class="icon">⚔️</div><h3>Squad Battle</h3>
+      <p>Your squad vs another. 10 topic zones, real questions. More flags = your squad wins.</p>
+      <div class="chip g" style="margin-top:9px;font-size:10px;padding:2px 9px">Twice a week</div>
+    </div>
+    <div class="game-badge card" style="background:rgba(94,79,162,.15);border-color:rgba(94,79,162,.3)">
+      <div class="icon">🎲</div><h3>District Quest</h3>
+      <p>A Monopoly-style board of Tamil Nadu's 38 districts. Claim them by answering geography, history, and schemes.</p>
+      <div class="chip w" style="margin-top:9px;font-size:10px;padding:2px 9px">Fri – Sun</div>
+    </div>
+    <div class="game-badge card" style="background:rgba(255,255,255,.03);border-color:rgba(255,255,255,.09)">
+      <div class="icon">🥊</div><h3>Confidence Duel</h3>
+      <p>1-vs-1, 7 questions. Mark Sure / Think so / Guessing. <b style="color:#fff">Wrong + Sure costs most.</b> Trains honest confidence.</p>
+      <div class="chip w" style="margin-top:9px;font-size:10px;padding:2px 9px">Every day</div>
+    </div>
+  </div>
+  <div class="card rise" style="--d:.5s;padding:10px 18px;margin-top:10px;display:flex;align-items:center;gap:16px">
+    <span style="font-size:18px">🔒</span>
+    <p class="sm"><b style="color:#fff">Money never touches a game.</b> No paid entries, no real-money prizes. Every game is free. Every reward is cosmetics or Points — never cash.</p>
+  </div>
+  <div class="foot"><span>HeyMey Games · All use real exam questions</span><span>8 / 20</span></div>
+</section>
+
+<!-- SLIDE 9: SQUAD -->
+<section class="slide" data-title="Squads — study together">
+  <div class="eyebrow">Community</div>
+  <h2 class="rise">Join a Squad. Study together. Win together.</h2>
+  <div class="body" style="gap:30px;margin-top:14px;align-items:flex-start">
+    <div style="flex:1;display:flex;flex-direction:column;gap:12px">
+      <div class="card gold-bg rise" style="--d:.1s;padding:18px 22px">
+        <h3 style="margin-bottom:10px">👥 What is a Squad?</h3>
+        <p class="sm" style="margin-bottom:10px">10–40 aspirants studying for the same exam. Search by exam, district, and study hours.</p>
+        <div style="display:flex;gap:7px;flex-wrap:wrap">
+          <span class="chip" style="font-size:10px;padding:2px 9px">Captain</span>
+          <span class="chip" style="font-size:10px;padding:2px 9px">Vice-Captain</span>
+          <span class="chip w" style="font-size:10px;padding:2px 9px">Senior Member</span>
+          <span class="chip w" style="font-size:10px;padding:2px 9px">Member</span>
+        </div>
+      </div>
+      <div class="card teal-bg rise" style="--d:.2s;padding:18px 22px">
+        <h3 style="margin-bottom:8px">🙋 Help Requests</h3>
+        <p class="sm">Post a doubt. Others answer. Helpful answers earn Points and reputation. <b style="color:#fff">Peer support, not peer pressure.</b></p>
+      </div>
+      <div class="card rise" style="--d:.3s;padding:18px 22px">
+        <h3 style="margin-bottom:8px">🎯 Squad Goal (monthly)</h3>
+        <p class="sm">A shared target — "relight 3,000 lamps together this month." Unlock squad banners and cosmetics when you hit it.</p>
+      </div>
+    </div>
+    <div style="flex:1;display:flex;flex-direction:column;gap:12px">
+      <div class="card rise" style="--d:.2s;padding:18px 22px">
+        <h3 style="margin-bottom:8px">⚔️ Squad Battle (twice a week)</h3>
+        <ul class="clean">
+          <li class="sm">Two squads of similar strength matched</li>
+          <li class="sm">10 topic zones from the shared syllabus</li>
+          <li class="sm">Each member gets 2 attempts — timed 5-question sets</li>
+          <li class="sm"><b style="color:#fff">3 correct = 1 flag · 4 = 2 flags · 5 = 3 flags</b></li>
+          <li class="sm">Most flags wins — Rewards: Points, squad XP, Trophies</li>
+        </ul>
+      </div>
+      <div class="card rise" style="--d:.35s;padding:18px 22px;background:rgba(255,255,255,.03)">
+        <h3 style="margin-bottom:8px">🔒 Privacy first</h3>
+        <ul class="clean">
+          <li class="sm">Captains see activity — <b style="color:#fff">never a member's private scores</b></li>
+          <li class="sm">Leaderboards: see top ranks + your own. <b style="color:#fff">Hide yourself anytime.</b></li>
+          <li class="sm">No phone numbers or links in squad chat</li>
+        </ul>
+      </div>
+      <div class="card gold-bg rise" style="--d:.45s;padding:12px 16px">
+        <p class="sm">🤝 On exam day, your squad sends <b style="color:var(--gold)">good-luck messages</b>. Supporters can record a personal voice message for the morning of the exam.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>HeyMey Squad System</span><span>9 / 20</span></div>
+</section>
+
+<!-- SLIDE 10: EXAM HALL + READINESS -->
+<section class="slide" data-title="Exam Hall &amp; Readiness Meter">
+  <div class="eyebrow">Serious prep tools</div>
+  <h2 class="rise">Full mock tests + an honest readiness report. No fake percentages.</h2>
+  <div class="body" style="gap:30px;margin-top:14px">
+    <div style="flex:1;display:flex;flex-direction:column;gap:12px">
+      <div class="card rise" style="--d:.1s;padding:18px 22px;background:rgba(226,69,60,.05);border-color:rgba(226,69,60,.18)">
+        <h3 style="margin-bottom:8px">🏛️ Exam Hall — real mocks</h3>
+        <ul class="clean">
+          <li class="sm"><b style="color:#fff">No game styling</b> — looks and feels like the real exam</li>
+          <li class="sm"><b style="color:#fff">OMR mode</b> (bubble sheet) for TNPSC-style pen-and-paper</li>
+          <li class="sm"><b style="color:#fff">CBT mode</b> for computer-based exams</li>
+          <li class="sm">Timer, question palette, mark for review</li>
+          <li class="sm">No sounds, no animations during mocks</li>
+        </ul>
+        <div style="margin-top:9px;display:flex;gap:7px;flex-wrap:wrap">
+          <span class="chip w" style="font-size:10px;padding:2px 9px">Free: 1/month + State Mock</span>
+          <span class="chip" style="font-size:10px;padding:2px 9px">Pro: Full series</span>
+        </div>
+      </div>
+      <div class="card rise" style="--d:.25s;padding:18px 22px;background:rgba(47,168,102,.05);border-color:rgba(47,168,102,.18)">
+        <h3 style="margin-bottom:7px">🗓️ State Mock Sunday — Free for everyone</h3>
+        <p class="sm">Every 1st and 3rd Sunday: one full mock for the whole state, same time, with a <b style="color:var(--green)">statewide rank</b>. Not one rupee to join.</p>
+      </div>
+    </div>
+    <div style="flex:1">
+      <div class="card gold-bg rise" style="--d:.15s;padding:18px 22px">
+        <h3 style="margin-bottom:10px">📊 Readiness Meter — four honest bars</h3>
+        <p class="sm" style="margin-bottom:12px">No single fake percentage. Four evidence bars:</p>
+        <div style="display:flex;flex-direction:column;gap:9px">
+          <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px"><span>Coverage</span><span style="color:var(--gold)">62%</span></div><div style="height:7px;background:rgba(255,255,255,.09);border-radius:5px;overflow:hidden"><div style="width:62%;height:100%;background:linear-gradient(90deg,var(--gold2),var(--gold3));border-radius:5px"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px"><span>Memory</span><span style="color:var(--teal)">48%</span></div><div style="height:7px;background:rgba(255,255,255,.09);border-radius:5px;overflow:hidden"><div style="width:48%;height:100%;background:linear-gradient(90deg,var(--teal),#0c7e7e);border-radius:5px"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px"><span>Exam Performance</span><span style="color:var(--orange)">55%</span></div><div style="height:7px;background:rgba(255,255,255,.09);border-radius:5px;overflow:hidden"><div style="width:55%;height:100%;background:linear-gradient(90deg,var(--orange),#c86820);border-radius:5px"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px"><span>Speed</span><span style="color:var(--green)">70%</span></div><div style="height:7px;background:rgba(255,255,255,.09);border-radius:5px;overflow:hidden"><div style="width:70%;height:100%;background:linear-gradient(90deg,var(--green),#1f7a4a);border-radius:5px"></div></div></div>
+        </div>
+        <div class="card" style="margin-top:12px;padding:9px 12px;background:rgba(0,0,0,.18);border-color:rgba(255,255,255,.09)">
+          <p class="sm">Honest label: <b style="color:var(--gold)">Building</b> — Making good progress. Keep going.</p>
+        </div>
+      </div>
+      <div class="card rise" style="--d:.4s;padding:14px 18px;margin-top:12px">
+        <p class="sm">✅ After every mock: <b style="color:#fff">Mistake Review</b> — why wrong, why correct, which lamp to relight. <b style="color:#fff">Retry Wrong Only</b> (Pro) saves time.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>HeyMey Exam Hall &amp; Readiness Meter</span><span>10 / 20</span></div>
+</section>
+
+<!-- SLIDE 11: EXAM CALENDAR -->
+<section class="slide" data-title="Exam calendar intelligence">
+  <div class="eyebrow">Always in sync</div>
+  <h2 class="rise">HeyMey changes with every stage of your exam — from notification to result.</h2>
+  <div class="tl-wrap rise" style="--d:.15s">
+    <div class="tl-node"><div class="tl-dot">1</div><h3>Notification</h3><div class="d">Released</div><div class="tl-box"><b>🚨 Notification Night</b>72-hour event: eligibility check, starter plan, themed rewards — within hours of the official notice.</div></div>
+    <div class="tl-node"><div class="tl-dot">2</div><h3>Applications</h3><div class="d">Open</div><div class="tl-box"><b>🗺️ Sprint Mode</b>Plan rebuilds around days left. HeyMey tells you what to study in what order.</div></div>
+    <div class="tl-node"><div class="tl-dot">3</div><h3>Exam Day</h3><div class="d">Near</div><div class="tl-box"><b>😌 Calm Mode</b>Light revision only. Sleep reminders. Hall-ticket checklist. Exam-centre tips. Games go quiet.</div></div>
+    <div class="tl-node"><div class="tl-dot">4</div><h3>Answer Key</h3><div class="d">Published</div><div class="tl-box"><b>🔑 Answer Key Day</b>Expected marks with negative marking. Objection window reminders. Statewide score spread.</div></div>
+    <div class="tl-node"><div class="tl-dot">5</div><h3>Results</h3><div class="d">Out</div><div class="tl-box"><b>🏁 What's next</b>Cleared → golden seal + alumni badge. Not cleared → Attempt Review + new plan, same map.</div></div>
+  </div>
+  <div class="card gold-bg rise" style="--d:.6s;margin-top:18px;padding:14px 22px;display:flex;align-items:center;gap:20px">
+    <span style="font-size:32px">📅</span>
+    <div><h3 style="font-size:15px;margin-bottom:3px">Exam Alerts — follow every exam, free</h3><p class="sm">HeyMey monitors official sites every 30–60 min. A human checks before publishing. You get an alert within hours — for TNPSC Group 4, Group 2, Police, Teachers, Banking, SSC, and more.</p></div>
+  </div>
+  <div class="foot"><span>HeyMey Exam Calendar Intelligence</span><span>11 / 20</span></div>
+</section>
+
+<!-- SLIDE 12: FREE VS PRO -->
+<section class="slide" data-title="Free vs HeyMey Pro">
+  <div class="eyebrow">Pricing</div>
+  <h2 class="rise">Serious preparation is free. Pro gives you full depth and saves time.</h2>
+  <div class="body" style="gap:24px;margin-top:12px;align-items:flex-start">
+    <div class="tbl-card rise" style="--d:.1s;flex:1.5">
+      <table>
+        <tr><th>Feature</th><th>Free</th><th style="color:var(--gold)">HeyMey Pro</th></tr>
+        <tr><td>Eligibility Checker &amp; Exam Alerts</td><td>✅ Full</td><td>✅ Full</td></tr>
+        <tr><td>My Plan + Today Card</td><td>✅</td><td>✅ + Life profiles</td></tr>
+        <tr><td>Lessons</td><td>First 2 per subject</td><td>✅ All topics</td></tr>
+        <tr><td>Practice questions</td><td>30/day</td><td>✅ Unlimited</td></tr>
+        <tr><td>PYQ Vault (past papers)</td><td>Last 2 years</td><td>✅ All years</td></tr>
+        <tr><td>Full mock tests</td><td>1/month + State Mock</td><td>✅ Full series + Custom Builder</td></tr>
+        <tr><td>Readiness Meter</td><td>2 bars</td><td>✅ Full evidence + trends</td></tr>
+        <tr><td>AI doubt help</td><td>3/month</td><td>✅ Up to 30/day</td></tr>
+        <tr><td>Offline downloads</td><td>Free content</td><td>✅ Everything</td></tr>
+        <tr><td style="color:var(--gold)">Games, Squad, Check-ins</td><td style="color:var(--gold)">✅ Same</td><td style="color:var(--gold)">✅ Same</td></tr>
+      </table>
+    </div>
+    <div style="flex:1;display:flex;flex-direction:column;gap:10px">
+      <div class="price-card card gold-bg rise" style="--d:.2s">
+        <div class="badge">BEST VALUE</div>
+        <div style="font-size:12px;color:rgba(255,255,255,.5)">Pro Yearly</div>
+        <div class="amount">₹999</div>
+        <div class="sub">≈ ₹83/month · GST included · Cancel anytime</div>
+      </div>
+      <div class="price-card card rise" style="--d:.28s">
+        <div style="font-size:12px;color:rgba(255,255,255,.5)">Pro Monthly</div>
+        <div class="amount" style="font-size:26px">₹149</div>
+        <div class="sub">Auto-renews · Cancel anytime</div>
+      </div>
+      <div class="price-card card rise" style="--d:.34s">
+        <div class="badge" style="background:var(--teal);color:#fff">LIMITED</div>
+        <div style="font-size:12px;color:rgba(255,255,255,.5)">Founding Pro Yearly</div>
+        <div class="amount" style="font-size:24px">₹699</div>
+        <div class="sub">First 30 days after launch · Price stays locked forever</div>
+      </div>
+      <div class="price-card card rise" style="--d:.4s">
+        <div style="font-size:12px;color:rgba(255,255,255,.5)">Exam Pass (one exam)</div>
+        <div class="amount" style="font-size:24px">₹399</div>
+        <div class="sub">All Pro features until 30 days after the exam</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>All prices include GST · No hidden charges · Cancel anytime · Games are always free</span><span>12 / 20</span></div>
+</section>
+
+<!-- SLIDE 13: BUSINESS MODEL -->
+<section class="slide" data-title="Business model">
+  <div class="eyebrow">Revenue</div>
+  <h2 class="rise">Multiple honest streams. Zero dark patterns. Zero fake urgency.</h2>
+  <div class="body" style="gap:28px;margin-top:12px">
+    <div style="flex:1.2">
+      <div class="grid g2 rise" style="--d:.15s;gap:12px">
+        <div class="card" style="padding:14px 18px"><div style="font-size:24px;margin-bottom:5px">📱</div><h3 style="font-size:14px">HeyMey Pro</h3><p class="sm">₹149/month or ₹999/year. Full depth for serious aspirants.</p></div>
+        <div class="card" style="padding:14px 18px"><div style="font-size:24px;margin-bottom:5px">🎟️</div><h3 style="font-size:14px">Exam Pass</h3><p class="sm">₹399 for one exam cycle. Pay for what you need, when you need it.</p></div>
+        <div class="card" style="padding:14px 18px"><div style="font-size:24px;margin-bottom:5px">🏫</div><h3 style="font-size:14px">Institution Licence</h3><p class="sm">₹15k–50k/year per batch. Coaching centres and colleges.</p></div>
+        <div class="card" style="padding:14px 18px"><div style="font-size:24px;margin-bottom:5px">✨</div><h3 style="font-size:14px">Sparks</h3><p class="sm">Premium cosmetics, creator notes. <b style="color:#fff">Never needed to study. Never touch a game.</b></p></div>
+        <div class="card" style="padding:14px 18px"><div style="font-size:24px;margin-bottom:5px">🧑‍🏫</div><h3 style="font-size:14px">Creator Content</h3><p class="sm">Vetted educators sell notes. 70% to creators, 30% to HeyMey. Phase 2.</p></div>
+        <div class="card" style="padding:14px 18px"><div style="font-size:24px;margin-bottom:5px">🎫</div><h3 style="font-size:14px">Season Pass</h3><p class="sm">₹99/season. Cosmetics only, fixed rewards listed upfront. No random boxes.</p></div>
+      </div>
+    </div>
+    <div style="flex:1;display:flex;flex-direction:column;gap:12px">
+      <div class="card rise" style="--d:.2s;padding:18px 22px;background:rgba(47,168,102,.07);border-color:rgba(47,168,102,.2)">
+        <h3 style="margin-bottom:8px;font-size:15px">✅ Always</h3>
+        <ul class="clean">
+          <li class="sm">Every price <b style="color:#fff">includes GST</b></li>
+          <li class="sm">Every paywall has a <b style="color:#fff">"Not now"</b> button</li>
+          <li class="sm">Cancel with <b style="color:#fff">a few taps</b></li>
+          <li class="sm">No offer more than <b style="color:#fff">once a day</b></li>
+          <li class="sm">Study <b style="color:#fff">never blocked</b> by a sale</li>
+        </ul>
+      </div>
+      <div class="card rise" style="--d:.35s;padding:18px 22px;background:rgba(226,69,60,.07);border-color:rgba(226,69,60,.2)">
+        <h3 style="margin-bottom:8px;font-size:15px">🚫 Never</h3>
+        <ul class="clean">
+          <li class="sm" style="color:rgba(255,255,255,.55)">Fake countdowns</li>
+          <li class="sm" style="color:rgba(255,255,255,.55)">Guilt-trip buttons</li>
+          <li class="sm" style="color:rgba(255,255,255,.55)">Fake social proof</li>
+          <li class="sm" style="color:rgba(255,255,255,.55)">Hidden auto-renew</li>
+          <li class="sm" style="color:rgba(255,255,255,.55)">Third-party ads. Ever.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>HeyMey follows India's Dark Patterns Guidelines 2023</span><span>13 / 20</span></div>
+</section>
+
+<!-- SLIDE 14: MARKET SIZE -->
+<section class="slide" data-title="Market size">
+  <div class="eyebrow">Market</div>
+  <h2 class="rise">14–20 lakh active aspirants. A clear path to reach them.</h2>
+  <div class="body" style="gap:36px;margin-top:14px;align-items:flex-start">
+    <div style="flex:1.2">
+      <div class="fun">
+        <div class="f f1 rise" style="--d:.1s"><span>Total market · State-exam digital prep / year</span><b>₹70–200 Cr</b></div>
+        <div class="f f2 rise" style="--d:.2s"><span>Serviceable · Group 4 + Group 2 buyers</span><b>≈ ₹15 Cr</b></div>
+        <div class="f f3 rise" style="--d:.3s"><span>Realistic Year 3 goal</span><b>₹1–2 Cr</b></div>
+      </div>
+      <div class="tbl-card rise" style="--d:.4s;margin-top:16px">
+        <table>
+          <tr><th>Data point</th><th>Number</th><th>Source</th></tr>
+          <tr><td>Active aspirant pool</td><td>14–20 lakh</td><td>Group 4 + Group 2 turnout</td></tr>
+          <tr><td>Typical yearly spend</td><td>₹500–1,000</td><td>Test-series pricing</td></tr>
+          <tr><td>Rural internet users</td><td>57% of 958M</td><td>IAMAI–Kantar 2025</td></tr>
+        </table>
+      </div>
+    </div>
+    <div style="flex:1;display:flex;flex-direction:column;gap:12px">
+      <div class="card gold-bg rise" style="--d:.2s;padding:18px 22px">
+        <h3 style="margin-bottom:8px">📈 Why now?</h3>
+        <ul class="clean">
+          <li class="sm">TNPSC posted <b style="color:#fff">6,500+ vacancies</b> in recent cycles — interest at an all-time high</li>
+          <li class="sm">Smartphones in rural Tamil Nadu are now <b style="color:#fff">everyday</b></li>
+          <li class="sm">UPI makes ₹149 payments frictionless even without a bank branch</li>
+          <li class="sm">No product combines gamification + honest readiness + Tamil Nadu specificity</li>
+        </ul>
+      </div>
+      <div class="card rise" style="--d:.35s;padding:18px 22px">
+        <h3 style="margin-bottom:8px">🗺️ How the market grows</h3>
+        <div style="display:flex;flex-direction:column;gap:6px">
+          <div class="chip w" style="display:inline-flex">→ Police (3,644+ constable &amp; 1,299 SI posts in 2025)</div>
+          <div class="chip w" style="display:inline-flex">→ Teacher eligibility (TET / TNTET)</div>
+          <div class="chip w" style="display:inline-flex">→ Banking (IBPS, SBI)</div>
+          <div class="chip w" style="display:inline-flex">→ SSC and Railway exams</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Sources: TNPSC press releases, IAMAI–Kantar 2025, TNUSRB 2025 · Estimates by HeyMey</span><span>14 / 20</span></div>
+</section>
+
+<!-- SLIDE 15: COMPETITION -->
+<section class="slide" data-title="How HeyMey compares">
+  <div class="eyebrow">Competitive position</div>
+  <h2 class="rise">Volume is easy to find. Honest readiness + games that teach — that's HeyMey.</h2>
+  <div class="tbl-card rise" style="--d:.1s;margin-top:12px">
+    <table class="mx">
+      <tr><th></th><th>Quiz apps</th><th>Test series</th><th>Coaching</th><th>Free groups</th><th class="me">HeyMey</th></tr>
+      <tr><td>Lots of practice questions</td><td><span class="d1"></span></td><td><span class="d1"></span></td><td><span class="d2"></span></td><td><span class="d2"></span></td><td class="me"><span class="d2"></span></td></tr>
+      <tr><td>Full mock tests</td><td><span class="d1"></span></td><td><span class="d1"></span></td><td><span class="d1"></span></td><td><span class="d3"></span></td><td class="me"><span class="d1"></span></td></tr>
+      <tr><td>Topic-level analysis (what to fix)</td><td><span class="d2"></span></td><td><span class="d2"></span></td><td><span class="d2"></span></td><td><span class="d3"></span></td><td class="me"><span class="d1"></span></td></tr>
+      <tr><td>Automatic spaced revision</td><td><span class="d3"></span></td><td><span class="d3"></span></td><td><span class="d3"></span></td><td><span class="d3"></span></td><td class="me"><span class="d1"></span></td></tr>
+      <tr><td>Honest readiness meter</td><td><span class="d3"></span></td><td><span class="d3"></span></td><td><span class="d3"></span></td><td><span class="d3"></span></td><td class="me"><span class="d1"></span></td></tr>
+      <tr><td>Games with real exam questions</td><td><span class="d3"></span></td><td><span class="d3"></span></td><td><span class="d3"></span></td><td><span class="d3"></span></td><td class="me"><span class="d1"></span></td></tr>
+      <tr><td>Squad + peer learning</td><td><span class="d3"></span></td><td><span class="d3"></span></td><td><span class="d2"></span></td><td><span class="d2"></span></td><td class="me"><span class="d1"></span></td></tr>
+      <tr><td>Price to start</td><td>Free–₹649</td><td>₹349–649</td><td>₹10,000+</td><td>₹0</td><td class="me" style="color:var(--gold);font-weight:800">Free</td></tr>
+    </table>
+  </div>
+  <div style="display:flex;gap:16px;margin-top:10px;align-items:center">
+    <div style="display:flex;gap:14px;font-size:12px;color:rgba(255,255,255,.5)">
+      <span><span class="d1" style="margin-right:4px"></span>Yes / common</span>
+      <span><span class="d2" style="margin-right:4px"></span>Partial</span>
+      <span><span class="d3" style="margin-right:4px"></span>Rarely seen</span>
+    </div>
+    <div class="card rise" style="--d:.3s;flex:1;padding:9px 16px;background:rgba(242,179,61,.07);border-color:rgba(242,179,61,.22)">
+      <p class="sm">📌 HeyMey is the <b style="color:var(--gold)">only product</b> combining gamified daily habits + honest readiness + free games with real exam questions — all in one free-to-start app.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Based on public listings and app store reviews</span><span>15 / 20</span></div>
+</section>
+
+<!-- SLIDE 16: TRUST & SAFETY -->
+<section class="slide" data-title="Trust, safety &amp; privacy">
+  <div class="eyebrow">Trust by design</div>
+  <h2 class="rise">Built to be safe, honest, and fair — for every aspirant.</h2>
+  <div class="body" style="gap:28px;margin-top:14px">
+    <div style="flex:1;display:flex;flex-direction:column;gap:10px">
+      <div class="card rise" style="--d:.1s;padding:13px 18px;border-left:5px solid var(--gold)"><h3 style="font-size:14px">✅ Verified content</h3><p class="sm">Every question checked against official sources. Errors fixed and logged publicly.</p></div>
+      <div class="card rise" style="--d:.2s;padding:13px 18px;border-left:5px solid var(--teal)"><h3 style="font-size:14px">🔒 Data protection</h3><p class="sm">Built for India's DPDP Act. Data in India, encrypted. Card details never reach HeyMey. Nothing pre-ticked.</p></div>
+      <div class="card rise" style="--d:.3s;padding:13px 18px;border-left:5px solid var(--orange)"><h3 style="font-size:14px">🛡️ Safe for all ages</h3><p class="sm">18+ age gate. Games sleep 12 AM–5 AM. Playtime reminder after 1 hour of games.</p></div>
+      <div class="card rise" style="--d:.4s;padding:13px 18px;border-left:5px solid var(--green)"><h3 style="font-size:14px">🎯 No misleading claims</h3><p class="sm">HeyMey never promises selection. Every eligibility result links to the official notification: "Always confirm with the official notification."</p></div>
+      <div class="card rise" style="--d:.5s;padding:13px 18px;border-left:5px solid #5e4fa2"><h3 style="font-size:14px">🤝 Real human support</h3><p class="sm">First reply within 24 hours. Payment issues within 4 hours. Every ticket tracked.</p></div>
+    </div>
+    <div style="flex:1;display:flex;flex-direction:column;gap:12px">
+      <div class="card gold-bg rise" style="--d:.2s;padding:20px 24px">
+        <div class="eyebrow" style="margin-bottom:8px">Why "Mey"</div>
+        <div class="ta" style="font-size:38px;font-weight:600;color:#fff;margin-bottom:7px">மெய்</div>
+        <p class="sm" style="margin-bottom:12px">"Truth", "the real thing". In Tamil grammar, <i>mey</i> is also the body that gives breath its shape.</p>
+        <div class="ta" style="font-size:15px;line-height:1.7;color:rgba(255,255,255,.75);border-left:3px solid var(--gold);padding-left:12px;margin-bottom:7px">எப்பொருள் யார்யார்வாய்க் கேட்பினும்<br>அப்பொருள் மெய்ப்பொருள் காண்ப தறிவு.</div>
+        <p class="sm" style="color:rgba(255,255,255,.5)">Thirukkural 423: Whoever says what — wisdom is seeing the true substance of it. HeyMey is built on this idea.</p>
+      </div>
+      <div class="card rise" style="--d:.45s;padding:14px 18px">
+        <h3 style="font-size:14px;margin-bottom:7px">🌟 First Lamp badge</h3>
+        <p class="sm">Every aspirant who joins during the launch period gets a permanent <b style="color:var(--gold)">First Lamp badge</b> — a mark of being among the first to believe in honest preparation.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>HeyMey · Built on truth (மெய்)</span><span>16 / 20</span></div>
+</section>
+
+<!-- SLIDE 17: FINANCIAL OUTLOOK -->
+<section class="slide" data-title="Financial outlook">
+  <div class="eyebrow">Business numbers</div>
+  <h2 class="rise">Profitable from Month 1. Honest scenarios, not hockey sticks.</h2>
+  <div class="body" style="gap:36px;margin-top:12px">
+    <div style="flex:1.1">
+      <h3 style="font-size:14px;color:rgba(255,255,255,.5);margin-bottom:12px">Annual run-rate target — end of Year 1</h3>
+      <div class="bars">
+        <div class="bar s"><div class="v">₹1 L</div><i style="height:4px"></i></div>
+        <div class="bar b"><div class="v">₹11 L</div><i style="height:34px"></i></div>
+        <div class="bar a"><div class="v">₹40 L</div><i style="height:105px"></i></div>
+        <div class="bar goal"><div class="v">₹1 Cr</div><i style="height:218px"></i></div>
+      </div>
+      <div class="bl">
+        <div>Conservative<br><span style="color:rgba(255,255,255,.3)">Month 12</span></div>
+        <div><b style="color:#fff">Base</b><br><span style="color:rgba(255,255,255,.3)">Month 12</span></div>
+        <div>Ambitious<br><span style="color:rgba(255,255,255,.3)">Month 12</span></div>
+        <div><b style="color:var(--gold)">Goal</b><br><span style="color:rgba(255,255,255,.3)">Year 3</span></div>
+      </div>
+    </div>
+    <div style="flex:1;display:flex;flex-direction:column;gap:12px">
+      <div class="tbl-card rise" style="--d:.1s">
+        <table>
+          <tr><th>Month 1 target</th><th>Units</th><th>Net ₹</th></tr>
+          <tr><td>Founding Yearly (₹699)</td><td>1,200</td><td>6,03,600</td></tr>
+          <tr><td>Pro Monthly (₹149)</td><td>1,000</td><td>1,07,000</td></tr>
+          <tr><td>Exam Pass (₹399)</td><td>500</td><td>1,43,500</td></tr>
+          <tr><td>Institution licences</td><td>5 × ₹15k</td><td>75,000</td></tr>
+          <tr><td style="color:var(--gold)"><b>Total Month 1</b></td><td></td><td style="color:var(--gold);font-weight:700">≈ ₹9.65 lakh</td></tr>
+        </table>
+      </div>
+      <div class="card gold-bg rise" style="--d:.25s;padding:14px 18px">
+        <p class="sm"><b style="color:#fff">Break-even:</b> 490 Founding Yearly buyers, or 2,310 Pro Monthly. <b style="color:var(--gold)">30% of the target is still profitable.</b></p>
+      </div>
+      <div class="card rise" style="--d:.35s;padding:12px 16px">
+        <p class="sm">💡 Monthly costs ≈ ₹2.39 lakh — free-tier hosting at launch (Supabase, Cloudflare, one free VM), email, AI, content reviewers, marketing. <!-- changed 2026-11-01, D-2026-11-01-01 (was ≈ ₹2.47 lakh, one server) --> <b style="color:#fff">No investor money needed to start.</b></p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>All figures are targets under stated assumptions, not results</span><span>17 / 20</span></div>
+</section>
+
+<!-- SLIDE 18: ROADMAP -->
+<section class="slide" data-title="Roadmap">
+  <div class="eyebrow">What's next</div>
+  <h2 class="rise">From closed beta to Tamil Nadu's best exam-prep app — one gate at a time.</h2>
+  <div class="gantt rise" style="--d:.15s;margin-top:12px">
+    <div></div><div class="h">Q4 '26</div><div class="h">Q1 '27</div><div class="h">Q2 '27</div><div class="h">Q3 '27</div><div class="h">Q4 '27</div><div class="h">2028</div>
+    <div class="lab">Closed beta (50–100 aspirants)</div><div style="grid-column:2/4" class="bar2 t">Beta launch → user feedback</div><div style="grid-column:4/8"></div>
+    <div class="lab">Android app on Play Store</div><div style="grid-column:3/5" class="bar2">Closed testing → Public release</div><div style="grid-column:5/8"></div>
+    <div class="lab">Pro subscription launch</div><div style="grid-column:3/5" class="bar2">Pricing test → Go live</div><div style="grid-column:5/8"></div>
+    <div class="lab">Answer Key toolkit</div><div style="grid-column:3/5" class="bar2 t">With next TNPSC cycle</div><div style="grid-column:5/8"></div>
+    <div class="lab">Institution pilots → contracts</div><div style="grid-column:3/6" class="bar2 i">Free pilots → Paid licences</div><div style="grid-column:6/8"></div>
+    <div class="lab">Creator marketplace</div><div style="grid-column:5/7" class="bar2 g">Invite-only educators</div><div style="grid-column:7/8"></div>
+    <div class="lab">Police / Teachers · iOS</div><div style="grid-column:6/8" class="bar2 g">Expand exam coverage</div>
+  </div>
+  <div class="card rise" style="--d:.5s;margin-top:14px;padding:12px 20px;background:rgba(255,255,255,.03);border-color:var(--border)">
+    <div style="display:flex;gap:20px;flex-wrap:wrap;align-items:center">
+      <b style="color:#fff;font-size:13px">Beta success gates:</b>
+      <span class="chip g" style="font-size:10px">Day-7 retention ≥ 25%</span>
+      <span class="chip t" style="font-size:10px">≥ 30% finish 3 challenge days in Week 1</span>
+      <span class="chip" style="font-size:10px">~5% pay within 4 weeks</span>
+      <span class="chip w" style="font-size:10px">"Very disappointed if gone" ≥ 40%</span>
+    </div>
+  </div>
+  <div class="foot"><span>Plan gated by beta results · Result Day toolkit follows the next TNPSC cycle</span><span>18 / 20</span></div>
+</section>
+
+<!-- SLIDE 19: WHY NOW -->
+<section class="slide" data-title="Why now, why HeyMey">
+  <div class="eyebrow">The case</div>
+  <h2 class="rise">This moment in Tamil Nadu is the right time. HeyMey is built for exactly this.</h2>
+  <div class="body" style="gap:28px;margin-top:14px;align-items:flex-start">
+    <div style="flex:1;display:flex;flex-direction:column;gap:10px">
+      <h3 class="rise" style="--d:.1s;font-size:15px;color:rgba(255,255,255,.5)">Why now</h3>
+      <div class="card rise" style="--d:.15s;padding:12px 16px"><div style="display:flex;gap:10px;align-items:flex-start"><span style="font-size:22px">📱</span><div><h3 style="font-size:13px">Smartphones are everywhere</h3><p class="sm">Mid-range Android and 4G have reached every Tier-2 and Tier-3 town in Tamil Nadu.</p></div></div></div>
+      <div class="card rise" style="--d:.2s;padding:12px 16px"><div style="display:flex;gap:10px;align-items:flex-start"><span style="font-size:22px">📋</span><div><h3 style="font-size:13px">TNPSC cycle timing</h3><p class="sm">Launching 3–6 weeks before a notification catches aspirants at peak intent.</p></div></div></div>
+      <div class="card rise" style="--d:.25s;padding:12px 16px"><div style="display:flex;gap:10px;align-items:flex-start"><span style="font-size:22px">🏆</span><div><h3 style="font-size:13px">The gap is proven</h3><p class="sm">No existing product combines gamification, honest readiness, and Tamil Nadu specificity.</p></div></div></div>
+      <div class="card rise" style="--d:.3s;padding:12px 16px"><div style="display:flex;gap:10px;align-items:flex-start"><span style="font-size:22px">💡</span><div><h3 style="font-size:13px">AI makes personalisation affordable</h3><p class="sm">Doubts explained instantly, plans rebuilt automatically — all at ₹2/user/month in AI costs.</p></div></div></div>
+    </div>
+    <div style="flex:1;display:flex;flex-direction:column;gap:10px">
+      <h3 class="rise" style="--d:.15s;font-size:15px;color:rgba(255,255,255,.5)">Why HeyMey</h3>
+      <div class="card gold-bg rise" style="--d:.2s;padding:18px 22px">
+        <ul class="clean">
+          <li><b style="color:#fff">Built around the exam</b> — Study Map, Career Ladder, Exam Hall, Exam Alerts are all designed for the TNPSC experience</li>
+          <li><b style="color:#fff">Games that teach</b> — not distractions, but habits that build real knowledge</li>
+          <li><b style="color:#fff">Honest by design</b> — no fake scores, no fake urgency, no dark patterns</li>
+          <li><b style="color:#fff">Profitable from Month 1</b> — break-even at 490 yearly subscribers</li>
+          <li><b style="color:#fff">Lean by design</b> — free and starter hosting tiers until revenue, open-source stack, minimal fixed costs <!-- changed 2026-11-01, D-2026-11-01-01 (was: one server) --></li>
+        </ul>
+      </div>
+      <div class="card rise" style="--d:.4s;padding:18px 22px">
+        <h3 style="font-size:14px;margin-bottom:8px">🤝 What we need partners for</h3>
+        <ul class="clean">
+          <li class="sm">Reach aspirants via study channels, Telegram groups, YouTube</li>
+          <li class="sm">Institution partnerships — coaching centres, colleges, free pilots</li>
+          <li class="sm">Content creators who make honest videos about exam preparation</li>
+          <li class="sm">Anyone who believes Tamil Nadu aspirants deserve a better tool</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>HeyMey · The right product at the right time</span><span>19 / 20</span></div>
+</section>
+
+<!-- SLIDE 20: CLOSE / CTA -->
+<section class="slide s-title" data-title="Let's connect">
+  <div style="position:absolute;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(242,179,61,.09),transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none"></div>
+  <div style="text-align:center;width:100%;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center">
+    <div class="rise" style="--d:.1s;margin-bottom:14px">
+      <svg width="82" height="100" viewBox="0 0 100 122" fill="none">
+        <path d="M50 6C55 28 90 48 90 82c0 24-18 40-40 40S10 106 10 82C10 52 40 36 50 6Z" fill="url(#g2)"/>
+        <path d="M50 46C54 62 72 72 72 90c0 12-10 20-22 20S28 102 28 90C28 76 44 68 50 46Z" fill="#FCD38A" opacity=".6"/>
+        <ellipse cx="38" cy="88" rx="6" ry="7" fill="#0F1230"/>
+        <ellipse cx="62" cy="88" rx="6" ry="7" fill="#0F1230"/>
+        <circle cx="40" cy="85.5" r="2" fill="#fff"/>
+        <circle cx="64" cy="85.5" r="2" fill="#fff"/>
+        <defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6D27A"/><stop offset="1" stop-color="#C8963E"/></linearGradient></defs>
+      </svg>
+    </div>
+    <div class="big rise" style="--d:.2s;font-size:80px">Hey<span style="-webkit-text-fill-color:var(--gold)">Mey</span></div>
+    <div class="rise" style="--d:.3s;font-size:20px;color:rgba(255,255,255,.6);margin:12px 0 24px;max-width:600px;line-height:1.5">
+      Light your first lamp today.<br>Join the aspirants preparing the smart, honest way.
+    </div>
+    <div class="grid g3 rise" style="--d:.4s;gap:18px;max-width:720px;width:100%;margin-bottom:24px">
+      <div class="card gold-bg" style="padding:16px 20px;text-align:center">
+        <div style="font-size:28px;margin-bottom:5px">📱</div>
+        <h3 style="font-size:14px">Try the App</h3>
+        <p class="sm">Free to download. Light your first lamp in 2 minutes.</p>
+        <div class="chip" style="margin-top:9px;font-size:10px;padding:2px 10px">heymey.app</div>
+      </div>
+      <div class="card" style="padding:16px 20px;text-align:center;background:rgba(15,163,163,.07);border-color:rgba(15,163,163,.22)">
+        <div style="font-size:28px;margin-bottom:5px">🤝</div>
+        <h3 style="font-size:14px">Partner with Us</h3>
+        <p class="sm">Institution licences, creator partnerships, distribution.</p>
+        <div class="chip t" style="margin-top:9px;font-size:10px;padding:2px 10px">hello@heymey.app</div>
+      </div>
+      <div class="card" style="padding:16px 20px;text-align:center;background:rgba(255,255,255,.03)">
+        <div style="font-size:28px;margin-bottom:5px">📣</div>
+        <h3 style="font-size:14px">Spread the Word</h3>
+        <p class="sm">Know a Tamil Nadu aspirant? Share HeyMey — honest prep should be free to try.</p>
+        <div class="chip w" style="margin-top:9px;font-size:10px;padding:2px 10px">@heymeyapp</div>
+      </div>
+    </div>
+    <div class="rise" style="--d:.55s;display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
+      <span class="chip">🏆 14–20 lakh aspirants</span>
+      <span class="chip t">✅ Free to start</span>
+      <span class="chip g">🎮 Games that teach</span>
+      <span class="chip w">🔒 Zero dark patterns</span>
+      <span class="chip">💡 Built on truth (மெய்)</span>
+    </div>
+  </div>
+  <div class="foot"><span>HeyMey Technologies · heymey.app · hello@heymey.app</span><span>20 / 20</span></div>
+</section>
+
+</div>
+</div>
+</div>
+
+<div class="controls">
+  <button id="menuBtn" title="Menu" aria-label="Open slides menu">☰</button>
+  <button id="prevBtn" aria-label="Previous">←</button>
+  <span class="counter"><span id="cur">1</span> / <span id="tot">20</span></span>
+  <button id="nextBtn" aria-label="Next">→</button>
+  <span class="hint">Arrow keys or swipe</span>
+</div>
+
+<script>
+(function(){
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const track = document.getElementById('track');
+  const prog = document.getElementById('prog');
+  const cur = document.getElementById('cur');
+  const agenda = document.getElementById('agenda');
+  const menuBtn = document.getElementById('menuBtn');
+  let idx = 0;
+  const n = slides.length;
+  document.getElementById('tot').textContent = n;
+  slides.forEach((s,i)=>{
+    const a = document.createElement('a');
+    a.innerHTML = '<span>'+(i+1)+'</span>'+s.dataset.title;
+    a.onclick=()=>{go(i);agenda.classList.remove('open');};
+    agenda.appendChild(a);
+  });
+  const agLinks = agenda.querySelectorAll('a');
+  const stage = document.getElementById('stage');
+  function resize(){
+    const vw = document.getElementById('vp').clientWidth;
+    const vh = document.getElementById('vp').clientHeight;
+    const s = Math.min(vw/1280, vh/720);
+    stage.style.transform = 'scale('+s+')';
+  }
+  window.addEventListener('resize',resize); resize();
+  function go(i){
+    idx = Math.max(0,Math.min(n-1,i));
+    track.style.transform = 'translateX(-'+(idx*1280)+'px)';
+    slides.forEach((s,j)=>s.classList.toggle('active',j===idx));
+    cur.textContent = idx+1;
+    prog.style.width = ((idx/(n-1))*100)+'%';
+    agLinks.forEach((a,j)=>a.classList.toggle('cur',j===idx));
+  }
+  document.getElementById('prevBtn').onclick=()=>go(idx-1);
+  document.getElementById('nextBtn').onclick=()=>go(idx+1);
+  menuBtn.onclick=()=>agenda.classList.toggle('open');
+  document.addEventListener('keydown',e=>{
+    if(e.key==='ArrowRight'||e.key==='ArrowDown'||e.key===' ')go(idx+1);
+    if(e.key==='ArrowLeft'||e.key==='ArrowUp')go(idx-1);
+    if(e.key==='Escape')agenda.classList.remove('open');
+  });
+  let tx=0;
+  stage.addEventListener('touchstart',e=>{tx=e.touches[0].clientX;});
+  stage.addEventListener('touchend',e=>{
+    const dx=e.changedTouches[0].clientX-tx;
+    if(Math.abs(dx)>50)go(dx<0?idx+1:idx-1);
+  });
+  document.addEventListener('click',e=>{
+    if(!agenda.contains(e.target)&&e.target!==menuBtn)agenda.classList.remove('open');
+  });
+  go(0);
+})();
+</script>
+</body>
+</html>

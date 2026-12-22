@@ -1,0 +1,393 @@
+# r29-ca-inter: official syllabus, one subject per paper (or per shared topic block). Built by scripts/content/build-syllabus-r29.mjs; edit the data modules, not this file.
+# Every subject is its own verifiable unit with source_url, source_title and retrieved_at. Draft until a reviewer checks it against the official document.
+# Subject names: '<Level> · Group <N> · Paper <N> <Title>' (see content/syllabus/README-r29.md). Topic ids are stable hashes of the topic code.
+exam:
+  code: ca-inter
+  official_syllabus_url: https://www.icai.org/post/syllabus-nset-intermediate
+review_status: in_review
+
+subjects:
+  - code: r29-ca-int-g1-p1
+    name: "CA Inter · Group 1 · Paper 1 Advanced Accounting"
+    exam: ca-inter
+    level: core
+    source_url: "https://resource.cdn.icai.org/92175bos-aps5086-int-p1.pdf"
+    source_title: "ICAI Prospectus, new scheme of education and training: Intermediate Course Paper 1 Advanced Accounting (100 marks)"
+    retrieved_at: "2026-12-04T05:05:47Z"
+    sources:
+      - url: "https://resource.cdn.icai.org/92175bos-aps5086-int-p1.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Intermediate Course Paper 1 Advanced Accounting (100 marks)"
+        retrieved_at: "2026-12-04T05:05:47Z"
+    topics:
+      - id: 8feebeff-1b64-781d-84ab-c9a90f8fb5bf
+        code: r29-ca-int-g1-p1.c01-process-of-formulation-of-accounting-standards-ind-a
+        name: "Chapter 1 · Process of Formulation of Accounting Standards, Ind AS and IFRS; Convergence versus Adoption; Carve-outs"
+        level: core
+        source: "https://resource.cdn.icai.org/92175bos-aps5086-int-p1.pdf"
+      - id: b258adb5-f731-78ef-87dc-7c0b5a76271c
+        code: r29-ca-int-g1-p1.c02-framework-for-preparation-and-presentation-of-financ
+        name: "Chapter 2 · Framework for Preparation and Presentation of Financial Statements"
+        level: core
+        source: "https://resource.cdn.icai.org/92175bos-aps5086-int-p1.pdf"
+      - id: ccad611b-6852-7d0a-8408-ec138abb0f80
+        code: r29-ca-int-g1-p1.c03-applicability-and-application-of-accounting-standard
+        name: "Chapter 3 · Applicability and Application of Accounting Standards (AS 1 to AS 29)"
+        level: core
+        source: "https://resource.cdn.icai.org/92175bos-aps5086-int-p1.pdf"
+      - id: 38a81d6b-a1e8-7f04-81cb-a5f8c28b6603
+        code: r29-ca-int-g1-p1.c04-company-accounts
+        name: "Chapter 4 · Company Accounts"
+        level: core
+        source: "https://resource.cdn.icai.org/92175bos-aps5086-int-p1.pdf"
+      - id: 15f54f6b-b550-7076-8641-699ac2729ef5
+        code: r29-ca-int-g1-p1.c05-accounting-for-branches-including-foreign-branches
+        name: "Chapter 5 · Accounting for Branches including Foreign Branches"
+        level: core
+        source: "https://resource.cdn.icai.org/92175bos-aps5086-int-p1.pdf"
+
+  - code: r29-ca-int-g1-p2
+    name: "CA Inter · Group 1 · Paper 2 Corporate and Other Laws"
+    exam: ca-inter
+    level: core
+    source_url: "https://resource.cdn.icai.org/92176bos-aps5086-int-p2.pdf"
+    source_title: "ICAI Prospectus, new scheme of education and training: Intermediate Course Paper 2 Corporate and Other Laws (100 marks)"
+    retrieved_at: "2026-12-04T05:05:50Z"
+    sources:
+      - url: "https://resource.cdn.icai.org/92176bos-aps5086-int-p2.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Intermediate Course Paper 2 Corporate and Other Laws (100 marks)"
+        retrieved_at: "2026-12-04T05:05:50Z"
+    topics:
+      - id: ffe30656-b180-7a9f-812e-c9c4050d9afb
+        code: r29-ca-int-g1-p2.c01-preliminary
+        name: "Part I Company Law and LLP Law · Companies Act, 2013 · Chapter 1 · Preliminary"
+        level: core
+        source: "https://resource.cdn.icai.org/92176bos-aps5086-int-p2.pdf"
+      - id: e06c3ae0-6a9e-7c50-8020-5a8e17359979
+        code: r29-ca-int-g1-p2.c02-incorporation-of-company-and-matters-incidental-ther
+        name: "Part I Company Law and LLP Law · Companies Act, 2013 · Chapter 2 · Incorporation of Company and Matters Incidental thereto"
+        level: core
+        source: "https://resource.cdn.icai.org/92176bos-aps5086-int-p2.pdf"
+      - id: 236715d0-4e3f-7429-8808-1afa6c86855b
+        code: r29-ca-int-g1-p2.c03-prospectus-and-allotment-of-securities
+        name: "Part I Company Law and LLP Law · Companies Act, 2013 · Chapter 3 · Prospectus and Allotment of Securities"
+        level: core
+        source: "https://resource.cdn.icai.org/92176bos-aps5086-int-p2.pdf"
+      - id: 182d4950-5c9f-7a2e-8165-ef32055c3d17
+        code: r29-ca-int-g1-p2.c04-share-capital-and-debentures
+        name: "Part I Company Law and LLP Law · Companies Act, 2013 · Chapter 4 · Share Capital and Debentures"
+        level: core
+        source: "https://resource.cdn.icai.org/92176bos-aps5086-int-p2.pdf"
+      - id: a998c16d-36ab-7bba-8d43-0a863d2a09a5
+        code: r29-ca-int-g1-p2.c05-acceptance-of-deposits-by-companies
+        name: "Part I Company Law and LLP Law · Companies Act, 2013 · Chapter 5 · Acceptance of Deposits by Companies"
+        level: core
+        source: "https://resource.cdn.icai.org/92176bos-aps5086-int-p2.pdf"
+      - id: 04a3b642-8b5c-7a79-8a90-48f8df0058cc
+        code: r29-ca-int-g1-p2.c06-registration-of-charges
+        name: "Part I Company Law and LLP Law · Companies Act, 2013 · Chapter 6 · Registration of Charges"
+        level: core
+        source: "https://resource.cdn.icai.org/92176bos-aps5086-int-p2.pdf"
+      - id: ed693240-0903-738c-87e4-6ae6640fd0ea
+        code: r29-ca-int-g1-p2.c07-management-and-administration
+        name: "Part I Company Law and LLP Law · Companies Act, 2013 · Chapter 7 · Management and Administration"
+        level: core
+        source: "https://resource.cdn.icai.org/92176bos-aps5086-int-p2.pdf"
+      - id: 4ed395a3-ff9f-7ffb-8d9a-fca7dbc71a65
+        code: r29-ca-int-g1-p2.c08-declaration-and-payment-of-dividend
+        name: "Part I Company Law and LLP Law · Companies Act, 2013 · Chapter 8 · Declaration and Payment of Dividend"
+        level: core
+        source: "https://resource.cdn.icai.org/92176bos-aps5086-int-p2.pdf"
+      - id: 363fa818-3493-76b9-8017-cf9f72369775
+        code: r29-ca-int-g1-p2.c09-accounts-of-companies
+        name: "Part I Company Law and LLP Law · Companies Act, 2013 · Chapter 9 · Accounts of Companies"
+        level: core
+        source: "https://resource.cdn.icai.org/92176bos-aps5086-int-p2.pdf"
+      - id: e07440a5-f159-719e-8b1f-dc976ee072bc
+        code: r29-ca-int-g1-p2.c10-audit-and-auditors
+        name: "Part I Company Law and LLP Law · Companies Act, 2013 · Chapter 10 · Audit and Auditors"
+        level: core
+        source: "https://resource.cdn.icai.org/92176bos-aps5086-int-p2.pdf"
+      - id: 7045df75-3acd-768d-8956-552946b9cf88
+        code: r29-ca-int-g1-p2.c11-companies-incorporated-outside-india
+        name: "Part I Company Law and LLP Law · Companies Act, 2013 · Chapter 11 · Companies Incorporated Outside India"
+        level: core
+        source: "https://resource.cdn.icai.org/92176bos-aps5086-int-p2.pdf"
+      - id: 79c6af28-8e29-72c9-8f57-4fc8ff599cf6
+        code: r29-ca-int-g1-p2.the-limited-liability-partnership-act-2008
+        name: "Part I Company Law and LLP Law · The Limited Liability Partnership Act, 2008"
+        level: core
+        source: "https://resource.cdn.icai.org/92176bos-aps5086-int-p2.pdf"
+      - id: 90914bf2-9c22-7cfa-88aa-7a48288958f3
+        code: r29-ca-int-g1-p2.the-general-clauses-act-1897
+        name: "Part II Other Laws · The General Clauses Act, 1897"
+        level: core
+        source: "https://resource.cdn.icai.org/92176bos-aps5086-int-p2.pdf"
+      - id: 17bce64d-16a6-7581-8133-337bcc4d64fa
+        code: r29-ca-int-g1-p2.interpretation-of-statutes
+        name: "Part II Other Laws · Interpretation of Statutes"
+        level: core
+        source: "https://resource.cdn.icai.org/92176bos-aps5086-int-p2.pdf"
+      - id: de94f3b6-97be-7492-8656-9f128f01a4cf
+        code: r29-ca-int-g1-p2.the-foreign-exchange-management-act-1999
+        name: "Part II Other Laws · The Foreign Exchange Management Act, 1999"
+        level: core
+        source: "https://resource.cdn.icai.org/92176bos-aps5086-int-p2.pdf"
+
+  - code: r29-ca-int-g1-p3
+    name: "CA Inter · Group 1 · Paper 3 Taxation"
+    exam: ca-inter
+    level: core
+    source_url: "https://resource.cdn.icai.org/92177bos-aps5086-int-p3a.pdf"
+    source_title: "ICAI Prospectus, new scheme of education and training: Intermediate Course Paper 3 Section A Income-tax Law (50 marks)"
+    retrieved_at: "2026-12-04T05:05:54Z"
+    sources:
+      - url: "https://resource.cdn.icai.org/92177bos-aps5086-int-p3a.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Intermediate Course Paper 3 Section A Income-tax Law (50 marks)"
+        retrieved_at: "2026-12-04T05:05:54Z"
+      - url: "https://resource.cdn.icai.org/92178bos-aps5086-int-p3b.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Intermediate Course Paper 3 Section B Goods and Services Tax (50 marks)"
+        retrieved_at: "2026-12-04T05:05:57Z"
+    topics:
+      - id: c398df87-227f-7851-8333-e242a67b50c9
+        code: r29-ca-int-g1-p3.c01-basic-concepts-of-income-tax-law
+        name: "Section A Income-tax Law · Chapter 1 · Basic Concepts of Income-tax Law"
+        level: core
+        source: "https://resource.cdn.icai.org/92177bos-aps5086-int-p3a.pdf"
+      - id: 0617b5ba-e5a3-7cd6-88d6-acfb6c625ae0
+        code: r29-ca-int-g1-p3.c02-residential-status-and-scope-of-total-income
+        name: "Section A Income-tax Law · Chapter 2 · Residential Status and Scope of Total Income"
+        level: core
+        source: "https://resource.cdn.icai.org/92177bos-aps5086-int-p3a.pdf"
+      - id: 9899911a-470b-74b6-8350-c8c5efd86af1
+        code: r29-ca-int-g1-p3.c03-heads-of-income-and-computation-under-each-head
+        name: "Section A Income-tax Law · Chapter 3 · Heads of Income and Computation under Each Head"
+        level: core
+        source: "https://resource.cdn.icai.org/92177bos-aps5086-int-p3a.pdf"
+      - id: 644a2f67-6168-70b0-89e6-ccd4444d0e6d
+        code: r29-ca-int-g1-p3.c04-clubbing-of-income-set-off-and-carry-forward-of-loss
+        name: "Section A Income-tax Law · Chapter 4 · Clubbing of Income, Set-off and Carry Forward of Losses, Deductions from Gross Total Income"
+        level: core
+        source: "https://resource.cdn.icai.org/92177bos-aps5086-int-p3a.pdf"
+      - id: 1af6a228-3da7-7e64-86ee-3c4a402097b3
+        code: r29-ca-int-g1-p3.c05-advance-tax-tax-deduction-at-source-and-tax-collecti
+        name: "Section A Income-tax Law · Chapter 5 · Advance Tax, Tax Deduction at Source and Tax Collection at Source"
+        level: core
+        source: "https://resource.cdn.icai.org/92177bos-aps5086-int-p3a.pdf"
+      - id: 58ec7a01-14d2-7646-89df-cd20793f9231
+        code: r29-ca-int-g1-p3.c06-provisions-for-filing-return-of-income-and-self-asse
+        name: "Section A Income-tax Law · Chapter 6 · Provisions for Filing Return of Income and Self-assessment"
+        level: core
+        source: "https://resource.cdn.icai.org/92177bos-aps5086-int-p3a.pdf"
+      - id: bba70933-3272-75fc-8e35-0b5e485c16c6
+        code: r29-ca-int-g1-p3.c07-computation-of-total-income-and-tax-of-an-individual
+        name: "Section A Income-tax Law · Chapter 7 · Computation of Total Income and Tax of an Individual under the Alternative Tax Regimes"
+        level: core
+        source: "https://resource.cdn.icai.org/92177bos-aps5086-int-p3a.pdf"
+      - id: 9b562524-359e-7ca3-8e31-d88bf0b8619d
+        code: r29-ca-int-g1-p3.c01-gst-laws-an-introduction-including-constitutional-as
+        name: "Section B Goods and Services Tax · Chapter 1 · GST Laws: An Introduction including Constitutional Aspects"
+        level: core
+        source: "https://resource.cdn.icai.org/92177bos-aps5086-int-p3a.pdf"
+      - id: c9851d6e-bd59-7cfd-8a79-53dfe7e76a6d
+        code: r29-ca-int-g1-p3.c02-levy-and-collection-of-cgst-and-igst
+        name: "Section B Goods and Services Tax · Chapter 2 · Levy and Collection of CGST and IGST"
+        level: core
+        source: "https://resource.cdn.icai.org/92177bos-aps5086-int-p3a.pdf"
+      - id: b9960339-115c-7bc7-8e2a-e11c3760d40d
+        code: r29-ca-int-g1-p3.c03-basic-concepts-classification-place-time-and-value-o
+        name: "Section B Goods and Services Tax · Chapter 3 · Basic Concepts: Classification, Place, Time and Value of Supply, Input Tax Credit"
+        level: core
+        source: "https://resource.cdn.icai.org/92177bos-aps5086-int-p3a.pdf"
+      - id: c3f9e5b2-4035-77d1-86f7-a6c55f33389b
+        code: r29-ca-int-g1-p3.c04-computation-of-gst-liability
+        name: "Section B Goods and Services Tax · Chapter 4 · Computation of GST Liability"
+        level: core
+        source: "https://resource.cdn.icai.org/92177bos-aps5086-int-p3a.pdf"
+      - id: de745b48-13cf-7070-8a4f-f74b13aa927c
+        code: r29-ca-int-g1-p3.c05-registration
+        name: "Section B Goods and Services Tax · Chapter 5 · Registration"
+        level: core
+        source: "https://resource.cdn.icai.org/92177bos-aps5086-int-p3a.pdf"
+      - id: 65a39d03-a408-7d48-863f-83e3a3da1715
+        code: r29-ca-int-g1-p3.c06-tax-invoice-credit-and-debit-notes-electronic-way-bi
+        name: "Section B Goods and Services Tax · Chapter 6 · Tax Invoice, Credit and Debit Notes, Electronic Way Bill"
+        level: core
+        source: "https://resource.cdn.icai.org/92177bos-aps5086-int-p3a.pdf"
+      - id: b25ffeda-5363-7316-849b-03e87e0f1e98
+        code: r29-ca-int-g1-p3.c07-accounts-and-records
+        name: "Section B Goods and Services Tax · Chapter 7 · Accounts and Records"
+        level: core
+        source: "https://resource.cdn.icai.org/92177bos-aps5086-int-p3a.pdf"
+      - id: 057ef430-a6c8-7a7c-880c-a49281b26dc9
+        code: r29-ca-int-g1-p3.c08-returns
+        name: "Section B Goods and Services Tax · Chapter 8 · Returns"
+        level: core
+        source: "https://resource.cdn.icai.org/92177bos-aps5086-int-p3a.pdf"
+      - id: 1968b486-c0e0-7e89-845e-e965d5b0c39f
+        code: r29-ca-int-g1-p3.c09-payment-of-tax
+        name: "Section B Goods and Services Tax · Chapter 9 · Payment of Tax"
+        level: core
+        source: "https://resource.cdn.icai.org/92177bos-aps5086-int-p3a.pdf"
+
+  - code: r29-ca-int-g2-p4
+    name: "CA Inter · Group 2 · Paper 4 Cost and Management Accounting"
+    exam: ca-inter
+    level: core
+    source_url: "https://resource.cdn.icai.org/92179bos-aps5086-int-p4.pdf"
+    source_title: "ICAI Prospectus, new scheme of education and training: Intermediate Course Paper 4 Cost and Management Accounting (100 marks)"
+    retrieved_at: "2026-12-04T05:06:01Z"
+    sources:
+      - url: "https://resource.cdn.icai.org/92179bos-aps5086-int-p4.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Intermediate Course Paper 4 Cost and Management Accounting (100 marks)"
+        retrieved_at: "2026-12-04T05:06:01Z"
+    topics:
+      - id: e6ec5198-be62-7c15-892e-7f1a525e8b77
+        code: r29-ca-int-g2-p4.c01-overview-of-cost-and-management-accounting
+        name: "Chapter 1 · Overview of Cost and Management Accounting"
+        level: core
+        source: "https://resource.cdn.icai.org/92179bos-aps5086-int-p4.pdf"
+      - id: 0d3c927c-a59f-707e-89fb-a7ca00a7eb5f
+        code: r29-ca-int-g2-p4.c02-ascertainment-of-cost-and-cost-accounting-system
+        name: "Chapter 2 · Ascertainment of Cost and Cost Accounting System"
+        level: core
+        source: "https://resource.cdn.icai.org/92179bos-aps5086-int-p4.pdf"
+      - id: 9adbc453-ac79-73eb-846a-55e55643f633
+        code: r29-ca-int-g2-p4.c03-methods-of-costing
+        name: "Chapter 3 · Methods of Costing"
+        level: core
+        source: "https://resource.cdn.icai.org/92179bos-aps5086-int-p4.pdf"
+      - id: 78c6465f-e7ab-7d83-812c-198111d203c1
+        code: r29-ca-int-g2-p4.c04-cost-control-and-analysis
+        name: "Chapter 4 · Cost Control and Analysis"
+        level: core
+        source: "https://resource.cdn.icai.org/92179bos-aps5086-int-p4.pdf"
+
+  - code: r29-ca-int-g2-p5
+    name: "CA Inter · Group 2 · Paper 5 Auditing and Ethics"
+    exam: ca-inter
+    level: core
+    source_url: "https://resource.cdn.icai.org/92180bos-aps5086-int-p5.pdf"
+    source_title: "ICAI Prospectus, new scheme of education and training: Intermediate Course Paper 5 Auditing and Ethics (100 marks)"
+    retrieved_at: "2026-12-04T05:06:05Z"
+    sources:
+      - url: "https://resource.cdn.icai.org/92180bos-aps5086-int-p5.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Intermediate Course Paper 5 Auditing and Ethics (100 marks)"
+        retrieved_at: "2026-12-04T05:06:05Z"
+    topics:
+      - id: 850a2e09-4f5c-7f52-8a38-871d8fd74788
+        code: r29-ca-int-g2-p5.c01-nature-objective-and-scope-of-audit
+        name: "Chapter 1 · Nature, Objective and Scope of Audit"
+        level: core
+        source: "https://resource.cdn.icai.org/92180bos-aps5086-int-p5.pdf"
+      - id: cb3f42e1-4b9b-75af-89fb-5dae77968764
+        code: r29-ca-int-g2-p5.c02-audit-strategy-audit-planning-and-audit-program
+        name: "Chapter 2 · Audit Strategy, Audit Planning and Audit Program"
+        level: core
+        source: "https://resource.cdn.icai.org/92180bos-aps5086-int-p5.pdf"
+      - id: bd07740e-d867-7f04-8768-53b07f64b2c5
+        code: r29-ca-int-g2-p5.c03-risk-assessment-and-internal-control
+        name: "Chapter 3 · Risk Assessment and Internal Control"
+        level: core
+        source: "https://resource.cdn.icai.org/92180bos-aps5086-int-p5.pdf"
+      - id: 55ec21ec-3093-7d24-8ac3-5658d20e036a
+        code: r29-ca-int-g2-p5.c04-audit-evidence
+        name: "Chapter 4 · Audit Evidence"
+        level: core
+        source: "https://resource.cdn.icai.org/92180bos-aps5086-int-p5.pdf"
+      - id: 478c04a5-bae5-7157-8c80-d1a99eb45bf4
+        code: r29-ca-int-g2-p5.c05-audit-of-items-of-financial-statements
+        name: "Chapter 5 · Audit of Items of Financial Statements"
+        level: core
+        source: "https://resource.cdn.icai.org/92180bos-aps5086-int-p5.pdf"
+      - id: 8938b550-d2d6-7ce5-8442-07d6f299f957
+        code: r29-ca-int-g2-p5.c06-audit-documentation
+        name: "Chapter 6 · Audit Documentation"
+        level: core
+        source: "https://resource.cdn.icai.org/92180bos-aps5086-int-p5.pdf"
+      - id: d04e898f-526f-70be-8d2d-fb641749a8f7
+        code: r29-ca-int-g2-p5.c07-completion-and-review
+        name: "Chapter 7 · Completion and Review"
+        level: core
+        source: "https://resource.cdn.icai.org/92180bos-aps5086-int-p5.pdf"
+      - id: 6d031354-5f2f-76bd-82d3-34adc3f96532
+        code: r29-ca-int-g2-p5.c08-audit-report
+        name: "Chapter 8 · Audit Report"
+        level: core
+        source: "https://resource.cdn.icai.org/92180bos-aps5086-int-p5.pdf"
+      - id: 91c44402-953a-7438-8834-b07a74b05fce
+        code: r29-ca-int-g2-p5.c09-special-features-of-audit-of-different-types-of-enti
+        name: "Chapter 9 · Special Features of Audit of Different Types of Entities"
+        level: core
+        source: "https://resource.cdn.icai.org/92180bos-aps5086-int-p5.pdf"
+      - id: 555cd55f-1add-77d8-8938-0fbb5199436e
+        code: r29-ca-int-g2-p5.c10-audit-of-banks
+        name: "Chapter 10 · Audit of Banks"
+        level: core
+        source: "https://resource.cdn.icai.org/92180bos-aps5086-int-p5.pdf"
+      - id: a614b4d8-c490-7291-8869-149bfbdcd215
+        code: r29-ca-int-g2-p5.c11-ethics-and-terms-of-audit-engagements
+        name: "Chapter 11 · Ethics and Terms of Audit Engagements"
+        level: core
+        source: "https://resource.cdn.icai.org/92180bos-aps5086-int-p5.pdf"
+
+  - code: r29-ca-int-g2-p6
+    name: "CA Inter · Group 2 · Paper 6 Financial Management and Strategic Management"
+    exam: ca-inter
+    level: core
+    source_url: "https://resource.cdn.icai.org/92181bos-aps5086-int-p6a.pdf"
+    source_title: "ICAI Prospectus, new scheme of education and training: Intermediate Course Paper 6 Section A Financial Management (50 marks)"
+    retrieved_at: "2026-12-04T05:06:08Z"
+    sources:
+      - url: "https://resource.cdn.icai.org/92181bos-aps5086-int-p6a.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Intermediate Course Paper 6 Section A Financial Management (50 marks)"
+        retrieved_at: "2026-12-04T05:06:08Z"
+      - url: "https://resource.cdn.icai.org/92182bos-aps5086-int-p6b.pdf"
+        title: "ICAI Prospectus, new scheme of education and training: Intermediate Course Paper 6 Section B Strategic Management (50 marks)"
+        retrieved_at: "2026-12-04T05:06:11Z"
+    topics:
+      - id: 05f7cf88-f7aa-7021-8adc-e1ad15626b33
+        code: r29-ca-int-g2-p6.c01-financial-management-and-financial-analysis
+        name: "Section A Financial Management · Chapter 1 · Financial Management and Financial Analysis"
+        level: core
+        source: "https://resource.cdn.icai.org/92181bos-aps5086-int-p6a.pdf"
+      - id: 31c1830e-8826-7f64-8e78-63d632f51084
+        code: r29-ca-int-g2-p6.c02-financing-decisions-and-cost-of-capital
+        name: "Section A Financial Management · Chapter 2 · Financing Decisions and Cost of Capital"
+        level: core
+        source: "https://resource.cdn.icai.org/92181bos-aps5086-int-p6a.pdf"
+      - id: bcd6230b-b650-7b4a-8f89-46ed04ae627d
+        code: r29-ca-int-g2-p6.c03-capital-investment-and-dividend-decisions
+        name: "Section A Financial Management · Chapter 3 · Capital Investment and Dividend Decisions"
+        level: core
+        source: "https://resource.cdn.icai.org/92181bos-aps5086-int-p6a.pdf"
+      - id: 11d5bdd1-84ab-7086-8b49-4a85b7b04d19
+        code: r29-ca-int-g2-p6.c04-management-of-working-capital
+        name: "Section A Financial Management · Chapter 4 · Management of Working Capital"
+        level: core
+        source: "https://resource.cdn.icai.org/92181bos-aps5086-int-p6a.pdf"
+      - id: bca7aa11-de74-76df-88b4-7dbd9ed50e47
+        code: r29-ca-int-g2-p6.c01-introduction-to-strategic-management
+        name: "Section B Strategic Management · Chapter 1 · Introduction to Strategic Management"
+        level: core
+        source: "https://resource.cdn.icai.org/92181bos-aps5086-int-p6a.pdf"
+      - id: 3354a0b6-bf2e-7840-866e-84b73782e620
+        code: r29-ca-int-g2-p6.c02-strategic-analysis-external-environment
+        name: "Section B Strategic Management · Chapter 2 · Strategic Analysis: External Environment"
+        level: core
+        source: "https://resource.cdn.icai.org/92181bos-aps5086-int-p6a.pdf"
+      - id: 3ecfde67-e8b2-783a-8dce-1e28bcb18e4b
+        code: r29-ca-int-g2-p6.c03-strategic-analysis-internal-environment
+        name: "Section B Strategic Management · Chapter 3 · Strategic Analysis: Internal Environment"
+        level: core
+        source: "https://resource.cdn.icai.org/92181bos-aps5086-int-p6a.pdf"
+      - id: 551a0381-c147-7867-87c3-aff8c814678d
+        code: r29-ca-int-g2-p6.c04-strategic-choices
+        name: "Section B Strategic Management · Chapter 4 · Strategic Choices"
+        level: core
+        source: "https://resource.cdn.icai.org/92181bos-aps5086-int-p6a.pdf"
+      - id: cd70eabe-4f75-7dfc-89c7-824a9294e4c2
+        code: r29-ca-int-g2-p6.c05-strategy-implementation-and-evaluation
+        name: "Section B Strategic Management · Chapter 5 · Strategy Implementation and Evaluation"
+        level: core
+        source: "https://resource.cdn.icai.org/92181bos-aps5086-int-p6a.pdf"
+

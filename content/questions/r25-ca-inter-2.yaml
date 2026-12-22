@@ -1,0 +1,717 @@
+set: r25-ca-inter-2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 83db2570-4113-75d0-8581-cc8852c77341
+    difficulty: 2
+    stem: "Under section 52 of the Companies Act, 2013, the securities premium account may be applied for:"
+    options:
+      - { id: a, text: "Paying dividend to equity shareholders" }
+      - { id: b, text: "Writing off a debit balance in profit and loss" }
+      - { id: c, text: "Issuing fully paid bonus shares to members" }
+      - { id: d, text: "Buying new fixed assets" }
+    correct: c
+    explanation: "Section 52(2) allows securities premium to be used for fully paid bonus shares, writing off preliminary expenses, expenses or discount on issue, premium on redemption, and buy-back. It cannot be used for dividends."
+  - topic_id: 83db2570-4113-75d0-8581-cc8852c77341
+    difficulty: 3
+    stem: "100 equity shares of ₹10 each, on which ₹6 per share had been called up, are forfeited because the holder paid only ₹4 per share. The amount credited to Share Forfeiture Account is:"
+    options:
+      - { id: a, text: "₹400" }
+      - { id: b, text: "₹600" }
+      - { id: c, text: "₹1,000" }
+      - { id: d, text: "₹200" }
+    correct: a
+    explanation: "Share Forfeiture Account is credited with the amount actually received on the forfeited shares: 100 × ₹4 = ₹400. Share capital is debited with the called-up ₹600."
+  - topic_id: 83db2570-4113-75d0-8581-cc8852c77341
+    difficulty: 3
+    stem: "100 forfeited shares of ₹10 each, on which ₹400 stands in Share Forfeiture Account, are reissued as fully paid at ₹8 per share. The amount transferred to Capital Reserve is:"
+    options:
+      - { id: a, text: "₹400" }
+      - { id: b, text: "₹800" }
+      - { id: c, text: "₹600" }
+      - { id: d, text: "₹200" }
+    correct: d
+    explanation: "Discount on reissue = 100 × (₹10 − ₹8) = ₹200, met from the forfeiture balance. The remaining ₹400 − ₹200 = ₹200 is a capital profit and goes to Capital Reserve."
+  - topic_id: 83db2570-4113-75d0-8581-cc8852c77341
+    difficulty: 2
+    stem: "The maximum discount that can be allowed when forfeited shares are reissued is:"
+    options:
+      - { id: a, text: "10% of the face value" }
+      - { id: b, text: "The amount forfeited on those shares" }
+      - { id: c, text: "Any amount approved by the Board" }
+      - { id: d, text: "Nil, since reissue at a discount is barred" }
+    correct: b
+    explanation: "The reissue discount is met from the amount already forfeited on those shares, so it cannot exceed that amount. Otherwise the share would be treated as issued at a discount."
+  - topic_id: 83db2570-4113-75d0-8581-cc8852c77341
+    difficulty: 3
+    stem: "Section 53 of the Companies Act, 2013 bars a company from issuing shares at a discount. Which of these is an exception?"
+    options:
+      - { id: a, text: "Sweat equity shares issued under section 54" }
+      - { id: b, text: "Bonus shares issued to members" }
+      - { id: c, text: "Rights shares offered to members" }
+      - { id: d, text: "Redeemable preference shares" }
+    correct: a
+    explanation: "Section 53(1) itself excepts sweat equity shares issued under section 54. Bonus, rights and preference shares cannot be issued at a discount."
+  - topic_id: 83db2570-4113-75d0-8581-cc8852c77341
+    difficulty: 4
+    stem: "Preference shares of ₹6,00,000 are redeemed at a 10% premium. For this, the company makes a fresh issue of equity shares at par for ₹2,00,000; the rest comes from profits. The amount transferred to Capital Redemption Reserve is:"
+    options:
+      - { id: a, text: "₹6,60,000" }
+      - { id: b, text: "₹6,00,000" }
+      - { id: c, text: "₹4,00,000" }
+      - { id: d, text: "₹4,60,000" }
+    correct: c
+    explanation: "CRR equals the nominal value redeemed out of profits: ₹6,00,000 − ₹2,00,000 fresh issue proceeds = ₹4,00,000. The premium on redemption does not go to CRR."
+  - topic_id: 83db2570-4113-75d0-8581-cc8852c77341
+    difficulty: 2
+    stem: "The Capital Redemption Reserve may be applied by the company for:"
+    options:
+      - { id: a, text: "Paying dividends to members" }
+      - { id: b, text: "Paying up unissued shares issued as fully paid bonus shares" }
+      - { id: c, text: "Writing off goodwill" }
+      - { id: d, text: "Paying debenture interest" }
+    correct: b
+    explanation: "Section 55 allows the Capital Redemption Reserve to be used only to pay up unissued shares to be issued as fully paid bonus shares."
+  - topic_id: 83db2570-4113-75d0-8581-cc8852c77341
+    difficulty: 3
+    stem: "Debentures of ₹1,00,000 are issued at a 5% discount and are redeemable at a 10% premium. The loss on issue of debentures is:"
+    options:
+      - { id: a, text: "₹5,000" }
+      - { id: b, text: "₹10,000" }
+      - { id: c, text: "₹1,05,000" }
+      - { id: d, text: "₹15,000" }
+    correct: d
+    explanation: "Loss on issue = discount on issue + premium payable on redemption = ₹5,000 + ₹10,000 = ₹15,000."
+  - topic_id: 83db2570-4113-75d0-8581-cc8852c77341
+    difficulty: 3
+    stem: "Under section 68(2), a buy-back approved by special resolution cannot exceed what percentage of the aggregate of paid-up capital and free reserves?"
+    options:
+      - { id: a, text: "10%" }
+      - { id: b, text: "50%" }
+      - { id: c, text: "25%" }
+      - { id: d, text: "33⅓%" }
+    correct: c
+    explanation: "Section 68(2)(c) caps buy-back at 25% of total paid-up capital and free reserves. A Board resolution alone allows up to 10%."
+  - topic_id: 83db2570-4113-75d0-8581-cc8852c77341
+    difficulty: 3
+    stem: "Which of these can NOT be used to issue fully paid bonus shares?"
+    options:
+      - { id: a, text: "Revaluation reserve" }
+      - { id: b, text: "Free reserves" }
+      - { id: c, text: "Securities premium account" }
+      - { id: d, text: "Capital redemption reserve" }
+    correct: a
+    explanation: "The proviso to section 63(1) bars issuing bonus shares by capitalising reserves created by revaluation of assets. The other three are permitted sources."
+  - topic_id: 83db2570-4113-75d0-8581-cc8852c77341
+    difficulty: 4
+    stem: "A company buys 1,000 of its own 10% debentures of ₹100 each at ₹98 cum-interest, three months after the last interest date, and cancels them. The profit on cancellation is:"
+    options:
+      - { id: a, text: "₹2,000" }
+      - { id: b, text: "₹2,500" }
+      - { id: c, text: "₹7,000" }
+      - { id: d, text: "₹4,500" }
+    correct: d
+    explanation: "Interest in the price = 1,00,000 × 10% × 3/12 = ₹2,500. Capital cost = ₹98,000 − ₹2,500 = ₹95,500. Profit on cancellation = ₹1,00,000 − ₹95,500 = ₹4,500, taken to capital reserve."
+  - topic_id: 83db2570-4113-75d0-8581-cc8852c77341
+    difficulty: 2
+    stem: "Under section 71(2) of the Companies Act, 2013, debentures:"
+    options:
+      - { id: a, text: "Carry one vote per debenture" }
+      - { id: b, text: "Cannot carry any voting rights" }
+      - { id: c, text: "Carry votes only at winding up" }
+      - { id: d, text: "Carry votes if issued at a premium" }
+    correct: b
+    explanation: "Section 71(2) states that no company shall issue debentures carrying voting rights. Debenture holders are creditors, not members."
+  - topic_id: d2d54c38-d138-71e4-81b6-daa71eb3c5fc
+    difficulty: 2
+    stem: "Capital at the start ₹2,00,000; capital at the end ₹2,60,000; drawings ₹30,000; additional capital introduced ₹20,000. The profit for the year is:"
+    options:
+      - { id: a, text: "₹60,000" }
+      - { id: b, text: "₹1,10,000" }
+      - { id: c, text: "₹50,000" }
+      - { id: d, text: "₹70,000" }
+    correct: d
+    explanation: "Profit = closing capital − opening capital + drawings − fresh capital = 2,60,000 − 2,00,000 + 30,000 − 20,000 = ₹70,000."
+  - topic_id: d2d54c38-d138-71e4-81b6-daa71eb3c5fc
+    difficulty: 1
+    stem: "In single entry, a statement of affairs is prepared mainly to find:"
+    options:
+      - { id: a, text: "Net profit directly" }
+      - { id: b, text: "Capital, as assets minus liabilities" }
+      - { id: c, text: "The cash balance" }
+      - { id: d, text: "Gross profit" }
+    correct: b
+    explanation: "A statement of affairs lists assets and liabilities on a date; the excess of assets over liabilities is the capital. Comparing capitals at two dates then gives profit."
+  - topic_id: d2d54c38-d138-71e4-81b6-daa71eb3c5fc
+    difficulty: 3
+    stem: "Opening debtors ₹40,000; closing debtors ₹55,000; cash received from debtors ₹2,10,000; discount allowed ₹5,000; bad debts ₹2,000. Credit sales are:"
+    options:
+      - { id: a, text: "₹2,32,000" }
+      - { id: b, text: "₹2,25,000" }
+      - { id: c, text: "₹2,22,000" }
+      - { id: d, text: "₹2,42,000" }
+    correct: a
+    explanation: "Credit sales = closing debtors + cash received + discount + bad debts − opening debtors = 55,000 + 2,10,000 + 5,000 + 2,000 − 40,000 = ₹2,32,000."
+  - topic_id: d2d54c38-d138-71e4-81b6-daa71eb3c5fc
+    difficulty: 3
+    stem: "Cost of goods sold is ₹3,00,000 and gross profit is 25% of sales. Sales are:"
+    options:
+      - { id: a, text: "₹3,75,000" }
+      - { id: b, text: "₹3,60,000" }
+      - { id: c, text: "₹4,00,000" }
+      - { id: d, text: "₹4,50,000" }
+    correct: c
+    explanation: "If gross profit is 25% of sales, cost is 75% of sales. Sales = 3,00,000 ÷ 0.75 = ₹4,00,000. ₹3,75,000 would be 25% on cost."
+  - topic_id: d2d54c38-d138-71e4-81b6-daa71eb3c5fc
+    difficulty: 2
+    stem: "Under the Indian Partnership Act, 1932, if there is no agreement, a partner who advances a loan to the firm gets interest at:"
+    options:
+      - { id: a, text: "12% per annum" }
+      - { id: b, text: "6% per annum" }
+      - { id: c, text: "The bank rate" }
+      - { id: d, text: "Nil" }
+    correct: b
+    explanation: "Section 13(d) allows interest at 6% per annum on advances made by a partner beyond his capital, in the absence of a contrary agreement."
+  - topic_id: d2d54c38-d138-71e4-81b6-daa71eb3c5fc
+    difficulty: 1
+    stem: "When there is no partnership agreement, profits and losses are shared:"
+    options:
+      - { id: a, text: "In the capital ratio" }
+      - { id: b, text: "In the ratio of time devoted" }
+      - { id: c, text: "As the senior partner decides" }
+      - { id: d, text: "Equally" }
+    correct: d
+    explanation: "Section 13(b) of the Indian Partnership Act provides that partners share profits and losses equally unless they agree otherwise."
+  - topic_id: d2d54c38-d138-71e4-81b6-daa71eb3c5fc
+    difficulty: 4
+    stem: "Under the rule in Garner v Murray, the capital deficiency of an insolvent partner is borne by the solvent partners in:"
+    options:
+      - { id: a, text: "Their profit-sharing ratio" }
+      - { id: b, text: "Equal shares" }
+      - { id: c, text: "The ratio of their capitals before dissolution" }
+      - { id: d, text: "The ratio of their drawings" }
+    correct: c
+    explanation: "Garner v Murray treats the insolvent partner's deficiency as a capital loss, borne by solvent partners in the ratio of their capitals standing before dissolution. The solvent partners first bring in cash for their share of the realisation loss."
+  - topic_id: d2d54c38-d138-71e4-81b6-daa71eb3c5fc
+    difficulty: 3
+    stem: "A and B share profits 3:2. C is admitted and the new ratio of A, B and C is 5:3:2. The sacrificing ratio of A and B is:"
+    options:
+      - { id: a, text: "1:1" }
+      - { id: b, text: "3:2" }
+      - { id: c, text: "5:3" }
+      - { id: d, text: "2:1" }
+    correct: a
+    explanation: "A: 6/10 − 5/10 = 1/10. B: 4/10 − 3/10 = 1/10. Both give up 1/10, so the sacrificing ratio is 1:1."
+  - topic_id: d2d54c38-d138-71e4-81b6-daa71eb3c5fc
+    difficulty: 4
+    stem: "A, B and C share profits 4:3:2. C retires and A and B decide to share future profits 3:2. Their gaining ratio is:"
+    options:
+      - { id: a, text: "4:3" }
+      - { id: b, text: "3:2" }
+      - { id: c, text: "1:1" }
+      - { id: d, text: "7:3" }
+    correct: d
+    explanation: "A gains 3/5 − 4/9 = 27/45 − 20/45 = 7/45. B gains 2/5 − 3/9 = 18/45 − 15/45 = 3/45. Gaining ratio = 7:3."
+  - topic_id: d2d54c38-d138-71e4-81b6-daa71eb3c5fc
+    difficulty: 2
+    stem: "In piecemeal distribution, after realisation expenses, cash realised is paid first to:"
+    options:
+      - { id: a, text: "Partners, towards their capitals" }
+      - { id: b, text: "Outside creditors" }
+      - { id: c, text: "Partners, towards their loans" }
+      - { id: d, text: "Partners, towards current accounts" }
+    correct: b
+    explanation: "The order is: realisation expenses, outside liabilities, partners' loans and then partners' capitals. Outsiders are always paid before partners."
+  - topic_id: d2d54c38-d138-71e4-81b6-daa71eb3c5fc
+    difficulty: 3
+    stem: "Opening creditors ₹30,000; closing creditors ₹45,000; cash paid to creditors ₹1,80,000; discount received ₹3,000; purchase returns ₹2,000. Credit purchases are:"
+    options:
+      - { id: a, text: "₹2,00,000" }
+      - { id: b, text: "₹1,95,000" }
+      - { id: c, text: "₹1,90,000" }
+      - { id: d, text: "₹2,10,000" }
+    correct: a
+    explanation: "Credit purchases = closing creditors + cash paid + discount received + purchase returns − opening creditors = 45,000 + 1,80,000 + 3,000 + 2,000 − 30,000 = ₹2,00,000."
+  - topic_id: d2d54c38-d138-71e4-81b6-daa71eb3c5fc
+    difficulty: 4
+    stem: "Under the maximum loss method of piecemeal distribution, each instalment is distributed on the assumption that:"
+    options:
+      - { id: a, text: "The remaining assets will realise their book values" }
+      - { id: b, text: "Partners will bring in fresh capital" }
+      - { id: c, text: "The remaining assets will realise nothing" }
+      - { id: d, text: "Creditors will waive their remaining claims" }
+    correct: c
+    explanation: "The method treats unrealised assets as worthless at each stage, so the maximum possible loss is charged to partners before cash is paid. No partner is then overpaid."
+  - topic_id: 1f811dad-7361-7c9d-846a-170ab4fff6ad
+    difficulty: 2
+    stem: "Under AS 14, an amalgamation in the nature of merger is accounted for using the:"
+    options:
+      - { id: a, text: "Pooling of interests method" }
+      - { id: b, text: "Purchase method" }
+      - { id: c, text: "Equity method" }
+      - { id: d, text: "Proportionate consolidation method" }
+    correct: a
+    explanation: "AS 14 uses the pooling of interests method for mergers and the purchase method for amalgamations in the nature of purchase."
+  - topic_id: 1f811dad-7361-7c9d-846a-170ab4fff6ad
+    difficulty: 3
+    stem: "For an amalgamation in the nature of merger, AS 14 requires that holders of not less than what percentage of the face value of the transferor's equity shares become equity shareholders of the transferee?"
+    options:
+      - { id: a, text: "75%" }
+      - { id: b, text: "51%" }
+      - { id: c, text: "100%" }
+      - { id: d, text: "90%" }
+    correct: d
+    explanation: "One of the five merger conditions in AS 14 is that holders of at least 90% of the face value of equity shares (other than those already held by the transferee) become its equity shareholders."
+  - topic_id: 1f811dad-7361-7c9d-846a-170ab4fff6ad
+    difficulty: 3
+    stem: "Under AS 14, purchase consideration means:"
+    options:
+      - { id: a, text: "Net assets taken over at book value" }
+      - { id: b, text: "Liabilities taken over plus any cash paid" }
+      - { id: c, text: "Consideration paid by the transferee to the transferor's shareholders" }
+      - { id: d, text: "Market value of the transferor's shares" }
+    correct: c
+    explanation: "AS 14 defines consideration as the shares, other securities and cash or other assets given by the transferee to the transferor's shareholders. Liabilities taken over are not part of it."
+  - topic_id: 1f811dad-7361-7c9d-846a-170ab4fff6ad
+    difficulty: 3
+    stem: "Under the purchase method, net assets taken over are ₹9,00,000 and purchase consideration is ₹10,00,000. The transferee records:"
+    options:
+      - { id: a, text: "Capital reserve of ₹1,00,000" }
+      - { id: b, text: "Goodwill of ₹1,00,000" }
+      - { id: c, text: "General reserve of ₹1,00,000" }
+      - { id: d, text: "A loss of ₹1,00,000 in profit and loss" }
+    correct: b
+    explanation: "Consideration in excess of net assets acquired is goodwill: ₹10,00,000 − ₹9,00,000 = ₹1,00,000. A shortfall would be capital reserve."
+  - topic_id: 1f811dad-7361-7c9d-846a-170ab4fff6ad
+    difficulty: 4
+    stem: "The transferor has 50,000 equity shares. For each share, the transferee issues 2 equity shares of ₹10 each at ₹15 and pays ₹2 in cash. The purchase consideration is:"
+    options:
+      - { id: a, text: "₹10,00,000" }
+      - { id: b, text: "₹15,00,000" }
+      - { id: c, text: "₹11,00,000" }
+      - { id: d, text: "₹16,00,000" }
+    correct: d
+    explanation: "Shares: 50,000 × 2 × ₹15 = ₹15,00,000. Cash: 50,000 × ₹2 = ₹1,00,000. Total = ₹16,00,000. Shares are valued at the issue price, not face value."
+  - topic_id: 1f811dad-7361-7c9d-846a-170ab4fff6ad
+    difficulty: 3
+    stem: "Under AS 14, goodwill arising on amalgamation under the purchase method should be amortised over a period that normally does not exceed:"
+    options:
+      - { id: a, text: "Five years" }
+      - { id: b, text: "Ten years" }
+      - { id: c, text: "Three years" }
+      - { id: d, text: "Twenty years" }
+    correct: a
+    explanation: "AS 14 says such goodwill should be amortised to income on a systematic basis, normally over not more than five years unless a longer period can be justified."
+  - topic_id: 1f811dad-7361-7c9d-846a-170ab4fff6ad
+    difficulty: 4
+    stem: "Under the purchase method, statutory reserves of the transferor that must be kept for some years are recorded in the transferee's books by crediting them and debiting:"
+    options:
+      - { id: a, text: "Goodwill account" }
+      - { id: b, text: "Amalgamation Adjustment Reserve" }
+      - { id: c, text: "General reserve" }
+      - { id: d, text: "Capital reserve" }
+    correct: b
+    explanation: "AS 14 preserves statutory reserves by crediting them and debiting Amalgamation Adjustment Reserve. Both are reversed when the statutory requirement ends."
+  - topic_id: 1f811dad-7361-7c9d-846a-170ab4fff6ad
+    difficulty: 3
+    stem: "Under the pooling of interests method, the difference between share capital issued by the transferee and share capital of the transferor is adjusted in:"
+    options:
+      - { id: a, text: "Goodwill" }
+      - { id: b, text: "Profit and loss account" }
+      - { id: c, text: "Reserves" }
+      - { id: d, text: "Capital redemption reserve" }
+    correct: c
+    explanation: "In a merger no goodwill or capital reserve arises. The difference between capital issued and capital of the transferor is adjusted in reserves."
+  - topic_id: 1f811dad-7361-7c9d-846a-170ab4fff6ad
+    difficulty: 2
+    stem: "A reduction of share capital under section 66 of the Companies Act, 2013 needs confirmation by:"
+    options:
+      - { id: a, text: "The National Company Law Tribunal" }
+      - { id: b, text: "The Registrar of Companies only" }
+      - { id: c, text: "The Securities and Exchange Board of India" }
+      - { id: d, text: "The Central Government" }
+    correct: a
+    explanation: "Section 66 allows a company to reduce share capital by special resolution, subject to confirmation by the Tribunal on application."
+  - topic_id: 1f811dad-7361-7c9d-846a-170ab4fff6ad
+    difficulty: 4
+    stem: "Under a reconstruction scheme, 1,00,000 equity shares of ₹10 each fully paid are reduced to ₹4 each fully paid, and accumulated losses of ₹4,50,000 are written off. The balance of Capital Reduction Account transferred to Capital Reserve is:"
+    options:
+      - { id: a, text: "₹6,00,000" }
+      - { id: b, text: "₹4,50,000" }
+      - { id: c, text: "₹1,50,000" }
+      - { id: d, text: "₹2,50,000" }
+    correct: c
+    explanation: "Capital reduced = 1,00,000 × ₹6 = ₹6,00,000. After writing off ₹4,50,000 of losses, ₹1,50,000 remains and is transferred to Capital Reserve."
+  - topic_id: 1f811dad-7361-7c9d-846a-170ab4fff6ad
+    difficulty: 3
+    stem: "Which of the following is NOT a condition for an amalgamation in the nature of merger under AS 14?"
+    options:
+      - { id: a, text: "All assets and liabilities of the transferor pass to the transferee" }
+      - { id: b, text: "The transferor's business is intended to be carried on" }
+      - { id: c, text: "Equity shareholders are paid in equity shares, except for fractions" }
+      - { id: d, text: "The transferor's assets are recorded at fair values" }
+    correct: d
+    explanation: "In a merger, assets and liabilities are taken at book values, with changes only to bring accounting policies in line. Recording at fair values belongs to the purchase method."
+  - topic_id: 1f811dad-7361-7c9d-846a-170ab4fff6ad
+    difficulty: 3
+    stem: "In an amalgamation in the nature of purchase, the identity of the transferor's reserves (other than statutory reserves):"
+    options:
+      - { id: a, text: "Is preserved in the transferee's books" }
+      - { id: b, text: "Is not preserved" }
+      - { id: c, text: "Is moved to the transferee's general reserve" }
+      - { id: d, text: "Is credited to the transferee's share capital" }
+    correct: b
+    explanation: "Under the purchase method only statutory reserves keep their identity. Other reserves of the transferor are not carried over; they are reflected in the goodwill or capital reserve working."
+  - topic_id: 28172cbe-a67f-7f48-8104-df2f3467375d
+    difficulty: 2
+    stem: "In Mohori Bibee v Dharmodas Ghose, the Privy Council held that an agreement with a minor is:"
+    options:
+      - { id: a, text: "Voidable at the minor's option" }
+      - { id: b, text: "Valid if made for necessaries" }
+      - { id: c, text: "Void ab initio" }
+      - { id: d, text: "Valid if ratified on attaining majority" }
+    correct: c
+    explanation: "A minor is not competent to contract, so the agreement is void from the start and cannot be ratified later."
+  - topic_id: 28172cbe-a67f-7f48-8104-df2f3467375d
+    difficulty: 3
+    stem: "Under section 25, an agreement made without consideration is void unless, among other exceptions, it is:"
+    options:
+      - { id: a, text: "Written, registered and made out of natural love and affection between near relatives" }
+      - { id: b, text: "An oral promise made to a close friend" }
+      - { id: c, text: "A promise to pay a debt that is not yet due" }
+      - { id: d, text: "A promise made at a social gathering" }
+    correct: a
+    explanation: "Section 25(1) saves an agreement that is in writing, registered and made on account of natural love and affection between parties in near relation."
+  - topic_id: 28172cbe-a67f-7f48-8104-df2f3467375d
+    difficulty: 3
+    stem: "Which case is the authority for the rule that silence of the offeree does not amount to acceptance?"
+    options:
+      - { id: a, text: "Carlill v Carbolic Smoke Ball Co." }
+      - { id: b, text: "Balfour v Balfour" }
+      - { id: c, text: "Harvey v Facey" }
+      - { id: d, text: "Felthouse v Bindley" }
+    correct: d
+    explanation: "In Felthouse v Bindley the uncle's statement that he would treat silence as acceptance did not create a contract. Acceptance must be communicated."
+  - topic_id: 28172cbe-a67f-7f48-8104-df2f3467375d
+    difficulty: 3
+    stem: "Under section 4, communication of an acceptance is complete as against the proposer when it is:"
+    options:
+      - { id: a, text: "Received and read by the proposer" }
+      - { id: b, text: "Decided upon by the acceptor" }
+      - { id: c, text: "Put in transmission to him, out of the acceptor's power" }
+      - { id: d, text: "Acknowledged by the proposer in reply" }
+    correct: c
+    explanation: "As against the proposer, acceptance is complete once it is put in a course of transmission so that it is out of the acceptor's power. As against the acceptor, it is complete when it reaches the proposer."
+  - topic_id: 28172cbe-a67f-7f48-8104-df2f3467375d
+    difficulty: 3
+    stem: "Where both parties to an agreement are under a mistake as to a matter of fact essential to the agreement, the agreement is (section 20):"
+    options:
+      - { id: a, text: "Voidable" }
+      - { id: b, text: "Void" }
+      - { id: c, text: "Valid" }
+      - { id: d, text: "Illegal" }
+    correct: b
+    explanation: "A bilateral mistake of an essential fact makes the agreement void under section 20. A unilateral mistake does not (section 22)."
+  - topic_id: 28172cbe-a67f-7f48-8104-df2f3467375d
+    difficulty: 2
+    stem: "A contract in which consent was caused by undue influence is:"
+    options:
+      - { id: a, text: "Void" }
+      - { id: b, text: "Illegal" }
+      - { id: c, text: "Valid and binding" }
+      - { id: d, text: "Voidable at the option of the party influenced" }
+    correct: d
+    explanation: "Section 19A makes such a contract voidable at the option of the party whose consent was caused by undue influence."
+  - topic_id: 28172cbe-a67f-7f48-8104-df2f3467375d
+    difficulty: 3
+    stem: "A person who supplies necessaries suited to the condition in life of a minor is entitled to be reimbursed:"
+    options:
+      - { id: a, text: "From the property of the minor" }
+      - { id: b, text: "Personally by the minor" }
+      - { id: c, text: "Personally by the minor's guardian" }
+      - { id: d, text: "In no way, since the agreement is void" }
+    correct: a
+    explanation: "Section 68 allows reimbursement from the property of the incapable person. The minor is not personally liable."
+  - topic_id: 28172cbe-a67f-7f48-8104-df2f3467375d
+    difficulty: 2
+    stem: "A contract of guarantee under section 126 involves:"
+    options:
+      - { id: a, text: "Two parties: indemnifier and indemnity holder" }
+      - { id: b, text: "Three parties: surety, principal debtor and creditor" }
+      - { id: c, text: "Only the creditor and the surety" }
+      - { id: d, text: "A bailor and a bailee" }
+    correct: b
+    explanation: "A guarantee has three parties: the surety who gives it, the principal debtor for whom it is given, and the creditor to whom it is given. Indemnity has two parties."
+  - topic_id: 28172cbe-a67f-7f48-8104-df2f3467375d
+    difficulty: 4
+    stem: "In Hadley v Baxendale, the court held that damages for breach of contract may be recovered for losses that:"
+    options:
+      - { id: a, text: "Arise remotely and indirectly from the breach" }
+      - { id: b, text: "Were caused by the plaintiff's own negligence" }
+      - { id: c, text: "Are fixed by the court as a penalty" }
+      - { id: d, text: "Arise naturally or were in both parties' contemplation" }
+    correct: d
+    explanation: "Damages cover losses arising naturally in the usual course of things or which both parties knew, when contracting, to be likely. Section 73 adopts this rule and bars remote and indirect loss."
+  - topic_id: 28172cbe-a67f-7f48-8104-df2f3467375d
+    difficulty: 3
+    stem: "A agrees to paint a portrait for B. A dies before the due date. The contract:"
+    options:
+      - { id: a, text: "Comes to an end, as it needed A's personal skill" }
+      - { id: b, text: "Binds A's legal representatives to paint it" }
+      - { id: c, text: "Becomes voidable at B's option" }
+      - { id: d, text: "Turns into a quasi-contract" }
+    correct: a
+    explanation: "Under section 37, promises bind representatives unless a contrary intention appears from the contract. A contract depending on personal skill shows that intention, so it ends on A's death."
+  - topic_id: 28172cbe-a67f-7f48-8104-df2f3467375d
+    difficulty: 4
+    stem: "An agreement in restraint of trade is void under section 27, except where:"
+    options:
+      - { id: a, text: "The restraint lasts less than one year" }
+      - { id: b, text: "Both parties are traders" }
+      - { id: c, text: "A seller of goodwill agrees not to compete within reasonable local limits" }
+      - { id: d, text: "The restraint is put in writing" }
+    correct: c
+    explanation: "The exception to section 27 allows a seller of goodwill to agree not to carry on a similar business within specified local limits, so long as the buyer carries on a like business and the limits are reasonable."
+  - topic_id: ad67e12a-c04e-7618-8daf-229843b8644a
+    difficulty: 1
+    stem: "Under section 6 of the Negotiable Instruments Act, 1881, a cheque is a bill of exchange drawn on a specified banker and:"
+    options:
+      - { id: a, text: "Payable 30 days after sight" }
+      - { id: b, text: "Payable only to bearer" }
+      - { id: c, text: "Not expressed to be payable otherwise than on demand" }
+      - { id: d, text: "Payable only in electronic form" }
+    correct: c
+    explanation: "A cheque is always payable on demand. Section 6 also includes the electronic image of a truncated cheque and a cheque in electronic form."
+  - topic_id: ad67e12a-c04e-7618-8daf-229843b8644a
+    difficulty: 2
+    stem: "The person to whom the amount of a negotiable instrument is directed to be paid is the:"
+    options:
+      - { id: a, text: "Payee" }
+      - { id: b, text: "Drawer" }
+      - { id: c, text: "Drawee" }
+      - { id: d, text: "Endorser" }
+    correct: a
+    explanation: "Section 7: the drawer makes the bill or cheque, the drawee is directed to pay, and the payee is the person to whom payment is to be made."
+  - topic_id: ad67e12a-c04e-7618-8daf-229843b8644a
+    difficulty: 2
+    stem: "Under section 18, where the amount stated in figures differs from the amount stated in words in a negotiable instrument:"
+    options:
+      - { id: a, text: "The larger of the two amounts is payable" }
+      - { id: b, text: "The instrument becomes void" }
+      - { id: c, text: "The amount stated in figures is payable" }
+      - { id: d, text: "The amount stated in words is payable" }
+    correct: d
+    explanation: "Section 18 makes the amount stated in words the amount payable when words and figures differ."
+  - topic_id: ad67e12a-c04e-7618-8daf-229843b8644a
+    difficulty: 4
+    stem: "A bill payable three months after date is drawn on 31 January of a non-leap year. Assuming no holidays, its date of maturity is:"
+    options:
+      - { id: a, text: "30 April" }
+      - { id: b, text: "3 May" }
+      - { id: c, text: "1 May" }
+      - { id: d, text: "4 May" }
+    correct: b
+    explanation: "April has no 31st, so the three months end on 30 April (section 23). Adding three days of grace (section 22) gives maturity on 3 May."
+  - topic_id: ad67e12a-c04e-7618-8daf-229843b8644a
+    difficulty: 3
+    stem: "To be a holder in due course, a person must have obtained the instrument:"
+    options:
+      - { id: a, text: "For consideration, before maturity and in good faith" }
+      - { id: b, text: "As a gift from the payee" }
+      - { id: c, text: "After it became overdue" }
+      - { id: d, text: "Without paying any consideration" }
+    correct: a
+    explanation: "Section 9 requires the holder to have taken the instrument for consideration, before the amount became payable, and without sufficient cause to believe there was a defect in the transferor's title."
+  - topic_id: ad67e12a-c04e-7618-8daf-229843b8644a
+    difficulty: 4
+    stem: "A promissory note cannot be made payable to bearer, because of a restriction in:"
+    options:
+      - { id: a, text: "The Banking Regulation Act, 1949" }
+      - { id: b, text: "The Indian Contract Act, 1872" }
+      - { id: c, text: "The Reserve Bank of India Act, 1934" }
+      - { id: d, text: "The Payment and Settlement Systems Act, 2007" }
+    correct: c
+    explanation: "Section 31 of the RBI Act, 1934 bars anyone other than the RBI (and the Central Government as provided) from making a promissory note payable to bearer on demand."
+  - topic_id: ad67e12a-c04e-7618-8daf-229843b8644a
+    difficulty: 3
+    stem: "Under section 138, the payee must give a written demand notice to the drawer within how many days of receiving information from the bank that the cheque was returned unpaid?"
+    options:
+      - { id: a, text: "15 days" }
+      - { id: b, text: "30 days" }
+      - { id: c, text: "60 days" }
+      - { id: d, text: "90 days" }
+    correct: b
+    explanation: "Proviso (b) to section 138 requires the demand notice within 30 days of receiving information of dishonour from the bank."
+  - topic_id: ad67e12a-c04e-7618-8daf-229843b8644a
+    difficulty: 3
+    stem: "After receiving the demand notice, how many days does the drawer of a dishonoured cheque have to pay before an offence under section 138 arises?"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "7 days" }
+      - { id: c, text: "45 days" }
+      - { id: d, text: "15 days" }
+    correct: d
+    explanation: "Proviso (c) to section 138: the offence arises only if the drawer fails to pay within 15 days of receiving the notice."
+  - topic_id: ad67e12a-c04e-7618-8daf-229843b8644a
+    difficulty: 3
+    stem: "Under section 138, the drawer may be punished with imprisonment up to two years, or with a fine that may extend to:"
+    options:
+      - { id: a, text: "The amount of the cheque" }
+      - { id: b, text: "₹1 lakh" }
+      - { id: c, text: "Twice the amount of the cheque" }
+      - { id: d, text: "Thrice the amount of the cheque" }
+    correct: c
+    explanation: "Section 138 provides imprisonment up to two years, or fine up to twice the cheque amount, or both."
+  - topic_id: ad67e12a-c04e-7618-8daf-229843b8644a
+    difficulty: 2
+    stem: "A cheque crossed generally, with two parallel transverse lines, can be paid:"
+    options:
+      - { id: a, text: "Only through a banker" }
+      - { id: b, text: "Only in cash at the counter" }
+      - { id: c, text: "Only to the banker named on it" }
+      - { id: d, text: "Only after three days" }
+    correct: a
+    explanation: "Under section 126, a generally crossed cheque is paid only to a banker, so the money reaches an account. Payment to a named banker is for special crossing."
+  - topic_id: ad67e12a-c04e-7618-8daf-229843b8644a
+    difficulty: 4
+    stem: "Under section 143A, in a trial under section 138, the court may order the drawer to pay interim compensation not exceeding:"
+    options:
+      - { id: a, text: "10% of the cheque amount" }
+      - { id: b, text: "50% of the cheque amount" }
+      - { id: c, text: "25% of the cheque amount" }
+      - { id: d, text: "20% of the cheque amount" }
+    correct: d
+    explanation: "Section 143A, added in 2018, allows interim compensation of up to 20% of the cheque amount."
+  - topic_id: ad67e12a-c04e-7618-8daf-229843b8644a
+    difficulty: 3
+    stem: "Under section 87, a material alteration of a negotiable instrument without the consent of the parties liable on it makes the instrument:"
+    options:
+      - { id: a, text: "Valid for the altered amount" }
+      - { id: b, text: "Void against any such party who did not consent" }
+      - { id: c, text: "Payable on demand" }
+      - { id: d, text: "A promissory note" }
+    correct: b
+    explanation: "Section 87 makes a materially altered instrument void against anyone who was a party at the time of alteration and did not consent to it."
+  - topic_id: c7734a40-1804-71a5-8a8d-e2df825427e9
+    difficulty: 1
+    stem: "How many heads of income are used for computing total income under Indian income-tax law?"
+    options:
+      - { id: a, text: "Four" }
+      - { id: b, text: "Six" }
+      - { id: c, text: "Seven" }
+      - { id: d, text: "Five" }
+    correct: d
+    explanation: "There are five heads: Salaries, Income from house property, Profits and gains of business or profession, Capital gains, and Income from other sources."
+  - topic_id: c7734a40-1804-71a5-8a8d-e2df825427e9
+    difficulty: 2
+    stem: "Salary received by a partner from his firm is taxable under the head:"
+    options:
+      - { id: a, text: "Salaries" }
+      - { id: b, text: "Profits and gains of business or profession" }
+      - { id: c, text: "Income from other sources" }
+      - { id: d, text: "Capital gains" }
+    correct: b
+    explanation: "There is no employer-employee relationship between a firm and its partner, so the partner's salary, interest and commission are business income in his hands."
+  - topic_id: c7734a40-1804-71a5-8a8d-e2df825427e9
+    difficulty: 2
+    stem: "Salary is chargeable to tax on:"
+    options:
+      - { id: a, text: "Due or receipt basis, whichever is earlier" }
+      - { id: b, text: "Receipt basis only" }
+      - { id: c, text: "Due basis only" }
+      - { id: d, text: "Whichever basis the employer chooses" }
+    correct: a
+    explanation: "Salary is taxed when it falls due or when it is received, whichever is earlier, so advance salary and salary due but unpaid are both caught."
+  - topic_id: c7734a40-1804-71a5-8a8d-e2df825427e9
+    difficulty: 3
+    stem: "For a let-out house: gross annual value ₹3,00,000; municipal taxes paid by the owner ₹20,000; interest on the loan taken for the house ₹50,000. Income from house property is:"
+    options:
+      - { id: a, text: "₹1,60,000" }
+      - { id: b, text: "₹2,30,000" }
+      - { id: c, text: "₹1,46,000" }
+      - { id: d, text: "₹1,40,000" }
+    correct: c
+    explanation: "Net annual value = 3,00,000 − 20,000 = 2,80,000. Standard deduction 30% = 84,000. Income = 2,80,000 − 84,000 − 50,000 = ₹1,46,000."
+  - topic_id: c7734a40-1804-71a5-8a8d-e2df825427e9
+    difficulty: 3
+    stem: "Rent from letting out a vacant plot of land (not as a business) is taxable under:"
+    options:
+      - { id: a, text: "Income from house property" }
+      - { id: b, text: "Income from other sources" }
+      - { id: c, text: "Capital gains" }
+      - { id: d, text: "Salaries" }
+    correct: b
+    explanation: "The house property head covers buildings and land appurtenant to them. Rent from vacant land alone falls under income from other sources, unless letting is a business."
+  - topic_id: c7734a40-1804-71a5-8a8d-e2df825427e9
+    difficulty: 3
+    stem: "Family pension received by the legal heirs of a deceased employee is taxable under:"
+    options:
+      - { id: a, text: "Salaries" }
+      - { id: b, text: "Capital gains" }
+      - { id: c, text: "Profits and gains of business" }
+      - { id: d, text: "Income from other sources" }
+    correct: d
+    explanation: "The heirs were never employees of the payer, so family pension cannot be salary in their hands. It is taxed as income from other sources."
+  - topic_id: c7734a40-1804-71a5-8a8d-e2df825427e9
+    difficulty: 2
+    stem: "The annual value of a house that the owner uses for his own residence, which is not let out at any time and gives him no other benefit, is taken as:"
+    options:
+      - { id: a, text: "Fair rent" }
+      - { id: b, text: "Municipal value" }
+      - { id: c, text: "Nil" }
+      - { id: d, text: "Standard rent" }
+    correct: c
+    explanation: "The law takes the annual value of a self-occupied property meeting these conditions as nil, because the owner earns no rent from it."
+  - topic_id: c7734a40-1804-71a5-8a8d-e2df825427e9
+    difficulty: 3
+    stem: "A building owned by an assessee and used for his own business, whose profits are taxable, is:"
+    options:
+      - { id: a, text: "Not charged under 'Income from house property'" }
+      - { id: b, text: "Charged under house property at fair rent" }
+      - { id: c, text: "Charged as income from other sources" }
+      - { id: d, text: "Charged under salaries at nil value" }
+    correct: a
+    explanation: "Property used for the owner's own business or profession is excluded from the house property charge. No notional rent is taxed."
+  - topic_id: c7734a40-1804-71a5-8a8d-e2df825427e9
+    difficulty: 4
+    stem: "Which of the following is NOT a capital asset under income-tax law?"
+    options:
+      - { id: a, text: "Listed shares held as an investment" }
+      - { id: b, text: "A residential house held as an investment" }
+      - { id: c, text: "Gold jewellery held for personal use" }
+      - { id: d, text: "A motor car held for personal use" }
+    correct: d
+    explanation: "Movable property held for personal use is excluded from capital assets as personal effects, but jewellery is specifically kept within the definition. A personal car is a personal effect."
+  - topic_id: c7734a40-1804-71a5-8a8d-e2df825427e9
+    difficulty: 3
+    stem: "Income from letting out plant, machinery or furniture, where letting is not the assessee's business, is taxable under:"
+    options:
+      - { id: a, text: "Income from house property" }
+      - { id: b, text: "Income from other sources" }
+      - { id: c, text: "Salaries" }
+      - { id: d, text: "Capital gains" }
+    correct: b
+    explanation: "Machinery and furniture are not buildings, so their rent is not house property income. If it is not business income, it is income from other sources."
+  - topic_id: c7734a40-1804-71a5-8a8d-e2df825427e9
+    difficulty: 2
+    stem: "Salary received in advance (not taxed earlier) is taxable:"
+    options:
+      - { id: a, text: "In the year of receipt" }
+      - { id: b, text: "In the year it falls due" }
+      - { id: c, text: "Spread over the years of service" }
+      - { id: d, text: "Never, as it is treated as a loan" }
+    correct: a
+    explanation: "Since salary is taxed on due or receipt basis, whichever is earlier, advance salary is taxed when received. A loan from the employer, unlike advance salary, is not income."
+  - topic_id: c7734a40-1804-71a5-8a8d-e2df825427e9
+    difficulty: 3
+    stem: "In computing income from a let-out house property, the standard deduction is:"
+    options:
+      - { id: a, text: "30% of gross annual value" }
+      - { id: b, text: "A flat amount, whatever the rent" }
+      - { id: c, text: "30% of net annual value" }
+      - { id: d, text: "Actual repairs, limited to 30%" }
+    correct: c
+    explanation: "The standard deduction is 30% of net annual value, that is, after deducting municipal taxes paid by the owner. It is allowed whatever the actual repair cost."

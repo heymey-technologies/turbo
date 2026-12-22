@@ -1,0 +1,806 @@
+set: r25-tnpsc-gs-b-1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  # Latest inventions in science and technology
+  - topic_id: 2d106f96-57e3-7578-8a7b-350d0d30d8b2
+    difficulty: 3
+    stem: "CRISPR-Cas9, a technology developed in the 2010s, is mainly used for which purpose?"
+    options:
+      - { id: a, text: "Storing digital data inside DNA strands" }
+      - { id: b, text: "Editing genes at precise locations in DNA" }
+      - { id: c, text: "Measuring the age of rocks and fossils" }
+      - { id: d, text: "Detecting gravitational waves from space" }
+    correct: b
+    explanation: "CRISPR-Cas9 works like molecular scissors: a guide RNA leads the Cas9 enzyme to a chosen DNA sequence, where it cuts so the gene can be changed. It is a gene-editing tool, not a storage or measuring method."
+  - topic_id: 2d106f96-57e3-7578-8a7b-350d0d30d8b2
+    difficulty: 3
+    stem: "Graphene, a material studied for flexible electronics, is best described as:"
+    options:
+      - { id: a, text: "A form of silicon with a cubic crystal lattice" }
+      - { id: b, text: "An alloy of carbon and iron used in tools" }
+      - { id: c, text: "A plastic made by joining ethylene units" }
+      - { id: d, text: "A single layer of carbon atoms in hexagons" }
+    correct: d
+    explanation: "Graphene is a sheet of carbon only one atom thick, with the atoms arranged in hexagons, like a single layer peeled from graphite. The alloy of iron and carbon is steel, not graphene."
+  - topic_id: 2d106f96-57e3-7578-8a7b-350d0d30d8b2
+    difficulty: 4
+    stem: "ISRO's Mars Orbiter Mission (Mangalyaan) was launched in November 2013 by which launch vehicle?"
+    options:
+      - { id: a, text: "PSLV-C25" }
+      - { id: b, text: "GSLV-F10" }
+      - { id: c, text: "GSLV Mk III-M1" }
+      - { id: d, text: "PSLV-C37" }
+    correct: a
+    explanation: "Mangalyaan was launched on 5 November 2013 on PSLV-C25 from Sriharikota. GSLV Mk III-M1 carried Chandrayaan-2 in 2019, and PSLV-C37 is the 2017 flight that placed 104 satellites in orbit."
+  - topic_id: 2d106f96-57e3-7578-8a7b-350d0d30d8b2
+    difficulty: 4
+    stem: "Consider the following statements about Chandrayaan-3: 1. Its lander was named Vikram. 2. Its rover was named Pragyan. 3. It was launched on a PSLV rocket. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "2 and 3 only" }
+      - { id: b, text: "1 and 3 only" }
+      - { id: c, text: "1 and 2 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: c
+    explanation: "The Chandrayaan-3 lander was Vikram and the rover was Pragyan. The mission was launched in July 2023 on LVM3 (earlier called GSLV Mk III), not on a PSLV, so statement 3 is wrong."
+  - topic_id: 2d106f96-57e3-7578-8a7b-350d0d30d8b2
+    difficulty: 2
+    stem: "3D printing, which builds an object layer by layer from a digital design, is also called:"
+    options:
+      - { id: a, text: "Subtractive machining" }
+      - { id: b, text: "Injection moulding" }
+      - { id: c, text: "Additive manufacturing" }
+      - { id: d, text: "Sand casting" }
+    correct: c
+    explanation: "3D printing adds material one thin layer at a time, so it is called additive manufacturing. Machining is the opposite: it cuts material away from a solid block."
+
+  # Laws of motion, force, pressure and energy
+  - topic_id: 0dc6c3c4-951e-70bb-845f-3c7177c4b512
+    difficulty: 1
+    stem: "Newton's first law of motion is also known as the law of:"
+    options:
+      - { id: a, text: "Inertia" }
+      - { id: b, text: "Gravitation" }
+      - { id: c, text: "Acceleration" }
+      - { id: d, text: "Reaction" }
+    correct: a
+    explanation: "The first law says a body stays at rest or keeps moving uniformly in a straight line unless an external force acts on it. This resistance to a change in motion is called inertia."
+  - topic_id: 0dc6c3c4-951e-70bb-845f-3c7177c4b512
+    difficulty: 2
+    stem: "What force is needed to give a body of mass 5 kg an acceleration of 4 m/s²?"
+    options:
+      - { id: a, text: "1.25 N" }
+      - { id: b, text: "9 N" }
+      - { id: c, text: "0.8 N" }
+      - { id: d, text: "20 N" }
+    correct: d
+    explanation: "By Newton's second law, F = m × a = 5 kg × 4 m/s² = 20 N."
+  - topic_id: 0dc6c3c4-951e-70bb-845f-3c7177c4b512
+    difficulty: 3
+    stem: "A ball of mass 2 kg moves with a speed of 3 m/s. What is its kinetic energy?"
+    options:
+      - { id: a, text: "6 J" }
+      - { id: b, text: "9 J" }
+      - { id: c, text: "12 J" }
+      - { id: d, text: "18 J" }
+    correct: b
+    explanation: "Kinetic energy = ½ m v² = ½ × 2 × 3² = 9 J. Forgetting the ½ gives the wrong answer of 18 J."
+  - topic_id: 0dc6c3c4-951e-70bb-845f-3c7177c4b512
+    difficulty: 3
+    stem: "Why is the wall of a dam built thicker at the bottom than at the top?"
+    options:
+      - { id: a, text: "Water near the bottom is denser because it is colder" }
+      - { id: b, text: "A thick base stops water from seeping into the ground" }
+      - { id: c, text: "Air pressure acts mainly on the base of the wall" }
+      - { id: d, text: "Water pressure rises with depth, so the base is pushed hardest" }
+    correct: d
+    explanation: "Pressure in a liquid is p = hρg, so it grows with depth h. The lowest part of the wall faces the greatest pressure and must be the strongest."
+  - topic_id: 0dc6c3c4-951e-70bb-845f-3c7177c4b512
+    difficulty: 4
+    stem: "A gun of mass 4 kg fires a bullet of mass 20 g with a speed of 400 m/s. What is the recoil speed of the gun?"
+    options:
+      - { id: a, text: "1 m/s" }
+      - { id: b, text: "2 m/s" }
+      - { id: c, text: "4 m/s" }
+      - { id: d, text: "20 m/s" }
+    correct: b
+    explanation: "Momentum is conserved, and the total was zero before firing. Bullet momentum = 0.02 kg × 400 m/s = 8 kg m/s, so the gun's speed = 8 ÷ 4 = 2 m/s in the opposite direction."
+
+  # Local governments and Panchayat Raj
+  - topic_id: 60dfc9fd-7f5b-7bcc-8ff5-ccf6a3756872
+    difficulty: 2
+    stem: "Which Constitutional Amendment Act gave constitutional status to Panchayati Raj institutions?"
+    options:
+      - { id: a, text: "42nd Amendment Act" }
+      - { id: b, text: "61st Amendment Act" }
+      - { id: c, text: "73rd Amendment Act" }
+      - { id: d, text: "86th Amendment Act" }
+    correct: c
+    explanation: "The 73rd Amendment Act, 1992 came into force on 24 April 1993. It added Part IX and the Eleventh Schedule for panchayats; the 74th Amendment did the same for urban local bodies."
+  - topic_id: 60dfc9fd-7f5b-7bcc-8ff5-ccf6a3756872
+    difficulty: 3
+    stem: "The three-tier Panchayati Raj system was first inaugurated on 2 October 1959 at:"
+    options:
+      - { id: a, text: "Nagaur, Rajasthan" }
+      - { id: b, text: "Anand, Gujarat" }
+      - { id: c, text: "Kanchipuram, Tamil Nadu" }
+      - { id: d, text: "Wardha, Maharashtra" }
+    correct: a
+    explanation: "Following the Balwant Rai Mehta Committee (1957), Jawaharlal Nehru inaugurated the first three-tier Panchayati Raj system at Nagaur in Rajasthan on 2 October 1959."
+  - topic_id: 60dfc9fd-7f5b-7bcc-8ff5-ccf6a3756872
+    difficulty: 3
+    stem: "How many subjects are listed in the Eleventh Schedule of the Constitution for panchayats?"
+    options:
+      - { id: a, text: "29" }
+      - { id: b, text: "18" }
+      - { id: c, text: "22" }
+      - { id: d, text: "12" }
+    correct: a
+    explanation: "The Eleventh Schedule lists 29 subjects for panchayats. The Twelfth Schedule, for municipalities, lists 18."
+  - topic_id: 60dfc9fd-7f5b-7bcc-8ff5-ccf6a3756872
+    difficulty: 3
+    stem: "Which Directive Principle asks the State to organise village panchayats as units of self-government?"
+    options:
+      - { id: a, text: "Article 44" }
+      - { id: b, text: "Article 48" }
+      - { id: c, text: "Article 40" }
+      - { id: d, text: "Article 51" }
+    correct: c
+    explanation: "Article 40 directs the State to organise village panchayats. Article 44 is about a uniform civil code, Article 48 about agriculture and animal husbandry, and Article 51 about international peace."
+  - topic_id: 60dfc9fd-7f5b-7bcc-8ff5-ccf6a3756872
+    difficulty: 4
+    stem: "Consider the following statements about panchayats under Part IX of the Constitution: 1. Elections to panchayats are conducted by the State Election Commission. 2. Not less than one-third of the seats are reserved for women. 3. A panchayat has a term of six years. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "2 and 3 only" }
+      - { id: b, text: "1 and 2 only" }
+      - { id: c, text: "1 and 3 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: b
+    explanation: "Article 243K gives panchayat elections to the State Election Commission, and Article 243D reserves at least one-third of seats for women. Article 243E fixes the term at five years, so statement 3 is wrong."
+
+  # Location and physical features of India
+  - topic_id: b67158d0-d3b3-7b61-811a-1e8813de3597
+    difficulty: 3
+    stem: "Through how many Indian states does the Tropic of Cancer pass?"
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "7" }
+      - { id: c, text: "9" }
+      - { id: d, text: "8" }
+    correct: d
+    explanation: "The Tropic of Cancer crosses eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram."
+  - topic_id: b67158d0-d3b3-7b61-811a-1e8813de3597
+    difficulty: 2
+    stem: "The southernmost point of the Indian Union is:"
+    options:
+      - { id: a, text: "Kanyakumari" }
+      - { id: b, text: "Rameswaram" }
+      - { id: c, text: "Indira Point" }
+      - { id: d, text: "Point Calimere" }
+    correct: c
+    explanation: "Indira Point on Great Nicobar Island is the southernmost point of India. Kanyakumari is only the southern tip of the mainland."
+  - topic_id: b67158d0-d3b3-7b61-811a-1e8813de3597
+    difficulty: 3
+    stem: "India's Standard Meridian, 82°30' E, passes near which town?"
+    options:
+      - { id: a, text: "Ujjain" }
+      - { id: b, text: "Mirzapur" }
+      - { id: c, text: "Nagpur" }
+      - { id: d, text: "Jabalpur" }
+    correct: b
+    explanation: "Indian Standard Time is taken from the 82°30' E meridian, which passes near Mirzapur in Uttar Pradesh."
+  - topic_id: b67158d0-d3b3-7b61-811a-1e8813de3597
+    difficulty: 2
+    stem: "Which is the highest peak of the Western Ghats and of peninsular India?"
+    options:
+      - { id: a, text: "Anaimudi" }
+      - { id: b, text: "Doddabetta" }
+      - { id: c, text: "Mahendragiri" }
+      - { id: d, text: "Kalsubai" }
+    correct: a
+    explanation: "Anaimudi (2,695 m) in the Anaimalai hills of Kerala is the highest peak in peninsular India. Doddabetta (2,637 m) is the highest peak of the Nilgiris."
+  - topic_id: b67158d0-d3b3-7b61-811a-1e8813de3597
+    difficulty: 4
+    stem: "India extends from about 68°7' E to 97°25' E. Roughly what local time difference does this create between the western and eastern ends of the country?"
+    options:
+      - { id: a, text: "About 30 minutes" }
+      - { id: b, text: "About 1 hour" }
+      - { id: c, text: "About 4 hours" }
+      - { id: d, text: "About 2 hours" }
+    correct: d
+    explanation: "The east-west spread is close to 30 degrees of longitude. Local time changes by 4 minutes per degree, so 30 × 4 = 120 minutes, or about 2 hours."
+
+  # Mechanics, electricity, magnetism, light, sound and heat in daily life
+  - topic_id: 34db051a-0569-739a-8bf3-d11d894ee4d1
+    difficulty: 2
+    stem: "A fuse wire in a household circuit works on which effect of electric current?"
+    options:
+      - { id: a, text: "Magnetic effect" }
+      - { id: b, text: "Heating effect" }
+      - { id: c, text: "Chemical effect" }
+      - { id: d, text: "Lighting effect" }
+    correct: b
+    explanation: "A fuse is a wire of low melting point. When too much current flows, the heat produced melts it and breaks the circuit, protecting the appliances."
+  - topic_id: 34db051a-0569-739a-8bf3-d11d894ee4d1
+    difficulty: 2
+    stem: "In which of the following does sound travel fastest?"
+    options:
+      - { id: a, text: "Vacuum" }
+      - { id: b, text: "Air" }
+      - { id: c, text: "Water" }
+      - { id: d, text: "Steel" }
+    correct: d
+    explanation: "Sound needs a medium and travels fastest in solids, then liquids, then gases. It cannot travel through a vacuum at all."
+  - topic_id: 34db051a-0569-739a-8bf3-d11d894ee4d1
+    difficulty: 2
+    stem: "Which type of mirror is used as a rear-view mirror in vehicles?"
+    options:
+      - { id: a, text: "Convex mirror" }
+      - { id: b, text: "Concave mirror" }
+      - { id: c, text: "Plane mirror" }
+      - { id: d, text: "Cylindrical mirror" }
+    correct: a
+    explanation: "A convex mirror always gives an upright, smaller image and shows a wider area behind the vehicle. Concave mirrors are used in torches and shaving mirrors."
+  - topic_id: 34db051a-0569-739a-8bf3-d11d894ee4d1
+    difficulty: 3
+    stem: "A 100 W bulb is used for 5 hours a day for 30 days. How many units (kWh) of electrical energy does it use?"
+    options:
+      - { id: a, text: "1.5 units" }
+      - { id: b, text: "150 units" }
+      - { id: c, text: "15 units" }
+      - { id: d, text: "50 units" }
+    correct: c
+    explanation: "Energy = power × time = 0.1 kW × (5 × 30) h = 0.1 × 150 = 15 kWh, and 1 kWh is one unit."
+  - topic_id: 34db051a-0569-739a-8bf3-d11d894ee4d1
+    difficulty: 3
+    stem: "A mirage seen on a hot road on a summer afternoon is mainly due to:"
+    options:
+      - { id: a, text: "Dispersion of light" }
+      - { id: b, text: "Diffraction of light" }
+      - { id: c, text: "Total internal reflection of light" }
+      - { id: d, text: "Polarisation of light" }
+    correct: c
+    explanation: "Air just above the hot road is less dense than the air above it. Light from the sky bends more and more as it comes down and is finally totally internally reflected upward, so the road seems to show a pool of water."
+
+  # Monsoon, rainfall, weather and climate
+  - topic_id: 4ac3765f-88fc-7313-816c-4118f9caea73
+    difficulty: 2
+    stem: "Tamil Nadu receives most of its annual rainfall from:"
+    options:
+      - { id: a, text: "The northeast monsoon" }
+      - { id: b, text: "The southwest monsoon" }
+      - { id: c, text: "Western disturbances" }
+      - { id: d, text: "Pre-monsoon thunderstorms" }
+    correct: a
+    explanation: "Most of Tamil Nadu lies in the rain shadow of the Western Ghats during the southwest monsoon. Its main rainy season is the northeast monsoon from October to December."
+  - topic_id: 4ac3765f-88fc-7313-816c-4118f9caea73
+    difficulty: 3
+    stem: "The violent pre-monsoon thunderstorms known as 'Kalbaisakhi' are associated with:"
+    options:
+      - { id: a, text: "Kerala" }
+      - { id: b, text: "Punjab" }
+      - { id: c, text: "Rajasthan" }
+      - { id: d, text: "West Bengal" }
+    correct: d
+    explanation: "Kalbaisakhi, also called Nor'westers, are evening storms of April and May in West Bengal and Assam. Their rain helps tea, jute and rice."
+  - topic_id: 4ac3765f-88fc-7313-816c-4118f9caea73
+    difficulty: 2
+    stem: "'Loo' is the name of:"
+    options:
+      - { id: a, text: "A cold wind blowing in Kashmir in winter" }
+      - { id: b, text: "A hot, dry wind over the northern plains in summer" }
+      - { id: c, text: "A moist wind that brings rain to Kerala in June" }
+      - { id: d, text: "A cyclonic storm on the Coromandel coast" }
+    correct: b
+    explanation: "The Loo is a hot, dry and dusty wind that blows over the plains of north India on May and June afternoons. It can cause heat stroke."
+  - topic_id: 4ac3765f-88fc-7313-816c-4118f9caea73
+    difficulty: 3
+    stem: "Winter rainfall in Punjab and Haryana, which helps the rabi wheat crop, is mainly brought by:"
+    options:
+      - { id: a, text: "The retreating monsoon" }
+      - { id: b, text: "The southwest monsoon" }
+      - { id: c, text: "Cyclones from the Bay of Bengal" }
+      - { id: d, text: "Western disturbances" }
+    correct: d
+    explanation: "Western disturbances are low-pressure systems that come from the Mediterranean region in winter. They bring light rain to the north-western plains and snow to the hills."
+  - topic_id: 4ac3765f-88fc-7313-816c-4118f9caea73
+    difficulty: 4
+    stem: "Consider the following statements: 1. The Coromandel coast gets its heaviest rain from the southwest monsoon. 2. Mawsynram in Meghalaya receives very heavy rainfall. 3. Pre-monsoon 'mango showers' help the ripening of mangoes in Kerala and Karnataka. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 and 3 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1 and 2 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: b
+    explanation: "Mawsynram is one of the wettest places on Earth, and mango showers fall in Kerala and Karnataka before the monsoon. The Coromandel coast gets its heaviest rain from the northeast monsoon, so statement 1 is wrong."
+
+  # National renaissance and early uprisings against British rule
+  - topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 2
+    stem: "The Vellore Mutiny took place in the year:"
+    options:
+      - { id: a, text: "1857" }
+      - { id: b, text: "1799" }
+      - { id: c, text: "1806" }
+      - { id: d, text: "1801" }
+    correct: c
+    explanation: "The sepoys at Vellore Fort rose on 10 July 1806. They objected to new dress rules that banned caste marks and earrings and brought in a new turban."
+  - topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 3
+    stem: "Who founded the Satyashodhak Samaj in 1873?"
+    options:
+      - { id: a, text: "Jyotirao Phule" }
+      - { id: b, text: "Dayananda Saraswati" }
+      - { id: c, text: "Keshab Chandra Sen" }
+      - { id: d, text: "Atmaram Pandurang" }
+    correct: a
+    explanation: "Jyotirao Phule started the Satyashodhak Samaj in Maharashtra to fight caste discrimination. Dayananda Saraswati founded the Arya Samaj, and Atmaram Pandurang founded the Prarthana Samaj."
+  - topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 3
+    stem: "The Tiruchirappalli Proclamation of 1801, which called on people to unite against the British, was issued by:"
+    options:
+      - { id: a, text: "The Marudu brothers" }
+      - { id: b, text: "Veerapandiya Kattabomman" }
+      - { id: c, text: "Puli Thevar" }
+      - { id: d, text: "Dheeran Chinnamalai" }
+    correct: a
+    explanation: "The Marudu brothers of Sivagangai issued the proclamation in June 1801. Kattabomman had already been hanged in 1799, and Puli Thevar's resistance belongs to the 1750s and 1760s."
+  - topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 2
+    stem: "Veerapandiya Kattabomman was the palayakkarar of:"
+    options:
+      - { id: a, text: "Sivagangai" }
+      - { id: b, text: "Nerkattumseval" }
+      - { id: c, text: "Panchalankurichi" }
+      - { id: d, text: "Ramanathapuram" }
+    correct: c
+    explanation: "Kattabomman ruled Panchalankurichi and refused to pay tribute to the East India Company. He was hanged at Kayathar in October 1799. Nerkattumseval was Puli Thevar's base."
+  - topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 4
+    stem: "Consider the following statements: 1. The Theosophical Society has its headquarters at Adyar, Chennai. 2. The Prarthana Samaj was founded in Calcutta. 3. Ramalinga Adigal founded the Samarasa Suddha Sanmarga Sangam. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "2 and 3 only" }
+      - { id: b, text: "1 and 3 only" }
+      - { id: c, text: "1 and 2 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: b
+    explanation: "The Theosophical Society moved its headquarters to Adyar in 1886, and Ramalinga Adigal (Vallalar) founded the Sanmarga Sangam. The Prarthana Samaj was founded in Bombay in 1867, so statement 2 is wrong."
+
+  # Nature of the Indian economy
+  - topic_id: 7f9c51f6-b6e1-7ff0-8f5e-3173df9b752c
+    difficulty: 1
+    stem: "India's economy is best described as a:"
+    options:
+      - { id: a, text: "Capitalist economy" }
+      - { id: b, text: "Socialist economy" }
+      - { id: c, text: "Barter economy" }
+      - { id: d, text: "Mixed economy" }
+    correct: d
+    explanation: "In India both the public sector and the private sector run businesses side by side, which is the mark of a mixed economy."
+  - topic_id: 7f9c51f6-b6e1-7ff0-8f5e-3173df9b752c
+    difficulty: 2
+    stem: "Banking, transport and trade belong to which sector of the economy?"
+    options:
+      - { id: a, text: "Primary sector" }
+      - { id: b, text: "Secondary sector" }
+      - { id: c, text: "Tertiary sector" }
+      - { id: d, text: "Extractive sector" }
+    correct: c
+    explanation: "The tertiary or service sector provides services such as banking, transport and trade. The primary sector uses natural resources, and the secondary sector manufactures goods."
+  - topic_id: 7f9c51f6-b6e1-7ff0-8f5e-3173df9b752c
+    difficulty: 2
+    stem: "India adopted the New Economic Policy of liberalisation, privatisation and globalisation in:"
+    options:
+      - { id: a, text: "1991" }
+      - { id: b, text: "1985" }
+      - { id: c, text: "1997" }
+      - { id: d, text: "2001" }
+    correct: a
+    explanation: "Facing a balance of payments crisis, India began the LPG reforms in July 1991."
+  - topic_id: 7f9c51f6-b6e1-7ff0-8f5e-3173df9b752c
+    difficulty: 4
+    stem: "Consider the following statements: 1. The Planning Commission was a constitutional body. 2. The First Five-Year Plan (1951-56) gave priority to agriculture. 3. The Prime Minister is the chairperson of NITI Aayog. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 and 2 only" }
+      - { id: b, text: "1 and 3 only" }
+      - { id: c, text: "1, 2 and 3" }
+      - { id: d, text: "2 and 3 only" }
+    correct: d
+    explanation: "The Planning Commission was set up in March 1950 by a Cabinet resolution, not by the Constitution, and NITI Aayog replaced it on 1 January 2015 with the Prime Minister as chairperson. The First Plan focused on agriculture and irrigation."
+
+  # Nature of the universe and measurement of physical quantities
+  - topic_id: d67877b1-38d5-7372-8cc1-c0a23ac6d92b
+    difficulty: 1
+    stem: "A light year is a unit of:"
+    options:
+      - { id: a, text: "Time" }
+      - { id: b, text: "Distance" }
+      - { id: c, text: "Speed" }
+      - { id: d, text: "Brightness" }
+    correct: b
+    explanation: "A light year is the distance light travels in one year, about 9.46 × 10¹² km. The word 'year' makes it look like a unit of time, but it measures distance."
+  - topic_id: d67877b1-38d5-7372-8cc1-c0a23ac6d92b
+    difficulty: 2
+    stem: "The SI unit of luminous intensity is the:"
+    options:
+      - { id: a, text: "Lux" }
+      - { id: b, text: "Lumen" }
+      - { id: c, text: "Watt" }
+      - { id: d, text: "Candela" }
+    correct: d
+    explanation: "The candela is one of the seven SI base units and measures luminous intensity. The lumen measures luminous flux and the lux measures illuminance."
+  - topic_id: d67877b1-38d5-7372-8cc1-c0a23ac6d92b
+    difficulty: 3
+    stem: "One astronomical unit (AU) is:"
+    options:
+      - { id: a, text: "The mean distance between the Earth and the Sun" }
+      - { id: b, text: "The distance light travels in one minute" }
+      - { id: c, text: "The mean distance between the Earth and the Moon" }
+      - { id: d, text: "The distance from the Sun to the nearest star" }
+    correct: a
+    explanation: "1 AU is the mean Earth-Sun distance, about 1.496 × 10⁸ km (roughly 150 million km). It is used for distances within the solar system."
+  - topic_id: d67877b1-38d5-7372-8cc1-c0a23ac6d92b
+    difficulty: 3
+    stem: "In a vernier caliper, 10 vernier scale divisions equal 9 main scale divisions, and one main scale division is 1 mm. What is the least count?"
+    options:
+      - { id: a, text: "1 mm" }
+      - { id: b, text: "0.9 mm" }
+      - { id: c, text: "0.1 mm" }
+      - { id: d, text: "0.01 mm" }
+    correct: c
+    explanation: "One vernier division = 9/10 mm = 0.9 mm. Least count = 1 main scale division − 1 vernier division = 1 − 0.9 = 0.1 mm."
+  - topic_id: d67877b1-38d5-7372-8cc1-c0a23ac6d92b
+    difficulty: 4
+    stem: "One parsec is approximately equal to:"
+    options:
+      - { id: a, text: "1 light year" }
+      - { id: b, text: "9.46 light years" }
+      - { id: c, text: "3.26 light years" }
+      - { id: d, text: "100 astronomical units" }
+    correct: c
+    explanation: "A parsec is about 3.26 light years, or about 3.08 × 10¹⁶ m. It is the largest of the three common astronomical distance units."
+
+  # Nutrition, health, hygiene and human diseases
+  - topic_id: 8bda9636-f938-7196-8803-ccb6f50b1c86
+    difficulty: 2
+    stem: "Kwashiorkor in young children is caused mainly by a lack of:"
+    options:
+      - { id: a, text: "Iron" }
+      - { id: b, text: "Iodine" }
+      - { id: c, text: "Vitamin A" }
+      - { id: d, text: "Protein" }
+    correct: d
+    explanation: "Kwashiorkor results from too little protein in the diet, causing swelling and a pot belly. Marasmus results from a lack of both protein and energy."
+  - topic_id: 8bda9636-f938-7196-8803-ccb6f50b1c86
+    difficulty: 2
+    stem: "Malaria spreads from one person to another through the bite of:"
+    options:
+      - { id: a, text: "The female Aedes mosquito" }
+      - { id: b, text: "The female Anopheles mosquito" }
+      - { id: c, text: "The male Culex mosquito" }
+      - { id: d, text: "The common housefly" }
+    correct: b
+    explanation: "Malaria is caused by the protozoan Plasmodium and is carried by the female Anopheles mosquito. Aedes spreads dengue, and Culex spreads filariasis."
+  - topic_id: 8bda9636-f938-7196-8803-ccb6f50b1c86
+    difficulty: 3
+    stem: "Which of the following diseases is caused by a virus?"
+    options:
+      - { id: a, text: "Typhoid" }
+      - { id: b, text: "Cholera" }
+      - { id: c, text: "Tuberculosis" }
+      - { id: d, text: "Measles" }
+    correct: d
+    explanation: "Measles is a viral disease. Typhoid, cholera and tuberculosis are all caused by bacteria."
+  - topic_id: 8bda9636-f938-7196-8803-ccb6f50b1c86
+    difficulty: 4
+    stem: "Consider the following statements: 1. The BCG vaccine protects against tuberculosis. 2. Dengue is spread by the Culex mosquito. 3. Rickets is caused by a lack of vitamin D. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 and 2 only" }
+      - { id: b, text: "1 and 3 only" }
+      - { id: c, text: "2 and 3 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: b
+    explanation: "BCG is the tuberculosis vaccine, and lack of vitamin D causes rickets with soft, bent bones. Dengue is spread by the Aedes mosquito, so statement 2 is wrong."
+
+  # Petroleum products, fertilisers, pesticides and metallurgy
+  - topic_id: 07ef2248-ee8e-7cbb-86f5-86200cbd37e5
+    difficulty: 1
+    stem: "The main ore of aluminium is:"
+    options:
+      - { id: a, text: "Haematite" }
+      - { id: b, text: "Galena" }
+      - { id: c, text: "Bauxite" }
+      - { id: d, text: "Cinnabar" }
+    correct: c
+    explanation: "Aluminium is extracted from bauxite. Haematite is an iron ore, galena a lead ore and cinnabar a mercury ore."
+  - topic_id: 07ef2248-ee8e-7cbb-86f5-86200cbd37e5
+    difficulty: 2
+    stem: "Compressed natural gas (CNG) consists mainly of:"
+    options:
+      - { id: a, text: "Methane" }
+      - { id: b, text: "Butane" }
+      - { id: c, text: "Propane" }
+      - { id: d, text: "Ethylene" }
+    correct: a
+    explanation: "CNG is mostly methane stored under high pressure. LPG, used in kitchens, is mainly propane and butane."
+  - topic_id: 07ef2248-ee8e-7cbb-86f5-86200cbd37e5
+    difficulty: 3
+    stem: "The froth flotation method is used to concentrate which type of ore?"
+    options:
+      - { id: a, text: "Sulphide ores" }
+      - { id: b, text: "Oxide ores" }
+      - { id: c, text: "Carbonate ores" }
+      - { id: d, text: "Halide ores" }
+    correct: a
+    explanation: "In froth flotation, oil wets the sulphide ore particles, which rise with the froth, while water wets the earthy impurities, which sink."
+  - topic_id: 07ef2248-ee8e-7cbb-86f5-86200cbd37e5
+    difficulty: 2
+    stem: "Galvanisation protects iron from rusting by coating it with:"
+    options:
+      - { id: a, text: "Tin" }
+      - { id: b, text: "Copper" }
+      - { id: c, text: "Zinc" }
+      - { id: d, text: "Chromium" }
+    correct: c
+    explanation: "Galvanised iron has a thin layer of zinc. Zinc is more reactive than iron, so it corrodes first and keeps protecting the iron even when the coat is scratched."
+  - topic_id: 07ef2248-ee8e-7cbb-86f5-86200cbd37e5
+    difficulty: 4
+    stem: "Urea, CO(NH₂)₂, is a common nitrogen fertiliser. About what percentage of its mass is nitrogen? (C = 12, O = 16, N = 14, H = 1)"
+    options:
+      - { id: a, text: "23%" }
+      - { id: b, text: "46%" }
+      - { id: c, text: "60%" }
+      - { id: d, text: "82%" }
+    correct: b
+    explanation: "Molar mass of urea = 12 + 16 + 2 × (14 + 2) = 60. Nitrogen = 2 × 14 = 28, and 28 ÷ 60 × 100 is about 46.7%."
+
+  # Population density and distribution
+  - topic_id: 9eae7ed6-0e23-7397-8fe6-de9041a11bbb
+    difficulty: 2
+    stem: "According to Census 2011, which state had the highest population density?"
+    options:
+      - { id: a, text: "Uttar Pradesh" }
+      - { id: b, text: "Kerala" }
+      - { id: c, text: "West Bengal" }
+      - { id: d, text: "Bihar" }
+    correct: d
+    explanation: "Bihar had the highest density in Census 2011, 1,106 persons per sq km, with West Bengal second. Uttar Pradesh had the largest population, which is a different measure."
+  - topic_id: 9eae7ed6-0e23-7397-8fe6-de9041a11bbb
+    difficulty: 2
+    stem: "A district has a population of 24 lakh and an area of 4,000 sq km. What is its population density?"
+    options:
+      - { id: a, text: "60 persons per sq km" }
+      - { id: b, text: "6,000 persons per sq km" }
+      - { id: c, text: "600 persons per sq km" }
+      - { id: d, text: "96 persons per sq km" }
+    correct: c
+    explanation: "Density = population ÷ area = 24,00,000 ÷ 4,000 = 600 persons per sq km."
+  - topic_id: 9eae7ed6-0e23-7397-8fe6-de9041a11bbb
+    difficulty: 3
+    stem: "As per Census 2011, the population density of India was:"
+    options:
+      - { id: a, text: "325 persons per sq km" }
+      - { id: b, text: "382 persons per sq km" }
+      - { id: c, text: "412 persons per sq km" }
+      - { id: d, text: "290 persons per sq km" }
+    correct: b
+    explanation: "India's density in Census 2011 was 382 persons per sq km. The figure of 325 belongs to Census 2001."
+  - topic_id: 9eae7ed6-0e23-7397-8fe6-de9041a11bbb
+    difficulty: 3
+    stem: "Which state had the lowest population density in Census 2011?"
+    options:
+      - { id: a, text: "Arunachal Pradesh" }
+      - { id: b, text: "Sikkim" }
+      - { id: c, text: "Mizoram" }
+      - { id: d, text: "Himachal Pradesh" }
+    correct: a
+    explanation: "Arunachal Pradesh had only 17 persons per sq km. Sikkim had the smallest population, but its area is also small, so its density was higher."
+  - topic_id: 9eae7ed6-0e23-7397-8fe6-de9041a11bbb
+    difficulty: 4
+    stem: "Consider the following statements: 1. The Northern Plains are densely populated because of fertile alluvial soil and assured water. 2. The Thar Desert has a high population density. 3. Population density is the number of persons per unit area. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 and 2 only" }
+      - { id: b, text: "2 and 3 only" }
+      - { id: c, text: "1, 2 and 3" }
+      - { id: d, text: "1 and 3 only" }
+    correct: d
+    explanation: "Fertile soil and water make the Northern Plains crowded, and density is persons per sq km. The dry Thar Desert supports few people, so statement 2 is wrong."
+
+  # Preamble and salient features of the Constitution
+  - topic_id: de1019f6-8e16-7948-8022-b9c5b12ec9c9
+    difficulty: 2
+    stem: "The words 'Socialist', 'Secular' and 'Integrity' were added to the Preamble by the:"
+    options:
+      - { id: a, text: "44th Amendment, 1978" }
+      - { id: b, text: "42nd Amendment, 1976" }
+      - { id: c, text: "24th Amendment, 1971" }
+      - { id: d, text: "52nd Amendment, 1985" }
+    correct: b
+    explanation: "The 42nd Amendment Act of 1976 is the only amendment so far that changed the Preamble. It added these three words."
+  - topic_id: de1019f6-8e16-7948-8022-b9c5b12ec9c9
+    difficulty: 2
+    stem: "The Constituent Assembly adopted the Constitution of India on:"
+    options:
+      - { id: a, text: "26 January 1950" }
+      - { id: b, text: "15 August 1947" }
+      - { id: c, text: "9 December 1946" }
+      - { id: d, text: "26 November 1949" }
+    correct: d
+    explanation: "The Constitution was adopted on 26 November 1949, now observed as Constitution Day. It came fully into force on 26 January 1950."
+  - topic_id: de1019f6-8e16-7948-8022-b9c5b12ec9c9
+    difficulty: 3
+    stem: "The Preamble is based on the Objectives Resolution moved in the Constituent Assembly by:"
+    options:
+      - { id: a, text: "Jawaharlal Nehru" }
+      - { id: b, text: "B.R. Ambedkar" }
+      - { id: c, text: "Rajendra Prasad" }
+      - { id: d, text: "B.N. Rau" }
+    correct: a
+    explanation: "Nehru moved the Objectives Resolution on 13 December 1946 and the Assembly adopted it on 22 January 1947. Its ideals were later shaped into the Preamble."
+  - topic_id: de1019f6-8e16-7948-8022-b9c5b12ec9c9
+    difficulty: 3
+    stem: "The idea of the Directive Principles of State Policy was borrowed from the Constitution of:"
+    options:
+      - { id: a, text: "The USA" }
+      - { id: b, text: "Canada" }
+      - { id: c, text: "Ireland" }
+      - { id: d, text: "Australia" }
+    correct: c
+    explanation: "The Directive Principles come from the Irish Constitution. The idea of Fundamental Rights came from the USA, and a federation with a strong centre from Canada."
+  - topic_id: 4a51d76a-2878-7cd1-8554-8f6cdcfb0e6c
+    difficulty: 2
+    stem: "The number 1729, known as the Hardy-Ramanujan number, is famous because it is:"
+    options:
+      - { id: a, text: "The smallest number that is a sum of two cubes in two different ways" }
+      - { id: b, text: "The largest prime number below two thousand" }
+      - { id: c, text: "The smallest number that is both a perfect square and a cube" }
+      - { id: d, text: "The product of the first four prime numbers" }
+    correct: a
+    explanation: "1729 = 1³ + 12³ = 9³ + 10³, and no smaller number can be written as a sum of two cubes in two ways. It is not prime, since 1729 = 7 × 13 × 19."
+  - topic_id: 4a51d76a-2878-7cd1-8554-8f6cdcfb0e6c
+    difficulty: 3
+    stem: "Kalakshetra, the institution for Bharatanatyam and other arts in Chennai, was founded in 1936 by:"
+    options:
+      - { id: a, text: "T. Balasaraswati" }
+      - { id: b, text: "M.S. Subbulakshmi" }
+      - { id: c, text: "E. Krishna Iyer" }
+      - { id: d, text: "Rukmini Devi Arundale" }
+    correct: d
+    explanation: "Rukmini Devi Arundale founded Kalakshetra at Adyar in 1936 to train students in Bharatanatyam, music and allied arts."
+  - topic_id: 4a51d76a-2878-7cd1-8554-8f6cdcfb0e6c
+    difficulty: 3
+    stem: "The philosophy of Vishishtadvaita (qualified non-dualism) was taught by:"
+    options:
+      - { id: a, text: "Adi Shankara" }
+      - { id: b, text: "Ramanuja" }
+      - { id: c, text: "Madhvacharya" }
+      - { id: d, text: "Vallabhacharya" }
+    correct: b
+    explanation: "Ramanuja, born at Sriperumbudur, taught Vishishtadvaita. Adi Shankara taught Advaita (non-dualism) and Madhvacharya taught Dvaita (dualism)."
+  - topic_id: 4a51d76a-2878-7cd1-8554-8f6cdcfb0e6c
+    difficulty: 3
+    stem: "The 'Chandrasekhar limit', the maximum mass of a stable white dwarf star, is named after:"
+    options:
+      - { id: a, text: "C.V. Raman" }
+      - { id: b, text: "Meghnad Saha" }
+      - { id: c, text: "Homi J. Bhabha" }
+      - { id: d, text: "S. Chandrasekhar" }
+    correct: d
+    explanation: "Subrahmanyan Chandrasekhar showed that a white dwarf cannot be heavier than about 1.4 times the Sun's mass. He shared the Nobel Prize in Physics in 1983."
+  - topic_id: 4a51d76a-2878-7cd1-8554-8f6cdcfb0e6c
+    difficulty: 4
+    stem: "Who was the first musician to receive the Bharat Ratna?"
+    options:
+      - { id: a, text: "Ravi Shankar" }
+      - { id: b, text: "M.S. Subbulakshmi" }
+      - { id: c, text: "Lata Mangeshkar" }
+      - { id: d, text: "Bismillah Khan" }
+    correct: b
+    explanation: "M.S. Subbulakshmi received the Bharat Ratna in 1998. Ravi Shankar received it in 1999, and Lata Mangeshkar and Bismillah Khan in 2001."
+
+  # Public delivery systems and general administration
+  - topic_id: 4a3c7584-10ce-7186-8032-a12fc2181e1b
+    difficulty: 4
+    stem: "Under the National Food Security Act, 2013, subsidised foodgrains can cover up to:"
+    options:
+      - { id: a, text: "50% of the rural and 75% of the urban population" }
+      - { id: b, text: "100% of the rural and 50% of the urban population" }
+      - { id: c, text: "75% of the rural and 50% of the urban population" }
+      - { id: d, text: "60% of the rural and 40% of the urban population" }
+    correct: c
+    explanation: "The Act covers up to 75% of the rural population and up to 50% of the urban population, about two-thirds of the country in all."
+  - topic_id: 4a3c7584-10ce-7186-8032-a12fc2181e1b
+    difficulty: 2
+    stem: "Which body procures foodgrains and keeps the central pool stocks used for the Public Distribution System?"
+    options:
+      - { id: a, text: "Food Corporation of India" }
+      - { id: b, text: "NABARD" }
+      - { id: c, text: "Central Warehousing Corporation" }
+      - { id: d, text: "Commission for Agricultural Costs and Prices" }
+    correct: a
+    explanation: "The Food Corporation of India, set up in 1965, buys, stores and moves foodgrains for the PDS. The CACP only recommends minimum support prices."
+  - topic_id: 4a3c7584-10ce-7186-8032-a12fc2181e1b
+    difficulty: 3
+    stem: "Which Article of the Constitution provides for the creation of All India Services such as the IAS?"
+    options:
+      - { id: a, text: "Article 312" }
+      - { id: b, text: "Article 315" }
+      - { id: c, text: "Article 324" }
+      - { id: d, text: "Article 280" }
+    correct: a
+    explanation: "Article 312 lets Parliament create All India Services after a Rajya Sabha resolution. Article 315 is about Public Service Commissions, 324 the Election Commission and 280 the Finance Commission."
+  - topic_id: 4a3c7584-10ce-7186-8032-a12fc2181e1b
+    difficulty: 3
+    stem: "The Targeted Public Distribution System, which gives separate benefits to families below the poverty line, was introduced in:"
+    options:
+      - { id: a, text: "1965" }
+      - { id: b, text: "1992" }
+      - { id: c, text: "1997" }
+      - { id: d, text: "2013" }
+    correct: c
+    explanation: "The Targeted PDS began in June 1997. The Revamped PDS of 1992 focused on remote and hilly areas, and the National Food Security Act came in 2013."
+  - topic_id: 4a3c7584-10ce-7186-8032-a12fc2181e1b
+    difficulty: 4
+    stem: "Consider the following statements about the National Food Security Act, 2013: 1. The eldest woman of the household, aged 18 or above, is treated as its head for issuing ration cards. 2. Antyodaya Anna Yojana families get 35 kg of foodgrains per person per month. 3. Priority households get 5 kg of foodgrains per person per month. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 and 2 only" }
+      - { id: b, text: "1 and 3 only" }
+      - { id: c, text: "2 and 3 only" }
+      - { id: d, text: "1, 2 and 3" }
+    correct: b
+    explanation: "The Act names the eldest woman aged 18 or above as head of the household, and gives priority households 5 kg per person per month. Antyodaya families get 35 kg per household, not per person, so statement 2 is wrong."
+
+  # Racial and linguistic groups and major tribes
+  - topic_id: 668dc05a-aeb7-759f-80b6-0b668eca3e72
+    difficulty: 2
+    stem: "The Toda tribe, known for buffalo herding and barrel-shaped huts, lives mainly in:"
+    options:
+      - { id: a, text: "The Javadhu hills" }
+      - { id: b, text: "The Kolli hills" }
+      - { id: c, text: "The Shevaroy hills" }
+      - { id: d, text: "The Nilgiri hills" }
+    correct: d
+    explanation: "The Todas are a pastoral tribe of the Nilgiris in Tamil Nadu. They live in small hamlets called munds, in huts shaped like half a barrel."
+  - topic_id: 668dc05a-aeb7-759f-80b6-0b668eca3e72
+    difficulty: 4
+    stem: "Brahui, spoken in the Balochistan region of Pakistan, belongs to which language family?"
+    options:
+      - { id: a, text: "Indo-Aryan" }
+      - { id: b, text: "Sino-Tibetan" }
+      - { id: c, text: "Dravidian" }
+      - { id: d, text: "Austro-Asiatic" }
+    correct: c
+    explanation: "Brahui is a Dravidian language even though it is spoken far from South India. It is often cited as evidence that Dravidian languages were once spread more widely."
+  - topic_id: 668dc05a-aeb7-759f-80b6-0b668eca3e72
+    difficulty: 4
+    stem: "Which language was added to the Eighth Schedule by the 92nd Constitutional Amendment Act, 2003?"
+    options:
+      - { id: a, text: "Konkani" }
+      - { id: b, text: "Santhali" }
+      - { id: c, text: "Sindhi" }
+      - { id: d, text: "Nepali" }
+    correct: b
+    explanation: "The 92nd Amendment added Bodo, Dogri, Maithili and Santhali. Sindhi was added in 1967, and Konkani, Manipuri and Nepali in 1992."
+  - topic_id: 668dc05a-aeb7-759f-80b6-0b668eca3e72
+    difficulty: 3
+    stem: "In which year was Tamil declared the first classical language of India?"
+    options:
+      - { id: a, text: "2004" }
+      - { id: b, text: "2005" }
+      - { id: c, text: "2008" }
+      - { id: d, text: "2013" }
+    correct: a
+    explanation: "Tamil became the first language to receive classical status, in 2004. Sanskrit followed in 2005, Telugu and Kannada in 2008, and Malayalam in 2013."
+  - topic_id: 668dc05a-aeb7-759f-80b6-0b668eca3e72
+    difficulty: 3
+    stem: "Which of the following tribes follows a matrilineal system, in which family name and property pass through the mother?"
+    options:
+      - { id: a, text: "Bhil" }
+      - { id: b, text: "Gond" }
+      - { id: c, text: "Santhal" }
+      - { id: d, text: "Khasi" }
+    correct: d
+    explanation: "The Khasi of Meghalaya are matrilineal, and the youngest daughter usually inherits the family property. The Bhil, Gond and Santhal are patrilineal."

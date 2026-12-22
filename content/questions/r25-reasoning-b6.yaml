@@ -1,0 +1,17 @@
+set: r25-reasoning-b6
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: f0d43071-b33f-7cb7-8ce0-5b7c487181bc
+    difficulty: 3
+    stem: "In a class of 50, 32 students study French and 27 study German. Every student studies at least one of the two. How many study only German?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "9" }
+      - { id: c, text: "18" }
+      - { id: d, text: "22" }
+    correct: c
+    explanation: "Both = 32 + 27 − 50 = 9. Only German = 27 − 9 = 18. Check: only French = 23, and 23 + 9 + 18 = 50."

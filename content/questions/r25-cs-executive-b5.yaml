@@ -1,0 +1,337 @@
+set: r25-cs-executive-b5
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: 08f75bf7-54bd-7876-89b1-4ccbcd244920
+    difficulty: 2
+    stem: "Which of the following is legal and accepted tax planning?"
+    options:
+      - { id: a, text: "Investing in a scheme eligible for deduction under Section 80C" }
+      - { id: b, text: "Concealing income" }
+      - { id: c, text: "Showing false expenses" }
+      - { id: d, text: "Using forged documents" }
+    correct: a
+    explanation: "Tax planning works within the law. Concealment and false claims are tax evasion."
+  - topic_id: 08f75bf7-54bd-7876-89b1-4ccbcd244920
+    difficulty: 2
+    stem: "Tax evasion is:"
+    options:
+      - { id: a, text: "Legal reduction of tax within the law" }
+      - { id: b, text: "Any kind of tax planning" }
+      - { id: c, text: "Illegal reduction of tax liability by concealment or misrepresentation" }
+      - { id: d, text: "Paying tax in advance" }
+    correct: c
+    explanation: "Evasion uses unlawful means. Avoidance uses legal loopholes and planning uses the incentives provided."
+  - topic_id: 08f75bf7-54bd-7876-89b1-4ccbcd244920
+    difficulty: 3
+    stem: "An 'intimation' sent after processing the return, with adjustments for arithmetical errors, is issued under:"
+    options:
+      - { id: a, text: "Section 143(3)" }
+      - { id: b, text: "Section 143(1)" }
+      - { id: c, text: "Section 144" }
+      - { id: d, text: "Section 147" }
+    correct: b
+    explanation: "Section 143(1) is the summary processing. Section 143(3) is a scrutiny assessment."
+  - topic_id: 08f75bf7-54bd-7876-89b1-4ccbcd244920
+    difficulty: 3
+    stem: "A scrutiny assessment is made under:"
+    options:
+      - { id: a, text: "Section 143(1)" }
+      - { id: b, text: "Section 139(1)" }
+      - { id: c, text: "Section 140A" }
+      - { id: d, text: "Section 143(3)" }
+    correct: d
+    explanation: "After notice under Section 143(2), the officer makes a detailed assessment under Section 143(3)."
+  - topic_id: 08f75bf7-54bd-7876-89b1-4ccbcd244920
+    difficulty: 4
+    stem: "Under Section 144, 'best judgment assessment' is made when:"
+    options:
+      - { id: a, text: "The assessee fails to file the return or to comply with a notice" }
+      - { id: b, text: "The return is filed on time" }
+      - { id: c, text: "The assessee pays full tax" }
+      - { id: d, text: "The assessee makes a voluntary revision" }
+    correct: a
+    explanation: "The Assessing Officer estimates the income to the best of his judgment, after giving an opportunity of being heard."
+  - topic_id: 08f75bf7-54bd-7876-89b1-4ccbcd244920
+    difficulty: 3
+    stem: "Assessment of income that has escaped assessment is dealt with in:"
+    options:
+      - { id: a, text: "Section 143(1)" }
+      - { id: b, text: "Section 139" }
+      - { id: c, text: "Section 147" }
+      - { id: d, text: "Section 80C" }
+    correct: c
+    explanation: "If the officer has reason to believe that income has escaped assessment, he can reassess it under Section 147."
+  - topic_id: 08f75bf7-54bd-7876-89b1-4ccbcd244920
+    difficulty: 4
+    stem: "An appeal to the Commissioner of Income-tax (Appeals) must be filed within:"
+    options:
+      - { id: a, text: "15 days" }
+      - { id: b, text: "60 days" }
+      - { id: c, text: "90 days" }
+      - { id: d, text: "30 days from the date of receipt of the order" }
+    correct: d
+    explanation: "Section 249 gives thirty days, with scope for condonation of delay on sufficient cause."
+  - topic_id: 08f75bf7-54bd-7876-89b1-4ccbcd244920
+    difficulty: 4
+    stem: "An appeal to the Income Tax Appellate Tribunal against an order of the CIT(A) must generally be filed within:"
+    options:
+      - { id: a, text: "30 days" }
+      - { id: b, text: "60 days of receipt of the order" }
+      - { id: c, text: "90 days" }
+      - { id: d, text: "120 days" }
+    correct: b
+    explanation: "Section 253(3) prescribes sixty days from the date the order is communicated."
+  - topic_id: 08f75bf7-54bd-7876-89b1-4ccbcd244920
+    difficulty: 4
+    stem: "An appeal to the High Court from an order of the ITAT lies only if the case involves:"
+    options:
+      - { id: a, text: "A substantial question of law" }
+      - { id: b, text: "A question of fact" }
+      - { id: c, text: "Any dispute over the amount of tax" }
+      - { id: d, text: "A change of assessing officer" }
+    correct: a
+    explanation: "Section 260A restricts a High Court appeal to substantial questions of law."
+  - topic_id: 08f75bf7-54bd-7876-89b1-4ccbcd244920
+    difficulty: 4
+    stem: "Under Section 154, a mistake apparent from the record may be rectified within:"
+    options:
+      - { id: a, text: "One year" }
+      - { id: b, text: "Four years from the end of the financial year in which the order was passed" }
+      - { id: c, text: "Two years" }
+      - { id: d, text: "Ten years" }
+    correct: b
+    explanation: "Rectification is allowed for mistakes apparent from the record within four years."
+  - topic_id: 08f75bf7-54bd-7876-89b1-4ccbcd244920
+    difficulty: 2
+    stem: "Tax deducted at source on salary is governed by:"
+    options:
+      - { id: a, text: "Section 194A" }
+      - { id: b, text: "Section 194C" }
+      - { id: c, text: "Section 192" }
+      - { id: d, text: "Section 194J" }
+    correct: c
+    explanation: "Section 192 applies to TDS on salary; 194A to interest, 194C to contractors, 194J to professional fees."
+  - topic_id: 08f75bf7-54bd-7876-89b1-4ccbcd244920
+    difficulty: 3
+    stem: "TDS on payments to contractors is covered by:"
+    options:
+      - { id: a, text: "Section 192" }
+      - { id: b, text: "Section 194A" }
+      - { id: c, text: "Section 195" }
+      - { id: d, text: "Section 194C" }
+    correct: d
+    explanation: "Section 194C deals with payments to resident contractors and sub-contractors."
+  - topic_id: 08f75bf7-54bd-7876-89b1-4ccbcd244920
+    difficulty: 3
+    stem: "Investment in an Equity Linked Savings Scheme qualifies for deduction under:"
+    options:
+      - { id: a, text: "Section 80C" }
+      - { id: b, text: "Section 80D" }
+      - { id: c, text: "Section 24(b)" }
+      - { id: d, text: "Section 80TTA" }
+    correct: a
+    explanation: "ELSS contributions qualify under Section 80C, subject to the overall limit."
+  - topic_id: 08f75bf7-54bd-7876-89b1-4ccbcd244920
+    difficulty: 3
+    stem: "A premium paid for a health insurance policy qualifies for a deduction under:"
+    options:
+      - { id: a, text: "Section 80C" }
+      - { id: b, text: "Section 80E" }
+      - { id: c, text: "Section 80G" }
+      - { id: d, text: "Section 80D" }
+    correct: d
+    explanation: "Section 80D covers health insurance premiums and preventive check-ups; 80E is interest on education loan; 80G is donations."
+  - topic_id: 08f75bf7-54bd-7876-89b1-4ccbcd244920
+    difficulty: 4
+    stem: "Under Section 270A, the penalty for under-reporting of income is:"
+    options:
+      - { id: a, text: "10%" }
+      - { id: b, text: "200% of the tax" }
+      - { id: c, text: "50% of the tax payable on the under-reported income" }
+      - { id: d, text: "1% per month" }
+    correct: c
+    explanation: "Misreporting attracts 200% of the tax payable on the misreported income."
+  - topic_id: 08f75bf7-54bd-7876-89b1-4ccbcd244920
+    difficulty: 3
+    stem: "The Faceless Assessment Scheme is intended to:"
+    options:
+      - { id: a, text: "Remove the right of appeal" }
+      - { id: b, text: "Carry out assessments electronically without personal contact between the officer and the assessee" }
+      - { id: c, text: "Abolish scrutiny assessments" }
+      - { id: d, text: "Allow cash payment of taxes" }
+    correct: b
+    explanation: "The scheme reduces direct interface to improve transparency, with notices and replies handled electronically."
+  - topic_id: 08f75bf7-54bd-7876-89b1-4ccbcd244920
+    difficulty: 3
+    stem: "Self-assessment tax is paid under:"
+    options:
+      - { id: a, text: "Section 140A" }
+      - { id: b, text: "Section 143(1)" }
+      - { id: c, text: "Section 208" }
+      - { id: d, text: "Section 192" }
+    correct: a
+    explanation: "Before filing the return, the assessee pays any tax due as self-assessment tax under Section 140A."
+  - topic_id: be9908bc-d2d3-7a3a-8f49-11b9f1a270a5
+    difficulty: 3
+    stem: "Notice of the situation of the registered office of a company must be given to the Registrar within:"
+    options:
+      - { id: a, text: "7 days of incorporation" }
+      - { id: b, text: "60 days of incorporation" }
+      - { id: c, text: "90 days of incorporation" }
+      - { id: d, text: "30 days of incorporation" }
+    correct: d
+    explanation: "Section 12(2) requires notice of the registered office within thirty days of incorporation."
+  - topic_id: be9908bc-d2d3-7a3a-8f49-11b9f1a270a5
+    difficulty: 2
+    stem: "Which of the following is NOT an essential element of a valid contract?"
+    options:
+      - { id: a, text: "Lawful consideration" }
+      - { id: b, text: "Free consent" }
+      - { id: c, text: "Competent parties" }
+      - { id: d, text: "Registration of the contract in every case" }
+    correct: d
+    explanation: "Registration is needed only for some documents; it is not a general requirement for a valid contract."
+  - topic_id: be9908bc-d2d3-7a3a-8f49-11b9f1a270a5
+    difficulty: 1
+    stem: "The Sales Return Book records:"
+    options:
+      - { id: a, text: "Goods purchased that are returned to suppliers" }
+      - { id: b, text: "Goods sold that are returned by customers" }
+      - { id: c, text: "Cash sales" }
+      - { id: d, text: "Credit purchases" }
+    correct: b
+    explanation: "Goods returned by customers are recorded in the sales return (returns inwards) book."
+  - topic_id: be9908bc-d2d3-7a3a-8f49-11b9f1a270a5
+    difficulty: 2
+    stem: "IGST is levied on the:"
+    options:
+      - { id: a, text: "Intra-State sales of goods" }
+      - { id: b, text: "Sale of agricultural land" }
+      - { id: c, text: "Import of goods into India" }
+      - { id: d, text: "Purchase from an unregistered person in the same State" }
+    correct: c
+    explanation: "Imports are treated as inter-State supplies and attract IGST."
+  - topic_id: be9908bc-d2d3-7a3a-8f49-11b9f1a270a5
+    difficulty: 3
+    stem: "An appeal to the Securities Appellate Tribunal against an order of SEBI must be filed within:"
+    options:
+      - { id: a, text: "15 days" }
+      - { id: b, text: "45 days" }
+      - { id: c, text: "30 days" }
+      - { id: d, text: "90 days" }
+    correct: b
+    explanation: "Section 15T allows forty-five days from the date the order is received."
+  - topic_id: be9908bc-d2d3-7a3a-8f49-11b9f1a270a5
+    difficulty: 1
+    stem: "For income earned in the financial year 2024-25, the assessment year is:"
+    options:
+      - { id: a, text: "2024-25" }
+      - { id: b, text: "2023-24" }
+      - { id: c, text: "2026-27" }
+      - { id: d, text: "2025-26" }
+    correct: d
+    explanation: "The assessment year follows the previous year."
+  - topic_id: be9908bc-d2d3-7a3a-8f49-11b9f1a270a5
+    difficulty: 2
+    stem: "Gross profit ₹40,000 and sales ₹2,00,000. The gross profit ratio is:"
+    options:
+      - { id: a, text: "20%" }
+      - { id: b, text: "2%" }
+      - { id: c, text: "25%" }
+      - { id: d, text: "40%" }
+    correct: a
+    explanation: "The gross profit ratio is gross profit as a share of sales: ₹40,000 ÷ ₹2,00,000 = 0.20, or 20%. The option 25% wrongly uses the cost of sales as the base."
+  - topic_id: be9908bc-d2d3-7a3a-8f49-11b9f1a270a5
+    difficulty: 3
+    stem: "In interpretation of statutes, the word 'may' is generally treated as:"
+    options:
+      - { id: a, text: "Mandatory in every case" }
+      - { id: b, text: "Directory, giving a discretion" }
+      - { id: c, text: "Penal" }
+      - { id: d, text: "Meaningless" }
+    correct: b
+    explanation: "'May' is usually directory and 'shall' mandatory, but the context can reverse this."
+  - topic_id: be9908bc-d2d3-7a3a-8f49-11b9f1a270a5
+    difficulty: 2
+    stem: "The annual return of a company is filed in Form:"
+    options:
+      - { id: a, text: "AOC-4" }
+      - { id: b, text: "ADT-1" }
+      - { id: c, text: "INC-22" }
+      - { id: d, text: "MGT-7" }
+    correct: d
+    explanation: "MGT-7 is the annual return and AOC-4 is the financial statements."
+  - topic_id: be9908bc-d2d3-7a3a-8f49-11b9f1a270a5
+    difficulty: 3
+    stem: "The unpaid seller may exercise the right of stoppage in transit when the buyer:"
+    options:
+      - { id: a, text: "Asks for a discount" }
+      - { id: b, text: "Changes his address" }
+      - { id: c, text: "Complains about the colour" }
+      - { id: d, text: "Becomes insolvent" }
+    correct: d
+    explanation: "Under Section 50 of the Sale of Goods Act, this right arises when the buyer becomes insolvent."
+  - topic_id: be9908bc-d2d3-7a3a-8f49-11b9f1a270a5
+    difficulty: 2
+    stem: "Which of the following is a civil law dealing with foreign exchange?"
+    options:
+      - { id: a, text: "The Companies Act, 2013" }
+      - { id: b, text: "The Foreign Exchange Management Act, 1999" }
+      - { id: c, text: "The Contract Act, 1872" }
+      - { id: d, text: "The Sale of Goods Act, 1930" }
+    correct: b
+    explanation: "FEMA regulates foreign exchange and treats contraventions as civil matters."
+  - topic_id: be9908bc-d2d3-7a3a-8f49-11b9f1a270a5
+    difficulty: 3
+    stem: "Opening stock of material ₹10,000, purchases ₹50,000 and closing stock ₹12,000. The cost of material consumed is:"
+    options:
+      - { id: a, text: "₹72,000" }
+      - { id: b, text: "₹48,000" }
+      - { id: c, text: "₹52,000" }
+      - { id: d, text: "₹60,000" }
+    correct: b
+    explanation: "Material consumed = 10,000 + 50,000 - 12,000 = 48,000."
+  - topic_id: be9908bc-d2d3-7a3a-8f49-11b9f1a270a5
+    difficulty: 2
+    stem: "Simple interest on ₹10,000 at 8% a year for 3 years is:"
+    options:
+      - { id: a, text: "₹800" }
+      - { id: b, text: "₹2,597" }
+      - { id: c, text: "₹3,000" }
+      - { id: d, text: "₹2,400" }
+    correct: d
+    explanation: "Simple interest is principal × rate × time ÷ 100, so ₹10,000 × 8 × 3 ÷ 100 = ₹2,400. The option ₹2,597 is the compound interest figure, which is a different method."
+  - topic_id: be9908bc-d2d3-7a3a-8f49-11b9f1a270a5
+    difficulty: 3
+    stem: "Which of the following is a Key Managerial Personnel of a company under the Companies Act, 2013?"
+    options:
+      - { id: a, text: "An independent director" }
+      - { id: b, text: "The company secretary" }
+      - { id: c, text: "An internal auditor" }
+      - { id: d, text: "A statutory auditor" }
+    correct: b
+    explanation: "KMP include the CEO, managing director or manager, company secretary, whole-time director and chief financial officer."
+  - topic_id: be9908bc-d2d3-7a3a-8f49-11b9f1a270a5
+    difficulty: 2
+    stem: "An asset costing ₹90,000 with no scrap value and a life of 6 years is depreciated on the straight-line method. Annual depreciation is:"
+    options:
+      - { id: a, text: "₹15,000" }
+      - { id: b, text: "₹18,000" }
+      - { id: c, text: "₹10,000" }
+      - { id: d, text: "₹9,000" }
+    correct: a
+    explanation: "With no scrap value, straight-line depreciation spreads the whole cost evenly over the life: ₹90,000 ÷ 6 = ₹15,000 a year."
+  - topic_id: be9908bc-d2d3-7a3a-8f49-11b9f1a270a5
+    difficulty: 3
+    stem: "The legal principle of 'res judicata' means that:"
+    options:
+      - { id: a, text: "A court may ignore a past decision" }
+      - { id: b, text: "A decree is void" }
+      - { id: c, text: "The case is pending" }
+      - { id: d, text: "A matter already decided by a competent court cannot be tried again between the same parties" }
+    correct: d
+    explanation: "Section 11 of the Code of Civil Procedure bars re-trial of matters directly and substantially decided earlier."

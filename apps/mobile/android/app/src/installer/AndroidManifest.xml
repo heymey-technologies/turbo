@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Sideload APK only (see app/build.gradle.kts). Lets the app open Android's install screen for its own update.
+         Never in the Google Play bundle: Play restricts this permission and updates through its own screen. -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+</manifest>

@@ -1,0 +1,447 @@
+# r29-ctet: official syllabus, one subject per paper (or per shared topic block). Built by scripts/content/build-syllabus-r29.mjs; edit the data modules, not this file.
+# Every subject is its own verifiable unit with source_url, source_title and retrieved_at. Draft until a reviewer checks it against the official document.
+# Subject names: '<Level> · Group <N> · Paper <N> <Title>' (see content/syllabus/README-r29.md). Topic ids are stable hashes of the topic code.
+exam:
+  code: ctet
+  official_syllabus_url: https://ctet.nic.in/information-bulletin/
+review_status: in_review
+
+subjects:
+  - code: r29-ctet-common-cdp
+    name: "CTET Common · Paper 1 and Paper 2 · Child Development and Pedagogy"
+    exam: ctet
+    level: core
+    source_url: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+    source_title: "CTET September 2026 Information Bulletin, Appendix I: structure and content of syllabus"
+    retrieved_at: "2026-12-04T05:18:16Z"
+    sources:
+      - url: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+        title: "CTET September 2026 Information Bulletin, Appendix I: structure and content of syllabus"
+        retrieved_at: "2026-12-04T05:18:16Z"
+    topics:
+      - id: 3363f903-cedb-7c52-8809-144b3ad9efd4
+        code: r29-ctet-common-cdp.concept-of-development-and-its-relationship-with-lea
+        name: "Concept of development and its relationship with learning; principles of development"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 56926783-b69d-76bf-8cbe-3f824e5bc45c
+        code: r29-ctet-common-cdp.influence-of-heredity-and-environment
+        name: "Influence of heredity and environment"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 6e1bb743-fc13-7e16-84fd-11180e3403d4
+        code: r29-ctet-common-cdp.socialization-processes-teacher-parents-and-peers
+        name: "Socialization processes: teacher, parents and peers"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 3c1b089c-b471-76bb-848c-2f7d82b92eab
+        code: r29-ctet-common-cdp.piaget-kohlberg-and-vygotsky-constructs-and-critical
+        name: "Piaget, Kohlberg and Vygotsky: constructs and critical perspectives"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: dfcc1100-2ec4-75cf-8cad-0da72b74f194
+        code: r29-ctet-common-cdp.child-centred-and-progressive-education
+        name: "Child-centred and progressive education"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: ae5c1ff7-4b7c-7389-8357-e43afa198e22
+        code: r29-ctet-common-cdp.intelligence-critical-perspective-and-multi-dimensio
+        name: "Intelligence: critical perspective and multi-dimensional intelligence; language and thought"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 54a25311-253a-7dfb-8582-20b8f339be69
+        code: r29-ctet-common-cdp.gender-as-a-social-construct-gender-roles-bias-and-e
+        name: "Gender as a social construct: gender roles, bias and educational practice"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: be222313-2567-77d2-8052-e0b5017635e2
+        code: r29-ctet-common-cdp.individual-differences-and-diversity-of-language-cas
+        name: "Individual differences and diversity of language, caste, gender, community and religion"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 8c274d28-f3c4-7fee-8179-815e3a4a5884
+        code: r29-ctet-common-cdp.assessment-for-learning-and-of-learning-school-based
+        name: "Assessment for learning and of learning; school-based and continuous and comprehensive evaluation"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: b72ea802-b922-7aa0-84d6-0818b35db9b3
+        code: r29-ctet-common-cdp.formulating-questions-to-assess-readiness-critical-t
+        name: "Formulating questions to assess readiness, critical thinking and learner achievement"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 1fc5affe-71b2-719b-845a-8bc142273e2d
+        code: r29-ctet-common-cdp.inclusive-education-learners-from-diverse-background
+        name: "Inclusive education: learners from diverse backgrounds and children with special needs"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 5b8a5297-7e83-75df-81ff-4a034e732380
+        code: r29-ctet-common-cdp.how-children-think-and-learn-why-children-fail-to-ac
+        name: "How children think and learn; why children fail to achieve success in school"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: c3f9ca7e-cfcf-708e-80fb-00937c924116
+        code: r29-ctet-common-cdp.basic-processes-of-teaching-and-learning-learning-as
+        name: "Basic processes of teaching and learning; learning as a social activity"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 25efdfae-f5ce-7316-8177-f2d8e79e1b3b
+        code: r29-ctet-common-cdp.child-as-a-problem-solver-and-scientific-investigato
+        name: "Child as a problem solver and scientific investigator; errors as steps in learning"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 9cf508f4-8c2f-7ff3-8fbe-9f8b313fc69c
+        code: r29-ctet-common-cdp.cognition-and-emotions-motivation-and-learning-perso
+        name: "Cognition and emotions; motivation and learning; personal and environmental factors in learning"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+
+  - code: r29-ctet-common-language
+    name: "CTET Common · Paper 1 and Paper 2 · Language I and Language II"
+    exam: ctet
+    level: core
+    source_url: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+    source_title: "CTET September 2026 Information Bulletin, Appendix I: structure and content of syllabus"
+    retrieved_at: "2026-12-04T05:18:16Z"
+    sources:
+      - url: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+        title: "CTET September 2026 Information Bulletin, Appendix I: structure and content of syllabus"
+        retrieved_at: "2026-12-04T05:18:16Z"
+    topics:
+      - id: db258bc0-7132-7fa9-8085-d5bc2658527a
+        code: r29-ctet-common-language.language-comprehension-unseen-prose-drama-or-poem-pa
+        name: "Language comprehension: unseen prose, drama or poem passages with comprehension, inference, grammar and verbal ability"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: a7a7c228-1aa2-7bbf-838c-9b1805fec9e5
+        code: r29-ctet-common-language.learning-and-acquisition-principles-of-language-teac
+        name: "Learning and acquisition; principles of language teaching"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: b32b1d40-72cf-72b8-8377-ec7b48bc1f00
+        code: r29-ctet-common-language.role-of-listening-and-speaking-function-of-language
+        name: "Role of listening and speaking; function of language and how children use it"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 0b65dfbe-8856-7691-82eb-ac56b5caa62f
+        code: r29-ctet-common-language.role-of-grammar-in-learning-a-language-to-communicat
+        name: "Role of grammar in learning a language to communicate ideas"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: b9c1037e-2ac3-7680-8dac-e6cd0b220fc1
+        code: r29-ctet-common-language.teaching-language-in-a-diverse-classroom-difficultie
+        name: "Teaching language in a diverse classroom: difficulties, errors and disorders"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: d1730ebf-8524-7a0b-815f-6aedc469c2d8
+        code: r29-ctet-common-language.language-skills-evaluating-comprehension-and-profici
+        name: "Language skills; evaluating comprehension and proficiency in speaking, listening, reading and writing"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: ae7c60ce-7516-7171-86f6-d77f98357abf
+        code: r29-ctet-common-language.teaching-learning-materials-textbooks-multimedia-and
+        name: "Teaching-learning materials: textbooks, multimedia and multilingual classroom resources; remedial teaching"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+
+  - code: r29-ctet-p1-maths
+    name: "CTET Paper 1 · Mathematics (Classes 1 to 5)"
+    exam: ctet
+    level: basics
+    source_url: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+    source_title: "CTET September 2026 Information Bulletin, Appendix I: structure and content of syllabus"
+    retrieved_at: "2026-12-04T05:18:16Z"
+    sources:
+      - url: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+        title: "CTET September 2026 Information Bulletin, Appendix I: structure and content of syllabus"
+        retrieved_at: "2026-12-04T05:18:16Z"
+    topics:
+      - id: 81d23933-72b0-7119-8328-6e67ffa7f654
+        code: r29-ctet-p1-maths.geometry-shapes-and-spatial-understanding-solids-aro
+        name: "Content · Geometry, Shapes and Spatial Understanding, Solids around Us"
+        level: basics
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 470634ab-cfa5-7d03-8b47-ea7040cedcfa
+        code: r29-ctet-p1-maths.numbers-addition-and-subtraction-multiplication-divi
+        name: "Content · Numbers, Addition and Subtraction, Multiplication, Division"
+        level: basics
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 383dffcf-d836-7618-8453-a3eccce99622
+        code: r29-ctet-p1-maths.measurement-weight-time-volume
+        name: "Content · Measurement: Weight, Time, Volume"
+        level: basics
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: add8bfe2-07a1-7f5e-839a-313f7ba54a6c
+        code: r29-ctet-p1-maths.data-handling-patterns-money
+        name: "Content · Data Handling, Patterns, Money"
+        level: basics
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 2faa4dd0-b4a5-739f-8263-3793db4321a0
+        code: r29-ctet-p1-maths.nature-of-mathematics-and-logical-thinking-children
+        name: "Pedagogical issues · Nature of mathematics and logical thinking; children's reasoning and meaning-making"
+        level: basics
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 45f51bae-cc0d-72c1-8ddd-4969083f1794
+        code: r29-ctet-p1-maths.place-and-language-of-mathematics-in-the-curriculum
+        name: "Pedagogical issues · Place and language of mathematics in the curriculum; community mathematics"
+        level: basics
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 10fc3692-5ead-7711-8871-bcaebd853171
+        code: r29-ctet-p1-maths.evaluation-through-formal-and-informal-methods
+        name: "Pedagogical issues · Evaluation through formal and informal methods"
+        level: basics
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: b310302e-a0f7-75fb-86ca-c18aaf96e2e7
+        code: r29-ctet-p1-maths.problems-of-teaching-error-analysis-diagnostic-and-r
+        name: "Pedagogical issues · Problems of teaching; error analysis; diagnostic and remedial teaching"
+        level: basics
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+
+  - code: r29-ctet-p1-evs
+    name: "CTET Paper 1 · Environmental Studies (Classes 1 to 5)"
+    exam: ctet
+    level: basics
+    source_url: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+    source_title: "CTET September 2026 Information Bulletin, Appendix I: structure and content of syllabus"
+    retrieved_at: "2026-12-04T05:18:16Z"
+    sources:
+      - url: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+        title: "CTET September 2026 Information Bulletin, Appendix I: structure and content of syllabus"
+        retrieved_at: "2026-12-04T05:18:16Z"
+    topics:
+      - id: 4904b4f3-8d58-7356-872d-697619dd9395
+        code: r29-ctet-p1-evs.family-and-friends-relationships-work-and-play-anima
+        name: "Content · Family and Friends: relationships, work and play, animals, plants"
+        level: basics
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 09533e47-45f3-7a78-845d-0ed192704046
+        code: r29-ctet-p1-evs.food
+        name: "Content · Food"
+        level: basics
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 115f0636-2e97-7b6e-83a9-3b4f2ff28e2d
+        code: r29-ctet-p1-evs.shelter
+        name: "Content · Shelter"
+        level: basics
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 1e792b8a-a57e-7753-8e90-26fa356ce0da
+        code: r29-ctet-p1-evs.water
+        name: "Content · Water"
+        level: basics
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 72fd5d9d-af04-7f9a-8416-522560acdef7
+        code: r29-ctet-p1-evs.travel
+        name: "Content · Travel"
+        level: basics
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 610561ec-0ee8-718a-88d6-a4bbfb69aceb
+        code: r29-ctet-p1-evs.things-we-make-and-do
+        name: "Content · Things We Make and Do"
+        level: basics
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: d7d65aca-4ddd-7e72-8487-c713b6cbb557
+        code: r29-ctet-p1-evs.concept-scope-and-significance-of-evs-integrated-evs
+        name: "Pedagogical issues · Concept, scope and significance of EVS; integrated EVS; environmental education"
+        level: basics
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 96eecc82-5b5b-709e-858c-d3490742514a
+        code: r29-ctet-p1-evs.learning-principles-relation-to-science-and-social-s
+        name: "Pedagogical issues · Learning principles; relation to science and social science; approaches to presenting concepts"
+        level: basics
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 67a53b44-bb56-7526-8b6c-4aab863f96a9
+        code: r29-ctet-p1-evs.activities-experiments-practical-work-and-discussion
+        name: "Pedagogical issues · Activities, experiments, practical work and discussion"
+        level: basics
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 6df860c9-cb73-7d64-8144-cac5db444bd0
+        code: r29-ctet-p1-evs.cce-teaching-aids-and-problems-of-teaching-evs
+        name: "Pedagogical issues · CCE, teaching aids and problems of teaching EVS"
+        level: basics
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+
+  - code: r29-ctet-p2-maths-science
+    name: "CTET Paper 2 · Mathematics and Science (Classes 6 to 8)"
+    exam: ctet
+    level: core
+    source_url: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+    source_title: "CTET September 2026 Information Bulletin, Appendix I: structure and content of syllabus"
+    retrieved_at: "2026-12-04T05:18:16Z"
+    sources:
+      - url: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+        title: "CTET September 2026 Information Bulletin, Appendix I: structure and content of syllabus"
+        retrieved_at: "2026-12-04T05:18:16Z"
+    topics:
+      - id: 75e1be3e-93ae-7bea-872d-3834317569c4
+        code: r29-ctet-p2-maths-science.number-system
+        name: "Mathematics content · Number System"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 24e0d64f-e841-7b7c-898f-728d04f298d2
+        code: r29-ctet-p2-maths-science.algebra
+        name: "Mathematics content · Algebra"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 899d4f5b-fd47-7a2d-8403-5e0473193b30
+        code: r29-ctet-p2-maths-science.geometry
+        name: "Mathematics content · Geometry"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 07fb2a55-48f6-7c84-8ba9-fde931e4d6d0
+        code: r29-ctet-p2-maths-science.mensuration
+        name: "Mathematics content · Mensuration"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: e272b461-70cd-700d-81e0-257ef00c2ea1
+        code: r29-ctet-p2-maths-science.data-handling
+        name: "Mathematics content · Data Handling"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: f35a4cb6-c71f-7e14-8b4b-9aeb5bde6604
+        code: r29-ctet-p2-maths-science.nature-of-mathematics-and-logical-thinking-place-and
+        name: "Mathematics pedagogical issues · Nature of mathematics and logical thinking; place and language of mathematics; community mathematics"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 4c03f7a5-1216-7e91-8a4f-fb800194fb5c
+        code: r29-ctet-p2-maths-science.evaluation-remedial-teaching-and-problems-of-teachin
+        name: "Mathematics pedagogical issues · Evaluation, remedial teaching and problems of teaching"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 54c3387c-da21-7237-8ecd-608636a6590e
+        code: r29-ctet-p2-maths-science.food
+        name: "Science content · Food"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: d391e11d-7517-7340-8468-3582092f123d
+        code: r29-ctet-p2-maths-science.materials
+        name: "Science content · Materials"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: dc7b0dbd-adea-7e44-8081-185b191035f7
+        code: r29-ctet-p2-maths-science.the-world-of-the-living
+        name: "Science content · The World of the Living"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 8323e336-a88a-7c51-8306-ad32b6f2fa87
+        code: r29-ctet-p2-maths-science.moving-things-people-and-ideas
+        name: "Science content · Moving Things, People and Ideas"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 63f320a2-ff70-7946-86bd-99114c6029b9
+        code: r29-ctet-p2-maths-science.how-things-work-electric-current-circuits-and-magnet
+        name: "Science content · How Things Work: electric current, circuits and magnets"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: be301493-aa26-7333-873c-c87ca0ef1170
+        code: r29-ctet-p2-maths-science.natural-phenomena
+        name: "Science content · Natural Phenomena"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 67ea6663-6d6a-740f-8c7e-956f1552f6c5
+        code: r29-ctet-p2-maths-science.natural-resources
+        name: "Science content · Natural Resources"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 5de33b5d-60a6-77c2-890c-9bae173a1906
+        code: r29-ctet-p2-maths-science.nature-and-structure-of-science-aims-and-objectives
+        name: "Science pedagogical issues · Nature and structure of science; aims and objectives; understanding and appreciating science"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 72a9525b-88c1-7106-8fb6-aa411500d58e
+        code: r29-ctet-p2-maths-science.integrated-approach-observation-experiment-and-disco
+        name: "Science pedagogical issues · Integrated approach; observation, experiment and discovery; innovation"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: ff615faa-a758-7fbe-8aae-7c0c46871ed4
+        code: r29-ctet-p2-maths-science.text-material-and-aids-evaluation-cognitive-psycho-m
+        name: "Science pedagogical issues · Text material and aids; evaluation (cognitive, psycho-motor, affective); problems; remedial teaching"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+
+  - code: r29-ctet-p2-social-studies
+    name: "CTET Paper 2 · Social Studies and Social Sciences (Classes 6 to 8)"
+    exam: ctet
+    level: core
+    source_url: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+    source_title: "CTET September 2026 Information Bulletin, Appendix I: structure and content of syllabus"
+    retrieved_at: "2026-12-04T05:18:16Z"
+    sources:
+      - url: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+        title: "CTET September 2026 Information Bulletin, Appendix I: structure and content of syllabus"
+        retrieved_at: "2026-12-04T05:18:16Z"
+    topics:
+      - id: c1d27cbc-c7ca-7249-8573-d10752cce7e3
+        code: r29-ctet-p2-social-studies.earliest-societies-first-farmers-and-herders-first-c
+        name: "History · Earliest societies, first farmers and herders, first cities and early states"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 38101328-aaa4-72ae-82e8-e6c3d98da914
+        code: r29-ctet-p2-social-studies.new-ideas-the-first-empires-and-contacts-with-distan
+        name: "History · New ideas, the first empires and contacts with distant lands"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: d9bb118c-1273-7c03-8f86-8b9e4043a33a
+        code: r29-ctet-p2-social-studies.political-developments-culture-and-science-new-kings
+        name: "History · Political developments, culture and science; new kings and kingdoms; Sultans of Delhi; architecture"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 8a6ad0e9-112e-77d8-8536-ef2c4663ec68
+        code: r29-ctet-p2-social-studies.creation-of-an-empire-social-change-regional-culture
+        name: "History · Creation of an empire; social change; regional cultures"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 49f67bf5-ff97-7a11-8ff2-8c0c0fdf9933
+        code: r29-ctet-p2-social-studies.establishment-of-company-power-rural-life-colonialis
+        name: "History · Establishment of Company power; rural life; colonialism and tribal societies; the Revolt of 1857-58"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 35733068-216f-79cd-8049-ec95fae5cd44
+        code: r29-ctet-p2-social-studies.women-and-reform-challenging-the-caste-system-the-na
+        name: "History · Women and reform; challenging the caste system; the nationalist movement; India after independence"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: e16b6401-95da-794c-8ce4-7931605bf894
+        code: r29-ctet-p2-social-studies.geography-as-a-social-study-and-as-a-science-earth-i
+        name: "Geography · Geography as a social study and as a science; Earth in the solar system; the globe"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: a6a1148c-a192-79a4-848e-66c5cf52a90b
+        code: r29-ctet-p2-social-studies.environment-natural-and-human-air-and-water
+        name: "Geography · Environment: natural and human; air and water"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 94f2b545-e410-7e08-8074-8c1968e9dd6a
+        code: r29-ctet-p2-social-studies.human-environment-settlement-transport-and-communica
+        name: "Geography · Human environment: settlement, transport and communication; resources; agriculture"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 264c4dcd-89b8-713c-8f1c-480107993ffa
+        code: r29-ctet-p2-social-studies.diversity-government-local-government-and-state-gove
+        name: "Social and Political Life · Diversity, government, local government and state government"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: 4c016e55-ca53-7908-8d3e-f35cec58eade
+        code: r29-ctet-p2-social-studies.making-a-living-democracy-understanding-media-unpack
+        name: "Social and Political Life · Making a living, democracy, understanding media, unpacking gender"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: b30feb95-d491-7ce7-8f28-0fa025b7b0f0
+        code: r29-ctet-p2-social-studies.the-constitution-parliamentary-government-the-judici
+        name: "Social and Political Life · The Constitution, parliamentary government, the judiciary, social justice and the marginalised"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: d3fc9328-cbb4-723b-837f-b12153ae5f31
+        code: r29-ctet-p2-social-studies.concept-and-nature-of-social-science-classroom-proce
+        name: "Pedagogical issues · Concept and nature of social science; classroom processes, activities and discourse"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: bc0923dc-ccdd-7eb8-8ee3-1cce99beab54
+        code: r29-ctet-p2-social-studies.developing-critical-thinking-enquiry-and-empirical-e
+        name: "Pedagogical issues · Developing critical thinking; enquiry and empirical evidence"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+      - id: fb95229f-05c2-7088-8bfd-4dbd2b697ce6
+        code: r29-ctet-p2-social-studies.problems-of-teaching-primary-and-secondary-sources-p
+        name: "Pedagogical issues · Problems of teaching; primary and secondary sources; project work; evaluation"
+        level: core
+        source: "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf"
+

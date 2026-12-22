@@ -1,0 +1,54 @@
+# R33 lit-check questions, batch 22 (top-ups). Original questions written for HeyMey. Shown as "practice set, not official".
+set: r33-batch-22
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R33 draft, in review), written from the official syllabus topic names."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-05
+  exam: cs-professional, tnpsc-group-1
+questions:
+  - id: 5e330000-0022-4000-8000-000000000001
+    topic_id: 8150d081-190e-7b4e-8f5e-306ba6d31bfe
+    difficulty: 2
+    stem: "In a SWOT analysis of a company, which of these is an internal factor?"
+    options:
+      - { id: a, text: "A new government regulation" }
+      - { id: b, text: "A skilled and loyal workforce" }
+      - { id: c, text: "A rival's price cut" }
+      - { id: d, text: "A shift in customer tastes in the market" }
+    correct: b
+    explanation: "Strengths and weaknesses are internal to the firm. Regulation, competitors and market tastes are external opportunities or threats."
+  - id: 5e330000-0022-4000-8000-000000000002
+    topic_id: 0d082bda-0b74-7b9a-80aa-1a832bc1fcee
+    difficulty: 2
+    stem: "Pointing to a man, a woman says, \"He is the son of my mother's only brother.\" How is the man related to her?"
+    options:
+      - { id: a, text: "Maternal cousin" }
+      - { id: b, text: "Brother" }
+      - { id: c, text: "Nephew" }
+      - { id: d, text: "Paternal uncle" }
+    correct: a
+    explanation: "Her mother's brother is her maternal uncle, and his son is her maternal cousin."
+  - id: 5e330000-0022-4000-8000-000000000003
+    topic_id: 5e6e1ea3-3bb8-7f63-855a-b7cbcbb1e5e1
+    difficulty: 2
+    stem: "Which Article of the Constitution of India provides for the office of the Vice-President?"
+    options:
+      - { id: a, text: "Article 52" }
+      - { id: b, text: "Article 63" }
+      - { id: c, text: "Article 74" }
+      - { id: d, text: "Article 79" }
+    correct: b
+    explanation: "Article 63 says there shall be a Vice-President of India. Article 52 is for the President."
+  - id: 5e330000-0022-4000-8000-000000000004
+    topic_id: 0a36ecc8-bac7-7f28-8925-6815b0b92625
+    difficulty: 2
+    stem: "Which movement did Mahatma Gandhi launch in 1930 with the Dandi March?"
+    options:
+      - { id: a, text: "Quit India Movement" }
+      - { id: b, text: "Non-Cooperation Movement" }
+      - { id: c, text: "Civil Disobedience Movement" }
+      - { id: d, text: "Swadeshi Movement" }
+    correct: c
+    explanation: "The Dandi March of 1930, a protest against the salt law, began the Civil Disobedience Movement."

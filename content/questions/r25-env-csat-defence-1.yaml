@@ -1,0 +1,816 @@
+set: r25-env-csat-defence-1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  # ---------------------------------------------------------------- Ecology and ecosystems (basics)
+  - topic_id: 8b361c63-f668-73bc-8d0c-98e2c842efac
+    difficulty: 2
+    stem: "Who introduced the term 'ecosystem' in 1935?"
+    options:
+      - { id: a, text: "Arthur Tansley" }
+      - { id: b, text: "Ernst Haeckel" }
+      - { id: c, text: "Eugene Odum" }
+      - { id: d, text: "Charles Elton" }
+    correct: a
+    explanation: "The British ecologist Arthur Tansley proposed the word ecosystem in 1935. Ernst Haeckel coined the older word 'ecology' in 1866."
+  - topic_id: 8b361c63-f668-73bc-8d0c-98e2c842efac
+    difficulty: 1
+    stem: "In a pond ecosystem, which organisms are the main primary producers?"
+    options:
+      - { id: a, text: "Zooplankton" }
+      - { id: b, text: "Small fish" }
+      - { id: c, text: "Phytoplankton" }
+      - { id: d, text: "Bacteria in the mud" }
+    correct: c
+    explanation: "Phytoplankton are tiny floating plants and algae that make food by photosynthesis, so they form the first trophic level. Zooplankton and fish are consumers, and mud bacteria are decomposers."
+  - topic_id: 8b361c63-f668-73bc-8d0c-98e2c842efac
+    difficulty: 3
+    stem: "The '10 per cent law' of energy transfer between trophic levels is credited to:"
+    options:
+      - { id: a, text: "Charles Elton" }
+      - { id: b, text: "Eugene Odum" }
+      - { id: c, text: "Ernst Haeckel" }
+      - { id: d, text: "Raymond Lindeman" }
+    correct: d
+    explanation: "Raymond Lindeman's 1942 study of energy flow in a lake led to the rule that only about 10 per cent of energy passes from one trophic level to the next. Charles Elton is known for food chains and the pyramid of numbers."
+  - topic_id: 8b361c63-f668-73bc-8d0c-98e2c842efac
+    difficulty: 3
+    stem: "Producers in a grassland fix 10,000 J of energy. Using the 10 per cent law, how much energy reaches the tertiary consumers?"
+    options:
+      - { id: a, text: "1,000 J" }
+      - { id: b, text: "100 J" }
+      - { id: c, text: "10 J" }
+      - { id: d, text: "1 J" }
+    correct: c
+    explanation: "Primary consumers get 1,000 J, secondary consumers 100 J and tertiary consumers 10 J. Each step keeps about one tenth of the level below."
+  - topic_id: 8b361c63-f668-73bc-8d0c-98e2c842efac
+    difficulty: 3
+    stem: "In the open sea, the pyramid of biomass is usually:"
+    options:
+      - { id: a, text: "Upright" }
+      - { id: b, text: "Inverted" }
+      - { id: c, text: "Spindle-shaped" }
+      - { id: d, text: "Rectangular" }
+    correct: b
+    explanation: "At any moment the standing biomass of phytoplankton is small, because they are eaten and replaced quickly. The biomass of fish above them is larger, so the pyramid stands upside down."
+  - topic_id: 8b361c63-f668-73bc-8d0c-98e2c842efac
+    difficulty: 2
+    stem: "Which ecological pyramid is always upright and can never be inverted?"
+    options:
+      - { id: a, text: "Pyramid of numbers" }
+      - { id: b, text: "Pyramid of biomass" }
+      - { id: c, text: "Pyramid of species count" }
+      - { id: d, text: "Pyramid of energy" }
+    correct: d
+    explanation: "Energy is lost as heat at every step, so each higher level always has less energy than the one below. Numbers and biomass pyramids can be inverted, for example in a tree or in the sea."
+  - topic_id: 8b361c63-f668-73bc-8d0c-98e2c842efac
+    difficulty: 1
+    stem: "Which organisms are the main decomposers in most ecosystems?"
+    options:
+      - { id: a, text: "Green algae and mosses" }
+      - { id: b, text: "Fungi and bacteria" }
+      - { id: c, text: "Herbivorous insects" }
+      - { id: d, text: "Ferns and lichens" }
+    correct: b
+    explanation: "Fungi and bacteria break down dead plants and animals and return nutrients to the soil. Algae, mosses and ferns are producers, and herbivorous insects are consumers."
+  - topic_id: 8b361c63-f668-73bc-8d0c-98e2c842efac
+    difficulty: 2
+    stem: "The zone where two ecosystems meet and blend, such as the border between a forest and a grassland, is called:"
+    options:
+      - { id: a, text: "An ecotone" }
+      - { id: b, text: "An ecological niche" }
+      - { id: c, text: "A biome" }
+      - { id: d, text: "A habitat" }
+    correct: a
+    explanation: "An ecotone is a transition zone between two neighbouring ecosystems. A niche is the role of a species, and a biome is a large regional community."
+  - topic_id: 8b361c63-f668-73bc-8d0c-98e2c842efac
+    difficulty: 3
+    stem: "An ecotone often holds more species, and a higher density of some species, than either community next to it. This is called:"
+    options:
+      - { id: a, text: "Ecological succession" }
+      - { id: b, text: "Biomagnification" }
+      - { id: c, text: "Edge effect" }
+      - { id: d, text: "Competitive exclusion" }
+    correct: c
+    explanation: "Species from both neighbouring communities, plus some that live only at the boundary, meet in the ecotone. Ecologists call this the edge effect."
+  - topic_id: 8b361c63-f668-73bc-8d0c-98e2c842efac
+    difficulty: 2
+    stem: "The functional role of a species in its community, including what it eats, where it lives and how it interacts with others, is its:"
+    options:
+      - { id: a, text: "Habitat" }
+      - { id: b, text: "Niche" }
+      - { id: c, text: "Ecotone" }
+      - { id: d, text: "Biome" }
+    correct: b
+    explanation: "A habitat is the address of a species, while its niche is its profession: the resources it uses and its relations with other species."
+  - topic_id: 8b361c63-f668-73bc-8d0c-98e2c842efac
+    difficulty: 2
+    stem: "In primary succession on bare rock, which organisms usually arrive first as pioneer species?"
+    options:
+      - { id: a, text: "Shrubs" }
+      - { id: b, text: "Grasses" }
+      - { id: c, text: "Ferns" }
+      - { id: d, text: "Lichens" }
+    correct: d
+    explanation: "Lichens can grow on bare rock and release acids that slowly break it into soil. Mosses follow, and grasses and shrubs come much later once soil has built up."
+  - topic_id: 8b361c63-f668-73bc-8d0c-98e2c842efac
+    difficulty: 2
+    stem: "The final, fairly stable community that develops at the end of ecological succession is called the:"
+    options:
+      - { id: a, text: "Climax community" }
+      - { id: b, text: "Pioneer community" }
+      - { id: c, text: "Seral community" }
+      - { id: d, text: "Ecotone community" }
+    correct: a
+    explanation: "Succession passes through pioneer and seral (intermediate) stages and ends in a climax community that stays in balance with the local climate."
+  - topic_id: 8b361c63-f668-73bc-8d0c-98e2c842efac
+    difficulty: 3
+    stem: "Consider the following statements: 1. A detritus food chain begins with dead organic matter. 2. In a grazing food chain, decomposers form the first trophic level. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: "A detritus food chain starts with dead matter eaten by detritivores and decomposers. A grazing food chain starts with green plants (producers), so statement 2 is wrong."
+  - topic_id: 8b361c63-f668-73bc-8d0c-98e2c842efac
+    difficulty: 3
+    stem: "An orchid grows on the branch of a mango tree, gets support and light, and neither harms nor helps the tree. This relationship is:"
+    options:
+      - { id: a, text: "Parasitism" }
+      - { id: b, text: "Commensalism" }
+      - { id: c, text: "Mutualism" }
+      - { id: d, text: "Amensalism" }
+    correct: b
+    explanation: "In commensalism one partner benefits and the other is unaffected. The orchid benefits and the mango tree is neither helped nor harmed."
+  - topic_id: 8b361c63-f668-73bc-8d0c-98e2c842efac
+    difficulty: 2
+    stem: "A lichen is a close mutualistic partnership between:"
+    options:
+      - { id: a, text: "A bacterium and a moss" }
+      - { id: b, text: "A fungus and a fern" }
+      - { id: c, text: "An alga and a protozoan" }
+      - { id: d, text: "A fungus and an alga" }
+    correct: d
+    explanation: "In a lichen the alga (or cyanobacterium) makes food by photosynthesis and the fungus gives shelter and absorbs water and minerals. Both partners gain."
+  - topic_id: 8b361c63-f668-73bc-8d0c-98e2c842efac
+    difficulty: 4
+    stem: "Which biogeochemical cycle has no significant reservoir in the atmosphere?"
+    options:
+      - { id: a, text: "Carbon cycle" }
+      - { id: b, text: "Nitrogen cycle" }
+      - { id: c, text: "Phosphorus cycle" }
+      - { id: d, text: "Water cycle" }
+    correct: c
+    explanation: "Phosphorus is stored mainly in rocks and is released by weathering, so it is a sedimentary cycle. Carbon, nitrogen and water all have large atmospheric stores."
+
+  # ---------------------------------------------------------------- Biodiversity and conservation (core)
+  - topic_id: 302b5a61-dc3c-76e3-8e6e-34e7aa4fadc2
+    difficulty: 2
+    stem: "The idea of 'biodiversity hotspots' was first proposed in 1988 by:"
+    options:
+      - { id: a, text: "Edward O. Wilson" }
+      - { id: b, text: "Norman Myers" }
+      - { id: c, text: "Paul Ehrlich" }
+      - { id: d, text: "Rachel Carson" }
+    correct: b
+    explanation: "The British ecologist Norman Myers proposed hotspots: regions very rich in endemic species that have already lost much of their natural habitat."
+  - topic_id: 302b5a61-dc3c-76e3-8e6e-34e7aa4fadc2
+    difficulty: 3
+    stem: "How many of the world's recognised biodiversity hotspots include parts of India?"
+    options:
+      - { id: a, text: "Two" }
+      - { id: b, text: "Three" }
+      - { id: c, text: "Four" }
+      - { id: d, text: "Five" }
+    correct: c
+    explanation: "India has parts of four hotspots: the Himalaya, Indo-Burma, the Western Ghats and Sri Lanka, and Sundaland (which includes the Nicobar Islands)."
+  - topic_id: 302b5a61-dc3c-76e3-8e6e-34e7aa4fadc2
+    difficulty: 3
+    stem: "Which of the following is NOT a biodiversity hotspot that includes Indian territory?"
+    options:
+      - { id: a, text: "Himalaya" }
+      - { id: b, text: "Indo-Burma" }
+      - { id: c, text: "Sundaland" }
+      - { id: d, text: "Eastern Ghats" }
+    correct: d
+    explanation: "The Eastern Ghats are rich in species but are not a listed hotspot. The Indian hotspots are the Himalaya, Indo-Burma, the Western Ghats and Sri Lanka, and Sundaland."
+  - topic_id: 302b5a61-dc3c-76e3-8e6e-34e7aa4fadc2
+    difficulty: 1
+    stem: "Which of the following is an ex-situ method of conservation?"
+    options:
+      - { id: a, text: "National park" }
+      - { id: b, text: "Biosphere reserve" }
+      - { id: c, text: "Seed bank" }
+      - { id: d, text: "Wildlife sanctuary" }
+    correct: c
+    explanation: "Ex-situ means outside the natural habitat. A seed bank stores seeds away from where the plants grow. National parks, sanctuaries and biosphere reserves protect species where they live (in-situ)."
+  - topic_id: 302b5a61-dc3c-76e3-8e6e-34e7aa4fadc2
+    difficulty: 2
+    stem: "In a biosphere reserve, the zone that is strictly protected and normally kept free of human activity is the:"
+    options:
+      - { id: a, text: "Core zone" }
+      - { id: b, text: "Buffer zone" }
+      - { id: c, text: "Transition zone" }
+      - { id: d, text: "Cultural zone" }
+    correct: a
+    explanation: "A biosphere reserve has a protected core, a buffer zone where research and limited use are allowed, and an outer transition zone where people live and work."
+  - topic_id: 302b5a61-dc3c-76e3-8e6e-34e7aa4fadc2
+    difficulty: 3
+    stem: "Biosphere reserves are recognised internationally under which UNESCO programme?"
+    options:
+      - { id: a, text: "Ramsar Convention on Wetlands" }
+      - { id: b, text: "Man and the Biosphere Programme" }
+      - { id: c, text: "World Heritage Convention" }
+      - { id: d, text: "Convention on Migratory Species" }
+    correct: b
+    explanation: "UNESCO's Man and the Biosphere (MAB) Programme, started in 1971, builds the world network of biosphere reserves. Ramsar covers wetlands, a separate treaty."
+  - topic_id: 302b5a61-dc3c-76e3-8e6e-34e7aa4fadc2
+    difficulty: 2
+    stem: "On the IUCN Red List, which category marks the highest risk of extinction for a species that still survives in the wild?"
+    options:
+      - { id: a, text: "Vulnerable" }
+      - { id: b, text: "Endangered" }
+      - { id: c, text: "Near Threatened" }
+      - { id: d, text: "Critically Endangered" }
+    correct: d
+    explanation: "The threatened categories, from lower to higher risk, are Vulnerable, Endangered and Critically Endangered. Near Threatened is below Vulnerable."
+  - topic_id: 302b5a61-dc3c-76e3-8e6e-34e7aa4fadc2
+    difficulty: 3
+    stem: "The International Union for Conservation of Nature (IUCN) has its headquarters in:"
+    options:
+      - { id: a, text: "Geneva" }
+      - { id: b, text: "Gland" }
+      - { id: c, text: "Nairobi" }
+      - { id: d, text: "Paris" }
+    correct: b
+    explanation: "IUCN is based in Gland, Switzerland. Nairobi hosts UNEP, and Geneva hosts several other UN bodies, which makes it a common wrong guess."
+  - topic_id: 302b5a61-dc3c-76e3-8e6e-34e7aa4fadc2
+    difficulty: 4
+    stem: "The 'rivet popper' hypothesis compares species in an ecosystem to rivets in an aeroplane wing. Who proposed it?"
+    options:
+      - { id: a, text: "Paul Ehrlich" }
+      - { id: b, text: "David Tilman" }
+      - { id: c, text: "Edward O. Wilson" }
+      - { id: d, text: "Alexander von Humboldt" }
+    correct: a
+    explanation: "The ecologist Paul Ehrlich used the analogy: losing a few rivets may not matter, but losing many, or a key one, can make the whole system fail."
+  - topic_id: 302b5a61-dc3c-76e3-8e6e-34e7aa4fadc2
+    difficulty: 4
+    stem: "Which naturalist observed that species richness in a region rises with the area explored, but only up to a limit?"
+    options:
+      - { id: a, text: "Paul Ehrlich" }
+      - { id: b, text: "Norman Myers" }
+      - { id: c, text: "Alexander von Humboldt" }
+      - { id: d, text: "Robert May" }
+    correct: c
+    explanation: "Alexander von Humboldt described the species-area relationship from his explorations in South America. Robert May is known for estimating the total number of species on Earth."
+  - topic_id: 302b5a61-dc3c-76e3-8e6e-34e7aa4fadc2
+    difficulty: 3
+    stem: "Among the main causes of biodiversity loss, which is considered the most important driver of extinction of plants and animals?"
+    options:
+      - { id: a, text: "Habitat loss and fragmentation" }
+      - { id: b, text: "Invasion by alien species" }
+      - { id: c, text: "Co-extinction of linked species" }
+      - { id: d, text: "Over-exploitation by people" }
+    correct: a
+    explanation: "Clearing and breaking up forests, wetlands and grasslands removes the living space of many species at once, so habitat loss leads the list. The other three are also causes, but smaller ones."
+  - topic_id: 302b5a61-dc3c-76e3-8e6e-34e7aa4fadc2
+    difficulty: 2
+    stem: "Which introduced plant has spread over many Indian ponds and lakes, choking them and cutting off oxygen to fish?"
+    options:
+      - { id: a, text: "Lotus" }
+      - { id: b, text: "Hydrilla" }
+      - { id: c, text: "Vallisneria" }
+      - { id: d, text: "Water hyacinth" }
+    correct: d
+    explanation: "Water hyacinth (Eichhornia), brought from South America as an ornamental plant, grows into thick mats on still water. Lotus, Hydrilla and Vallisneria are native aquatic plants."
+  - topic_id: 302b5a61-dc3c-76e3-8e6e-34e7aa4fadc2
+    difficulty: 2
+    stem: "Sacred groves protected by local communities in Meghalaya, the Western Ghats and other regions are an example of:"
+    options:
+      - { id: a, text: "Ex-situ conservation by the state" }
+      - { id: b, text: "In-situ conservation through tradition" }
+      - { id: c, text: "Gene bank conservation" }
+      - { id: d, text: "Botanical garden conservation" }
+    correct: b
+    explanation: "Sacred groves are patches of natural forest left untouched for religious reasons, so species are protected where they grow. That is in-situ conservation led by communities."
+  - topic_id: 302b5a61-dc3c-76e3-8e6e-34e7aa4fadc2
+    difficulty: 3
+    stem: "Seeds, sperm and other living tissue can be stored for very long periods in liquid nitrogen at about:"
+    options:
+      - { id: a, text: "−20 °C" }
+      - { id: b, text: "−80 °C" }
+      - { id: c, text: "−196 °C" }
+      - { id: d, text: "−273 °C" }
+    correct: c
+    explanation: "Liquid nitrogen boils at about −196 °C, and cryopreservation uses it to stop almost all biological activity. −273 °C is absolute zero, which cannot be reached in practice."
+  - topic_id: 302b5a61-dc3c-76e3-8e6e-34e7aa4fadc2
+    difficulty: 2
+    stem: "Project Tiger was launched by the Government of India in:"
+    options:
+      - { id: a, text: "1952" }
+      - { id: b, text: "1965" }
+      - { id: c, text: "1972" }
+      - { id: d, text: "1973" }
+    correct: d
+    explanation: "Project Tiger began in 1973 with a small number of tiger reserves. The Wildlife (Protection) Act, a common trap, was passed a year earlier, in 1972."
+  - topic_id: 302b5a61-dc3c-76e3-8e6e-34e7aa4fadc2
+    difficulty: 3
+    stem: "Consider the following statements: 1. Species diversity generally increases as we move from the poles towards the equator. 2. Tropical regions have fewer species because their climate changes sharply with the seasons. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: "Diversity is highest near the equator. One reason given is that tropical climates are fairly stable through the year, which is the opposite of statement 2."
+
+  # ---------------------------------------------------------------- Pollution (core)
+  - topic_id: 8868cad0-5221-7035-8698-fa0c6e82aaff
+    difficulty: 2
+    stem: "Minamata disease, first reported in Japan, was caused by eating fish contaminated with:"
+    options:
+      - { id: a, text: "Cadmium" }
+      - { id: b, text: "Mercury" }
+      - { id: c, text: "Lead" }
+      - { id: d, text: "Arsenic" }
+    correct: b
+    explanation: "A factory released mercury compounds into Minamata Bay. The mercury built up in fish and caused nerve damage in people who ate them."
+  - topic_id: 8868cad0-5221-7035-8698-fa0c6e82aaff
+    difficulty: 3
+    stem: "Itai-itai disease, which causes painful softening of bones, is linked to poisoning by:"
+    options:
+      - { id: a, text: "Mercury" }
+      - { id: b, text: "Lead" }
+      - { id: c, text: "Cadmium" }
+      - { id: d, text: "Fluoride" }
+    correct: c
+    explanation: "Itai-itai disease was found in Japan where rice fields were watered with river water polluted by cadmium from mining. Mercury caused Minamata disease instead."
+  - topic_id: 8868cad0-5221-7035-8698-fa0c6e82aaff
+    difficulty: 3
+    stem: "'Blue baby syndrome' in infants is caused mainly by high levels of which substance in drinking water?"
+    options:
+      - { id: a, text: "Nitrate" }
+      - { id: b, text: "Fluoride" }
+      - { id: c, text: "Arsenic" }
+      - { id: d, text: "Lead" }
+    correct: a
+    explanation: "Nitrate from fertilisers can reach groundwater. In infants it reduces the blood's ability to carry oxygen, giving the skin a bluish colour."
+  - topic_id: 8868cad0-5221-7035-8698-fa0c6e82aaff
+    difficulty: 2
+    stem: "A river sample shows a very high Biochemical Oxygen Demand (BOD). This means the water:"
+    options:
+      - { id: a, text: "Is very clean and safe to drink" }
+      - { id: b, text: "Holds a lot of dissolved oxygen" }
+      - { id: c, text: "Contains very few microbes" }
+      - { id: d, text: "Carries a heavy load of organic matter" }
+    correct: d
+    explanation: "BOD is the oxygen microbes need to break down organic matter in the water. More organic waste, such as sewage, means a higher BOD and more pollution."
+  - topic_id: 8868cad0-5221-7035-8698-fa0c6e82aaff
+    difficulty: 2
+    stem: "Eutrophication of a lake, with algal blooms and fish deaths, is mainly caused by an excess of:"
+    options:
+      - { id: a, text: "Heavy metals" }
+      - { id: b, text: "Phosphates and nitrates" }
+      - { id: c, text: "Dissolved oxygen" }
+      - { id: d, text: "Suspended sand" }
+    correct: b
+    explanation: "Nutrients from fertiliser runoff, detergents and sewage make algae grow fast. When the algae die and decay, oxygen in the water drops and fish die."
+  - topic_id: 8868cad0-5221-7035-8698-fa0c6e82aaff
+    difficulty: 2
+    stem: "The rise in concentration of a persistent toxin such as DDT at each higher trophic level is called:"
+    options:
+      - { id: a, text: "Eutrophication" }
+      - { id: b, text: "Bioremediation" }
+      - { id: c, text: "Biomagnification" }
+      - { id: d, text: "Biodegradation" }
+    correct: c
+    explanation: "DDT is not broken down or excreted easily, so each predator collects the toxin from all the prey it eats. Fish-eating birds end up with the highest levels."
+  - topic_id: 8868cad0-5221-7035-8698-fa0c6e82aaff
+    difficulty: 3
+    stem: "Catalytic converters fitted to petrol vehicles commonly use which metals as catalysts?"
+    options:
+      - { id: a, text: "Platinum, palladium and rhodium" }
+      - { id: b, text: "Iron, copper and zinc" }
+      - { id: c, text: "Lead, tin and mercury" }
+      - { id: d, text: "Nickel, chromium and cobalt" }
+    correct: a
+    explanation: "These precious metals help convert carbon monoxide, unburnt hydrocarbons and nitrogen oxides into carbon dioxide, water and nitrogen. Leaded petrol cannot be used because lead spoils the catalyst."
+  - topic_id: 8868cad0-5221-7035-8698-fa0c6e82aaff
+    difficulty: 3
+    stem: "An electrostatic precipitator in a thermal power plant is used to remove:"
+    options:
+      - { id: a, text: "Sulphur dioxide gas" }
+      - { id: b, text: "Carbon dioxide gas" }
+      - { id: c, text: "Nitrogen oxide gases" }
+      - { id: d, text: "Particulate matter such as fly ash" }
+    correct: d
+    explanation: "The precipitator gives dust particles an electric charge and collects them on plates of opposite charge. It does not remove gases; sulphur dioxide needs a scrubber."
+  - topic_id: 8868cad0-5221-7035-8698-fa0c6e82aaff
+    difficulty: 2
+    stem: "PM2.5 refers to airborne particles with a diameter of:"
+    options:
+      - { id: a, text: "2.5 millimetres or less" }
+      - { id: b, text: "25 micrometres or less" }
+      - { id: c, text: "2.5 micrometres or less" }
+      - { id: d, text: "2.5 nanometres or less" }
+    correct: c
+    explanation: "PM stands for particulate matter, and 2.5 is the size limit in micrometres. Such fine particles can reach deep into the lungs."
+  - topic_id: 8868cad0-5221-7035-8698-fa0c6e82aaff
+    difficulty: 2
+    stem: "Ozone in the stratosphere is destroyed mainly by chlorine released from:"
+    options:
+      - { id: a, text: "Carbon monoxide" }
+      - { id: b, text: "Chlorofluorocarbons" }
+      - { id: c, text: "Methane" }
+      - { id: d, text: "Sulphur dioxide" }
+    correct: b
+    explanation: "Ultraviolet light breaks CFC molecules in the stratosphere and frees chlorine atoms. A single chlorine atom can destroy a very large number of ozone molecules."
+  - topic_id: 8868cad0-5221-7035-8698-fa0c6e82aaff
+    difficulty: 2
+    stem: "The thickness of the ozone layer is measured in:"
+    options:
+      - { id: a, text: "Decibels" }
+      - { id: b, text: "Dobson units" }
+      - { id: c, text: "Hertz" }
+      - { id: d, text: "Becquerels" }
+    correct: b
+    explanation: "One Dobson unit is a very thin layer of ozone measured as if it were squeezed to standard temperature and pressure. Decibels measure sound and becquerels measure radioactivity."
+  - topic_id: 8868cad0-5221-7035-8698-fa0c6e82aaff
+    difficulty: 3
+    stem: "Rain is usually called acid rain when its pH falls below about:"
+    options:
+      - { id: a, text: "7.0" }
+      - { id: b, text: "6.5" }
+      - { id: c, text: "6.0" }
+      - { id: d, text: "5.6" }
+    correct: d
+    explanation: "Clean rain is already slightly acidic, about pH 5.6, because carbon dioxide dissolves in it. Sulphur and nitrogen oxides push the pH lower than that."
+  - topic_id: 8868cad0-5221-7035-8698-fa0c6e82aaff
+    difficulty: 2
+    stem: "The gas that leaked from a pesticide plant in the Bhopal disaster of December 1984 was:"
+    options:
+      - { id: a, text: "Chlorine" }
+      - { id: b, text: "Phosgene" }
+      - { id: c, text: "Hydrogen sulphide" }
+      - { id: d, text: "Methyl isocyanate" }
+    correct: d
+    explanation: "Methyl isocyanate escaped from the Union Carbide plant in Bhopal. The disaster led to the Environment (Protection) Act, 1986."
+  - topic_id: 8868cad0-5221-7035-8698-fa0c6e82aaff
+    difficulty: 1
+    stem: "Mottled teeth and bone deformities seen in some dry districts are caused by too much of which substance in groundwater?"
+    options:
+      - { id: a, text: "Fluoride" }
+      - { id: b, text: "Iron" }
+      - { id: c, text: "Nitrate" }
+      - { id: d, text: "Calcium" }
+    correct: a
+    explanation: "Excess fluoride causes dental and skeletal fluorosis. Small amounts protect teeth, but high levels damage teeth and bones."
+  - topic_id: 8868cad0-5221-7035-8698-fa0c6e82aaff
+    difficulty: 4
+    stem: "Consider the following statements: 1. Ozone near the ground is a pollutant and a part of photochemical smog. 2. Photochemical smog forms mainly in cold, damp weather with heavy coal smoke. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: "Photochemical smog needs strong sunlight acting on vehicle exhaust, so it forms in warm, sunny weather. Cold, damp weather with coal smoke produces classical (sulphurous) smog."
+  - topic_id: 8868cad0-5221-7035-8698-fa0c6e82aaff
+    difficulty: 4
+    stem: "Which of the following is a secondary air pollutant, formed in the air rather than released directly?"
+    options:
+      - { id: a, text: "Sulphur dioxide" }
+      - { id: b, text: "Carbon monoxide" }
+      - { id: c, text: "Peroxyacetyl nitrate (PAN)" }
+      - { id: d, text: "Nitric oxide" }
+    correct: c
+    explanation: "PAN forms when sunlight drives reactions between nitrogen oxides and hydrocarbons. The other three come straight out of exhausts and chimneys, so they are primary pollutants."
+
+  # ---------------------------------------------------------------- Climate change (core)
+  - topic_id: 793818a7-346f-743d-824d-e60ffd0603bf
+    difficulty: 3
+    stem: "Which is the most abundant greenhouse gas in Earth's atmosphere?"
+    options:
+      - { id: a, text: "Carbon dioxide" }
+      - { id: b, text: "Water vapour" }
+      - { id: c, text: "Methane" }
+      - { id: d, text: "Ozone" }
+    correct: b
+    explanation: "Water vapour is present in far larger amounts than carbon dioxide and traps a lot of heat. Carbon dioxide is the main greenhouse gas added by human activity."
+  - topic_id: 793818a7-346f-743d-824d-e60ffd0603bf
+    difficulty: 4
+    stem: "Which of these gases has the highest global warming potential per molecule over 100 years?"
+    options:
+      - { id: a, text: "Carbon dioxide" }
+      - { id: b, text: "Methane" }
+      - { id: c, text: "Nitrous oxide" }
+      - { id: d, text: "Sulphur hexafluoride" }
+    correct: d
+    explanation: "Sulphur hexafluoride, used in electrical equipment, traps thousands of times more heat than the same mass of carbon dioxide and lasts for thousands of years. Methane and nitrous oxide are strong but far below it."
+  - topic_id: 793818a7-346f-743d-824d-e60ffd0603bf
+    difficulty: 2
+    stem: "The United Nations Framework Convention on Climate Change (UNFCCC) was opened for signature at:"
+    options:
+      - { id: a, text: "Stockholm, 1972" }
+      - { id: b, text: "Rio de Janeiro, 1992" }
+      - { id: c, text: "Kyoto, 1997" }
+      - { id: d, text: "Johannesburg, 2002" }
+    correct: b
+    explanation: "The UNFCCC was adopted in 1992 and opened for signature at the Earth Summit in Rio de Janeiro. Kyoto (1997) is where its protocol was adopted."
+  - topic_id: 793818a7-346f-743d-824d-e60ffd0603bf
+    difficulty: 3
+    stem: "The Kyoto Protocol set legally binding emission reduction targets for:"
+    options:
+      - { id: a, text: "Developed countries listed in Annex I" }
+      - { id: b, text: "All countries in equal measure" }
+      - { id: c, text: "Small island countries only" }
+      - { id: d, text: "Developing countries only" }
+    correct: a
+    explanation: "Kyoto followed common but differentiated responsibilities: industrialised (Annex I) countries took binding targets, while developing countries such as India did not."
+  - topic_id: 793818a7-346f-743d-824d-e60ffd0603bf
+    difficulty: 2
+    stem: "The temperature goal of the Paris Agreement (2015) is to hold the rise in global average temperature, compared with pre-industrial levels, to:"
+    options:
+      - { id: a, text: "Below 3 °C, aiming for 2.5 °C" }
+      - { id: b, text: "Below 1 °C, aiming for 0.5 °C" }
+      - { id: c, text: "Well below 2 °C, aiming for 1.5 °C" }
+      - { id: d, text: "Below 4 °C, aiming for 3 °C" }
+    correct: c
+    explanation: "Article 2 of the Paris Agreement aims to keep warming well below 2 °C and to pursue efforts to limit it to 1.5 °C above pre-industrial levels."
+  - topic_id: 793818a7-346f-743d-824d-e60ffd0603bf
+    difficulty: 3
+    stem: "The Intergovernmental Panel on Climate Change (IPCC) was set up in 1988 by:"
+    options:
+      - { id: a, text: "WMO and UNEP" }
+      - { id: b, text: "UNESCO and FAO" }
+      - { id: c, text: "World Bank and IMF" }
+      - { id: d, text: "WHO and UNDP" }
+    correct: a
+    explanation: "The World Meteorological Organization and the UN Environment Programme created the IPCC to assess climate science. It reviews research; it does not run its own experiments."
+  - topic_id: 793818a7-346f-743d-824d-e60ffd0603bf
+    difficulty: 3
+    stem: "Under the Paris Agreement, the climate action plans that each country prepares and updates are called:"
+    options:
+      - { id: a, text: "Clean Development Mechanisms" }
+      - { id: b, text: "Certified Emission Reductions" }
+      - { id: c, text: "Joint Implementation projects" }
+      - { id: d, text: "Nationally Determined Contributions" }
+    correct: d
+    explanation: "Each party sets its own targets in a Nationally Determined Contribution (NDC). The other three options are tools from the Kyoto Protocol."
+  - topic_id: 793818a7-346f-743d-824d-e60ffd0603bf
+    difficulty: 3
+    stem: "The Clean Development Mechanism (CDM), which let developed countries earn credits from projects in developing countries, was created under:"
+    options:
+      - { id: a, text: "The Montreal Protocol" }
+      - { id: b, text: "The Kyoto Protocol" }
+      - { id: c, text: "The Paris Agreement" }
+      - { id: d, text: "The Ramsar Convention" }
+    correct: b
+    explanation: "The CDM was one of the Kyoto Protocol's flexible mechanisms, along with emissions trading and joint implementation."
+  - topic_id: 793818a7-346f-743d-824d-e60ffd0603bf
+    difficulty: 2
+    stem: "Capturing carbon dioxide and storing it for a long time in forests, soils or rock layers is called:"
+    options:
+      - { id: a, text: "Carbon sequestration" }
+      - { id: b, text: "Carbon leakage" }
+      - { id: c, text: "Carbon footprint" }
+      - { id: d, text: "Carbon trading" }
+    correct: a
+    explanation: "Sequestration locks carbon away from the atmosphere. Carbon leakage is when emissions move to another country because of weaker rules there."
+  - topic_id: 793818a7-346f-743d-824d-e60ffd0603bf
+    difficulty: 3
+    stem: "India's National Action Plan on Climate Change, released in 2008, originally set out how many national missions?"
+    options:
+      - { id: a, text: "Six" }
+      - { id: b, text: "Ten" }
+      - { id: c, text: "Eight" }
+      - { id: d, text: "Twelve" }
+    correct: c
+    explanation: "The 2008 plan had eight missions, including the National Solar Mission, the Mission for Enhanced Energy Efficiency and the Green India Mission."
+  - topic_id: 793818a7-346f-743d-824d-e60ffd0603bf
+    difficulty: 3
+    stem: "Ocean acidification is caused mainly by:"
+    options:
+      - { id: a, text: "Rising salt content of seawater" }
+      - { id: b, text: "Oil spilled from ships and rigs" }
+      - { id: c, text: "Seawater absorbing atmospheric carbon dioxide" }
+      - { id: d, text: "Plastic waste breaking up in the sea" }
+    correct: c
+    explanation: "Carbon dioxide dissolves in seawater and forms carbonic acid, which lowers the pH. This makes it harder for corals and shellfish to build calcium carbonate shells."
+  - topic_id: 793818a7-346f-743d-824d-e60ffd0603bf
+    difficulty: 3
+    stem: "Coral bleaching happens when heat-stressed corals expel:"
+    options:
+      - { id: a, text: "Their calcium carbonate skeleton" }
+      - { id: b, text: "Sea anemones attached to them" }
+      - { id: c, text: "Plankton trapped in their polyps" }
+      - { id: d, text: "The symbiotic algae in their tissues" }
+    correct: d
+    explanation: "Corals get colour and much of their food from algae called zooxanthellae. When water is too warm they push the algae out, turn white and may starve."
+  - topic_id: 793818a7-346f-743d-824d-e60ffd0603bf
+    difficulty: 4
+    stem: "Melting of Arctic sea ice speeds up warming in the region mainly because:"
+    options:
+      - { id: a, text: "Dark open water absorbs more sunlight than ice" }
+      - { id: b, text: "Melting ice releases stored carbon dioxide" }
+      - { id: c, text: "Meltwater makes the ocean saltier and warmer" }
+      - { id: d, text: "Sea ice produces methane as it melts" }
+    correct: a
+    explanation: "Ice reflects most sunlight (high albedo), while dark water absorbs it. Less ice means more heat is absorbed, which melts more ice: a positive feedback."
+  - topic_id: 793818a7-346f-743d-824d-e60ffd0603bf
+    difficulty: 2
+    stem: "Which farming practice is a major source of methane emissions?"
+    options:
+      - { id: a, text: "Sprinkler irrigation of orchards" }
+      - { id: b, text: "Growing rice in flooded paddies" }
+      - { id: c, text: "Contour ploughing on slopes" }
+      - { id: d, text: "Running solar-powered pumps" }
+    correct: b
+    explanation: "In waterlogged paddy soil there is little oxygen, so microbes break down organic matter and release methane. Cattle digestion is another major farm source."
+  - topic_id: 793818a7-346f-743d-824d-e60ffd0603bf
+    difficulty: 4
+    stem: "Consider the following statements: 1. By phasing out CFCs, the Montreal Protocol also cut emissions of gases that warm the climate. 2. The Kigali Amendment (2016) to the Montreal Protocol provides for phasing down hydrofluorocarbons (HFCs). Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: "CFCs are powerful greenhouse gases as well as ozone destroyers, so removing them helped the climate. HFCs replaced CFCs and do not harm ozone, but they trap heat, so the Kigali Amendment set a phase-down."
+  - topic_id: 793818a7-346f-743d-824d-e60ffd0603bf
+    difficulty: 4
+    stem: "Natural climate changes over tens of thousands of years, such as the coming and going of ice ages, are linked to regular changes in Earth's orbit and tilt known as:"
+    options:
+      - { id: a, text: "El Niño cycles" }
+      - { id: b, text: "Walker circulation" }
+      - { id: c, text: "Sunspot minima" }
+      - { id: d, text: "Milankovitch cycles" }
+    correct: d
+    explanation: "Milankovitch cycles are slow changes in the shape of Earth's orbit, its tilt and its wobble. El Niño and the Walker circulation work over a few years, not millennia."
+
+  # ---------------------------------------------------------------- Environmental laws and bodies (advanced)
+  - topic_id: 3e565327-483f-7e1d-8638-dbb189f39fcb
+    difficulty: 2
+    stem: "The Environment (Protection) Act, an umbrella law passed after the Bhopal gas disaster, was enacted in:"
+    options:
+      - { id: a, text: "1972" }
+      - { id: b, text: "1980" }
+      - { id: c, text: "1986" }
+      - { id: d, text: "2002" }
+    correct: c
+    explanation: "The Environment (Protection) Act, 1986 gives the Central Government wide powers to protect and improve the environment. 1972 is the Wildlife Act and 1980 the Forest Act."
+  - topic_id: 3e565327-483f-7e1d-8638-dbb189f39fcb
+    difficulty: 3
+    stem: "Which Indian law lists protected species of animals and plants in Schedules and provides for national parks and wildlife sanctuaries?"
+    options:
+      - { id: a, text: "Wildlife (Protection) Act, 1972" }
+      - { id: b, text: "Forest (Conservation) Act, 1980" }
+      - { id: c, text: "Environment (Protection) Act, 1986" }
+      - { id: d, text: "Biological Diversity Act, 2002" }
+    correct: a
+    explanation: "The Wildlife (Protection) Act, 1972 gives graded protection to species through its Schedules and allows the declaration of sanctuaries and national parks."
+  - topic_id: 3e565327-483f-7e1d-8638-dbb189f39fcb
+    difficulty: 3
+    stem: "The National Green Tribunal, set up under the National Green Tribunal Act, 2010, has its principal bench at:"
+    options:
+      - { id: a, text: "Mumbai" }
+      - { id: b, text: "New Delhi" }
+      - { id: c, text: "Kolkata" }
+      - { id: d, text: "Chennai" }
+    correct: b
+    explanation: "The principal bench sits in New Delhi. Zonal benches sit in other cities, including Bhopal, Pune, Kolkata and Chennai."
+  - topic_id: 3e565327-483f-7e1d-8638-dbb189f39fcb
+    difficulty: 3
+    stem: "Which Article of the Constitution directs the State to protect and improve the environment and to safeguard forests and wildlife?"
+    options:
+      - { id: a, text: "Article 21" }
+      - { id: b, text: "Article 48A" }
+      - { id: c, text: "Article 51A(g)" }
+      - { id: d, text: "Article 39(b)" }
+    correct: b
+    explanation: "Article 48A is a Directive Principle addressed to the State, added by the 42nd Amendment (1976). Article 51A(g) places a similar duty on citizens, which is the trap here."
+  - topic_id: 3e565327-483f-7e1d-8638-dbb189f39fcb
+    difficulty: 3
+    stem: "Protecting and improving the natural environment, including forests, lakes, rivers and wildlife, and having compassion for living creatures, is a Fundamental Duty under:"
+    options:
+      - { id: a, text: "Article 51A(g)" }
+      - { id: b, text: "Article 48A" }
+      - { id: c, text: "Article 51A(j)" }
+      - { id: d, text: "Article 47" }
+    correct: a
+    explanation: "Fundamental Duties are in Article 51A, and clause (g) covers the natural environment. Article 48A is the matching Directive Principle for the State."
+  - topic_id: 3e565327-483f-7e1d-8638-dbb189f39fcb
+    difficulty: 4
+    stem: "The Central Pollution Control Board was first constituted under which law?"
+    options:
+      - { id: a, text: "Air (Prevention and Control of Pollution) Act, 1981" }
+      - { id: b, text: "Water (Prevention and Control of Pollution) Act, 1974" }
+      - { id: c, text: "Environment (Protection) Act, 1986" }
+      - { id: d, text: "Wildlife (Protection) Act, 1972" }
+    correct: b
+    explanation: "The Board was set up in 1974 under the Water Act, and the Air Act of 1981 later gave it air pollution duties too."
+  - topic_id: 3e565327-483f-7e1d-8638-dbb189f39fcb
+    difficulty: 2
+    stem: "The Ramsar Convention, signed in Ramsar, Iran, in 1971, deals with the conservation of:"
+    options:
+      - { id: a, text: "Migratory species of wild animals" }
+      - { id: b, text: "International trade in endangered species" }
+      - { id: c, text: "Transboundary movement of hazardous waste" }
+      - { id: d, text: "Wetlands of international importance" }
+    correct: d
+    explanation: "Ramsar is the wetlands treaty, and sites listed under it are called Ramsar sites. Migratory species fall under the Bonn Convention and wildlife trade under CITES."
+  - topic_id: 3e565327-483f-7e1d-8638-dbb189f39fcb
+    difficulty: 4
+    stem: "Which international convention controls the transboundary movement of hazardous wastes and their disposal?"
+    options:
+      - { id: a, text: "Rotterdam Convention" }
+      - { id: b, text: "Stockholm Convention" }
+      - { id: c, text: "Basel Convention" }
+      - { id: d, text: "Minamata Convention" }
+    correct: c
+    explanation: "The Basel Convention (1989) regulates the movement of hazardous waste between countries. Rotterdam covers prior informed consent for trade in certain chemicals, and Minamata covers mercury."
+  - topic_id: 3e565327-483f-7e1d-8638-dbb189f39fcb
+    difficulty: 4
+    stem: "The Stockholm Convention, adopted in 2001, aims to eliminate or restrict:"
+    options:
+      - { id: a, text: "Ozone-depleting substances" }
+      - { id: b, text: "Mercury and its compounds" }
+      - { id: c, text: "Trade in endangered wildlife" }
+      - { id: d, text: "Persistent organic pollutants" }
+    correct: d
+    explanation: "The Stockholm Convention targets persistent organic pollutants such as DDT and PCBs, which last long and build up in food chains. It is unrelated to the 1972 Stockholm Conference on the Human Environment."
+  - topic_id: 3e565327-483f-7e1d-8638-dbb189f39fcb
+    difficulty: 3
+    stem: "The National Biodiversity Authority, set up under the Biological Diversity Act, 2002, is headquartered in:"
+    options:
+      - { id: a, text: "New Delhi" }
+      - { id: b, text: "Dehradun" }
+      - { id: c, text: "Chennai" }
+      - { id: d, text: "Bengaluru" }
+    correct: c
+    explanation: "The National Biodiversity Authority is based in Chennai. Dehradun hosts the Wildlife Institute of India and the Forest Research Institute, a common trap."
+  - topic_id: 3e565327-483f-7e1d-8638-dbb189f39fcb
+    difficulty: 4
+    stem: "Under the Biological Diversity Act, 2002, which body is formed at the level of local bodies such as panchayats and municipalities?"
+    options:
+      - { id: a, text: "Biodiversity Management Committee" }
+      - { id: b, text: "State Biodiversity Board" }
+      - { id: c, text: "National Biodiversity Authority" }
+      - { id: d, text: "District Biodiversity Council" }
+    correct: a
+    explanation: "The Act sets up three tiers: the National Biodiversity Authority, State Biodiversity Boards and local Biodiversity Management Committees, which keep People's Biodiversity Registers."
+  - topic_id: 3e565327-483f-7e1d-8638-dbb189f39fcb
+    difficulty: 3
+    stem: "Under the Forest (Conservation) Act, 1980, a State Government needs whose prior approval before using forest land for non-forest purposes?"
+    options:
+      - { id: a, text: "The District Collector" }
+      - { id: b, text: "The Gram Sabha alone" }
+      - { id: c, text: "The State Legislature" }
+      - { id: d, text: "The Central Government" }
+    correct: d
+    explanation: "The 1980 Act requires prior approval of the Central Government to divert forest land or de-reserve a reserved forest. This stopped states from clearing forests on their own."
+  - topic_id: 3e565327-483f-7e1d-8638-dbb189f39fcb
+    difficulty: 4
+    stem: "Under the Forest Rights Act, 2006, which body starts the process of deciding the individual and community forest rights of forest dwellers?"
+    options:
+      - { id: a, text: "The District Collector" }
+      - { id: b, text: "The State Forest Department" }
+      - { id: c, text: "The Gram Sabha" }
+      - { id: d, text: "The National Green Tribunal" }
+    correct: c
+    explanation: "The Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006 makes the Gram Sabha the authority that initiates claims. Committees at sub-division and district level review them later."
+  - topic_id: 3e565327-483f-7e1d-8638-dbb189f39fcb
+    difficulty: 4
+    stem: "Money collected from user agencies when forest land is diverted for non-forest use is managed under a fund given statutory status in 2016. That fund is the:"
+    options:
+      - { id: a, text: "National Clean Energy Fund" }
+      - { id: b, text: "Compensatory Afforestation Fund" }
+      - { id: c, text: "National Adaptation Fund" }
+      - { id: d, text: "National Disaster Response Fund" }
+    correct: b
+    explanation: "The Compensatory Afforestation Fund Act, 2016 created national and state funds, managed by authorities known as CAMPA, to pay for planting trees in place of the forest lost."
+  - topic_id: 3e565327-483f-7e1d-8638-dbb189f39fcb
+    difficulty: 2
+    stem: "The Air (Prevention and Control of Pollution) Act was enacted in:"
+    options:
+      - { id: a, text: "1972" }
+      - { id: b, text: "1974" }
+      - { id: c, text: "1986" }
+      - { id: d, text: "1981" }
+    correct: d
+    explanation: "The Air Act came in 1981, after the Water Act (1974). India passed it after taking part in the 1972 Stockholm Conference on the Human Environment."
+  - topic_id: 3e565327-483f-7e1d-8638-dbb189f39fcb
+    difficulty: 5
+    stem: "Consider the following statements: 1. The Wildlife (Protection) Act, 1972 provides for declaring national parks and wildlife sanctuaries. 2. Biosphere reserves in India are declared under the Wildlife (Protection) Act, 1972. Which of the statements given above is/are correct?"
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: "National parks and sanctuaries are declared under the 1972 Act. Biosphere reserves are not created by that Act; they come from a Central Government programme linked to UNESCO's Man and the Biosphere Programme."

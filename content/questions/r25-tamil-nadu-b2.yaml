@@ -1,0 +1,727 @@
+set: r25-tamil-nadu-b2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  - topic_id: acd8f3e4-07bf-7ec4-8d10-1dff5b2a8ecc
+    difficulty: 3
+    stem: "The Champakam Dorairajan case (1951) led to which constitutional change?"
+    options:
+      - { id: a, text: "Addition of Article 15(4) by the First Amendment" }
+      - { id: b, text: "Abolition of the right to property" }
+      - { id: c, text: "Creation of the Ninth Schedule only" }
+      - { id: d, text: "Introduction of Article 21A" }
+    correct: a
+    explanation: "After the Supreme Court struck down the communal order, the First Amendment (1951) added Article 15(4) to allow special provisions for backward classes."
+  - topic_id: acd8f3e4-07bf-7ec4-8d10-1dff5b2a8ecc
+    difficulty: 3
+    stem: "The Communal Government Order, which fixed reservation in jobs in Madras Presidency, was issued in"
+    options:
+      - { id: a, text: "1892" }
+      - { id: b, text: "1909" }
+      - { id: c, text: "1921" }
+      - { id: d, text: "1947" }
+    correct: c
+    explanation: "The Justice Party ministry issued the Communal G.O. in 1921, among the earliest reservation orders in India."
+  - topic_id: acd8f3e4-07bf-7ec4-8d10-1dff5b2a8ecc
+    difficulty: 2
+    stem: "What total percentage of reservation is in force in Tamil Nadu for education and State jobs?"
+    options:
+      - { id: a, text: "50%" }
+      - { id: b, text: "59%" }
+      - { id: c, text: "60%" }
+      - { id: d, text: "69%" }
+    correct: d
+    explanation: "Tamil Nadu has 69% reservation (BC, MBC, SC, ST and others), above the 50% ceiling in Indra Sawhney, protected under the Ninth Schedule."
+  - topic_id: acd8f3e4-07bf-7ec4-8d10-1dff5b2a8ecc
+    difficulty: 4
+    stem: "Tamil Nadu's 69% reservation law was placed in the Ninth Schedule by which amendment?"
+    options:
+      - { id: a, text: "42nd" }
+      - { id: b, text: "76th" }
+      - { id: c, text: "86th" }
+      - { id: d, text: "103rd" }
+    correct: b
+    explanation: "The 76th Amendment (1994) placed the Tamil Nadu reservation Act in the Ninth Schedule."
+  - topic_id: acd8f3e4-07bf-7ec4-8d10-1dff5b2a8ecc
+    difficulty: 3
+    stem: "In Indra Sawhney v. Union of India (1992), the Supreme Court said that total reservation should in general not exceed"
+    options:
+      - { id: a, text: "33%" }
+      - { id: b, text: "40%" }
+      - { id: c, text: "50%" }
+      - { id: d, text: "75%" }
+    correct: c
+    explanation: "The Court set a general ceiling of 50%, allowing exceptions only in extraordinary situations."
+  - topic_id: acd8f3e4-07bf-7ec4-8d10-1dff5b2a8ecc
+    difficulty: 3
+    stem: "Which Article lets the State reserve posts in public employment for backward classes not adequately represented?"
+    options:
+      - { id: a, text: "Article 14" }
+      - { id: b, text: "Article 16(4)" }
+      - { id: c, text: "Article 19" }
+      - { id: d, text: "Article 32" }
+    correct: b
+    explanation: "Article 16(4) allows reservation in appointments for backward classes inadequately represented in State services."
+  - topic_id: 6b239eea-b88b-7add-8658-0cb57606a25b
+    difficulty: 2
+    stem: "The South Indian Liberal Federation, later called the Justice Party, was formed in"
+    options:
+      - { id: a, text: "1905" }
+      - { id: b, text: "1916" }
+      - { id: c, text: "1925" }
+      - { id: d, text: "1937" }
+    correct: b
+    explanation: "It was founded in 1916 by T. M. Nair, P. Theagaraya Chetty and others."
+  - topic_id: 6b239eea-b88b-7add-8658-0cb57606a25b
+    difficulty: 3
+    stem: "The Non-Brahmin Manifesto of December 1916 was issued by"
+    options:
+      - { id: a, text: "Justice Party leaders" }
+      - { id: b, text: "The Indian National Congress" }
+      - { id: c, text: "The Muslim League" }
+      - { id: d, text: "The Home Rule League" }
+    correct: a
+    explanation: "Justice leaders issued the manifesto to claim fair share in public life for non-Brahmin communities."
+  - topic_id: 6b239eea-b88b-7add-8658-0cb57606a25b
+    difficulty: 3
+    stem: "Who was the first Chief Minister (Premier) of Madras Presidency after the 1920 elections under dyarchy?"
+    options:
+      - { id: a, text: "Raja of Panagal" }
+      - { id: b, text: "A. Subbarayalu Reddiar" }
+      - { id: c, text: "P. Theagaraya Chetty" }
+      - { id: d, text: "C. Rajagopalachari" }
+    correct: b
+    explanation: "A. Subbarayalu Reddiar of the Justice Party became the first Premier in December 1920; the Raja of Panagal succeeded him in 1921."
+  - topic_id: 6b239eea-b88b-7add-8658-0cb57606a25b
+    difficulty: 3
+    stem: "Dyarchy in the provinces was introduced by which Act?"
+    options:
+      - { id: a, text: "Government of India Act 1909" }
+      - { id: b, text: "Government of India Act 1919" }
+      - { id: c, text: "Government of India Act 1935" }
+      - { id: d, text: "Regulating Act 1773" }
+    correct: b
+    explanation: "The Montagu-Chelmsford reforms (Act of 1919) brought dyarchy to the provinces."
+  - topic_id: 6b239eea-b88b-7add-8658-0cb57606a25b
+    difficulty: 4
+    stem: "Periyar became president of the Justice Party in"
+    options:
+      - { id: a, text: "1920" }
+      - { id: b, text: "1929" }
+      - { id: c, text: "1938" }
+      - { id: d, text: "1949" }
+    correct: c
+    explanation: "Periyar took over the Justice Party in December 1938, and it became the Dravidar Kazhagam in 1944."
+  - topic_id: 6b239eea-b88b-7add-8658-0cb57606a25b
+    difficulty: 2
+    stem: "Periyar began the Tamil journal Kudi Arasu in"
+    options:
+      - { id: a, text: "1925" }
+      - { id: b, text: "1910" }
+      - { id: c, text: "1944" }
+      - { id: d, text: "1967" }
+    correct: a
+    explanation: "Kudi Arasu was started in 1925 to spread the ideas of the Self-Respect Movement."
+  - topic_id: 874edc1b-8614-79ff-83d7-78c494b8b763
+    difficulty: 2
+    stem: "Periyar E. V. Ramasamy was born in which town?"
+    options:
+      - { id: a, text: "Madurai" }
+      - { id: b, text: "Kanchipuram" }
+      - { id: c, text: "Salem" }
+      - { id: d, text: "Erode" }
+    correct: d
+    explanation: "Periyar E. V. Ramasamy was born in Erode in 1879. Madurai, Salem and Kanchipuram are other Tamil Nadu towns, but they are not his birthplace."
+  - topic_id: 874edc1b-8614-79ff-83d7-78c494b8b763
+    difficulty: 2
+    stem: "C. N. Annadurai was born in"
+    options:
+      - { id: a, text: "Kancheepuram" }
+      - { id: b, text: "Thanjavur" }
+      - { id: c, text: "Tiruchirappalli" }
+      - { id: d, text: "Vellore" }
+    correct: a
+    explanation: "Annadurai was born in Kancheepuram in 1909, and so is called Kanchi Thalaivar."
+  - topic_id: 874edc1b-8614-79ff-83d7-78c494b8b763
+    difficulty: 3
+    stem: "Annadurai served as Chief Minister of Madras State (Tamil Nadu) from"
+    options:
+      - { id: a, text: "1962 to 1964" }
+      - { id: b, text: "1967 to 1969" }
+      - { id: c, text: "1971 to 1976" }
+      - { id: d, text: "1977 to 1987" }
+    correct: b
+    explanation: "Annadurai became CM in March 1967 and died in February 1969."
+  - topic_id: 874edc1b-8614-79ff-83d7-78c494b8b763
+    difficulty: 3
+    stem: "Which law recognised Self-Respect marriages (without priest) as legal in Tamil Nadu in 1967?"
+    options:
+      - { id: a, text: "Special Marriage Act 1954 amended nationally" }
+      - { id: b, text: "Hindu Marriage (Tamil Nadu Amendment) Act" }
+      - { id: c, text: "Child Marriage Restraint Act" }
+      - { id: d, text: "Madras Marriage Validation Act of 1930" }
+    correct: b
+    explanation: "The Annadurai government amended the Hindu Marriage Act for Tamil Nadu in 1967 to validate Self-Respect marriages."
+  - topic_id: 874edc1b-8614-79ff-83d7-78c494b8b763
+    difficulty: 3
+    stem: "Annadurai formed the DMK after parting from"
+    options:
+      - { id: a, text: "The Indian National Congress" }
+      - { id: b, text: "The Swatantra Party" }
+      - { id: c, text: "Periyar's Dravidar Kazhagam" }
+      - { id: d, text: "The Communist Party" }
+    correct: c
+    explanation: "Differences with Periyar, including over his 1949 marriage, led Annadurai to leave the DK and form the DMK."
+  - topic_id: 874edc1b-8614-79ff-83d7-78c494b8b763
+    difficulty: 2
+    stem: "Periyar was called the Vaikom Hero because he"
+    options:
+      - { id: a, text: "Led the Vaikom temple-entry agitation" }
+      - { id: b, text: "Wrote the Kural commentary" }
+      - { id: c, text: "Led the salt march" }
+      - { id: d, text: "Founded the Home Rule League" }
+    correct: a
+    explanation: "He took part in the 1924 Vaikom Satyagraha, which sought public-road access around a temple for oppressed castes."
+  - topic_id: 45dff361-b0dc-72cf-8340-aea5e261e51f
+    difficulty: 2
+    stem: "The Human Development Index measures achievement in health, education and"
+    options:
+      - { id: a, text: "Decent standard of living (income)" }
+      - { id: b, text: "Military strength" }
+      - { id: c, text: "Trade balance" }
+      - { id: d, text: "Population growth" }
+    correct: a
+    explanation: "HDI combines life expectancy, years of schooling and income per person."
+  - topic_id: 45dff361-b0dc-72cf-8340-aea5e261e51f
+    difficulty: 3
+    stem: "Who introduced the Human Development Index along with the first UNDP Human Development Report in 1990?"
+    options:
+      - { id: a, text: "Amartya Sen alone" }
+      - { id: b, text: "Mahbub ul Haq" }
+      - { id: c, text: "Kofi Annan" }
+      - { id: d, text: "Jeffrey Sachs" }
+    correct: b
+    explanation: "Mahbub ul Haq, working with Amartya Sen, created the HDI for UNDP in 1990."
+  - topic_id: 45dff361-b0dc-72cf-8340-aea5e261e51f
+    difficulty: 2
+    stem: "Infant Mortality Rate is the number of deaths of children under one year per"
+    options:
+      - { id: a, text: "100 live births" }
+      - { id: b, text: "1,000 live births" }
+      - { id: c, text: "10,000 live births" }
+      - { id: d, text: "1,00,000 live births" }
+    correct: b
+    explanation: "IMR is stated per 1,000 live births in a year."
+  - topic_id: 45dff361-b0dc-72cf-8340-aea5e261e51f
+    difficulty: 3
+    stem: "Maternal Mortality Ratio is measured per"
+    options:
+      - { id: a, text: "1,000 live births" }
+      - { id: b, text: "10,000 live births" }
+      - { id: c, text: "1,00,000 live births" }
+      - { id: d, text: "10,00,000 live births" }
+    correct: c
+    explanation: "MMR is the number of maternal deaths per 1,00,000 live births."
+  - topic_id: 45dff361-b0dc-72cf-8340-aea5e261e51f
+    difficulty: 2
+    stem: "In the Census of India, the sex ratio is defined as"
+    options:
+      - { id: a, text: "Males per 1,000 females" }
+      - { id: b, text: "Females per 100 males" }
+      - { id: c, text: "Females per 1,000 males" }
+      - { id: d, text: "Girls per 1,000 children" }
+    correct: c
+    explanation: "India states the sex ratio as the number of females per 1,000 males."
+  - topic_id: 45dff361-b0dc-72cf-8340-aea5e261e51f
+    difficulty: 3
+    stem: "In the Census, the literacy rate is calculated for the population aged"
+    options:
+      - { id: a, text: "5 years and above" }
+      - { id: b, text: "7 years and above" }
+      - { id: c, text: "10 years and above" }
+      - { id: d, text: "15 years and above" }
+    correct: b
+    explanation: "Census literacy rates count people aged seven and above who can read and write with understanding."
+  - topic_id: c80efcd4-f390-7a61-89dc-fd82661142e9
+    difficulty: 3
+    stem: "Which Article provides for appointing a Commission to investigate conditions of backward classes?"
+    options:
+      - { id: a, text: "Article 340" }
+      - { id: b, text: "Article 280" }
+      - { id: c, text: "Article 312" }
+      - { id: d, text: "Article 356" }
+    correct: a
+    explanation: "Article 340 allows the President to set up such a commission; the Mandal Commission was one."
+  - topic_id: c80efcd4-f390-7a61-89dc-fd82661142e9
+    difficulty: 3
+    stem: "The Mandal Commission recommended what reservation for OBCs in central jobs?"
+    options:
+      - { id: a, text: "10%" }
+      - { id: b, text: "15%" }
+      - { id: c, text: "22.5%" }
+      - { id: d, text: "27%" }
+    correct: d
+    explanation: "The Mandal Commission recommended 27% reservation for Other Backward Classes, implemented from 1990."
+  - topic_id: c80efcd4-f390-7a61-89dc-fd82661142e9
+    difficulty: 4
+    stem: "The 'creamy layer' principle for OBC reservation was laid down in"
+    options:
+      - { id: a, text: "Kesavananda Bharati case" }
+      - { id: b, text: "Golaknath case" }
+      - { id: c, text: "Indra Sawhney case" }
+      - { id: d, text: "Minerva Mills case" }
+    correct: c
+    explanation: "Indra Sawhney (1992) upheld OBC reservation but excluded the creamy layer."
+  - topic_id: c80efcd4-f390-7a61-89dc-fd82661142e9
+    difficulty: 3
+    stem: "Reservation of seats for Scheduled Castes in the Lok Sabha is provided by Article"
+    options:
+      - { id: a, text: "Article 81" }
+      - { id: b, text: "Article 330" }
+      - { id: c, text: "Article 243D" }
+      - { id: d, text: "Article 368" }
+    correct: b
+    explanation: "Article 330 reserves Lok Sabha seats for SCs and STs."
+  - topic_id: c80efcd4-f390-7a61-89dc-fd82661142e9
+    difficulty: 3
+    stem: "The 103rd Constitutional Amendment (2019) provided up to 10% reservation for"
+    options:
+      - { id: a, text: "Women in Parliament" }
+      - { id: b, text: "Economically weaker sections among others" }
+      - { id: c, text: "Minorities in jobs" }
+      - { id: d, text: "Sportspersons" }
+    correct: b
+    explanation: "It added Articles 15(6) and 16(6) for economically weaker sections who are not covered by existing reservation."
+  - topic_id: c80efcd4-f390-7a61-89dc-fd82661142e9
+    difficulty: 3
+    stem: "Which Directive Principle asks the State to promote the educational and economic interests of weaker sections?"
+    options:
+      - { id: a, text: "Article 39" }
+      - { id: b, text: "Article 44" }
+      - { id: c, text: "Article 46" }
+      - { id: d, text: "Article 51" }
+    correct: c
+    explanation: "Article 46 directs the State to promote the interests of SCs, STs and other weaker sections."
+  - topic_id: d2bee243-520e-78e5-8cd3-37d44f7a335a
+    difficulty: 2
+    stem: "In e-governance, 'G2C' means"
+    options:
+      - { id: a, text: "Government to Citizens" }
+      - { id: b, text: "Government to Companies" }
+      - { id: c, text: "Governor to Commissioner" }
+      - { id: d, text: "General to Common" }
+    correct: a
+    explanation: "G2C covers services that the government delivers directly to citizens, such as certificates."
+  - topic_id: d2bee243-520e-78e5-8cd3-37d44f7a335a
+    difficulty: 3
+    stem: "The National e-Governance Plan was approved in"
+    options:
+      - { id: a, text: "1991" }
+      - { id: b, text: "2000" }
+      - { id: c, text: "2006" }
+      - { id: d, text: "2015" }
+    correct: c
+    explanation: "NeGP was approved by the Union Cabinet in May 2006; Digital India followed in 2015."
+  - topic_id: d2bee243-520e-78e5-8cd3-37d44f7a335a
+    difficulty: 3
+    stem: "India's Information Technology Act, which gave legal recognition to electronic records, was passed in"
+    options:
+      - { id: a, text: "1986" }
+      - { id: b, text: "1995" }
+      - { id: c, text: "2005" }
+      - { id: d, text: "2000" }
+    correct: d
+    explanation: "The IT Act was passed in 2000 and recognises electronic records and digital signatures."
+  - topic_id: d2bee243-520e-78e5-8cd3-37d44f7a335a
+    difficulty: 2
+    stem: "The Digital India programme was launched in"
+    options:
+      - { id: a, text: "2005" }
+      - { id: b, text: "2015" }
+      - { id: c, text: "2010" }
+      - { id: d, text: "2019" }
+    correct: b
+    explanation: "Digital India was launched on 1 July 2015."
+  - topic_id: d2bee243-520e-78e5-8cd3-37d44f7a335a
+    difficulty: 3
+    stem: "ELCOT, the State agency for IT in Tamil Nadu, stands for"
+    options:
+      - { id: a, text: "Electronic Corporation of Tamil Nadu" }
+      - { id: b, text: "Electricity Council of Tamil Nadu" }
+      - { id: c, text: "Education and Learning Centre of Tamil Nadu" }
+      - { id: d, text: "Election Commission of Tamil Nadu" }
+    correct: a
+    explanation: "ELCOT is the Electronics Corporation of Tamil Nadu Limited, a State government company."
+  - topic_id: d2bee243-520e-78e5-8cd3-37d44f7a335a
+    difficulty: 3
+    stem: "The Right to Information Act, which supports open governance, was enacted in"
+    options:
+      - { id: a, text: "1990" }
+      - { id: b, text: "2000" }
+      - { id: c, text: "2005" }
+      - { id: d, text: "2013" }
+    correct: c
+    explanation: "The RTI Act was passed in 2005 and lets citizens request information from public authorities."
+  - topic_id: b37006a9-abfb-7142-85bf-f1bb156349a1
+    difficulty: 2
+    stem: "Which Tamil Nadu town is known as the knitwear capital of India?"
+    options:
+      - { id: a, text: "Karur" }
+      - { id: b, text: "Tiruppur" }
+      - { id: c, text: "Erode" }
+      - { id: d, text: "Salem" }
+    correct: b
+    explanation: "Tiruppur is the leading hub of knitted garment exports."
+  - topic_id: b37006a9-abfb-7142-85bf-f1bb156349a1
+    difficulty: 2
+    stem: "Sivakasi is best known for"
+    options:
+      - { id: a, text: "Silk sarees" }
+      - { id: b, text: "Matches and fireworks" }
+      - { id: c, text: "Locks" }
+      - { id: d, text: "Leather" }
+    correct: b
+    explanation: "Sivakasi in Virudhunagar district is the centre of match, fireworks and printing industries."
+  - topic_id: b37006a9-abfb-7142-85bf-f1bb156349a1
+    difficulty: 2
+    stem: "Coimbatore is often called the"
+    options:
+      - { id: a, text: "Pearl City" }
+      - { id: b, text: "Rock City" }
+      - { id: c, text: "Manchester of South India" }
+      - { id: d, text: "Temple City" }
+    correct: c
+    explanation: "Coimbatore earned this name from its many textile mills."
+  - topic_id: b37006a9-abfb-7142-85bf-f1bb156349a1
+    difficulty: 3
+    stem: "Which Tamil Nadu city is called the 'Detroit of Asia' because of its car and parts industry?"
+    options:
+      - { id: a, text: "Chennai" }
+      - { id: b, text: "Madurai" }
+      - { id: c, text: "Vellore" }
+      - { id: d, text: "Tirunelveli" }
+    correct: a
+    explanation: "Chennai and its surroundings host major automobile manufacturing plants and supplier units."
+  - topic_id: b37006a9-abfb-7142-85bf-f1bb156349a1
+    difficulty: 2
+    stem: "Thoothukudi is nicknamed the"
+    options:
+      - { id: a, text: "Silk City" }
+      - { id: b, text: "Pearl City" }
+      - { id: c, text: "Steel City" }
+      - { id: d, text: "Lock City" }
+    correct: b
+    explanation: "Thoothukudi is known as the Pearl City for its old pearl fishery."
+  - topic_id: b37006a9-abfb-7142-85bf-f1bb156349a1
+    difficulty: 2
+    stem: "Kancheepuram is world-famous for"
+    options:
+      - { id: a, text: "Handloom silk sarees" }
+      - { id: b, text: "Tea" }
+      - { id: c, text: "Granite" }
+      - { id: d, text: "Salt" }
+    correct: a
+    explanation: "Kancheepuram silk sarees are noted for their weave, with zari borders."
+  - topic_id: 20170601-6edb-76ba-86bc-ded8e3cb3b32
+    difficulty: 2
+    stem: "The Thirukkural is arranged in how many books?"
+    options:
+      - { id: a, text: "Two" }
+      - { id: b, text: "Three" }
+      - { id: c, text: "Four" }
+      - { id: d, text: "Five" }
+    correct: b
+    explanation: "The Thirukkural is divided into three books: Aram (virtue), Porul (wealth) and Inbam (love). It is not arranged in two, four or five."
+  - topic_id: 20170601-6edb-76ba-86bc-ded8e3cb3b32
+    difficulty: 3
+    stem: "Which river's delta is called the granary of Tamil Nadu?"
+    options:
+      - { id: a, text: "Vaigai" }
+      - { id: b, text: "Palar" }
+      - { id: c, text: "Kaveri" }
+      - { id: d, text: "Pennaiyar" }
+    correct: c
+    explanation: "The fertile Kaveri delta, around Thanjavur, grows much of the State's rice."
+  - topic_id: 20170601-6edb-76ba-86bc-ded8e3cb3b32
+    difficulty: 3
+    stem: "Which of these events happened first?"
+    options:
+      - { id: a, text: "Vellore Mutiny" }
+      - { id: b, text: "Vaikom Satyagraha" }
+      - { id: c, text: "Founding of the DMK" }
+      - { id: d, text: "Vedaranyam salt march" }
+    correct: a
+    explanation: "Vellore Mutiny 1806, Vaikom 1924, Vedaranyam 1930, DMK 1949."
+  - topic_id: 20170601-6edb-76ba-86bc-ded8e3cb3b32
+    difficulty: 3
+    stem: "Which king is credited with the Kallanai across the Kaveri?"
+    options:
+      - { id: a, text: "Rajaraja I" }
+      - { id: b, text: "Mahendravarman I" }
+      - { id: c, text: "Nedunchezhiyan" }
+      - { id: d, text: "Karikala Chola" }
+    correct: d
+    explanation: "Tradition credits the early Chola king Karikala with the Kallanai."
+  - topic_id: 20170601-6edb-76ba-86bc-ded8e3cb3b32
+    difficulty: 2
+    stem: "Who founded the Self-Respect Movement in 1925?"
+    options:
+      - { id: a, text: "Periyar" }
+      - { id: b, text: "Annadurai" }
+      - { id: c, text: "Kamaraj" }
+      - { id: d, text: "Rajaji" }
+    correct: a
+    explanation: "Periyar founded the Self-Respect Movement in 1925; Annadurai founded the DMK in 1949."
+  - topic_id: 20170601-6edb-76ba-86bc-ded8e3cb3b32
+    difficulty: 3
+    stem: "Which Article of the Constitution supports special provisions for backward classes in education, added in 1951?"
+    options:
+      - { id: a, text: "Article 15(4)" }
+      - { id: b, text: "Article 19(1)(a)" }
+      - { id: c, text: "Article 25" }
+      - { id: d, text: "Article 32" }
+    correct: a
+    explanation: "Article 15(4) was added by the First Amendment, 1951."
+  - topic_id: e83b35f5-d18b-7cb0-8e46-c77edc02f91f
+    difficulty: 1
+    stem: "How many Vedas are there in the traditional Hindu canon?"
+    options:
+      - { id: a, text: "Two" }
+      - { id: b, text: "Three" }
+      - { id: c, text: "Four" }
+      - { id: d, text: "Five" }
+    correct: c
+    explanation: "The four Vedas are Rig, Yajur, Sama and Atharva."
+  - topic_id: e83b35f5-d18b-7cb0-8e46-c77edc02f91f
+    difficulty: 2
+    stem: "Which Veda is a collection of hymns set to music?"
+    options:
+      - { id: a, text: "Rig Veda" }
+      - { id: b, text: "Sama Veda" }
+      - { id: c, text: "Yajur Veda" }
+      - { id: d, text: "Atharva Veda" }
+    correct: b
+    explanation: "Sama Veda mostly contains verses of the Rig Veda arranged for chanting."
+  - topic_id: e83b35f5-d18b-7cb0-8e46-c77edc02f91f
+    difficulty: 2
+    stem: "The four Purusharthas (aims of human life) are Dharma, Artha, Kama and"
+    options:
+      - { id: a, text: "Bhakti" }
+      - { id: b, text: "Karma" }
+      - { id: c, text: "Moksha" }
+      - { id: d, text: "Yoga" }
+    correct: c
+    explanation: "The four Purusharthas are Dharma, Artha, Kama and Moksha. Moksha means liberation from the cycle of birth and death. Bhakti and Yoga are paths, not one of the four aims."
+  - topic_id: e83b35f5-d18b-7cb0-8e46-c77edc02f91f
+    difficulty: 2
+    stem: "How many chapters does the Bhagavad Gita have?"
+    options:
+      - { id: a, text: "12" }
+      - { id: b, text: "16" }
+      - { id: c, text: "20" }
+      - { id: d, text: "18" }
+    correct: d
+    explanation: "The Gita has 18 chapters, within the Bhishma Parva of the Mahabharata."
+  - topic_id: e83b35f5-d18b-7cb0-8e46-c77edc02f91f
+    difficulty: 2
+    stem: "How many Kandas (books) does Valmiki's Ramayana contain?"
+    options:
+      - { id: a, text: "Seven" }
+      - { id: b, text: "Five" }
+      - { id: c, text: "Nine" }
+      - { id: d, text: "Twelve" }
+    correct: a
+    explanation: "The seven Kandas run from Bala Kanda to Uttara Kanda."
+  - topic_id: e83b35f5-d18b-7cb0-8e46-c77edc02f91f
+    difficulty: 3
+    stem: "What is the correct order of the four ashramas?"
+    options:
+      - { id: a, text: "Grihastha, Brahmacharya, Sannyasa, Vanaprastha" }
+      - { id: b, text: "Brahmacharya, Grihastha, Vanaprastha, Sannyasa" }
+      - { id: c, text: "Brahmacharya, Vanaprastha, Grihastha, Sannyasa" }
+      - { id: d, text: "Sannyasa, Vanaprastha, Grihastha, Brahmacharya" }
+    correct: b
+    explanation: "Student, householder, forest-dweller, renunciate."
+  - topic_id: e83b35f5-d18b-7cb0-8e46-c77edc02f91f
+    difficulty: 2
+    stem: "In the Trimurti, Vishnu is regarded as the"
+    options:
+      - { id: a, text: "Creator" }
+      - { id: b, text: "Destroyer" }
+      - { id: c, text: "Teacher" }
+      - { id: d, text: "Preserver" }
+    correct: d
+    explanation: "Brahma creates, Vishnu preserves and Shiva destroys."
+  - topic_id: e83b35f5-d18b-7cb0-8e46-c77edc02f91f
+    difficulty: 3
+    stem: "The term Shruti refers to texts that are"
+    options:
+      - { id: a, text: "Heard, meaning the Vedas" }
+      - { id: b, text: "Remembered, meaning the law books" }
+      - { id: c, text: "Composed only in Tamil" }
+      - { id: d, text: "Epics only" }
+    correct: a
+    explanation: "Shruti means 'what is heard'; Smriti means 'what is remembered', like the Puranas and law books."
+  - topic_id: e83b35f5-d18b-7cb0-8e46-c77edc02f91f
+    difficulty: 3
+    stem: "The Upanishads are also called Vedanta because they"
+    options:
+      - { id: a, text: "Come at the end of the Vedic texts" }
+      - { id: b, text: "Were written last in India" }
+      - { id: c, text: "Describe temple rites" }
+      - { id: d, text: "Are about war" }
+    correct: a
+    explanation: "Vedanta means 'end of the Veda'; the Upanishads conclude the Vedic corpus and teach about Brahman and Atman."
+  - topic_id: e83b35f5-d18b-7cb0-8e46-c77edc02f91f
+    difficulty: 3
+    stem: "Adi Shankara is the main teacher of which school?"
+    options:
+      - { id: a, text: "Dvaita" }
+      - { id: b, text: "Advaita" }
+      - { id: c, text: "Vishishtadvaita" }
+      - { id: d, text: "Charvaka" }
+    correct: b
+    explanation: "Adi Shankara is the foremost teacher of Advaita, the school of non-dualism. Dvaita and Vishishtadvaita are associated with other teachers, and Charvaka is a materialist school."
+  - topic_id: e83b35f5-d18b-7cb0-8e46-c77edc02f91f
+    difficulty: 3
+    stem: "Ramanuja is associated with"
+    options:
+      - { id: a, text: "Advaita" }
+      - { id: b, text: "Dvaita" }
+      - { id: c, text: "Vishishtadvaita" }
+      - { id: d, text: "Shuddhadvaita" }
+    correct: c
+    explanation: "Ramanuja taught qualified non-dualism, Vishishtadvaita."
+  - topic_id: e83b35f5-d18b-7cb0-8e46-c77edc02f91f
+    difficulty: 3
+    stem: "Madhvacharya taught"
+    options:
+      - { id: a, text: "Advaita" }
+      - { id: b, text: "Vishishtadvaita" }
+      - { id: c, text: "Shuddhadvaita" }
+      - { id: d, text: "Dvaita" }
+    correct: d
+    explanation: "Madhva taught Dvaita, the difference between God and soul."
+  - topic_id: 929e1a67-3958-70b0-8e6b-a3bb9483e558
+    difficulty: 2
+    stem: "How many Nayanmars (Saiva saints) are traditionally counted?"
+    options:
+      - { id: a, text: "63" }
+      - { id: b, text: "12" }
+      - { id: c, text: "108" }
+      - { id: d, text: "18" }
+    correct: a
+    explanation: "Sixty-three Nayanmars are listed in the Periya Puranam; 12 is the number of Alvars."
+  - topic_id: 929e1a67-3958-70b0-8e6b-a3bb9483e558
+    difficulty: 2
+    stem: "How many Tirumurai make up the Saiva canon?"
+    options:
+      - { id: a, text: "Eight" }
+      - { id: b, text: "Twelve" }
+      - { id: c, text: "Sixteen" }
+      - { id: d, text: "Four" }
+    correct: b
+    explanation: "The Saiva canon, the Panniru Tirumurai, is a collection of twelve books. 'Panniru' itself means twelve in Tamil."
+  - topic_id: 929e1a67-3958-70b0-8e6b-a3bb9483e558
+    difficulty: 3
+    stem: "Which of these is NOT one of the three Thevaram singers?"
+    options:
+      - { id: a, text: "Appar" }
+      - { id: b, text: "Sambandar" }
+      - { id: c, text: "Manickavasagar" }
+      - { id: d, text: "Sundarar" }
+    correct: c
+    explanation: "Thevaram is by Sambandar, Appar and Sundarar; Manickavasagar wrote Thiruvasagam."
+  - topic_id: 929e1a67-3958-70b0-8e6b-a3bb9483e558
+    difficulty: 2
+    stem: "Thiruvasagam was composed by"
+    options:
+      - { id: a, text: "Sekkizhar" }
+      - { id: b, text: "Tirumular" }
+      - { id: c, text: "Meykandar" }
+      - { id: d, text: "Manickavasagar" }
+    correct: d
+    explanation: "Manickavasagar wrote Thiruvasagam, the eighth Tirumurai."
+  - topic_id: 929e1a67-3958-70b0-8e6b-a3bb9483e558
+    difficulty: 3
+    stem: "Thirumandiram, the tenth Tirumurai, was written by"
+    options:
+      - { id: a, text: "Tirumular" }
+      - { id: b, text: "Appar" }
+      - { id: c, text: "Nambiyandar Nambi" }
+      - { id: d, text: "Kambar" }
+    correct: a
+    explanation: "Tirumular composed Thirumandiram, a text on Saiva philosophy and yoga."
+  - topic_id: 929e1a67-3958-70b0-8e6b-a3bb9483e558
+    difficulty: 3
+    stem: "Who compiled the Tirumurai into a collection in the Chola period?"
+    options:
+      - { id: a, text: "Sekkizhar" }
+      - { id: b, text: "Nambiyandar Nambi" }
+      - { id: c, text: "Nathamuni" }
+      - { id: d, text: "Ramanuja" }
+    correct: b
+    explanation: "Nambiyandar Nambi arranged the early Tirumurai during Rajaraja I's time. Nathamuni compiled the Vaishnava Prabandham."
+  - topic_id: 929e1a67-3958-70b0-8e6b-a3bb9483e558
+    difficulty: 4
+    stem: "Sivagnana Bodham, a basic text of Saiva Siddhanta, was written by"
+    options:
+      - { id: a, text: "Meykandar" }
+      - { id: b, text: "Tirumular" }
+      - { id: c, text: "Arulnandi" }
+      - { id: d, text: "Umapathi" }
+    correct: a
+    explanation: "Meykandar wrote the twelve-verse Sivagnana Bodham; Arulnandi and Umapathi were later teachers in his line."
+  - topic_id: 929e1a67-3958-70b0-8e6b-a3bb9483e558
+    difficulty: 3
+    stem: "At which Panchabhuta Sthalam is Shiva worshipped as fire (Agni)?"
+    options:
+      - { id: a, text: "Kanchipuram" }
+      - { id: b, text: "Tiruvannamalai" }
+      - { id: c, text: "Chidambaram" }
+      - { id: d, text: "Thiruvanaikaval" }
+    correct: b
+    explanation: "Tiruvannamalai is the fire linga; Kanchipuram is earth, Thiruvanaikaval water, Kalahasti air and Chidambaram space."
+  - topic_id: 929e1a67-3958-70b0-8e6b-a3bb9483e558
+    difficulty: 3
+    stem: "Chidambaram is the Panchabhuta Sthalam of which element?"
+    options:
+      - { id: a, text: "Earth" }
+      - { id: b, text: "Water" }
+      - { id: c, text: "Space (akasha)" }
+      - { id: d, text: "Air" }
+    correct: c
+    explanation: "Chidambaram represents akasha; the Natarajar shrine has the Chidambara Rahasyam."
+  - topic_id: 929e1a67-3958-70b0-8e6b-a3bb9483e558
+    difficulty: 3
+    stem: "The Ekambareswarar temple at Kanchipuram represents which element?"
+    options:
+      - { id: a, text: "Fire" }
+      - { id: b, text: "Air" }
+      - { id: c, text: "Water" }
+      - { id: d, text: "Earth" }
+    correct: d
+    explanation: "Ekambareswarar at Kanchipuram is the Prithvi (earth) linga."
+  - topic_id: 929e1a67-3958-70b0-8e6b-a3bb9483e558
+    difficulty: 2
+    stem: "Which Thevaram singer is known as the child saint of Sirkazhi?"
+    options:
+      - { id: a, text: "Sambandar" }
+      - { id: b, text: "Appar" }
+      - { id: c, text: "Sundarar" }
+      - { id: d, text: "Manickavasagar" }
+    correct: a
+    explanation: "Thirugnana Sambandar, from Sirkazhi, sang as a child."
+  - topic_id: 929e1a67-3958-70b0-8e6b-a3bb9483e558
+    difficulty: 3
+    stem: "Which Nayanmar, also called Thirunavukkarasar, was a contemporary of Sambandar?"
+    options:
+      - { id: a, text: "Sundarar" }
+      - { id: b, text: "Appar" }
+      - { id: c, text: "Karaikkal Ammaiyar" }
+      - { id: d, text: "Sekkizhar" }
+    correct: b
+    explanation: "Appar is another name of Thirunavukkarasar, who was a contemporary of Sambandar."

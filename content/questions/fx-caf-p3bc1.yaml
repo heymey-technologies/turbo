@@ -1,0 +1,1980 @@
+# CA Foundation Paper 3 (Quantitative Aptitude) chapters 9 to 13, 30 questions per chapter, written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md).
+# Original HeyMey questions, not copied from any previous-year paper or book. Shown as "practice set, not official" until verified.
+set: fx-caf-p3bc1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original questions written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md) from the ICAI Foundation syllabus cited in content/lessons/fx-caf-p3bc.yaml. Not taken from any previous-year paper. In review."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-16
+  exam: ca-foundation
+questions:
+  # ---------------------------------------------------------------------------
+  # Topic 9: Number series, coding and decoding, and odd man out
+  # ---------------------------------------------------------------------------
+
+  # style: numerical
+  - id: 6a140000-5509-4000-8000-000000000001
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 1
+    stem: "Find the next term: 3, 6, 9, 12, ?"
+    options:
+      - { id: a, text: "14" }
+      - { id: b, text: "15" }
+      - { id: c, text: "16" }
+      - { id: d, text: "18" }
+    correct: b
+    explanation: "The common difference is 3 (6-3, 9-6, 12-9), so the next term is 12 + 3 = 15. 14 and 16 break the constant gap, and 18 would be the sixth multiple of 3, skipping 15."
+
+  # style: numerical
+  - id: 6a140000-5509-4000-8000-000000000002
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 1
+    stem: "What number comes next in the series 2, 4, 8, 16, ...?"
+    options:
+      - { id: a, text: "32" }
+      - { id: b, text: "24" }
+      - { id: c, text: "30" }
+      - { id: d, text: "20" }
+    correct: a
+    explanation: "Each term is double the one before (2x2=4, 4x2=8, 8x2=16), so the next is 16 x 2 = 32. 24 and 20 assume an adding pattern, and 30 adds 14 for no reason."
+
+  # style: direct fact
+  - id: 6a140000-5509-4000-8000-000000000003
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 1
+    stem: "If each letter is replaced by its position in the alphabet (A=1, B=2, and so on), the code for BAD is:"
+    options:
+      - { id: a, text: "241" }
+      - { id: b, text: "124" }
+      - { id: c, text: "412" }
+      - { id: d, text: "214" }
+    correct: d
+    explanation: "B is the 2nd letter, A the 1st and D the 4th, so BAD is written 2, 1, 4 in that order, 214. The other options use the same digits in a different order and so spell different words."
+
+  # style: odd one out
+  - id: 6a140000-5509-4000-8000-000000000004
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 1
+    stem: "Choose the odd one out: 4, 9, 16, 25, 30"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "16" }
+      - { id: c, text: "30" }
+      - { id: d, text: "25" }
+    correct: c
+    explanation: "4, 9, 16 and 25 are the squares of 2, 3, 4 and 5. 30 is not a perfect square (5x5=25 and 6x6=36), so it is the odd one. The other three are all perfect squares and fit the group."
+
+  # style: odd one out
+  - id: 6a140000-5509-4000-8000-000000000005
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 1
+    stem: "Choose the odd one out: Mango, Apple, Banana, Carrot, Orange"
+    options:
+      - { id: a, text: "Mango" }
+      - { id: b, text: "Carrot" }
+      - { id: c, text: "Banana" }
+      - { id: d, text: "Orange" }
+    correct: b
+    explanation: "Mango, apple, banana and orange are fruits. Carrot is a root vegetable, so it does not belong to the group. The three fruit options are part of the common category and cannot be the odd one."
+
+  # style: numerical
+  - id: 6a140000-5509-4000-8000-000000000006
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 2
+    stem: "Find the next term: 2, 5, 10, 17, 26, ?"
+    options:
+      - { id: a, text: "37" }
+      - { id: b, text: "35" }
+      - { id: c, text: "36" }
+      - { id: d, text: "38" }
+    correct: a
+    explanation: "The gaps are 3, 5, 7, 9, so the next gap is 11 and the term is 26 + 11 = 37. The terms are also n squared + 1 (1+1=2, 4+1=5, ... 36+1=37). 35, 36 and 38 do not follow the odd-number gap pattern."
+
+  # style: numerical
+  - id: 6a140000-5509-4000-8000-000000000007
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 2
+    stem: "What number comes next in the series 1, 1, 2, 3, 5, 8, ...?"
+    options:
+      - { id: a, text: "11" }
+      - { id: b, text: "12" }
+      - { id: c, text: "14" }
+      - { id: d, text: "13" }
+    correct: d
+    explanation: "Each term is the sum of the two before it (1+1=2, 1+2=3, 2+3=5, 3+5=8), so the next is 5 + 8 = 13. 11, 12 and 14 do not equal that sum."
+
+  # style: coding
+  - id: 6a140000-5509-4000-8000-000000000008
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 2
+    stem: "In a code language, each letter is replaced by the next letter in the alphabet, so LAMP is written MBNQ. How is DESK written in that code?"
+    options:
+      - { id: a, text: "CDRJ" }
+      - { id: b, text: "EFSL" }
+      - { id: c, text: "EFTL" }
+      - { id: d, text: "FGUM" }
+    correct: c
+    explanation: "Each letter moves one step forward: D to E, E to F, S to T, K to L, giving EFTL. CDRJ moves each letter backward, EFSL leaves S unchanged, and FGUM moves two steps."
+
+  # style: coding
+  - id: 6a140000-5509-4000-8000-000000000009
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 2
+    stem: "In a code language, BOOK is written KOOB. How is PEN written in that code?"
+    options:
+      - { id: a, text: "EPN" }
+      - { id: b, text: "NEP" }
+      - { id: c, text: "PNE" }
+      - { id: d, text: "NPE" }
+    correct: b
+    explanation: "The word is written in reverse order, so BOOK becomes KOOB. Reversing PEN gives N, E, P, that is NEP. The other options only shuffle the letters and do not reverse them."
+
+  # style: odd one out
+  - id: 6a140000-5509-4000-8000-000000000010
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 2
+    stem: "Choose the odd one out: 2, 3, 5, 9, 11, 13"
+    options:
+      - { id: a, text: "9" }
+      - { id: b, text: "3" }
+      - { id: c, text: "11" }
+      - { id: d, text: "13" }
+    correct: a
+    explanation: "2, 3, 5, 11 and 13 are prime numbers. 9 is divisible by 3 (9 = 3 x 3), so it is composite and does not fit. The other options are all primes."
+
+  # style: numerical
+  - id: 6a140000-5509-4000-8000-000000000011
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 2
+    stem: "Find the next term: 7, 14, 28, 56, ?"
+    options:
+      - { id: a, text: "84" }
+      - { id: b, text: "98" }
+      - { id: c, text: "120" }
+      - { id: d, text: "112" }
+    correct: d
+    explanation: "Each term is twice the one before (7x2=14, 14x2=28, 28x2=56), so the next is 56 x 2 = 112. 84 adds 28, 98 adds 42 and 120 adds 64, none of which is the doubling pattern."
+
+  # style: coding
+  - id: 6a140000-5509-4000-8000-000000000012
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 2
+    stem: "If A=1, B=2, C=3 and so on, what is the sum of the letter values of the word FACE?"
+    options:
+      - { id: a, text: "14" }
+      - { id: b, text: "16" }
+      - { id: c, text: "15" }
+      - { id: d, text: "21" }
+    correct: c
+    explanation: "F=6, A=1, C=3, E=5. The sum is 6 + 1 + 3 + 5 = 15. 14 and 16 are one off the correct sum, and 21 is the position of the letter U, not the total."
+
+  # style: numerical
+  - id: 6a140000-5509-4000-8000-000000000013
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 3
+    stem: "Find the next term: 1, 2, 6, 24, 120, ?"
+    options:
+      - { id: a, text: "240" }
+      - { id: b, text: "720" }
+      - { id: c, text: "600" }
+      - { id: d, text: "840" }
+    correct: b
+    explanation: "The multipliers are 2, 3, 4, 5, so the next multiplier is 6 and the term is 120 x 6 = 720. These are factorials: 1!, 2!, 3!, 4!, 5!, 6!. 840 = 7x120 uses the wrong multiplier; 240 and 600 follow no rule."
+
+  # style: numerical
+  - id: 6a140000-5509-4000-8000-000000000014
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 3
+    stem: "What number comes next in the series 2, 6, 12, 20, 30, ...?"
+    options:
+      - { id: a, text: "42" }
+      - { id: b, text: "40" }
+      - { id: c, text: "44" }
+      - { id: d, text: "36" }
+    correct: a
+    explanation: "The terms are n x (n+1): 1x2, 2x3, 3x4, 4x5, 5x6, so the next is 6 x 7 = 42. The gaps are 4, 6, 8, 10, 12, and 30 + 12 = 42. 40 and 44 use the wrong gap, 36 is a square."
+
+  # style: numerical
+  - id: 6a140000-5509-4000-8000-000000000015
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 3
+    stem: "Find the next term: 0, 3, 8, 15, 24, ?"
+    options:
+      - { id: a, text: "33" }
+      - { id: b, text: "34" }
+      - { id: c, text: "36" }
+      - { id: d, text: "35" }
+    correct: d
+    explanation: "The terms are n squared minus 1 for n = 1 to 5 (1-1=0, 4-1=3, 9-1=8, 16-1=15, 25-1=24), so the next is 36 - 1 = 35. The gaps 3, 5, 7, 9 give 11, and 24 + 11 = 35. 36 is the square itself."
+
+  # style: numerical
+  - id: 6a140000-5509-4000-8000-000000000016
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 3
+    stem: "Find the next term: 1, 3, 7, 15, 31, ?"
+    options:
+      - { id: a, text: "62" }
+      - { id: b, text: "47" }
+      - { id: c, text: "63" }
+      - { id: d, text: "61" }
+    correct: c
+    explanation: "Each term is double the previous plus 1 (1x2+1=3, 3x2+1=7, 7x2+1=15, 15x2+1=31), so the next is 31 x 2 + 1 = 63. Equivalently the terms are 2 to the power n, minus 1. 62 forgets the +1, and 47 and 61 follow no rule."
+
+  # style: coding
+  - id: 6a140000-5509-4000-8000-000000000017
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 3
+    stem: "In a code language, TABLE is written UZCKF. How is CHAIR written in the same code?"
+    options:
+      - { id: a, text: "DIBJS" }
+      - { id: b, text: "DGBHS" }
+      - { id: c, text: "DGBIS" }
+      - { id: d, text: "BIZJQ" }
+    correct: b
+    explanation: "The shifts alternate: +1, -1, +1, -1, +1 (T to U, A to Z, B to C, L to K, E to F). Apply to CHAIR: C+1=D, H-1=G, A+1=B, I-1=H, R+1=S, giving DGBHS. The others break the alternation."
+
+  # style: odd one out
+  - id: 6a140000-5509-4000-8000-000000000018
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 3
+    stem: "Choose the odd one out: 27, 64, 125, 216, 300"
+    options:
+      - { id: a, text: "300" }
+      - { id: b, text: "27" }
+      - { id: c, text: "125" }
+      - { id: d, text: "216" }
+    correct: a
+    explanation: "27, 64, 125 and 216 are the cubes of 3, 4, 5 and 6. 300 lies between 6 cubed (216) and 7 cubed (343) and is not a perfect cube. The others are all perfect cubes."
+
+  # style: odd one out
+  - id: 6a140000-5509-4000-8000-000000000019
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 3
+    stem: "Choose the odd one out: BD, FH, JL, NP, QS"
+    options:
+      - { id: a, text: "BD" }
+      - { id: b, text: "FH" }
+      - { id: c, text: "NP" }
+      - { id: d, text: "QS" }
+    correct: d
+    explanation: "The first letters follow B, F, J, N, each 4 places after the last, so the next should be R. QS starts at Q, which breaks the rule, while the other pairs each skip exactly one letter and begin on the pattern."
+
+  # style: numerical
+  - id: 6a140000-5509-4000-8000-000000000020
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 3
+    stem: "Find the next term: 5, 11, 23, 47, 95, ?"
+    options:
+      - { id: a, text: "190" }
+      - { id: b, text: "143" }
+      - { id: c, text: "191" }
+      - { id: d, text: "189" }
+    correct: c
+    explanation: "Each term is double the previous plus 1 (5x2+1=11, 11x2+1=23, 23x2+1=47, 47x2+1=95), so the next is 95 x 2 + 1 = 191. 190 forgets the +1, 189 subtracts 1, and 143 adds a fixed 48."
+
+  # style: coding
+  - id: 6a140000-5509-4000-8000-000000000021
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 3
+    stem: "In a code language, MOTHER is written NPUIFS. How is FATHER written in that code?"
+    options:
+      - { id: a, text: "EZSGDQ" }
+      - { id: b, text: "GBUIFS" }
+      - { id: c, text: "GBTIFS" }
+      - { id: d, text: "GBUHFS" }
+    correct: b
+    explanation: "Each letter moves one place forward (M to N, O to P, T to U, H to I, E to F, R to S). So F to G, A to B, T to U, H to I, E to F, R to S gives GBUIFS. EZSGDQ moves backward; the others change one letter incorrectly."
+
+  # style: numerical
+  - id: 6a140000-5509-4000-8000-000000000022
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 4
+    stem: "Find the next term: 4, 6, 9, 13.5, ?"
+    options:
+      - { id: a, text: "20.25" }
+      - { id: b, text: "18" }
+      - { id: c, text: "20" }
+      - { id: d, text: "27" }
+    correct: a
+    explanation: "Each term is 1.5 times the one before (4x1.5=6, 6x1.5=9, 9x1.5=13.5), so the next is 13.5 x 1.5 = 20.25. 18 and 20 are adding patterns, and 27 doubles 13.5."
+
+  # style: numerical
+  - id: 6a140000-5509-4000-8000-000000000023
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 4
+    stem: "Find the next term: 1, 4, 27, 256, ?"
+    options:
+      - { id: a, text: "625" }
+      - { id: b, text: "1024" }
+      - { id: c, text: "1296" }
+      - { id: d, text: "3125" }
+    correct: d
+    explanation: "The terms are n to the power n: 1^1=1, 2^2=4, 3^3=27, 4^4=256, so the next is 5^5 = 3125. 625 is 5^4 and 1296 is 6^4. 1024 is 4^5, with the exponents swapped."
+
+  # style: numerical
+  - id: 6a140000-5509-4000-8000-000000000024
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 4
+    stem: "Find the next term: 3, 7, 16, 35, 74, ?"
+    options:
+      - { id: a, text: "148" }
+      - { id: b, text: "152" }
+      - { id: c, text: "153" }
+      - { id: d, text: "150" }
+    correct: c
+    explanation: "Multiply by 2 and add 1, 2, 3, 4: 3x2+1=7, 7x2+2=16, 16x2+3=35, 35x2+4=74, so the next is 74x2+5 = 153. 148 uses +0 and 150 uses +2. 152 uses +4, repeating an earlier add."
+
+  # style: numerical
+  - id: 6a140000-5509-4000-8000-000000000025
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 4
+    stem: "Find the missing term: 2, 100, 4, 90, 6, 80, 8, ?"
+    options:
+      - { id: a, text: "60" }
+      - { id: b, text: "70" }
+      - { id: c, text: "10" }
+      - { id: d, text: "72" }
+    correct: b
+    explanation: "The series interleaves two sequences. The odd positions go 2, 4, 6, 8 (adding 2). The even positions go 100, 90, 80, so the next is 70. 10 continues the first series wrongly, and 60 and 72 break the minus 10 rule."
+
+  # style: coding
+  - id: 6a140000-5509-4000-8000-000000000026
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 4
+    stem: "In a code, each letter is replaced by its position counted from the end of the alphabet (A=26, B=25 and so on, Z=1). What is the code for BAT?"
+    options:
+      - { id: a, text: "25 26 7" }
+      - { id: b, text: "2 1 20" }
+      - { id: c, text: "25 26 8" }
+      - { id: d, text: "24 26 7" }
+    correct: a
+    explanation: "B counted from the end is 26-2+1 = 25. A is 26. T is the 20th letter, so from the end it is 26-20+1 = 7. The code is 25 26 7. 2 1 20 uses ordinary positions; 25 26 8 and 24 26 7 miscount by one."
+
+  # style: numerical
+  - id: 6a140000-5509-4000-8000-000000000027
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 4
+    stem: "Find the next term: 1, 2, 4, 7, 11, 16, 22, ?"
+    options:
+      - { id: a, text: "28" }
+      - { id: b, text: "30" }
+      - { id: c, text: "27" }
+      - { id: d, text: "29" }
+    correct: d
+    explanation: "The gaps are 1, 2, 3, 4, 5, 6, so the next gap is 7 and the term is 22 + 7 = 29. The other options come from using a gap of 6, 8 or 5."
+
+  # style: numerical
+  - id: 6a140000-5509-4000-8000-000000000028
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 5
+    stem: "Find the next term: 3, 8, 18, 38, 78, ?"
+    options:
+      - { id: a, text: "156" }
+      - { id: b, text: "160" }
+      - { id: c, text: "158" }
+      - { id: d, text: "138" }
+    correct: c
+    explanation: "Each term is double the previous plus 2 (3x2+2=8, 8x2+2=18, 18x2+2=38, 38x2+2=78), so the next is 78 x 2 + 2 = 158. The gaps 5, 10, 20, 40 double, so the next gap is 80, giving 78 + 80 = 158. 156 leaves out the +2."
+
+  # style: numerical
+  - id: 6a140000-5509-4000-8000-000000000029
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 5
+    stem: "Find the next term: 2, 12, 36, 80, 150, ?"
+    options:
+      - { id: a, text: "210" }
+      - { id: b, text: "252" }
+      - { id: c, text: "240" }
+      - { id: d, text: "256" }
+    correct: b
+    explanation: "The terms are n squared x (n+1): 1x2=2, 4x3=12, 9x4=36, 16x5=80, 25x6=150, so the next is 36 x 7 = 252. 240 and 210 do not fit, and 256 is a perfect power of 2 with no link to the rule."
+
+  # style: coding
+  - id: 6a140000-5509-4000-8000-000000000030
+    topic_id: 2483016b-bd7c-7e58-8615-4a4137c5eaf5
+    difficulty: 5
+    stem: "In a code language, CLOUD is written DNRYI, where the shifts for the five letters are +1, +2, +3, +4, +5. How is HELLO written in the same code?"
+    options:
+      - { id: a, text: "IGOPT" }
+      - { id: b, text: "IFNOS" }
+      - { id: c, text: "IGNPT" }
+      - { id: d, text: "IGOPS" }
+    correct: a
+    explanation: "Apply +1 to +5 in order: H+1=I, E+2=G, L+3=O, L+4=P, O+5=T. The code is IGOPT. IFNOS uses +1 on every letter, IGNPT slips on the third letter and IGOPS the fifth."
+
+  # ---------------------------------------------------------------------------
+  # Topic 10: Direction tests
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-5510-4000-8000-000000000001
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 1
+    stem: "In the morning a person stands facing the rising sun. Her shadow falls towards the:"
+    options:
+      - { id: a, text: "east" }
+      - { id: b, text: "north" }
+      - { id: c, text: "west" }
+      - { id: d, text: "south" }
+    correct: c
+    explanation: "The sun rises in the east, so a person facing it faces east. Her shadow falls opposite the sun, which is behind her, towards the west. North and south are at right angles to the line of the sun."
+
+  # style: direct fact
+  - id: 6a140000-5510-4000-8000-000000000002
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 1
+    stem: "A person facing north turns right. Which direction is she now facing?"
+    options:
+      - { id: a, text: "west" }
+      - { id: b, text: "east" }
+      - { id: c, text: "south" }
+      - { id: d, text: "north" }
+    correct: b
+    explanation: "Facing north, the right hand points east, so a right turn of 90 degrees leaves her facing east. West is a left turn and south is a half turn."
+
+  # style: direct fact
+  - id: 6a140000-5510-4000-8000-000000000003
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 1
+    stem: "The direction opposite to south-west is:"
+    options:
+      - { id: a, text: "north-east" }
+      - { id: b, text: "north-west" }
+      - { id: c, text: "south-east" }
+      - { id: d, text: "west" }
+    correct: a
+    explanation: "South-west lies at 225 degrees from north. The opposite direction is 180 degrees away, at 45 degrees, which is north-east. North-west and south-east are at right angles to it."
+
+  # style: numerical
+  - id: 6a140000-5510-4000-8000-000000000004
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 1
+    stem: "A man walks 5 km north and then 5 km south. How far is he from the starting point?"
+    options:
+      - { id: a, text: "5 km" }
+      - { id: b, text: "10 km" }
+      - { id: c, text: "2.5 km" }
+      - { id: d, text: "0 km" }
+    correct: d
+    explanation: "The second leg exactly reverses the first, so the displacement is 5 - 5 = 0 km. The total distance walked is 10 km, but the question asks how far he is from the start."
+
+  # style: direct fact
+  - id: 6a140000-5510-4000-8000-000000000005
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 1
+    stem: "A person facing east turns through 180 degrees. She now faces:"
+    options:
+      - { id: a, text: "north" }
+      - { id: b, text: "south" }
+      - { id: c, text: "west" }
+      - { id: d, text: "east" }
+    correct: c
+    explanation: "A half turn reverses the direction, and the opposite of east is west. North and south need a quarter turn."
+
+  # style: direct fact
+  - id: 6a140000-5510-4000-8000-000000000006
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 2
+    stem: "A person facing north turns 90 degrees anticlockwise. She now faces:"
+    options:
+      - { id: a, text: "east" }
+      - { id: b, text: "west" }
+      - { id: c, text: "south" }
+      - { id: d, text: "north" }
+    correct: b
+    explanation: "Anticlockwise from north goes to west, then south, then east. One quarter turn anticlockwise therefore gives west. East would be a clockwise turn."
+
+  # style: numerical
+  - id: 6a140000-5510-4000-8000-000000000007
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 2
+    stem: "Hari cycles 3 km towards the east and then 4 km towards the north. How far is he from where he began?"
+    options:
+      - { id: a, text: "5 km" }
+      - { id: b, text: "7 km" }
+      - { id: c, text: "1 km" }
+      - { id: d, text: "6 km" }
+    correct: a
+    explanation: "The legs are at right angles, so the distance is the hypotenuse: sqrt(3^2 + 4^2) = sqrt(25) = 5 km. 7 km is the total walked, 1 km is the difference of the legs, and 6 km is unrelated."
+
+  # style: numerical
+  - id: 6a140000-5510-4000-8000-000000000008
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 2
+    stem: "Facing south, Asha walks 6 m, turns left and walks 8 m. How far is she from her start?"
+    options:
+      - { id: a, text: "14 m" }
+      - { id: b, text: "2 m" }
+      - { id: c, text: "12 m" }
+      - { id: d, text: "10 m" }
+    correct: d
+    explanation: "Facing south, her left is east. She goes 6 m south and then 8 m east, forming a right angle, so the distance is sqrt(36 + 64) = sqrt(100) = 10 m. 14 m is the total walked."
+
+  # style: direct fact
+  - id: 6a140000-5510-4000-8000-000000000009
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 2
+    stem: "A person facing west turns right and then turns right again. She now faces:"
+    options:
+      - { id: a, text: "north" }
+      - { id: b, text: "south" }
+      - { id: c, text: "east" }
+      - { id: d, text: "west" }
+    correct: c
+    explanation: "Facing west, a right turn gives north. Another right turn from north gives east. Two right turns make a half turn, and the opposite of west is east."
+
+  # style: direct fact
+  - id: 6a140000-5510-4000-8000-000000000010
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 2
+    stem: "In the evening the shadow of a tree falls towards the east. In which direction is the sun?"
+    options:
+      - { id: a, text: "east" }
+      - { id: b, text: "west" }
+      - { id: c, text: "north" }
+      - { id: d, text: "south" }
+    correct: b
+    explanation: "Shadows fall away from the sun. If the shadow points east, the sun is in the west, which fits an evening sun. East would be the morning sun."
+
+  # style: numerical
+  - id: 6a140000-5510-4000-8000-000000000011
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 2
+    stem: "Ravi walks 10 m north, turns right and walks 4 m, turns right again and walks 10 m. Where is he with respect to his start?"
+    options:
+      - { id: a, text: "4 m east" }
+      - { id: b, text: "4 m west" }
+      - { id: c, text: "10 m east" }
+      - { id: d, text: "14 m north" }
+    correct: a
+    explanation: "North, then a right turn faces east for 4 m, then another right turn faces south for 10 m. His north and south legs cancel, leaving him 4 m east of the start. West would need left turns."
+
+  # style: direct fact
+  - id: 6a140000-5510-4000-8000-000000000012
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 2
+    stem: "A person facing south-east turns 90 degrees clockwise. She now faces:"
+    options:
+      - { id: a, text: "north-east" }
+      - { id: b, text: "north-west" }
+      - { id: c, text: "south" }
+      - { id: d, text: "south-west" }
+    correct: d
+    explanation: "Clockwise order is south-east, south, south-west, so a quarter turn (two eight-point steps) from south-east gives south-west. North-east would be a quarter turn anticlockwise."
+
+  # style: numerical
+  - id: 6a140000-5510-4000-8000-000000000013
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 3
+    stem: "Starting from a point, a man walks 4 km west, turns right and walks 3 km. How far and in which direction is he from the start?"
+    options:
+      - { id: a, text: "5 km, south-west" }
+      - { id: b, text: "7 km, north-west" }
+      - { id: c, text: "5 km, north-west" }
+      - { id: d, text: "5 km, north-east" }
+    correct: c
+    explanation: "Facing west, a right turn is north. He is 4 km west and 3 km north, so the distance is sqrt(16 + 9) = 5 km, to the north-west. South-west is wrong because he moved north, and 7 km is the distance walked."
+
+  # style: numerical
+  - id: 6a140000-5510-4000-8000-000000000014
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 3
+    stem: "A man walks 7 km north, 4 km east and then 3 km south. How far and in which direction is he from the start?"
+    options:
+      - { id: a, text: "4 km, east" }
+      - { id: b, text: "4 root 2 km, north-east" }
+      - { id: c, text: "5 km, north-east" }
+      - { id: d, text: "3 root 2 km, north-east" }
+    correct: b
+    explanation: "Net north = 7 - 3 = 4 km and east = 4 km. The distance is sqrt(16 + 16) = 4 root 2 km, about 5.66 km, to the north-east. 4 km east ignores the north displacement."
+
+  # style: numerical
+  - id: 6a140000-5510-4000-8000-000000000015
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 3
+    stem: "A person walks 8 km south, 6 km west and then 8 km north. How far is she from the start and in which direction?"
+    options:
+      - { id: a, text: "6 km west" }
+      - { id: b, text: "6 km east" }
+      - { id: c, text: "8 km west" }
+      - { id: d, text: "22 km west" }
+    correct: a
+    explanation: "The 8 km south and 8 km north legs cancel, leaving only the 6 km west leg. She is 6 km west of the start. 22 km is the total walked."
+
+  # style: direct fact
+  - id: 6a140000-5510-4000-8000-000000000016
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 3
+    stem: "A person facing north turns 135 degrees clockwise. She now faces:"
+    options:
+      - { id: a, text: "north-east" }
+      - { id: b, text: "south-west" }
+      - { id: c, text: "south" }
+      - { id: d, text: "south-east" }
+    correct: d
+    explanation: "Clockwise from north: 45 degrees is north-east, 90 degrees is east and 135 degrees is south-east. South would need 180 degrees."
+
+  # style: direct fact
+  - id: 6a140000-5510-4000-8000-000000000017
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 3
+    stem: "A person facing north-west turns 90 degrees anticlockwise. She now faces:"
+    options:
+      - { id: a, text: "north-east" }
+      - { id: b, text: "south-east" }
+      - { id: c, text: "south-west" }
+      - { id: d, text: "west" }
+    correct: c
+    explanation: "Anticlockwise from north-west goes to west after 45 degrees and south-west after 90 degrees. North-east and south-east are clockwise results or too far."
+
+  # style: numerical
+  - id: 6a140000-5510-4000-8000-000000000018
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 3
+    stem: "From home, Kumar walks 3 km east, 4 km south and then 3 km west. How far is he from home and in which direction?"
+    options:
+      - { id: a, text: "3 km south" }
+      - { id: b, text: "4 km south" }
+      - { id: c, text: "4 km west" }
+      - { id: d, text: "10 km south" }
+    correct: b
+    explanation: "The east and west legs of 3 km cancel, leaving 4 km south. The distance is 4 km. 10 km is the total walked."
+
+  # style: direct fact
+  - id: 6a140000-5510-4000-8000-000000000019
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 3
+    stem: "A person faces east, turns left through 90 degrees and then turns right through 180 degrees. She now faces:"
+    options:
+      - { id: a, text: "south" }
+      - { id: b, text: "north" }
+      - { id: c, text: "east" }
+      - { id: d, text: "west" }
+    correct: a
+    explanation: "From east, a left turn gives north. A 180 degree right turn from north gives south. North is the intermediate direction."
+
+  # style: numerical
+  - id: 6a140000-5510-4000-8000-000000000020
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 3
+    stem: "Point A is 5 m north of B, and point C is 5 m east of B. In which direction is A from C, and how far is it?"
+    options:
+      - { id: a, text: "North-east, 5 root 2 m" }
+      - { id: b, text: "North-west, 10 m" }
+      - { id: c, text: "North, 5 m" }
+      - { id: d, text: "North-west, 5 root 2 m" }
+    correct: d
+    explanation: "Take B as the origin: A at (0, 5) and C at (5, 0). From C, A is 5 m west and 5 m north, so it lies to the north-west at sqrt(25 + 25) = 5 root 2 m."
+
+  # style: numerical
+  - id: 6a140000-5510-4000-8000-000000000021
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 3
+    stem: "Meena walks 12 m south, turns right and walks 5 m. How far and in which direction is she from the start?"
+    options:
+      - { id: a, text: "13 m, south-east" }
+      - { id: b, text: "17 m, south-west" }
+      - { id: c, text: "13 m, south-west" }
+      - { id: d, text: "7 m, south-west" }
+    correct: c
+    explanation: "Facing south, a right turn is west. She is 12 m south and 5 m west, so the distance is sqrt(144 + 25) = 13 m, to the south-west. South-east would need a left turn."
+
+  # style: numerical
+  - id: 6a140000-5510-4000-8000-000000000022
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 4
+    stem: "A man walks 10 km north, turns right and walks 6 km, turns right and walks 4 km, then turns left and walks 6 km. How far is he from the start?"
+    options:
+      - { id: a, text: "10 km" }
+      - { id: b, text: "6 root 5 km" }
+      - { id: c, text: "12 km" }
+      - { id: d, text: "6 km" }
+    correct: b
+    explanation: "North 10: (0, 10). Right to east 6: (6, 10). Right to south 4: (6, 6). Left from south is east, 6: (12, 6). Distance = sqrt(144 + 36) = sqrt(180) = 6 root 5 km, about 13.4 km."
+
+  # style: direct fact
+  - id: 6a140000-5510-4000-8000-000000000023
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 4
+    stem: "In the morning, P and Q stand facing each other. P's shadow falls exactly to his right. Which direction is Q facing?"
+    options:
+      - { id: a, text: "north" }
+      - { id: b, text: "south" }
+      - { id: c, text: "east" }
+      - { id: d, text: "west" }
+    correct: a
+    explanation: "Morning shadows fall towards the west. P's shadow is on his right, so his right hand points west. Facing south, the right hand points west, so P faces south. Q faces P, so Q faces north."
+
+  # style: numerical
+  - id: 6a140000-5510-4000-8000-000000000024
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 4
+    stem: "A man walks 20 m north, turns left and walks 30 m, turns left and walks 20 m, then turns right and walks 10 m. How far and where is he from the start?"
+    options:
+      - { id: a, text: "30 m west" }
+      - { id: b, text: "10 m east" }
+      - { id: c, text: "50 m west" }
+      - { id: d, text: "40 m west" }
+    correct: d
+    explanation: "North 20: (0, 20). Left is west 30: (-30, 20). Left from west is south 20: (-30, 0). Right from south is west 10: (-40, 0). He is 40 m west of the start."
+
+  # style: direct fact
+  - id: 6a140000-5510-4000-8000-000000000025
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 4
+    stem: "A person faces north, turns 270 degrees clockwise, then 45 degrees anticlockwise, then 180 degrees clockwise. Which direction does she face?"
+    options:
+      - { id: a, text: "south-east" }
+      - { id: b, text: "north-west" }
+      - { id: c, text: "north-east" }
+      - { id: d, text: "east" }
+    correct: c
+    explanation: "Net rotation is 270 - 45 + 180 = 405 degrees clockwise, which is 405 - 360 = 45 degrees clockwise from north, that is north-east."
+
+  # style: numerical
+  - id: 6a140000-5510-4000-8000-000000000026
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 4
+    stem: "Point P is 12 m west of Q, and R is 5 m south of Q. What is the distance between P and R?"
+    options:
+      - { id: a, text: "17 m" }
+      - { id: b, text: "13 m" }
+      - { id: c, text: "7 m" }
+      - { id: d, text: "11 m" }
+    correct: b
+    explanation: "Take Q as the origin: P at (-12, 0), R at (0, -5). The distance is sqrt(144 + 25) = 13 m. 17 m is the sum of the legs and 7 m is their difference."
+
+  # style: numerical
+  - id: 6a140000-5510-4000-8000-000000000027
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 4
+    stem: "Rohit walks 4 km north, turns right and walks 3 km, turns left and walks 4 km, then turns left and walks 3 km. How far and in which direction is he from the start?"
+    options:
+      - { id: a, text: "8 km north" }
+      - { id: b, text: "8 km east" }
+      - { id: c, text: "6 km north" }
+      - { id: d, text: "7 km east" }
+    correct: a
+    explanation: "North 4: (0, 4). Right is east 3: (3, 4). Left is north 4: (3, 8). Left from north is west 3: (0, 8). He is 8 km north of the start."
+
+  # style: numerical
+  - id: 6a140000-5510-4000-8000-000000000028
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 5
+    stem: "A man walks 3 km east, 4 km north, 6 km west and 8 km south. How far and in which direction is he from the start?"
+    options:
+      - { id: a, text: "5 km, north-west" }
+      - { id: b, text: "7 km, south-west" }
+      - { id: c, text: "21 km, south-west" }
+      - { id: d, text: "5 km, south-west" }
+    correct: d
+    explanation: "Net east = 3 - 6 = -3 (3 km west). Net north = 4 - 8 = -4 (4 km south). Distance = sqrt(9 + 16) = 5 km, to the south-west. 21 km is the total walked."
+
+  # style: numerical
+  - id: 6a140000-5510-4000-8000-000000000029
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 5
+    stem: "A man walks 6 km north, turns right and walks 8 km, turns right and walks 6 km, then turns left and walks 2 km. How far and in which direction is he from the start?"
+    options:
+      - { id: a, text: "8 km east" }
+      - { id: b, text: "14 km east" }
+      - { id: c, text: "10 km east" }
+      - { id: d, text: "10 km north" }
+    correct: c
+    explanation: "North 6: (0, 6). Right is east 8: (8, 6). Right is south 6: (8, 0). Left from south is east 2: (10, 0). He is 10 km east of the start."
+
+  # style: direct fact
+  - id: 6a140000-5510-4000-8000-000000000030
+    topic_id: d55de0e8-230c-7e8e-8b47-1623e926b2cf
+    difficulty: 5
+    stem: "A person faces north-east. She turns 90 degrees clockwise, then 135 degrees anticlockwise, then 180 degrees. Which direction does she face?"
+    options:
+      - { id: a, text: "north" }
+      - { id: b, text: "south" }
+      - { id: c, text: "east" }
+      - { id: d, text: "north-west" }
+    correct: b
+    explanation: "North-east is 45 degrees. Clockwise 90 gives 135 (south-east). Anticlockwise 135 gives 0 (north). A further 180 degrees gives 180 degrees, which is south."
+
+  # ---------------------------------------------------------------------------
+  # Topic 11: Seating arrangements
+  # ---------------------------------------------------------------------------
+
+  # style: numerical
+  - id: 6a140000-5511-4000-8000-000000000001
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 1
+    stem: "In a row of 10 persons, Aman is 4th from the left. What is his position from the right end?"
+    options:
+      - { id: a, text: "6th" }
+      - { id: b, text: "4th" }
+      - { id: c, text: "8th" }
+      - { id: d, text: "7th" }
+    correct: d
+    explanation: "Position from the right = total - position from the left + 1 = 10 - 4 + 1 = 7th. 6th forgets the +1, and 8th adds one too many."
+
+  # style: numerical
+  - id: 6a140000-5511-4000-8000-000000000002
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 1
+    stem: "In a row of 20 persons, Bina is 8th from the right end. What is her position from the left?"
+    options:
+      - { id: a, text: "12th" }
+      - { id: b, text: "14th" }
+      - { id: c, text: "13th" }
+      - { id: d, text: "11th" }
+    correct: c
+    explanation: "Position from the left = 20 - 8 + 1 = 13th. 12th forgets the +1 and 14th adds an extra step."
+
+  # style: direct fact
+  - id: 6a140000-5511-4000-8000-000000000003
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 1
+    stem: "Persons sit around a circle facing the centre. A person's right-hand neighbour lies in which sense around the circle?"
+    options:
+      - { id: a, text: "clockwise" }
+      - { id: b, text: "anticlockwise" }
+      - { id: c, text: "opposite" }
+      - { id: d, text: "not defined" }
+    correct: b
+    explanation: "Take a person at the south of the circle looking north to the centre. Her right hand points east, and moving from south to east is anticlockwise. So the right neighbour lies in the anticlockwise direction and the left neighbour in the clockwise direction."
+
+  # style: direct fact
+  - id: 6a140000-5511-4000-8000-000000000004
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 1
+    stem: "P, Q and R sit in a row facing north, with P at the extreme left and Q on the right of P. Who sits immediately left of Q?"
+    options:
+      - { id: a, text: "P" }
+      - { id: b, text: "R" }
+      - { id: c, text: "No one" }
+      - { id: d, text: "Cannot be decided" }
+    correct: a
+    explanation: "P is at the left end and Q is on P's right, so P is immediately left of Q. R is further right."
+
+  # style: numerical
+  - id: 6a140000-5511-4000-8000-000000000005
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 1
+    stem: "Seven persons sit in a row. What is the position of the middle person from the left?"
+    options:
+      - { id: a, text: "3rd" }
+      - { id: b, text: "5th" }
+      - { id: c, text: "7th" }
+      - { id: d, text: "4th" }
+    correct: d
+    explanation: "With 7 persons the middle one has 3 on each side, so the position is 3 + 1 = 4th. 3rd and 5th are not centred and 7th is the end."
+
+  # style: numerical
+  - id: 6a140000-5511-4000-8000-000000000006
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 2
+    stem: "In a row of 25 students, Ravi is 11th from the left and Sita is 9th from the right. How many students sit between them?"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "6" }
+      - { id: c, text: "5" }
+      - { id: d, text: "3" }
+    correct: c
+    explanation: "Sita from the left = 25 - 9 + 1 = 17th. Between them = 17 - 11 - 1 = 5."
+
+  # style: numerical
+  - id: 6a140000-5511-4000-8000-000000000007
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 2
+    stem: "In a row of 30 persons, Meena is 12th from the left. How many persons are on her right?"
+    options:
+      - { id: a, text: "17" }
+      - { id: b, text: "18" }
+      - { id: c, text: "19" }
+      - { id: d, text: "12" }
+    correct: b
+    explanation: "Persons on her right = 30 - 12 = 18. 17 subtracts one extra and 19 assumes she is 11th."
+
+  # style: direct fact
+  - id: 6a140000-5511-4000-8000-000000000008
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 2
+    stem: "Eight persons are numbered 1 to 8 clockwise around a circle at equal spacing. Who sits opposite person 3?"
+    options:
+      - { id: a, text: "7" }
+      - { id: b, text: "6" }
+      - { id: c, text: "8" }
+      - { id: d, text: "5" }
+    correct: a
+    explanation: "Opposite persons are 8/2 = 4 places apart. Person 3 plus 4 gives 7. Person 6 is three places away, 8 is five places away, and 5 is two places away."
+
+  # style: direct fact
+  - id: 6a140000-5511-4000-8000-000000000009
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 2
+    stem: "A, B and C sit in a row facing north. A is to the left of B, and C is to the right of B. Who sits in the middle?"
+    options:
+      - { id: a, text: "A" }
+      - { id: b, text: "C" }
+      - { id: c, text: "Cannot be said" }
+      - { id: d, text: "B" }
+    correct: d
+    explanation: "A is left of B and C is right of B, so the order from left is A, B, C. B is in the middle."
+
+  # style: numerical
+  - id: 6a140000-5511-4000-8000-000000000010
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 2
+    stem: "In a row of 15 persons, Rahul is 6th from the right and Sachin is 4th from the left. How many persons sit between them?"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "6" }
+      - { id: c, text: "5" }
+      - { id: d, text: "7" }
+    correct: c
+    explanation: "Sachin from the right = 15 - 4 + 1 = 12th. Rahul is 6th from the right. Between them = 12 - 6 - 1 = 5."
+
+  # style: direct fact
+  - id: 6a140000-5511-4000-8000-000000000011
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 2
+    stem: "Six persons A, B, C, D, E and F sit around a circle facing the centre in clockwise order. Who is immediately to the right of A?"
+    options:
+      - { id: a, text: "B" }
+      - { id: b, text: "F" }
+      - { id: c, text: "C" }
+      - { id: d, text: "E" }
+    correct: b
+    explanation: "Facing the centre, the right neighbour lies anticlockwise. The person before A in clockwise order is F, so F is on A's right. B is the left neighbour."
+
+  # style: numerical
+  - id: 6a140000-5511-4000-8000-000000000012
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 2
+    stem: "In a row facing north, K sits 3rd to the left of L, and M sits 2nd to the left of L. How many persons sit between K and M?"
+    options:
+      - { id: a, text: "0" }
+      - { id: b, text: "1" }
+      - { id: c, text: "2" }
+      - { id: d, text: "3" }
+    correct: a
+    explanation: "Place L at position 0. K is at -3 and M is at -2. They are in adjacent seats, so nobody sits between them."
+
+  # style: numerical
+  - id: 6a140000-5511-4000-8000-000000000013
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 3
+    stem: "In a row, A is 12th from the left and B is 15th from the right. After they exchange seats, A is 20th from the left. How many persons are in the row?"
+    options:
+      - { id: a, text: "33" }
+      - { id: b, text: "35" }
+      - { id: c, text: "32" }
+      - { id: d, text: "34" }
+    correct: d
+    explanation: "After the exchange A sits in B's old seat, so B's old seat is 20th from the left. B is also 15th from the right, so the total = 20 + 15 - 1 = 34."
+
+  # style: direct fact
+  - id: 6a140000-5511-4000-8000-000000000014
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 3
+    stem: "Twelve persons sit around a circle facing the centre. A is 3rd to the left of B, and B is 4th to the right of C. A is the ___ of C."
+    options:
+      - { id: a, text: "immediate left" }
+      - { id: b, text: "2nd to the left" }
+      - { id: c, text: "immediate right" }
+      - { id: d, text: "opposite" }
+    correct: c
+    explanation: "Put C at 0, counting clockwise as positive (left). B is 4th to the right of C, so B is at -4. A is 3rd to the left of B, so A is at -4 + 3 = -1, which is the immediate right neighbour of C."
+
+  # style: direct fact
+  - id: 6a140000-5511-4000-8000-000000000015
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 3
+    stem: "Six persons P, Q, R, S, T and U sit in a row facing north. P is at the left end and U at the right end. T is immediately right of P. S is immediately left of U. Q is to the left of R. Who sits third from the left?"
+    options:
+      - { id: a, text: "R" }
+      - { id: b, text: "Q" }
+      - { id: c, text: "S" }
+      - { id: d, text: "T" }
+    correct: b
+    explanation: "P is 1st and T is 2nd. U is 6th and S is 5th. The middle seats, 3rd and 4th, are for Q and R, with Q to the left of R: P, T, Q, R, S, U. The third from the left is Q."
+
+  # style: direct fact
+  - id: 6a140000-5511-4000-8000-000000000016
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 3
+    stem: "Six persons A to F sit around a circle facing the centre, seats 1 to 6 clockwise. A is at 1. B is 2nd to the left of A. C sits opposite B. D is the immediate left of A. E is next to B and is not D. Who sits opposite D?"
+    options:
+      - { id: a, text: "F" }
+      - { id: b, text: "E" }
+      - { id: c, text: "C" }
+      - { id: d, text: "B" }
+    correct: a
+    explanation: "A=1. B is 2nd to the left, so B=3. C opposite B is seat 6. D is the immediate left of A, seat 2. E is next to B, not D, so E=4, leaving F=5. Opposite seat 2 is seat 5, F."
+
+  # style: numerical
+  - id: 6a140000-5511-4000-8000-000000000017
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 3
+    stem: "In a queue, Anil is 14th from the front and Binu is 17th from the back. Binu stands ahead of Anil with 8 persons between them. How many persons are in the queue?"
+    options:
+      - { id: a, text: "39" }
+      - { id: b, text: "22" }
+      - { id: c, text: "23" }
+      - { id: d, text: "21" }
+    correct: d
+    explanation: "Binu's place = 14 - 8 - 1 = 5th from the front. Total = 5 + 17 - 1 = 21. 39 would be right only if Binu stood behind Anil."
+
+  # style: numerical
+  - id: 6a140000-5511-4000-8000-000000000018
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 3
+    stem: "Ten persons sit around a circle, numbered 1 to 10 clockwise and facing the centre. Who is 4th to the left of person 8?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "3" }
+      - { id: c, text: "2" }
+      - { id: d, text: "12" }
+    correct: c
+    explanation: "Left means clockwise. Counting 4 places clockwise from 8: 9, 10, 1, 2. So the person is number 2. 12 is not a seat on a circle of 10."
+
+  # style: direct fact
+  - id: 6a140000-5511-4000-8000-000000000019
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 3
+    stem: "Five persons A, B, C, D and E sit in a row facing north. E is at the left end, C is in the centre, A is immediately left of C, and B is not next to C. Who sits immediately right of C?"
+    options:
+      - { id: a, text: "B" }
+      - { id: b, text: "D" }
+      - { id: c, text: "A" }
+      - { id: d, text: "E" }
+    correct: b
+    explanation: "E is 1st, C is 3rd, A is 2nd. B cannot be next to C, so B takes the 5th seat and D the 4th. D is immediately right of C."
+
+  # style: direct fact
+  - id: 6a140000-5511-4000-8000-000000000020
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 3
+    stem: "Four persons sit at the sides of a square table facing the centre. P sits opposite Q, and R sits to the immediate left of P. Who sits to the immediate right of P?"
+    options:
+      - { id: a, text: "S" }
+      - { id: b, text: "Q" }
+      - { id: c, text: "R" }
+      - { id: d, text: "P himself" }
+    correct: a
+    explanation: "Q is opposite P and R is on P's left, so the remaining side, opposite R, belongs to S, who must be on P's right. Q is opposite, not beside."
+
+  # style: numerical
+  - id: 6a140000-5511-4000-8000-000000000021
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 3
+    stem: "In a row of 45 persons, Rani is 18th from the left and Seema is 17th from the right. How many persons sit between them?"
+    options:
+      - { id: a, text: "9" }
+      - { id: b, text: "11" }
+      - { id: c, text: "27" }
+      - { id: d, text: "10" }
+    correct: d
+    explanation: "Seema from the left = 45 - 17 + 1 = 29th. Between them = 29 - 18 - 1 = 10."
+
+  # style: direct fact
+  - id: 6a140000-5511-4000-8000-000000000022
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 4
+    stem: "Eight persons sit around a circle at equal spacing facing outward, numbered 1 to 8 clockwise. Who is 2nd to the right of person 3?"
+    options:
+      - { id: a, text: "1" }
+      - { id: b, text: "4" }
+      - { id: c, text: "5" }
+      - { id: d, text: "7" }
+    correct: c
+    explanation: "Facing outward, the right-hand side lies clockwise. Two places clockwise from 3 is 5. Facing the centre it would be 1."
+
+  # style: numerical
+  - id: 6a140000-5511-4000-8000-000000000023
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 4
+    stem: "In a row, A is 13th from the left and B is 19th from the right. There are 7 persons between them and B sits to the left of A. How many persons are in the row?"
+    options:
+      - { id: a, text: "39" }
+      - { id: b, text: "23" }
+      - { id: c, text: "25" }
+      - { id: d, text: "22" }
+    correct: b
+    explanation: "B's position from the left = 13 - 7 - 1 = 5th. Total = 5 + 19 - 1 = 23. If B were to the right of A the total would be 39."
+
+  # style: direct fact
+  - id: 6a140000-5511-4000-8000-000000000024
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 4
+    stem: "Five persons P, Q, R, S and T sit in a row facing north. Q is third from the left, R sits immediately right of Q, S is at the left end and P is not next to Q. Who sits immediately right of R?"
+    options:
+      - { id: a, text: "P" }
+      - { id: b, text: "T" }
+      - { id: c, text: "S" }
+      - { id: d, text: "Q" }
+    correct: a
+    explanation: "S=1, Q=3, R=4. P cannot be next to Q, so P is not at 2, so P is at 5 and T is at 2. The person right of R (4th) is the 5th, P."
+
+  # style: direct fact
+  - id: 6a140000-5511-4000-8000-000000000025
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 4
+    stem: "Ten persons sit around a circle facing the centre. X is 3rd to the left of Y and 5th to the right of Z. Z is the ___ of Y."
+    options:
+      - { id: a, text: "2nd to the left" }
+      - { id: b, text: "3rd to the right" }
+      - { id: c, text: "5th to the left" }
+      - { id: d, text: "2nd to the right" }
+    correct: d
+    explanation: "Y at 0, left is positive. X is at +3. X is 5th to the right of Z, so Z = 3 + 5 = 8, which is -2 on a circle of 10. That is 2nd to the right of Y."
+
+  # style: numerical
+  - id: 6a140000-5511-4000-8000-000000000026
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 4
+    stem: "In a row of 40, A is 14th from the left and B is 18th from the right. How many persons sit between them, and does the number change if they exchange seats?"
+    options:
+      - { id: a, text: "8, increases" }
+      - { id: b, text: "9, no change" }
+      - { id: c, text: "8, no change" }
+      - { id: d, text: "10, no change" }
+    correct: c
+    explanation: "B from the left = 40 - 18 + 1 = 23rd. Between = 23 - 14 - 1 = 8. Exchanging seats only swaps the people, not the positions, so the count between stays 8."
+
+  # style: direct fact
+  - id: 6a140000-5511-4000-8000-000000000027
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 4
+    stem: "Eight persons sit around a circular table at equal spacing. A sits opposite E. How many persons sit between A and E along either side?"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "3" }
+      - { id: c, text: "2" }
+      - { id: d, text: "1" }
+    correct: b
+    explanation: "Opposite persons divide the 8 seats into two equal arcs of 3 seats each, so 3 persons sit between them on either side."
+
+  # style: direct fact
+  - id: 6a140000-5511-4000-8000-000000000028
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 5
+    stem: "Seven persons A to G sit in a row facing north. A is at the left end. B is 4th from the left. G is between A and B with one person between G and A. C is immediately right of B. D is at the right end and E is immediately left of D. Who sits between A and G?"
+    options:
+      - { id: a, text: "F" }
+      - { id: b, text: "E" }
+      - { id: c, text: "C" }
+      - { id: d, text: "B" }
+    correct: a
+    explanation: "A=1, B=4, G=3 (one person between A and G), C=5, D=7, E=6, so F=2. Order: A, F, G, B, C, E, D. The person between A and G is F."
+
+  # style: direct fact
+  - id: 6a140000-5511-4000-8000-000000000029
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 5
+    stem: "Eight persons P to W sit in a circle facing the centre, seats 0 to 7 clockwise. Q is at 0. P is 2nd to the left of Q. R is opposite Q. S is immediately left of R. T is opposite P. U sits between Q and P. Who sits opposite S?"
+    options:
+      - { id: a, text: "T" }
+      - { id: b, text: "P" }
+      - { id: c, text: "Q" }
+      - { id: d, text: "U" }
+    correct: d
+    explanation: "Q=0, P=2, R=4, S=5, T=6, U=1. Opposite seat 5 is 5 + 4 = 9 = seat 1, which is U."
+
+  # style: numerical
+  - id: 6a140000-5511-4000-8000-000000000030
+    topic_id: f09abef5-b889-78f4-87b0-712367bc8d5b
+    difficulty: 5
+    stem: "In a row, P is 11th from the left and Q is 9th from the right. After they exchange seats, P is 19th from the left and Q is 17th from the right. How many persons are in the row?"
+    options:
+      - { id: a, text: "28" }
+      - { id: b, text: "26" }
+      - { id: c, text: "27" }
+      - { id: d, text: "29" }
+    correct: c
+    explanation: "After the exchange P sits in Q's old seat, 19th from the left, and Q's old seat is 9th from the right, so total = 19 + 9 - 1 = 27. Check: Q now sits in P's old seat, 11th from the left, which is 27 - 11 + 1 = 17th from the right."
+
+  # ---------------------------------------------------------------------------
+  # Topic 12: Blood relations
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000001
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 1
+    stem: "Your mother's brother is your:"
+    options:
+      - { id: a, text: "maternal uncle" }
+      - { id: b, text: "paternal uncle" }
+      - { id: c, text: "cousin" }
+      - { id: d, text: "nephew" }
+    correct: a
+    explanation: "The brother of one's mother is the maternal uncle. A paternal uncle is the father's brother, a cousin is an uncle's or aunt's child and a nephew is a sibling's son."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000002
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 1
+    stem: "Your father's father is your:"
+    options:
+      - { id: a, text: "maternal grandfather" }
+      - { id: b, text: "uncle" }
+      - { id: c, text: "great-grandfather" }
+      - { id: d, text: "paternal grandfather" }
+    correct: d
+    explanation: "The father of one's father is the paternal grandfather. The maternal grandfather is the mother's father."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000003
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 1
+    stem: "Your sister's husband is your:"
+    options:
+      - { id: a, text: "uncle" }
+      - { id: b, text: "cousin" }
+      - { id: c, text: "brother-in-law" }
+      - { id: d, text: "nephew" }
+    correct: c
+    explanation: "The husband of a sibling is a brother-in-law. An uncle belongs to the parents' generation, a cousin is an uncle's child and a nephew is a sibling's son."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000004
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 1
+    stem: "The son of your mother's sister is your:"
+    options:
+      - { id: a, text: "brother" }
+      - { id: b, text: "cousin" }
+      - { id: c, text: "nephew" }
+      - { id: d, text: "uncle" }
+    correct: b
+    explanation: "The mother's sister is your aunt, and her son is your cousin. A brother would be a child of your own parents."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000005
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 1
+    stem: "Your mother's father's wife is your:"
+    options:
+      - { id: a, text: "maternal grandmother" }
+      - { id: b, text: "paternal grandmother" }
+      - { id: c, text: "aunt" }
+      - { id: d, text: "mother-in-law" }
+    correct: a
+    explanation: "The mother's father is the maternal grandfather, and his wife is the maternal grandmother (assuming no other wife)."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000006
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 2
+    stem: "Pointing to a man, Ravi says, \"He is the son of my father's only son.\" How is the man related to Ravi?"
+    options:
+      - { id: a, text: "brother" }
+      - { id: b, text: "nephew" }
+      - { id: c, text: "cousin" }
+      - { id: d, text: "son" }
+    correct: d
+    explanation: "Ravi's father's only son is Ravi himself, so the man is Ravi's son."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000007
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 2
+    stem: "A is the sister of B, and B is the father of C. What is A to C?"
+    options:
+      - { id: a, text: "maternal aunt" }
+      - { id: b, text: "mother" }
+      - { id: c, text: "paternal aunt" }
+      - { id: d, text: "grandmother" }
+    correct: c
+    explanation: "A is the sister of C's father, so she is C's paternal aunt."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000008
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 2
+    stem: "P is the father of Q. Q is the sister of R. R is the son of S. How is S related to P?"
+    options:
+      - { id: a, text: "mother" }
+      - { id: b, text: "wife" }
+      - { id: c, text: "sister" }
+      - { id: d, text: "daughter" }
+    correct: b
+    explanation: "Q and R are siblings, so S, the mother of R, is also Q's mother. P is Q's father, so S is P's wife."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000009
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 2
+    stem: "The daughter of your mother's only brother is your:"
+    options:
+      - { id: a, text: "cousin" }
+      - { id: b, text: "sister" }
+      - { id: c, text: "aunt" }
+      - { id: d, text: "niece" }
+    correct: a
+    explanation: "The mother's brother is the maternal uncle, and his daughter is the cousin. A sister is a child of one's own parents."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000010
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 2
+    stem: "Introducing a woman, Arun says, \"Her mother is the only daughter of my mother.\" How is the woman related to Arun?"
+    options:
+      - { id: a, text: "sister" }
+      - { id: b, text: "cousin" }
+      - { id: c, text: "aunt" }
+      - { id: d, text: "niece" }
+    correct: d
+    explanation: "The only daughter of Arun's mother is Arun's sister, so the woman is the daughter of Arun's sister, which makes her Arun's niece."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000011
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 2
+    stem: "A's mother is the sister of B's mother. How are A and B related?"
+    options:
+      - { id: a, text: "siblings" }
+      - { id: b, text: "uncle and nephew" }
+      - { id: c, text: "cousins" }
+      - { id: d, text: "aunt and niece" }
+    correct: c
+    explanation: "The two mothers are sisters, so A and B are the children of sisters, which makes them cousins."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000012
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 2
+    stem: "X is the brother of Y. Y is the sister of Z. Z is the father of W. How is X related to W?"
+    options:
+      - { id: a, text: "father" }
+      - { id: b, text: "uncle" }
+      - { id: c, text: "brother" }
+      - { id: d, text: "grandfather" }
+    correct: b
+    explanation: "X, Y and Z are siblings. Z is W's father, so X is W's father's brother, a paternal uncle."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000013
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 3
+    stem: "Pointing to a girl, Rita says, \"She is the daughter of the only son of my grandfather.\" How is the girl related to Rita?"
+    options:
+      - { id: a, text: "sister" }
+      - { id: b, text: "cousin" }
+      - { id: c, text: "niece" }
+      - { id: d, text: "mother" }
+    correct: a
+    explanation: "The only son of Rita's grandfather is Rita's father (taking the paternal side). His daughter, other than Rita, is Rita's sister."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000014
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 3
+    stem: "Pointing to a woman, a man says, \"She is the wife of the only son of my mother.\" How is the woman related to the man?"
+    options:
+      - { id: a, text: "sister" }
+      - { id: b, text: "mother" }
+      - { id: c, text: "sister-in-law" }
+      - { id: d, text: "wife" }
+    correct: d
+    explanation: "The only son of the man's mother is the man himself, so the woman is his wife."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000015
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 3
+    stem: "Pointing to a man, a woman says, \"His mother is the only daughter of my mother.\" How is the man related to the woman?"
+    options:
+      - { id: a, text: "brother" }
+      - { id: b, text: "nephew" }
+      - { id: c, text: "son" }
+      - { id: d, text: "cousin" }
+    correct: c
+    explanation: "The only daughter of the woman's mother is the woman herself, so the man's mother is the woman and he is her son."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000016
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 3
+    stem: "Introducing a man, a woman says, \"His mother is the sister of my husband's father.\" How is the man related to the woman's husband?"
+    options:
+      - { id: a, text: "brother" }
+      - { id: b, text: "cousin" }
+      - { id: c, text: "uncle" }
+      - { id: d, text: "nephew" }
+    correct: b
+    explanation: "The husband's father's sister is the husband's paternal aunt, and her son is the husband's cousin."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000017
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 3
+    stem: "Your mother's mother's only son's wife is your:"
+    options:
+      - { id: a, text: "maternal uncle's wife" }
+      - { id: b, text: "maternal grandmother" }
+      - { id: c, text: "mother's mother" }
+      - { id: d, text: "paternal aunt" }
+    correct: a
+    explanation: "The mother's mother's only son is the mother's brother, your maternal uncle, and his wife is your maternal uncle's wife (mother's sister-in-law)."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000018
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 3
+    stem: "M is the mother of N. N is the brother of O. O is the father of L. How is M related to L?"
+    options:
+      - { id: a, text: "maternal grandmother" }
+      - { id: b, text: "mother" }
+      - { id: c, text: "aunt" }
+      - { id: d, text: "paternal grandmother" }
+    correct: d
+    explanation: "Q and R are P's children. R is S's father, so P is S's father's mother, the paternal grandmother."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000019
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 3
+    stem: "Pointing to a lady, a man says, \"The son of her only brother is the brother of my wife.\" How is the lady related to the man's wife?"
+    options:
+      - { id: a, text: "mother" }
+      - { id: b, text: "maternal aunt" }
+      - { id: c, text: "paternal aunt" }
+      - { id: d, text: "sister" }
+    correct: c
+    explanation: "The lady's brother's son is the wife's brother, so the lady's brother is the wife's father. The lady is the sister of the wife's father, her paternal aunt."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000020
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 3
+    stem: "A is the brother of B. C is the mother of A. D is the brother of C. E is the son of D. How is B related to E?"
+    options:
+      - { id: a, text: "brother" }
+      - { id: b, text: "cousin" }
+      - { id: c, text: "uncle" }
+      - { id: d, text: "nephew" }
+    correct: b
+    explanation: "C is the mother of A and B, and D is C's brother, so E (D's son) is the cousin of B."
+
+  # style: numerical
+  - id: 6a140000-5512-4000-8000-000000000021
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 3
+    stem: "A family has a couple, their two sons and each son has one sister. How many members does the family have?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "6" }
+      - { id: c, text: "4" }
+      - { id: d, text: "7" }
+    correct: a
+    explanation: "The couple makes 2, the two sons make 4, and each son has one sister, who is the same single daughter, making 5."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000022
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 4
+    stem: "In a code, A + B means A is the mother of B, A - B means A is the brother of B, and A x B means A is the father of B. Which expression shows that P is the paternal uncle of Q?"
+    options:
+      - { id: a, text: "P + R x Q" }
+      - { id: b, text: "P x R - Q" }
+      - { id: c, text: "P - R + Q" }
+      - { id: d, text: "P - R x Q" }
+    correct: d
+    explanation: "P - R x Q means P is the brother of R and R is the father of Q, so P is Q's father's brother, the paternal uncle. P + R x Q makes P the paternal grandmother, P x R - Q makes P Q's father, and P - R + Q makes P a maternal uncle."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000023
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 4
+    stem: "A is the father of B and C. B is the mother of D. E is the brother of D. How is C related to E?"
+    options:
+      - { id: a, text: "paternal uncle or aunt" }
+      - { id: b, text: "cousin" }
+      - { id: c, text: "maternal uncle or aunt" }
+      - { id: d, text: "grandparent" }
+    correct: c
+    explanation: "B is the mother of both D and E. C is B's sibling, so C is E's mother's sibling, a maternal uncle or aunt, depending on C's gender."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000024
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 4
+    stem: "Pointing to a boy, Sita says, \"His father is the only son of my father.\" How is the boy related to Sita?"
+    options:
+      - { id: a, text: "son" }
+      - { id: b, text: "nephew" }
+      - { id: c, text: "brother" }
+      - { id: d, text: "cousin" }
+    correct: b
+    explanation: "The only son of Sita's father is Sita's brother. The boy is that brother's son, so Sita's nephew."
+
+  # style: numerical
+  - id: 6a140000-5512-4000-8000-000000000025
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 4
+    stem: "A joint family has grandparents, their two married sons and each son has two children. How many cousins does each grandchild have?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "3" }
+      - { id: c, text: "1" }
+      - { id: d, text: "4" }
+    correct: a
+    explanation: "The grandchildren of one son are siblings of each other. Cousins are the children of the other son, which is 2."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000026
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 4
+    stem: "P is the son of Q. Q is the sister of R. R is the daughter of S. How is S related to P?"
+    options:
+      - { id: a, text: "paternal grandfather" }
+      - { id: b, text: "uncle" }
+      - { id: c, text: "father" }
+      - { id: d, text: "maternal grandfather" }
+    correct: d
+    explanation: "Q and R are sisters, both daughters of S, and P is Q's son. So S is P's mother's father, the maternal grandfather."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000027
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 4
+    stem: "A is the sister of B. C is the mother of B. D is the father of C. E is the mother of D. How is A related to D?"
+    options:
+      - { id: a, text: "daughter" }
+      - { id: b, text: "grandmother" }
+      - { id: c, text: "granddaughter" }
+      - { id: d, text: "niece" }
+    correct: c
+    explanation: "A is C's daughter, and C is D's child, so A is D's grandchild, and as a sister she is a granddaughter."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000028
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 5
+    stem: "In a code, A $ B means A is the mother of B, A # B means A is the sister of B, and A @ B means A is the father of B. If P # Q $ R @ S, how is P related to S?"
+    options:
+      - { id: a, text: "maternal grandmother's sister" }
+      - { id: b, text: "paternal grandmother's sister" }
+      - { id: c, text: "mother's sister" }
+      - { id: d, text: "father's sister" }
+    correct: b
+    explanation: "P # Q: P is Q's sister. Q $ R: Q is R's mother. R @ S: R is S's father. So Q is S's father's mother (paternal grandmother), and P is Q's sister, the paternal grandmother's sister."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000029
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 5
+    stem: "Pointing to a man, Anu says, \"He is the brother of the daughter of the wife of my husband.\" How is the man related to Anu?"
+    options:
+      - { id: a, text: "son" }
+      - { id: b, text: "brother" }
+      - { id: c, text: "nephew" }
+      - { id: d, text: "husband" }
+    correct: a
+    explanation: "The wife of Anu's husband is Anu herself. Her daughter's brother is Anu's son."
+
+  # style: direct fact
+  - id: 6a140000-5512-4000-8000-000000000030
+    topic_id: 5f6ff374-416a-7081-80e3-522c797e7388
+    difficulty: 5
+    stem: "A is the husband of B. C is B's daughter. D is C's husband. E is D's father. How is E related to A?"
+    options:
+      - { id: a, text: "A's brother" }
+      - { id: b, text: "A's father-in-law" }
+      - { id: c, text: "A's son" }
+      - { id: d, text: "father of A's son-in-law" }
+    correct: d
+    explanation: "C is A and B's daughter, so D is their son-in-law. E is D's father, making E the father of A's son-in-law (co-father-in-law)."
+
+  # ---------------------------------------------------------------------------
+  # Topic 13: Statistical representation of data and sampling
+  # ---------------------------------------------------------------------------
+
+  # style: direct fact
+  - id: 6a140000-5513-4000-8000-000000000001
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 1
+    stem: "Which diagram uses adjacent rectangles to display a continuous frequency distribution?"
+    options:
+      - { id: a, text: "a time series" }
+      - { id: b, text: "histogram" }
+      - { id: c, text: "a qualitative attribute only" }
+      - { id: d, text: "the relationship of two variables" }
+    correct: b
+    explanation: "A histogram uses adjacent rectangles for classes of a continuous variable, with area tied to the frequency. A time series uses a line, an attribute uses bars, and two variables need a scatter diagram."
+
+  # style: direct fact
+  - id: 6a140000-5513-4000-8000-000000000002
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 1
+    stem: "In a pie chart, the angle of a sector for a component is:"
+    options:
+      - { id: a, text: "(component / total) x 360 degrees" }
+      - { id: b, text: "(component / total) x 100 degrees" }
+      - { id: c, text: "(total / component) x 360 degrees" }
+      - { id: d, text: "component x 360 degrees" }
+    correct: a
+    explanation: "A pie chart divides 360 degrees in proportion to the component's share of the total, so the angle is (component / total) x 360. Multiplying by 100 gives a percentage."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000003
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 1
+    stem: "What is the class mark of the class 10-20?"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "20" }
+      - { id: c, text: "5" }
+      - { id: d, text: "15" }
+    correct: d
+    explanation: "The class mark is the midpoint: (10 + 20) / 2 = 15. 10 and 20 are the class limits, and 5 is the half-width."
+
+  # style: direct fact
+  - id: 6a140000-5513-4000-8000-000000000004
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 1
+    stem: "A frequency polygon is drawn by joining:"
+    options:
+      - { id: a, text: "the lower limits of the classes" }
+      - { id: b, text: "the upper limits of the classes" }
+      - { id: c, text: "midpoints of the tops of the histogram bars" }
+      - { id: d, text: "the bases of the bars" }
+    correct: c
+    explanation: "A frequency polygon joins the points plotted at the class marks against the frequencies, which are the midpoints of the tops of histogram bars. Class limits are used in an ogive instead."
+
+  # style: direct fact
+  - id: 6a140000-5513-4000-8000-000000000005
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 1
+    stem: "Collecting information from every unit of the population is called:"
+    options:
+      - { id: a, text: "a sample survey" }
+      - { id: b, text: "a census" }
+      - { id: c, text: "systematic sampling" }
+      - { id: d, text: "stratified sampling" }
+    correct: b
+    explanation: "A census covers every unit of the population. The other options each cover only part of the population."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000006
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 2
+    stem: "A pie chart shows a family's monthly expenditure of 48,000 rupees. Rent is 12,000 rupees. What angle does rent subtend?"
+    options:
+      - { id: a, text: "90 degrees" }
+      - { id: b, text: "60 degrees" }
+      - { id: c, text: "120 degrees" }
+      - { id: d, text: "45 degrees" }
+    correct: a
+    explanation: "Angle = (12,000 / 48,000) x 360 = 0.25 x 360 = 90 degrees."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000007
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 2
+    stem: "What is the class mark of the class 40-60?"
+    options:
+      - { id: a, text: "20" }
+      - { id: b, text: "40" }
+      - { id: c, text: "60" }
+      - { id: d, text: "50" }
+    correct: d
+    explanation: "Class mark = (40 + 60) / 2 = 50. 20 is the width and 40 and 60 are the limits."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000008
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 2
+    stem: "Class frequencies are 4, 7, 9 and 5. What is the total (final cumulative) frequency?"
+    options:
+      - { id: a, text: "21" }
+      - { id: b, text: "24" }
+      - { id: c, text: "25" }
+      - { id: d, text: "30" }
+    correct: c
+    explanation: "4 + 7 + 9 + 5 = 25. The cumulative frequencies are 4, 11, 20, 25."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000009
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 2
+    stem: "In a data set of 48 observations, 12 fall in a class. What is the relative frequency of that class?"
+    options:
+      - { id: a, text: "0.40" }
+      - { id: b, text: "0.25" }
+      - { id: c, text: "0.20" }
+      - { id: d, text: "4" }
+    correct: b
+    explanation: "Relative frequency = 12 / 48 = 0.25. 4 is the ratio 48/12 upside down."
+
+  # style: direct fact
+  - id: 6a140000-5513-4000-8000-000000000010
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 2
+    stem: "Under simple random sampling, each unit in the population is given:"
+    options:
+      - { id: a, text: "an equal chance of selection" }
+      - { id: b, text: "a chance in proportion to its size" }
+      - { id: c, text: "no chance of repetition" }
+      - { id: d, text: "a chance based on the investigator's judgement" }
+    correct: a
+    explanation: "Simple random sampling gives each unit the same probability of being chosen, usually by a lottery or random number table. Judgement-based selection is not random."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000011
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 2
+    stem: "In systematic sampling from a population of 1,000, a sample of 50 is needed. What is the sampling interval?"
+    options:
+      - { id: a, text: "50" }
+      - { id: b, text: "25" }
+      - { id: c, text: "10" }
+      - { id: d, text: "20" }
+    correct: d
+    explanation: "Interval k = N / n = 1000 / 50 = 20. Every 20th unit after a random start is selected."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000012
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 2
+    stem: "For the inclusive class 20-29 (classes 10-19, 20-29, 30-39), what are the true class limits?"
+    options:
+      - { id: a, text: "20 to 29" }
+      - { id: b, text: "19 to 30" }
+      - { id: c, text: "19.5 to 29.5" }
+      - { id: d, text: "20 to 30" }
+    correct: c
+    explanation: "The gap between 19 and 20 is 1, so half the gap, 0.5, is subtracted from the lower limit and added to the upper limit, giving 19.5 and 29.5."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000013
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 3
+    stem: "Marks range from 12 to 87 and 5 classes of equal width are wanted. What is the class width?"
+    options:
+      - { id: a, text: "12" }
+      - { id: b, text: "15" }
+      - { id: c, text: "17.5" }
+      - { id: d, text: "75" }
+    correct: b
+    explanation: "Range = 87 - 12 = 75. Width = 75 / 5 = 15. 75 is the range itself."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000014
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 3
+    stem: "In a pie chart the components are 40%, 25%, 20% and 15%. What is the angle for the 15% component?"
+    options:
+      - { id: a, text: "54 degrees" }
+      - { id: b, text: "36 degrees" }
+      - { id: c, text: "72 degrees" }
+      - { id: d, text: "60 degrees" }
+    correct: a
+    explanation: "Angle = 15% of 360 = 0.15 x 360 = 54 degrees. 72 degrees belongs to 20% and 36 degrees to 10%."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000015
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 3
+    stem: "Frequencies by class are 0-10: 4, 10-20: 6, 20-30: 10, 30-40: 8, 40-50: 2. What is the 'less than 30' cumulative frequency?"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "28" }
+      - { id: c, text: "30" }
+      - { id: d, text: "20" }
+    correct: d
+    explanation: "Add the classes up to 30: 4 + 6 + 10 = 20. 28 would include the 30-40 class."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000016
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 3
+    stem: "A population has 600 boys and 400 girls. A proportionate stratified sample of 50 is drawn. How many girls are selected?"
+    options:
+      - { id: a, text: "25" }
+      - { id: b, text: "30" }
+      - { id: c, text: "20" }
+      - { id: d, text: "40" }
+    correct: c
+    explanation: "The girls' share is 400 / 1000 = 0.4, and 0.4 x 50 = 20. 30 is the number of boys."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000017
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 3
+    stem: "In systematic sampling with an interval of 15 and a first selected unit numbered 7, which is the 4th selected unit?"
+    options:
+      - { id: a, text: "37" }
+      - { id: b, text: "52" }
+      - { id: c, text: "45" }
+      - { id: d, text: "67" }
+    correct: b
+    explanation: "Selected units are 7, 22, 37, 52. The 4th is 7 + 3 x 15 = 52."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000018
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 3
+    stem: "A class 40-60 has frequency 30 and other classes have width 10. What is its frequency density per unit width?"
+    options:
+      - { id: a, text: "1.5" }
+      - { id: b, text: "3" }
+      - { id: c, text: "15" }
+      - { id: d, text: "30" }
+    correct: a
+    explanation: "Frequency density = frequency / class width = 30 / 20 = 1.5. Per standard width of 10 it would be 15."
+
+  # style: direct fact
+  - id: 6a140000-5513-4000-8000-000000000019
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 3
+    stem: "Which type of error is present even in a complete census?"
+    options:
+      - { id: a, text: "sampling error" }
+      - { id: b, text: "random error only" }
+      - { id: c, text: "none" }
+      - { id: d, text: "non-sampling error" }
+    correct: d
+    explanation: "Sampling error arises only from using a sample instead of the whole population. Non-sampling errors such as wrong recording, non-response or processing mistakes can happen even in a census."
+
+  # style: direct fact
+  - id: 6a140000-5513-4000-8000-000000000020
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 3
+    stem: "To compare both the total and the component parts of a quantity across several years, which diagram is most suitable?"
+    options:
+      - { id: a, text: "simple bar diagram" }
+      - { id: b, text: "histogram" }
+      - { id: c, text: "sub-divided (component) bar diagram" }
+      - { id: d, text: "frequency polygon" }
+    correct: c
+    explanation: "A sub-divided bar shows the total as the full bar and the components as segments. A simple bar shows only one value, and the other two are for frequency distributions."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000021
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 3
+    stem: "A simple random sample of 25 is drawn without replacement from 500 units. What is the probability that a given unit is in the sample?"
+    options:
+      - { id: a, text: "0.5" }
+      - { id: b, text: "0.05" }
+      - { id: c, text: "0.025" }
+      - { id: d, text: "0.04" }
+    correct: b
+    explanation: "The selection probability is n / N = 25 / 500 = 0.05."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000022
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 4
+    stem: "Class frequencies for 0-10, 10-20, 20-30 and 30-40 are 3, 7, 12 and 8. What is the 'more than 20' cumulative frequency?"
+    options:
+      - { id: a, text: "20" }
+      - { id: b, text: "10" }
+      - { id: c, text: "22" }
+      - { id: d, text: "30" }
+    correct: a
+    explanation: "Units at or above 20 are 12 + 8 = 20. 30 is the total number of observations."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000023
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 4
+    stem: "A pie chart represents a total of 720 units. A sector has an angle of 54 degrees. What value does the sector represent?"
+    options:
+      - { id: a, text: "54" }
+      - { id: b, text: "72" }
+      - { id: c, text: "120" }
+      - { id: d, text: "108" }
+    correct: d
+    explanation: "Value = (54 / 360) x 720 = 0.15 x 720 = 108."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000024
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 4
+    stem: "In a pie chart for a budget of 1,20,000 rupees, rent has 90 degrees, food 120 degrees and transport 30 degrees. How much is the remaining category?"
+    options:
+      - { id: a, text: "30,000 rupees" }
+      - { id: b, text: "60,000 rupees" }
+      - { id: c, text: "40,000 rupees" }
+      - { id: d, text: "20,000 rupees" }
+    correct: c
+    explanation: "The remaining angle = 360 - (90 + 120 + 30) = 120 degrees. Value = (120 / 360) x 1,20,000 = 40,000 rupees."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000025
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 4
+    stem: "Equal classes of width 8 start at 4. What is the class mark of the third class?"
+    options:
+      - { id: a, text: "20" }
+      - { id: b, text: "24" }
+      - { id: c, text: "28" }
+      - { id: d, text: "16" }
+    correct: b
+    explanation: "Classes: 4-12, 12-20, 20-28. The third is 20-28, with class mark (20 + 28) / 2 = 24."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000026
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 4
+    stem: "A population of 10,000 has strata A, B and C of 2,000, 3,000 and 5,000. A proportionate sample of 200 is drawn. How many come from C?"
+    options:
+      - { id: a, text: "100" }
+      - { id: b, text: "50" }
+      - { id: c, text: "60" }
+      - { id: d, text: "80" }
+    correct: a
+    explanation: "C's share is 5,000 / 10,000 = 0.5, and 0.5 x 200 = 100. 40 and 60 come from A and B."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000027
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 4
+    stem: "A population of 1,250 is sampled systematically with 50 units, using interval 25 and random start 13. Which is the last selected unit?"
+    options:
+      - { id: a, text: "1250" }
+      - { id: b, text: "1225" }
+      - { id: c, text: "1263" }
+      - { id: d, text: "1238" }
+    correct: d
+    explanation: "The last unit is 13 + 49 x 25 = 13 + 1225 = 1238, which is within 1,250. 1263 would exceed the population."
+
+  # style: direct fact
+  - id: 6a140000-5513-4000-8000-000000000028
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 5
+    stem: "The less-than and more-than ogives intersect at a point whose x-coordinate is the:"
+    options:
+      - { id: a, text: "mean" }
+      - { id: b, text: "mode" }
+      - { id: c, text: "median" }
+      - { id: d, text: "range" }
+    correct: c
+    explanation: "The less-than ogive rises to the total and the more-than ogive falls from it. They meet where half the observations lie on each side, which is the median."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000029
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 5
+    stem: "A histogram has bars of width 10 except the class 20-40, which has frequency 18. What is the adjusted bar height if the standard width is 10?"
+    options:
+      - { id: a, text: "18" }
+      - { id: b, text: "9" }
+      - { id: c, text: "36" }
+      - { id: d, text: "4.5" }
+    correct: b
+    explanation: "The class is twice the standard width, so its height is 18 / 2 = 9. Using 18 would exaggerate the area."
+
+  # style: numerical
+  - id: 6a140000-5513-4000-8000-000000000030
+    topic_id: a3eb7cad-ba80-77fa-84ed-e420932f9751
+    difficulty: 5
+    stem: "In year 1 a pie chart with total 8,00,000 shows a sector of 45 degrees, and in year 2 a chart with total 12,00,000 shows a sector of 60 degrees. Which year has the larger value, and by how much?"
+    options:
+      - { id: a, text: "Year 2, by 1,00,000" }
+      - { id: b, text: "Year 1, by 1,00,000" }
+      - { id: c, text: "Year 2, by 50,000" }
+      - { id: d, text: "Both are equal" }
+    correct: a
+    explanation: "Year 1: (45 / 360) x 8,00,000 = 1,00,000. Year 2: (60 / 360) x 12,00,000 = 2,00,000. Year 2 is larger by 1,00,000."

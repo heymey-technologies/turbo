@@ -1,0 +1,644 @@
+review_status: in_review
+source_citation: "HeyMey original lesson (R25, in review)."
+lessons:
+  - topic_id: 08695d67-4529-73b6-8a4a-f7390e677bc1
+    title: "Analogies"
+    reading_minutes: 3
+    body: |
+      # Analogies
+
+      ## What it is
+      An analogy question gives a pair of related words or numbers, such as Pen : Write, and asks you to find the item that has the same relation to a third item, as in Knife : ?. Your job is to name the relation first, then apply it.
+
+      ## Key ideas
+      - Say the relation in a short sentence: "A pen is used to write."
+      - Common relations: tool and use, part and whole, creature and home, worker and workplace, cause and effect, a thing and what it measures, a word and its opposite.
+      - For numbers, check squares, cubes, doubles and differences.
+      - For letters, check a shift of the same number of places, or a reversal.
+
+      ## Worked example
+      Finger : Hand :: Toe : ?
+      A finger is a part of the hand. A toe is a part of the foot. The answer is Foot, not Leg, because the foot is the direct whole.
+
+      Number example: 3 : 27 :: 4 : ?
+      27 is 3 × 3 × 3, so the rule is "cube". 4 cubed is 64.
+
+      ## Common traps
+      - Choosing a word that is only loosely linked, such as picking Student for Teacher : ?, when the pair was person : place of work.
+      - Applying a different relation to the second pair. If the first pair is part : whole, the second must also be part : whole, in the same order.
+      - Skipping the order. Hand : Finger is not the same as Finger : Hand.
+
+      ## Exam tip
+      Write the relation in one sentence and test every option against that same sentence. If two options fit, make the sentence more exact. For example, "lives in" is more exact than "is linked to".
+  - topic_id: cfd2e7a1-1f92-740f-8dc5-2bfaed405196
+    title: "Classification: odd one out"
+    reading_minutes: 3
+    body: |
+      # Classification: Odd One Out
+
+      ## What it is
+      You are given four or five items. All but one share a property. You must find the one that does not belong.
+
+      ## Key ideas
+      - Words: look for the category (fruit, bird, planet, tool). The odd one belongs to a different category, or is a part of a different group, such as a bat among birds.
+      - Numbers: test for primes, squares, cubes, multiples of a number, odd and even, and digit sums.
+      - Letters: check the gap between letters. A group like BD, FH, JL has a gap of 2 each time.
+      - Pairs: check a fixed rule inside each pair, such as "second is 4 times the first".
+
+      ## Worked example
+      Find the odd one out: 16, 25, 36, 48.
+      16 = 4², 25 = 5² and 36 = 6². These are perfect squares. 48 is not, so 48 is the odd one.
+
+      Another: Cobra, Viper, Krait, Tortoise. Three are snakes. A tortoise is a reptile but not a snake.
+
+      ## Common traps
+      - Stopping at the first property you notice. Four numbers may all be odd, but only three may be prime. Test more than one property.
+      - Using everyday habit instead of fact. A potato is a vegetable, not a fruit, though some people use it differently.
+      - Missing a pattern that is nearly the same, such as a gap of 2 against a gap of 3.
+
+      ## Exam tip
+      If two items seem odd, you have the wrong property. Try the next property until exactly one item stands out.
+  - topic_id: a6eac529-7aec-7a2c-881c-9278b76c9c6d
+    title: "Number and letter series"
+    reading_minutes: 3
+    body: |
+      # Number and Letter Series
+
+      ## What it is
+      A series is a list of numbers or letters that follows a rule. You must find the next term or the wrong term.
+
+      ## Key ideas
+      - First check the differences between neighbours. If they are equal, the series is arithmetic. If the differences themselves grow by a fixed amount, it is a second-order series.
+      - Check ratios: each term double or triple the previous, possibly with a plus or minus.
+      - Check special sets: squares, cubes, primes, Fibonacci (each term is the sum of the previous two), and n² ± 1 or n³ ± 1.
+      - Letters: turn each letter into its position (A = 1 ... Z = 26) and treat it like a number series.
+      - Alternate series: look at odd positions and even positions separately.
+
+      ## Worked example
+      2, 6, 12, 20, 30, ?
+      Differences are 4, 6, 8, 10. The next difference is 12, so the answer is 42.
+
+      Letters: A, C, F, J, O, ?
+      Positions are 1, 3, 6, 10, 15. The gaps are 2, 3, 4, 5, so the next gap is 6 and the position is 21, which is U.
+
+      ## Common traps
+      - Seeing "plus 1, plus 2" and missing that the rule is multiply and add.
+      - Forgetting that letters wrap around after Z.
+
+      ## Exam tip
+      Try differences first, then ratios, then special sets. This order solves most questions in under 30 seconds.
+  - topic_id: 6d36e52f-a002-7353-8e75-38a529cbb317
+    title: "Coding and decoding"
+    reading_minutes: 3
+    body: |
+      # Coding and Decoding
+
+      ## What it is
+      A code changes a word or number by a fixed rule. You work out the rule from an example and apply it to a new word.
+
+      ## Key ideas
+      - Shift codes: every letter moves a fixed number of places forward or back. CAT → DBU is a shift of +1.
+      - Changing shift: the shift grows with the position (+2, +3, +4 ...). FRIEND → HUMJTK is this type.
+      - Reverse (opposite) code: A ↔ Z, B ↔ Y. A letter at position n becomes position 27 − n.
+      - Reversal: the word is written backwards.
+      - Letter values: A = 1, B = 2 ... Add, multiply or compare the values.
+      - Substitution: a word is simply called something else, so answer using the given names.
+      - Symbol swap: operators are renamed. Replace each symbol first, then calculate.
+
+      ## Worked example
+      If MANGO is coded as NBOHP, how is APPLE coded?
+      Each letter moves 1 place forward. A→B, P→Q, P→Q, L→M, E→F. The answer is BQQMF.
+
+      Symbol swap: if + means ×, × means − and − means ÷, then 12 + 3 × 4 − 2 is 12 × 3 − 4 ÷ 2 = 36 − 2 = 34.
+
+      ## Common traps
+      - Testing the rule on only the first letter. Check the whole word.
+      - Forgetting the operator order (division and multiplication before addition and subtraction).
+
+      ## Exam tip
+      Write the alphabet with numbers 1 to 26 at the top of your rough sheet. Opposite letters always add up to 27.
+  - topic_id: 2f367523-a55a-71e7-8ae8-fc59817cf1c7
+    title: "Direction sense"
+    reading_minutes: 3
+    body: |
+      # Direction Sense
+
+      ## What it is
+      You follow a person's turns and walks on a map, then find the final direction, position or distance.
+
+      ## Key ideas
+      - The four main directions are north, east, south and west, going clockwise. The in-between ones are north-east, south-east, south-west and north-west.
+      - A right turn is clockwise. A left turn is anticlockwise.
+      - Draw a small sketch on your rough sheet with north at the top.
+      - Opposite walks cancel: 5 km north followed by 5 km south brings you back to the same line.
+      - Straight-line distance uses the Pythagoras rule: √(a² + b²). Common triples are 3-4-5, 5-12-13 and 6-8-10.
+      - Shadows: in the morning the sun is in the east, so shadows fall towards the west. In the evening shadows fall towards the east.
+
+      ## Worked example
+      A man walks 6 km east and then 8 km north. How far is he from the start?
+      The legs are 6 and 8, so the distance is √(36 + 64) = √100 = 10 km. He is north-east of the start.
+
+      Another: facing south-west, turn 90° clockwise. South-west → west → north-west, so the answer is north-west.
+
+      ## Common traps
+      - Mixing up left and right when the person faces south or west.
+      - Adding distances in opposite directions instead of cancelling them.
+
+      ## Exam tip
+      Every 90° turn moves the direction by one of the four main points. A 45° turn moves to the next in-between direction.
+  - topic_id: 8b74ee3d-baed-7c4b-82d3-89bac8466cf5
+    title: "Blood relations"
+    reading_minutes: 3
+    body: |
+      # Blood Relations
+
+      ## What it is
+      You are given statements about members of a family and must work out how two people are related.
+
+      ## Key ideas
+      - Build a family tree. Use a square for a male, a circle for a female, a short horizontal line for a married couple and a vertical line for a child.
+      - Know the basic words. Mother's brother is maternal uncle. Father's brother is paternal uncle. Father's or mother's sister is aunt. Sibling's child is nephew or niece. Uncle's or aunt's child is cousin. Spouse's brother is brother-in-law. Spouse's mother is mother-in-law.
+      - "Only son of my mother" is the speaker, if the speaker is male. "Only daughter of my mother" is the speaker's sister, if the speaker is male.
+      - Work from the speaker outwards, one step at a time.
+
+      ## Worked example
+      Pointing to a man, Sita says, "He is my mother's brother's son."
+      Her mother's brother is her maternal uncle. His son is her cousin. The man is Sita's cousin.
+
+      Another: P is the mother of Q. Q is the brother of R. R is the father of S. How is P related to S?
+      P is R's mother and R is S's father, so P is the paternal grandmother of S.
+
+      ## Common traps
+      - Assuming gender when a word does not tell you. "Cousin" and "sibling" do not.
+      - Forgetting that siblings share the same parents.
+
+      ## Exam tip
+      Draw the tree even for easy questions. It prevents slips on longer chains.
+  - topic_id: 14918be7-9b45-78c8-88d6-73499fbcd5f5
+    title: "Order and ranking"
+    reading_minutes: 3
+    body: |
+      # Order and Ranking
+
+      ## What it is
+      You arrange people or things by height, age, marks or position in a row, and answer questions about who is where.
+
+      ## Key ideas
+      - Total in a row = position from the left + position from the right − 1. The person is counted in both positions.
+      - Position from the other end = total − position + 1.
+      - People between two persons = difference of their positions − 1.
+      - For comparisons ("A is taller than B"), write a chain such as D > A > B > C. Then answers can be read directly.
+      - Dictionary order compares letter by letter. "Plan" comes before "plane", because a shorter word that matches the start comes first.
+      - Alphabet questions: use positions A = 1 to Z = 26. The nth letter from the right is position 27 − n from the left.
+
+      ## Worked example
+      Ram is 15th from the front and 20th from the back. How many people are in the line?
+      Total = 15 + 20 − 1 = 34.
+
+      Another: in a class of 40, Riya is 12th from the top. From the bottom she is 40 − 12 + 1 = 29th.
+
+      ## Common traps
+      - Forgetting the "−1" when finding the total.
+      - Counting the two people themselves when asked how many are between them.
+
+      ## Exam tip
+      When two people exchange places, the first person's new position tells you the second person's old position. Use this to find the total.
+  - topic_id: f86ac21d-4c61-728d-8d34-fd35f1ba5746
+    title: "Syllogism"
+    reading_minutes: 3
+    body: |
+      # Syllogism
+
+      ## What it is
+      You get two or three statements about groups, such as "All dogs are animals", and must decide which conclusion follows for certain.
+
+      ## Key ideas
+      - Four statement types: All A are B; No A is B; Some A are B; Some A are not B.
+      - "All A are B" means circle A sits inside circle B.
+      - "No A is B" means the circles do not touch.
+      - "Some A are B" means the circles overlap at least a little. It can be turned around: some B are A.
+      - "All A are B" gives "Some B are A".
+      - A conclusion is accepted only if it is true in every possible diagram, not just in one.
+
+      ## Worked example
+      Statements: Some men are doctors. No doctor is a thief.
+      The men who are doctors are not thieves. So "Some men are not thieves" definitely follows. "Some thieves are men" does not follow, because the thieves may be outside the group of men.
+
+      Another: All A are B and No B is C. Then A is inside B, and B does not touch C, so No A is C.
+
+      ## Common traps
+      - Treating a possible conclusion as a certain one. A conclusion that "could be true" is not enough.
+      - Combining two "some" statements. Some A are B and some B are C tells you nothing sure about A and C.
+      - Using real-world facts. Work only from the given statements.
+
+      ## Exam tip
+      Draw the most spread-out diagram that fits the statements. If the conclusion fails in any version, reject it.
+  - topic_id: f0d43071-b33f-7cb7-8ce0-5b7c487181bc
+    title: "Venn diagrams"
+    reading_minutes: 3
+    body: |
+      # Venn Diagrams
+
+      ## What it is
+      Circles show how groups relate. Questions ask either which diagram fits a set of words, or how many people fall in each region.
+
+      ## Key ideas
+      - Nested circles: one group inside another, such as Second, Minute, Hour.
+      - Separate circles inside a bigger one: Dog and Cat inside Animal.
+      - Overlapping circles: groups that can share members, such as Mothers and Sisters inside Females.
+      - Two-group count: Both = A + B − (A or B). People in at least one group = A + B − Both.
+      - Neither = Total − (people in at least one group).
+      - Only A = A − Both.
+      - Three groups: At least one = A + B + C − (AB) − (BC) − (AC) + (ABC).
+
+      ## Worked example
+      In a class of 40, 25 like tea, 20 like coffee and 5 like neither. How many like both?
+      Students liking at least one drink = 40 − 5 = 35.
+      Both = 25 + 20 − 35 = 10.
+
+      Another: 30 play cricket and 25 play football, 10 play both. Playing at least one game = 30 + 25 − 10 = 45.
+
+      ## Common traps
+      - Counting the overlap twice. The overlap is inside both circles, so subtract it once.
+      - Forgetting the "neither" group when the total includes everyone.
+
+      ## Exam tip
+      Start by filling the middle (the overlap), then work outwards to the "only" regions.
+  - topic_id: 9fbfdda3-c16c-713b-8e61-996366a821d7
+    title: "Statements and conclusions"
+    reading_minutes: 3
+    body: |
+      # Statements and Conclusions
+
+      ## What it is
+      You read a short statement and decide what follows from it. The question may ask for a conclusion, an assumption, a course of action or the strongest argument.
+
+      ## Key ideas
+      - Conclusion: something that must be true because of the statement. It must not need any new fact.
+      - Assumption: something taken as true for the statement to make sense. A ban on thin plastic bags assumes they cause harm.
+      - Course of action: a step that directly solves the problem named in the statement. Choose a practical, measured step. Reject extreme ones.
+      - Strong argument: gives a relevant, serious reason. Feelings, looks or unrelated points are weak.
+      - "If P then Q": if P is true, Q is true. If Q is false, P is false. If Q is true, P may or may not be true.
+
+      ## Worked example
+      Statements: If it rains heavily, the match will be cancelled. The match was not cancelled.
+      Heavy rain would have cancelled it. So it did not rain heavily.
+
+      But if the match was cancelled, we cannot say it rained heavily. There may be another reason.
+
+      ## Common traps
+      - Choosing an option that is true in real life but is not supported by the statement.
+      - Picking words like "all", "never" or "always" when the statement says "some" or "many".
+      - Going backwards in an "if–then" statement.
+
+      ## Exam tip
+      Ask: "Can I find this in the statement, or only in my own head?" If only in your own head, it is not a valid answer.
+  - topic_id: 5d22565e-a33c-7773-87f3-4fa37ef8af26
+    title: "Calendar and clock"
+    reading_minutes: 4
+    body: |
+      # Calendar and Clock
+
+      ## What it is
+      Calendar questions ask for the weekday of a date. Clock questions ask for the angle between the hands or a time shown in a mirror.
+
+      ## Key ideas: calendar
+      - An ordinary year has 365 days = 52 weeks + 1 odd day. A leap year has 2 odd days.
+      - A year is a leap year if it is divisible by 4. A century year must be divisible by 400, so 2000 is a leap year but 1900 and 2100 are not.
+      - 100 years have 5 odd days. 200 years have 3 odd days. 300 years have 1 odd day. 400 years have 0 odd days.
+      - To find a weekday, count the odd days between two dates and move forward that many days.
+
+      ## Key ideas: clock
+      - The minute hand turns 6° each minute. The hour hand turns 0.5° each minute (30° each hour).
+      - Angle = |30 × hour − 5.5 × minutes|. If it is more than 180°, subtract it from 360°.
+      - The hands overlap 11 times in 12 hours.
+      - Mirror time = 11:60 − actual time.
+
+      ## Worked example
+      Angle at 4:20: |30 × 4 − 5.5 × 20| = |120 − 110| = 10°.
+
+      If 1 January 2000 was a Saturday, then 1 January 2001 is 366 days later. 366 = 52 weeks + 2 days, so it was a Monday.
+
+      ## Common traps
+      - Forgetting the extra day when a 29 February lies between the two dates.
+      - Using 6° for the hour hand.
+
+      ## Exam tip
+      Count only the days beyond complete weeks. Divide by 7 and keep the remainder.
+  - topic_id: a7a5436b-56ac-774d-8371-79ed72f113d5
+    title: "Mirror and water images"
+    reading_minutes: 3
+    body: |
+      # Mirror and Water Images
+
+      ## What it is
+      You find how a word, letter, number or clock looks when reflected in a mirror or in water.
+
+      ## Key ideas
+      - A vertical mirror (to the left or right of the object) swaps left and right. This is called lateral inversion. The order of letters is reversed and each letter is flipped left to right.
+      - A water image (reflection below the object) swaps top and bottom. The order of letters stays the same, but each letter is flipped upside down.
+      - Letters that look the same in a vertical mirror: A, H, I, M, O, T, U, V, W, X, Y.
+      - Letters that look the same in water: B, C, D, E, H, I, K, O, X.
+      - Clock mirror: mirror time = 11:60 − actual time. For example, 3:00 becomes 9:00 and 4:20 becomes 7:40.
+      - A plane mirror does not swap top and bottom.
+
+      ## Worked example
+      The word MOM in a vertical mirror: M and O are both symmetrical about a vertical line, and the word reads the same both ways. So MOM looks unchanged.
+
+      The word ODE in water: O, D and E are symmetrical about a horizontal line, so ODE looks unchanged.
+
+      ## Common traps
+      - Forgetting to reverse the order of letters in a side mirror.
+      - Using the vertical-mirror rule for a water image.
+
+      ## Exam tip
+      Hold your rough sheet up to the light, or imagine folding the page along the mirror line. Remember that the image faces you.
+  - topic_id: b5a9016d-475b-724c-82e8-12fba7cf797a
+    title: "Paper folding and cutting"
+    reading_minutes: 3
+    body: |
+      # Paper Folding and Cutting
+
+      ## What it is
+      A sheet is folded, then punched or cut. You must say what the sheet looks like after it is opened.
+
+      ## Key ideas
+      - Every fold in half doubles the number of layers: 1 fold gives 2 layers, 2 folds give 4, 3 folds give 8, 4 folds give 16.
+      - One punch through all layers makes one hole in each layer. So the number of holes = the number of layers × the number of punches.
+      - Holes are mirror images across each fold line. A hole 1 cm from the fold has a twin 1 cm on the other side, so they are 2 cm apart.
+      - A hole centred exactly on a fold line becomes one whole hole.
+      - A cut parallel to the fold makes two cuts and three pieces when opened. A cut across the fold at a right angle makes one long cut and two pieces.
+      - A cut at the point where two folds meet is at the centre of the sheet. Four mirror copies join to form one shape there.
+
+      ## Worked example
+      A paper is folded in half twice and one hole is punched away from the folds. There are 4 layers, so 4 holes appear.
+
+      Folded in half, then a semicircle is cut with its straight side on the fold. The two semicircles join into one full circle.
+
+      ## Common traps
+      - Counting holes on the fold line as two holes.
+      - Forgetting that the second fold also doubles what the first fold made.
+
+      ## Exam tip
+      Unfold step by step in reverse. After each unfold, mirror every mark across that fold line.
+  - topic_id: 345cd0c8-5653-7309-89f6-b9d0fb14ec34
+    title: "Embedded figures and counting shapes"
+    reading_minutes: 3
+    body: |
+      # Embedded Figures and Counting Shapes
+
+      ## What it is
+      A simple figure is hidden inside a larger drawing, or you must count how many triangles, squares or rectangles a drawing contains.
+
+      ## Key ideas
+      - Count by size. Count the smallest pieces first, then pieces made of two, three, four pieces and so on.
+      - Triangles with a shared top vertex: choose any two points on the base. If the base has n marked points, there are n × (n − 1) ÷ 2 triangles.
+      - Squares in an n × n grid: 1² + 2² + ... + n². A 3 × 3 grid has 9 + 4 + 1 = 14 squares. A 4 × 4 grid has 30.
+      - Rectangles in an m × n grid (squares included): choose 2 of the (m + 1) vertical lines and 2 of the (n + 1) horizontal lines. A 2 × 2 grid has 3 × 3 = 9 rectangles. A 3 × 3 grid has 6 × 6 = 36.
+      - Line segments on a line with n marked points: n × (n − 1) ÷ 2.
+
+      ## Worked example
+      A triangle has 3 lines from its top vertex to the base. The base has 5 marked points (2 corners and 3 meeting points).
+      Triangles = 5 × 4 ÷ 2 = 10.
+
+      Square with both diagonals: 4 small triangles and 4 larger triangles (each a pair of neighbours), so 8.
+
+      ## Common traps
+      - Counting the same shape twice or missing the biggest one.
+      - Forgetting that a square is also a rectangle when the question says "rectangles of all sizes".
+
+      ## Exam tip
+      Label the corners with letters and list shapes systematically, instead of counting by eye.
+  - topic_id: 64814f32-6517-7923-8382-d4d547330046
+    title: "Dice"
+    reading_minutes: 3
+    body: |
+      # Dice
+
+      ## What it is
+      Questions use a standard cube die and ask which number is opposite which, or what is on the hidden faces.
+
+      ## Key ideas
+      - On a standard die, opposite faces add up to 7: 1 is opposite 6, 2 is opposite 5, and 3 is opposite 4.
+      - The six faces total 1 + 2 + 3 + 4 + 5 + 6 = 21.
+      - Each face has one opposite face and four neighbours that share an edge with it.
+      - Opposite faces can never be seen together, and can never share an edge. So three faces at one corner must come from three different opposite pairs.
+      - The four side faces around a standard die always add up to 14, because they form two opposite pairs of 7.
+      - The greatest sum at a corner is 6 + 5 + 4 = 15.
+      - Two dice: the top faces and bottom faces together always give 14.
+
+      ## Worked example
+      The top face of a standard die shows 4. The bottom face shows 7 − 4 = 3.
+
+      Which set cannot meet at a corner: 1, 2, 3 or 2, 3, 5? In 2, 3, 5 the faces 2 and 5 are opposite (2 + 5 = 7), so they cannot be at the same corner.
+
+      ## Common traps
+      - Assuming the rule "opposite faces sum to 7" for a die that the question has described differently. Read the question first.
+      - Counting the hidden bottom face as a neighbour.
+
+      ## Exam tip
+      When a question shows the same die in two positions, find the face common to both and use the rotation of the other faces around it.
+  - topic_id: 010b2ffd-ca5a-7330-8467-83c37c550f80
+    title: "Visual reasoning"
+    reading_minutes: 3
+    body: |
+      # Visual Reasoning
+
+      ## What it is
+      You study shapes that rotate, flip or change, and predict the next one. Here we describe the figures in words, but the same thinking applies to pictures.
+
+      ## Key ideas
+      - Rotation: a clockwise turn of 90° moves an arrow from up to right, then down, then left. A turn of 45° moves it to the next in-between direction.
+      - Movement: a dot that moves one corner clockwise each step goes top-left, top-right, bottom-right, bottom-left, then repeats.
+      - Lines of symmetry: a square has 4, a rectangle (not a square) has 2, an equilateral triangle has 3, a regular hexagon has 6 and a circle has infinitely many. A regular polygon with n sides has n.
+      - Half-turn symmetry: some letters, such as N, S and H, look the same upside down.
+      - Counting patterns: if each figure has 2 more dots than the one before, the dots go 1, 3, 5, 7 ...
+      - Solid facts: a cube has 6 faces, 12 edges and 8 corners.
+
+      ## Worked example
+      An arrow points right and turns 45° anticlockwise each step. After one step it points north-east. After two steps it points north.
+
+      A letter b turned by 180° looks like q. A mirror flip would make it d, and a flip upside down would make it p. Rotation and reflection are different.
+
+      ## Common traps
+      - Mixing up rotation (turning) with reflection (flipping).
+      - Missing that two things change at once, such as turning and shading.
+
+      ## Exam tip
+      Track one feature at a time. Solve the rotation first, then solve the shading or number of parts.
+  - topic_id: 0006d7c5-ec89-79f2-8d45-f8756abdcaad
+    title: "Alpha-numeric reasoning"
+    reading_minutes: 3
+    body: |
+      # Alpha-numeric Reasoning
+
+      ## What it is
+      You work with letters and digits arranged in a sequence, using their positions, counts and order.
+
+      ## Key ideas
+      - Letter positions: A = 1, B = 2 ... Z = 26. The nth letter from the right is position 27 − n from the left.
+      - Letters between two letters: the difference of positions − 1. Between D (4) and K (11) there are 6 letters.
+      - Halfway letter: the average of positions. Halfway between B (2) and N (14) is position 8, which is H.
+      - Rearranging: sort letters in alphabetical order, or digits in ascending order, and read off the place asked for.
+      - Pattern counting: count how many digits are followed by a larger digit, or how many are odd followed by even. Mark each pair as you go.
+      - Repeated letters: in MISSISSIPPI, the letters I, S and P repeat, and M does not.
+      - Largest and smallest numbers from the same digits: arrange the digits in descending order for the largest and ascending order for the smallest (never start with 0).
+
+      ## Worked example
+      Using 4, 3, 8 and 6 once each, the largest number is 8643 and the smallest is 3468. The difference is 8643 − 3468 = 5175.
+
+      In ELEPHANT, the sorted order is A E E H L N P T. Compare place by place with E L E P H A N T. Places 3 and 8 match, so 2 letters stay in place.
+
+      ## Common traps
+      - Counting from the wrong end.
+      - Counting a letter or digit twice when it belongs to two pairs.
+
+      ## Exam tip
+      Write the word or number with its places numbered 1, 2, 3 ... under it. Most slips come from losing count.
+  - topic_id: 125b6ad2-4d70-7805-8e99-c699975417a7
+    title: "Seating arrangement"
+    reading_minutes: 4
+    body: |
+      # Seating Arrangement
+
+      ## What it is
+      People sit in a row, in two rows, or around a table. You use clues to place everyone and answer questions about neighbours and positions.
+
+      ## Key ideas
+      - Draw the seats first, with numbers. Fill in sure facts, such as "A is at the left end".
+      - In a row facing north, left is west and right is east. For a person facing south, left and right are swapped.
+      - Two people who face each other see each other's right on opposite sides. If P faces north, Q opposite faces south, and Q's right hand is towards the west.
+      - Circular table facing the centre: the neighbour in the anticlockwise direction is on the person's right, and the neighbour in the clockwise direction is on the left.
+      - Opposite seats at a circle: n/2 places away. With 8 people, the opposite person is 4 seats away, and 3 people sit between the two on each side.
+      - In a row of n people, the middle person is at place (n + 1) ÷ 2, with (n − 1) ÷ 2 people on each side.
+
+      ## Worked example
+      Five people sit in a row facing north. T is at the left end and S is at the right end. R sits next to T, and Q sits to the right of P.
+      Order: T, R, then P and Q in the third and fourth seats with Q to the right of P, then S. So P is in the middle.
+
+      ## Common traps
+      - Reading "left" and "right" from your own view instead of from the seated person's view.
+      - Forgetting that in a circle the first and last seat are neighbours.
+
+      ## Exam tip
+      Use certain clues first, then use "between", "next to" and "opposite" clues. Mark any seat where two answers are still possible and come back to it.
+  - topic_id: 49d60712-16b1-7a2c-815f-13b082b9da73
+    title: "Puzzles"
+    reading_minutes: 3
+    body: |
+      # Puzzles
+
+      ## What it is
+      A puzzle gives a small story with clues. You use logic and simple arithmetic to find who or what fits.
+
+      ## Key ideas
+      - Make a table. List the people in rows and the jobs, floors or colours in columns. Tick sure matches and cross out impossible ones.
+      - Use elimination. If Sam is neither doctor nor pilot, he must be the teacher.
+      - Handle "all but" carefully: "all but 5 were lost" means 5 are left.
+      - Cuts and pieces: a rope cut into n pieces needs n − 1 cuts.
+      - Handshakes: n people shaking hands once with everyone else make n × (n − 1) ÷ 2 handshakes. Six people make 15.
+      - Worst-case drawing: to be sure of one of each colour, count the largest groups first. With 5 green and 4 blue balls, you could draw all 9 before a red one appears, so 10 draws are needed.
+      - Age problems: write the ages as letters, make an equation and solve.
+
+      ## Worked example
+      A father is 3 times as old as his son. After 12 years he will be twice as old. Let the son be s.
+      3s + 12 = 2(s + 12), so 3s + 12 = 2s + 24 and s = 12. Check: father 36 and son 12 now; after 12 years they are 48 and 24.
+
+      ## Common traps
+      - Counting pieces when the question asks for cuts.
+      - Skipping the worst case in "at least" problems.
+
+      ## Exam tip
+      Read every clue twice. Many puzzle errors come from missing a single word like "not" or "immediately".
+  - topic_id: 35e368a4-5541-7a27-83a9-f41cbed633e9
+    title: "Inequalities"
+    reading_minutes: 3
+    body: |
+      # Inequalities
+
+      ## What it is
+      You are given relations such as P > Q or A ≥ B and must decide which other relation is definitely true. Some questions use symbols that stand for relations. Others ask for integer values that fit.
+
+      ## Key ideas
+      - Chain the statements so that they run in one direction: P > Q ≥ R > S. Then P > S is certain.
+      - If all signs in the chain point the same way, the relation between the ends is certain. If one sign is strict (> or <), the result is strict.
+      - Mixed signs such as P ≥ Q ≥ R give only P ≥ R. Equality is possible, so P > R is not certain.
+      - If two items are both greater than a third (A > B and C > B), you cannot compare A and C.
+      - Symbol-coded questions: translate each symbol first, then chain.
+      - Solving: treat it like an equation. Multiplying or dividing by a negative number reverses the sign. If a > b and c < 0, then ac < bc.
+
+      ## Worked example
+      What is the smallest integer x with 5x + 3 > 18?
+      5x > 15, so x > 3. The smallest integer is 4.
+
+      Given A ≥ B and B > C, then A > C. A is at least B, and B is strictly more than C.
+
+      ## Common traps
+      - Turning ≥ into > in your head.
+      - Forgetting to flip the sign when multiplying by a negative number.
+
+      ## Exam tip
+      Write everything on one line with the biggest on the left. If you cannot get one line, the relation between some pairs is not certain.
+  - topic_id: e3c15740-c229-797e-87db-6f810527165d
+    title: "Input and output"
+    reading_minutes: 3
+    body: |
+      # Input and Output
+
+      ## What it is
+      A machine takes an input (numbers, words or letters) and changes it step by step following a rule. You find the rule, then predict a later step or the final output.
+
+      ## Key ideas
+      - Compare each input with its output and see what changed. Is it the order, the value or both?
+      - Arithmetic rules: add, subtract, double, square, or a mix such as "double and subtract 1".
+      - Rules with conditions: "halve even numbers and add 1 to odd numbers".
+      - Sorting rules: in each step, the smallest or largest number not yet placed moves to the next place. The other numbers stay in order.
+      - Letter shifts: each letter moves by a fixed number of places, for example +2 each step.
+      - Digit rules: reverse the digits, add the digits, or repeat until one digit is left.
+      - The same rule is used in every step, so find it from Step I and apply it again.
+
+      ## Worked example
+      Input 4, 5, 6 gives 17, 26, 37. Test n² + 1: 4² + 1 = 17, 5² + 1 = 26, 6² + 1 = 37. So input 8 gives 65.
+
+      Sorting rule: Input 7 12 3 19. Step I moves 19 to the front: 19 7 12 3. Step II moves 12 to the second place: 19 12 7 3.
+
+      ## Common traps
+      - Fitting the rule to only one pair of numbers. Check all of them.
+      - Changing the rule between steps.
+
+      ## Exam tip
+      Write each step on its own line. If Step I and Step II look different, you have probably mixed two rules together.
+  - topic_id: f2c3a129-90ec-79a2-81e7-864d85d720bc
+    title: "Mixed reasoning sets"
+    reading_minutes: 3
+    body: |
+      # Mixed Reasoning Sets
+
+      ## What it is
+      Real exams mix many reasoning types in one section: series, coding, directions, relations, ranking, syllogisms and more. This lesson gives a way to handle any question quickly.
+
+      ## Key ideas
+      - Identify the type in the first five seconds. Look for words like "walks", "coded", "taller", "all", "next".
+      - Use a quick toolkit for each type:
+        - Series: differences, then ratios, then squares and cubes.
+        - Coding: letter shift, letter position (A = 1 ... Z = 26), reversal.
+        - Directions: sketch with north up and use Pythagoras for distance.
+        - Blood relations: draw a tree.
+        - Ranking: total = left + right − 1.
+        - Syllogism: circles, and accept only certain conclusions.
+        - Venn counts: at least one = A + B − Both.
+      - Do easy items first and come back for slow ones. Skipping costs nothing if you mark the question.
+      - Check answers against options. If an answer is not an option, you have misread something.
+
+      ## Worked example
+      Find the next number: 5, 11, 23, 47, ?
+      Each term is double the previous one plus 1, so the next is 47 × 2 + 1 = 95.
+
+      In a class of 30, Ravi ranks 8th from the top. From the bottom he is 30 − 8 + 1 = 23rd.
+
+      ## Common traps
+      - Spending three minutes on one hard question.
+      - Using the rule from one type on another, such as using "total = left + right − 1" for a circle.
+
+      ## Exam tip
+      Set a time limit per question, about 45 seconds for most reasoning items. If the rule is not clear by then, move on and return at the end.

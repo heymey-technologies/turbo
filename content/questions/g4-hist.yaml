@@ -1,0 +1,3589 @@
+# TNPSC Group 4 questions for Part A General Studies, Unit III history lines, written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md).
+# Original HeyMey questions, not copied from any previous-year paper. Shown as "practice set, not official" until verified.
+# Drafted by Ezhuthu; review by Thirutham. Each question's style is noted in the comment above it.
+set: g4-hist
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original questions written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md) from the government sources cited in content/lessons/g4-hist.yaml. Not taken from any previous-year paper. In review."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-14
+  exam: tnpsc-group-4
+questions:
+  # ---------------------------------------------------------------------------
+  # Topic 1: Indus Valley Civilization
+  # ---------------------------------------------------------------------------
+
+  # style: direct
+  - id: 6a140000-3001-4000-8000-000000000001
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 1
+    stem: "Which Indus site is famous for its Great Bath?"
+    options:
+      - { id: a, text: "Harappa" }
+      - { id: b, text: "Lothal" }
+      - { id: c, text: "Mohenjo-daro" }
+      - { id: d, text: "Kalibangan" }
+    correct: c
+    explanation: >-
+      The Great Bath is a brick-lined tank with steps found at Mohenjo-daro in Sindh. Harappa is known for
+      its granary-like structures, Lothal for its dockyard-like basin and Kalibangan for a ploughed field
+      and fire altars.
+
+  # style: direct
+  - id: 6a140000-3001-4000-8000-000000000002
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 1
+    stem: "Harappa, the first Indus site to be recognised, lies beside the old course of which river?"
+    options:
+      - { id: a, text: "Ravi" }
+      - { id: b, text: "Sutlej" }
+      - { id: c, text: "Ganga" }
+      - { id: d, text: "Narmada" }
+    correct: a
+    explanation: >-
+      Harappa lies near the old bed of the Ravi in the Punjab province of Pakistan. The Ganga and Narmada
+      are far from the Indus system. The Sutlej is a tributary in the same general region, but Harappa is
+      linked with the Ravi.
+
+  # style: direct
+  - id: 6a140000-3001-4000-8000-000000000003
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 1
+    stem: "From which stone were most Indus seals made?"
+    options:
+      - { id: a, text: "Iron ore" }
+      - { id: b, text: "Marble" }
+      - { id: c, text: "Glass" }
+      - { id: d, text: "Steatite" }
+    correct: d
+    explanation: >-
+      Steatite is a soft stone that is easy to carve, which is why most seals were cut from it. Marble and
+      glass were not the usual material, and iron was not in common use in this period.
+
+  # style: direct
+  - id: 6a140000-3001-4000-8000-000000000004
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 1
+    stem: "Lothal in Gujarat is best known for which structure?"
+    options:
+      - { id: a, text: "The Great Bath" }
+      - { id: b, text: "A dockyard-like brick basin" }
+      - { id: c, text: "A ploughed field" }
+      - { id: d, text: "A Buddhist stupa" }
+    correct: b
+    explanation: >-
+      Lothal has a large brick basin that many scholars read as a dockyard, which fits the town's role in
+      sea trade. The Great Bath is at Mohenjo-daro and the ploughed field at Kalibangan. Buddhist stupas
+      belong to a much later age.
+
+  # style: direct
+  - id: 6a140000-3001-4000-8000-000000000005
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 1
+    stem: "What is the present state of the script found on Indus seals?"
+    options:
+      - { id: a, text: "It was fully read by John Marshall" }
+      - { id: b, text: "It remains undeciphered" }
+      - { id: c, text: "It is identical to Brahmi" }
+      - { id: d, text: "It is a form of Kharosthi" }
+    correct: b
+    explanation: >-
+      Nobody has produced a reading that scholars accept, because the inscriptions are very short and no
+      bilingual text has been found. Brahmi and Kharosthi are later scripts with different features, and
+      Marshall never read the Indus signs.
+
+  # style: direct
+  - id: 6a140000-3001-4000-8000-000000000006
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 2
+    stem: "Which Director-General of the Archaeological Survey of India announced the Indus civilization to the world in 1924?"
+    options:
+      - { id: a, text: "Alexander Cunningham" }
+      - { id: b, text: "Mortimer Wheeler" }
+      - { id: c, text: "Robert Bruce Foote" }
+      - { id: d, text: "John Marshall" }
+    correct: d
+    explanation: >-
+      Marshall led the Survey when the finds at Harappa and Mohenjo-daro were put before the public.
+      Cunningham was an earlier head of the Survey. Wheeler later led it and dug at Arikamedu, and Foote
+      is known for finding Stone Age tools.
+
+  # style: direct
+  - id: 6a140000-3001-4000-8000-000000000007
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 2
+    stem: "Which Indus site in Kutch, Gujarat, has large water reservoirs and a signboard with big signs?"
+    options:
+      - { id: a, text: "Dholavira" }
+      - { id: b, text: "Rakhigarhi" }
+      - { id: c, text: "Banawali" }
+      - { id: d, text: "Chanhudaro" }
+    correct: a
+    explanation: >-
+      Dholavira is known for its water storage system and for a signboard with large signs, and it was
+      listed as a World Heritage site in 2021. Rakhigarhi and Banawali are in Haryana, and Chanhudaro is
+      in Sindh.
+
+  # style: direct
+  - id: 6a140000-3001-4000-8000-000000000008
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 2
+    stem: "The name Mohenjo-daro is usually translated from Sindhi as:"
+    options:
+      - { id: a, text: "Mound of gold" }
+      - { id: b, text: "City of the river" }
+      - { id: c, text: "Mound of the dead" }
+      - { id: d, text: "Fort of bricks" }
+    correct: c
+    explanation: >-
+      The commonly given meaning is mound of the dead. The other phrases sound plausible for a ruined city
+      but are not the translation.
+
+  # style: direct
+  - id: 6a140000-3001-4000-8000-000000000009
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 3
+    stem: "Which Indus site yielded a ploughed field of an early phase and fire altars?"
+    options:
+      - { id: a, text: "Chanhudaro" }
+      - { id: b, text: "Lothal" }
+      - { id: c, text: "Kalibangan" }
+      - { id: d, text: "Mohenjo-daro" }
+    correct: c
+    explanation: >-
+      Kalibangan in Rajasthan is known for a furrowed field and for fire altars. Chanhudaro is known for
+      bead-making, Lothal for the dockyard-like basin and Mohenjo-daro for the Great Bath.
+
+  # style: direct
+  - id: 6a140000-3001-4000-8000-000000000010
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 3
+    stem: "The regular weights found at Indus sites were commonly made of:"
+    options:
+      - { id: a, text: "Chert" }
+      - { id: b, text: "Iron" }
+      - { id: c, text: "Glass" }
+      - { id: d, text: "Gold" }
+    correct: a
+    explanation: >-
+      Many weights were small cubes of chert, a hard stone, in a regular system. Iron was not in common
+      use, glass was not typical, and gold would not suit weights used in everyday trade.
+
+  # style: statement
+  - id: 6a140000-3001-4000-8000-000000000011
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 2
+    stem: |
+      Consider the following statements:
+      1. Indus cities were laid out with streets that crossed at right angles.
+      2. Iron tools were widely used in the mature Indus cities.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is right, because grid planning is a feature of the cities. Statement 2 is wrong, since
+      the mature phase was a Bronze Age and iron was not common. So only statement 1 holds.
+
+  # style: statement
+  - id: 6a140000-3001-4000-8000-000000000012
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 2
+    stem: |
+      Consider the following statements:
+      1. Harappa and Mohenjo-daro lie in present-day Pakistan.
+      2. Dholavira is in Gujarat.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both are right. Harappa and Mohenjo-daro are in Pakistan, and Dholavira is in Kutch in Gujarat, so
+      both statements hold.
+
+  # style: statement
+  - id: 6a140000-3001-4000-8000-000000000013
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 3
+    stem: |
+      Consider the following statements:
+      1. Lothal is in Rajasthan.
+      2. Kalibangan is in Rajasthan.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      Statement 1 is wrong because Lothal is in Gujarat. Statement 2 is right. So only statement 2 holds.
+
+  # style: statement
+  - id: 6a140000-3001-4000-8000-000000000014
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 3
+    stem: |
+      Consider the following statements:
+      1. Mohenjo-daro lies on the Indus in Sindh.
+      2. The Great Bath was found at Harappa.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is right. Statement 2 is wrong because the Great Bath is at Mohenjo-daro. Only statement
+      1 holds.
+
+  # style: statement
+  - id: 6a140000-3001-4000-8000-000000000015
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 4
+    stem: |
+      Consider the following statements:
+      1. A unicorn-like animal and a humped bull appear on many Indus seals.
+      2. Mesopotamian texts speak of a distant land called Meluhha, which scholars usually link with the Indus region.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both statements are right. Animal motifs are common on seals, and the Meluhha link is the usual
+      reading of the Mesopotamian references, though it is an interpretation.
+
+  # style: statement
+  - id: 6a140000-3001-4000-8000-000000000016
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 4
+    stem: |
+      Consider the following statements:
+      1. Indus cities show clear temple towers like the ziggurats of Mesopotamia.
+      2. Indus cities used baked bricks for building.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      Statement 1 is wrong, since no clear ziggurat-like temple towers have been found. Statement 2 is
+      right, because baked bricks were widely used. So only statement 2 holds.
+
+  # style: statement
+  - id: 6a140000-3001-4000-8000-000000000017
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 5
+    stem: |
+      Consider the following statements:
+      1. Mehrgarh, a farming site older than the Indus cities, lies in Balochistan.
+      2. Lothal was first excavated by Daya Ram Sahni.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is right, because Mehrgarh shows farming before the cities. Statement 2 is wrong. Daya
+      Ram Sahni dug at Harappa, and Lothal was dug by S.R. Rao. So only statement 1 holds.
+
+  # style: match the following
+  - id: 6a140000-3001-4000-8000-000000000018
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 3
+    stem: |
+      Match List I (site) with List II (known for):
+      A. Lothal - 1. Great Bath
+      B. Mohenjo-daro - 2. Ploughed field and fire altars
+      C. Kalibangan - 3. Dockyard-like basin
+      D. Dholavira - 4. Water reservoirs and a large signboard
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-1, B-3, C-2, D-4" }
+      - { id: b, text: "A-3, B-1, C-2, D-4" }
+      - { id: c, text: "A-3, B-1, C-4, D-2" }
+      - { id: d, text: "A-2, B-1, C-3, D-4" }
+    correct: b
+    explanation: >-
+      Lothal has the dockyard-like basin (A-3), Mohenjo-daro the Great Bath (B-1), Kalibangan the ploughed
+      field and fire altars (C-2) and Dholavira the reservoirs and signboard (D-4). The other codes swap
+      two or more of these.
+
+  # style: match the following
+  - id: 6a140000-3001-4000-8000-000000000019
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 4
+    stem: |
+      Match List I (person) with List II (connection):
+      A. Daya Ram Sahni - 1. Excavated Lothal
+      B. R.D. Banerji - 2. Began digging at Harappa in 1921
+      C. S.R. Rao - 3. Director-General of the ASI who announced the find
+      D. John Marshall - 4. Began digging at Mohenjo-daro in 1922
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-2, B-4, C-1, D-3" }
+      - { id: b, text: "A-4, B-2, C-1, D-3" }
+      - { id: c, text: "A-2, B-4, C-3, D-1" }
+      - { id: d, text: "A-1, B-2, C-4, D-3" }
+    correct: a
+    explanation: >-
+      Sahni began at Harappa (A-2), Banerji at Mohenjo-daro (B-4), Rao excavated Lothal (C-1) and Marshall
+      announced the civilization as head of the Survey (D-3). The other codes swap the two early
+      excavators or give the wrong roles.
+
+  # style: match the following
+  - id: 6a140000-3001-4000-8000-000000000020
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 5
+    stem: |
+      Match List I (site) with List II (description):
+      A. Chanhudaro - 1. Large Indus town in Haryana
+      B. Mehrgarh - 2. Craft centre known for beads
+      C. Rakhigarhi - 3. Farming settlement older than the cities
+      D. Lothal - 4. Site with a dockyard-like basin
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-3, B-2, C-1, D-4" }
+      - { id: b, text: "A-2, B-3, C-4, D-1" }
+      - { id: c, text: "A-2, B-3, C-1, D-4" }
+      - { id: d, text: "A-1, B-3, C-2, D-4" }
+    correct: c
+    explanation: >-
+      Chanhudaro is the bead-making centre (A-2), Mehrgarh the older farming settlement (B-3), Rakhigarhi
+      the large town in Haryana (C-1) and Lothal the site of the basin (D-4). The other codes swap the
+      craft centre with the farming village or the town.
+
+  # style: assertion and reason
+  - id: 6a140000-3001-4000-8000-000000000021
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 3
+    stem: |
+      Assertion (A): The Indus cities are described as planned towns.
+      Reason (R): Streets crossed at right angles and drains ran along them.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      Both are true, and the grid streets and drains are exactly the evidence that the towns were planned.
+
+  # style: assertion and reason
+  - id: 6a140000-3001-4000-8000-000000000022
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 4
+    stem: |
+      Assertion (A): The Great Bath proves that the Indus people had a state religion led by priests.
+      Reason (R): The Great Bath was a large brick tank with steps.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: d
+    explanation: >-
+      The assertion is false, because the Great Bath is only evidence of a large bathing tank. Calling it
+      ritual is an inference, and the existence of a priestly state is not proved. The reason is true, as
+      the tank is well described.
+
+  # style: assertion and reason
+  - id: 6a140000-3001-4000-8000-000000000023
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 5
+    stem: |
+      Assertion (A): Lothal is considered evidence of sea trade in the Indus world.
+      Reason (R): Lothal lies in Gujarat.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: b
+    explanation: >-
+      Both are true, but the location alone does not explain the claim. The sea-trade reading rests on the
+      dockyard-like basin and on finds of seals and goods, not on the state in which the site lies.
+
+  # style: application
+  - id: 6a140000-3001-4000-8000-000000000024
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 2
+    stem: "A student sees a model of a town with a grid of streets, covered drains and houses of baked brick. Which civilization does the model most likely show?"
+    options:
+      - { id: a, text: "Vedic villages" }
+      - { id: b, text: "Sangam-age Madurai" }
+      - { id: c, text: "Gupta-age Pataliputra" }
+      - { id: d, text: "Indus Valley" }
+    correct: d
+    explanation: >-
+      Grid streets, covered drains and baked bricks are the marks of the Indus cities. Vedic villages,
+      Sangam towns and Gupta towns belong to later periods with different evidence.
+
+  # style: application
+  - id: 6a140000-3001-4000-8000-000000000025
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 3
+    stem: "An archaeologist finds a small steatite stamp with an animal and a short line of signs. What was it most likely used for?"
+    options:
+      - { id: a, text: "Ploughing a field" }
+      - { id: b, text: "Marking goods or identity in trade" }
+      - { id: c, text: "Cutting stone" }
+      - { id: d, text: "Casting coins for the state" }
+    correct: b
+    explanation: >-
+      Seals like this were likely pressed on clay to mark goods or ownership, which fits a trading
+      society. A seal is not a tool for ploughing or cutting, and coins were not used in the Indus cities.
+
+  # style: application
+  - id: 6a140000-3001-4000-8000-000000000026
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 4
+    stem: "A team digs a large site in Kutch with a citadel, a middle town and a lower town and stone-cut water reservoirs. Which site is this most likely to be?"
+    options:
+      - { id: a, text: "Mohenjo-daro" }
+      - { id: b, text: "Dholavira" }
+      - { id: c, text: "Kalibangan" }
+      - { id: d, text: "Lothal" }
+    correct: b
+    explanation: >-
+      A threefold division of the town and elaborate water storage are the marks of Dholavira. Mohenjo-
+      daro is in Sindh, Kalibangan is in Rajasthan, and Lothal is in Gujarat but known for its dockyard-
+      like basin.
+
+  # style: chronology
+  - id: 6a140000-3001-4000-8000-000000000027
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 3
+    stem: "Arrange in order of time, earliest first: 1. The mature Indus cities flourish. 2. Farming begins at Mehrgarh. 3. John Marshall announces the civilization."
+    options:
+      - { id: a, text: "1, 2, 3" }
+      - { id: b, text: "2, 3, 1" }
+      - { id: c, text: "3, 2, 1" }
+      - { id: d, text: "2, 1, 3" }
+    correct: d
+    explanation: >-
+      Farming at Mehrgarh came before the cities, the mature cities flourished from about 2600 BCE by
+      estimate, and the announcement of the discovery came in 1924.
+
+  # style: chronology
+  - id: 6a140000-3001-4000-8000-000000000028
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 4
+    stem: "Arrange these excavations in the order they began, earliest first: 1. Mohenjo-daro under R.D. Banerji. 2. Harappa under Daya Ram Sahni. 3. Lothal under S.R. Rao. 4. Dholavira under R.S. Bisht."
+    options:
+      - { id: a, text: "2, 1, 3, 4" }
+      - { id: b, text: "1, 2, 3, 4" }
+      - { id: c, text: "2, 1, 4, 3" }
+      - { id: d, text: "2, 3, 1, 4" }
+    correct: a
+    explanation: >-
+      Harappa was dug from 1921, Mohenjo-daro from 1922, Lothal from the 1950s and Dholavira in major work
+      from the 1990s. The wrong orders swap the two early sites or put the later ones out of place.
+
+  # style: odd one out
+  - id: 6a140000-3001-4000-8000-000000000029
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 2
+    stem: "Which of these is not an Indus Valley site?"
+    options:
+      - { id: a, text: "Dholavira" }
+      - { id: b, text: "Lothal" }
+      - { id: c, text: "Arikamedu" }
+      - { id: d, text: "Kalibangan" }
+    correct: c
+    explanation: >-
+      Arikamedu, near Puducherry, is a port of the early historic period with Roman links. The other three
+      are Indus sites.
+
+  # style: odd one out
+  - id: 6a140000-3001-4000-8000-000000000030
+    topic_id: e6a278bb-2536-7ce7-84a8-78aab9ff7c92
+    difficulty: 3
+    stem: "Which of these was not a feature of the mature Indus cities?"
+    options:
+      - { id: a, text: "Houses of baked brick" }
+      - { id: b, text: "Covered drains" }
+      - { id: c, text: "Wide use of iron tools" }
+      - { id: d, text: "A system of standard weights" }
+    correct: c
+    explanation: >-
+      The mature cities belong to the Bronze Age, and iron was not in common use. Baked bricks, covered
+      drains and standard weights are all well known features.
+
+  # ---------------------------------------------------------------------------
+  # Topic 2: Guptas, Delhi Sultans, Mughals and Marathas
+  # ---------------------------------------------------------------------------
+
+  # style: direct
+  - id: 6a140000-3002-4000-8000-000000000001
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 1
+    stem: "Who became the first Sultan of Delhi in 1206?"
+    options:
+      - { id: a, text: "Qutbuddin Aibak" }
+      - { id: b, text: "Iltutmish" }
+      - { id: c, text: "Balban" }
+      - { id: d, text: "Alauddin Khalji" }
+    correct: a
+    explanation: >-
+      Aibak became Sultan in 1206 after Muhammad Ghori's death. Iltutmish consolidated the sultanate after
+      him, Balban ruled later, and Alauddin Khalji belonged to the Khalji dynasty.
+
+  # style: direct
+  - id: 6a140000-3002-4000-8000-000000000002
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 1
+    stem: "Who defeated Ibrahim Lodi at the First Battle of Panipat in 1526?"
+    options:
+      - { id: a, text: "Humayun" }
+      - { id: b, text: "Sher Shah Suri" }
+      - { id: c, text: "Akbar" }
+      - { id: d, text: "Babur" }
+    correct: d
+    explanation: >-
+      Babur's victory at Panipat in 1526 started the Mughal Empire. Humayun was his son and Akbar his
+      grandson, and Sher Shah Suri was an Afghan ruler who later drove Humayun out.
+
+  # style: direct
+  - id: 6a140000-3002-4000-8000-000000000003
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 1
+    stem: "At which fort was Shivaji crowned Chhatrapati in 1674?"
+    options:
+      - { id: a, text: "Purandar" }
+      - { id: b, text: "Raigad" }
+      - { id: c, text: "Sinhagad" }
+      - { id: d, text: "Torna" }
+    correct: b
+    explanation: >-
+      Shivaji's coronation took place at Raigad, which became his capital. Purandar is linked with the
+      treaty of 1665, while Sinhagad and Torna are other forts in the region.
+
+  # style: direct
+  - id: 6a140000-3002-4000-8000-000000000004
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 1
+    stem: "Which Gupta ruler took the title Vikramaditya?"
+    options:
+      - { id: a, text: "Samudragupta" }
+      - { id: b, text: "Chandragupta II" }
+      - { id: c, text: "Kumaragupta I" }
+      - { id: d, text: "Skandagupta" }
+    correct: b
+    explanation: >-
+      Chandragupta II is called Vikramaditya. Samudragupta is known for his conquests, Kumaragupta I
+      followed Chandragupta II, and Skandagupta fought the Hunas.
+
+  # style: direct
+  - id: 6a140000-3002-4000-8000-000000000005
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 1
+    stem: "The Taj Mahal at Agra was raised by which Mughal emperor?"
+    options:
+      - { id: a, text: "Akbar" }
+      - { id: b, text: "Jahangir" }
+      - { id: c, text: "Aurangzeb" }
+      - { id: d, text: "Shah Jahan" }
+    correct: d
+    explanation: >-
+      Shah Jahan built the Taj Mahal at Agra as a tomb for his wife Mumtaz Mahal. Akbar built Fatehpur
+      Sikri, and Jahangir and Aurangzeb are not linked to the Taj.
+
+  # style: direct
+  - id: 6a140000-3002-4000-8000-000000000006
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 2
+    stem: "The Allahabad Pillar inscription that lists Samudragupta's campaigns was composed by:"
+    options:
+      - { id: a, text: "Harisena" }
+      - { id: b, text: "Kalidasa" }
+      - { id: c, text: "Banabhatta" }
+      - { id: d, text: "Ravikirti" }
+    correct: a
+    explanation: >-
+      Harisena was Samudragupta's court poet and composed the Prayaga inscription. Kalidasa is linked by
+      tradition with Chandragupta II, Banabhatta wrote of Harsha and Ravikirti composed the Aihole
+      inscription for the Chalukyas.
+
+  # style: direct
+  - id: 6a140000-3002-4000-8000-000000000007
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 2
+    stem: "Which Chinese pilgrim visited India during the reign of Chandragupta II?"
+    options:
+      - { id: a, text: "Xuanzang" }
+      - { id: b, text: "I-Tsing" }
+      - { id: c, text: "Fa-Hien" }
+      - { id: d, text: "Marco Polo" }
+    correct: c
+    explanation: >-
+      Fa-Hien visited in the Gupta age. Xuanzang came in the seventh century in Harsha's time, I-Tsing
+      came later, and Marco Polo was a European traveller.
+
+  # style: direct
+  - id: 6a140000-3002-4000-8000-000000000008
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 2
+    stem: "Which Delhi Sultan moved his capital to Daulatabad and issued token currency?"
+    options:
+      - { id: a, text: "Alauddin Khalji" }
+      - { id: b, text: "Firoz Shah Tughluq" }
+      - { id: c, text: "Muhammad bin Tughluq" }
+      - { id: d, text: "Balban" }
+    correct: c
+    explanation: >-
+      Both experiments were by Muhammad bin Tughluq, and both failed in practice. Alauddin Khalji is known
+      for market control, and Firoz Shah Tughluq built canals and towns.
+
+  # style: direct
+  - id: 6a140000-3002-4000-8000-000000000009
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 3
+    stem: "Which Sultan of Delhi introduced a system of fixed prices and controlled markets to supply his army?"
+    options:
+      - { id: a, text: "Alauddin Khalji" }
+      - { id: b, text: "Iltutmish" }
+      - { id: c, text: "Balban" }
+      - { id: d, text: "Sikandar Lodi" }
+    correct: a
+    explanation: >-
+      Alauddin Khalji regulated prices of grain, cloth and other goods in Delhi to support a large army.
+      The others are known for other acts, such as Iltutmish completing the Qutb Minar.
+
+  # style: direct
+  - id: 6a140000-3002-4000-8000-000000000010
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 3
+    stem: "The mansabdari system was developed on a large scale under which Mughal emperor?"
+    options:
+      - { id: a, text: "Babur" }
+      - { id: b, text: "Humayun" }
+      - { id: c, text: "Shah Jahan" }
+      - { id: d, text: "Akbar" }
+    correct: d
+    explanation: >-
+      Akbar organised nobles into ranks called mansabs. Babur and Humayun ruled too briefly to build such
+      a system, and Shah Jahan inherited it.
+
+  # style: statement
+  - id: 6a140000-3002-4000-8000-000000000011
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 2
+    stem: |
+      Consider the following statements:
+      1. Qutbuddin Aibak began the Qutb Minar.
+      2. Iltutmish founded the Khalji dynasty.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is right, because Aibak began the Minar and Iltutmish completed it. Statement 2 is
+      wrong, since Jalaluddin Khalji founded the Khalji dynasty. Only statement 1 holds.
+
+  # style: statement
+  - id: 6a140000-3002-4000-8000-000000000012
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 2
+    stem: |
+      Consider the following statements:
+      1. Sher Shah Suri defeated Humayun and ruled from Delhi.
+      2. Akbar fought the Second Battle of Panipat in 1556.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both are right. Sher Shah defeated Humayun at Chausa and Kannauj and ruled until 1545, and Akbar's
+      side won at Panipat in 1556.
+
+  # style: statement
+  - id: 6a140000-3002-4000-8000-000000000013
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 3
+    stem: |
+      Consider the following statements:
+      1. Chandragupta I was the last ruler of the Gupta dynasty.
+      2. The Gupta era is counted from the early fourth century CE.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      Statement 1 is wrong, since Chandragupta I was among the first great Gupta kings and the dynasty
+      ended much later. Statement 2 is right. Only statement 2 holds.
+
+  # style: statement
+  - id: 6a140000-3002-4000-8000-000000000014
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 3
+    stem: |
+      Consider the following statements:
+      1. The Third Battle of Panipat was fought in 1761 between the Marathas and Ahmad Shah Abdali.
+      2. Shivaji's council of eight ministers was called the Navaratna.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is right. Statement 2 is wrong, because the eight ministers were the Ashtapradhan.
+      Navaratna refers to nine jewels, such as the courtiers traditionally linked with some kings. Only
+      statement 1 holds.
+
+  # style: statement
+  - id: 6a140000-3002-4000-8000-000000000015
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 4
+    stem: |
+      Consider the following statements:
+      1. Alauddin Khalji founded the Khalji dynasty.
+      2. Iltutmish was the first Sultan of Delhi.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: d
+    explanation: >-
+      Statement 1 is wrong, since Jalaluddin Khalji founded it and Alauddin came later. Statement 2 is
+      wrong, because Aibak was the first Sultan and Iltutmish came after him. Neither holds.
+
+  # style: statement
+  - id: 6a140000-3002-4000-8000-000000000016
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 4
+    stem: |
+      Consider the following statements:
+      1. Humayun founded the city of Fatehpur Sikri.
+      2. Shah Jahan built Shahjahanabad, now known as Old Delhi.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      Statement 1 is wrong, because Akbar built Fatehpur Sikri. Statement 2 is right. Only statement 2
+      holds.
+
+  # style: statement
+  - id: 6a140000-3002-4000-8000-000000000017
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 5
+    stem: |
+      Consider the following statements:
+      1. Raja Todar Mal is associated with Akbar's land revenue work.
+      2. Aurangzeb moved the Mughal capital permanently to Agra.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is right. Statement 2 is wrong, because Aurangzeb spent long years in the Deccan and did
+      not move the capital to Agra. Only statement 1 holds.
+
+  # style: match the following
+  - id: 6a140000-3002-4000-8000-000000000018
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 3
+    stem: |
+      Match List I (ruler or text) with List II (achievement):
+      A. Samudragupta - 1. Taj Mahal
+      B. Alauddin Khalji - 2. Token currency
+      C. Muhammad bin Tughluq - 3. Market regulation
+      D. Shah Jahan - 4. Allahabad Pillar inscription
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-4, B-2, C-3, D-1" }
+      - { id: b, text: "A-4, B-3, C-1, D-2" }
+      - { id: c, text: "A-4, B-3, C-2, D-1" }
+      - { id: d, text: "A-2, B-3, C-4, D-1" }
+    correct: c
+    explanation: >-
+      Samudragupta is linked with the Allahabad Pillar (A-4), Alauddin Khalji with market regulation
+      (B-3), Muhammad bin Tughluq with token currency (C-2) and Shah Jahan with the Taj Mahal (D-1). The
+      other codes swap the two Sultans or other pairs.
+
+  # style: match the following
+  - id: 6a140000-3002-4000-8000-000000000019
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 4
+    stem: |
+      Match List I (dynasty) with List II (founder):
+      A. Slave dynasty - 1. Bahlul Lodi
+      B. Khalji dynasty - 2. Ghiyasuddin Tughluq
+      C. Tughluq dynasty - 3. Qutbuddin Aibak
+      D. Lodi dynasty - 4. Jalaluddin Khalji
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-3, B-2, C-4, D-1" }
+      - { id: b, text: "A-4, B-3, C-2, D-1" }
+      - { id: c, text: "A-3, B-4, C-1, D-2" }
+      - { id: d, text: "A-3, B-4, C-2, D-1" }
+    correct: d
+    explanation: >-
+      The Slave dynasty began with Aibak (A-3), the Khalji dynasty with Jalaluddin Khalji (B-4), the
+      Tughluq dynasty with Ghiyasuddin Tughluq (C-2) and the Lodi dynasty with Bahlul Lodi (D-1). The
+      other codes mix up the Khalji and Tughluq founders or the Slave and Khalji founders.
+
+  # style: match the following
+  - id: 6a140000-3002-4000-8000-000000000020
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 5
+    stem: |
+      Match List I (battle) with List II (result):
+      A. First Panipat, 1526 - 1. Sher Shah defeated Humayun
+      B. Second Panipat, 1556 - 2. Babur defeated Ibrahim Lodi
+      C. Third Panipat, 1761 - 3. Hemu defeated by Akbar's side
+      D. Chausa, 1539 - 4. Marathas defeated by Ahmad Shah Abdali
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-2, B-3, C-1, D-4" }
+      - { id: b, text: "A-2, B-3, C-4, D-1" }
+      - { id: c, text: "A-3, B-2, C-4, D-1" }
+      - { id: d, text: "A-2, B-1, C-4, D-3" }
+    correct: b
+    explanation: >-
+      First Panipat was Babur's victory over Ibrahim Lodi (A-2), Second Panipat the defeat of Hemu (B-3),
+      Third Panipat the Maratha defeat by Abdali (C-4) and Chausa the defeat of Humayun by Sher Shah
+      (D-1). The other codes mix the three Panipat results.
+
+  # style: assertion and reason
+  - id: 6a140000-3002-4000-8000-000000000021
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 3
+    stem: |
+      Assertion (A): Shivaji is remembered as a capable administrator.
+      Reason (R): He set up a council of eight ministers called the Ashtapradhan.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      Both are true, and the council of ministers is a direct example of the administration he organised.
+
+  # style: assertion and reason
+  - id: 6a140000-3002-4000-8000-000000000022
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 4
+    stem: |
+      Assertion (A): The First Battle of Panipat was fought in 1556.
+      Reason (R): Babur used guns and field tactics against Ibrahim Lodi.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: d
+    explanation: >-
+      The assertion is false, because the First Battle of Panipat was in 1526. The 1556 battle was the
+      second. The reason is true, as Babur's use of firearms and tactics is well recorded.
+
+  # style: assertion and reason
+  - id: 6a140000-3002-4000-8000-000000000023
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 5
+    stem: |
+      Assertion (A): The Gupta age is often called a classical age.
+      Reason (R): Gupta rulers were the first in India to issue coins.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: c
+    explanation: >-
+      The assertion is true because of achievements in literature, art and science. The reason is false,
+      since coins were issued in India long before the Guptas, for example by earlier kingdoms and Indo-
+      Greek rulers.
+
+  # style: application
+  - id: 6a140000-3002-4000-8000-000000000024
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 2
+    stem: "A visitor at Mehrauli in Delhi sees a tall iron pillar that has resisted rust for centuries. Which period's metal work is it usually linked with?"
+    options:
+      - { id: a, text: "Maratha period" }
+      - { id: b, text: "Gupta period" }
+      - { id: c, text: "Late Mughal period" }
+      - { id: d, text: "Lodi period" }
+    correct: b
+    explanation: >-
+      The pillar is usually dated to the Gupta age. It now stands in the Qutb complex, which was built
+      under the Sultans, but the pillar is much older.
+
+  # style: application
+  - id: 6a140000-3002-4000-8000-000000000025
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 3
+    stem: "A student reads that land was measured, past crop yields and prices were studied, and revenue was fixed with the help of Raja Todar Mal. Whose reign is described?"
+    options:
+      - { id: a, text: "Babur" }
+      - { id: b, text: "Akbar" }
+      - { id: c, text: "Muhammad bin Tughluq" }
+      - { id: d, text: "Shivaji" }
+    correct: b
+    explanation: >-
+      Todar Mal worked on Akbar's land revenue arrangements, which used measurement and records of yield
+      and price. Babur's reign was too short for it, and the other two rulers are linked with different
+      systems.
+
+  # style: application
+  - id: 6a140000-3002-4000-8000-000000000026
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 4
+    stem: "A court poet cuts a long list of victories on a pillar at Prayaga. The same king appears on gold coins playing the veena. Which king is described?"
+    options:
+      - { id: a, text: "Chandragupta II" }
+      - { id: b, text: "Skandagupta" }
+      - { id: c, text: "Kumaragupta I" }
+      - { id: d, text: "Samudragupta" }
+    correct: d
+    explanation: >-
+      Harisena's Prayaga inscription lists Samudragupta's campaigns, and some of his coins show him with a
+      veena. The other Gupta kings are not linked with this pair of facts.
+
+  # style: chronology
+  - id: 6a140000-3002-4000-8000-000000000027
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 3
+    stem: "Arrange in order of time, earliest first: 1. Rule of Alauddin Khalji. 2. Qutbuddin Aibak becomes Sultan. 3. Rule of Muhammad bin Tughluq. 4. First Battle of Panipat."
+    options:
+      - { id: a, text: "2, 1, 3, 4" }
+      - { id: b, text: "1, 2, 3, 4" }
+      - { id: c, text: "2, 3, 1, 4" }
+      - { id: d, text: "2, 1, 4, 3" }
+    correct: a
+    explanation: >-
+      Aibak became Sultan in 1206, Alauddin Khalji came later in the Khalji dynasty, Muhammad bin Tughluq
+      ruled under the Tughluqs, and Panipat was in 1526.
+
+  # style: chronology
+  - id: 6a140000-3002-4000-8000-000000000028
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 4
+    stem: "Arrange these Gupta rulers in order, earliest first: 1. Chandragupta II. 2. Skandagupta. 3. Chandragupta I. 4. Samudragupta."
+    options:
+      - { id: a, text: "3, 1, 4, 2" }
+      - { id: b, text: "4, 3, 1, 2" }
+      - { id: c, text: "3, 4, 1, 2" }
+      - { id: d, text: "3, 4, 2, 1" }
+    correct: c
+    explanation: >-
+      The order is Chandragupta I, Samudragupta, Chandragupta II and Skandagupta. The wrong orders put the
+      son before the father or place Skandagupta before Chandragupta II.
+
+  # style: odd one out
+  - id: 6a140000-3002-4000-8000-000000000029
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 2
+    stem: "Which of these was not a dynasty of the Delhi Sultanate?"
+    options:
+      - { id: a, text: "Khalji" }
+      - { id: b, text: "Tughluq" }
+      - { id: c, text: "Gupta" }
+      - { id: d, text: "Lodi" }
+    correct: c
+    explanation: >-
+      The Guptas ruled long before the Sultanate. The Khalji, Tughluq and Lodi dynasties were all part of
+      it.
+
+  # style: odd one out
+  - id: 6a140000-3002-4000-8000-000000000030
+    topic_id: 2751e944-8f8d-76f8-8728-d964bad20851
+    difficulty: 3
+    stem: "Which of these was not a Mughal emperor?"
+    options:
+      - { id: a, text: "Sher Shah Suri" }
+      - { id: b, text: "Humayun" }
+      - { id: c, text: "Jahangir" }
+      - { id: d, text: "Aurangzeb" }
+    correct: a
+    explanation: >-
+      Sher Shah Suri was an Afghan ruler who drove Humayun out and founded the Sur line. The other three
+      were Mughal emperors.
+
+  # ---------------------------------------------------------------------------
+  # Topic 3: South Indian history
+  # ---------------------------------------------------------------------------
+
+  # style: direct
+  - id: 6a140000-3003-4000-8000-000000000001
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 1
+    stem: "The Pallava kings ruled from which city?"
+    options:
+      - { id: a, text: "Madurai" }
+      - { id: b, text: "Uraiyur" }
+      - { id: c, text: "Thanjavur" }
+      - { id: d, text: "Kanchipuram" }
+    correct: d
+    explanation: >-
+      Kanchipuram was the Pallava capital. Madurai was the Pandya capital, Uraiyur was an early Chola
+      capital and Thanjavur was the later Chola centre.
+
+  # style: direct
+  - id: 6a140000-3003-4000-8000-000000000002
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 1
+    stem: "The great Brihadisvara temple of Thanjavur, consecrated about 1010, was the work of which Chola king?"
+    options:
+      - { id: a, text: "Rajendra I" }
+      - { id: b, text: "Rajaraja I" }
+      - { id: c, text: "Karikala Chola" }
+      - { id: d, text: "Vijayalaya" }
+    correct: b
+    explanation: >-
+      The temple was built by Rajaraja I and consecrated about 1010. Rajendra I, his son, built a similar
+      great temple at Gangaikonda Cholapuram. Vijayalaya revived the Cholas earlier and Karikala belongs
+      to the Sangam age.
+
+  # style: direct
+  - id: 6a140000-3003-4000-8000-000000000003
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 1
+    stem: "Which empire had its capital at Hampi on the Tungabhadra?"
+    options:
+      - { id: a, text: "Chola" }
+      - { id: b, text: "Vijayanagara" }
+      - { id: c, text: "Chalukya of Badami" }
+      - { id: d, text: "Pandya" }
+    correct: b
+    explanation: >-
+      Hampi is the ruined capital of Vijayanagara, listed as a World Heritage site. The Cholas, Chalukyas
+      and Pandyas had capitals elsewhere.
+
+  # style: direct
+  - id: 6a140000-3003-4000-8000-000000000004
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 1
+    stem: "The monolithic rathas and the Shore Temple stand at which Pallava site?"
+    options:
+      - { id: a, text: "Gingee" }
+      - { id: b, text: "Uraiyur" }
+      - { id: c, text: "Thanjavur" }
+      - { id: d, text: "Mamallapuram" }
+    correct: d
+    explanation: >-
+      Mamallapuram, also called Mahabalipuram, is the Pallava port with rock-cut rathas and the Shore
+      Temple. Gingee, Uraiyur and Thanjavur are linked with other dynasties or other works.
+
+  # style: direct
+  - id: 6a140000-3003-4000-8000-000000000005
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 1
+    stem: "Which Chola capital was founded by Rajendra I?"
+    options:
+      - { id: a, text: "Gangaikonda Cholapuram" }
+      - { id: b, text: "Thanjavur" }
+      - { id: c, text: "Uraiyur" }
+      - { id: d, text: "Puhar" }
+    correct: a
+    explanation: >-
+      Rajendra I founded Gangaikonda Cholapuram as his new capital after campaigns in the north. Thanjavur
+      was the earlier Chola centre, and Uraiyur and Puhar are older Sangam-age towns.
+
+  # style: direct
+  - id: 6a140000-3003-4000-8000-000000000006
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 2
+    stem: "In which year did Harihara I and Bukka I found the Vijayanagara empire?"
+    options:
+      - { id: a, text: "1206" }
+      - { id: b, text: "1526" }
+      - { id: c, text: "1336" }
+      - { id: d, text: "1565" }
+    correct: c
+    explanation: >-
+      The traditional date is 1336. The year 1206 starts the Delhi Sultanate, 1526 marks Panipat and 1565
+      is the Battle of Talikota.
+
+  # style: direct
+  - id: 6a140000-3003-4000-8000-000000000007
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 2
+    stem: "The Aihole inscription praising the Chalukya king Pulakeshin II was composed by:"
+    options:
+      - { id: a, text: "Harisena" }
+      - { id: b, text: "Kalidasa" }
+      - { id: c, text: "Ravikirti" }
+      - { id: d, text: "Banabhatta" }
+    correct: c
+    explanation: >-
+      Ravikirti was Pulakeshin II's court poet. Harisena composed the Allahabad Pillar inscription for
+      Samudragupta, and Banabhatta is linked with Harsha's court.
+
+  # style: direct
+  - id: 6a140000-3003-4000-8000-000000000008
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 2
+    stem: "The inscriptions at Uttaramerur are important mainly because they describe:"
+    options:
+      - { id: a, text: "How a village assembly chose its members" }
+      - { id: b, text: "The conquest of Southeast Asia" }
+      - { id: c, text: "A war against the Chalukyas" }
+      - { id: d, text: "The foreign trade of Puhar" }
+    correct: a
+    explanation: >-
+      The Uttaramerur inscriptions describe the working of a village assembly, including the choice of
+      committee members. They are not records of battles or of foreign trade.
+
+  # style: direct
+  - id: 6a140000-3003-4000-8000-000000000009
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 3
+    stem: "Which Vijayanagara king composed the Telugu work Amuktamalyada?"
+    options:
+      - { id: a, text: "Harihara I" }
+      - { id: b, text: "Bukka I" }
+      - { id: c, text: "Sadasiva Raya" }
+      - { id: d, text: "Krishnadevaraya" }
+    correct: d
+    explanation: >-
+      Krishnadevaraya is credited with Amuktamalyada. Harihara and Bukka founded the empire, and Sadasiva
+      Raya was a later nominal ruler.
+
+  # style: direct
+  - id: 6a140000-3003-4000-8000-000000000010
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 3
+    stem: "Which battle of 1565 ended the power of Vijayanagara?"
+    options:
+      - { id: a, text: "Wandiwash" }
+      - { id: b, text: "Talikota" }
+      - { id: c, text: "Chausa" }
+      - { id: d, text: "Tarain" }
+    correct: b
+    explanation: >-
+      At Talikota the combined Deccan sultanates defeated Aliya Rama Raya. Wandiwash was fought between
+      the French and the British in the eighteenth century, and Chausa and Tarain belong to north Indian
+      history.
+
+  # style: statement
+  - id: 6a140000-3003-4000-8000-000000000011
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 2
+    stem: |
+      Consider the following statements:
+      1. The Shore Temple at Mamallapuram was built under the Pallavas.
+      2. The Kailasa temple at Ellora was built by the Cholas.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is right. Statement 2 is wrong, because the Kailasa temple at Ellora is credited to the
+      Rashtrakuta king Krishna I. Only statement 1 holds.
+
+  # style: statement
+  - id: 6a140000-3003-4000-8000-000000000012
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 2
+    stem: |
+      Consider the following statements:
+      1. Mahendravarman I was a Pallava king who cut temples into rock.
+      2. Pulakeshin II belonged to the Chalukyas of Badami.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both are right. Mahendravarman I is known for rock-cut cave temples, and Pulakeshin II was the great
+      king of the Badami Chalukyas.
+
+  # style: statement
+  - id: 6a140000-3003-4000-8000-000000000013
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 3
+    stem: |
+      Consider the following statements:
+      1. The Brihadisvara temple at Thanjavur was consecrated about 1010.
+      2. Rajaraja I founded Gangaikonda Cholapuram.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is right. Statement 2 is wrong, because Rajendra I founded Gangaikonda Cholapuram. Only
+      statement 1 holds.
+
+  # style: statement
+  - id: 6a140000-3003-4000-8000-000000000014
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 3
+    stem: |
+      Consider the following statements:
+      1. Krishnadevaraya founded the Vijayanagara empire.
+      2. Hampi lies on the Tungabhadra.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      Statement 1 is wrong, because Harihara I and Bukka I founded it in 1336, and Krishnadevaraya ruled
+      much later. Statement 2 is right. Only statement 2 holds.
+
+  # style: statement
+  - id: 6a140000-3003-4000-8000-000000000015
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 4
+    stem: |
+      Consider the following statements:
+      1. Narasimhavarman I Mamalla captured Vatapi, the Chalukya capital.
+      2. Pulakeshin II is known for halting Harsha's advance south of the Narmada.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both are right. The Pallava king took Vatapi, and the Chalukya king is praised in the Aihole
+      inscription for checking Harsha.
+
+  # style: statement
+  - id: 6a140000-3003-4000-8000-000000000016
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 4
+    stem: |
+      Consider the following statements:
+      1. Rajaraja I defeated the Pallavas to revive the Chola line.
+      2. Vijayalaya Chola captured Thanjavur.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      Statement 1 is wrong. The Chola revival began with Vijayalaya in the ninth century, long before
+      Rajaraja I. Statement 2 is right. Only statement 2 holds.
+
+  # style: statement
+  - id: 6a140000-3003-4000-8000-000000000017
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 5
+    stem: |
+      Consider the following statements:
+      1. Thirumalai Nayak founded the Madurai Nayak line.
+      2. The Battle of Talikota was fought in 1526.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: d
+    explanation: >-
+      Statement 1 is wrong, since Viswanatha Nayak founded the line. Statement 2 is wrong, because
+      Talikota was in 1565. Neither holds.
+
+  # style: match the following
+  - id: 6a140000-3003-4000-8000-000000000018
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 3
+    stem: |
+      Match List I (ruler) with List II (connection):
+      A. Mahendravarman I - 1. Brihadisvara temple
+      B. Narasimhavarman I - 2. Kailasanathar temple at Kanchipuram
+      C. Narasimhavarman II (Rajasimha) - 3. Captured Vatapi
+      D. Rajaraja I - 4. Wrote Mattavilasa Prahasana
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-3, B-4, C-2, D-1" }
+      - { id: b, text: "A-4, B-3, C-1, D-2" }
+      - { id: c, text: "A-4, B-3, C-2, D-1" }
+      - { id: d, text: "A-4, B-2, C-3, D-1" }
+    correct: c
+    explanation: >-
+      Mahendravarman I wrote the farce (A-4), Narasimhavarman I captured Vatapi (B-3), Rajasimha built the
+      Kailasanathar temple (C-2) and Rajaraja I built the Brihadisvara temple (D-1). The other codes swap
+      the two Narasimhavarmans' works or the farce.
+
+  # style: match the following
+  - id: 6a140000-3003-4000-8000-000000000019
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 4
+    stem: |
+      Match List I (dynasty) with List II (site):
+      A. Pallavas - 1. Hampi
+      B. Chalukyas of Badami - 2. Gangaikonda Cholapuram
+      C. Cholas - 3. Mamallapuram
+      D. Vijayanagara - 4. Pattadakal
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-3, B-2, C-4, D-1" }
+      - { id: b, text: "A-3, B-4, C-2, D-1" }
+      - { id: c, text: "A-4, B-3, C-2, D-1" }
+      - { id: d, text: "A-3, B-4, C-1, D-2" }
+    correct: b
+    explanation: >-
+      The Pallavas built at Mamallapuram (A-3), the Chalukyas at Pattadakal (B-4), the Cholas at
+      Gangaikonda Cholapuram (C-2) and Vijayanagara at Hampi (D-1). The other codes swap the Chola and
+      Chalukya sites or the Vijayanagara and Chola sites.
+
+  # style: match the following
+  - id: 6a140000-3003-4000-8000-000000000020
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 5
+    stem: |
+      Match List I (ruler) with List II (dynasty):
+      A. Pulakeshin II - 1. Madurai Nayaks
+      B. Krishna I - 2. Vijayanagara
+      C. Krishnadevaraya - 3. Chalukyas of Badami
+      D. Thirumalai Nayak - 4. Rashtrakutas
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-4, B-3, C-2, D-1" }
+      - { id: b, text: "A-3, B-4, C-1, D-2" }
+      - { id: c, text: "A-3, B-4, C-2, D-1" }
+      - { id: d, text: "A-3, B-2, C-4, D-1" }
+    correct: c
+    explanation: >-
+      Pulakeshin II was a Chalukya of Badami (A-3), Krishna I a Rashtrakuta (B-4), Krishnadevaraya a
+      Vijayanagara king (C-2) and Thirumalai Nayak a Madurai Nayak (D-1). The other codes swap the
+      Chalukyas with the Rashtrakutas or Vijayanagara with the Nayaks.
+
+  # style: assertion and reason
+  - id: 6a140000-3003-4000-8000-000000000021
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 3
+    stem: |
+      Assertion (A): The Uttaramerur inscriptions are valued as evidence on local self-government in the south.
+      Reason (R): They describe how members of the village assembly were chosen.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      Both are true, and the description of how members were chosen is exactly why historians use them for
+      local government.
+
+  # style: assertion and reason
+  - id: 6a140000-3003-4000-8000-000000000022
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 4
+    stem: |
+      Assertion (A): Krishnadevaraya ruled Vijayanagara in the seventeenth century.
+      Reason (R): He is credited with the Telugu work Amuktamalyada.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: d
+    explanation: >-
+      The assertion is false, because he ruled from 1509 to 1529, in the sixteenth century. The reason is
+      true, as Amuktamalyada is attributed to him.
+
+  # style: assertion and reason
+  - id: 6a140000-3003-4000-8000-000000000023
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 5
+    stem: |
+      Assertion (A): Rajendra I's expedition to Southeast Asia is cited as evidence of Chola sea power.
+      Reason (R): Gangaikonda Cholapuram was his capital.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: b
+    explanation: >-
+      Both are true, but the capital's name does not explain the claim. The sea-power argument rests on
+      the naval expedition against Srivijaya around 1025.
+
+  # style: application
+  - id: 6a140000-3003-4000-8000-000000000024
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 2
+    stem: "A traveller walks through the ruins of a great capital on the Tungabhadra, with a stone chariot shrine and long pillared bazaars. Which empire built it?"
+    options:
+      - { id: a, text: "Chola" }
+      - { id: b, text: "Vijayanagara" }
+      - { id: c, text: "Pallava" }
+      - { id: d, text: "Rashtrakuta" }
+    correct: b
+    explanation: >-
+      Hampi, with its stone chariot and bazaars, is the Vijayanagara capital. The Cholas and Pallavas were
+      based in Tamil Nadu and the Rashtrakutas ruled from the Deccan.
+
+  # style: application
+  - id: 6a140000-3003-4000-8000-000000000025
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 3
+    stem: "A student visits the Brihadisvara temple at Thanjavur and the temple at Gangaikonda Cholapuram. Which two kings built them, in that order?"
+    options:
+      - { id: a, text: "Rajendra I and Rajaraja I" }
+      - { id: b, text: "Karikala and Rajaraja I" }
+      - { id: c, text: "Vijayalaya and Rajendra I" }
+      - { id: d, text: "Rajaraja I and Rajendra I" }
+    correct: d
+    explanation: >-
+      Rajaraja I built the Thanjavur temple and his son Rajendra I built the one at Gangaikonda
+      Cholapuram. The other pairs reverse them or include rulers from other periods.
+
+  # style: application
+  - id: 6a140000-3003-4000-8000-000000000026
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 4
+    stem: "An inscription at Aihole praises a king who stopped a northern emperor at the Narmada. Which ruler is meant?"
+    options:
+      - { id: a, text: "Pulakeshin II" }
+      - { id: b, text: "Mahendravarman I" }
+      - { id: c, text: "Narasimhavarman I" }
+      - { id: d, text: "Krishna I" }
+    correct: a
+    explanation: >-
+      Ravikirti's inscription praises Pulakeshin II, who halted Harsha. Mahendravarman I and
+      Narasimhavarman I were Pallavas, and Krishna I was a later Rashtrakuta.
+
+  # style: chronology
+  - id: 6a140000-3003-4000-8000-000000000027
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 3
+    stem: "Arrange in order, earliest first: 1. Rajaraja I rules. 2. Mahendravarman I rules. 3. Vijayanagara is founded. 4. Battle of Talikota."
+    options:
+      - { id: a, text: "1, 2, 3, 4" }
+      - { id: b, text: "2, 3, 1, 4" }
+      - { id: c, text: "2, 1, 3, 4" }
+      - { id: d, text: "2, 1, 4, 3" }
+    correct: c
+    explanation: >-
+      Mahendravarman I belongs to the seventh century, Rajaraja I to 985 to 1014, Vijayanagara to 1336 and
+      Talikota to 1565.
+
+  # style: chronology
+  - id: 6a140000-3003-4000-8000-000000000028
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 4
+    stem: "Arrange in order, earliest first: 1. Rajendra I. 2. Viswanatha Nayak. 3. Rajaraja I. 4. Krishnadevaraya."
+    options:
+      - { id: a, text: "1, 3, 4, 2" }
+      - { id: b, text: "3, 1, 2, 4" }
+      - { id: c, text: "3, 1, 4, 2" }
+      - { id: d, text: "3, 4, 1, 2" }
+    correct: c
+    explanation: >-
+      The order is Rajaraja I (985 to 1014), Rajendra I (1014 to 1044), Krishnadevaraya (1509 to 1529) and
+      then Viswanatha Nayak, who founded the Madurai line in the sixteenth century.
+
+  # style: odd one out
+  - id: 6a140000-3003-4000-8000-000000000029
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 2
+    stem: "Which of these is not a Pallava monument?"
+    options:
+      - { id: a, text: "Brihadisvara temple, Thanjavur" }
+      - { id: b, text: "Shore Temple, Mamallapuram" }
+      - { id: c, text: "Kailasanathar temple, Kanchipuram" }
+      - { id: d, text: "Pancha Rathas, Mamallapuram" }
+    correct: a
+    explanation: >-
+      The Brihadisvara temple was built by the Cholas. The other three are Pallava works.
+
+  # style: odd one out
+  - id: 6a140000-3003-4000-8000-000000000030
+    topic_id: a337bd43-a277-7d86-8424-5950b0e7339a
+    difficulty: 3
+    stem: "Which of these was not a ruler of the Vijayanagara empire?"
+    options:
+      - { id: a, text: "Harihara I" }
+      - { id: b, text: "Bukka I" }
+      - { id: c, text: "Krishnadevaraya" }
+      - { id: d, text: "Rajendra I" }
+    correct: d
+    explanation: >-
+      Rajendra I was a Chola king of the eleventh century. The other three ruled Vijayanagara.
+
+  # ---------------------------------------------------------------------------
+  # Topic 4: National renaissance and early uprisings against British rule
+  # ---------------------------------------------------------------------------
+
+  # style: direct
+  - id: 6a140000-3004-4000-8000-000000000001
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 1
+    stem: "The Brahmo Samaj, set up in Calcutta in 1828, was the work of:"
+    options:
+      - { id: a, text: "Dayananda Saraswati" }
+      - { id: b, text: "Raja Ram Mohan Roy" }
+      - { id: c, text: "Swami Vivekananda" }
+      - { id: d, text: "Jyotiba Phule" }
+    correct: b
+    explanation: >-
+      Raja Ram Mohan Roy founded it in Calcutta. Dayananda founded the Arya Samaj, Vivekananda the
+      Ramakrishna Mission and Phule the Satyashodhak Samaj.
+
+  # style: direct
+  - id: 6a140000-3004-4000-8000-000000000002
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 1
+    stem: "Who founded the Arya Samaj in 1875?"
+    options:
+      - { id: a, text: "Raja Ram Mohan Roy" }
+      - { id: b, text: "Dayananda Saraswati" }
+      - { id: c, text: "Swami Vivekananda" }
+      - { id: d, text: "Sir Syed Ahmad Khan" }
+    correct: b
+    explanation: >-
+      Dayananda Saraswati founded the Arya Samaj in Bombay. Roy led the Brahmo Samaj, Vivekananda the
+      Ramakrishna Mission and Sir Syed Ahmad Khan the Aligarh movement.
+
+  # style: direct
+  - id: 6a140000-3004-4000-8000-000000000003
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 1
+    stem: "The Ramakrishna Mission was set up in 1897 by:"
+    options:
+      - { id: a, text: "Dayananda Saraswati" }
+      - { id: b, text: "Ishwar Chandra Vidyasagar" }
+      - { id: c, text: "Annie Besant" }
+      - { id: d, text: "Swami Vivekananda" }
+    correct: d
+    explanation: >-
+      Vivekananda founded the Mission in memory of his teacher Ramakrishna. Dayananda, Vidyasagar and
+      Besant are linked with other bodies or causes.
+
+  # style: direct
+  - id: 6a140000-3004-4000-8000-000000000004
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 1
+    stem: "At which town did the Revolt of 1857 begin on 10 May?"
+    options:
+      - { id: a, text: "Meerut" }
+      - { id: b, text: "Kanpur" }
+      - { id: c, text: "Jhansi" }
+      - { id: d, text: "Lucknow" }
+    correct: a
+    explanation: >-
+      Sepoys rose at Meerut and marched to Delhi. Kanpur, Jhansi and Lucknow became centres of the Revolt
+      a little later.
+
+  # style: direct
+  - id: 6a140000-3004-4000-8000-000000000005
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 1
+    stem: "Which Poligar of Panchalankurichi was hanged at Kayatharu in 1799?"
+    options:
+      - { id: a, text: "Puli Thevar" }
+      - { id: b, text: "Dheeran Chinnamalai" }
+      - { id: c, text: "Veerapandiya Kattabomman" }
+      - { id: d, text: "Marudu Pandiyar" }
+    correct: c
+    explanation: >-
+      Kattabomman was hanged by the Company after resisting it. Puli Thevar fought earlier, Dheeran
+      Chinnamalai was from the Kongu region and the Marudu brothers rose in 1801.
+
+  # style: direct
+  - id: 6a140000-3004-4000-8000-000000000006
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 2
+    stem: "In which year did the Vellore Mutiny break out?"
+    options:
+      - { id: a, text: "1757" }
+      - { id: b, text: "1799" }
+      - { id: c, text: "1806" }
+      - { id: d, text: "1857" }
+    correct: c
+    explanation: >-
+      The sepoys of Vellore Fort rose in July 1806. The year 1757 is Plassey, 1799 is Kattabomman's death
+      and 1857 is the great Revolt.
+
+  # style: direct
+  - id: 6a140000-3004-4000-8000-000000000007
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 2
+    stem: "Which reformer campaigned for the Hindu Widows' Remarriage Act of 1856?"
+    options:
+      - { id: a, text: "Ishwar Chandra Vidyasagar" }
+      - { id: b, text: "Jyotiba Phule" }
+      - { id: c, text: "Sir Syed Ahmad Khan" }
+      - { id: d, text: "Dayananda Saraswati" }
+    correct: a
+    explanation: >-
+      Vidyasagar's campaign led to the 1856 Act. Phule worked on caste and education, Sir Syed on Muslim
+      education and Dayananda on the revival of Vedic teaching.
+
+  # style: direct
+  - id: 6a140000-3004-4000-8000-000000000008
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 2
+    stem: "Sati was made illegal in 1829 under which Governor-General?"
+    options:
+      - { id: a, text: "Dalhousie" }
+      - { id: b, text: "Cornwallis" }
+      - { id: c, text: "Curzon" }
+      - { id: d, text: "William Bentinck" }
+    correct: d
+    explanation: >-
+      Bentinck passed the regulation in 1829 after the campaign of Raja Ram Mohan Roy. Cornwallis,
+      Dalhousie and Curzon belong to other periods.
+
+  # style: direct
+  - id: 6a140000-3004-4000-8000-000000000009
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 3
+    stem: "The Satyashodhak Samaj, a body against caste discrimination, was founded in 1873 by:"
+    options:
+      - { id: a, text: "Raja Ram Mohan Roy" }
+      - { id: b, text: "Jyotiba Phule" }
+      - { id: c, text: "Dayananda Saraswati" }
+      - { id: d, text: "Swami Vivekananda" }
+    correct: b
+    explanation: >-
+      Phule founded it to fight caste discrimination and spread education. The other three founded
+      different bodies.
+
+  # style: direct
+  - id: 6a140000-3004-4000-8000-000000000010
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 3
+    stem: "Which Tamil saint-reformer, who taught compassion for all living beings, began a free food hall at Vadalur?"
+    options:
+      - { id: a, text: "Ayya Vaikundar" }
+      - { id: b, text: "Vallalar (Ramalinga Adigal)" }
+      - { id: c, text: "Narayana Guru" }
+      - { id: d, text: "Thayumanavar" }
+    correct: b
+    explanation: >-
+      Vallalar began the Vadalur food hall in the 1860s. Ayya Vaikundar and Narayana Guru were reformers
+      of the far south and Kerala, and Thayumanavar was an earlier Tamil poet-saint.
+
+  # style: statement
+  - id: 6a140000-3004-4000-8000-000000000011
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 2
+    stem: |
+      Consider the following statements:
+      1. Raja Ram Mohan Roy campaigned against sati.
+      2. The Arya Samaj was founded by Sir Syed Ahmad Khan.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is right. Statement 2 is wrong, because Dayananda Saraswati founded the Arya Samaj. Only
+      statement 1 holds.
+
+  # style: statement
+  - id: 6a140000-3004-4000-8000-000000000012
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 2
+    stem: |
+      Consider the following statements:
+      1. The Brahmo Samaj was founded in 1828.
+      2. The Prarthana Samaj was founded in Bombay in 1867.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both are right. The Brahmo Samaj dates to 1828 and the Prarthana Samaj to 1867 in Bombay.
+
+  # style: statement
+  - id: 6a140000-3004-4000-8000-000000000013
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 3
+    stem: |
+      Consider the following statements:
+      1. Sir Syed Ahmad Khan founded the Satyashodhak Samaj.
+      2. The Ramakrishna Mission was founded in 1897.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      Statement 1 is wrong, since Jyotiba Phule founded the Satyashodhak Samaj and Sir Syed led the
+      Aligarh movement. Statement 2 is right. Only statement 2 holds.
+
+  # style: statement
+  - id: 6a140000-3004-4000-8000-000000000014
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 3
+    stem: |
+      Consider the following statements:
+      1. The Vellore Mutiny broke out in 1806 over new dress rules.
+      2. The Vellore Mutiny was led by Veerapandiya Kattabomman.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is right, because the new turban and rules about caste marks angered the sepoys.
+      Statement 2 is wrong, since Kattabomman was hanged in 1799. Only statement 1 holds.
+
+  # style: statement
+  - id: 6a140000-3004-4000-8000-000000000015
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 4
+    stem: |
+      Consider the following statements:
+      1. Puli Thevar of Nerkattumseval resisted the Nawab of Arcot and the Company.
+      2. Kattabomman's fort stood at Sivagangai.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is right. Statement 2 is wrong, because Kattabomman's seat was Panchalankurichi, and
+      Sivagangai was the seat of the Marudu brothers. Only statement 1 holds.
+
+  # style: statement
+  - id: 6a140000-3004-4000-8000-000000000016
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 4
+    stem: |
+      Consider the following statements:
+      1. The Queen's Proclamation of 1858 followed the end of Company rule.
+      2. Bahadur Shah II was proclaimed leader of the Revolt at Delhi in 1857.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both are right. The Crown took over in 1858 and the Queen's Proclamation was issued then, and the
+      last Mughal emperor was proclaimed leader at Delhi.
+
+  # style: statement
+  - id: 6a140000-3004-4000-8000-000000000017
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 5
+    stem: |
+      Consider the following statements:
+      1. The Indigo revolt of 1859 to 1860 took place in Punjab.
+      2. Birsa Munda led the Santhal rebellion of 1855.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: d
+    explanation: >-
+      Statement 1 is wrong, since the Indigo revolt was in Bengal. Statement 2 is wrong, because Birsa
+      Munda led the Munda rising about 1899 to 1900. Neither holds.
+
+  # style: match the following
+  - id: 6a140000-3004-4000-8000-000000000018
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 3
+    stem: |
+      Match List I (reformer) with List II (organisation):
+      A. Raja Ram Mohan Roy - 1. Satyashodhak Samaj
+      B. Dayananda Saraswati - 2. Ramakrishna Mission
+      C. Swami Vivekananda - 3. Brahmo Samaj
+      D. Jyotiba Phule - 4. Arya Samaj
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-3, B-4, C-1, D-2" }
+      - { id: b, text: "A-4, B-3, C-2, D-1" }
+      - { id: c, text: "A-3, B-4, C-2, D-1" }
+      - { id: d, text: "A-3, B-2, C-4, D-1" }
+    correct: c
+    explanation: >-
+      Roy founded the Brahmo Samaj (A-3), Dayananda the Arya Samaj (B-4), Vivekananda the Ramakrishna
+      Mission (C-2) and Phule the Satyashodhak Samaj (D-1). The other codes swap the founders of the Arya
+      and Brahmo Samajes or of the Mission and the Satyashodhak Samaj.
+
+  # style: match the following
+  - id: 6a140000-3004-4000-8000-000000000019
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 4
+    stem: |
+      Match List I (leader) with List II (place or region):
+      A. Veerapandiya Kattabomman - 1. Kongu region
+      B. Marudu brothers - 2. Panchalankurichi
+      C. Dheeran Chinnamalai - 3. Sivagangai
+      D. Puli Thevar - 4. Nerkattumseval
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-2, B-3, C-1, D-4" }
+      - { id: b, text: "A-3, B-2, C-1, D-4" }
+      - { id: c, text: "A-2, B-3, C-4, D-1" }
+      - { id: d, text: "A-2, B-1, C-3, D-4" }
+    correct: a
+    explanation: >-
+      Kattabomman held Panchalankurichi (A-2), the Marudu brothers were of Sivagangai (B-3), Dheeran
+      Chinnamalai was of the Kongu region (C-1) and Puli Thevar of Nerkattumseval (D-4). The other codes
+      swap the first two places or the Kongu region.
+
+  # style: match the following
+  - id: 6a140000-3004-4000-8000-000000000020
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 5
+    stem: |
+      Match List I (revolt) with List II (region):
+      A. Santhal rebellion - 1. Bengal
+      B. Ulgulan of Birsa Munda - 2. Chotanagpur
+      C. Indigo revolt - 3. Madras Presidency
+      D. Vellore Mutiny - 4. Rajmahal region
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-4, B-2, C-1, D-3" }
+      - { id: b, text: "A-2, B-4, C-1, D-3" }
+      - { id: c, text: "A-4, B-1, C-2, D-3" }
+      - { id: d, text: "A-4, B-2, C-3, D-1" }
+    correct: a
+    explanation: >-
+      The Santhal rebellion was in the Rajmahal region (A-4), the Ulgulan in Chotanagpur (B-2), the Indigo
+      revolt in Bengal (C-1) and the Vellore Mutiny in the Madras Presidency (D-3). The other codes
+      confuse the two tribal regions or move the Indigo revolt.
+
+  # style: assertion and reason
+  - id: 6a140000-3004-4000-8000-000000000021
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 3
+    stem: |
+      Assertion (A): The Revolt of 1857 changed the form of British rule in India.
+      Reason (R): After the Revolt the Company was ended and the Crown took direct control in 1858.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      Both are true, and the second statement is the change described in the first, since power passed
+      from the Company to the Crown.
+
+  # style: assertion and reason
+  - id: 6a140000-3004-4000-8000-000000000022
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 4
+    stem: |
+      Assertion (A): Dayananda Saraswati founded the Brahmo Samaj.
+      Reason (R): He gave the call to go back to the Vedas.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: d
+    explanation: >-
+      The assertion is false, because Dayananda founded the Arya Samaj and the Brahmo Samaj was founded by
+      Raja Ram Mohan Roy. The reason is true, as the call to return to the Vedas is linked with Dayananda.
+
+  # style: assertion and reason
+  - id: 6a140000-3004-4000-8000-000000000023
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 5
+    stem: |
+      Assertion (A): Sir Syed Ahmad Khan promoted modern education among Muslims.
+      Reason (R): He founded the Brahmo Samaj.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: c
+    explanation: >-
+      The assertion is true, as he started the Muhammadan Anglo-Oriental College at Aligarh in 1875. The
+      reason is false, since the Brahmo Samaj was founded by Raja Ram Mohan Roy.
+
+  # style: application
+  - id: 6a140000-3004-4000-8000-000000000024
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 2
+    stem: "A reformer sends petitions to the Governor-General against widow burning and publishes journals to argue the case. A law follows in 1829. Who is the reformer?"
+    options:
+      - { id: a, text: "Ishwar Chandra Vidyasagar" }
+      - { id: b, text: "Dayananda Saraswati" }
+      - { id: c, text: "Jyotiba Phule" }
+      - { id: d, text: "Raja Ram Mohan Roy" }
+    correct: d
+    explanation: >-
+      Roy campaigned against sati and the regulation of 1829 followed. Vidyasagar's work led to the 1856
+      Act on widow remarriage, and the others worked on different causes.
+
+  # style: application
+  - id: 6a140000-3004-4000-8000-000000000025
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 3
+    stem: "Sepoys at Vellore Fort objected in 1806 to a new turban and a ban on caste marks and earrings. Which event followed?"
+    options:
+      - { id: a, text: "The Vellore Mutiny" }
+      - { id: b, text: "The Poligar war at Panchalankurichi" }
+      - { id: c, text: "The Revolt of 1857" }
+      - { id: d, text: "The Indigo revolt" }
+    correct: a
+    explanation: >-
+      The dress rules led to the Vellore Mutiny in July 1806. The Poligar war was a separate rising of
+      chieftains, and the other two events happened in other regions many years later.
+
+  # style: application
+  - id: 6a140000-3004-4000-8000-000000000026
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 4
+    stem: "A college opened at Aligarh in 1875 to combine modern science with Muslim learning. Who started it?"
+    options:
+      - { id: a, text: "Raja Ram Mohan Roy" }
+      - { id: b, text: "Dayananda Saraswati" }
+      - { id: c, text: "Sir Syed Ahmad Khan" }
+      - { id: d, text: "Swami Vivekananda" }
+    correct: c
+    explanation: >-
+      Sir Syed Ahmad Khan founded the Muhammadan Anglo-Oriental College. The other three led Hindu reform
+      or religious bodies.
+
+  # style: chronology
+  - id: 6a140000-3004-4000-8000-000000000027
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 3
+    stem: "Arrange in order of time, earliest first: 1. Revolt of 1857. 2. Vellore Mutiny. 3. Brahmo Samaj founded. 4. Arya Samaj founded."
+    options:
+      - { id: a, text: "2, 1, 3, 4" }
+      - { id: b, text: "3, 2, 1, 4" }
+      - { id: c, text: "2, 3, 1, 4" }
+      - { id: d, text: "2, 3, 4, 1" }
+    correct: c
+    explanation: >-
+      The dates are 1806, 1828, 1857 and 1875.
+
+  # style: chronology
+  - id: 6a140000-3004-4000-8000-000000000028
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 4
+    stem: "Arrange in order of time, earliest first: 1. Government of India Act 1858. 2. Satyashodhak Samaj founded. 3. Sati made illegal. 4. Hindu Widows' Remarriage Act."
+    options:
+      - { id: a, text: "3, 4, 1, 2" }
+      - { id: b, text: "3, 1, 4, 2" }
+      - { id: c, text: "4, 3, 1, 2" }
+      - { id: d, text: "3, 4, 2, 1" }
+    correct: a
+    explanation: >-
+      The dates are 1829, 1856, 1858 and 1873.
+
+  # style: odd one out
+  - id: 6a140000-3004-4000-8000-000000000029
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 2
+    stem: "Which of these was not a socio-religious reform organisation?"
+    options:
+      - { id: a, text: "Prarthana Samaj" }
+      - { id: b, text: "Arya Samaj" }
+      - { id: c, text: "Brahmo Samaj" }
+      - { id: d, text: "Swaraj Party" }
+    correct: d
+    explanation: >-
+      The Swaraj Party was a political group formed in the 1920s. The other three were reform societies of
+      the nineteenth century.
+
+  # style: odd one out
+  - id: 6a140000-3004-4000-8000-000000000030
+    topic_id: 7d717c5b-f66a-761c-8aa9-f80ee6f175a2
+    difficulty: 3
+    stem: "Which of these was not a rising in the Tamil country?"
+    options:
+      - { id: a, text: "Vellore Mutiny of 1806" }
+      - { id: b, text: "Santhal rebellion" }
+      - { id: c, text: "Rising of the Marudu brothers" }
+      - { id: d, text: "Kattabomman's war at Panchalankurichi" }
+    correct: b
+    explanation: >-
+      The Santhal rebellion of 1855 was in the Rajmahal region of eastern India. The other three took
+      place in the Tamil country.
+
+  # ---------------------------------------------------------------------------
+  # Topic 5: Indian National Congress
+  # ---------------------------------------------------------------------------
+
+  # style: direct
+  - id: 6a140000-3005-4000-8000-000000000001
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 1
+    stem: "Who is regarded as the helper behind the founding of the Indian National Congress in 1885?"
+    options:
+      - { id: a, text: "Lord Curzon" }
+      - { id: b, text: "A.O. Hume" }
+      - { id: c, text: "Gopal Krishna Gokhale" }
+      - { id: d, text: "Bal Gangadhar Tilak" }
+    correct: b
+    explanation: >-
+      A.O. Hume, a retired civil servant, helped bring the Congress into being. Curzon was a Viceroy who
+      partitioned Bengal, and Gokhale and Tilak were later leaders.
+
+  # style: direct
+  - id: 6a140000-3005-4000-8000-000000000002
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 1
+    stem: "Who presided over the first session of the Indian National Congress?"
+    options:
+      - { id: a, text: "Dadabhai Naoroji" }
+      - { id: b, text: "A.O. Hume" }
+      - { id: c, text: "Badruddin Tyabji" }
+      - { id: d, text: "W.C. Bonnerjee" }
+    correct: d
+    explanation: >-
+      Bonnerjee was the first president, at Bombay in 1885. Naoroji presided later, Hume was the general
+      secretary and Tyabji presided over the Madras session of 1887.
+
+  # style: direct
+  - id: 6a140000-3005-4000-8000-000000000003
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 1
+    stem: "In which year did the Jallianwala Bagh massacre take place?"
+    options:
+      - { id: a, text: "1919" }
+      - { id: b, text: "1905" }
+      - { id: c, text: "1917" }
+      - { id: d, text: "1930" }
+    correct: a
+    explanation: >-
+      General Dyer's troops fired on the crowd at Amritsar on 13 April 1919. The year 1905 is the
+      partition of Bengal, 1917 is Champaran and 1930 is the Dandi march.
+
+  # style: direct
+  - id: 6a140000-3005-4000-8000-000000000004
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 1
+    stem: "Who led the Dandi march of 1930?"
+    options:
+      - { id: a, text: "Jawaharlal Nehru" }
+      - { id: b, text: "Vallabhbhai Patel" }
+      - { id: c, text: "Mahatma Gandhi" }
+      - { id: d, text: "Subhas Chandra Bose" }
+    correct: c
+    explanation: >-
+      Gandhi led the march from Sabarmati to Dandi to break the salt law. The other three were major
+      leaders but did not lead this march.
+
+  # style: direct
+  - id: 6a140000-3005-4000-8000-000000000005
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 1
+    stem: "The Quit India resolution was passed at Bombay in which year?"
+    options:
+      - { id: a, text: "1920" }
+      - { id: b, text: "1930" }
+      - { id: c, text: "1942" }
+      - { id: d, text: "1946" }
+    correct: c
+    explanation: >-
+      The Quit India resolution was passed in Bombay in August 1942. The year 1920 is Non-Cooperation,
+      1930 is Civil Disobedience and 1946 is the Cabinet Mission.
+
+  # style: direct
+  - id: 6a140000-3005-4000-8000-000000000006
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 2
+    stem: "In which city was the first session of the Indian National Congress held in 1885?"
+    options:
+      - { id: a, text: "Bombay" }
+      - { id: b, text: "Calcutta" }
+      - { id: c, text: "Madras" }
+      - { id: d, text: "Allahabad" }
+    correct: a
+    explanation: >-
+      The first session met in Bombay in December 1885. Calcutta, Madras and Allahabad hosted later
+      sessions.
+
+  # style: direct
+  - id: 6a140000-3005-4000-8000-000000000007
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 2
+    stem: "Which Viceroy partitioned Bengal in 1905?"
+    options:
+      - { id: a, text: "Lord Minto" }
+      - { id: b, text: "Lord Hardinge" }
+      - { id: c, text: "Lord Ripon" }
+      - { id: d, text: "Lord Curzon" }
+    correct: d
+    explanation: >-
+      Lord Curzon carried out the partition, which led to the Swadeshi movement. Minto and Hardinge
+      followed him, and Ripon came earlier.
+
+  # style: direct
+  - id: 6a140000-3005-4000-8000-000000000008
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 2
+    stem: "At which session in 1929 did the Congress adopt the goal of purna swaraj?"
+    options:
+      - { id: a, text: "Nagpur" }
+      - { id: b, text: "Lahore" }
+      - { id: c, text: "Calcutta" }
+      - { id: d, text: "Karachi" }
+    correct: b
+    explanation: >-
+      The Lahore session under Jawaharlal Nehru declared purna swaraj. Karachi in 1931 passed a resolution
+      on fundamental rights.
+
+  # style: direct
+  - id: 6a140000-3005-4000-8000-000000000009
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 3
+    stem: "Gandhi signed the Poona Pact in 1932 with which leader?"
+    options:
+      - { id: a, text: "Muhammad Ali Jinnah" }
+      - { id: b, text: "B.R. Ambedkar" }
+      - { id: c, text: "Jawaharlal Nehru" }
+      - { id: d, text: "Bal Gangadhar Tilak" }
+    correct: b
+    explanation: >-
+      The Pact settled the representation of the depressed classes, ending the plan for separate
+      electorates. Jinnah and Nehru were not parties, and Tilak had died in 1920.
+
+  # style: direct
+  - id: 6a140000-3005-4000-8000-000000000010
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 3
+    stem: "Where was the Muslim League founded in 1906?"
+    options:
+      - { id: a, text: "Lahore" }
+      - { id: b, text: "Aligarh" }
+      - { id: c, text: "Lucknow" }
+      - { id: d, text: "Dhaka" }
+    correct: d
+    explanation: >-
+      The Muslim League was founded at Dhaka. Lucknow was the site of the 1916 pact, and Aligarh and
+      Lahore are linked with other events.
+
+  # style: statement
+  - id: 6a140000-3005-4000-8000-000000000011
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 2
+    stem: |
+      Consider the following statements:
+      1. The Indian National Congress was founded in 1885.
+      2. The first president of the Congress was Dadabhai Naoroji.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is right. Statement 2 is wrong, because W.C. Bonnerjee was the first president. Only
+      statement 1 holds.
+
+  # style: statement
+  - id: 6a140000-3005-4000-8000-000000000012
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 2
+    stem: |
+      Consider the following statements:
+      1. The Non-Cooperation Movement was launched in 1920.
+      2. Gandhi withdrew it after Chauri Chaura in 1922.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both are right. The movement began in 1920 and was withdrawn in February 1922 after violence at
+      Chauri Chaura.
+
+  # style: statement
+  - id: 6a140000-3005-4000-8000-000000000013
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 3
+    stem: |
+      Consider the following statements:
+      1. The Surat split of 1907 divided the moderates and the extremists.
+      2. The Lucknow Pact of 1916 was signed between the Congress and the Justice Party.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is right. Statement 2 is wrong, because the Lucknow Pact was signed between the Congress
+      and the Muslim League. Only statement 1 holds.
+
+  # style: statement
+  - id: 6a140000-3005-4000-8000-000000000014
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 3
+    stem: |
+      Consider the following statements:
+      1. The Simon Commission of 1927 had Indian members.
+      2. The Nehru Report of 1928 was a constitutional proposal for India.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      Statement 1 is wrong, since the Commission had only British members and was boycotted for that
+      reason. Statement 2 is right. Only statement 2 holds.
+
+  # style: statement
+  - id: 6a140000-3005-4000-8000-000000000015
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 4
+    stem: |
+      Consider the following statements:
+      1. Mahatma Gandhi presided over only one session of the Congress, at Belgaum in 1924.
+      2. Annie Besant was the first Indian woman president of the Congress.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is right. Statement 2 is wrong, because Annie Besant was the first woman president in
+      1917, but she was Irish-born. Sarojini Naidu was the first Indian woman president in 1925. Only
+      statement 1 holds.
+
+  # style: statement
+  - id: 6a140000-3005-4000-8000-000000000016
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 4
+    stem: |
+      Consider the following statements:
+      1. Gopal Krishna Gokhale led the extremist wing of the Congress.
+      2. Tilak, Lajpat Rai and Bipin Chandra Pal were the extremist leaders.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      Statement 1 is wrong, since Gokhale was a moderate. Statement 2 is right, as the three were called
+      Lal, Bal and Pal. Only statement 2 holds.
+
+  # style: statement
+  - id: 6a140000-3005-4000-8000-000000000017
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 5
+    stem: |
+      Consider the following statements:
+      1. The Cripps Mission of 1942 offered immediate independence.
+      2. The Cabinet Mission came to India in 1930.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: d
+    explanation: >-
+      Statement 1 is wrong, because the Mission offered post-war proposals that the Congress rejected.
+      Statement 2 is wrong, since the Cabinet Mission came in 1946. Neither holds.
+
+  # style: match the following
+  - id: 6a140000-3005-4000-8000-000000000018
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 3
+    stem: |
+      Match List I (event) with List II (year):
+      A. Surat split - 1. 1932
+      B. Lucknow Pact - 2. 1942
+      C. Poona Pact - 3. 1907
+      D. Quit India - 4. 1916
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-3, B-4, C-2, D-1" }
+      - { id: b, text: "A-3, B-4, C-1, D-2" }
+      - { id: c, text: "A-4, B-3, C-1, D-2" }
+      - { id: d, text: "A-3, B-1, C-4, D-2" }
+    correct: b
+    explanation: >-
+      The Surat split was in 1907 (A-3), the Lucknow Pact in 1916 (B-4), the Poona Pact in 1932 (C-1) and
+      Quit India in 1942 (D-2). The other codes swap the first two years or the last two.
+
+  # style: match the following
+  - id: 6a140000-3005-4000-8000-000000000019
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 4
+    stem: |
+      Match List I (leader) with List II (description):
+      A. Dadabhai Naoroji - 1. Home Rule League at Adyar
+      B. Bal Gangadhar Tilak - 2. Grand Old Man of India
+      C. Annie Besant - 3. First Indian woman president of the Congress
+      D. Sarojini Naidu - 4. Home Rule League at Poona
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-2, B-4, C-1, D-3" }
+      - { id: b, text: "A-4, B-2, C-1, D-3" }
+      - { id: c, text: "A-2, B-4, C-3, D-1" }
+      - { id: d, text: "A-2, B-1, C-4, D-3" }
+    correct: a
+    explanation: >-
+      Naoroji is called the Grand Old Man of India (A-2), Tilak started the Poona league (B-4), Besant the
+      Adyar league (C-1) and Sarojini Naidu was the first Indian woman president (D-3). The other codes
+      swap the two league founders or the two women.
+
+  # style: match the following
+  - id: 6a140000-3005-4000-8000-000000000020
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 5
+    stem: |
+      Match List I (session) with List II (landmark):
+      A. Lahore 1929 - 1. Fundamental rights resolution
+      B. Karachi 1931 - 2. Reunion of moderates and extremists
+      C. Haripura 1938 - 3. Purna swaraj
+      D. Lucknow 1916 - 4. Subhas Chandra Bose as president
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-3, B-2, C-4, D-1" }
+      - { id: b, text: "A-3, B-1, C-2, D-4" }
+      - { id: c, text: "A-3, B-1, C-4, D-2" }
+      - { id: d, text: "A-1, B-3, C-4, D-2" }
+    correct: c
+    explanation: >-
+      Lahore adopted purna swaraj (A-3), Karachi passed the fundamental rights resolution (B-1), Haripura
+      had Bose as president (C-4) and Lucknow reunited the two groups (D-2). The other codes confuse
+      Karachi with Lahore or Haripura with Lucknow.
+
+  # style: assertion and reason
+  - id: 6a140000-3005-4000-8000-000000000021
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 3
+    stem: |
+      Assertion (A): The Partition of Bengal in 1905 led to the Swadeshi movement.
+      Reason (R): Indians boycotted foreign goods and promoted Indian-made goods in protest.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      Both are true, and the boycott and promotion of Indian goods were the form the Swadeshi movement
+      took.
+
+  # style: assertion and reason
+  - id: 6a140000-3005-4000-8000-000000000022
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 4
+    stem: |
+      Assertion (A): The Non-Cooperation Movement was withdrawn in 1930.
+      Reason (R): Violence at Chauri Chaura in 1922 led Gandhi to stop it.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: d
+    explanation: >-
+      The assertion is false, because the withdrawal came in 1922. The reason is true, and it explains the
+      1922 date, not 1930.
+
+  # style: assertion and reason
+  - id: 6a140000-3005-4000-8000-000000000023
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 5
+    stem: |
+      Assertion (A): The Jallianwala Bagh massacre strengthened anti-British feeling across India.
+      Reason (R): It took place at Amritsar.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: b
+    explanation: >-
+      Both are true, but the place alone does not explain the national anger. The anger came from the
+      firing on an unarmed crowd and the harsh martial law that followed.
+
+  # style: application
+  - id: 6a140000-3005-4000-8000-000000000024
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 2
+    stem: "A leader sets out on 12 March 1930 with followers to make salt at the coast. Which movement began with this march?"
+    options:
+      - { id: a, text: "Civil Disobedience Movement" }
+      - { id: b, text: "Non-Cooperation Movement" }
+      - { id: c, text: "Quit India Movement" }
+      - { id: d, text: "Swadeshi Movement" }
+    correct: a
+    explanation: >-
+      The Dandi march began the Civil Disobedience Movement. Non-Cooperation was 1920 to 1922, Quit India
+      1942 and the Swadeshi movement followed the partition of Bengal in 1905.
+
+  # style: application
+  - id: 6a140000-3005-4000-8000-000000000025
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 3
+    stem: "A leader gives the call Do or Die in Bombay in 1942. Which movement is this?"
+    options:
+      - { id: a, text: "Dandi march" }
+      - { id: b, text: "Non-Cooperation Movement" }
+      - { id: c, text: "Quit India Movement" }
+      - { id: d, text: "Home Rule Movement" }
+    correct: c
+    explanation: >-
+      The call Do or Die belongs to the Quit India Movement. The other movements had different slogans and
+      dates.
+
+  # style: application
+  - id: 6a140000-3005-4000-8000-000000000026
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 4
+    stem: "In 1916 two leaders began Home Rule Leagues, one at Poona and the other at Adyar. Who were they?"
+    options:
+      - { id: a, text: "Gokhale and Naoroji" }
+      - { id: b, text: "Gandhi and Nehru" }
+      - { id: c, text: "Tilak and Annie Besant" }
+      - { id: d, text: "Lajpat Rai and Pal" }
+    correct: c
+    explanation: >-
+      Tilak's league was at Poona and Annie Besant's was at Adyar. Gokhale and Naoroji were moderates, and
+      the other pairs are not linked with these leagues.
+
+  # style: chronology
+  - id: 6a140000-3005-4000-8000-000000000027
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 3
+    stem: "Arrange in order of time, earliest first: 1. Dandi march. 2. Jallianwala Bagh. 3. Quit India. 4. Lucknow Pact."
+    options:
+      - { id: a, text: "4, 2, 1, 3" }
+      - { id: b, text: "2, 4, 1, 3" }
+      - { id: c, text: "4, 2, 3, 1" }
+      - { id: d, text: "4, 1, 2, 3" }
+    correct: a
+    explanation: >-
+      The dates are 1916, 1919, 1930 and 1942.
+
+  # style: chronology
+  - id: 6a140000-3005-4000-8000-000000000028
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 4
+    stem: "Arrange in order of time, earliest first: 1. Gandhi-Irwin Pact. 2. Poona Pact. 3. Simon Commission arrives. 4. Lahore session declares purna swaraj."
+    options:
+      - { id: a, text: "3, 1, 4, 2" }
+      - { id: b, text: "4, 3, 1, 2" }
+      - { id: c, text: "3, 4, 2, 1" }
+      - { id: d, text: "3, 4, 1, 2" }
+    correct: d
+    explanation: >-
+      The Simon Commission came in 1927, Lahore was in 1929, the Gandhi-Irwin Pact in 1931 and the Poona
+      Pact in 1932.
+
+  # style: odd one out
+  - id: 6a140000-3005-4000-8000-000000000029
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 2
+    stem: "Which of these was not a moderate leader of the Congress?"
+    options:
+      - { id: a, text: "Dadabhai Naoroji" }
+      - { id: b, text: "Bal Gangadhar Tilak" }
+      - { id: c, text: "Gopal Krishna Gokhale" }
+      - { id: d, text: "Pherozeshah Mehta" }
+    correct: b
+    explanation: >-
+      Tilak was an extremist leader. The other three were moderates.
+
+  # style: odd one out
+  - id: 6a140000-3005-4000-8000-000000000030
+    topic_id: 417bea63-9f9a-705f-8d43-4b33356b47dc
+    difficulty: 3
+    stem: "Which of these was not a national movement launched by Gandhi?"
+    options:
+      - { id: a, text: "Non-Cooperation Movement" }
+      - { id: b, text: "Swadeshi movement of 1905" }
+      - { id: c, text: "Civil Disobedience Movement" }
+      - { id: d, text: "Quit India Movement" }
+    correct: b
+    explanation: >-
+      The Swadeshi movement began in 1905 after the partition of Bengal, before Gandhi led national
+      movements. The other three were Gandhian movements.
+
+  # ---------------------------------------------------------------------------
+  # Topic 6: Emergence of leaders: Ambedkar, Bhagat Singh, Bharathiar, V.O. Chidambaranar, Pe
+  # ---------------------------------------------------------------------------
+
+  # style: direct
+  - id: 6a140000-3006-4000-8000-000000000001
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 1
+    stem: "Who chaired the Drafting Committee of the Constituent Assembly?"
+    options:
+      - { id: a, text: "Jawaharlal Nehru" }
+      - { id: b, text: "Rajendra Prasad" }
+      - { id: c, text: "Vallabhbhai Patel" }
+      - { id: d, text: "B.R. Ambedkar" }
+    correct: d
+    explanation: >-
+      Ambedkar chaired the Drafting Committee. Rajendra Prasad was president of the Constituent Assembly
+      itself, and Nehru and Patel were other leading members.
+
+  # style: direct
+  - id: 6a140000-3006-4000-8000-000000000002
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 1
+    stem: "Who was independent India's first Prime Minister?"
+    options:
+      - { id: a, text: "Jawaharlal Nehru" }
+      - { id: b, text: "Vallabhbhai Patel" }
+      - { id: c, text: "C. Rajagopalachari" }
+      - { id: d, text: "Maulana Abul Kalam Azad" }
+    correct: a
+    explanation: >-
+      Nehru took office as Prime Minister in 1947. Patel was Deputy Prime Minister, Rajaji was Governor-
+      General later and Azad was Education Minister.
+
+  # style: direct
+  - id: 6a140000-3006-4000-8000-000000000003
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 1
+    stem: "At which village was the poet Subramania Bharati born?"
+    options:
+      - { id: a, text: "Vadalur" }
+      - { id: b, text: "Kayatharu" }
+      - { id: c, text: "Ettayapuram" }
+      - { id: d, text: "Sivagangai" }
+    correct: c
+    explanation: >-
+      Bharathiar was born at Ettayapuram in 1882. Vadalur is linked with Vallalar, Kayatharu with
+      Kattabomman's hanging and Sivagangai with the Marudu brothers.
+
+  # style: direct
+  - id: 6a140000-3006-4000-8000-000000000004
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 1
+    stem: "Who started the Swadeshi Steam Navigation Company at Tuticorin?"
+    options:
+      - { id: a, text: "Bharathiar" }
+      - { id: b, text: "Periyar" }
+      - { id: c, text: "V.O. Chidambaranar" }
+      - { id: d, text: "C. Rajagopalachari" }
+    correct: c
+    explanation: >-
+      V.O. Chidambaranar launched it in 1906. Bharathiar was a poet, Periyar a social reformer and Rajaji
+      a Congress leader.
+
+  # style: direct
+  - id: 6a140000-3006-4000-8000-000000000005
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 1
+    stem: "Who wrote Gitanjali, which won the Nobel Prize in Literature in 1913?"
+    options:
+      - { id: a, text: "Rabindranath Tagore" }
+      - { id: b, text: "Subramania Bharati" }
+      - { id: c, text: "Muhammad Iqbal" }
+      - { id: d, text: "Bankim Chandra Chatterjee" }
+    correct: a
+    explanation: >-
+      Tagore won the Nobel Prize in 1913. Bharathiar wrote in Tamil, and the others wrote other works.
+
+  # style: direct
+  - id: 6a140000-3006-4000-8000-000000000006
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 2
+    stem: "In which year did Periyar begin the Self-Respect Movement?"
+    options:
+      - { id: a, text: "1916" }
+      - { id: b, text: "1938" }
+      - { id: c, text: "1944" }
+      - { id: d, text: "1925" }
+    correct: d
+    explanation: >-
+      Periyar started the Self-Respect Movement in 1925. The year 1916 is the Justice Party, 1938 the
+      anti-Hindi agitation and 1944 the Dravidar Kazhagam.
+
+  # style: direct
+  - id: 6a140000-3006-4000-8000-000000000007
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 2
+    stem: "Which school welfare measure is associated with Kamarajar as Chief Minister?"
+    options:
+      - { id: a, text: "Free laptops for students" }
+      - { id: b, text: "Free midday meals in schools" }
+      - { id: c, text: "Compulsory military training in schools" }
+      - { id: d, text: "A state lottery for schools" }
+    correct: b
+    explanation: >-
+      Kamarajar promoted midday meals to draw poor children to school. Free laptops came decades later,
+      and the other two options have no basis.
+
+  # style: direct
+  - id: 6a140000-3006-4000-8000-000000000008
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 2
+    stem: "Who was the last Governor-General of India?"
+    options:
+      - { id: a, text: "Lord Mountbatten" }
+      - { id: b, text: "C. Rajagopalachari" }
+      - { id: c, text: "Jawaharlal Nehru" }
+      - { id: d, text: "Rajendra Prasad" }
+    correct: b
+    explanation: >-
+      Rajaji held the post from 1948 to 1950. Mountbatten was the last Viceroy and the first Governor-
+      General of independent India. Nehru and Prasad never held the post.
+
+  # style: direct
+  - id: 6a140000-3006-4000-8000-000000000009
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 3
+    stem: "Which party did Subhas Chandra Bose form in 1939 after leaving the Congress presidency?"
+    options:
+      - { id: a, text: "Swaraj Party" }
+      - { id: b, text: "Hindustan Socialist Republican Association" }
+      - { id: c, text: "Justice Party" }
+      - { id: d, text: "Forward Bloc" }
+    correct: d
+    explanation: >-
+      Bose founded the Forward Bloc in 1939. The Swaraj Party came in 1923, the Hindustan Socialist
+      Republican Association was linked with Bhagat Singh and the Justice Party was a Madras body.
+
+  # style: direct
+  - id: 6a140000-3006-4000-8000-000000000010
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 3
+    stem: "Muthulakshmi Reddy is remembered as the first woman to:"
+    options:
+      - { id: a, text: "Be a member of a legislative council in India" }
+      - { id: b, text: "Preside over the Congress" }
+      - { id: c, text: "Become a Chief Minister" }
+      - { id: d, text: "Sit in the Constituent Assembly" }
+    correct: a
+    explanation: >-
+      She entered the Madras Legislative Council in 1927. She did not preside over the Congress or become
+      a Chief Minister.
+
+  # style: statement
+  - id: 6a140000-3006-4000-8000-000000000011
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 2
+    stem: |
+      Consider the following statements:
+      1. Gandhi led the Champaran satyagraha in 1917.
+      2. Bhagat Singh was hanged in 1931.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both are right. Champaran was Gandhi's first struggle in India in 1917, and Bhagat Singh was hanged
+      on 23 March 1931.
+
+  # style: statement
+  - id: 6a140000-3006-4000-8000-000000000012
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 2
+    stem: |
+      Consider the following statements:
+      1. Maulana Abul Kalam Azad became independent India's first Education Minister.
+      2. He founded the newspaper Swadesamitran.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is right. Statement 2 is wrong, because Azad edited Al-Hilal, and Swadesamitran was
+      linked with G. Subramania Iyer and Bharathiar. Only statement 1 holds.
+
+  # style: statement
+  - id: 6a140000-3006-4000-8000-000000000013
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 3
+    stem: |
+      Consider the following statements:
+      1. Subramania Bharati was born at Madurai.
+      2. He spent years in exile at Puducherry to escape arrest.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      Statement 1 is wrong, since he was born at Ettayapuram. Statement 2 is right. Only statement 2
+      holds.
+
+  # style: statement
+  - id: 6a140000-3006-4000-8000-000000000014
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 3
+    stem: |
+      Consider the following statements:
+      1. Tagore returned his knighthood after Jallianwala Bagh.
+      2. Tagore founded Visva-Bharati at Santiniketan.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both are right. He gave up the knighthood in protest in 1919 and founded Visva-Bharati at
+      Santiniketan.
+
+  # style: statement
+  - id: 6a140000-3006-4000-8000-000000000015
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 4
+    stem: |
+      Consider the following statements:
+      1. Rajaji led the Vedaranyam salt march in 1930.
+      2. Rajaji was the first Prime Minister of independent India.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is right. Statement 2 is wrong, because Nehru was the first Prime Minister. Rajaji was
+      Chief Minister of Madras and later Governor-General. Only statement 1 holds.
+
+  # style: statement
+  - id: 6a140000-3006-4000-8000-000000000016
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 4
+    stem: |
+      Consider the following statements:
+      1. V.O. Chidambaranar led the Vaikom Satyagraha.
+      2. Periyar took part in the Vaikom Satyagraha.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      Statement 1 is wrong. Vaikom is linked with Periyar, while VOC is known for shipping. Statement 2 is
+      right. Only statement 2 holds.
+
+  # style: statement
+  - id: 6a140000-3006-4000-8000-000000000017
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 5
+    stem: |
+      Consider the following statements:
+      1. Kamarajar was President of the Congress in 1947.
+      2. Bhagat Singh formed the Forward Bloc.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: d
+    explanation: >-
+      Statement 1 is wrong, since Kamarajar held the office from 1964 to 1967. Statement 2 is wrong,
+      because Bose formed the Forward Bloc. Neither holds.
+
+  # style: match the following
+  - id: 6a140000-3006-4000-8000-000000000018
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 3
+    stem: |
+      Match List I (leader) with List II (work or role):
+      A. Bharathiar - 1. Gitanjali
+      B. Tagore - 2. Swadeshi Steam Navigation Company
+      C. Nehru - 3. Panchali Sabatham
+      D. V.O. Chidambaranar - 4. The Discovery of India
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-3, B-1, C-4, D-2" }
+      - { id: b, text: "A-1, B-3, C-4, D-2" }
+      - { id: c, text: "A-3, B-1, C-2, D-4" }
+      - { id: d, text: "A-3, B-4, C-1, D-2" }
+    correct: a
+    explanation: >-
+      Bharathiar wrote Panchali Sabatham (A-3), Tagore wrote Gitanjali (B-1), Nehru wrote The Discovery of
+      India (C-4) and VOC started the shipping company (D-2). The other codes swap the two poets or the
+      two non-literary roles.
+
+  # style: match the following
+  - id: 6a140000-3006-4000-8000-000000000019
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 4
+    stem: |
+      Match List I (leader) with List II (movement or event):
+      A. Ambedkar - 1. Vedaranyam salt march
+      B. Periyar - 2. Vaikom Satyagraha
+      C. Rajaji - 3. Indian National Army
+      D. Bose - 4. Mahad Satyagraha
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-4, B-2, C-1, D-3" }
+      - { id: b, text: "A-2, B-4, C-1, D-3" }
+      - { id: c, text: "A-4, B-1, C-2, D-3" }
+      - { id: d, text: "A-4, B-2, C-3, D-1" }
+    correct: a
+    explanation: >-
+      Ambedkar led the Mahad Satyagraha (A-4), Periyar took part in Vaikom (B-2), Rajaji led the
+      Vedaranyam march (C-1) and Bose led the Indian National Army (D-3). The other codes swap the two
+      satyagrahas or move the march and the army.
+
+  # style: match the following
+  - id: 6a140000-3006-4000-8000-000000000020
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 5
+    stem: |
+      Match List I (person) with List II (connection):
+      A. Muthulakshmi Reddy - 1. Kamaraj Plan
+      B. Muvalur Ramamirtham - 2. Al-Hilal
+      C. Kamarajar - 3. Avvai Home
+      D. Maulana Azad - 4. Novel on the devadasi system
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-3, B-4, C-1, D-2" }
+      - { id: b, text: "A-4, B-3, C-1, D-2" }
+      - { id: c, text: "A-3, B-4, C-2, D-1" }
+      - { id: d, text: "A-3, B-1, C-4, D-2" }
+    correct: a
+    explanation: >-
+      Muthulakshmi Reddy founded the Avvai Home (A-3), Muvalur Ramamirtham wrote the novel on the devadasi
+      system (B-4), Kamarajar gave the Kamaraj Plan (C-1) and Azad edited Al-Hilal (D-2). The other codes
+      swap the two women reformers or the last two.
+
+  # style: assertion and reason
+  - id: 6a140000-3006-4000-8000-000000000021
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 3
+    stem: |
+      Assertion (A): Bhagat Singh is remembered as a revolutionary.
+      Reason (R): In 1929 he threw a bomb in the Central Legislative Assembly to protest against repressive laws.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      Both are true, and the Assembly action is the best known example of his revolutionary protest.
+
+  # style: assertion and reason
+  - id: 6a140000-3006-4000-8000-000000000022
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 4
+    stem: |
+      Assertion (A): V.O. Chidambaranar started a shipping company at Madras.
+      Reason (R): He aimed to challenge British shipping on the Tuticorin to Colombo route.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: d
+    explanation: >-
+      The assertion is false, because the company was based at Tuticorin. The reason is true, as the
+      company was set up to compete with British shipping on that route.
+
+  # style: assertion and reason
+  - id: 6a140000-3006-4000-8000-000000000023
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 5
+    stem: |
+      Assertion (A): Kamarajar is called the Kingmaker of Indian politics.
+      Reason (R): He was Chief Minister of Madras State from 1954 to 1963.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: b
+    explanation: >-
+      Both are true, but the term is explained by his role in choosing Congress leaders in the 1960s, not
+      merely by being Chief Minister.
+
+  # style: application
+  - id: 6a140000-3006-4000-8000-000000000024
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 2
+    stem: "In 1906 a Tamil patriot launched swadeshi ships on the Tuticorin to Colombo route to challenge British shipping. Who was he?"
+    options:
+      - { id: a, text: "Bharathiar" }
+      - { id: b, text: "C. Rajagopalachari" }
+      - { id: c, text: "V.O. Chidambaranar" }
+      - { id: d, text: "Kamarajar" }
+    correct: c
+    explanation: >-
+      VOC started the Swadeshi Steam Navigation Company. Bharathiar was a poet, and Rajaji and Kamarajar
+      were Congress leaders known for other work.
+
+  # style: application
+  - id: 6a140000-3006-4000-8000-000000000025
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 3
+    stem: "On 23 March 1931 three young revolutionaries were hanged at Lahore. Which three?"
+    options:
+      - { id: a, text: "Bhagat Singh, Chandrashekhar Azad and Ashfaqulla Khan" }
+      - { id: b, text: "Sukhdev, Rajguru and Bose" }
+      - { id: c, text: "Bhagat Singh, Sukhdev and Rajguru" }
+      - { id: d, text: "Bhagat Singh, Nehru and Lajpat Rai" }
+    correct: c
+    explanation: >-
+      Bhagat Singh, Sukhdev and Rajguru were hanged on that day. Azad died earlier in 1931 in Allahabad,
+      and the other names do not fit.
+
+  # style: application
+  - id: 6a140000-3006-4000-8000-000000000026
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 4
+    stem: "A woman doctor was the first to sit in a legislative council in India and later pressed for laws against devadasi dedication. Who was she?"
+    options:
+      - { id: a, text: "Muthulakshmi Reddy" }
+      - { id: b, text: "Annie Besant" }
+      - { id: c, text: "Sarojini Naidu" }
+      - { id: d, text: "Kasturba Gandhi" }
+    correct: a
+    explanation: >-
+      Muthulakshmi Reddy entered the Madras Legislative Council in 1927. Besant and Naidu were Congress
+      presidents, and Kasturba Gandhi was a freedom activist.
+
+  # style: chronology
+  - id: 6a140000-3006-4000-8000-000000000027
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 3
+    stem: "Arrange in order, earliest first: 1. Bhagat Singh is hanged. 2. Tagore wins the Nobel Prize. 3. Bharathiar dies. 4. Kamarajar becomes Chief Minister."
+    options:
+      - { id: a, text: "2, 1, 3, 4" }
+      - { id: b, text: "3, 2, 1, 4" }
+      - { id: c, text: "2, 3, 4, 1" }
+      - { id: d, text: "2, 3, 1, 4" }
+    correct: d
+    explanation: >-
+      The dates are 1913, 1921, 1931 and 1954.
+
+  # style: chronology
+  - id: 6a140000-3006-4000-8000-000000000028
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 4
+    stem: "Arrange in order, earliest first: 1. Kamaraj Plan. 2. Forward Bloc is founded. 3. Poona Pact. 4. Self-Respect Movement begins."
+    options:
+      - { id: a, text: "4, 2, 3, 1" }
+      - { id: b, text: "4, 3, 2, 1" }
+      - { id: c, text: "3, 4, 2, 1" }
+      - { id: d, text: "4, 3, 1, 2" }
+    correct: b
+    explanation: >-
+      The dates are 1925, 1932, 1939 and 1963.
+
+  # style: odd one out
+  - id: 6a140000-3006-4000-8000-000000000029
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 2
+    stem: "Which of these was not a Tamil Nadu leader?"
+    options:
+      - { id: a, text: "Periyar" }
+      - { id: b, text: "Bhagat Singh" }
+      - { id: c, text: "Kamarajar" }
+      - { id: d, text: "V.O. Chidambaranar" }
+    correct: b
+    explanation: >-
+      Bhagat Singh was a revolutionary from Punjab. The other three were Tamil leaders.
+
+  # style: odd one out
+  - id: 6a140000-3006-4000-8000-000000000030
+    topic_id: 9d72d80e-58ef-78fc-8999-d3806b1c5cba
+    difficulty: 3
+    stem: "Which of these was not associated with Rabindranath Tagore?"
+    options:
+      - { id: a, text: "Gitanjali" }
+      - { id: b, text: "Visva-Bharati" }
+      - { id: c, text: "Jana Gana Mana" }
+      - { id: d, text: "Swadeshi Steam Navigation Company" }
+    correct: d
+    explanation: >-
+      The shipping company was started by V.O. Chidambaranar. The other three are Tagore's work.
+
+  # ---------------------------------------------------------------------------
+  # Topic 7: Different modes of agitation in Tamil Nadu and movements
+  # ---------------------------------------------------------------------------
+
+  # style: direct
+  - id: 6a140000-3007-4000-8000-000000000001
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 1
+    stem: "Which Tamil patriot, with Subramania Siva, backed the workers of the Coral Mills strike at Tuticorin in 1908?"
+    options:
+      - { id: a, text: "V.O. Chidambaranar" }
+      - { id: b, text: "C. Rajagopalachari" }
+      - { id: c, text: "Periyar" }
+      - { id: d, text: "Kamarajar" }
+    correct: a
+    explanation: >-
+      VOC supported the strike and was arrested in March 1908. Rajaji, Periyar and Kamarajar are linked
+      with other events.
+
+  # style: direct
+  - id: 6a140000-3007-4000-8000-000000000002
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 1
+    stem: "Who led the Vedaranyam salt march of 1930?"
+    options:
+      - { id: a, text: "Periyar" }
+      - { id: b, text: "Kamarajar" }
+      - { id: c, text: "C. Rajagopalachari" }
+      - { id: d, text: "Bharathiar" }
+    correct: c
+    explanation: >-
+      Rajaji led the march from Tiruchirappalli to Vedaranyam. Bharathiar had died in 1921, and Periyar
+      and Kamarajar did not lead this march.
+
+  # style: direct
+  - id: 6a140000-3007-4000-8000-000000000003
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 1
+    stem: "In which year did Gandhi adopt the loincloth at Madurai?"
+    options:
+      - { id: a, text: "1917" }
+      - { id: b, text: "1930" }
+      - { id: c, text: "1921" }
+      - { id: d, text: "1942" }
+    correct: c
+    explanation: >-
+      He adopted it on 22 September 1921 during his tour. The year 1917 is Champaran, 1930 is Dandi and
+      1942 is Quit India.
+
+  # style: direct
+  - id: 6a140000-3007-4000-8000-000000000004
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 1
+    stem: "The Vaikom Satyagraha of 1924 took place in which princely state?"
+    options:
+      - { id: a, text: "Travancore" }
+      - { id: b, text: "Mysore" }
+      - { id: c, text: "Hyderabad" }
+      - { id: d, text: "Baroda" }
+    correct: a
+    explanation: >-
+      Vaikom was in Travancore, now in Kerala. The other states had different histories.
+
+  # style: direct
+  - id: 6a140000-3007-4000-8000-000000000005
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 1
+    stem: "The Madras Presidency agitation of 1937 to 1939 was against:"
+    options:
+      - { id: a, text: "The salt tax" }
+      - { id: b, text: "The partition of Bengal" }
+      - { id: c, text: "The Rowlatt Act" }
+      - { id: d, text: "Compulsory teaching of Hindi in schools" }
+    correct: d
+    explanation: >-
+      The agitation was a response to the order making Hindi compulsory in some schools. The salt tax, the
+      partition and the Rowlatt Act belong to other events.
+
+  # style: direct
+  - id: 6a140000-3007-4000-8000-000000000006
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 2
+    stem: "Who shot the Collector of Tirunelveli, Robert Ashe, at Maniyachi in 1911?"
+    options:
+      - { id: a, text: "Subramania Siva" }
+      - { id: b, text: "Vanchinathan" }
+      - { id: c, text: "Veerapandiya Kattabomman" }
+      - { id: d, text: "Marudu Pandiyar" }
+    correct: b
+    explanation: >-
+      Vanchinathan shot Ashe and then took his own life. Siva was a nationalist orator, and Kattabomman
+      and Marudu Pandiyar fought in the Poligar wars a century earlier.
+
+  # style: direct
+  - id: 6a140000-3007-4000-8000-000000000007
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 2
+    stem: "In which year was the Madras Mahajana Sabha founded?"
+    options:
+      - { id: a, text: "1857" }
+      - { id: b, text: "1884" }
+      - { id: c, text: "1885" }
+      - { id: d, text: "1916" }
+    correct: b
+    explanation: >-
+      The Madras Mahajana Sabha was formed in 1884, a year before the Congress. The year 1857 is the
+      Revolt and 1916 is the Justice Party.
+
+  # style: direct
+  - id: 6a140000-3007-4000-8000-000000000008
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 2
+    stem: "The Justice Party, formed in 1916, was originally called the:"
+    options:
+      - { id: a, text: "Madras Mahajana Sabha" }
+      - { id: b, text: "Dravidar Kazhagam" }
+      - { id: c, text: "Swaraj Party" }
+      - { id: d, text: "South Indian Liberal Federation" }
+    correct: d
+    explanation: >-
+      The Justice Party was the popular name of the South Indian Liberal Federation. The Dravidar Kazhagam
+      came in 1944 and the Swaraj Party in 1923.
+
+  # style: direct
+  - id: 6a140000-3007-4000-8000-000000000009
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 3
+    stem: "Who led the Dalits' entry into the Meenakshi temple at Madurai in July 1939?"
+    options:
+      - { id: a, text: "A. Vaidyanatha Iyer" }
+      - { id: b, text: "Periyar" }
+      - { id: c, text: "Kamarajar" }
+      - { id: d, text: "V.O. Chidambaranar" }
+    correct: a
+    explanation: >-
+      Vaidyanatha Iyer led the entry. Periyar worked in other temple entry campaigns, and VOC had died in
+      1936.
+
+  # style: direct
+  - id: 6a140000-3007-4000-8000-000000000010
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 3
+    stem: "Which Madras union was formed in 1918 under B.P. Wadia?"
+    options:
+      - { id: a, text: "All India Trade Union Congress" }
+      - { id: b, text: "Servants of India Society" }
+      - { id: c, text: "Madras Labour Union" }
+      - { id: d, text: "Madras Mahajana Sabha" }
+    correct: c
+    explanation: >-
+      The Madras Labour Union was an early modern trade union in India. The AITUC was founded in 1920 as a
+      national body.
+
+  # style: statement
+  - id: 6a140000-3007-4000-8000-000000000011
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 2
+    stem: |
+      Consider the following statements:
+      1. Rajaji led the Vedaranyam salt march in 1930.
+      2. The march began at Tiruchirappalli.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both are right. The march began at Tiruchirappalli in April 1930 and ended at Vedaranyam on the
+      coast.
+
+  # style: statement
+  - id: 6a140000-3007-4000-8000-000000000012
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 2
+    stem: |
+      Consider the following statements:
+      1. Vanchinathan shot Collector Ashe in 1911.
+      2. The shooting took place at Madurai.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: a
+    explanation: >-
+      Statement 1 is right. Statement 2 is wrong, because it took place at Maniyachi railway junction.
+      Only statement 1 holds.
+
+  # style: statement
+  - id: 6a140000-3007-4000-8000-000000000013
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 3
+    stem: |
+      Consider the following statements:
+      1. Gandhi adopted the loincloth at Bombay in 1921.
+      2. The Neill Statue Satyagraha took place in Madras.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      Statement 1 is wrong, since he adopted it at Madurai. Statement 2 is right, as the 1927 satyagraha
+      was at Madras. Only statement 2 holds.
+
+  # style: statement
+  - id: 6a140000-3007-4000-8000-000000000014
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 3
+    stem: |
+      Consider the following statements:
+      1. The anti-Hindi agitation of 1937 followed a decision of the Madras ministry led by Rajaji.
+      2. Natarajan and Thalamuthu died in jail during the agitation.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: c
+    explanation: >-
+      Both are right. The order on compulsory Hindi came under the Congress ministry, and the two
+      protesters died in prison.
+
+  # style: statement
+  - id: 6a140000-3007-4000-8000-000000000015
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 4
+    stem: |
+      Consider the following statements:
+      1. The Justice Party strongly supported the Non-Cooperation Movement of 1920.
+      2. The Justice Party was formed in 1916.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      Statement 1 is wrong, since the party took a different line from the Congress and did not support
+      the boycott of the elections. Statement 2 is right. Only statement 2 holds.
+
+  # style: statement
+  - id: 6a140000-3007-4000-8000-000000000016
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 4
+    stem: |
+      Consider the following statements:
+      1. The Coral Mills strike took place at Madurai.
+      2. The arrest of V.O. Chidambaranar in 1908 led to unrest at Tirunelveli and Tuticorin.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      Statement 1 is wrong, because the strike was at Tuticorin. Statement 2 is right. Only statement 2
+      holds.
+
+  # style: statement
+  - id: 6a140000-3007-4000-8000-000000000017
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 5
+    stem: |
+      Consider the following statements:
+      1. The Temple Entry law of 1939 was passed by a ministry headed by Kamarajar.
+      2. The Vaikom Satyagraha took place in the Madras Presidency.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: d
+    explanation: >-
+      Statement 1 is wrong, since the ministry was headed by Rajaji. Statement 2 is wrong, because Vaikom
+      was in Travancore. Neither holds.
+
+  # style: match the following
+  - id: 6a140000-3007-4000-8000-000000000018
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 3
+    stem: |
+      Match List I (leader) with List II (event):
+      A. Rajaji - 1. Coral Mills strike
+      B. Vanchinathan - 2. Vaikom Satyagraha
+      C. V.O. Chidambaranar - 3. Vedaranyam march
+      D. Periyar - 4. Shooting of Collector Ashe
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-3, B-4, C-1, D-2" }
+      - { id: b, text: "A-3, B-1, C-4, D-2" }
+      - { id: c, text: "A-1, B-4, C-3, D-2" }
+      - { id: d, text: "A-3, B-4, C-2, D-1" }
+    correct: a
+    explanation: >-
+      Rajaji led the Vedaranyam march (A-3), Vanchinathan shot Ashe (B-4), VOC backed the Coral Mills
+      strike (C-1) and Periyar took part in Vaikom (D-2). The other codes swap the revolutionary act with
+      the strike or the two satyagrahas.
+
+  # style: match the following
+  - id: 6a140000-3007-4000-8000-000000000019
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 4
+    stem: |
+      Match List I (event) with List II (year):
+      A. Vaikom Satyagraha - 1. 1921
+      B. Gandhi's loincloth at Madurai - 2. 1939
+      C. Vedaranyam march - 3. 1924
+      D. Madurai temple entry - 4. 1930
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-3, B-1, C-4, D-2" }
+      - { id: b, text: "A-1, B-3, C-4, D-2" }
+      - { id: c, text: "A-3, B-1, C-2, D-4" }
+      - { id: d, text: "A-3, B-4, C-1, D-2" }
+    correct: a
+    explanation: >-
+      Vaikom began in 1924 (A-3), the loincloth was adopted in 1921 (B-1), the Vedaranyam march was in
+      1930 (C-4) and the temple entry in 1939 (D-2). The other codes swap the first two years or the last
+      two.
+
+  # style: match the following
+  - id: 6a140000-3007-4000-8000-000000000020
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 5
+    stem: |
+      Match List I (body or paper) with List II (year):
+      A. Madras Mahajana Sabha - 1. 1916
+      B. The Hindu - 2. 1884
+      C. Justice Party - 3. 1918
+      D. Madras Labour Union - 4. 1878
+      Choose the correct code.
+    options:
+      - { id: a, text: "A-2, B-4, C-1, D-3" }
+      - { id: b, text: "A-4, B-2, C-1, D-3" }
+      - { id: c, text: "A-2, B-4, C-3, D-1" }
+      - { id: d, text: "A-1, B-4, C-2, D-3" }
+    correct: a
+    explanation: >-
+      The Madras Mahajana Sabha is 1884 (A-2), The Hindu 1878 (B-4), the Justice Party 1916 (C-1) and the
+      Madras Labour Union 1918 (D-3). The other codes swap the Sabha with the newspaper or the party with
+      the union.
+
+  # style: assertion and reason
+  - id: 6a140000-3007-4000-8000-000000000021
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 3
+    stem: |
+      Assertion (A): The Salt Satyagraha in Tamil Nadu was held at Vedaranyam.
+      Reason (R): It was Rajaji's march in support of Gandhi's Dandi march.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: a
+    explanation: >-
+      Both are true, and the second explains the first, since the Vedaranyam march was the Tamil Nadu
+      counterpart of Dandi.
+
+  # style: assertion and reason
+  - id: 6a140000-3007-4000-8000-000000000022
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 4
+    stem: |
+      Assertion (A): The anti-Hindi agitation of 1937 to 1939 arose after Hindi was made compulsory in some schools.
+      Reason (R): Periyar and other leaders opposed the order and two protesters died in jail.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: b
+    explanation: >-
+      Both are true, but the second describes the response and not the cause. The cause was the order, so
+      the second statement does not explain the first.
+
+  # style: assertion and reason
+  - id: 6a140000-3007-4000-8000-000000000023
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 5
+    stem: |
+      Assertion (A): Gandhi adopted the loincloth at Dandi in 1930.
+      Reason (R): He took it to identify with the poor.
+      Choose the correct answer.
+    options:
+      - { id: a, text: "Both A and R are true, and R is the correct explanation of A" }
+      - { id: b, text: "Both A and R are true, but R is not the correct explanation of A" }
+      - { id: c, text: "A is true, but R is false" }
+      - { id: d, text: "A is false, but R is true" }
+    correct: d
+    explanation: >-
+      The assertion is false, because he adopted it at Madurai in 1921. The reason is true, since the
+      dress was meant to show solidarity with the poor.
+
+  # style: application
+  - id: 6a140000-3007-4000-8000-000000000024
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 2
+    stem: "A leader marches in April 1930 from Tiruchirappalli to the Thanjavur coast to break the salt law. Who is he?"
+    options:
+      - { id: a, text: "Kamarajar" }
+      - { id: b, text: "Periyar" }
+      - { id: c, text: "C. Rajagopalachari" }
+      - { id: d, text: "V.O. Chidambaranar" }
+    correct: c
+    explanation: >-
+      Rajaji led the Vedaranyam march. Kamarajar and Periyar were active in other campaigns, and VOC's
+      main action was the shipping company and strike earlier.
+
+  # style: application
+  - id: 6a140000-3007-4000-8000-000000000025
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 3
+    stem: "A young man shoots the Collector of Tirunelveli at Maniyachi junction in 1911 and then takes his own life. Which mode of agitation does this show?"
+    options:
+      - { id: a, text: "Revolutionary violence" }
+      - { id: b, text: "Petition to the government" }
+      - { id: c, text: "Boycott of foreign cloth" }
+      - { id: d, text: "Satyagraha" }
+    correct: a
+    explanation: >-
+      This was an act of individual violence by a small group, unlike the mass non-violent methods of the
+      Congress. A petition, a boycott and a satyagraha are all non-violent.
+
+  # style: application
+  - id: 6a140000-3007-4000-8000-000000000026
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 4
+    stem: "Workers strike at a mill in Tuticorin in 1908 and their leaders are arrested, followed by riots in Tirunelveli. Which leaders were involved?"
+    options:
+      - { id: a, text: "Rajaji and Kamarajar" }
+      - { id: b, text: "Periyar and Vanchinathan" }
+      - { id: c, text: "Bharathiar and Tagore" }
+      - { id: d, text: "V.O. Chidambaranar and Subramania Siva" }
+    correct: d
+    explanation: >-
+      VOC and Subramania Siva backed the Coral Mills workers and were arrested. The other pairs are not
+      connected with the strike.
+
+  # style: chronology
+  - id: 6a140000-3007-4000-8000-000000000027
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 3
+    stem: "Arrange in order, earliest first: 1. Vedaranyam march. 2. Vaikom Satyagraha. 3. Coral Mills strike. 4. Anti-Hindi agitation."
+    options:
+      - { id: a, text: "2, 3, 1, 4" }
+      - { id: b, text: "3, 2, 1, 4" }
+      - { id: c, text: "3, 1, 2, 4" }
+      - { id: d, text: "3, 2, 4, 1" }
+    correct: b
+    explanation: >-
+      The dates are 1908, 1924, 1930 and 1937 to 1939.
+
+  # style: chronology
+  - id: 6a140000-3007-4000-8000-000000000028
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 4
+    stem: "Arrange in order, earliest first: 1. Madurai temple entry. 2. Madras Labour Union formed. 3. Gandhi adopts the loincloth at Madurai. 4. Vanchinathan shoots Ashe."
+    options:
+      - { id: a, text: "2, 4, 3, 1" }
+      - { id: b, text: "4, 2, 3, 1" }
+      - { id: c, text: "4, 3, 2, 1" }
+      - { id: d, text: "4, 2, 1, 3" }
+    correct: b
+    explanation: >-
+      The dates are 1911, 1918, 1921 and 1939.
+
+  # style: odd one out
+  - id: 6a140000-3007-4000-8000-000000000029
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 2
+    stem: "Which of these was not an agitation linked with Tamil Nadu?"
+    options:
+      - { id: a, text: "Vedaranyam salt march" }
+      - { id: b, text: "Tuticorin Coral Mills strike" }
+      - { id: c, text: "Anti-Hindi agitation of 1937 to 1939" }
+      - { id: d, text: "Champaran Satyagraha" }
+    correct: d
+    explanation: >-
+      Champaran was in Bihar in 1917. The other three took place in Tamil Nadu.
+
+  # style: odd one out
+  - id: 6a140000-3007-4000-8000-000000000030
+    topic_id: a893e028-df78-70de-8482-6da5e1ebd466
+    difficulty: 3
+    stem: "Which of these is not a non-violent mode of agitation?"
+    options:
+      - { id: a, text: "Assassination of an official" }
+      - { id: b, text: "Boycott of foreign goods" }
+      - { id: c, text: "Salt satyagraha" }
+      - { id: d, text: "Civil disobedience" }
+    correct: a
+    explanation: >-
+      Assassination is an act of violence. Boycott, satyagraha and civil disobedience are non-violent.
+

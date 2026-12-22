@@ -1,0 +1,131 @@
+# Builds the Flutter web targets and publishes each build to its own deploy branch. A Vercel project per branch
+# serves the files as a static site, so no Vercel token lives in GitHub.
+#   deploy/desk -> Desk (staff only, apps/desk)
+#   deploy/app  -> aspirant web app ("try it" path, apps/mobile web target)
+# The API URL comes from the repository variable API_BASE_URL (same one the APK uses).
+name: web-deploy
+
+on:
+  push:
+    branches: [main]
+    paths: ["apps/desk/**", "apps/mobile/**", "dart/**", ".github/workflows/web-deploy.yml"]
+  workflow_dispatch:
+
+concurrency:
+  group: web-deploy
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { target: desk, dir: apps/desk, branch: deploy/desk }
+          - { target: app, dir: apps/mobile, branch: deploy/app }
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with: { lfs: false }
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+        with: { channel: stable, cache: true }
+
+
+      - name: Build
+        working-directory: ${{ matrix.dir }}
+        env:
+          API_BASE_URL: ${{ vars.API_BASE_URL }}
+          GOOGLE_WEB_CLIENT_ID: ${{ vars.GOOGLE_WEB_CLIENT_ID }}
+          ANDROID_CERT_SHA256: ${{ vars.ANDROID_CERT_SHA256 }}
+        run: |
+          test -n "$API_BASE_URL" || { echo "Set the repository variable API_BASE_URL first"; exit 1; }
+          # Passkeys: write .well-known/assetlinks.json from the signing fingerprint (placeholder if unset).
+          (cd "$GITHUB_WORKSPACE" && node tools/write-assetlinks.mjs)
+          flutter pub get
+          flutter build web --release --no-web-resources-cdn --dart-define=API_BASE_URL="$API_BASE_URL" --dart-define=GOOGLE_WEB_CLIENT_ID="$GOOGLE_WEB_CLIENT_ID"
+
+      - name: Write vercel.json (SPA rewrites + security headers)
+        env:
+          API_BASE_URL: ${{ vars.API_BASE_URL }}
+          DEPLOY_BRANCH: ${{ matrix.branch }}
+          TARGET: ${{ matrix.target }}
+        run: |
+          cat > "$RUNNER_TEMP/write-vercel.js" <<'JS'
+            const api = process.env.API_BASE_URL;
+            // Razorpay Checkout (plan v2 Phase 1): its script, its payment frames and its API.
+            const rzp = "https://checkout.razorpay.com https://api.razorpay.com";
+            // Hosts the app really loads from: question and post pictures (Cloudinary), content packs (cdn.heymey.app) and
+            // signed Supabase Storage links for packs and uploads. On the web every one of these is a fetch, so a host
+            // missing here makes the app say "offline". Avatars are bundled, so DiceBear is not needed.
+            const media = "https://cdn.heymey.app https://res.cloudinary.com https://*.supabase.co";
+            const q = "'";
+            const isDesk = process.env.TARGET === "desk";
+            // Desk is staff-only: no Razorpay, no Google. Only its own files, the API and the font host.
+            const deskCsp = [`default-src ${q}self${q}`, `script-src ${q}self${q} ${q}wasm-unsafe-eval${q}`,
+              `style-src ${q}self${q} ${q}unsafe-inline${q}`, `img-src ${q}self${q} data: blob:`, "frame-src 'none'",
+              `font-src ${q}self${q} data: https://fonts.gstatic.com`, `connect-src ${q}self${q} ${api} https://fonts.gstatic.com`,
+              `worker-src ${q}self${q} blob:`, `object-src ${q}none${q}`, `base-uri ${q}self${q}`,
+              `form-action ${q}self${q}`, `frame-ancestors ${q}none${q}`].join("; ");
+            const appCsp = ["default-src 'self'", `script-src 'self' 'wasm-unsafe-eval' https://checkout.razorpay.com https://accounts.google.com/gsi/client`,
+              "style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style", `img-src 'self' data: blob: ${media} https://cdn.razorpay.com https://*.googleusercontent.com`,
+              `frame-src ${rzp} https://accounts.google.com/gsi/`,
+              "font-src 'self' data: https://fonts.gstatic.com", `connect-src 'self' ${api} ${media} https://fonts.gstatic.com ${rzp} https://lumberjack.razorpay.com https://accounts.google.com/gsi/`,
+              "worker-src 'self' blob:", "object-src 'none'", "base-uri 'self'",
+              "frame-ancestors 'none'"].join("; ");
+            const csp = isDesk ? deskCsp : appCsp;
+            const permissions = isDesk ? "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+              : "camera=(self), microphone=(self), geolocation=(), payment=(self), usb=()";
+            const cfg = {
+              // Only this deploy branch builds in its Vercel project (Hobby allows 100 deployments a day).
+              git: { deploymentEnabled: { "**": false, [process.env.DEPLOY_BRANCH]: true } },
+              cleanUrls: true,
+              rewrites: [{ source: "/(.*)", destination: "/index.html" }],
+              headers: [
+                { source: "/(.*)", headers: [
+                  { key: "Content-Security-Policy", value: csp },
+                  { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains" },
+                  { key: "Permissions-Policy", value: permissions },
+                  { key: "X-Content-Type-Options", value: "nosniff" },
+                  { key: "X-Frame-Options", value: "DENY" },
+                  { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" } ] },
+                // Pictures and fonts change rarely: browsers keep them an hour, then refresh in the background.
+                // The no-cache rules below come later, so they win for the files that must always be fresh.
+                { source: "/(assets|icons|desktop)/:file*",
+                  headers: [{ key: "Cache-Control", value: "public, max-age=3600, stale-while-revalidate=86400" }] },
+                { source: "/(index.html|flutter_service_worker.js|flutter_bootstrap.js|version.json|main.dart.js|manifest.json|favicon.png)",
+                  headers: [{ key: "Cache-Control", value: "no-cache" }] },
+                { source: "/desktop/desktop.js",
+                  headers: [{ key: "Cache-Control", value: "no-cache" }] },
+                { source: "/assets/(AssetManifest.*|FontManifest.json|NOTICES)",
+                  headers: [{ key: "Cache-Control", value: "no-cache" }] } ] };
+            require("fs").writeFileSync(process.argv[2], JSON.stringify(cfg, null, 2));
+          JS
+          node "$RUNNER_TEMP/write-vercel.js" "${{ matrix.dir }}/build/web/vercel.json"
+
+      - name: Publish to ${{ matrix.branch }}
+        env:
+          BRANCH: ${{ matrix.branch }}
+          SRC: ${{ matrix.dir }}/build/web
+        run: |
+          out="$RUNNER_TEMP/site"
+          git config user.name "heymey-bot"
+          git config user.email "actions@users.noreply.github.com"
+          if git ls-remote --exit-code origin "refs/heads/$BRANCH" >/dev/null; then
+            git fetch --depth 1 origin "$BRANCH"
+            git worktree add "$out" FETCH_HEAD
+            git -C "$out" checkout -B "$BRANCH"
+          else
+            git worktree add --detach "$out"
+            git -C "$out" checkout --orphan "$BRANCH"
+          fi
+          git -C "$out" rm -rq --ignore-unmatch . || true
+          find "$out" -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -r "$SRC"/. "$out"/
+          git -C "$out" add -A
+          git -C "$out" commit -qm "deploy ${{ matrix.target }} from ${GITHUB_SHA::7}" || { echo "no changes"; exit 0; }
+          git -C "$out" push origin "$BRANCH"
+          echo "Published ${{ matrix.target }} to branch $BRANCH" >> "$GITHUB_STEP_SUMMARY"

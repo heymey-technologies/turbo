@@ -1,0 +1,37 @@
+# Official paper and syllabus index pages that the watcher (python -m app.cli watch) fetches once a day.
+# Allowed sources only (CLAUDE.md section 6): exam bodies' own sites. Every URL here is a page whose links the
+# crawler or a reviewer reads; the watcher hashes the list of document links on the page (not the page chrome),
+# so a new paper, answer key or syllabus file shows up as one change and cosmetic edits do not.
+#
+# Fields
+#   id                 unique key; the watcher keeps its state under Setting key papers.watch.<id>
+#   exams              catalogue exam codes the page feeds
+#   source             name of the crawler source in app/registry.py (a change queues that source first), or "" for a
+#                      syllabus or notice page that only raises a Desk notice
+#   url                https only, host must belong to an exam body
+#   kind               papers | keys | syllabus | notices
+#   rate_limit_seconds seconds between two requests to this host (1 or more; robots.txt is always read first)
+#   last_seen_hash     baseline written by `watch --write-baseline`; the live value is in Setting (the file is a seed)
+#
+# Pages that refuse crawlers (upsc.gov.in answers 403, neet.nta.nic.in and jeemain.nta.nic.in answer 403) are NOT listed
+# and are never contacted; see content/syllabus/MISSING.md.
+version: 1
+pages:
+  - {id: icai-question-papers, exams: [ca-foundation, ca-inter, ca-final], source: icai, url: "https://www.icai.org/post/question-papers", kind: papers, rate_limit_seconds: 2, last_seen_hash: null}
+  - {id: icai-bos-suggested-answers, exams: [ca-foundation, ca-inter, ca-final], source: icai, url: "https://boslive.icai.org/education_content.php?p=Suggested%20Answers", kind: keys, rate_limit_seconds: 2, last_seen_hash: null}
+  - {id: icai-bos-question-papers, exams: [ca-foundation, ca-inter, ca-final], source: icai, url: "https://boslive.icai.org/education_content.php?p=Question%20Papers%20New%20Scheme", kind: papers, rate_limit_seconds: 2, last_seen_hash: null}
+  - {id: icai-syllabus-final, exams: [ca-final], source: "", url: "https://www.icai.org/post/syllabus-nset-final", kind: syllabus, rate_limit_seconds: 2, last_seen_hash: null}
+  - {id: icai-syllabus-inter, exams: [ca-inter], source: "", url: "https://www.icai.org/post/syllabus-nset-intermediate", kind: syllabus, rate_limit_seconds: 2, last_seen_hash: null}
+  - {id: icai-syllabus-foundation, exams: [ca-foundation], source: "", url: "https://www.icai.org/post/syllabus-nset-fnd", kind: syllabus, rate_limit_seconds: 2, last_seen_hash: null}
+  - {id: icsi-cseet-academics, exams: [cs-foundation], source: "", url: "https://www.icsi.edu/cseet-academics", kind: syllabus, rate_limit_seconds: 2, last_seen_hash: null}
+  - {id: tnpsc-previous-questions, exams: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4], source: tnpsc, url: "https://www.tnpsc.gov.in/English/previous-questions.html", kind: papers, rate_limit_seconds: 2, last_seen_hash: null}
+  - {id: tnpsc-answer-keys, exams: [tnpsc-group-1, tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4], source: tnpsc, url: "https://www.tnpsc.gov.in/english/answerkeys.aspx", kind: keys, rate_limit_seconds: 2, last_seen_hash: null}
+  - {id: tnpsc-syllabus, exams: [tnpsc-group-1, tnpsc-group-1a, tnpsc-group-1b, tnpsc-group-1c, tnpsc-group-2, tnpsc-group-2a, tnpsc-group-4, tnpsc-group-5a], source: "", url: "https://tnpsc.gov.in/English/syllabus.html", kind: syllabus, rate_limit_seconds: 2, last_seen_hash: null}
+  - {id: ctet-final-keys, exams: [ctet], source: ctet, url: "https://ctet.nic.in/previous-year-final-answer-key/", kind: keys, rate_limit_seconds: 2, last_seen_hash: null}
+  - {id: ctet-archive, exams: [ctet], source: ctet, url: "https://ctet.nic.in/archive/", kind: papers, rate_limit_seconds: 2, last_seen_hash: null}
+  - {id: ssc-home, exams: [ssc-cgl, ssc-chsl, ssc-mts, ssc-gd], source: ssc, url: "https://ssc.gov.in/", kind: notices, rate_limit_seconds: 2, last_seen_hash: null}
+  - {id: ibps-home, exams: [ibps-po, ibps-clerk], source: ibps, url: "https://www.ibps.in/", kind: notices, rate_limit_seconds: 2, last_seen_hash: null}
+  - {id: cuet-syllabus, exams: [cuet-ug], source: "", url: "https://cuet.nta.nic.in/cuetug-2026-syllabus/", kind: syllabus, rate_limit_seconds: 2, last_seen_hash: null}
+  - {id: ugc-net-syllabus, exams: [ugc-net], source: "", url: "https://www.ugcnetonline.in/syllabus-new.php", kind: syllabus, rate_limit_seconds: 2, last_seen_hash: null}
+  - {id: ugc-net-home, exams: [ugc-net], source: ugcnet, url: "https://ugcnet.nta.ac.in/", kind: papers, rate_limit_seconds: 2, last_seen_hash: null}
+  - {id: csir-net-home, exams: [csir-net], source: csirnet, url: "https://csirnet.nta.ac.in/", kind: papers, rate_limit_seconds: 2, last_seen_hash: null}

@@ -1,0 +1,702 @@
+set: r25-english-2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original practice question (R25, in review)."
+  url: null
+questions:
+  # One-word substitution
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 2
+    stem: "Choose the one word for: a person who can speak two languages."
+    options:
+      - { id: a, text: "Linguist" }
+      - { id: b, text: "Polyglot" }
+      - { id: c, text: "Translator" }
+      - { id: d, text: "Bilingual" }
+    correct: d
+    explanation: "'Bi' means two, so a bilingual person speaks two languages. A polyglot knows many languages, and a linguist studies language."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 3
+    stem: "Choose the one word for: a person who does not believe that God exists."
+    options:
+      - { id: a, text: "Atheist" }
+      - { id: b, text: "Theist" }
+      - { id: c, text: "Agnostic" }
+      - { id: d, text: "Heretic" }
+    correct: a
+    explanation: "An atheist denies that God exists. An agnostic holds that we cannot know whether God exists, and a theist believes in God."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 2
+    stem: "Choose the one word for: the scientific study of birds."
+    options:
+      - { id: a, text: "Entomology" }
+      - { id: b, text: "Ornithology" }
+      - { id: c, text: "Zoology" }
+      - { id: d, text: "Anthropology" }
+    correct: b
+    explanation: "Ornithology is the study of birds. Entomology is the study of insects, and anthropology the study of human societies."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 3
+    stem: "Choose the one word for: a speech made without any preparation."
+    options:
+      - { id: a, text: "Monologue" }
+      - { id: b, text: "Soliloquy" }
+      - { id: c, text: "Extempore" }
+      - { id: d, text: "Epilogue" }
+    correct: c
+    explanation: "An extempore speech is given on the spot without preparation. A soliloquy is a character speaking alone on stage, and an epilogue is a closing section."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 1
+    stem: "Choose the one word for: a person who always looks on the bright side of things."
+    options:
+      - { id: a, text: "Pessimist" }
+      - { id: b, text: "Fatalist" }
+      - { id: c, text: "Realist" }
+      - { id: d, text: "Optimist" }
+    correct: d
+    explanation: "An optimist expects good things to happen. A pessimist expects the worst."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 3
+    stem: "Choose the one word for: a place where bees are kept."
+    options:
+      - { id: a, text: "Apiary" }
+      - { id: b, text: "Aviary" }
+      - { id: c, text: "Aquarium" }
+      - { id: d, text: "Granary" }
+    correct: a
+    explanation: "An apiary keeps bees. An aviary keeps birds, an aquarium keeps fish and a granary stores grain."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 3
+    stem: "Choose the one word for: the killing of one's own mother."
+    options:
+      - { id: a, text: "Patricide" }
+      - { id: b, text: "Matricide" }
+      - { id: c, text: "Fratricide" }
+      - { id: d, text: "Infanticide" }
+    correct: b
+    explanation: "'Matri' means mother and '-cide' means killing. Patricide is killing one's father, and fratricide one's brother."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 3
+    stem: "Choose the one word for: handwriting that cannot be read."
+    options:
+      - { id: a, text: "Ineligible" }
+      - { id: b, text: "Inaudible" }
+      - { id: c, text: "Illegible" }
+      - { id: d, text: "Invisible" }
+    correct: c
+    explanation: "Illegible means impossible to read. Ineligible means not qualified, and inaudible means impossible to hear."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 4
+    stem: "Choose the one word for: a person who eats far too much."
+    options:
+      - { id: a, text: "Gourmet" }
+      - { id: b, text: "Cannibal" }
+      - { id: c, text: "Epicure" }
+      - { id: d, text: "Glutton" }
+    correct: d
+    explanation: "A glutton eats greedily and too much. A gourmet or an epicure enjoys fine food and judges its quality, which is a different idea."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 4
+    stem: "Choose the one word for: a person who walks in his or her sleep."
+    options:
+      - { id: a, text: "Somnambulist" }
+      - { id: b, text: "Insomniac" }
+      - { id: c, text: "Hypnotist" }
+      - { id: d, text: "Ventriloquist" }
+    correct: a
+    explanation: "'Somnus' means sleep and 'ambulare' means to walk, so a somnambulist is a sleepwalker. An insomniac is someone who cannot sleep."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 1
+    stem: "Choose the one word for: government by the people, usually through elected representatives."
+    options:
+      - { id: a, text: "Autocracy" }
+      - { id: b, text: "Democracy" }
+      - { id: c, text: "Monarchy" }
+      - { id: d, text: "Oligarchy" }
+    correct: b
+    explanation: "Democracy is rule by the people. Autocracy is rule by one person with total power, and oligarchy is rule by a small group."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 2
+    stem: "Choose the one word for: a list of items to be discussed at a meeting."
+    options:
+      - { id: a, text: "Minutes" }
+      - { id: b, text: "Memo" }
+      - { id: c, text: "Agenda" }
+      - { id: d, text: "Schedule" }
+    correct: c
+    explanation: "The agenda lists what a meeting will discuss. The minutes are the written record of what was said after the meeting."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 1
+    stem: "Choose the one word for: the story of a person's life written by that person."
+    options:
+      - { id: a, text: "Biography" }
+      - { id: b, text: "Chronicle" }
+      - { id: c, text: "Diary" }
+      - { id: d, text: "Autobiography" }
+    correct: d
+    explanation: "'Auto' means self, so an autobiography is a life story written by its subject. A biography is written by someone else."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 3
+    stem: "Choose the one word for: an abnormal fear of water."
+    options:
+      - { id: a, text: "Hydrophobia" }
+      - { id: b, text: "Claustrophobia" }
+      - { id: c, text: "Acrophobia" }
+      - { id: d, text: "Xenophobia" }
+    correct: a
+    explanation: "'Hydro' means water. Claustrophobia is fear of closed spaces, acrophobia fear of heights and xenophobia fear or dislike of foreigners."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 2
+    stem: "Choose the one word for: a person who is new to a job or activity and has little experience."
+    options:
+      - { id: a, text: "Veteran" }
+      - { id: b, text: "Novice" }
+      - { id: c, text: "Expert" }
+      - { id: d, text: "Mentor" }
+    correct: b
+    explanation: "A novice is a beginner. A veteran has long experience, and a mentor guides beginners."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 3
+    stem: "Choose the one word for: something that cannot be avoided."
+    options:
+      - { id: a, text: "Invincible" }
+      - { id: b, text: "Infallible" }
+      - { id: c, text: "Inevitable" }
+      - { id: d, text: "Indelible" }
+    correct: c
+    explanation: "Inevitable means certain to happen. Invincible means cannot be defeated, infallible means never wrong, and indelible means cannot be removed."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 3
+    stem: "Choose the one word for: one who is present everywhere."
+    options:
+      - { id: a, text: "Omnipotent" }
+      - { id: b, text: "Omniscient" }
+      - { id: c, text: "Omnivorous" }
+      - { id: d, text: "Omnipresent" }
+    correct: d
+    explanation: "'Omni' means all. Omnipresent is present everywhere, omnipotent is all-powerful, and omniscient is all-knowing."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 1
+    stem: "Choose the one word for: a word opposite in meaning to another word."
+    options:
+      - { id: a, text: "Antonym" }
+      - { id: b, text: "Synonym" }
+      - { id: c, text: "Homonym" }
+      - { id: d, text: "Acronym" }
+    correct: a
+    explanation: "An antonym has the opposite meaning. A synonym has the same meaning, and a homonym sounds or looks the same but means something different."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 3
+    stem: "Choose the one word for: the practice of having more than one wife or husband at the same time."
+    options:
+      - { id: a, text: "Monogamy" }
+      - { id: b, text: "Polygamy" }
+      - { id: c, text: "Bigotry" }
+      - { id: d, text: "Misogamy" }
+    correct: b
+    explanation: "'Poly' means many, so polygamy is having more than one spouse at once. Monogamy is having only one, and misogamy is hatred of marriage."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 3
+    stem: "Choose the one word for: a collection of poems or other writings by different authors in one book."
+    options:
+      - { id: a, text: "Bibliography" }
+      - { id: b, text: "Glossary" }
+      - { id: c, text: "Anthology" }
+      - { id: d, text: "Encyclopaedia" }
+    correct: c
+    explanation: "An anthology collects selected poems or pieces. A bibliography lists books, and a glossary explains difficult words."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 4
+    stem: "Choose the one word for: a person who hates mankind."
+    options:
+      - { id: a, text: "Philanthropist" }
+      - { id: b, text: "Misogynist" }
+      - { id: c, text: "Philatelist" }
+      - { id: d, text: "Misanthrope" }
+    correct: d
+    explanation: "'Mis' means hatred and 'anthropos' means human being. A misogynist hates women, and a philanthropist loves and helps mankind."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 4
+    stem: "Choose the one word for: a person whose bad habits cannot be corrected or reformed."
+    options:
+      - { id: a, text: "Incorrigible" }
+      - { id: b, text: "Incurable" }
+      - { id: c, text: "Invulnerable" }
+      - { id: d, text: "Irreparable" }
+    correct: a
+    explanation: "Incorrigible describes someone whose faults cannot be corrected. Incurable is used for diseases, and irreparable for damage that cannot be repaired."
+  - topic_id: d0f97a7d-30d6-706d-8fcd-35b21f695c76
+    difficulty: 3
+    stem: "Choose the one word for: a person who collects postage stamps."
+    options:
+      - { id: a, text: "Numismatist" }
+      - { id: b, text: "Philatelist" }
+      - { id: c, text: "Lexicographer" }
+      - { id: d, text: "Cartographer" }
+    correct: b
+    explanation: "A philatelist collects stamps. A numismatist collects coins, a lexicographer writes dictionaries and a cartographer makes maps."
+
+  # Idioms and phrases
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 1
+    stem: "Choose the meaning of the idiom: 'The first round of the quiz was a piece of cake for Meera.'"
+    options:
+      - { id: a, text: "A small reward" }
+      - { id: b, text: "A sweet dish at a party" }
+      - { id: c, text: "Something very easy to do" }
+      - { id: d, text: "A share of the profits" }
+    correct: c
+    explanation: "'A piece of cake' means something very easy. The sentence says Meera found the first round easy."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 2
+    stem: "Choose the meaning of the idiom 'to burn the midnight oil'."
+    options:
+      - { id: a, text: "To waste fuel" }
+      - { id: b, text: "To light lamps at a festival" }
+      - { id: c, text: "To go to sleep very late" }
+      - { id: d, text: "To work or study late into the night" }
+    correct: d
+    explanation: "The idiom comes from working by lamplight at night. It means to work or study late, not just to sleep late."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 3
+    stem: "Choose the meaning of the idiom: 'Stop beating about the bush and tell me what happened.'"
+    options:
+      - { id: a, text: "Avoiding the main point" }
+      - { id: b, text: "Searching a garden carefully" }
+      - { id: c, text: "Punishing someone" }
+      - { id: d, text: "Working in the fields" }
+    correct: a
+    explanation: "To beat about the bush is to talk around a subject without coming to the main point. The speaker wants a direct answer."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 2
+    stem: "Choose the meaning of the idiom: 'My uncle visits us only once in a blue moon.'"
+    options:
+      - { id: a, text: "Every night" }
+      - { id: b, text: "Very rarely" }
+      - { id: c, text: "On full-moon nights" }
+      - { id: d, text: "Very regularly" }
+    correct: b
+    explanation: "'Once in a blue moon' means very rarely. 'Only' in the sentence supports this."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 3
+    stem: "Choose the meaning of the idiom 'to let the cat out of the bag'."
+    options:
+      - { id: a, text: "To set an animal free" }
+      - { id: b, text: "To start a quarrel" }
+      - { id: c, text: "To reveal a secret carelessly" }
+      - { id: d, text: "To make a big mess" }
+    correct: c
+    explanation: "The idiom means to reveal a secret, usually without meaning to. The literal meaning about a cat is the trap."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 3
+    stem: "Choose the meaning of the idiom: 'The officer turned a deaf ear to the villagers' complaints.'"
+    options:
+      - { id: a, text: "Was unable to hear" }
+      - { id: b, text: "Listened very carefully" }
+      - { id: c, text: "Spoke very loudly" }
+      - { id: d, text: "Deliberately ignored" }
+    correct: d
+    explanation: "To turn a deaf ear is to refuse to listen on purpose. It does not mean the person cannot hear."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 3
+    stem: "Choose the meaning of the idiom: 'The news of the factory's closure came as a bolt from the blue.'"
+    options:
+      - { id: a, text: "A sudden, unexpected event" }
+      - { id: b, text: "A flash of lightning" }
+      - { id: c, text: "A bright new idea" }
+      - { id: d, text: "A long-awaited event" }
+    correct: a
+    explanation: "A bolt from the blue is a complete surprise, like lightning from a clear sky. 'Long-awaited' is the opposite idea."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 3
+    stem: "Choose the meaning of the idiom: 'You hit the nail on the head when you said the plan needs more money.'"
+    options:
+      - { id: a, text: "Hurt yourself by mistake" }
+      - { id: b, text: "Described it exactly right" }
+      - { id: c, text: "Worked very hard" }
+      - { id: d, text: "Lost your temper" }
+    correct: b
+    explanation: "To hit the nail on the head is to describe a situation or problem exactly."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 4
+    stem: "Choose the meaning of the idiom: 'After three rounds, the defending champion finally bit the dust.'"
+    options:
+      - { id: a, text: "Ate dirty food" }
+      - { id: b, text: "Cleaned the ground" }
+      - { id: c, text: "Was defeated" }
+      - { id: d, text: "Felt very hungry" }
+    correct: c
+    explanation: "To bite the dust means to be defeated or to fail. Here the champion lost."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 2
+    stem: "Choose the meaning of the idiom: 'He will be in hot water if he misses the deadline again.'"
+    options:
+      - { id: a, text: "In a comfortable position" }
+      - { id: b, text: "Taking a warm bath" }
+      - { id: c, text: "In a great hurry" }
+      - { id: d, text: "In serious trouble" }
+    correct: d
+    explanation: "To be in hot water means to be in trouble, often because of something one did."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 3
+    stem: "Choose the meaning of the idiom 'to cry over spilt milk'."
+    options:
+      - { id: a, text: "To regret what cannot be undone" }
+      - { id: b, text: "To waste good food" }
+      - { id: c, text: "To complain about prices" }
+      - { id: d, text: "To weep for a lost pet" }
+    correct: a
+    explanation: "Spilt milk cannot be put back, so the idiom means being upset about something that is already over and cannot be changed."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 3
+    stem: "Choose the meaning of the idiom: 'When the shopkeeper refused to give a bill, I smelt a rat.'"
+    options:
+      - { id: a, text: "Found a dead animal" }
+      - { id: b, text: "Suspected something was wrong" }
+      - { id: c, text: "Disliked the person" }
+      - { id: d, text: "Cleaned a dirty place" }
+    correct: b
+    explanation: "To smell a rat is to suspect a trick or wrongdoing. Refusing a bill made the buyer suspicious."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 4
+    stem: "Choose the meaning of the idiom: 'The new stadium costs crores to maintain but is hardly ever used; it has become a white elephant.'"
+    options:
+      - { id: a, text: "A rare animal" }
+      - { id: b, text: "A peaceful person" }
+      - { id: c, text: "A costly but useless possession" }
+      - { id: d, text: "A very large building" }
+    correct: c
+    explanation: "A white elephant is something that costs a lot to keep but gives little use. The sentence describes exactly that."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 2
+    stem: "Choose the meaning of the idiom: 'Don't worry, I was only pulling your leg.'"
+    options:
+      - { id: a, text: "Trying to hurt you" }
+      - { id: b, text: "Helping you walk" }
+      - { id: c, text: "Insulting you" }
+      - { id: d, text: "Teasing you playfully" }
+    correct: d
+    explanation: "To pull someone's leg is to tease or joke with them in a friendly way."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 3
+    stem: "Choose the meaning of the idiom 'to call a spade a spade'."
+    options:
+      - { id: a, text: "To speak plainly and frankly" }
+      - { id: b, text: "To talk about gardening" }
+      - { id: c, text: "To use very polite words" }
+      - { id: d, text: "To call someone by name" }
+    correct: a
+    explanation: "To call a spade a spade is to describe something honestly and directly, even if it is unpleasant."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 3
+    stem: "Choose the meaning of the idiom: 'His rude reply only added fuel to the fire.'"
+    options:
+      - { id: a, text: "Cooked the food quickly" }
+      - { id: b, text: "Made a bad situation worse" }
+      - { id: c, text: "Stopped the quarrel" }
+      - { id: d, text: "Helped someone in need" }
+    correct: b
+    explanation: "To add fuel to the fire is to make an angry or difficult situation worse."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 2
+    stem: "Choose the meaning of the idiom: 'She submitted her form at the eleventh hour.'"
+    options:
+      - { id: a, text: "Late at night" }
+      - { id: b, text: "Before noon" }
+      - { id: c, text: "At the last possible moment" }
+      - { id: d, text: "After a long delay" }
+    correct: c
+    explanation: "'At the eleventh hour' means at the last moment, just before it is too late. It has nothing to do with the clock time."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 3
+    stem: "Choose the meaning of the idiom: 'The results come out tomorrow, so I am keeping my fingers crossed.'"
+    options:
+      - { id: a, text: "Giving up hope" }
+      - { id: b, text: "Keeping a secret" }
+      - { id: c, text: "Refusing to help" }
+      - { id: d, text: "Hoping for a good result" }
+    correct: d
+    explanation: "To keep one's fingers crossed is to hope that things will turn out well."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 4
+    stem: "Choose the meaning of the idiom: 'Please give me the terms of the agreement in black and white.'"
+    options:
+      - { id: a, text: "In writing" }
+      - { id: b, text: "In old photographs" }
+      - { id: c, text: "In bright colours" }
+      - { id: d, text: "In a dull manner" }
+    correct: a
+    explanation: "'In black and white' means written down, like black ink on white paper, so that it can be checked later."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 3
+    stem: "Choose the meaning of the idiom: 'After failing five times, he refused to throw in the towel.'"
+    options:
+      - { id: a, text: "Clean up the room" }
+      - { id: b, text: "Admit defeat and give up" }
+      - { id: c, text: "Start a new fight" }
+      - { id: d, text: "Take a short break" }
+    correct: b
+    explanation: "To throw in the towel is to admit defeat and stop trying. The sentence says he kept trying."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 3
+    stem: "Choose the meaning of the idiom: 'The day she got her first job was a red-letter day for the family.'"
+    options:
+      - { id: a, text: "A day of danger" }
+      - { id: b, text: "A day of mourning" }
+      - { id: c, text: "A memorable, happy day" }
+      - { id: d, text: "A day of hard work" }
+    correct: c
+    explanation: "A red-letter day is a special day remembered with happiness, like a festival marked in red on a calendar."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 4
+    stem: "Choose the meaning of the idiom: \"'Hold your horses,' said the coach. 'We start only when everyone arrives.'\""
+    options:
+      - { id: a, text: "Ride carefully" }
+      - { id: b, text: "Keep your animals safe" }
+      - { id: c, text: "Hurry up" }
+      - { id: d, text: "Wait and do not rush" }
+    correct: d
+    explanation: "'Hold your horses' tells someone to slow down and be patient. The coach wants the players to wait for everyone."
+  - topic_id: 23fd0d69-885a-796e-89cc-9837320df821
+    difficulty: 3
+    stem: "Choose the meaning of the idiom: 'Take his promises with a pinch of salt.'"
+    options:
+      - { id: a, text: "Accept them with some doubt" }
+      - { id: b, text: "Add flavour to food" }
+      - { id: c, text: "Accept them completely" }
+      - { id: d, text: "Reject them angrily" }
+    correct: a
+    explanation: "To take something with a pinch of salt is to not believe it fully. The speaker is warning that the promises may not be kept."
+
+  # Error spotting
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 2
+    stem: "Find the part of the sentence that has an error: One of my friends / have gone to Delhi / for an interview / with his father."
+    options:
+      - { id: a, text: "One of my friends" }
+      - { id: b, text: "have gone to Delhi" }
+      - { id: c, text: "for an interview" }
+      - { id: d, text: "with his father" }
+    correct: b
+    explanation: "The subject is 'one', which is singular, so the verb should be 'has gone'."
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 2
+    stem: "Find the part of the sentence that has an error: The furniture / in this room / are very old / and needs polishing."
+    options:
+      - { id: a, text: "The furniture" }
+      - { id: b, text: "in this room" }
+      - { id: c, text: "are very old" }
+      - { id: d, text: "and needs polishing" }
+    correct: c
+    explanation: "'Furniture' is an uncountable noun and takes a singular verb: 'is very old'."
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 2
+    stem: "Find the part of the sentence that has an error: My father / gave me / some useful / advices before the exam."
+    options:
+      - { id: a, text: "My father" }
+      - { id: b, text: "gave me" }
+      - { id: c, text: "some useful" }
+      - { id: d, text: "advices before the exam" }
+    correct: d
+    explanation: "'Advice' is uncountable and has no plural form. The correct phrase is 'some useful advice'."
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 2
+    stem: "Find the part of the sentence that has an error: Each of the student / was given / a book / on the first day."
+    options:
+      - { id: a, text: "Each of the student" }
+      - { id: b, text: "was given" }
+      - { id: c, text: "a book" }
+      - { id: d, text: "on the first day" }
+    correct: a
+    explanation: "'Each of' is followed by a plural noun: 'Each of the students'. The verb 'was' stays singular."
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 3
+    stem: "Find the part of the sentence that has an error: I look forward / to meet you / at the conference / next month."
+    options:
+      - { id: a, text: "I look forward" }
+      - { id: b, text: "to meet you" }
+      - { id: c, text: "at the conference" }
+      - { id: d, text: "next month" }
+    correct: b
+    explanation: "In 'look forward to', 'to' is a preposition, so it is followed by the -ing form: 'to meeting you'."
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 4
+    stem: "Find the part of the sentence that has an error: The teacher asked / the students / that why they / were late."
+    options:
+      - { id: a, text: "The teacher asked" }
+      - { id: b, text: "the students" }
+      - { id: c, text: "that why they" }
+      - { id: d, text: "were late" }
+    correct: c
+    explanation: "A reported question begins with the question word itself, without 'that': 'asked the students why they were late'."
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 3
+    stem: "Find the part of the sentence that has an error: Hardly had / we reached / the station / than the train left."
+    options:
+      - { id: a, text: "Hardly had" }
+      - { id: b, text: "we reached" }
+      - { id: c, text: "the station" }
+      - { id: d, text: "than the train left" }
+    correct: d
+    explanation: "'Hardly' is paired with 'when', not 'than': 'Hardly had we reached the station when the train left.'"
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 4
+    stem: "Find the part of the sentence that has an error: Ten kilometres are / a long distance / to walk / in this heat."
+    options:
+      - { id: a, text: "Ten kilometres are" }
+      - { id: b, text: "a long distance" }
+      - { id: c, text: "to walk" }
+      - { id: d, text: "in this heat" }
+    correct: a
+    explanation: "A distance treated as one total amount takes a singular verb: 'Ten kilometres is a long distance.'"
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 1
+    stem: "Find the part of the sentence that has an error: She is / more cleverer / than her / elder sister."
+    options:
+      - { id: a, text: "She is" }
+      - { id: b, text: "more cleverer" }
+      - { id: c, text: "than her" }
+      - { id: d, text: "elder sister" }
+    correct: b
+    explanation: "'Cleverer' is already comparative, so adding 'more' is a double comparative. Use 'cleverer' alone."
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 3
+    stem: "Find the part of the sentence that has an error: The Prime Minister, along with / his ministers, / are visiting / the flood-hit areas."
+    options:
+      - { id: a, text: "The Prime Minister, along with" }
+      - { id: b, text: "his ministers," }
+      - { id: c, text: "are visiting" }
+      - { id: d, text: "the flood-hit areas" }
+    correct: c
+    explanation: "Words joined with 'along with' do not change the subject. The subject is 'The Prime Minister', so the verb is 'is visiting'."
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 4
+    stem: "Find the part of the sentence that has an error: In yesterday's meeting, / the members / discussed / about the new budget."
+    options:
+      - { id: a, text: "In yesterday's meeting," }
+      - { id: b, text: "the members" }
+      - { id: c, text: "discussed" }
+      - { id: d, text: "about the new budget" }
+    correct: d
+    explanation: "'Discuss' takes a direct object, so 'about' is wrong: 'discussed the new budget'."
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 3
+    stem: "Find the part of the sentence that has an error: Despite of / the heavy rain, / the match / was played."
+    options:
+      - { id: a, text: "Despite of" }
+      - { id: b, text: "the heavy rain," }
+      - { id: c, text: "the match" }
+      - { id: d, text: "was played" }
+    correct: a
+    explanation: "'Despite' is never followed by 'of'. Use 'despite the heavy rain' or 'in spite of the heavy rain'."
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 1
+    stem: "Find the part of the sentence that has an error: He did not / knew the answer / to the / last question."
+    options:
+      - { id: a, text: "He did not" }
+      - { id: b, text: "knew the answer" }
+      - { id: c, text: "to the" }
+      - { id: d, text: "last question" }
+    correct: b
+    explanation: "After 'did not', use the base form of the verb: 'did not know'."
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 3
+    stem: "Find the part of the sentence that has an error: We visited Ooty / last summer and / enjoyed the sceneries / of the hills."
+    options:
+      - { id: a, text: "We visited Ooty" }
+      - { id: b, text: "last summer and" }
+      - { id: c, text: "enjoyed the sceneries" }
+      - { id: d, text: "of the hills" }
+    correct: c
+    explanation: "'Scenery' is uncountable and has no plural: 'enjoyed the scenery'."
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 4
+    stem: "Find the part of the sentence that has an error: If he had / studied / regularly, he / would pass the exam."
+    options:
+      - { id: a, text: "If he had" }
+      - { id: b, text: "studied" }
+      - { id: c, text: "regularly, he" }
+      - { id: d, text: "would pass the exam" }
+    correct: d
+    explanation: "A past unreal condition with 'had studied' needs 'would have' plus the past participle in the result: 'would have passed the exam'."
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 2
+    stem: "Find the part of the sentence that has an error: Mathematics are / my favourite / subject / in school."
+    options:
+      - { id: a, text: "Mathematics are" }
+      - { id: b, text: "my favourite" }
+      - { id: c, text: "subject" }
+      - { id: d, text: "in school" }
+    correct: a
+    explanation: "Names of subjects ending in -s, such as mathematics, physics and economics, take a singular verb: 'Mathematics is'."
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 3
+    stem: "Find the part of the sentence that has an error: The boy / who's bag / was stolen / went to the police."
+    options:
+      - { id: a, text: "The boy" }
+      - { id: b, text: "who's bag" }
+      - { id: c, text: "was stolen" }
+      - { id: d, text: "went to the police" }
+    correct: b
+    explanation: "'Who's' means 'who is'. To show possession, use 'whose': 'The boy whose bag was stolen'."
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 3
+    stem: "Find the part of the sentence that has an error: She has / a lot of / luggages / with her."
+    options:
+      - { id: a, text: "She has" }
+      - { id: b, text: "a lot of" }
+      - { id: c, text: "luggages" }
+      - { id: d, text: "with her" }
+    correct: c
+    explanation: "'Luggage' is uncountable and is never written with -s: 'a lot of luggage'."
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 3
+    stem: "Find the part of the sentence that has an error: The manager / ordered / the clerk / to return back the file."
+    options:
+      - { id: a, text: "The manager" }
+      - { id: b, text: "ordered" }
+      - { id: c, text: "the clerk" }
+      - { id: d, text: "to return back the file" }
+    correct: d
+    explanation: "'Return' already means 'give back', so 'back' is redundant: 'to return the file'."
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 4
+    stem: "Find the part of the sentence that has an error: Unless you do not / work hard, / you will / fail."
+    options:
+      - { id: a, text: "Unless you do not" }
+      - { id: b, text: "work hard," }
+      - { id: c, text: "you will" }
+      - { id: d, text: "fail." }
+    correct: a
+    explanation: "'Unless' already means 'if not', so adding 'do not' makes a double negative: 'Unless you work hard, you will fail.'"
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 3
+    stem: "Find the part of the sentence that has an error: The cattle / is grazing / in the / green field."
+    options:
+      - { id: a, text: "The cattle" }
+      - { id: b, text: "is grazing" }
+      - { id: c, text: "in the" }
+      - { id: d, text: "green field." }
+    correct: b
+    explanation: "'Cattle' is a plural noun, so it takes a plural verb: 'The cattle are grazing'."
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 3
+    stem: "Find the part of the sentence that has an error: He is / senior / than me / by two years."
+    options:
+      - { id: a, text: "He is" }
+      - { id: b, text: "senior" }
+      - { id: c, text: "than me" }
+      - { id: d, text: "by two years." }
+    correct: c
+    explanation: "'Senior' takes 'to', not 'than': 'He is senior to me by two years.'"
+  - topic_id: 7f546c01-b04e-7c17-842c-ca290ab32d2a
+    difficulty: 2
+    stem: "Find the part of the sentence that has an error: I have / been waiting / for him / since two hours."
+    options:
+      - { id: a, text: "I have" }
+      - { id: b, text: "been waiting" }
+      - { id: c, text: "for him" }
+      - { id: d, text: "since two hours." }
+    correct: d
+    explanation: "'Two hours' is a length of time, so it needs 'for': 'for two hours'. 'Since' is used with a point in time."
