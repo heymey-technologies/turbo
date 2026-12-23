@@ -31,3 +31,17 @@ Test Mode, Account & Settings, API Keys). Regenerating a key invalidates the old
 redeploy. Leave the Razorpay IP whitelist off: Vercel has no fixed outbound IP. A `createPlan failed status=401` line in
 the logs right after the `razorpay config keyId=...` line means the deployment still holds an old pair; check that the
 deployment ID in the log is the one built after the variables were saved.
+
+## Production variables checklist
+
+Set these on the `heymey-api` project (Production). Names only; values live in Vercel.
+
+- Database: `DATABASE_URL`, `DIRECT_URL`, `DATABASE_CA` (see above).
+- Auth: `JWT_PRIVATE_KEY`, `OTP_PEPPER` (32+ characters), `TOTP_ENC_KEY` (32 bytes, base64), `WEBAUTHN_*`.
+- Chat: `CHAT_ENCRYPTION_KEY` (64 hex characters). Never change it once messages exist, or old direct messages become unreadable.
+- AI: `OPENROUTER_API_KEY`, `AI_MONTHLY_BUDGET_INR`.
+- Jobs and webhooks: `JOBS_SECRET`, `CHANGEDETECTION_WEBHOOK_SECRET`.
+
+Vercel skips a build when nothing under `apps/api`, `packages` or `pnpm-lock.yaml` changed in the latest commit, and
+Redeploy follows the same rule. To force a rebuild without a code change, set Settings, Build and Deployment, Ignored
+Build Step to Automatic for one deploy, or merge any change under `apps/api`.
