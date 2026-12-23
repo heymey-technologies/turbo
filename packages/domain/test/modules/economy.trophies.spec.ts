@@ -111,17 +111,17 @@ describe("trophies from the catalogue", () => {
 
   it("an event trophy has no progress bar and unlocks only when the server says so", async () => {
     const { api } = make();
-    expect(await item(api, "expo_challenge")).toMatchObject({ unlockedAt: null, progress: null });
-    expect(await api.awardTrophy(U1, "expo_challenge")).toBe(true);
-    expect(await api.awardTrophy(U1, "expo_challenge")).toBe(false);
-    expect((await item(api, "expo_challenge")).unlockedAt).not.toBeNull();
+    expect(await item(api, "subject_lit")).toMatchObject({ unlockedAt: null, progress: null });
+    expect(await api.awardTrophy(U1, "subject_lit")).toBe(true);
+    expect(await api.awardTrophy(U1, "subject_lit")).toBe(false);
+    expect((await item(api, "subject_lit")).unlockedAt).not.toBeNull();
   });
 
   it("an unknown or switched-off code is refused", async () => {
     const { api, repo } = make();
     await expect(api.awardTrophy(U1, "free_sparks")).rejects.toThrow(DomainError);
-    repo.catalogue.find((t) => t.code === "expo_challenge")!.active = false;
-    await expect(api.awardTrophy(U1, "expo_challenge")).rejects.toThrow(DomainError);
+    repo.catalogue.find((t) => t.code === "subject_lit")!.active = false;
+    await expect(api.awardTrophy(U1, "subject_lit")).rejects.toThrow(DomainError);
   });
 
   it("a catalogue reward above the cap is never paid: the trophy unlocks as a badge only", async () => {

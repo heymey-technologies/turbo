@@ -26,8 +26,6 @@ const expected: Record<string, string[]> = {
   "no nearby or public group discovery, no creating groups": ["discoverSquads", "createSquad"],
   // Kaaval sweep: searching groups by name is discovery, and asking to join a private group by id skips the invite-only rule.
   "no group search and no join requests (invite only)": ["searchSquads", "requestJoinSquad"],
-  // Kaaval sweep: sharing the Expo result posts to the public feed, which is public posting.
-  "no posting the Expo result to the feed": ["shareExpoResult"],
   "no Sparks purchase and no payments": ["createOrder", "verifyPayment"],
   "no referral claim or code": ["claimReferral", "getMyReferral"],
   "no rankings opt-in and no public leaderboards": ["getWeeklyLeaderboard", "putLeaderboardOptIn", "getMyStatewideRank", "rankings"],

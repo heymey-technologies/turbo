@@ -3,7 +3,6 @@ library;
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hm_design/hm_design.dart';
-import 'package:hm_features/src/expo/presentation/expo_hero_tile.dart';
 import 'package:hm_features/src/study_map/domain/study_map_view.dart';
 import 'package:hm_features/src/study_map/presentation/study_map_body.dart';
 import 'package:hm_features/src/study_map/presentation/lamp_path.dart';
@@ -39,8 +38,6 @@ void main() {
               HmGhostButton(label: 'Mark as done', onPressed: () {}),
             ],
           ),
-          const SizedBox(height: 12),
-          ExpoHeroTile(onOpen: () {}),
         ],
       ),
     ),

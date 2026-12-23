@@ -76,11 +76,8 @@ for (const { file, doc } of load("questions")) {
     if (q.id !== undefined && !UUID.test(q.id)) fail(w, "id is not a UUID");
     if (ids.has(qid)) fail(w, "duplicate id");
     ids.add(qid);
-    // The Expo Challenge has its own tables (Desk > Expo bank), so it may repeat a bank stem; the seed skips it too.
-    if (!file.endsWith("/expo-challenge.yaml")) {
-      if (stems.has(key)) fail(w, `duplicate stem of ${stems.get(key)}`);
-      else stems.set(key, `${file} (${qid})`);
-    }
+    if (stems.has(key)) fail(w, `duplicate stem of ${stems.get(key)}`);
+    else stems.set(key, `${file} (${qid})`);
     if (!topics.has(q.topic_id)) fail(w, "topic_id is not in the syllabus");
     if (!q.stem || String(q.stem).length < 10) fail(w, "stem too short");
     if (!Number.isInteger(q.difficulty) || q.difficulty < 1 || q.difficulty > 5) fail(w, "difficulty must be 1..5");

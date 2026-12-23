@@ -14,7 +14,6 @@ export const SEED_TROPHIES: TrophyDefRow[] = [
   { code: "first_post", title: "First post", description: "First post.", hint: "Write a post.", tier: "bronze", criteria: "posts", threshold: 1, rewardPoints: 10, sortOrder: 90 },
   { code: "followers_10", title: "Ten followers", description: "Ten followers.", hint: "Share posts.", tier: "silver", criteria: "followers", threshold: 10, rewardPoints: 25, sortOrder: 95 },
   { code: "first_referral", title: "First friend invited", description: "A friend started.", hint: "Invite a friend.", tier: "bronze", criteria: "referrals", threshold: 1, rewardPoints: 20, sortOrder: 100 },
-  { code: "expo_challenge", title: "Expo Challenge finished", description: "Finished the challenge.", hint: "Finish it at the stall.", tier: "bronze", criteria: "event", threshold: 1, rewardPoints: 0, sortOrder: 110 },
 ];
 
 const istDay = (d: Date) => new Date(d.getTime() + 330 * 60_000).toISOString().slice(0, 10);

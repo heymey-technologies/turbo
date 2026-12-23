@@ -32,7 +32,7 @@ Dates are no longer fixed; the founder sets them. Work follows the phases in the
 | Part | Runs on | Notes |
 | --- | --- | --- |
 | Mobile app (`apps/mobile`, Flutter) | Android release APK at `dl.heymey.app`; iOS later | Signed in GitHub Actions. In-app "update available" prompt, because sideloaded apps get no store updates. |
-| Web app (same Flutter code, web target) | Vercel, `app.heymey.app` | The no-install "try it" path for iPhone users and stall visitors. Log this as a decision that amends Decision 2 (no web for aspirants). |
+| Web app (same Flutter code, web target) | Vercel, `app.heymey.app` | The no-install "try it" path for iPhone users and anyone who scans the QR. Log this as a decision that amends Decision 2 (no web for aspirants). |
 | Desk (`apps/desk`, `dart/hm_desk`) | Vercel, `desk.heymey.app` | Staff only. TOTP required. |
 | Marketing (`apps/marketing`, Next.js) | Vercel, `heymey.app` | Includes `/try`, `/waitlist`, `/privacy`, `/terms`, `/refunds`, `/rules` (Game Rules & Odds), `/community-guidelines`. |
 | API (`apps/api`, NestJS + Fastify) | Vercel Functions, Node runtime, Mumbai region (`bom1`) | Serverless adapter. Keep handlers stateless and fast. Check the plan's maximum duration and keep every request well under it. |
@@ -169,18 +169,10 @@ with its official link (D-2026-12-02-02); anything else waits for staff approval
 - The marketing site and posters use the same tokens. Avoid generic AI-looking layouts; run the taste and impeccable skills
   on every screen before review.
 
-## 8. The stall (no TV)
+## 8. The stall (historical)
 
-What we have: a flex banner, take-away posters and stickers for people who actually tried the app.
-
-- **One QR everywhere → `heymey.app/try`.** The page detects the device: Android → download the APK from `dl.heymey.app`
-  with a 3-step visual install guide; iPhone or laptop → open `app.heymey.app` instantly; under 18 → waitlist.
-- Each print piece carries its own QR source tag (`?src=flex`, `?src=poster`) for PostHog.
-- **Sticker earned in-app:** a visitor who passes the Expo Challenge (6 of 10, without leaving the app) gets a one-time
-  code that staff verify on Desk. One code per person for the whole stall, one sticker per code (D-2026-11-29-01).
-- **Take-away poster:** an A3/A4 Group 4 syllabus checklist with the QR. It is useful on its own wall, so it keeps working
-  after the expo.
-- No deploys during stall hours. Critical fixes only, after hours.
+The expo stall (9 to 13 December 2026) is over. The Expo Challenge and sticker codes were retired (D-2026-12-23-01).
+`heymey.app/try` remains the install page: Android → APK from `dl.heymey.app`; iPhone or laptop → `app.heymey.app`; under 18 → waitlist.
 
 ## 9. Skills
 
@@ -234,8 +226,7 @@ retry and 200% text. Every action has a clear purpose and one consistent interac
 4. **Mock tests.** Free and Pro mocks are clearly different (count, reports). Timing, sections, marks and negative
    marking follow the real exam pattern of the track. Questions and options may carry images. No "Something went
    wrong" without a reason and a recovery path.
-5. **Expo Challenge is strict.** Screenshots blocked on Android (FLAG_SECURE) and detected where possible; leaving the
-   app is counted; questions can carry images or diagrams; all challenge content is in the database and set in Desk.
+5. **Expo Challenge (retired, D-2026-12-23-01).** The expo ended; the challenge and sticker codes were removed.
 6. **Feed like a professional network for learners.** Image posts with captions; reactions (like, support, love,
    insightful, funny, sad) on long-press / hover; comments, reposts, share, save for everyone; post impressions shown
    only to the author; search finds people and posts by topic.
