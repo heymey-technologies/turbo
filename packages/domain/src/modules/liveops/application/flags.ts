@@ -13,7 +13,6 @@ export const KNOWN_FLAGS: Record<string, string> = {
   "games.squad_battles": "Squad Battles.",
   "ai.doubt_help": "AI doubt help in lessons.",
   "squads.chat": "Squad chat.",
-  "expo.challenge": "Expo Challenge and sticker codes at the stall.",
   "growth.pro_nudges": "Calm Pro suggestions after a learner's own progress, and the plan screen's value line.",
 };
 
@@ -61,12 +60,6 @@ export const FLAG_META: Record<string, FlagMeta> = {
   "squads.chat": {
     group: "Community",
     effect: "On: squad members can read and write chat. Off: chat routes answer 'switched off' and the app shows that. Reports and moderation keep working.",
-    default: true,
-    enforced: true,
-  },
-  "expo.challenge": {
-    group: "Stall",
-    effect: "On: the Expo Challenge and sticker codes work. Off: the challenge closes for learners at once; staff can still redeem codes already earned.",
     default: true,
     enforced: true,
   },

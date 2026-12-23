@@ -454,3 +454,6 @@ Recorded by: Claude (feat/mock-builder).
   median lesson of 190 words, 0 published official PYQs and 1 reviewed lesson.
 Decided by: founder (2026-12-14, "select only 5 exams and do that ... dont specify the timeline").
 Recorded by: Claude.
+
+- D-2026-12-23-01. Expo Challenge and sticker codes retired because the expo ended. Desk loses the Stall, Sticker codes, Challenges and Challenge questions pages; the stall section of CLAUDE.md is now a historical note and `/try` stays as the install page.
+Recorded by: Claude (feat/remove-expo-onboarding).

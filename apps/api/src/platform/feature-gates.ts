@@ -18,7 +18,6 @@ const exact = (...paths: string[]) => (_m: string, p: string) => paths.includes(
 
 export const FEATURE_GATES: readonly FeatureGate[] = [
   { key: "pause_games", closedWhen: "on", feature: "Games", matches: starts("/v1/games/", ["/v1/games/rules"]) },
-  { key: "expo.challenge", closedWhen: "off", feature: "The Expo Challenge", matches: exact("/v1/expo/challenge", "/v1/expo/challenge/{challengeId}/submit") },
   {
     key: "squads.chat",
     closedWhen: "off",

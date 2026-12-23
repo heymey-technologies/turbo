@@ -33,22 +33,6 @@ import { ConsentChoicesBody, ConsentNotice, ConsentState, Me, ProfileAnswers, Up
 import { EligibilityCheckBody, EligibilityResult, ExamCode, ExamDetail, ExamList, UserExams, UserExamsBody } from "./exams.js";
 import { GlossaryList, GlossaryQuery, Lesson, StudyMap } from "./study.js";
 import { studyRoutes } from "./routes-study.js";
-import {
-  ExpoChallenge,
-  ExpoChallengeResult,
-  ExpoChecklist,
-  ExpoQuestion,
-  ExpoQuestionInput,
-  ExpoQuestionList,
-  ExpoQuestionQuery,
-  MyStickerCode,
-  RedeemStickerCodeBody,
-  ShareExpoResultBody,
-  StallStats,
-  StickerCodeLookup,
-  StickerCodeRedeemed,
-  SubmitExpoChallengeBody,
-} from "./expo.js";
 import { gamesRoutes } from "./routes-games.js";
 import { billingRoutes } from "./routes-billing.js";
 import { feedRoutes } from "./routes-feed.js";
@@ -526,49 +510,6 @@ export const routes: HmRoute[] = [
   // ---------------------------------------------------------------- Phase 2 core study (BOLT-0008)
   ...studyRoutes,
 
-  // ---------------------------------------------------------------- stall: expo challenge + sticker codes (BOLT-0112)
-  {
-    method: "get", path: "/v1/expo/challenge", tags: ["expo"], operationId: "startExpoChallenge",
-    auth: "user", idempotent: false, security: bearer,
-    rateLimit: [{ scope: "user", limit: 30, windowSeconds: 3600 }],
-    summary: "Start a 10-question stall challenge (guests allowed). Answers are never sent; the challenge expires in 15 minutes.",
-    responses: { 200: { description: "Challenge", ...json(ExpoChallenge) }, 503: err("No questions yet"), ...authErrors },
-  },
-  {
-    method: "post", path: "/v1/expo/challenge/{challengeId}/submit", tags: ["expo"], operationId: "submitExpoChallenge",
-    auth: "user", idempotent: true, security: bearer,
-    rateLimit: [{ scope: "user", limit: 30, windowSeconds: 3600 }],
-    summary: "Grade once on the server. A clean pass completes checklist step 1; the sticker code also needs a feed post (D-2026-11-30-10).",
-    request: { params: z.object({ challengeId: z.uuid() }), headers: idempotency, body: json(SubmitExpoChallengeBody) },
-    responses: {
-      200: { description: "Result", ...json(ExpoChallengeResult) },
-      404: err("No such challenge"), 409: err("Already submitted or expired"), ...authErrors,
-    },
-  },
-  {
-    method: "get", path: "/v1/me/sticker-code", tags: ["expo"], operationId: "getMyStickerCode",
-    auth: "user", idempotent: false, security: bearer,
-    summary: "My sticker code, earned by finishing the stall checklist (pass the challenge, then post about it). One per person. null until earned.",
-    responses: { 200: { description: "Code", ...json(MyStickerCode) }, ...authErrors },
-  },
-  {
-    method: "get", path: "/v1/expo/checklist", tags: ["expo"], operationId: "getExpoChecklist",
-    auth: "user", idempotent: false, security: bearer,
-    rateLimit: [{ scope: "user", limit: 240, windowSeconds: 3600 }],
-    summary: "Stall checklist: challenge passed, post made, and the sticker code once both are done (issued here, on the server).",
-    responses: { 200: { description: "Checklist", ...json(ExpoChecklist) }, ...authErrors },
-  },
-  {
-    method: "post", path: "/v1/expo/share-result", tags: ["expo"], operationId: "shareExpoResult",
-    auth: "user", idempotent: true, security: bearer,
-    rateLimit: [{ scope: "user", limit: 10, windowSeconds: 3600 }],
-    summary: "Post my passed result to my feed. The server writes the text from the real score; an optional own line follows it.",
-    request: { headers: idempotency, body: json(ShareExpoResultBody) },
-    responses: {
-      200: { description: "Checklist after posting", ...json(ExpoChecklist) },
-      409: err("EXPO_CHALLENGE_NOT_PASSED"), ...authErrors,
-    },
-  },
   {
     method: "get", path: "/v1/desk/admin/staff", tags: ["roles", "desk"], operationId: "listStaff",
     auth: "desk", idempotent: false, security: bearer,
@@ -1502,49 +1443,6 @@ export const routes: HmRoute[] = [
     request: { headers: z.object({ "x-heymey-papers-secret": z.string().min(32) }), body: json(PaperNoticeIngestBody) },
     responses: { 200: { description: "Queued", ...json(PaperNoticeIngestResult) }, 401: err("Bad secret"), 400: err("Validation failed") },
   },
-  {
-    method: "get", path: "/v1/desk/expo/questions", tags: ["expo", "desk"], operationId: "listExpoQuestions",
-    auth: "desk", idempotent: false, security: bearer,
-    rateLimit: [{ scope: "user", limit: 240, windowSeconds: 600 }],
-    summary: "Expo Challenge question bank, newest first, with active counts per set. Role OPS, ADMIN or PUBLISHER.",
-    request: { query: ExpoQuestionQuery },
-    responses: { 200: { description: "Questions", ...json(ExpoQuestionList) }, ...authErrors },
-  },
-  {
-    method: "post", path: "/v1/desk/expo/questions", tags: ["expo", "desk"], operationId: "saveExpoQuestion",
-    auth: "desk", idempotent: true, security: bearer,
-    rateLimit: [{ scope: "user", limit: 120, windowSeconds: 600 }],
-    summary: "Create or edit one Expo Challenge question (audited). Saving publishes it when active; inactive questions are never drawn.",
-    request: { headers: idempotency, body: json(ExpoQuestionInput) },
-    responses: { 200: { description: "Saved", ...json(ExpoQuestion) }, 404: err("No such question"), ...authErrors },
-  },
-  {
-    method: "get", path: "/v1/desk/stall", tags: ["expo", "desk"], operationId: "getStallStats",
-    auth: "desk", idempotent: false, security: bearer,
-    rateLimit: [{ scope: "user", limit: 120, windowSeconds: 600 }],
-    summary: "Stall dashboard: challenges started, submitted and passed, sticker codes issued and redeemed. Role OPS, ADMIN or SUPPORT_AGENT.",
-    responses: { 200: { description: "Counts", ...json(StallStats) }, ...authErrors },
-  },
-  {
-    method: "get", path: "/v1/desk/sticker-codes/{code}", tags: ["expo", "desk"], operationId: "lookupStickerCode",
-    auth: "desk", idempotent: false, security: bearer,
-    rateLimit: [{ scope: "user", limit: 120, windowSeconds: 600 }],
-    summary: "Staff see a code's checklist (challenge, post preview by display name) before redeeming. Role OPS, ADMIN or SUPPORT_AGENT.",
-    request: { params: z.object({ code: z.string().min(1).max(32) }) },
-    responses: { 200: { description: "Code", ...json(StickerCodeLookup) }, 404: err("STICKER_CODE_NOT_FOUND"), ...authErrors },
-  },
-  {
-    method: "post", path: "/v1/desk/sticker-codes/redeem", tags: ["expo", "desk"], operationId: "redeemStickerCode",
-    auth: "desk", idempotent: true, security: bearer,
-    rateLimit: [{ scope: "user", limit: 120, windowSeconds: 600 }],
-    summary: "Staff check a visitor's code and mark it used (one sticker per code). Role OPS, ADMIN or SUPPORT_AGENT. Audited.",
-    request: { headers: idempotency, body: json(RedeemStickerCodeBody) },
-    responses: {
-      200: { description: "Give a sticker", ...json(StickerCodeRedeemed) },
-      404: err("STICKER_CODE_NOT_FOUND"), 409: err("STICKER_CODE_ALREADY_REDEEMED"), ...authErrors,
-    },
-  },
-
   // ---------------------------------------------------------------- games (BOLT-0115)
   ...gamesRoutes,
 

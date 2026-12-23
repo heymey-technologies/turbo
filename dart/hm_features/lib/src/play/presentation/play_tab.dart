@@ -5,7 +5,6 @@ import 'package:hm_design/hm_design.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../common/ports.dart';
-import '../../expo/presentation/expo_challenge_screen.dart';
 import '../../progress/application/progress_controller.dart';
 import '../application/play_controller.dart';
 import 'confidence_duel_screen.dart';
@@ -16,10 +15,7 @@ import 'how_games_work_screen.dart';
 /// Play hub (§10.5, BOLT-0115, design/ui/19): Daily Spin is the amber hero, Confidence Duel and Rules & odds sit
 /// side by side, and the Points card shows the live balance. Games are free; prizes are Points only.
 class PlayTab extends ConsumerWidget {
-  const PlayTab({super.key, this.onOpenExpo});
-
-  /// Opens the Expo Challenge. When null, the hub pushes the screen itself.
-  final VoidCallback? onOpenExpo;
+  const PlayTab({super.key});
 
   Future<void> _open(BuildContext context, WidgetRef ref, Widget screen) async {
     await Navigator.of(
@@ -102,46 +98,6 @@ class PlayTab extends ConsumerWidget {
         ],
       ),
     );
-    final expo = HmCard(
-      key: const Key('play-expo'),
-      color: context.tint(HmTint.mint),
-      onTap:
-          onOpenExpo ?? () => _open(context, ref, const ExpoChallengeScreen()),
-      semanticLabel: 'Take the live challenge and win a sticker from our staff',
-      child: Row(
-        children: [
-          ClipRRect(
-            borderRadius: BorderRadius.circular(HmRadius.md),
-            child: const HmPicture(
-              HmPic.expoStall,
-              width: 84,
-              height: 64,
-              fit: BoxFit.cover,
-            ),
-          ),
-          const SizedBox(width: HmSpace.md),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  'Expo Challenge',
-                  style: text.titleMedium?.copyWith(
-                    fontWeight: FontWeight.w900,
-                  ),
-                ),
-                Text(
-                  '10 questions. Finish for a sticker code.',
-                  style: text.bodySmall,
-                ),
-              ],
-            ),
-          ),
-          const Icon(Icons.chevron_right_rounded),
-        ],
-      ),
-    );
-
     return SafeArea(
       child: LayoutBuilder(
         builder: (context, c) {
@@ -246,8 +202,6 @@ class PlayTab extends ConsumerWidget {
                             ),
                           ),
                         ),
-                        const SizedBox(height: HmSpace.md),
-                        HmEnter(index: 5, child: expo),
                       ],
                     ),
                   ),

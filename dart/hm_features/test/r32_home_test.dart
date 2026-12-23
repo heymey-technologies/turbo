@@ -1,6 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hm_design/hm_design.dart';
-import 'package:hm_features/src/expo/presentation/expo_hero_tile.dart';
 import 'package:hm_features/src/study_map/domain/study_map_view.dart';
 import 'package:hm_features/src/study_map/presentation/study_map_body.dart';
 import 'package:material_ui/material_ui.dart';
@@ -106,19 +105,6 @@ void main() {
       expect(sizes.length, lessThanOrEqualTo(2), reason: 'uniform widths');
     });
   }
-
-  testWidgets('Expo row is one compact line', (tester) async {
-    tester.view.physicalSize = const Size(360, 800);
-    tester.view.devicePixelRatio = 1;
-    addTearDown(tester.view.reset);
-    await tester.pumpWidget(_wrap(ExpoHeroTile(onOpen: () {})));
-    await tester.pumpAndSettle();
-    expect(tester.takeException(), isNull);
-    expect(
-      tester.getSize(find.byKey(const Key('today-expo-hero'))).height,
-      lessThan(90),
-    );
-  });
 
   testWidgets('compact hero is short and clips a long title to two lines', (
     tester,

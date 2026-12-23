@@ -26,21 +26,6 @@ void main() {
     expect(q.stem, stem);
   });
 
-  test('Expo Challenge parsing keeps the line breaks', () {
-    final c = ExpoJson.challenge({
-      'challengeId': 'c1',
-      'questions': [
-        {
-          'id': 'q1',
-          'stem': stem,
-          'options': [
-            {'id': 'a', 'text': '1 only'},
-          ],
-        },
-      ],
-    });
-    expect(c.questions.single.stem, stem);
-  });
 
   testWidgets('the question card shows each statement on its own line', (
     tester,
@@ -68,7 +53,10 @@ void main() {
     expect(text.data, contains('\n1. Article 14'));
     // Four lines tall at least: the breaks are rendered, not collapsed into one paragraph.
     final h = tester.getSize(find.text(stem)).height;
-    final line = (Theme.of(tester.element(find.text(stem))).textTheme.titleMedium!.fontSize!) *
+    final line =
+        (Theme.of(
+          tester.element(find.text(stem)),
+        ).textTheme.titleMedium!.fontSize!) *
         1.3;
     expect(h, greaterThanOrEqualTo(line * 4 - 1));
   });

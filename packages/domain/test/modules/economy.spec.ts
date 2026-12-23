@@ -127,8 +127,8 @@ describe("trophies", () => {
 
   it("awardTrophy is idempotent and rejects unknown codes", async () => {
     const { api } = make();
-    expect(await api.awardTrophy(U1, "expo_challenge")).toBe(true);
-    expect(await api.awardTrophy(U1, "expo_challenge")).toBe(false);
+    expect(await api.awardTrophy(U1, "subject_lit")).toBe(true);
+    expect(await api.awardTrophy(U1, "subject_lit")).toBe(false);
     await expect(api.awardTrophy(U1, "free_sparks" as never)).rejects.toThrow(DomainError);
   });
 });

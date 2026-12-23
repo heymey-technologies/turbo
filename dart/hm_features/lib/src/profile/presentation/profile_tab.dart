@@ -28,7 +28,6 @@ class ProfileTab extends ConsumerWidget {
     this.onOpenAlerts,
     this.onOpenAlertSettings,
     this.onReplayStory,
-    this.onOpenSticker,
     this.onOpenLeaderboard,
     this.onOpenPlan,
     this.onOpenSquad,
@@ -77,9 +76,6 @@ class ProfileTab extends ConsumerWidget {
   /// Replays "The Lamplighter" story (BOLT-0111). Hidden when null.
   final VoidCallback? onReplayStory;
 
-  /// Opens "Collect your sticker". Hidden when null.
-  final VoidCallback? onOpenSticker;
-
   /// BOLT-0113: shows Trophies and the weekly leaderboard link when set.
   final VoidCallback? onOpenLeaderboard;
 
@@ -104,12 +100,6 @@ class ProfileTab extends ConsumerWidget {
       'Replay the story',
       Icons.auto_stories_outlined,
       onReplayStory,
-    ),
-    (
-      'profile-sticker',
-      'Your sticker code',
-      Icons.confirmation_number_outlined,
-      onOpenSticker,
     ),
     ('profile-focus', 'Study Timer', Icons.timer_outlined, onOpenFocus),
     (

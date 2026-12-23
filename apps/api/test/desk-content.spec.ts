@@ -38,10 +38,8 @@ describe("flag and switch gates", () => {
   it("lists which routes a flag or switch closes", () => {
     expect(gatesFor("POST", "/v1/games/daily-spin").map((g) => g.key)).toEqual(["pause_games"]);
     expect(gatesFor("GET", "/v1/games/rules")).toEqual([]);
-    expect(gatesFor("POST", "/v1/expo/challenge/{challengeId}/submit").map((g) => g.key)).toEqual(["expo.challenge"]);
     expect(gatesFor("POST", "/v1/squads/{squadId}/messages").map((g) => g.key)).toEqual(["squads.chat"]);
     expect(gatesFor("POST", "/v1/squads/messages/{messageId}/report")).toEqual([]);
-    expect(gatesFor("GET", "/v1/desk/expo/questions")).toEqual([]);
   });
 
   const context = (method: string, url: string): ExecutionContext =>
@@ -65,8 +63,7 @@ describe("flag and switch gates", () => {
   it("a flag that is off closes its route; on, the request continues", async () => {
     // Once the gate lets a request through, the normal checks continue and pass.
     await expect(guard({ pause_games: false }).canActivate(context("GET", "/v1/games/daily-spin"))).resolves.toBe(true);
-    await expect(guard({ "expo.challenge": false }).canActivate(context("GET", "/v1/expo/challenge"))).rejects.toMatchObject({ code: "FEATURE_PAUSED" });
-    await expect(guard({ "expo.challenge": true }).canActivate(context("GET", "/v1/expo/challenge"))).resolves.toBe(true);
+    await expect(guard({ "squads.chat": false }).canActivate(context("POST", "/v1/squads/{squadId}/messages"))).rejects.toMatchObject({ code: "FEATURE_PAUSED" });
   });
 });
 
