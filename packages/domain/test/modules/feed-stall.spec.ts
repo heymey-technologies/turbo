@@ -89,7 +89,7 @@ describe("feed: qualifying posts for the stall checklist", () => {
 
   it("posts a server-written milestone with the same text rules and the mute check", async () => {
     const { feed, created } = setup([]);
-    await feed.shareComposed(A, `I scored 8/10 in the Expo Challenge on HeyMey.\n\n${"x".repeat(200)}`);
+    await feed.shareComposed(A, `I scored 8/10 in a quiz on HeyMey.\n\n${"x".repeat(200)}`);
     expect(created[0]).toMatchObject({ kind: "milestone", authorId: A, trackCode: "TNPSC_G4" });
     await expect(feed.shareComposed(A, "Reach me on whatsapp please")).rejects.toMatchObject({ code: "VALIDATION_FAILED" });
     await expect(setup([], { restricted: true }).feed.shareComposed(A, LONG)).rejects.toMatchObject({ code: "FEED_RESTRICTED" });

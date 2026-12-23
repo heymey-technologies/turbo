@@ -5,7 +5,6 @@ import 'package:hm_core/hm_core.dart';
 import '../../desk_admin/presentation/email_usage_screen.dart';
 import '../../desk_admin/presentation/roles_screen.dart';
 import '../../desk_admin/presentation/staff_screen.dart';
-import '../../desk_ops/presentation/challenges_screen.dart';
 import '../../desk_ops/presentation/exam_changes_screen.dart';
 import '../../desk_ops/presentation/focus_apps_screen.dart';
 import '../../desk_ops/presentation/ops_screens.dart';
@@ -28,9 +27,6 @@ import '../../desk_moderation/presentation/moderation_screens.dart';
 import '../../desk_studio/presentation/studio_screens.dart';
 import '../../desk_support/presentation/support_screens.dart';
 import '../../desk_users/presentation/users_screens.dart';
-import '../../desk_ops/presentation/expo_bank_screen.dart';
-import '../../desk_ops/presentation/stall_screen.dart';
-import '../../desk_ops/presentation/sticker_codes_screen.dart';
 import '../../sign_in/application/desk_sign_in_controller.dart';
 import 'desk_dashboard.dart';
 import 'desk_global.dart';
@@ -60,7 +56,6 @@ const deskGroupOrder = <String>[
   'Moderation',
   'Operations',
   'Money',
-  'Stall and expo',
   'Admin',
 ];
 
@@ -73,7 +68,6 @@ const deskGroupIcons = <String, IconData>{
   'Moderation': Icons.shield_outlined,
   'Operations': Icons.settings_suggest_outlined,
   'Money': Icons.payments_outlined,
-  'Stall and expo': Icons.storefront_outlined,
   'Admin': Icons.admin_panel_settings_outlined,
 };
 
@@ -204,28 +198,6 @@ enum DeskSection {
     'SUPPORT_AGENT',
     'ADMIN',
   }),
-  // Stall and expo
-  stall('Stall and expo', 'Stall', Icons.storefront_outlined, {
-    'OPS',
-    'ADMIN',
-    'SUPPORT_AGENT',
-  }),
-  stickers(
-    'Stall and expo',
-    'Sticker codes',
-    Icons.verified_outlined,
-    stickerCodeRoles,
-  ),
-  challenges('Stall and expo', 'Challenges', Icons.emoji_events_outlined, {
-    'OPS',
-    'ADMIN',
-    'PUBLISHER',
-  }),
-  expoBank('Stall and expo', 'Challenge questions', Icons.quiz_outlined, {
-    'OPS',
-    'ADMIN',
-    'PUBLISHER',
-  }),
   // Admin: only ever ADMIN
   staff('Admin', 'Staff and roles', Icons.group_outlined, {'ADMIN'}),
   roleDefs('Admin', 'Role definitions', Icons.rule_folder_outlined, {'ADMIN'}),
@@ -248,10 +220,6 @@ enum DeskSection {
     DeskSection.home => const DeskDashboard(),
     DeskSection.notifications => const DeskNotificationsScreen(),
     DeskSection.questionBank => const QuestionBankScreen(),
-    DeskSection.stall => const StallScreen(),
-    DeskSection.stickers => const StickerCodesScreen(),
-    DeskSection.challenges => const ChallengesScreen(),
-    DeskSection.expoBank => const ExpoBankScreen(),
     DeskSection.support => const SupportScreen(),
     DeskSection.users => const UsersScreen(),
     DeskSection.moderation => const ModerationScreen(),

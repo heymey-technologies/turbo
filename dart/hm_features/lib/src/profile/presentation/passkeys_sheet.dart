@@ -26,6 +26,18 @@ Future<void> showPasskeysSheet(BuildContext context) =>
       builder: (_) => const PasskeysSheet(),
     );
 
+/// Registers a passkey for the signed-in account. False when the learner closed the phone's prompt.
+Future<bool> registerPasskey(WidgetRef ref) async {
+  final api = ref.read(hmApiProvider);
+  final ceremony = await api.passkeyRegisterOptions();
+  final credential = await ref
+      .read(signInPlatformProvider)
+      .createPasskey(ceremony.options);
+  if (credential == null) return false;
+  await api.passkeyRegister(ceremony.ceremonyId, credential);
+  return true;
+}
+
 class PasskeysSheet extends ConsumerStatefulWidget {
   const PasskeysSheet({super.key});
 
@@ -55,16 +67,10 @@ class _PasskeysSheetState extends ConsumerState<PasskeysSheet> {
     }
   }
 
-  Future<void> _add() => _run(() async {
-    final api = ref.read(hmApiProvider);
-    final ceremony = await api.passkeyRegisterOptions();
-    final credential = await ref
-        .read(signInPlatformProvider)
-        .createPasskey(ceremony.options);
-    if (credential == null) return false;
-    await api.passkeyRegister(ceremony.ceremonyId, credential);
-    return true;
-  }, 'Passkey added. Next time, choose "Sign in with a passkey".');
+  Future<void> _add() => _run(
+    () => registerPasskey(ref),
+    'Passkey added. Next time, choose "Sign in with a passkey".',
+  );
 
   Future<void> _remove(PasskeyInfo p) => _run(() async {
     await ref.read(hmApiProvider).deletePasskey(p.credentialId);

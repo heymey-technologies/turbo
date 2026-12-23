@@ -2056,63 +2056,8 @@ class HmApi {
     ),
   );
 
-  // ------------------------------------------------------------------ Stall: expo challenge + sticker codes (BOLT-0112)
-
-  /// `GET /v1/expo/challenge` (contract `ExpoChallenge`). Never carries answers.
-  Future<Map<String, dynamic>> startExpoChallenge() async =>
-      _map(await _get('/v1/expo/challenge'));
-
-  /// `POST /v1/expo/challenge/{id}/submit` (contract `SubmitExpoChallengeBody` -> `ExpoChallengeResult`).
-  /// Each answer: `{questionId, optionId (null = no answer), ms}`.
-  /// Pass the same [idempotencyKey] on a retry so the server scores the attempt once; a fresh key is
-  /// used when it is null.
-  Future<Map<String, dynamic>> submitExpoChallenge(
-    String challengeId,
-    List<Map<String, Object?>> answers, {
-    String? idempotencyKey,
-    int? leftApp,
-    int? screenCaptures,
-  }) async => _map(
-    await _call(
-      'POST',
-      '/v1/expo/challenge/${Uri.encodeComponent(challengeId)}/submit',
-      body: {
-        'answers': answers,
-        'leftApp': ?leftApp,
-        'screenCaptures': ?screenCaptures,
-      },
-      idempotent: true,
-      idempotencyKey: idempotencyKey,
-    ),
-  );
-
   /// A fresh Idempotency-Key for a write the caller may retry.
   String newIdempotencyKey() => _newKey();
-
-  /// `GET /v1/me/sticker-code` (contract `MyStickerCode`): `{code: String?, redeemed: bool}`.
-  Future<Map<String, dynamic>> getMyStickerCode() async =>
-      _map(await _get('/v1/me/sticker-code'));
-
-  /// `GET /v1/expo/checklist` (contract `ExpoChecklist`, D-2026-11-30-10): both steps, the server-written
-  /// share text and the sticker code once both steps are done (the server issues it here).
-  Future<Map<String, dynamic>> getExpoChecklist() async =>
-      _map(await _get('/v1/expo/checklist'));
-
-  /// `POST /v1/expo/share-result` (contract `ShareExpoResultBody` -> `ExpoChecklist`): posts the passed result
-  /// to my feed with an optional own [line]. Throws `EXPO_CHALLENGE_NOT_PASSED`, `VALIDATION_FAILED` or
-  /// `FEED_RESTRICTED`.
-  Future<Map<String, dynamic>> shareExpoResult({
-    String? line,
-    String? idempotencyKey,
-  }) async => _map(
-    await _call(
-      'POST',
-      '/v1/expo/share-result',
-      body: {'line': ?line},
-      idempotent: true,
-      idempotencyKey: idempotencyKey,
-    ),
-  );
 
   /// `GET /v1/desk/admin/staff` (contract `StaffList`): everyone with a Desk role. ADMIN only.
   Future<Map<String, dynamic>> listStaff() async =>

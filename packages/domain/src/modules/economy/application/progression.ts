@@ -129,7 +129,7 @@ async function unlock(d: ProgressionDeps, userId: string, def: TrophyDefRow): Pr
   return d.repo.awardTrophy(userId, def.code, d.clock.now(), points > 0 ? { points } : undefined);
 }
 
-/** Award a trophy that a module reports as an event (e.g. expo_challenge). Idempotent. Unknown or switched-off codes are refused. */
+/** Award a trophy that a module reports as an event . Idempotent. Unknown or switched-off codes are refused. */
 export async function awardTrophy(d: ProgressionDeps, userId: string, code: string): Promise<boolean> {
   const def = (await d.repo.trophyCatalogue()).find((t) => t.code === code);
   if (!def) throw new DomainError("VALIDATION_FAILED", { trophy: code });
