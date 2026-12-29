@@ -4,7 +4,7 @@
 -- It is 050 + 051 + r33 in one idempotent, undoable run, with an exam filter and a snapshot of everything it changes.
 --
 -- HOW TO RUN (read docs/ops/GO_LIVE_RUNBOOK.md first; it has the same steps with screenshots of what to expect):
---   0. Backup first (CLAUDE.md section 11; docs/BACKUP.md). Run on STAGING and test the app. Production only after that.
+--   0. Run on STAGING and test the app. Production only after that.
 --   1. Section 0 below holds every setting. Leave `apply` = false and run the WHOLE file once: it changes nothing and the
 --      last result shows the PREVIEW (per exam: what will change and what is excluded and why).
 --   2. Set `apply` = true (and edit `exams` if you go exam by exam) and run the WHOLE file again. Only the final result is

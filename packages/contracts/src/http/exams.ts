@@ -104,6 +104,8 @@ export const UserExams = z
   .object({
     main: ExamSummary.nullable(),
     others: z.array(ExamSummary),
+    /** Exams I chose that are not offered right now (their content is not ready). My choice is kept; the app explains it. */
+    paused: z.array(ExamSummary),
   })
   .openapi("UserExams");
 

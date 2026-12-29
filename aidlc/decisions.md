@@ -466,3 +466,11 @@ Recorded by: Claude (feat/remove-expo-onboarding).
   Supabase Storage.
 Decided by: founder (2026-12-29, move, focus and free plan). The method is Claude's proposal; running the SQL is the founder's step.
 Recorded by: Claude (fix/repo-cutover-and-egress).
+
+- D-2026-12-29-02. Only six exams are offered: TNPSC Group 4, Group 2, Group 2A, CA Foundation, CS Executive and TN TET. All others are
+  hidden, also for learners who chose them; those learners see which exams are ready and that more will come. This replaces "exams that
+  learners already use stay visible" in D-2026-12-29-01. "Delete" is done as hide (`Exam.status = draft`), so nothing is lost. The backup
+  project, its GitHub jobs and the restore guides are removed; HeyMey runs on the production project alone. Risk accepted: Supabase Free
+  has no backups, so data that is deleted or damaged cannot be restored.
+Decided by: founder (2026-12-29, "we dont need backup we can go with prod alone" and "delete other exams, only focus on priority exams").
+Recorded by: Claude (feat/priority-exams-only).

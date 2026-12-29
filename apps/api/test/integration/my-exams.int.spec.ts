@@ -90,7 +90,7 @@ describe("my exams over HTTP with a real session (§17.1 step 4)", () => {
     await makePro(userId);
     const empty = await call("GET", "/v1/me/exams", { token });
     expect(empty.statusCode).toBe(200);
-    expect(empty.json()).toEqual({ main: null, others: [] });
+    expect(empty.json()).toEqual({ main: null, others: [], paused: [] });
 
     const put = await call("PUT", "/v1/me/exams", { token, body: { mainExamCode: "tnpsc-group-4", otherExamCodes: ["tnpsc-group-2", "ssc-mts"] } });
     expect(put.statusCode).toBe(200);

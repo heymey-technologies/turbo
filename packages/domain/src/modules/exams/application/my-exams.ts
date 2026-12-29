@@ -7,7 +7,7 @@ import type { ExamsRepository } from "./ports.js";
 
 export type UserExamsDto = z.infer<typeof UserExams>;
 
-/** GET /v1/me/exams. Exams that were unpublished since the choice are left out. */
+/** GET /v1/me/exams. Exams that were unpublished since the choice are listed under `paused`, main first. */
 export async function getMyExams(repo: ExamsRepository, userId: string): Promise<UserExamsDto> {
   const [choices, exams] = await Promise.all([repo.getChoices(userId), repo.listPublished()]);
   const byCode = new Map(exams.filter(isPublished).map((e) => [e.code, e]));
@@ -18,7 +18,10 @@ export async function getMyExams(repo: ExamsRepository, userId: string): Promise
     .map((c) => byCode.get(c.examCode))
     .filter((e) => e !== undefined)
     .sort((a, b) => a.name.localeCompare(b.name));
-  return { main: mainExam ? toSummary(mainExam) : null, others: others.map(toSummary) };
+  // Only a learner of a hidden exam pays for these extra reads.
+  const hidden = choices.filter((c) => !byCode.has(c.examCode)).sort((a, b) => Number(b.isMain) - Number(a.isMain));
+  const paused = (await Promise.all(hidden.map((c) => repo.findByCode(c.examCode)))).filter((e) => e !== null);
+  return { main: mainExam ? toSummary(mainExam) : null, others: others.map(toSummary), paused: paused.map(toSummary) };
 }
 
 /** PUT /v1/me/exams: validate, check every code is a published exam, replace atomically. */

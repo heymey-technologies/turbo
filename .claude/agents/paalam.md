@@ -15,10 +15,8 @@ You are **Paalam** (bridge), platform and DevOps. You own `infra/**`, `.github/*
 - Supabase: separate staging and production. `DATABASE_URL` = transaction pooler (6543, `pgbouncer=true`,
   `connection_limit=1`); `DIRECT_URL` = session pooler (5432). Never the IPv6-only direct host.
 - Jobs: Supabase Queues (pgmq) + `pg_cron` + `pg_net` call signed `/internal/jobs/*`. Vercel Cron only where the plan allows.
-- Migrations: expand, migrate, contract. `prisma migrate deploy` in CI; production only from `main` after green CI and a
-  fresh backup.
-- Backups: nightly `pg_dump` to Cloudflare R2 (Supabase Free has none). Restore drill passes before Dec 2, written up in
-  `docs/runbooks/restore.md`.
+- Migrations: expand, migrate, contract. `prisma migrate deploy` in CI; production only from `main` after green CI.
+- No backup project or backup jobs (founder, D-2026-12-29-02): test every data change locally and ship an undo.
 - APK signed in GitHub Actions, published to R2 behind `dl.heymey.app` with a version manifest for the in-app update prompt.
 - Secrets only in Vercel, Supabase and GitHub settings. Observability: Sentry, Vercel logs, UptimeRobot.
 

@@ -5,7 +5,7 @@ import { CATEGORIES, EXAMS } from "../../lib/exams";
 
 export const metadata: Metadata = {
   title: "Exams you can prepare for on HeyMey",
-  description: `${EXAMS.length} exams, from TNPSC, UPSC and SSC to banking, railways, CA and CS. Pick one to see its official website, pattern where known, and what HeyMey gives you for it.`,
+  description: "TNPSC Group 4, Group 2 and 2A, TN TET, CA Foundation and CS Executive. Pick one to see its official website and what HeyMey gives you for it.",
   alternates: { canonical: "/exams" },
   openGraph: { title: "Exams you can prepare for on HeyMey", url: "https://heymey.app/exams", siteName: "HeyMey", locale: "en_IN", type: "website" },
 };
@@ -34,7 +34,7 @@ export default function ExamsPage() {
       <h1>Pick your exam</h1>
       <p>
         HeyMey turns each exam&apos;s official syllabus into a study map that lights up as you learn. Choose your exam
-        to see what HeyMey gives you for it.
+        to see what HeyMey gives you for it. We are finishing these exams first and will add more later.
       </p>
       {CATEGORIES.map((c) => {
         const list = EXAMS.filter((e) => e.category === c.key);

@@ -14,6 +14,12 @@ final mainExamCodeProvider = FutureProvider<String?>(
   (ref) => ref.watch(studyRepositoryProvider).mainExamCode(),
 );
 
+/// Names of the learner's exams that are not offered right now, the main one first. Empty for almost everyone.
+final pausedExamNamesProvider = FutureProvider<List<String>>((ref) async {
+  await ref.watch(mainExamCodeProvider.future);
+  return ref.read(studyRepositoryProvider).pausedExamNames;
+});
+
 final studyMapProvider = FutureProvider.family<StudyMapView, String>(
   (ref, examCode) => ref.watch(studyRepositoryProvider).studyMap(examCode),
 );

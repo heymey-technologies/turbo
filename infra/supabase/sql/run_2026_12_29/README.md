@@ -5,9 +5,9 @@ the next number. Every file can be run twice without harm. If one shows an error
 
 ## Before you start
 
-1. Run the backup: GitHub, Actions, **db-backup**, Run workflow, tick **full** if it is shown. Wait for the green tick.
+1. There is no database backup (founder decision). Nothing here deletes learner data, and 23 to 25 have an undo file.
 2. Run `00a_what_has_been_run.sql`. It changes nothing and lists each file as DONE, PARTLY or NOT RUN.
-3. Run `00b_learners_per_exam.sql` and save the result. It decides whether step 24 is safe for you.
+3. Run `00b_learners_per_exam.sql` and save the result. It shows how many learners will see the notice after 24.
 
 ## Run order
 
@@ -21,7 +21,7 @@ the next number. Every file can be run twice without harm. If one shows an error
 | `15` to `20` | Group 2 and 2A lessons and questions, waiting | Nothing |
 | `21` to `22` | CA Foundation lessons and questions, waiting | Nothing |
 | **`23`** | **Publishes** the waiting content of the priority exams | New lessons and questions |
-| **`24`** | Hides other exams from the list, only those with no learners | Shorter exam list for new learners |
+| **`24`** | Hides every exam except the six priority exams. **Only after the release with the "not ready yet" notice is live** | Learners of a hidden exam see the notice and choose another exam |
 | **`25`** | Stops giving out old questions that the new sets replace | Newer questions in practice |
 | `undo/UNDO_23_24_25.sql` | Puts back exactly what 23, 24 and 25 changed | |
 
@@ -38,7 +38,7 @@ The app can take 5 minutes to show changes to topics and exams.
 ## Why nothing is deleted
 
 Learners' lamps, answers, mistakes and mocks point at the old topics and questions. Deleting those rows would wipe their progress, so 23 and 25 take old
-content out of use instead. Learners who chose an exam outside the priority list keep it.
+content out of use instead. Learners who chose a hidden exam keep that choice and their progress in the database until they pick another exam.
 
 ## Tested
 

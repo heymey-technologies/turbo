@@ -14,7 +14,7 @@ export default function OgImage() {
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
           <div style={{ display: "flex", fontSize: 76, fontWeight: 800, lineHeight: 1.05 }}>Your exam syllabus, as a map of lamps.</div>
-          <div style={{ display: "flex", fontSize: 34, color: "#444" }}>TNPSC, UPSC, SSC, banking, railways, CA, CS and more. Free to start.</div>
+          <div style={{ display: "flex", fontSize: 34, color: "#444" }}>TNPSC, TN TET, CA Foundation and CS Executive. Free to start.</div>
         </div>
         <div style={{ display: "flex", fontSize: 30, color: "#1f4fa3", fontWeight: 700 }}>heymey.app</div>
       </div>

@@ -40,19 +40,19 @@ Dates are no longer fixed; the founder sets them. Work follows the phases in the
 | Background jobs (was BullMQ worker + scheduler) | Supabase Queues (pgmq) + `pg_cron` + `pg_net` calling signed `/internal/jobs/*` endpoints on Vercel | Every one of the 8 old processors becomes an idempotent, chunked HTTP job. Vercel Cron is used only where its plan frequency allows. |
 | Realtime (was `apps/realtime`, Socket.IO) | Supabase Realtime (broadcast + presence) | The server stays authoritative: game and room state live in Postgres and change only through API endpoints. Clients only listen. Check current free-tier connection limits. |
 | Cache, rate limits, idempotency (was Valkey) | Postgres tables with TTL cleanup jobs | Add Upstash Redis free tier only if measurements show the need. |
-| Files | Supabase Storage (content packs, avatars); Cloudflare R2 (APK downloads, backups) | Signed URLs for Pro packs. |
+| Files | Supabase Storage (content packs, avatars); Cloudflare R2 (APK downloads) | Signed URLs for Pro packs. |
 | Sign-in | Email OTP only at first sign-up and forgot-password, then password; passkeys (WebAuthn, `credential_manager`); Continue with Google | Never SMS. |
 | Email | Brevo from `notifications@heymey.app` (300/day) → Gmail SMTP `heymeyapp@gmail.com` (500/day) → other providers when quotas run out | SPF, DKIM and DMARC on heymey.app. |
 | Push | Firebase Cloud Messaging | APNs when iOS ships. |
 | AI | `packages/ai-gateway` only: OpenRouter and Gemini, free models first | Budgets, fallbacks, no personal data in prompts, log costs. |
 | Payments | Razorpay (account of HeyMey Technologies; **test mode** now) | Orders for one-time payments, Subscriptions for Pro; the webhook is the source of truth. Keys `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET`: test keys in the git-ignored root `.env` (local) and Vercel staging, live keys only in Vercel production. The secret never reaches the app. Flag `billing.live=false` until the founder switches to live keys. Play Store build's billing approach is a founder decision. |
 | Observability | Sentry (Flutter + NestJS), PostHog (after consent), Vercel logs, UptimeRobot | Strip personal data from events. |
-| CI/CD | GitHub Actions → Vercel; `prisma migrate deploy`; APK build; daily database backup (`db-backup`, see `docs/BACKUP.md`); daily papers job | Production deploys only from `main` after CI is green. |
+| CI/CD | GitHub Actions → Vercel; `prisma migrate deploy`; APK build; daily papers job | Production deploys only from `main` after CI is green. |
 
 Free-tier facts every agent must respect:
-- Supabase Free has no backups of its own and pauses after a week idle. The `db-backup` Action copies production into
-  a second Supabase Free project (owned by the founder) every day at 02:00 IST, keeps the dump 7 days as an artifact
-  (and in R2 when configured), and runs a weekly row-count drill. Restore steps: `docs/BACKUP.md`.
+- Supabase Free has no backups of its own and pauses after a week idle. HeyMey runs on the production project alone: the
+  founder removed the backup project and its jobs (D-2026-12-29-02). So a lost row cannot be restored: every data change needs
+  a tested script that keeps the old rows and has an undo.
 - Free tiers only until real revenue.
 - Vercel Hobby is for **non-commercial** use. Before the first real payment or paid promotion, the founder moves the team
   to Pro. Flag this in the release checklist; do not decide it yourself.
@@ -264,13 +264,14 @@ Details per area: `docs/r30/chat.md`, `feed.md`, `learn.md`, `ops.md`.
 
 ## 11. Never
 
-Push to `main` without green CI. Run a production migration without a fresh backup. Delete user data outside the deletion flow.
+Push to `main` without green CI. Run a production migration that was not tested on a local copy, or that deletes rows without an undo. Delete user data outside the deletion flow.
 Commit secrets. Disable or weaken the firewall tests. Seed unverified or SEED data as real. Scrape a source on the
 not-allowed list. Use an invented person, review or number anywhere.
 
 ## 12. Focus-exam content work: read `docs/content/HANDOFF.md` first
 
-Pending production SQL, in run order: `infra/supabase/sql/run_2026_12_29/README.md`.
+Only six exams are offered (TNPSC Group 4, 2 and 2A, CA Foundation, CS Executive, TN TET); the rest are hidden, not deleted
+(D-2026-12-29-02). Pending production SQL, in run order: `infra/supabase/sql/run_2026_12_29/README.md`.
 Any session touching content, syllabus maps or exam SQL starts with `docs/content/HANDOFF.md` and
 `node scripts/content/focus-status.mjs`. Founder standing rules: **never push** (no `git push`, no PR) until the
 founder says so in that chat; commit locally on `feat/focus-exam-g4` only; never run SQL or touch a database; all

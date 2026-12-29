@@ -113,7 +113,7 @@ describe("my exams", () => {
 
   it("starts empty", async () => {
     const api = createExamsModule({ repository: fakeRepo(exams).repo, clock });
-    expect(await api.getMyExams(USER)).toEqual({ main: null, others: [] });
+    expect(await api.getMyExams(USER)).toEqual({ main: null, others: [], paused: [] });
   });
 
   it("saves main + others and returns summaries", async () => {
@@ -151,7 +151,7 @@ describe("my exams", () => {
     const api = createExamsModule({ repository: repo, clock });
     await api.setMyExams(USER, { mainExamCode: "tnpsc-group-4", otherExamCodes: ["ssc-mts"] });
     const res = await api.setMyExams(USER, { mainExamCode: "tnpsc-group-2" });
-    expect(res).toEqual({ main: expect.objectContaining({ code: "tnpsc-group-2" }), others: [] });
+    expect(res).toEqual({ main: expect.objectContaining({ code: "tnpsc-group-2" }), others: [], paused: [] });
   });
 
   it("unknown or unpublished exam -> EXAM_NOT_FOUND and nothing written", async () => {
@@ -174,12 +174,16 @@ describe("my exams", () => {
     expect(writes).toHaveLength(0);
   });
 
-  it("a chosen exam that is later unpublished is left out", async () => {
+  it("a chosen exam that is later unpublished moves to paused", async () => {
     const list = [...exams];
     const { repo } = fakeRepo(list);
     const api = createExamsModule({ repository: repo, clock });
     await api.setMyExams(USER, { mainExamCode: "tnpsc-group-4", otherExamCodes: ["ssc-mts"] });
     list[0] = { ...exams[0], status: "archived" } as ExamRecord;
-    expect(await api.getMyExams(USER)).toEqual({ main: null, others: [expect.objectContaining({ code: "ssc-mts" })] });
+    expect(await api.getMyExams(USER)).toEqual({
+      main: null,
+      others: [expect.objectContaining({ code: "ssc-mts" })],
+      paused: [expect.objectContaining({ code: "tnpsc-group-4", name: "TNPSC Group 4" })],
+    });
   });
 });

@@ -10,7 +10,7 @@ Owner: founder. Status: living checklist, kept with the code. Items marked **[yo
 | **[you]** Vercel (3-4 projects: api, marketing, app, desk) | Hosting | **Move the team to Pro before the first real payment**: Hobby is non-commercial. Region `bom1` for the API. |
 | **[you]** Supabase, two projects (staging, production) | Database, Vault, cron, queues | Free tier has **no backups** and pauses when idle. Use Pro for production, or keep the nightly dump to R2 mandatory. |
 | **[you]** Razorpay (HeyMey Technologies) | Payments | Test mode now. For live: KYC complete, bank account, webhook configured. No GST registration while under the threshold (2026-12-02). |
-| **[you]** Cloudflare R2 | APK downloads, nightly `pg_dump` backups | Separate bucket for backups, no public access. |
+| **[you]** Cloudflare R2 | APK downloads | |
 | **[you]** Brevo (primary) and Resend (fallback) | Email OTP, receipts | Verify the sending domain: SPF, DKIM, DMARC on heymey.app. |
 | **[you]** Firebase (FCM) | Push notifications | `google-services.json` for the Android app; server key in Vercel only. |
 | **[you]** Sentry, PostHog, UptimeRobot | Errors, analytics (after consent), uptime | Strip personal data from events. |
@@ -27,21 +27,21 @@ API (Vercel): `DATABASE_URL` (transaction pooler, 6543, `pgbouncer=true`, `conne
 `RAZORPAY_WEBHOOK_SECRET`, `BILLING_LIVE` (`false` until the founder switches), `JOBS_SECRET` (32+ chars, same value in Supabase Vault),
 `PAPERS_SERVICE_URL`, `PAPERS_SERVICE_SECRET`, `TRUST_PROXY_HOPS` (check on staging; probably `1`), AI keys, FCM credentials.
 Staging uses Razorpay **test** keys; production uses live keys only after the go-live checklist below.
-Marketing: none secret. App/Desk builds: `API_BASE_URL` (GitHub variable). GitHub secrets: Android keystore (set), Vercel tokens, R2 keys for backups.
+Marketing: none secret. App/Desk builds: `API_BASE_URL` (GitHub variable). GitHub secrets: Android keystore (set), Vercel tokens.
 Rotate any secret that was ever pasted in a chat or file.
 
-## 3. Database runbook (Supabase SQL editor, in order, staging first, then production after a fresh backup)
+## 3. Database runbook (Supabase SQL editor, in order, staging first, then production)
 
 1. `01`-`04` base schema and security (already applied)  2. `05_desk_squads_focus`  3. `06_past_papers`  4. `07_v2_platform`
 5. `08_exam_tracks`  6. `09_syllabus_v2`  7. `10_dynamic_config`  8. set `JOBS_SECRET` in Vercel and Vault, then `11_cron_jobs` and `12_cron_jobs_more`
 9. the final v2 migration (feed, referrals, chat read, exam columns, `leftApp`, billing columns), generated from the Prisma schema diff at the end.
 10. `13_invoices`, `14_v2_schema_diff`, then `15_billing_v2` (UPI Autopay `Subscription` table, `Product.razorpayPlanId`, enum values `track_addon` and seat plan `pending`, recurring product rows, `institutions-sweep` schedule). Re-run `12` and `15` after any re-run of `11`.
 Then: grant staff roles (`04_grant_staff`), set TOTP for staff, run seeds only on staging. Verify with the smoke tests in section 8.
-**Never run a production migration without a fresh backup.** Row-level security stays on for every table; the API connects with the service role.
+Row-level security stays on for every table; the API connects with the service role.
 
 ## 4. Backups, recovery, monitoring
 
-- **[dev]** Nightly `pg_dump` to R2 via GitHub Actions; **[test]** a restore drill must pass before launch; keep 30 daily and 12 monthly dumps.
+- No database backups: production runs alone by founder decision (D-2026-12-29-02).
 - **[dev]** UptimeRobot on `/health` for api, app, desk, marketing; Sentry alerts to the founder's email/phone.
 - **[dev]** Status of scheduled jobs visible in Desk Ops; alert if a job has not run in 2 expected windows.
 - Incident plan: who decides, how to roll back a Vercel deploy (promote previous), how to disable billing (`BILLING_LIVE=false`), how to hide a feed (Desk flag).
@@ -85,7 +85,7 @@ Then: grant staff roles (`04_grant_staff`), set TOTP for staff, run seeds only o
 
 ## 9. Release steps
 
-1. Final tests pass on `dev/v2`. 2. Take a fresh Supabase backup. 3. Run the SQL runbook on staging, smoke test, then production.
+1. Final tests pass on `dev/v2`. 2. Run the SQL runbook on staging, smoke test, then production.
 4. Push `dev/v2` as PRs by bolt (or one release PR), CI green, merge to `main`. 5. Vercel deploys api, marketing, app, desk; the Android workflow publishes the APK.
 6. Founder-run checks: `/health`, sign-in, one payment (test, then live), Desk login with TOTP, a job run in Desk Ops. 7. Announce only after a clean 24 hours.
 No deploys during stall hours; critical fixes only, after hours.

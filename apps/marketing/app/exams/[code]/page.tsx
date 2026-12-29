@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { StallShell } from "../../../components/stall/Shell";
-import { CATEGORIES, EXAMS, examByCode } from "../../../lib/exams";
+import { CATEGORIES, EXAMS, examByCode, isLaterExam } from "../../../lib/exams";
 
 export function generateStaticParams() {
   return EXAMS.map((e) => ({ code: e.code }));
@@ -23,8 +23,12 @@ export async function generateMetadata({ params }: { params: Promise<{ code: str
 }
 
 export default async function ExamPage({ params }: { params: Promise<{ code: string }> }) {
-  const exam = examByCode((await params).code);
-  if (!exam) notFound();
+  const { code } = await params;
+  const exam = examByCode(code);
+  if (!exam) {
+    if (isLaterExam(code)) redirect("/exams");
+    notFound();
+  }
   const category = CATEGORIES.find((c) => c.key === exam.category);
   const p = exam.pattern;
   // Structured data: what the page is about. No ratings, reviews or counts (nothing invented).

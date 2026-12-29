@@ -1,5 +1,5 @@
 -- 23_publish_priority_exams.sql: puts the new lessons and questions of the priority exams in front of learners.
--- FOUNDER ACTION. Run after 02 to 22 and after a fresh backup.
+-- FOUNDER ACTION. Run after 02 to 22.
 --
 -- READ THIS FIRST: nobody on staff has checked this content line by line. "reviewedBy" stays empty, so the app labels the questions as
 -- not yet verified. Running this file is the founder's decision to show it anyway.

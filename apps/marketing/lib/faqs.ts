@@ -6,7 +6,7 @@ export const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "Which exams does HeyMey cover?",
-    a: "Government exams (UPSC, SSC, banking, railways, TNPSC and other state PSCs, defence, CTET, TN TET and TRB, judicial services) and professional courses (CA, CS, CMA, UGC NET, CSIR NET). TNPSC has the full course today; for other exams you start with the official syllabus map and practice while our team writes and checks the lessons. Exam Alerts come only from official websites, and a person checks every alert before it reaches you.",
+    a: "TNPSC Group 4, TNPSC Group 2 and 2A, TN TET, CA Foundation and CS Executive. We are finishing these first and will add more exams later. Exam Alerts come from official websites only.",
   },
   {
     q: "How does the Study Map and Lamp system work?",
