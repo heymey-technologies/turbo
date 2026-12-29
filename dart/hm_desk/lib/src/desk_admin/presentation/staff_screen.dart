@@ -30,11 +30,7 @@ const staffRoles = <(String, String, String)>[
     'Moderator',
     'Works reported posts, squad chat and the feed. Applies and lifts sanctions.',
   ),
-  (
-    'OPS',
-    'Ops',
-    'Runs exam data: papers, tracks, mocks, Exam Alerts.',
-  ),
+  ('OPS', 'Ops', 'Runs exam data: papers, tracks, mocks, Exam Alerts.'),
   (
     'FINANCE',
     'Finance',

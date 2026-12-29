@@ -147,14 +147,11 @@ class _MdBlockView extends StatelessWidget {
       MdHeading() => Semantics(
         header: true,
         child: Text.rich(
-          _spans(
-            b.spans,
-            switch (b.level) {
-              1 => text.headlineSmall,
-              2 => text.titleLarge,
-              _ => text.titleMedium,
-            },
-          ),
+          _spans(b.spans, switch (b.level) {
+            1 => text.headlineSmall,
+            2 => text.titleLarge,
+            _ => text.titleMedium,
+          }),
         ),
       ),
       MdParagraph() => Text.rich(_spans(b.spans, text.bodyLarge)),
@@ -422,18 +419,14 @@ class _Contents extends StatelessWidget {
                     children: [
                       ConstrainedBox(
                         constraints: BoxConstraints(
-                          minWidth: MediaQuery.textScalerOf(
-                            context,
-                          ).scale(22),
+                          minWidth: MediaQuery.textScalerOf(context).scale(22),
                         ),
                         child: Text(
                           '${n + 1}',
                           style: text.bodyMedium?.copyWith(
                             color: p.primaryText,
                             fontWeight: FontWeight.w900,
-                            fontFeatures: const [
-                              FontFeature.tabularFigures(),
-                            ],
+                            fontFeatures: const [FontFeature.tabularFigures()],
                           ),
                         ),
                       ),

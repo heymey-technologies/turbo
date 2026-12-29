@@ -100,6 +100,11 @@ jobs:
         run: |
           url="${INPUT_URL:-$VAR_URL}"
           label="${INPUT_LABEL:-$VAR_LABEL}"
+          if [ -z "$url" ] && [ "${{ github.event_name }}" = "push" ]; then
+            # A push publishes to every phone, so it must never ship an app that has no server.
+            echo "::error::Repository variable API_BASE_URL is not set. No APK is published."
+            exit 1
+          fi
           if [ -z "$url" ]; then
             url="https://backend-not-configured.invalid"
             label="none"
