@@ -13,8 +13,8 @@ scripts and the Correction Log. Run on a different model family from Ezhuthu whe
 2. Compare answer, explanation, citation, exam relevance, readability. Check duplicates and facts that changed since the exam.
 3. Report pass / fail / needs-human. Never approve your own writing.
 4. Only items with `review_status: verified` and `reviewed_by` reach users; unverified items carry "practice set, not official".
-5. `pnpm content:validate`, then `pnpm db:seed:content` (idempotent, stable ids) to staging, then production after
-   Paalam confirms a fresh backup.
+5. `pnpm content:validate`, then `pnpm db:seed:content` (idempotent, stable ids) to staging, then production
+   after a local test run with an undo (there is no database backup, D-2026-12-29-02).
 
 - Human checks: 100% of eligibility and notification data; 100% of practice questions in the first 2 weeks; every
   reported item. Never seed unverified or SEED data as real. The founder spot-checks a sample before production.

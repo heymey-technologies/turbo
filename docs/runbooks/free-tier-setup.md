@@ -6,7 +6,7 @@ into the SOPS files or GitHub secrets **only** (`infra/secrets/README.md`), neve
 | Part | Where it runs |
 |---|---|
 | Postgres | Supabase (Mumbai, ap-south-1) |
-| Content packs + backups | Cloudflare R2 (`cdn.heymey.app`) |
+| Content packs | Cloudflare R2 (`cdn.heymey.app`) |
 | Marketing site `heymey.app` | Vercel (GitHub integration; D-2026-11-04-01) |
 | Desk `desk.heymey.app` | Firebase Hosting |
 | API, realtime, worker, scheduler, Valkey, Caddy, changedetection | one VM (Oracle Always Free ARM, or Hetzner) |
@@ -26,18 +26,14 @@ into the SOPS files or GitHub secrets **only** (`infra/secrets/README.md`), neve
 
 ## 2. Cloudflare R2 (storage)
 
-1. Cloudflare dashboard → R2 → create buckets `heymey-content`, `heymey-content-staging`, `heymey-backups`
+1. Cloudflare dashboard → R2 → create buckets `heymey-content`, `heymey-content-staging`
    (location hint: Asia-Pacific).
 2. `heymey-content` → Settings → **Custom Domains** → add `cdn.heymey.app`. Keep **r2.dev access disabled** on all buckets.
 3. Add the WAF rule and Cache Rule from `infra/content-cdn/README.md` (only `packs/free/` is public).
-4. `heymey-backups` → Settings → Object lifecycle → delete objects after **35 days**.
-5. R2 → Manage API tokens → create:
+4. R2 → Manage API tokens → create:
    - `heymey-app`: Object Read & Write, **only** `heymey-content` → `S3_ACCESS_KEY` / `S3_SECRET_KEY` (production).
    - `heymey-app-staging`: only `heymey-content-staging` (staging).
-   - `heymey-backup`: Object Read & Write, only `heymey-backups` → `BACKUP_S3_ACCESS_KEY` / `BACKUP_S3_SECRET_KEY`.
-   - Note the S3 endpoint `https://<account-id>.r2.cloudflarestorage.com` → `S3_ENDPOINT`, `BACKUP_S3_ENDPOINT`.
-6. Backup encryption key, on **your own computer** (not the VM): `age-keygen -o heymey-backup.key`. The printed
-   public key (`age1…`) → `BACKUP_AGE_RECIPIENT`. Keep the key file offline in two places (it is needed to restore).
+   - Note the S3 endpoint `https://<account-id>.r2.cloudflarestorage.com` → `S3_ENDPOINT`.
 
 ## 3. Firebase Hosting (Desk)
 
@@ -113,6 +109,5 @@ Settings → Environments `staging` and `production` (production: **required rev
 3. **Desk**: the workflow deploys `desk.heymey.app` (Firebase). Open it, sign in.
 4. **Marketing**: Vercel deploys `heymey.app` on every push to `main` that touches marketing. Open it.
 5. Production happens only after you press **Promote** (approve the `production` environment); staging goes first.
-6. Within a week: do the first restore drill (`docs/runbooks/restore.md`, `infra/scripts/restore.sh drill`).
 
 Local development does not change: `pnpm env:dev --append` adds the new `DIRECT_URL` / `S3_*` keys to an existing `.env`.

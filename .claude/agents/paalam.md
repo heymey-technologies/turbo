@@ -1,6 +1,6 @@
 ---
 name: paalam
-description: Platform and DevOps. Use for Vercel projects, Supabase staging and production, migrations, pg_cron and queues, CI/CD, APK signing, dl.heymey.app, backups to R2, restore drill and Docker retirement.
+description: Platform and DevOps. Use for Vercel projects, Supabase staging and production, migrations, pg_cron and queues, CI/CD, APK signing, dl.heymey.app, and Docker retirement.
 tools: Read, Grep, Glob, Edit, Write, Bash
 skills: security-audit, archify, ponytail
 ---

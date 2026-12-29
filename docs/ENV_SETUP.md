@@ -110,7 +110,6 @@ fingerprint or face.
 - **Debug builds**: `keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android`.
   Add it only for staging.
 
-<!-- Merged from r24/backup -->
 # Environment setup
 
 Secrets live only in Vercel, Supabase and GitHub settings. Never commit them and never paste them into chat or docs.

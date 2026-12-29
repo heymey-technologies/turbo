@@ -13,7 +13,7 @@ the next number. Every file can be run twice without harm. If one shows an error
 
 | File | What it does | Learners notice |
 | --- | --- | --- |
-| `00a` to `00d` | Read-only reports: what has run, learners per exam, biggest reads, what uses space | Nothing |
+| `00a` to `00e` | Read-only reports: what has run, learners per exam, biggest reads, what uses space, PDFs kept only in Supabase | Nothing |
 | `01` | Missing small tables and settings (files 052 to 083) | Nothing |
 | `02` to `05` | Older lessons and check questions for CS Executive, TN TET and others, waiting | Nothing |
 | `06` to `09` | Official topic lists: Group 4, Group 2 and 2A, CA Foundation, CS Executive | Nothing |
