@@ -44,8 +44,6 @@ const CROPS = [
     ["ic_duel", "19_Fun&stall.png", 138, 492, 236, 586, true],
     ["ic_shield", "19_Fun&stall.png", 348, 503, 406, 566, true],
     ["coin", "19_Fun&stall.png", 116, 763, 172, 820, true],
-    ["expo_stall", "22_Expo Challenge.png", 116, 183, 231, 271, false],
-    ["mey_sticker", "23_Sticker reward.png", 174, 236, 362, 432, true],
     ["mey_bell", "24_Exam Alerts.png", 212, 92, 338, 222, true],
     ["ic_diya", "26_ProfileScreen.png", 300, 328, 364, 394, true],
     ["ic_trophy", "26_ProfileScreen.png", 120, 362, 176, 412, true],

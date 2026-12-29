@@ -38,7 +38,6 @@ const _trophies = {
   'subject_lit': 'A whole subject lit',
   'first_mock': 'First mock finished',
   'five_study_days': 'Five study days',
-  'expo_challenge': 'Expo Challenge finished',
   'first_referral': 'First friend invited',
 };
 

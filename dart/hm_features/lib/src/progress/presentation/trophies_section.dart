@@ -38,12 +38,6 @@ const trophyShelf = <({String code, String title, String how, HmArtName art})>[
     art: HmArtName.badgeWeekPlan,
   ),
   (
-    code: 'expo_challenge',
-    title: 'Expo Challenge finished',
-    how: 'Finish the Expo Challenge',
-    art: HmArtName.badgeLevelUp,
-  ),
-  (
     code: 'first_referral',
     title: 'First friend invited',
     how: 'Invite a friend who studies',
@@ -80,7 +74,7 @@ class TrophiesSection extends ConsumerWidget {
                   ),
                 ),
                 Text(
-                  '${earned.length} of ${trophyShelf.length}',
+                  '${trophyShelf.where((t) => earned.containsKey(t.code)).length} of ${trophyShelf.length}',
                   style: text.labelLarge?.copyWith(color: context.hm.textMuted),
                 ),
               ],
