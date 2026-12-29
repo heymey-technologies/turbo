@@ -23,18 +23,19 @@ the next number. Every file can be run twice without harm. If one shows an error
 | **`23`** | **Publishes** the waiting content of the priority exams | New lessons and questions |
 | **`24`** | Hides every exam except the 11 priority exams (D-2026-12-29-03). **Only after the release with the "not available right now" notice is live** | Learners of a hidden exam see the notice and choose another exam |
 | **`25`** | Stops giving out old questions that the new sets replace | Newer questions in practice |
+| `26` | Stops the timed calls to the papers service on Render, which is switched off. Run it at any time | Nothing |
 | `undo/UNDO_23_24_25.sql` | Puts back exactly what 23, 24 and 25 changed | |
 
 Skip files that `00a` marks DONE. `02` may stay PARTLY after you run it: a topic that already had a lesson keeps it.
 Do the first three rows at any time. Run 23 to 25 at a quiet hour, and check the app after 23 before going on.
 The app can take 5 minutes to show changes to topics and exams.
 
-## What to know before 23
+## What to know about 23
 
 - **Nobody on staff has checked the new lessons and questions.** The app marks the questions as not yet verified.
-- The exams are not equally full. After 23, on the test database: SSC CGL has lessons for 91 of 154 topics and UGC NET for 24 of 74. TN TET, TN TRB,
-  UPSC and RRB NTPC have a lesson for every topic, but far fewer questions than TNPSC. RRB NTPC, TRB and UPSC topics come from an outline, not
-  yet from an official syllabus document (see `docs/content/EXAM_STATUS.md`).
+- The exams are not equally full. After 23 ran on production (29 December 2026), every topic has a lesson except in SSC CGL (91 of 154) and UGC NET
+  (484 of 624). TN TET (403) and UPSC (581) have the fewest questions. RRB NTPC, TRB and UPSC topics come from an outline, not yet from an official
+  syllabus document (see `docs/content/EXAM_STATUS.md`).
 - Never run `051` after these files. It publishes everything waiting without the checks that 23 makes.
 
 ## Why nothing is deleted

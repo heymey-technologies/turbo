@@ -115,7 +115,7 @@ gh secret list
 ## 8. Go live
 
 1. Tell Claude "setup done". Claude redeploys the API, checks `/health`, the jobs and email, then merges the release PR dev → main once CI is green.
-2. Run the GitHub Action `papers-daily` once by hand (Actions → Run workflow) and check it is green.
+2. Run the GitHub Action `exam-news` once by hand (Actions → Run workflow) and check it is green.
 3. Final test on a real Android phone and on app.heymey.app:
    - sign up (email code), password login, passkey, Google;
    - onboarding with gender and avatar;

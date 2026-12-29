@@ -480,3 +480,10 @@ Recorded by: Claude (feat/priority-exams-only).
   D-2026-12-29-02. CA Foundation and CS Executive are now hidden with the rest. Hidden still means `Exam.status = draft`, nothing deleted.
 Decided by: founder (2026-12-29, "only this 10 will be in our app, in future we can add other exam").
 Recorded by: Claude (feat/priority-exams-only).
+
+- D-2026-12-29-04. No daily papers job and no papers service on Render (its free limit ran out). Past papers are fetched by hand on the
+  founder's computer, once per file, kept there, shrunk and uploaded to Cloudinary. GitHub runs only `exam-news`, 4 or 5 times a month:
+  official notice pages of the offered exams, no PDFs. UPSC and railway sites cannot be read automatically, so their news is added in Desk.
+  The Supabase Storage copy of papers is removed from the code.
+Decided by: founder (2026-12-29, "stop downloading pdf", "monthly only 4 or 5 times", "make the script work in my local machine").
+Recorded by: Claude (feat/priority-exams-only).

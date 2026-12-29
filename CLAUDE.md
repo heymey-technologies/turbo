@@ -128,9 +128,10 @@ written once and mapped to every track that tests them. A track goes live only w
 **Not allowed:** copying question banks, notes or explanations from coaching institutes, apps, YouTube, Telegram PDFs or
 paid books. When an item cannot be traced to an allowed source, write an original question instead.
 
-**Daily papers job:** a GitHub Action wakes the Render papers service (`services/papers`), which fetches official
-papers, runs OCR, stores images on Cloudinary and auto-checks each item; staff approve checked items in Desk with one
-click. Nothing reaches learners without that human approval.
+**Past papers and exam news (D-2026-12-29-04):** nothing runs daily and Render is not used. Past papers are fetched by hand on the
+founder's computer (`python -m app.cli local` in `services/papers`): each PDF is downloaded once, kept in a local library, shrunk and
+uploaded to Cloudinary, then read by OCR and auto-checked for Desk. The GitHub Action `exam-news` runs 4 or 5 times a month and
+reads only the official notice pages of the offered exams, never a PDF.
 **Pipeline:** `scripts/content/scrape-*` → raw files in `content/raw/` (git-ignored) → extract → normalise to the
 `content/` YAML schema → `pnpm content:validate` → human review → `pnpm db:seed:content` (idempotent upserts with stable IDs)
 to staging, then production. Every question stores `source_url`, `source_title`, `retrieved_at`, `exam`, `year`,

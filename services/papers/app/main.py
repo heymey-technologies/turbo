@@ -140,18 +140,6 @@ def report_questions(items: list[dict]) -> dict:
     return r.json()
 
 
-def report_notices(items: list[dict]) -> dict:
-    api = os.environ["HEYMEY_API_URL"].rstrip("/")
-    r = requests.post(
-        f"{api}/v1/internal/papers/notices",
-        json={"items": items},
-        headers={SECRET_HEADER: _secret(), "content-type": "application/json"},
-        timeout=60,
-    )
-    r.raise_for_status()
-    return r.json()
-
-
 def process_questions(p: Paper, keys: dict) -> None:
     """Questions, answers (from the matching official key) and figure pictures from one official paper, as drafts for Desk."""
     if p.kind in KEY_KINDS:
@@ -204,7 +192,7 @@ def run_notices(session: PoliteSession) -> None:
         items = [n.as_item() for n in discover_notices(session, log)]
         _state["notices"] = len(items)
         for i in range(0, len(items), 100):
-            res = report_notices(items[i : i + 100])
+            res = storage.report_notices(items[i : i + 100])
             _state["noticesQueued"] += int(res.get("created", 0))
         log(f"notices: found {len(items)}, queued for Desk {_state['noticesQueued']}")
     except Exception as e:

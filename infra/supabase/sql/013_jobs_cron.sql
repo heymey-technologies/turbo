@@ -1,16 +1,14 @@
 -- 013_jobs_cron: scheduled jobs (plan v2 section 8). pg_cron runs on a timetable and pg_net calls signed endpoints:
--- the API's /v1/internal/jobs/* on Vercel (jobs named heymey-*) and the papers service on Render (papersvc-*).
+-- the API's /v1/internal/jobs/* on Vercel (jobs named heymey-*). The papers service has no schedule any more (D-2026-12-29-04); its
+-- papersvc_* functions stay for a hosted service later, and the unschedule below removes its old jobs.
 -- Run after 012. Safe to run again: it replaces HeyMey's schedules and leaves every other cron job alone.
 --
 -- BEFORE the jobs can call anything (founder step, once per project, never committed to git). Vault secrets survive
 -- 00_drop_everything.sql, so a reset project keeps them:
---   1. Pick a random secret of at least 32 characters; set it as JOBS_SECRET on the API (Vercel) and on the papers
---      service (Render). Store the same value in Vault:
+--   1. Pick a random secret of at least 32 characters; set it as JOBS_SECRET on the API (Vercel). Store the same value in Vault:
 --        select vault.create_secret('<the same secret>', 'jobs_secret');
 --   2. Staging only: point the jobs at the staging API instead of production:
 --        select vault.create_secret('https://<staging api host>', 'jobs_base_url');
---   3. The papers service address:
---        select vault.create_secret('https://<the Render papers service host>', 'papers_service_url');
 -- To rotate: select vault.update_secret((select id from vault.secrets where name = 'jobs_secret'), '<new secret>');
 -- A missing secret is not an error here: the call logs a warning and does nothing until the secret exists.
 --
@@ -154,19 +152,9 @@ SELECT cron.schedule('heymey-engagement-refresh-2', '0,10,20 21 * * *', $$SELECT
 -- Analytics rollup: yesterday and today (IST). Hourly at :05.
 SELECT cron.schedule('heymey-analytics-rollup', '5 * * * *', $$SELECT public.heymey_run_job('analytics-rollup')$$);
 
--- Papers: plan the crawls (sources that are due get a crawl job; reads the registry only). 01:10 IST, every 6 hours.
-SELECT cron.schedule('papersvc-enqueue-crawls', '40 19,1,7,13 * * *', $$SELECT public.papersvc_call('/internal/jobs/enqueue-crawls')$$);
-
--- Papers: work the queue, one bounded chunk per call. Every 10 minutes from 20:00 to 03:00 IST only, so the free
--- Render instance sleeps in the day and OCR never competes with learners. Move this window on a paid plan.
-SELECT cron.schedule('papersvc-tick', '*/10 14-21 * * *', $$SELECT public.papersvc_call('/internal/jobs/tick')$$);
-
--- Papers: settle and retry calls. Every 2 minutes.
-SELECT cron.schedule('papersvc-retry', '*/2 * * * *', $$SELECT public.papersvc_retry()$$);
-
 COMMIT;
 
--- Verify: jobs must be 15; vault_secrets_present lists the secret NAMES found (never values).
+-- Verify: jobs must be 12; vault_secrets_present lists the secret NAMES found (never values).
 -- Last runs: SELECT * FROM cron.job_run_details ORDER BY start_time DESC LIMIT 20;
 -- API answers: SELECT id, status_code, content FROM net._http_response ORDER BY created DESC LIMIT 20;
 SELECT
