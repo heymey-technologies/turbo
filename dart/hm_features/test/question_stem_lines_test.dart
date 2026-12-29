@@ -26,7 +26,6 @@ void main() {
     expect(q.stem, stem);
   });
 
-
   testWidgets('the question card shows each statement on its own line', (
     tester,
   ) async {

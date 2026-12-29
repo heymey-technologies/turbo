@@ -75,8 +75,7 @@ class _HmZoomImageState extends State<HmZoomImage> {
                   fit: BoxFit.contain,
                   cacheWidth: cacheWidth,
                   excludeFromSemantics: true,
-                  loadingBuilder: (context, child, progress) =>
-                      progress == null
+                  loadingBuilder: (context, child, progress) => progress == null
                       ? child
                       : Container(
                           height: 120,

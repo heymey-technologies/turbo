@@ -28,13 +28,18 @@ void main() {
       expect(blocks.map((b) => b.text), ['One', 'Two']);
     });
 
-    test('an indented line after a bullet continues it; an indented bullet nests', () {
-      final blocks = parseMarkdown('- First part\n  and the rest\n  - Inner point');
-      expect(blocks, hasLength(2));
-      expect(blocks[0].text, 'First part and the rest');
-      expect((blocks[0] as MdBullet).depth, 0);
-      expect((blocks[1] as MdBullet).depth, 1);
-    });
+    test(
+      'an indented line after a bullet continues it; an indented bullet nests',
+      () {
+        final blocks = parseMarkdown(
+          '- First part\n  and the rest\n  - Inner point',
+        );
+        expect(blocks, hasLength(2));
+        expect(blocks[0].text, 'First part and the rest');
+        expect((blocks[0] as MdBullet).depth, 0);
+        expect((blocks[1] as MdBullet).depth, 1);
+      },
+    );
 
     test('two trailing spaces keep a line break inside a paragraph', () {
       final p = parseMarkdown('Statement 1  \nStatement 2').single;
@@ -44,7 +49,9 @@ void main() {
 
   group('numbered steps', () {
     test('`1.` and `1)` keep their numbers', () {
-      final blocks = parseMarkdown('1. Read the notice\n2) Check the age limit\n7. Apply');
+      final blocks = parseMarkdown(
+        '1. Read the notice\n2) Check the age limit\n7. Apply',
+      );
       expect(blocks, hasLength(3));
       expect(blocks.every((b) => b is MdNumbered), isTrue);
       expect(blocks.map((b) => (b as MdNumbered).number), [1, 2, 7]);
@@ -69,13 +76,16 @@ void main() {
     });
 
     test('bold and italic mixed and nested', () {
-      expect(parseInline('**Article 21** is *about **life** and liberty*'), const [
-        MdSpan('Article 21', bold: true),
-        MdSpan(' is '),
-        MdSpan('about ', italic: true),
-        MdSpan('life', bold: true, italic: true),
-        MdSpan(' and liberty', italic: true),
-      ]);
+      expect(
+        parseInline('**Article 21** is *about **life** and liberty*'),
+        const [
+          MdSpan('Article 21', bold: true),
+          MdSpan(' is '),
+          MdSpan('about ', italic: true),
+          MdSpan('life', bold: true, italic: true),
+          MdSpan(' and liberty', italic: true),
+        ],
+      );
       expect(parseInline('***both***'), const [
         MdSpan('both', bold: true, italic: true),
       ]);
@@ -125,7 +135,9 @@ void main() {
     });
 
     test('a table ends at a blank line or a non-table line', () {
-      final blocks = parseMarkdown('| a | b |\n|---|---|\n| 1 | 2 |\nAfter it.');
+      final blocks = parseMarkdown(
+        '| a | b |\n|---|---|\n| 1 | 2 |\nAfter it.',
+      );
       expect(blocks, hasLength(2));
       expect(blocks[1], isA<MdParagraph>());
     });
@@ -153,8 +165,10 @@ void main() {
   group('images', () {
     test('an image on its own line', () {
       final img =
-          parseMarkdown('![Map of the Western Ghats](https://cdn.heymey.app/l/ghats.png)')
-              .single as MdImage;
+          parseMarkdown(
+                '![Map of the Western Ghats](https://cdn.heymey.app/l/ghats.png)',
+              ).single
+              as MdImage;
       expect(img.alt, 'Map of the Western Ghats');
       expect(img.url, 'https://cdn.heymey.app/l/ghats.png');
       expect(img.text, 'Map of the Western Ghats');
@@ -209,15 +223,16 @@ void main() {
     });
 
     test('another bold label is a neutral note that keeps its label', () {
-      final n = parseMarkdown('> **Did you know:** Kerala has 44 rivers.').single
-          as MdCallout;
+      final n =
+          parseMarkdown('> **Did you know:** Kerala has 44 rivers.').single
+              as MdCallout;
       expect(n.kind, MdCalloutKind.note);
       expect(n.label, 'Did you know');
     });
 
     test('a bold phrase inside the quote is not a label', () {
-      final q = parseMarkdown('> The **Preamble** begins here.').single
-          as MdCallout;
+      final q =
+          parseMarkdown('> The **Preamble** begins here.').single as MdCallout;
       expect(q.kind, MdCalloutKind.quote);
     });
   });
@@ -250,7 +265,10 @@ void main() {
         '## Rivers\n1. Kaveri\n![The Kaveri delta](https://x.org/k.png)\n\n> **Exam tip:** Learn the tributaries.',
       ),
     );
-    expect(text, 'Rivers.\n1. Kaveri\nPicture: The Kaveri delta.\nExam tip: Learn the tributaries.');
+    expect(
+      text,
+      'Rivers.\n1. Kaveri\nPicture: The Kaveri delta.\nExam tip: Learn the tributaries.',
+    );
   });
 }
 

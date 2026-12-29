@@ -14,7 +14,6 @@ export interface FeatureGate {
 }
 
 const starts = (prefix: string, except: string[] = []) => (_m: string, p: string) => p.startsWith(prefix) && !except.includes(p);
-const exact = (...paths: string[]) => (_m: string, p: string) => paths.includes(p);
 
 export const FEATURE_GATES: readonly FeatureGate[] = [
   { key: "pause_games", closedWhen: "on", feature: "Games", matches: starts("/v1/games/", ["/v1/games/rules"]) },
