@@ -64,12 +64,6 @@ String parameterToString(dynamic value) {
   if (value is BulkQuestionAction) {
     return BulkQuestionActionTypeTransformer().encode(value).toString();
   }
-  if (value is ChallengePhase) {
-    return ChallengePhaseTypeTransformer().encode(value).toString();
-  }
-  if (value is ChallengeStatus) {
-    return ChallengeStatusTypeTransformer().encode(value).toString();
-  }
   if (value is CheckKind) {
     return CheckKindTypeTransformer().encode(value).toString();
   }
