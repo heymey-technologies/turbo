@@ -28,7 +28,7 @@ ALTER TABLE "FocusSnapshot" ENABLE ROW LEVEL SECURITY;
 REVOKE ALL ON TABLE "FocusSnapshot" FROM PUBLIC;
 
 CREATE TEMP TABLE _exams ON COMMIT DROP AS
-SELECT unnest(ARRAY['tnpsc-group-4', 'tnpsc-group-2', 'tnpsc-group-2a', 'ca-foundation', 'cs-executive', 'tn-tet']) AS code; -- LIST
+SELECT unnest(ARRAY['tnpsc-group-4', 'tnpsc-group-2', 'tnpsc-group-2a', 'tn-tet', 'tnpsc-group-1', 'ssc-cgl', 'rrb-ntpc', 'tn-trb-bt', 'tn-trb-pg', 'upsc-cse', 'ugc-net']) AS code; -- LIST
 
 CREATE TEMP TABLE _topics ON COMMIT DROP AS
 SELECT DISTINCT t."id", t."retiredAt", t."code" FROM "Topic" t JOIN "TopicExamTag" x ON x."topicId" = t."id" JOIN _exams e ON e.code = x."examCode"
@@ -109,5 +109,5 @@ SELECT x."examCode" AS exam, count(*) AS topics,
 FROM "TopicExamTag" x JOIN "Topic" t ON t."id" = x."topicId" AND t."retiredAt" IS NULL
 LEFT JOIN (SELECT "topicId", count(*) AS n FROM "Lesson" WHERE "status" = 'published' GROUP BY 1) l ON l."topicId" = t."id"
 LEFT JOIN (SELECT "topicId", count(*) AS n FROM "Question" WHERE "status" = 'published' GROUP BY 1) q ON q."topicId" = t."id"
-WHERE x."examCode" IN ('tnpsc-group-4', 'tnpsc-group-2', 'tnpsc-group-2a', 'ca-foundation', 'cs-executive', 'tn-tet') -- LIST
+WHERE x."examCode" IN ('tnpsc-group-4', 'tnpsc-group-2', 'tnpsc-group-2a', 'tn-tet', 'tnpsc-group-1', 'ssc-cgl', 'rrb-ntpc', 'tn-trb-bt', 'tn-trb-pg', 'upsc-cse', 'ugc-net') -- LIST
 GROUP BY 1 ORDER BY 1;

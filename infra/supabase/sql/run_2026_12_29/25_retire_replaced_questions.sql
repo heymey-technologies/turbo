@@ -23,7 +23,7 @@ SELECT q."id", q."topicId", q."status", q."reviewNote", q."pyqExamCode", q."crea
 FROM "Question" q JOIN "QuestionVersion" v ON v."questionId" = q."id" AND v."version" = q."currentVersion"
 LEFT JOIN "Source" s ON s."id" = v."sourceId"
 WHERE q."status" = 'published' AND q."topicId" IN (SELECT "topicId" FROM "TopicExamTag"
-  WHERE "examCode" IN ('tnpsc-group-4', 'tnpsc-group-2', 'tnpsc-group-2a', 'ca-foundation', 'cs-executive', 'tn-tet')); -- LIST
+  WHERE "examCode" IN ('tnpsc-group-4', 'tnpsc-group-2', 'tnpsc-group-2a', 'tn-tet', 'tnpsc-group-1', 'ssc-cgl', 'rrb-ntpc', 'tn-trb-bt', 'tn-trb-pg', 'upsc-cse', 'ugc-net')); -- LIST
 
 CREATE TEMP TABLE _retire ON COMMIT DROP AS
 SELECT q."id", q."status", q."reviewNote" FROM _q q

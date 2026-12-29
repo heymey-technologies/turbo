@@ -64,8 +64,8 @@ jobs:
           done
       - name: Daily run
         env:
-          # Priority exams only (D-2026-12-14-01): fewer crawls and fewer database reads.
-          EXAMS: ${{ inputs.exams || 'tnpsc-group-4,tnpsc-group-2,tnpsc-group-2a,ca-foundation,cs-executive,tn-tet' }}
+          # Priority exams only (D-2026-12-29-03): fewer crawls and fewer database reads.
+          EXAMS: ${{ inputs.exams || 'tnpsc-group-4,tnpsc-group-2,tnpsc-group-2a,tn-tet,tnpsc-group-1,ssc-cgl,rrb-ntpc,tn-trb-bt,tn-trb-pg,upsc-cse,ugc-net' }}
           BUDGET: ${{ inputs.budget_minutes || '300' }}
           TRIGGER: ${{ github.event_name }}
         run: python -m app.cli daily --exams "${EXAMS#all}" --budget-minutes "$BUDGET" --trigger "$TRIGGER" | tee run.json

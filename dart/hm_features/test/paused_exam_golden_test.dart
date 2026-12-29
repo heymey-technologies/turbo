@@ -12,14 +12,19 @@ import 'support/fakes.dart';
 /// Today for a learner whose exam is not offered right now, at 100% and 200% text, light and dark. Generate on Linux.
 void main() {
   final notice = pausedExamNotice(
-    const ['SSC CGL'],
+    const ['CTET'],
     const [
       'TNPSC Group 4 (including VAO)',
       'TNPSC Group 2',
       'TNPSC Group 2A',
-      'CA Foundation',
-      'CS Executive',
       'TN TET',
+      'TNPSC Group 1',
+      'SSC CGL',
+      'Railway: RRB NTPC',
+      'TN TRB BT Assistant',
+      'TN TRB PG Assistant',
+      'UPSC Civil Services (CSE, including CSAT)',
+      'UGC NET',
     ],
   );
   for (final (name, theme) in [
@@ -60,7 +65,7 @@ void main() {
         });
         await tester.pumpAndSettle();
         expect(tester.takeException(), isNull, reason: 'no overflow');
-        expect(find.text('SSC CGL is not ready yet'), findsOneWidget);
+        expect(find.text('CTET is not available right now'), findsOneWidget);
         await expectLater(
           find.byType(Scaffold),
           matchesGoldenFile('goldens/paused_exam_$name$suffix.png'),

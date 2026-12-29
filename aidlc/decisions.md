@@ -474,3 +474,9 @@ Recorded by: Claude (fix/repo-cutover-and-egress).
   has no backups, so data that is deleted or damaged cannot be restored.
 Decided by: founder (2026-12-29, "we dont need backup we can go with prod alone" and "delete other exams, only focus on priority exams").
 Recorded by: Claude (feat/priority-exams-only).
+
+- D-2026-12-29-03. The offered exams change to: TNPSC Group 4, Group 2, Group 2A, Group 1, TN TET, SSC CGL, RRB NTPC, TN TRB BT Assistant,
+  TN TRB PG Assistant, UPSC CSE and UGC NET (ten entries on the founder's list, 11 exam codes). This replaces the exam list in
+  D-2026-12-29-02. CA Foundation and CS Executive are now hidden with the rest. Hidden still means `Exam.status = draft`, nothing deleted.
+Decided by: founder (2026-12-29, "only this 10 will be in our app, in future we can add other exam").
+Recorded by: Claude (feat/priority-exams-only).

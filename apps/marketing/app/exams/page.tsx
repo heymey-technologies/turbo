@@ -5,7 +5,7 @@ import { CATEGORIES, EXAMS } from "../../lib/exams";
 
 export const metadata: Metadata = {
   title: "Exams you can prepare for on HeyMey",
-  description: "TNPSC Group 4, Group 2 and 2A, TN TET, CA Foundation and CS Executive. Pick one to see its official website and what HeyMey gives you for it.",
+  description: "TNPSC Groups 1, 2, 2A and 4, TN TET, TN TRB, SSC CGL, RRB NTPC, UPSC CSE and UGC NET. Pick one to see its official website and what HeyMey gives you for it.",
   alternates: { canonical: "/exams" },
   openGraph: { title: "Exams you can prepare for on HeyMey", url: "https://heymey.app/exams", siteName: "HeyMey", locale: "en_IN", type: "website" },
 };

@@ -19,9 +19,9 @@ the next number. Every file can be run twice without harm. If one shows an error
 | `06` to `09` | Official topic lists: Group 4, Group 2 and 2A, CA Foundation, CS Executive | Nothing |
 | `10` to `14` | Group 4 lessons and questions, waiting | Nothing |
 | `15` to `20` | Group 2 and 2A lessons and questions, waiting | Nothing |
-| `21` to `22` | CA Foundation lessons and questions, waiting | Nothing |
+| `21` to `22` | CA Foundation lessons and questions. They stay waiting: CA Foundation is hidden for now | Nothing |
 | **`23`** | **Publishes** the waiting content of the priority exams | New lessons and questions |
-| **`24`** | Hides every exam except the six priority exams. **Only after the release with the "not ready yet" notice is live** | Learners of a hidden exam see the notice and choose another exam |
+| **`24`** | Hides every exam except the 11 priority exams (D-2026-12-29-03). **Only after the release with the "not available right now" notice is live** | Learners of a hidden exam see the notice and choose another exam |
 | **`25`** | Stops giving out old questions that the new sets replace | Newer questions in practice |
 | `undo/UNDO_23_24_25.sql` | Puts back exactly what 23, 24 and 25 changed | |
 
@@ -32,7 +32,9 @@ The app can take 5 minutes to show changes to topics and exams.
 ## What to know before 23
 
 - **Nobody on staff has checked the new lessons and questions.** The app marks the questions as not yet verified.
-- TN TET and CS Executive are thinner than the other four. Their focus sets are not written yet; they get the older lessons and questions.
+- The exams are not equally full. After 23, on the test database: SSC CGL has lessons for 91 of 154 topics and UGC NET for 24 of 74. TN TET, TN TRB,
+  UPSC and RRB NTPC have a lesson for every topic, but far fewer questions than TNPSC. RRB NTPC, TRB and UPSC topics come from an outline, not
+  yet from an official syllabus document (see `docs/content/EXAM_STATUS.md`).
 - Never run `051` after these files. It publishes everything waiting without the checks that 23 makes.
 
 ## Why nothing is deleted

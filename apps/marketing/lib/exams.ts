@@ -13,8 +13,10 @@ export interface SiteExam {
   pattern?: { mode: "omr" | "cbt"; questions: number; minutes: number; negative: boolean } | null;
 }
 
-/** The exams learners can study now (D-2026-12-29-02). Keep in step with infra/supabase/sql/run_2026_12_29/24. */
-const READY = ["tnpsc-group-4", "tnpsc-group-2", "tnpsc-group-2a", "ca-foundation", "cs-executive", "tn-tet"];
+/** The exams learners can study now (D-2026-12-29-03). Keep in step with infra/supabase/sql/run_2026_12_29/24. */
+const READY = [
+  "tnpsc-group-4", "tnpsc-group-2", "tnpsc-group-2a", "tn-tet", "tnpsc-group-1", "ssc-cgl", "rrb-ntpc", "tn-trb-bt", "tn-trb-pg", "upsc-cse", "ugc-net",
+];
 
 export const EXAMS = (data as SiteExam[]).filter((e) => READY.includes(e.code));
 
@@ -22,8 +24,8 @@ export const EXAMS = (data as SiteExam[]).filter((e) => READY.includes(e.code));
 export const isLaterExam = (code: string) => !READY.includes(code) && (data as SiteExam[]).some((e) => e.code === code);
 
 export const CATEGORIES: { key: SiteExam["category"]; label: string; blurb: string }[] = [
-  { key: "government", label: "Government jobs", blurb: "TNPSC Group 4, Group 2 and Group 2A, and TN TET for teachers." },
-  { key: "professional", label: "Professional courses", blurb: "CA Foundation and CS Executive." },
+  { key: "government", label: "Government jobs", blurb: "TNPSC, TN TET and TRB for teachers, SSC CGL, RRB NTPC and UPSC Civil Services." },
+  { key: "professional", label: "Teaching and research", blurb: "UGC NET." },
 ];
 
 export function examByCode(code: string): SiteExam | undefined {

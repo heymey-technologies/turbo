@@ -6,7 +6,7 @@ export const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "Which exams does HeyMey cover?",
-    a: "TNPSC Group 4, TNPSC Group 2 and 2A, TN TET, CA Foundation and CS Executive. We are finishing these first and will add more exams later. Exam Alerts come from official websites only.",
+    a: "TNPSC Groups 1, 2, 2A and 4, TN TET, TN TRB, SSC CGL, RRB NTPC, UPSC CSE and UGC NET. We are finishing these first and will add more exams later. Exam Alerts come from official websites only.",
   },
   {
     q: "How does the Study Map and Lamp system work?",

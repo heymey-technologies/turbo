@@ -19,13 +19,16 @@ typedef PausedExamNotice = ({String title, String message});
 PausedExamNotice? pausedExamNotice(List<String> paused, List<String> ready) {
   if (paused.isEmpty) return null;
   final one = paused.length == 1;
-  final now = ready.isEmpty
-      ? ''
-      : ' You can study these now: ${ready.join(', ')}.';
+  final now = switch (ready.length) {
+    0 => '',
+    <= 4 => ' You can study ${_and(ready)} now.',
+    final n =>
+      ' You can choose from $n exams now, such as ${_and(ready.sublist(0, 3))}.',
+  };
   return (
-    title: '${_and(paused)} ${one ? 'is' : 'are'} not ready yet',
+    title: '${_and(paused)} ${one ? 'is' : 'are'} not available right now',
     message:
-        'We are still writing the lessons and questions for ${one ? 'this exam' : 'these exams'}.$now '
+        'We are finishing a smaller set of exams first.$now '
         'We will add more exams later. Your progress is saved.',
   );
 }
