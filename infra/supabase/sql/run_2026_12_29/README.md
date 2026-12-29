@@ -32,7 +32,7 @@ The app can take 5 minutes to show changes to topics and exams.
 ## What to know before 23
 
 - **Nobody on staff has checked the new lessons and questions.** The app marks the questions as not yet verified.
-- TN TET and CS Executive are thinner than the other three. Their focus sets are not written yet; they get the older lessons and questions.
+- TN TET and CS Executive are thinner than the other four. Their focus sets are not written yet; they get the older lessons and questions.
 - Never run `051` after these files. It publishes everything waiting without the checks that 23 makes.
 
 ## Why nothing is deleted
