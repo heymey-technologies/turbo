@@ -40,7 +40,8 @@ export interface PyqFilter {
 
 /** Port: read/write over content-owned tables. */
 export interface PracticeContentStore {
-  candidateIds(q: { topicIds: readonly string[]; pyqExamCode?: string | undefined; pyqYears?: readonly number[] | undefined }): Promise<string[]>;
+  /** Up to `count` random published objective question ids. Chosen in the database, so the whole bank is never sent over. */
+  randomIds(q: { topicIds: readonly string[]; count: number; pyqExamCode?: string | undefined; pyqYears?: readonly number[] | undefined }): Promise<string[]>;
   latest(ids: readonly string[]): Promise<QuestionWithKey[]>;
   /** A specific version (published or superseded) with its key: grading uses the version answered (inv. 7). */
   atVersion(refs: readonly { questionId: string; version: number }[]): Promise<QuestionWithKey[]>;
@@ -94,8 +95,7 @@ export function practiceContent(d: PracticeContentDeps): PracticeContentApi {
     },
     async pick({ topicIds, count, pyqExamCode, pyqYears }) {
       if (!topicIds.length || count < 1) return [];
-      const ids = await d.store.candidateIds({ topicIds, pyqExamCode, pyqYears });
-      const chosen = shuffle(ids, d.randomInt).slice(0, count);
+      const chosen = shuffle(await d.store.randomIds({ topicIds, count, pyqExamCode, pyqYears }), d.randomInt);
       return orderLike(chosen, (await d.store.latest(chosen)).map((r) => r.question));
     },
     async questions(ids) {

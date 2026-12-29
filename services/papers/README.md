@@ -211,7 +211,7 @@ approves or rejects each one. Nothing reaches learners before that.
 
 **Auto-check** (`app/autocheck.py`, sql 022): after mapping, each pending draft is `auto_checked` only if the answer came from an official key and is an option, it has 4 or 5 non-empty options, no OCR damage, a picture when the stem mentions a figure, no duplicate, confidence at least 0.85, no warning flags and an unambiguous key. Otherwise it stays `manual` with the failed checks in `autoCheckReasons`. Auto-check never approves: Desk shows an "Approve all N" card that a reviewer confirms; each approval is audited.
 
-**Archive:** with `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` set, each PDF is also stored in the private Storage bucket `papers` (create it first).
+**Archive (off by default):** with `PAPERS_ARCHIVE_TO_SUPABASE=1`, `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` set, each PDF is also stored in the private Storage bucket `papers` (create it first).
 
 ### Exam coverage (`python -m app.cli coverage --markdown`, checked against the track seed by `tests/test_coverage.py`)
 

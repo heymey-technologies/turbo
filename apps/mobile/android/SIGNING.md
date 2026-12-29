@@ -34,7 +34,7 @@ can ship an "update". Create it once, on your own machine.
    base64 -i heymey-release.jks | tr -d '\n' > heymey-release.jks.b64   # macOS
    ```
 
-4. In GitHub, `hellomey/turbo` → Settings → Secrets and variables → Actions → New repository secret, add:
+4. In GitHub, `heymey-technologies/turbo` → Settings → Secrets and variables → Actions → New repository secret, add:
 
    | Secret | Value |
    | --- | --- |

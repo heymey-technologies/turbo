@@ -13,7 +13,9 @@ import type { StudyMapDto, TopicRow } from "./domain/study-map.js";
 import { PrismaSyllabusRepository } from "./infrastructure/prisma-syllabus-repository.js";
 
 import * as desk from "./application/syllabus-desk.js";
+import type { Clock } from "../../shared/clock.js";
 import type { Actor } from "../../shared/ports.js";
+import { ttlCache } from "../../shared/ttl-cache.js";
 
 export const SyllabusModule = { name: "syllabus" } as const;
 
@@ -32,8 +34,18 @@ export interface SyllabusApi {
   topic(topicId: string): Promise<TopicRow | null>;
 }
 
-export function createSyllabusModule(deps: { prisma: PrismaClient } | { repository: SyllabusRepository }): SyllabusApi {
-  const repo = "repository" in deps ? deps.repository : new PrismaSyllabusRepository(deps.prisma);
+/** `cache`: keep each exam's topic list in this process that long. It is read by nearly every screen and changes only in Desk. */
+export function createSyllabusModule(
+  deps: ({ prisma: PrismaClient } | { repository: SyllabusRepository }) & { cache?: { clock: Clock; ttlMs: number } },
+): SyllabusApi {
+  const store = "repository" in deps ? deps.repository : new PrismaSyllabusRepository(deps.prisma);
+  const cached = deps.cache ? ttlCache<TopicRow[]>(deps.cache) : null;
+  const repo: SyllabusRepository = {
+    topicsForExam: (examCode) => (cached ? cached(examCode, () => store.topicsForExam(examCode)) : store.topicsForExam(examCode)),
+    topicById: (topicId) => store.topicById(topicId),
+    searchGlossary: (spec) => store.searchGlossary(spec),
+    textbookRefs: (topicId) => store.textbookRefs(topicId),
+  };
   return {
     studyMap: (examCode, ports) => getStudyMap(repo, ports, examCode),
     glossary: (q) => searchGlossary(repo, q),

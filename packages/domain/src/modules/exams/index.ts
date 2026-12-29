@@ -5,13 +5,14 @@
  */
 import type { PrismaClient } from "@heymey/db";
 import type { Clock } from "../../shared/clock.js";
+import { ttlCache } from "../../shared/ttl-cache.js";
 import { checkEligibility } from "./application/check-eligibility.js";
 import { getExam, listExams, publishedExamCodes } from "./application/exam-catalog.js";
 import { getMyExams, setMyExams, type UserExamsDto } from "./application/my-exams.js";
 import { planTargets, type PlanTargetDto } from "./application/plan-targets.js";
 import type { ExamsRepository } from "./application/ports.js";
-import type { Answers, EligibilityResultDto } from "./domain/eligibility.js";
-import type { ExamDetailDto, ExamSummaryDto } from "./domain/exam.js";
+import type { Answers, EligibilityResultDto, ExamWithRule } from "./domain/eligibility.js";
+import type { ExamDetailDto, ExamRecord, ExamSummaryDto } from "./domain/exam.js";
 import type { UserExamsInput } from "./domain/my-exams.js";
 import { PrismaExamsRepository } from "./infrastructure/prisma-exams-repository.js";
 
@@ -45,9 +46,10 @@ export interface ExamsApi {
 }
 
 export function createExamsModule(
-  deps: ({ prisma: PrismaClient } | { repository: ExamsRepository }) & { clock: Clock },
+  deps: ({ prisma: PrismaClient } | { repository: ExamsRepository }) & { clock: Clock; /** Keep the published catalogue in this process that long. */ catalogueCacheMs?: number },
 ): ExamsApi {
-  const repo = "repository" in deps ? deps.repository : new PrismaExamsRepository(deps.prisma);
+  const store = "repository" in deps ? deps.repository : new PrismaExamsRepository(deps.prisma);
+  const repo = deps.catalogueCacheMs ? withCachedCatalogue(store, deps.clock, deps.catalogueCacheMs) : store;
   return {
     list: () => listExams(repo),
     get: (code) => getExam(repo, code),
@@ -57,6 +59,16 @@ export function createExamsModule(
     setMyExams: (userId, input, opts) => setMyExams(repo, userId, input, opts),
     planTargets: (userId) => planTargets(repo, deps.clock, userId),
   };
+}
+
+/** The catalogue is the same for everyone and is read on most screens; a learner's own choices are never cached. */
+function withCachedCatalogue(store: ExamsRepository, clock: Clock, ttlMs: number): ExamsRepository {
+  const published = ttlCache<ExamRecord[]>({ clock, ttlMs });
+  const withRules = ttlCache<ExamWithRule[]>({ clock, ttlMs });
+  const cached = Object.create(store) as ExamsRepository;
+  cached.listPublished = () => published("all", () => store.listPublished());
+  cached.listPublishedWithRules = () => withRules("all", () => store.listPublishedWithRules());
+  return cached;
 }
 
 // ---------------------------------------------------------------- Exam Alerts (BOLT-0014, §19.1 Q7, §17.5, §20.2)
