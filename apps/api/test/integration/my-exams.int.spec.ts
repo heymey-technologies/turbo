@@ -131,7 +131,7 @@ describe("my exams over HTTP with a real session (§17.1 step 4)", () => {
     const a = await signIn("myexams-c1@example.com");
     const b = await signIn("myexams-c2@example.com");
     await call("PUT", "/v1/me/exams", { token: a.token, body: { mainExamCode: "ssc-chsl" } });
-    expect((await call("GET", "/v1/me/exams", { token: b.token })).json()).toEqual({ main: null, others: [] });
+    expect((await call("GET", "/v1/me/exams", { token: b.token })).json()).toEqual({ main: null, others: [], paused: [] });
   });
 
   it("unknown exam -> 404 EXAM_NOT_FOUND and the saved choice is unchanged", async () => {
