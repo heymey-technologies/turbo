@@ -2,8 +2,9 @@ import { Global, Module } from "@nestjs/common";
 import type { PrismaClient } from "@heymey/db";
 import type { AuditApi } from "@heymey/domain/modules/audit";
 import { createSyllabusDesk, createSyllabusModule } from "@heymey/domain/modules/syllabus";
-import type { SettingsPort } from "@heymey/domain/shared";
-import { AUDIT_API, PRISMA, SETTINGS, SYLLABUS_API, SYLLABUS_DESK_API } from "../../platform/tokens.js";
+import type { Clock, SettingsPort } from "@heymey/domain/shared";
+import { CATALOGUE_CACHE_MS } from "../../platform/cache.js";
+import { AUDIT_API, CLOCK, PRISMA, SETTINGS, SYLLABUS_API, SYLLABUS_DESK_API } from "../../platform/tokens.js";
 import { SyllabusController } from "./syllabus.controller.js";
 import { SyllabusDeskController } from "./syllabus-desk.controller.js";
 
@@ -17,7 +18,7 @@ import { SyllabusDeskController } from "./syllabus-desk.controller.js";
 @Module({
   controllers: [SyllabusController, SyllabusDeskController],
   providers: [
-    { provide: SYLLABUS_API, inject: [PRISMA], useFactory: (prisma: PrismaClient) => createSyllabusModule({ prisma }) },
+    { provide: SYLLABUS_API, inject: [PRISMA, CLOCK], useFactory: (prisma: PrismaClient, clock: Clock) => createSyllabusModule({ prisma, cache: { clock, ttlMs: CATALOGUE_CACHE_MS } }) },
     {
       provide: SYLLABUS_DESK_API,
       inject: [PRISMA, AUDIT_API, SETTINGS],

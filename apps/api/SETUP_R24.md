@@ -93,7 +93,7 @@ gh secret set PAPERS_SERVICE_URL --body "https://heymey-papers.onrender.com"
 gh secret set PAPERS_SERVICE_SECRET --body "04356b2093ce28146764b45bd06e45b9c596b838c0ed8d5b32ee28dbe59499d4"
 gh secret set GOOGLE_WEB_CLIENT_ID
 gh secret set ANDROID_CERT_SHA256
-gh api -X PUT repos/hellomey/turbo/environments/production-restore \
+gh api -X PUT repos/heymey-technologies/turbo/environments/production-restore \
   -F "reviewers[][type]=User" -F "reviewers[][id]=$(gh api user -q .id)"
 gh secret list
 ```

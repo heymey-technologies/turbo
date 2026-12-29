@@ -4,7 +4,8 @@ PDFs are named by their SHA-256 so a file is stored once however many addresses 
 named by content. Reading a stored PDF back (for OCR or parsing in a later job) is a plain download of our own file.
 Environment: CLOUDINARY_URL, HEYMEY_API_URL, PAPERS_SERVICE_SECRET (names only; values live in Render or GitHub).
 
-Archive copy (r24): when SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY are set, every PDF is also stored in the private
+Archive copy (r24), OFF by default: it fills the 1 GB of Supabase Free storage and nothing reads it back. With
+PAPERS_ARCHIVE_TO_SUPABASE=1, SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY set, every PDF is also stored in the private
 Supabase Storage bucket PAPERS_BUCKET (default "papers") as <sha256>.pdf. Cloudinary stays the address the API and Desk
 use; the bucket is the long-term archive that does not depend on Cloudinary's quota. A failed archive copy is logged by
 the caller's job and never loses the file, because the Cloudinary copy already exists.
@@ -42,7 +43,7 @@ def archive_pdf(data: bytes, sha256: str, post=requests.post) -> str | None:
     """Private Supabase Storage copy, once per content. Returns the object path, or None when not configured."""
     base = os.environ.get("SUPABASE_URL", "").rstrip("/")
     key = os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "")
-    if not base or not key:
+    if os.environ.get("PAPERS_ARCHIVE_TO_SUPABASE") != "1" or not base or not key:
         return None
     bucket = os.environ.get("PAPERS_BUCKET", "papers")
     path = f"{bucket}/{sha256}.pdf"

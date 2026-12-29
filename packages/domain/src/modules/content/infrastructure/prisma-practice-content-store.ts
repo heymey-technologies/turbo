@@ -1,10 +1,9 @@
-import type { Prisma, PrismaClient } from "@heymey/db";
+import { Prisma, type PrismaClient } from "@heymey/db";
 import type { PackRow, PracticeContentStore, PyqFilter } from "../application/practice-content.js";
 import { parseOptions, sourceOf, stemMedia, type QuestionDto, type QuestionWithKey } from "../domain/question.js";
 import { PrismaQuestionReader } from "./prisma-question-reader.js";
 
 const LANGS = new Set(["en", "ta", "hi"]);
-const OBJECTIVE = ["single_choice", "multi_choice"] as const;
 
 
 function whyWrong(json: unknown): Record<string, string> {
@@ -50,18 +49,18 @@ export class PrismaPracticeContentStore implements PracticeContentStore {
     this.reader = new PrismaQuestionReader(prisma);
   }
 
-  async candidateIds(q: { topicIds: readonly string[]; pyqExamCode?: string | undefined; pyqYears?: readonly number[] | undefined }): Promise<string[]> {
-    const rows = await this.prisma.question.findMany({
-      where: {
-        topicId: { in: [...q.topicIds] },
-        status: "published",
-        kind: { in: [...OBJECTIVE] },
-        versions: { some: { status: "published" } },
-        ...(q.pyqExamCode ? { pyqExamCode: q.pyqExamCode, pyqYear: q.pyqYears ? { in: [...q.pyqYears] } : { not: null } } : {}),
-      },
-      select: { id: true },
-      orderBy: { id: "asc" },
-    });
+  async randomIds(q: { topicIds: readonly string[]; count: number; pyqExamCode?: string | undefined; pyqYears?: readonly number[] | undefined }): Promise<string[]> {
+    if (!q.topicIds.length || q.count < 1) return [];
+    const pyq = !q.pyqExamCode
+      ? Prisma.empty
+      : q.pyqYears
+        ? Prisma.sql`AND q."pyqExamCode" = ${q.pyqExamCode} AND q."pyqYear" = ANY(${[...q.pyqYears]}::int[])`
+        : Prisma.sql`AND q."pyqExamCode" = ${q.pyqExamCode} AND q."pyqYear" IS NOT NULL`;
+    const rows = await this.prisma.$queryRaw<{ id: string }[]>`
+      SELECT q."id"::text AS "id" FROM "Question" q
+      WHERE q."topicId" = ANY(${[...q.topicIds]}::uuid[]) AND q."status" = 'published' AND q."kind" IN ('single_choice', 'multi_choice')
+        AND EXISTS (SELECT 1 FROM "QuestionVersion" v WHERE v."questionId" = q."id" AND v."status" = 'published') ${pyq}
+      ORDER BY random() LIMIT ${q.count}`;
     return rows.map((r) => r.id);
   }
 

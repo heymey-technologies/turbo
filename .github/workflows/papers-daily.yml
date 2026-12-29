@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
     inputs:
       exams:
-        description: "Catalogue exam codes, comma separated (empty = every enabled source)"
+        description: "Catalogue exam codes, comma separated (empty = the priority exams, all = every enabled source)"
         required: false
         default: ""
       mode:
@@ -50,8 +50,6 @@ jobs:
       CLOUDINARY_URL: ${{ secrets.CLOUDINARY_URL }}
       HEYMEY_API_URL: ${{ secrets.HEYMEY_API_URL }}
       PAPERS_SERVICE_SECRET: ${{ secrets.PAPERS_SERVICE_SECRET }}
-      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
-      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
@@ -66,10 +64,11 @@ jobs:
           done
       - name: Daily run
         env:
-          EXAMS: ${{ inputs.exams }}
+          # Priority exams only (D-2026-12-14-01): fewer crawls and fewer database reads.
+          EXAMS: ${{ inputs.exams || 'tnpsc-group-4,tnpsc-group-2,tnpsc-group-2a,ca-foundation,cs-executive,tn-tet' }}
           BUDGET: ${{ inputs.budget_minutes || '300' }}
           TRIGGER: ${{ github.event_name }}
-        run: python -m app.cli daily --exams "$EXAMS" --budget-minutes "$BUDGET" --trigger "$TRIGGER" | tee run.json
+        run: python -m app.cli daily --exams "${EXAMS#all}" --budget-minutes "$BUDGET" --trigger "$TRIGGER" | tee run.json
       - name: Summary
         if: always()
         run: |

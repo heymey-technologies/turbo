@@ -7,8 +7,11 @@ When we move to Supabase Pro, the backup project can be upgraded or deleted.
 What the job does (`.github/workflows/db-backup.yml`):
 
 1. `pg_dump` (Postgres 17 client) of production's `public` schema. Production is only read.
-2. Drops and recreates the backup project's `public` schema, then `pg_restore`s the dump into it. Nothing else in
-   the backup project is touched.
+2. Copies it into the backup project with `tools/backup/copy-database.sh`. Mondays (IST), and any day a question or lesson
+   changed, it is a **full** copy: the backup's `public` schema is dropped and restored. Other days it is a **light** copy that
+   refreshes every table except the questions, lessons and papers tables, to save Supabase egress. If a light copy fails it is
+   rolled back and a full copy runs. The papers tables (files, page text, drafts) can therefore be up to a week old in the
+   backup. Tick **full** on a manual run to force a full copy; do that before running SQL on production.
 3. Keeps the compressed dump as an Actions artifact for 7 days, and copies it to Cloudflare R2 when the R2 secrets exist.
 4. Warns when production is over 400 MB of the 500 MB Free limit.
 5. Every Monday at 03:30 IST a drill compares row counts of key tables (`User`, `SparksLedger`, `Purchase`,

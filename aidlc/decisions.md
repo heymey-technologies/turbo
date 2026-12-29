@@ -457,3 +457,12 @@ Recorded by: Claude.
 
 - D-2026-12-23-01. Expo Challenge and sticker codes retired because the expo ended. Desk loses the Stall, Sticker codes, Challenges and Challenge questions pages; the stall section of CLAUDE.md is now a historical note and `/try` stays as the install page.
 Recorded by: Claude (feat/remove-expo-onboarding).
+
+- D-2026-12-29-01. Repository moved from `hellomey/turbo` to `heymey-technologies/turbo`; releases, the update feed and
+  `/download/android` read the new repository (runbook: `docs/runbooks/repo-cutover.md`). Same database. The priority exams of
+  D-2026-12-14-01 get all new content; "delete all old" is done as retire, supersede and hide with an undo, because learners'
+  progress and answers point at the old rows. Exams that learners already use stay visible. Supabase stays on Free: exam and
+  topic lists are cached 5 minutes per API instance, the daily backup skips unchanged content, PDFs are no longer copied to
+  Supabase Storage.
+Decided by: founder (2026-12-29, move, focus and free plan). The method is Claude's proposal; running the SQL is the founder's step.
+Recorded by: Claude (fix/repo-cutover-and-egress).

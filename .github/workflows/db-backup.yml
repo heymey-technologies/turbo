@@ -12,6 +12,10 @@ on:
         description: "Only run the row-count drill"
         type: boolean
         default: false
+      full:
+        description: "Copy everything, even when questions and lessons are unchanged"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -47,29 +51,23 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq postgresql-client-17
           echo "/usr/lib/postgresql/17/bin" >> "$GITHUB_PATH"
 
-      - name: Dump primary (public schema, read-only)
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with: { lfs: false }
+
+      - name: Copy production into the backup project (light when questions and lessons are unchanged)
+        env:
+          FULL: ${{ inputs.full && '1' || '0' }}
         run: |
           set -euo pipefail
-          stamp=$(date -u +%Y%m%dT%H%M%SZ)
-          echo "STAMP=$stamp" >> "$GITHUB_ENV"
-          pg_dump --version
-          pg_dump "$PRIMARY_DIRECT_URL" --schema=public --no-owner --no-privileges -Fc -Z 9 -f "heymey-$stamp.dump"
-          bytes=$(stat -c %s "heymey-$stamp.dump")
-          echo "Compressed dump: $((bytes / 1024 / 1024)) MB"
+          export STAMP=$(date -u +%Y%m%dT%H%M%SZ)
+          echo "STAMP=$STAMP" >> "$GITHUB_ENV"
+          bash tools/backup/copy-database.sh | tee -a "$GITHUB_STEP_SUMMARY"
+          psql "$BACKUP_DIRECT_URL" -Atc "select count(*) || ' tables in the backup' from information_schema.tables where table_schema = 'public'"
           db_bytes=$(psql "$PRIMARY_DIRECT_URL" -Atc "select pg_database_size(current_database())")
           echo "Primary database: $((db_bytes / 1024 / 1024)) MB of the 500 MB Free limit"
           if [ "$db_bytes" -gt $((400 * 1024 * 1024)) ]; then
             echo "::warning::Primary database is over 400 MB of the 500 MB Free limit. The backup project will fill up too; plan the Pro upgrade."
           fi
-
-      - name: Restore into backup project (its public schema only)
-        run: |
-          set -euo pipefail
-          psql "$BACKUP_DIRECT_URL" -v ON_ERROR_STOP=1 -qc "drop schema if exists public cascade; create schema public;"
-          # Newer pg_dump versions put CREATE SCHEMA public in the dump; we create it above, so leave that entry out.
-          pg_restore -l "heymey-$STAMP.dump" | grep -v -E "[0-9]+ SCHEMA - public | DEFAULT ACL " > restore.list || true
-          pg_restore --no-owner --no-privileges --exit-on-error -L restore.list -d "$BACKUP_DIRECT_URL" "heymey-$STAMP.dump"
-          psql "$BACKUP_DIRECT_URL" -Atc "select count(*) || ' tables restored' from information_schema.tables where table_schema = 'public'"
 
       - name: Encrypt dump with age (before any upload)
         if: env.AGE_RECIPIENT != ''

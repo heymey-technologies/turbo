@@ -2,6 +2,7 @@ import { Global, Module } from "@nestjs/common";
 import type { PrismaClient } from "@heymey/db";
 import { createExamsModule } from "@heymey/domain/modules/exams";
 import type { Clock } from "@heymey/domain/shared";
+import { CATALOGUE_CACHE_MS } from "../../platform/cache.js";
 import { CLOCK, EXAMS_API, PRISMA } from "../../platform/tokens.js";
 import { ExamsController } from "./exams.controller.js";
 
@@ -16,7 +17,7 @@ import { ExamsController } from "./exams.controller.js";
     {
       provide: EXAMS_API,
       inject: [PRISMA, CLOCK],
-      useFactory: (prisma: PrismaClient, clock: Clock) => createExamsModule({ prisma, clock }),
+      useFactory: (prisma: PrismaClient, clock: Clock) => createExamsModule({ prisma, clock, catalogueCacheMs: CATALOGUE_CACHE_MS }),
     },
   ],
   exports: [EXAMS_API],

@@ -9,7 +9,7 @@ import { MAX_HOPS, isAllowedUpstream, lengthWithinCap, normalisedSearch } from "
 // Read on the server only; never sent to the browser.
 const SOURCE =
   process.env.APK_SOURCE_URL ??
-  ["https:", "", "github.com", "hellomey", "turbo", "releases", "download", "latest", "heymey-latest.apk"].join("/");
+  ["https:", "", "github.com", "heymey-technologies", "turbo", "releases", "download", "latest", "heymey-latest.apk"].join("/");
 
 const unavailable = () =>
   new Response("The download is not available right now. Please try again in a few minutes.", {

@@ -270,6 +270,7 @@ not-allowed list. Use an invented person, review or number anywhere.
 
 ## 12. Focus-exam content work: read `docs/content/HANDOFF.md` first
 
+Pending production SQL, in run order: `infra/supabase/sql/run_2026_12_29/README.md`.
 Any session touching content, syllabus maps or exam SQL starts with `docs/content/HANDOFF.md` and
 `node scripts/content/focus-status.mjs`. Founder standing rules: **never push** (no `git push`, no PR) until the
 founder says so in that chat; commit locally on `feat/focus-exam-g4` only; never run SQL or touch a database; all

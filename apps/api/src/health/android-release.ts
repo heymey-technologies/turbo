@@ -4,7 +4,9 @@
  * Each serverless instance keeps the answer for 5 minutes; a failed read keeps the last good answer (or none), so the
  * update check never fails a request.
  */
-export const ANDROID_RELEASE_MANIFEST_URL = "https://github.com/hellomey/turbo/releases/download/latest/heymey-latest.json";
+export const ANDROID_RELEASE_MANIFEST_URL = "https://github.com/heymey-technologies/turbo/releases/download/latest/heymey-latest.json";
+/** The repository before the December 2026 move. Read only when the current one gives no usable answer; remove once it is archived. */
+export const PREVIOUS_RELEASE_MANIFEST_URL = "https://github.com/hellomey/turbo/releases/download/latest/heymey-latest.json";
 
 const NAME = /^\d{1,4}\.\d{1,4}\.\d{1,4}$/;
 
@@ -37,7 +39,7 @@ export class AndroidReleaseFeed {
   constructor(
     private readonly fetchFn: Fetch,
     private readonly now: () => number,
-    private readonly url: string = ANDROID_RELEASE_MANIFEST_URL,
+    private readonly urls: readonly string[] = [ANDROID_RELEASE_MANIFEST_URL, PREVIOUS_RELEASE_MANIFEST_URL],
   ) {}
 
   async latest(): Promise<AndroidRelease | null> {
@@ -49,8 +51,16 @@ export class AndroidReleaseFeed {
   }
 
   private async read(): Promise<AndroidRelease | null> {
+    for (const url of this.urls) {
+      const release = await this.readFrom(url);
+      if (release) return release;
+    }
+    return null;
+  }
+
+  private async readFrom(url: string): Promise<AndroidRelease | null> {
     try {
-      const res = await this.fetchFn(this.url, { signal: AbortSignal.timeout(TIMEOUT_MS), redirect: "follow" });
+      const res = await this.fetchFn(url, { signal: AbortSignal.timeout(TIMEOUT_MS), redirect: "follow" });
       if (!res.ok) return null;
       return parseManifest(await res.json());
     } catch {
