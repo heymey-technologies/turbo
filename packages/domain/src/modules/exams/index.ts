@@ -11,7 +11,7 @@ import { getExam, listExams, publishedExamCodes } from "./application/exam-catal
 import { getMyExams, setMyExams, type UserExamsDto } from "./application/my-exams.js";
 import { planTargets, type PlanTargetDto } from "./application/plan-targets.js";
 import type { ExamsRepository } from "./application/ports.js";
-import type { Answers, EligibilityResultDto, ExamWithRule } from "./domain/eligibility.js";
+import type { Answers, EligibilityResultDto } from "./domain/eligibility.js";
 import type { ExamDetailDto, ExamRecord, ExamSummaryDto } from "./domain/exam.js";
 import type { UserExamsInput } from "./domain/my-exams.js";
 import { PrismaExamsRepository } from "./infrastructure/prisma-exams-repository.js";
@@ -61,13 +61,11 @@ export function createExamsModule(
   };
 }
 
-/** The catalogue is the same for everyone and is read on most screens; a learner's own choices are never cached. */
+/** The exam list is read on most screens. Eligibility rules and a learner's own choices are always read fresh. */
 function withCachedCatalogue(store: ExamsRepository, clock: Clock, ttlMs: number): ExamsRepository {
   const published = ttlCache<ExamRecord[]>({ clock, ttlMs });
-  const withRules = ttlCache<ExamWithRule[]>({ clock, ttlMs });
   const cached = Object.create(store) as ExamsRepository;
   cached.listPublished = () => published("all", () => store.listPublished());
-  cached.listPublishedWithRules = () => withRules("all", () => store.listPublishedWithRules());
   return cached;
 }
 
