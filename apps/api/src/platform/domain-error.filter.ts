@@ -42,7 +42,6 @@ const STATUS: Partial<Record<ErrorCode, number>> = {
   CHECK_EXPIRED: 409,
   GOLD_DAILY_LIMIT: 429,
   CHEST_LOCKED: 409,
-  // BOLT-0112 stall
   // BOLT-0123 staff roles
   ROLE_NOT_ALLOWED: 422,
   USER_NOT_FOUND: 404,

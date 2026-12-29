@@ -110,7 +110,7 @@ class _CheckScreenState extends ConsumerState<CheckScreen> {
       firstLampLit: first,
     );
     // After a passed or failed Lit check, one calm Pro sheet may show. Never on the first lamp: that moment
-    // belongs to "Collect your sticker".
+    // belongs to the lamp.
     if (!mounted || first || widget.request.kind != CheckKind.lit) return;
     await ref.read(proUpsellHookProvider)(
       context,

@@ -475,10 +475,10 @@ void main() {
           'celebrated': false,
         },
         {
-          'code': 'expo_challenge',
-          'title': 'Expo Challenge finished',
-          'description': 'You finished the challenge.',
-          'hint': 'Finish it at the stall.',
+          'code': 'early_bird',
+          'title': 'Early bird',
+          'description': 'You joined in the first month.',
+          'hint': 'Join in the first month.',
           'tier': 'bronze',
           'rewardPoints': 0,
           'progress': null,
@@ -505,10 +505,7 @@ void main() {
       expect(find.text('3 of 10'), findsOneWidget);
       expect(find.text('25 Points when unlocked'), findsOneWidget);
       // An event trophy has no bar and no reward tag.
-      expect(
-        find.byKey(const Key('trophy-progress-expo_challenge')),
-        findsNothing,
-      );
+      expect(find.byKey(const Key('trophy-progress-early_bird')), findsNothing);
     });
 
     testWidgets('holds at 200% text on a small phone', (tester) async {

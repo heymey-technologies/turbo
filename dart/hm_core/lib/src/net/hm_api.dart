@@ -2108,35 +2108,6 @@ class HmApi {
       )['changed'] ==
       true;
 
-  /// `GET /v1/desk/expo/questions` (contract `ExpoQuestionList`): the Expo Challenge bank, optionally one set.
-  /// OPS, ADMIN or PUBLISHER.
-  Future<Map<String, dynamic>> listExpoQuestions({String? setName}) async =>
-      _map(
-        await _get('/v1/desk/expo/questions${_query({'setName': setName})}'),
-      );
-
-  /// `POST /v1/desk/expo/questions` (contract `ExpoQuestionInput` -> `ExpoQuestion`): create or edit one
-  /// question. Throws `VALIDATION_FAILED` with the field that needs fixing.
-  Future<Map<String, dynamic>> saveExpoQuestion(
-    Map<String, Object?> body,
-  ) async => _map(await _write('POST', '/v1/desk/expo/questions', body));
-
-  /// `GET /v1/desk/stall` (contract `StallStats`): stall counts and this week's board. OPS, ADMIN, SUPPORT_AGENT.
-  Future<Map<String, dynamic>> getStallStats() async =>
-      _map(await _get('/v1/desk/stall'));
-
-  /// `GET /v1/desk/sticker-codes/{code}` (contract `StickerCodeLookup`): the code's checklist ticks and the
-  /// post by display name, before redeeming. Throws `STICKER_CODE_NOT_FOUND`.
-  Future<Map<String, dynamic>> deskLookupStickerCode(String code) async => _map(
-    await _get('/v1/desk/sticker-codes/${Uri.encodeComponent(code.trim())}'),
-  );
-
-  /// `POST /v1/desk/sticker-codes/redeem` (OPS, ADMIN, SUPPORT_AGENT). Throws `STICKER_CODE_NOT_FOUND` or
-  /// `STICKER_CODE_ALREADY_REDEEMED`.
-  Future<Map<String, dynamic>> deskRedeemStickerCode(String code) async => _map(
-    await _write('POST', '/v1/desk/sticker-codes/redeem', {'code': code}),
-  );
-
   // ---------------------------------------------------------- Review Desk (BOLT-0126), REVIEWER or ADMIN
 
   String _query(Map<String, Object?> q) {
@@ -2995,45 +2966,6 @@ class HmApi {
   }) async => _map(
     await _get(
       '/v1/desk/admin/audit/export${_query({'action': action, 'actorId': actorId, 'entityType': entityType, 'severity': severity, 'q': q, 'from': from, 'to': to})}',
-    ),
-  );
-
-  /// `GET /v1/desk/challenges` (contract `SeasonChallengeList`): seasonal challenges with live counts.
-  Future<Map<String, dynamic>> deskChallenges() async =>
-      _map(await _get('/v1/desk/challenges'));
-
-  /// `POST /v1/desk/challenges` (contract `ChallengeBody`).
-  Future<Map<String, dynamic>> createDeskChallenge(
-    Map<String, dynamic> body,
-  ) async => _map(await _write('POST', '/v1/desk/challenges', body));
-
-  /// `POST /v1/desk/challenges/{id}` (contract `ChallengePatchBody`).
-  Future<Map<String, dynamic>> updateDeskChallenge(
-    String id,
-    Map<String, dynamic> body,
-  ) async => _map(
-    await _write(
-      'POST',
-      '/v1/desk/challenges/${Uri.encodeComponent(id)}',
-      body,
-    ),
-  );
-
-  /// `POST /v1/desk/challenges/{id}/publish`: needs enough active questions in its set.
-  Future<Map<String, dynamic>> publishDeskChallenge(String id) async => _map(
-    await _write(
-      'POST',
-      '/v1/desk/challenges/${Uri.encodeComponent(id)}/publish',
-      const {},
-    ),
-  );
-
-  /// `POST /v1/desk/challenges/{id}/archive`.
-  Future<Map<String, dynamic>> archiveDeskChallenge(String id) async => _map(
-    await _write(
-      'POST',
-      '/v1/desk/challenges/${Uri.encodeComponent(id)}/archive',
-      const {},
     ),
   );
 

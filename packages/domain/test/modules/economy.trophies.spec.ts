@@ -147,6 +147,15 @@ describe("trophies from the catalogue", () => {
     expect((await api.trophies(U1)).items.filter((t) => t.unlockedAt)).toEqual([]);
   });
 
+  it("a retired event trophy is never listed, even when it was earned", async () => {
+    const { api, repo, clock } = make();
+    repo.catalogue.push({ code: "expo_challenge", title: "Old event", description: "Old.", hint: "Old.", tier: "bronze", criteria: "event", threshold: 1, rewardPoints: 0, sortOrder: 60 });
+    repo.trophies.push({ userId: U1, code: "expo_challenge", earnedAt: clock.now(), celebratedAt: null });
+    const list = await api.trophies(U1);
+    expect(list.items.map((t) => t.code)).not.toContain("expo_challenge");
+    expect(list.unlocked).toBe(0);
+  });
+
   it("the list reports unlocked and total counts from the catalogue", async () => {
     const { api, clock } = make();
     await api.onLearningEvent(lit(clock));
