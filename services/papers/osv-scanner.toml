@@ -1,0 +1,5 @@
+# Read by osv-scanner for requirements.txt in this folder. Every entry needs a reason and an end date.
+[[IgnoredVulns]]
+id = "GHSA-rr9w-vmjp-9cg9"
+ignoreUntil = 2027-01-31
+reason = "Pillow ImageMath division crash. No fixed release yet, and this service never uses ImageMath."

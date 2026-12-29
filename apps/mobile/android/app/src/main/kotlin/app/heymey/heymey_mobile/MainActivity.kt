@@ -43,21 +43,12 @@ import java.util.concurrent.Executors
  */
 class MainActivity : FlutterActivity() {
     private var channel: MethodChannel? = null
-    private var secureChannel: MethodChannel? = null
     private var notifyChannel: MethodChannel? = null
     private var pendingNotify: MethodChannel.Result? = null
 
     /** The route of the notification that started the app, until Flutter takes it. */
     private var launchRoute: String? = null
 
-    /** Android 14+: told when the screen is captured while a protected screen (Expo Challenge) is open. */
-    private val captureCallback: Any? =
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
-            Activity.ScreenCaptureCallback { secureChannel?.invokeMethod("captured", null) }
-        } else {
-            null
-        }
-    private var captureRegistered = false
     private val worker = Executors.newFixedThreadPool(2)
     private val mainHandler = Handler(Looper.getMainLooper())
     private val iconMemory = object : LruCache<String, ByteArray>(4 * 1024 * 1024) {
@@ -223,26 +214,6 @@ class MainActivity : FlutterActivity() {
             }
         }
         captureRoute(intent)
-        // Expo Challenge (release 2.1): FLAG_SECURE blocks screenshots and screen recording while the challenge is
-        // open; on Android 14+ a capture attempt is also reported to Flutter, which counts it for the server.
-        val secure = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, SECURE_CHANNEL)
-        secureChannel = secure
-        secure.setMethodCallHandler { call, result ->
-            if (call.method != "setSecure") {
-                result.notImplemented()
-                return@setMethodCallHandler
-            }
-            val on = call.argument<Boolean>("on") ?: false
-            runOnUiThread {
-                if (on) {
-                    window.addFlags(WindowManager.LayoutParams.FLAG_SECURE)
-                } else {
-                    window.clearFlags(WindowManager.LayoutParams.FLAG_SECURE)
-                }
-                setCaptureCallback(on)
-                result.success(true)
-            }
-        }
         reportBlocked(intent)
     }
 
@@ -356,38 +327,6 @@ class MainActivity : FlutterActivity() {
         return true
     }
 
-    private fun setCaptureCallback(on: Boolean) {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.UPSIDE_DOWN_CAKE) return
-        val cb = captureCallback as Activity.ScreenCaptureCallback
-        if (on && !captureRegistered) {
-            registerScreenCaptureCallback(mainExecutor, cb)
-            captureRegistered = true
-        } else if (!on && captureRegistered) {
-            unregisterScreenCaptureCallback(cb)
-            captureRegistered = false
-        }
-    }
-
-    override fun onStop() {
-        // The callback is registered only while the activity is started (Android requires it).
-        if (captureRegistered && Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
-            unregisterScreenCaptureCallback(captureCallback as Activity.ScreenCaptureCallback)
-            captureRegistered = false
-            restoreCapture = true
-        }
-        super.onStop()
-    }
-
-    private var restoreCapture = false
-
-    override fun onStart() {
-        super.onStart()
-        if (restoreCapture) {
-            restoreCapture = false
-            setCaptureCallback(true)
-        }
-    }
-
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         reportBlocked(intent)
@@ -499,7 +438,6 @@ class MainActivity : FlutterActivity() {
         const val INSTALLER_CHANNEL = "app.heymey/installer"
         private const val UPDATE_DIR = "updates"
         const val CALENDAR_CHANNEL = "app.heymey/calendar"
-        const val SECURE_CHANNEL = "app.heymey/secure"
         const val NOTIFY_CHANNEL = "app.heymey/notify"
         private const val NOTICE_CHANNEL_ID = "people"
         private const val NOTIFY_PERMISSION_REQUEST = 4101

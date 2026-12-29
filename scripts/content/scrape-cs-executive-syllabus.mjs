@@ -88,6 +88,7 @@ const NOTES = {
 };
 
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+// nosemgrep: javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp -- offline script; titles come from constants in this repo and esc() escapes them
 const titleRe = (t) => new RegExp(esc(t).replace(/'/g, ".").replace(/\s+/g, "\\s*").replace(/\\ /g, "\\s*"), "i");
 
 function pageLines(p, numbered) {
@@ -115,6 +116,7 @@ function buildPaper(P) {
     .replace(/lSole/g, "l Sole").replace(/Dutiesl /g, "Duties l ").replace(/Billl /g, "Bill l ").replace(/Supplyl /g, "Supply l ");
   text = clean(text);
   if (process.env.CS_DEBUG === P.sub) console.error(text.slice(0, 1500));
+  // nosemgrep: javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp -- offline script; titles come from constants in this repo and esc() escapes them
   const headRe = (n, title) => (P.numbered ? new RegExp(`[*#]?\\s*\\b${n}\\s+${titleRe(title).source}`, "ig") : new RegExp(titleRe(title).source, "ig"));
   let from = 0;
   let pgFrom = 0;

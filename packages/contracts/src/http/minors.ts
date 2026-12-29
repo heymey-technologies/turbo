@@ -58,8 +58,6 @@ export const MINOR_BLOCKED_OPERATIONS = {
   setChatPrivacy: "no_public_profile",
   getChatPresence: "no_public_profile",
   shareToChat: "feed_write",
-  // The Expo result is posted to the public feed.
-  shareExpoResult: "feed_write",
   // Nearby discovery and public groups.
   discoverSquads: "no_discovery",
   // Searching groups by name is discovery too, and a join request to a private group by id skips the invite-only rule.
@@ -176,7 +174,6 @@ export const MINOR_ALLOWED_OPERATIONS: ReadonlySet<string> = new Set([
   "getMyInvoice",
   "getMyInvoicePdf",
   "getMyLimits",
-  "getMyStickerCode",
   "getMySubscription",
   "listMyInvoices",
   "listMyNotices",
@@ -200,7 +197,6 @@ export const MINOR_ALLOWED_OPERATIONS: ReadonlySet<string> = new Set([
   "equipCosmetic",
   "exportMyData",
   "getChest",
-  "getExpoChecklist",
   "getMyBadges",
   "listCosmetics",
   "listMilestones",
@@ -208,8 +204,6 @@ export const MINOR_ALLOWED_OPERATIONS: ReadonlySet<string> = new Set([
   "markBadgesSeen",
   "markTrophiesSeen",
   "openChest",
-  "startExpoChallenge",
-  "submitExpoChallenge",
   // squads_invite_only
   "addSquadMembers",
   "answerSquadJoinRequest",

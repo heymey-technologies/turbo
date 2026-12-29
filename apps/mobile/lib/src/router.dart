@@ -202,9 +202,7 @@ final routerProvider = Provider<GoRouter>((ref) {
       ),
       GoRoute(
         path: '/start',
-        // Stall flow: the Expo Challenge is offered first, then the normal onboarding.
-        builder: (_, _) =>
-            const ExpoFirstGate(child: OnboardingFlow(showIntro: true)),
+        builder: (_, _) => const OnboardingFlow(showIntro: true),
       ),
       StatefulShellRoute.indexedStack(
         builder: (context, state, shell) => AppShell(shell: shell),
@@ -214,7 +212,7 @@ final routerProvider = Provider<GoRouter>((ref) {
               GoRoute(
                 path: '/today',
                 builder: (context, _) => NamePrompt(
-                  child: ExpoResumePrompt(
+                  child: PasskeyOfferGate(
                     child: HowItWorksGate(
                       onOpen: () => context.push('/how-it-works'),
                       child: StoryCoach(
@@ -248,7 +246,6 @@ final routerProvider = Provider<GoRouter>((ref) {
                               '/practice/${Uri.encodeComponent(exam)}?size=${minutes.clamp(5, 20)}',
                             );
                           },
-                          onOpenExpo: () => context.push('/expo'),
                           onOpenInvite: () => context.push('/invite'),
                           onOpenLeaderboard: () => context.push('/leaderboard'),
                           onOpenReadiness: () => context.push('/readiness'),
@@ -306,10 +303,10 @@ final routerProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: '/play',
-                builder: (context, _) => StoryCoach(
+                builder: (context, _) => const StoryCoach(
                   id: 'play',
                   steps: Stories.play,
-                  child: PlayTab(onOpenExpo: () => context.push('/expo')),
+                  child: PlayTab(),
                 ),
               ),
             ],
@@ -331,7 +328,6 @@ final routerProvider = Provider<GoRouter>((ref) {
               onOpenAlerts: () => context.push('/alerts'),
               onOpenAlertSettings: () => context.push('/alert-settings'),
               onReplayStory: () => context.push('/story'),
-              onOpenSticker: () => context.push('/sticker'),
               onOpenLeaderboard: () => context.push('/leaderboard'),
               onOpenPlan: () => context.push('/plan'),
               onOpenSquad: () => context.push('/squad'),
@@ -391,19 +387,7 @@ final routerProvider = Provider<GoRouter>((ref) {
         builder: (_, state) =>
             PublicProfileScreen(userId: state.pathParameters['id']!),
       ),
-      // Stall (BOLT-0111): Expo Challenge deep link, sticker code, story replay.
-      GoRoute(path: '/expo', builder: (_, _) => const ExpoChallengeScreen()),
-      // Sticker checklist (D-2026-11-30-10): pass, post about it, then the code.
-      GoRoute(
-        path: '/expo/checklist',
-        builder: (context, _) =>
-            ExpoChecklistScreen(onStartChallenge: () => context.push('/expo')),
-      ),
-      GoRoute(
-        path: '/sticker',
-        builder: (context, _) =>
-            StickerScreen(onBackToToday: () => context.go('/today')),
-      ),
+      // Story replay.
       GoRoute(path: '/story', builder: (_, _) => const StoryReplayScreen()),
       // R22: the guided "How HeyMey works" flow. Shown once on first Today, then from Settings > Help.
       GoRoute(

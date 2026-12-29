@@ -67,7 +67,6 @@ The code is `dart/hm_core/lib/src/config/distribution.dart` (the switch), `dart/
 | `POST_NOTIFICATIONS` | Focus session notice, follower notices | Runtime permission (Android 13+) | Asked in context the first time a notice is shown, not at start |
 | `CAMERA` | Cam focus and cam study rooms, off by default | Runtime permission; disclose in Data safety only if data leaves the device to us | Asked after a reason screen when the learner taps "Camera on". Video goes peer to peer, never to HeyMey servers |
 | `RECORD_AUDIO`, `MODIFY_AUDIO_SETTINGS` | Talking in a study room, off by default | Runtime permission | Asked after a reason screen when the learner taps "Mic on" |
-| `DETECT_SCREEN_CAPTURE` | Expo Challenge screenshot detection (Android 14+) | Normal permission | Keep. `FLAG_SECURE` is set only on challenge screens |
 | `WRITE_EXTERNAL_STORAGE` | Removed with `tools:node="remove"` | | Removed |
 | `REQUEST_INSTALL_PACKAGES` | Declared in the sideload APK only (`app/src/installer/AndroidManifest.xml`, added by `app/build.gradle.kts` unless the task is `bundle*`) | Restricted on Play | Not in the Play bundle. The sideload build downloads its own update inside the app and opens Android's installer; the Play build never downloads APKs |
 
@@ -91,7 +90,7 @@ Record that video on a test phone before submitting (founder or QA). Do not use 
 | Adaptive icon | `mipmap-anydpi-v26/ic_launcher.xml` with background, foreground and a monochrome layer for Android 13+ themed icons |
 | Splash | Android 12+ system splash with the launcher icon on the theme background (`LaunchTheme`, light and night). Flutter removes it on the first frame |
 | Start without network | The app opens offline: the update check and catalogue fail silently or show the offline state; the update check never blocks study (`appUpdateProvider` returns "no prompt" on any error) |
-| Back button | `go_router` handles system back; dialogs close on back. A running focus session asks before ending (`PopScope` in `focus_screens.dart`). Exam Hall and the Expo Challenge have no `PopScope` guard: on the internal track, check what system back does mid-mock and mid-challenge, and ask the app owner for a confirm step if it loses work |
+| Back button | `go_router` handles system back; dialogs close on back. A running focus session asks before ending (`PopScope` in `focus_screens.dart`). Exam Hall has no `PopScope` guard: on the internal track, check what system back does mid-mock, and ask the app owner for a confirm step if it loses work |
 | Predictive back (Android 14+) | `android:enableOnBackInvokedCallback="true"` on the application; Flutter's `PopScope` keeps working |
 | Edge-to-edge (Android 15+) | Enforced by targetSdk 35+. Flutter draws edge to edge; screens use `SafeArea`. Check the status and gesture bars on a real Android 15 phone before submitting (shot list in `listing.md`) |
 | 64-bit | Yes (see section 2) |

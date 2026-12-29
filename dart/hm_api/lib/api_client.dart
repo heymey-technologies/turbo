@@ -290,14 +290,6 @@ class ApiClient {
           return CalendarFeedLink.fromJson(value);
         case 'CalendarFeedStatus':
           return CalendarFeedStatus.fromJson(value);
-        case 'ChallengeBody':
-          return ChallengeBody.fromJson(value);
-        case 'ChallengePatchBody':
-          return ChallengePatchBody.fromJson(value);
-        case 'ChallengePhase':
-          return ChallengePhaseTypeTransformer().decode(value);
-        case 'ChallengeStatus':
-          return ChallengeStatusTypeTransformer().decode(value);
         case 'ChatImageUpload':
           return ChatImageUpload.fromJson(value);
         case 'ChatImageUploadBody':
@@ -792,34 +784,6 @@ class ApiClient {
           return ExamStructureFamily.fromJson(value);
         case 'ExamSummary':
           return ExamSummary.fromJson(value);
-        case 'ExpoChallenge':
-          return ExpoChallenge.fromJson(value);
-        case 'ExpoChallengeQuestionsInner':
-          return ExpoChallengeQuestionsInner.fromJson(value);
-        case 'ExpoChallengeQuestionsInnerOptionsInner':
-          return ExpoChallengeQuestionsInnerOptionsInner.fromJson(value);
-        case 'ExpoChallengeResult':
-          return ExpoChallengeResult.fromJson(value);
-        case 'ExpoChallengeResultResultsInner':
-          return ExpoChallengeResultResultsInner.fromJson(value);
-        case 'ExpoChecklist':
-          return ExpoChecklist.fromJson(value);
-        case 'ExpoChecklistChallenge':
-          return ExpoChecklistChallenge.fromJson(value);
-        case 'ExpoChecklistPost':
-          return ExpoChecklistPost.fromJson(value);
-        case 'ExpoChecklistStep':
-          return ExpoChecklistStep.fromJson(value);
-        case 'ExpoQuestion':
-          return ExpoQuestion.fromJson(value);
-        case 'ExpoQuestionInput':
-          return ExpoQuestionInput.fromJson(value);
-        case 'ExpoQuestionList':
-          return ExpoQuestionList.fromJson(value);
-        case 'ExpoQuestionOption':
-          return ExpoQuestionOption.fromJson(value);
-        case 'ExpoSetCount':
-          return ExpoSetCount.fromJson(value);
         case 'FeatureLimit':
           return FeatureLimit.fromJson(value);
         case 'FeedPage':
@@ -1212,8 +1176,6 @@ class ApiClient {
           return MySanctions.fromJson(value);
         case 'MySanctionsItemsInner':
           return MySanctionsItemsInner.fromJson(value);
-        case 'MyStickerCode':
-          return MyStickerCode.fromJson(value);
         case 'MySubscription':
           return MySubscription.fromJson(value);
         case 'MyTicketThread':
@@ -1498,8 +1460,6 @@ class ApiClient {
           return ReadinessTrend.fromJson(value);
         case 'ReadinessTrendPointsInner':
           return ReadinessTrendPointsInner.fromJson(value);
-        case 'RedeemStickerCodeBody':
-          return RedeemStickerCodeBody.fromJson(value);
         case 'RefreshBody':
           return RefreshBody.fromJson(value);
         case 'RefundBody':
@@ -1616,10 +1576,6 @@ class ApiClient {
           return SearchPerson.fromJson(value);
         case 'SearchResult':
           return SearchResult.fromJson(value);
-        case 'SeasonChallenge':
-          return SeasonChallenge.fromJson(value);
-        case 'SeasonChallengeList':
-          return SeasonChallengeList.fromJson(value);
         case 'SeatPlanCheckout':
           return SeatPlanCheckout.fromJson(value);
         case 'SeatPlanCheckoutBody':
@@ -1666,8 +1622,6 @@ class ApiClient {
           return SettingView.fromJson(value);
         case 'SettingsList':
           return SettingsList.fromJson(value);
-        case 'ShareExpoResultBody':
-          return ShareExpoResultBody.fromJson(value);
         case 'SharePostBody':
           return SharePostBody.fromJson(value);
         case 'ShareToChatBody':
@@ -1736,12 +1690,6 @@ class ApiClient {
           return StaffRoleChanged.fromJson(value);
         case 'StaffTotpReset':
           return StaffTotpReset.fromJson(value);
-        case 'StallStats':
-          return StallStats.fromJson(value);
-        case 'StallStatsLeaderboardInner':
-          return StallStatsLeaderboardInner.fromJson(value);
-        case 'StallStatsRecentRedemptionsInner':
-          return StallStatsRecentRedemptionsInner.fromJson(value);
         case 'StarBody':
           return StarBody.fromJson(value);
         case 'StarredList':
@@ -1762,14 +1710,6 @@ class ApiClient {
           return StateMockInfoMock.fromJson(value);
         case 'StatewideRank':
           return StatewideRank.fromJson(value);
-        case 'StickerCodeLookup':
-          return StickerCodeLookup.fromJson(value);
-        case 'StickerCodeLookupChallengeScore':
-          return StickerCodeLookupChallengeScore.fromJson(value);
-        case 'StickerCodeLookupPost':
-          return StickerCodeLookupPost.fromJson(value);
-        case 'StickerCodeRedeemed':
-          return StickerCodeRedeemed.fromJson(value);
         case 'StretchPhase':
           return StretchPhaseTypeTransformer().decode(value);
         case 'StudioCounts':
@@ -1808,10 +1748,6 @@ class ApiClient {
           return SubmitDuelBody.fromJson(value);
         case 'SubmitDuelBodyAnswersInner':
           return SubmitDuelBodyAnswersInner.fromJson(value);
-        case 'SubmitExpoChallengeBody':
-          return SubmitExpoChallengeBody.fromJson(value);
-        case 'SubmitExpoChallengeBodyAnswersInner':
-          return SubmitExpoChallengeBodyAnswersInner.fromJson(value);
         case 'SubscriptionCheckout':
           return SubscriptionCheckout.fromJson(value);
         case 'SubscriptionVerifyResult':

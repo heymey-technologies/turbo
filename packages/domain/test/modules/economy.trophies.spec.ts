@@ -111,17 +111,17 @@ describe("trophies from the catalogue", () => {
 
   it("an event trophy has no progress bar and unlocks only when the server says so", async () => {
     const { api } = make();
-    expect(await item(api, "expo_challenge")).toMatchObject({ unlockedAt: null, progress: null });
-    expect(await api.awardTrophy(U1, "expo_challenge")).toBe(true);
-    expect(await api.awardTrophy(U1, "expo_challenge")).toBe(false);
-    expect((await item(api, "expo_challenge")).unlockedAt).not.toBeNull();
+    expect(await item(api, "subject_lit")).toMatchObject({ unlockedAt: null, progress: null });
+    expect(await api.awardTrophy(U1, "subject_lit")).toBe(true);
+    expect(await api.awardTrophy(U1, "subject_lit")).toBe(false);
+    expect((await item(api, "subject_lit")).unlockedAt).not.toBeNull();
   });
 
   it("an unknown or switched-off code is refused", async () => {
     const { api, repo } = make();
     await expect(api.awardTrophy(U1, "free_sparks")).rejects.toThrow(DomainError);
-    repo.catalogue.find((t) => t.code === "expo_challenge")!.active = false;
-    await expect(api.awardTrophy(U1, "expo_challenge")).rejects.toThrow(DomainError);
+    repo.catalogue.find((t) => t.code === "subject_lit")!.active = false;
+    await expect(api.awardTrophy(U1, "subject_lit")).rejects.toThrow(DomainError);
   });
 
   it("a catalogue reward above the cap is never paid: the trophy unlocks as a badge only", async () => {
@@ -145,6 +145,15 @@ describe("trophies from the catalogue", () => {
     const { api, clock } = make();
     await api.onLearningEvent(lit(clock, U2));
     expect((await api.trophies(U1)).items.filter((t) => t.unlockedAt)).toEqual([]);
+  });
+
+  it("a retired event trophy is never listed, even when it was earned", async () => {
+    const { api, repo, clock } = make();
+    repo.catalogue.push({ code: "expo_challenge", title: "Old event", description: "Old.", hint: "Old.", tier: "bronze", criteria: "event", threshold: 1, rewardPoints: 0, sortOrder: 60 });
+    repo.trophies.push({ userId: U1, code: "expo_challenge", earnedAt: clock.now(), celebratedAt: null });
+    const list = await api.trophies(U1);
+    expect(list.items.map((t) => t.code)).not.toContain("expo_challenge");
+    expect(list.unlocked).toBe(0);
   });
 
   it("the list reports unlocked and total counts from the catalogue", async () => {

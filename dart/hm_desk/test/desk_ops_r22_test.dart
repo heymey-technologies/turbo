@@ -33,50 +33,9 @@ Future<void> _pump(
   await tester.pumpAndSettle();
 }
 
-final _challenge = {
-  'id': '019a0000-0000-7000-8000-000000000e02',
-  'slug': 'spring-fest',
-  'name': 'Spring Fest Challenge',
-  'venueTag': 'spring-fest',
-  'setName': 'expo-challenge-spring-fest',
-  'startsAt': '2027-01-10T04:00:00Z',
-  'endsAt': '2027-01-12T16:00:00Z',
-  'passPercent': 60,
-  'questionCount': 10,
-  'timeLimitSeconds': 200,
-  'blockScreenshots': true,
-  'maxLeaves': 1,
-  'codePrefix': 'SPR',
-  'status': 'draft',
-  'phase': 'draft',
-  'activeQuestions': 12,
-  'started': 0,
-  'submitted': 0,
-  'passed': 0,
-  'codesIssued': 0,
-  'codesRedeemed': 0,
-};
-
 void main() {
   for (final scale in [1.0, 2.0]) {
     final tag = scale == 1 ? '100' : '200';
-    testWidgets('Challenges: list and golden at $tag% text', (tester) async {
-      await _pump(tester, const ChallengesScreen(), [
-        deskChallengesProvider.overrideWith(
-          (_) async => {
-            'items': [_challenge],
-          },
-        ),
-      ], scale: scale);
-      expect(find.text('Spring Fest Challenge'), findsOneWidget);
-      expect(find.byKey(const Key('publish-spring-fest')), findsOneWidget);
-      expect(find.textContaining('SPR-'), findsWidgets);
-      await expectLater(
-        find.byType(ChallengesScreen),
-        matchesGoldenFile('goldens/challenges_$tag.png'),
-      );
-    });
-
     testWidgets('Finance: payments and golden at $tag% text', (tester) async {
       await _pump(tester, const FinanceScreen(), [
         hmApiProvider.overrideWithValue(_FakeApi()),

@@ -70,6 +70,9 @@ def test_archive_pdf_to_supabase_storage(monkeypatch):
     assert storage.archive_pdf(b"%PDF", "abc") is None  # not configured: Cloudinary only
     monkeypatch.setenv("SUPABASE_URL", "https://proj.supabase.co")
     monkeypatch.setenv("SUPABASE_SERVICE_ROLE_KEY", "k" * 40)
+    monkeypatch.delenv("PAPERS_ARCHIVE_TO_SUPABASE", raising=False)
+    assert storage.archive_pdf(b"%PDF", "abc") is None  # off unless asked for
+    monkeypatch.setenv("PAPERS_ARCHIVE_TO_SUPABASE", "1")
     calls = []
 
     class R:

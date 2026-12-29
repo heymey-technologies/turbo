@@ -18,17 +18,17 @@ smallest role that covers their work. Keep Admin to the founder and at most one 
 | --- | --- | --- |
 | Content editor (`CREATOR`) | Writes lessons and questions in Studio. Cannot publish them. | Content writer |
 | Reviewer (`REVIEWER`) | Checks questions, lessons and past-paper questions against the official source, then approves or sends back. | Paper checker |
-| Publisher (`PUBLISHER`) | Edits Expo Challenge questions only. Narrow, for event content. | Event helper |
-| Support agent (`SUPPORT_AGENT`) | Answers help tickets, looks up a learner, verifies sticker codes at the stall. | Support |
+| Publisher (`PUBLISHER`) | Retired role: it only edited Expo Challenge questions, and those tools were retired in December 2026. | Event helper |
+| Support agent (`SUPPORT_AGENT`) | Answers help tickets, looks up a learner. (Sticker-code checks were retired in December 2026.) | Support |
 | Moderator (`MODERATOR`) | Works reported posts, squad chat and the feed. | Community moderator |
-| Ops (`OPS`) | Runs exam data: papers, tracks, mocks, Exam Alerts, the stall and challenges. | Exam data lead |
+| Ops (`OPS`) | Runs exam data: papers, tracks, mocks, Exam Alerts. | Exam data lead |
 | Finance (`FINANCE`) | Sees payments, invoices and revenue, and refunds a payment. | Accounts |
 | Institution admin (`INSTITUTION_ADMIN`) | Runs one institution's batches and seats. Sees nothing else. | A partner school or college contact |
 | Admin (`ADMIN`) | Everything, including staff, role definitions, switches and the audit log. | Founder |
 
 ## Sidebar groups, in order
 
-Overview, Content and papers, Review and quality, People and support, Moderation, Operations, Money, Stall and expo, Admin.
+Overview, Content and papers, Review and quality, People and support, Moderation, Operations, Money, Admin.
 Every role also opens **Home** and **Notifications**.
 
 ## Who opens which page
@@ -62,10 +62,6 @@ Every role also opens **Home** and **Notifications**.
 | Operations | Institutions | | | | | | | | . |
 | Money | Finance | | | | | | | . | |
 | Money | Sparks and skins | | | | . | | . | . | |
-| Stall and expo | Stall | | | | . | | . | | |
-| Stall and expo | Sticker codes | | | | . | | . | | |
-| Stall and expo | Challenges | | | . | | | . | | |
-| Stall and expo | Challenge questions | | | . | | | . | | |
 | Admin | Staff and roles | | | | | | | | |
 | Admin | Role definitions | | | | | | | | |
 | Admin | Audit log | | | | | | | | |
@@ -91,11 +87,9 @@ rule must change first (see "Mismatches"), then one line in `DeskSection.flags`.
 | Approve an official-page change or an Exam Alert | Ops | Operations, Exam changes and Exam Alerts |
 | Undo a bulk step | Ops | Review and quality, Automation log |
 | Answer a help ticket, reveal an email with a reason | Support agent | People and support |
-| Redeem a sticker code at the stall | Support agent, Ops | Stall and expo, Sticker codes |
 | Decide a report, lift a sanction, hide a post | Moderator | Moderation |
 | Look at payments, refund, export | Finance | Money, Finance |
-| Run the Expo Challenge question set | Publisher, Ops | Stall and expo |
-| Run an institution's seats | Institution admin | Operations, Institutions |
+| Run the Expo Challenge question set | Publisher, Ops | Run an institution's seats | Institution admin | Operations, Institutions |
 | Add or remove staff, edit role definitions, read the audit log | Admin | Admin group |
 
 ## Recommended team setup
@@ -152,4 +146,4 @@ Rules the server enforces and the Desk screens now follow (`docs/security/desk-r
    topics through its own endpoint.
 7. **Studio items list** also allows REVIEWER and OPS on the server, while the Studio page is CREATOR and ADMIN. Stricter in
    the UI than the server; harmless.
-8. **Sticker codes and Stall** allow SUPPORT_AGENT, OPS and ADMIN on the server through `STICKER_REDEEM_ROLES`. Matches.
+8. **Stall and expo group (retired, December 2026).** The Stall, Sticker codes, Challenges and Challenge questions pages were removed from Desk because the expo ended (D-2026-12-23-01).

@@ -981,7 +981,6 @@ class _AuditLogScreenState extends ConsumerState<AuditLogScreen> {
               'support.',
               'moderation.',
               'exam_alert.',
-              'sticker',
             ])
               ActionChip(
                 label: Text(p),

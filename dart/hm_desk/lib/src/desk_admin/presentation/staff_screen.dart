@@ -23,18 +23,14 @@ const staffRoles = <(String, String, String)>[
   (
     'SUPPORT_AGENT',
     'Support agent',
-    'Answers help tickets, looks up a learner, verifies sticker codes at the stall.',
+    'Answers help tickets, looks up a learner.',
   ),
   (
     'MODERATOR',
     'Moderator',
     'Works reported posts, squad chat and the feed. Applies and lifts sanctions.',
   ),
-  (
-    'OPS',
-    'Ops',
-    'Runs exam data: papers, tracks, mocks, Exam Alerts, the stall and challenges.',
-  ),
+  ('OPS', 'Ops', 'Runs exam data: papers, tracks, mocks, Exam Alerts.'),
   (
     'FINANCE',
     'Finance',
@@ -43,7 +39,7 @@ const staffRoles = <(String, String, String)>[
   (
     'PUBLISHER',
     'Publisher',
-    'Edits Expo Challenge questions only. A narrow role for event content.',
+    'Retired role. It opened the Expo Challenge tools, which were removed in December 2026.',
   ),
   (
     'INSTITUTION_ADMIN',
@@ -63,7 +59,7 @@ const staffPresets = <(String, String)>[
   ('Content writer', 'CREATOR'),
   ('Support', 'SUPPORT_AGENT'),
   ('Community moderator', 'MODERATOR'),
-  ('Exam data and stall', 'OPS'),
+  ('Exam data', 'OPS'),
   ('Accounts', 'FINANCE'),
 ];
 

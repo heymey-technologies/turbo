@@ -15,7 +15,6 @@ Method | HTTP request | Description
 [**approveAlertDraft**](DeskApi.md#approvealertdraft) | **POST** /v1/desk/ops/alert-drafts/{draftId}/approve | Publish a draft to everyone following the exam. The author cannot approve. Role OPS or ADMIN. Audited.
 [**approveAutoCheckedPaperQuestions**](DeskApi.md#approveautocheckedpaperquestions) | **POST** /v1/desk/paper-questions/approve-auto-checked | Approve the pending questions that passed every automatic check, up to `limit`. Role REVIEWER, OPS or ADMIN. Each approval is audited.
 [**approveExamChange**](DeskApi.md#approveexamchange) | **POST** /v1/desk/exam-changes/{changeId}/approve | Human-approved: publishes an Exam Alert (exams.notification_published) to followers. Audited.
-[**archiveSeasonChallenge**](DeskApi.md#archiveseasonchallenge) | **POST** /v1/desk/challenges/{challengeId}/archive | Archive a challenge: learners can no longer start it. Role OPS or ADMIN. Audited.
 [**assignDeskPapers**](DeskApi.md#assigndeskpapers) | **POST** /v1/desk/papers/assign | Put papers on an exam (or accept each suggestion) and queue their download. Role OPS or ADMIN. Audited.
 [**bulkDeskFeed**](DeskApi.md#bulkdeskfeed) | **POST** /v1/desk/feed/bulk | Hide or restore up to 100 posts. Hiding needs a community-guideline reason. Role MODERATOR or ADMIN. Audited.
 [**bulkDeskPapers**](DeskApi.md#bulkdeskpapers) | **POST** /v1/desk/papers/bulk | Publish or unpublish many papers: chosen ids, or everything matching a filter in chunks of up to 200. Publishing needs confirmReviewed; papers without a year, an official source or a stored file are skipped. Role OPS or ADMIN. Audited.
@@ -31,7 +30,6 @@ Method | HTTP request | Description
 [**createDeskSeatPlan**](DeskApi.md#createdeskseatplan) | **POST** /v1/desk/institutions/{institutionId}/seat-plans | Role ADMIN. Record a seat plan after an invoice or offline payment. Audited. Price falls back to seats x the Desk default seat price.
 [**createDeskSubject**](DeskApi.md#createdesksubject) | **POST** /v1/desk/syllabus/subjects | Add a subject. Audited.
 [**createDeskTopic**](DeskApi.md#createdesktopic) | **POST** /v1/desk/syllabus/topics | Add a topic to a subject at a level, tagged to one or more exams. It goes to the end of its level. Audited.
-[**createSeasonChallenge**](DeskApi.md#createseasonchallenge) | **POST** /v1/desk/challenges | Create a draft challenge for any season, event or venue. Role OPS or ADMIN. Audited.
 [**decideDeskPaperQuestion**](DeskApi.md#decidedeskpaperquestion) | **POST** /v1/desk/paper-questions/{id}/decision | Approve or reject a pending question. Only approved questions reach learners. Audited.
 [**deleteSavedReply**](DeskApi.md#deletesavedreply) | **POST** /v1/desk/support/saved-replies/{replyId}/delete | Delete a saved reply. Audited. Role SUPPORT_AGENT or ADMIN.
 [**deskBuildMocks**](DeskApi.md#deskbuildmocks) | **POST** /v1/desk/ops/mocks/build | Build or top up auto mocks from published questions, for one exam or all. done=false means call again. Role OPS or ADMIN. Audited.
@@ -72,7 +70,6 @@ Method | HTTP request | Description
 [**getFinanceReconciliation**](DeskApi.md#getfinancereconciliation) | **GET** /v1/desk/finance/reconciliation | Compares recorded Razorpay payments with the access learners hold: paid without access, refunded still active, stuck. Role FINANCE or ADMIN.
 [**getFinanceSummary**](DeskApi.md#getfinancesummary) | **GET** /v1/desk/finance/summary | Revenue for a date range: gross, refunded, kept, and by product. Default: last 30 days. Role FINANCE or ADMIN.
 [**getRoleMatrix**](DeskApi.md#getrolematrix) | **GET** /v1/desk/admin/role-permissions | Role definitions: the catalogue of permissions and what each role holds. Role ADMIN.
-[**getStallStats**](DeskApi.md#getstallstats) | **GET** /v1/desk/stall | Stall dashboard: challenges started, submitted and passed, sticker codes issued and redeemed. Role OPS, ADMIN or SUPPORT_AGENT.
 [**grantStaffRole**](DeskApi.md#grantstaffrole) | **POST** /v1/desk/admin/staff/grant | Admin Desk: give a Desk role by email to an account that already exists (the teammate signs up in the app first). Role ADMIN. Giving ADMIN also needs a reason and a Desk sign-in from the last 30 minutes. Never to yourself. Audited.
 [**hideDeskFeedItem**](DeskApi.md#hidedeskfeeditem) | **POST** /v1/desk/feed/hide | Hide a post or comment a moderator found. Files a moderation case decided as hide, so learners stop seeing it and the author sees the guideline reason. Audited. Role MODERATOR or ADMIN.
 [**inviteDeskInstitutionPerson**](DeskApi.md#invitedeskinstitutionperson) | **POST** /v1/desk/institutions/{institutionId}/invites | Invite an administrator (ADMIN only) or a mentor by email. Audited.
@@ -91,14 +88,11 @@ Method | HTTP request | Description
 [**listDeskTracks**](DeskApi.md#listdesktracks) | **GET** /v1/desk/tracks | Desk Tracks (plan v2): every exam in the catalogue with its review state. Role OPS or ADMIN.
 [**listDeskUnplacedPapers**](DeskApi.md#listdeskunplacedpapers) | **GET** /v1/desk/papers/unplaced | Papers the crawler could not place on an exam (tnpsc-other, trb-tn-other) with a suggested exam. Role OPS or ADMIN.
 [**listExamChanges**](DeskApi.md#listexamchanges) | **GET** /v1/desk/exam-changes | Ops queue of official-site changes waiting for a human check. Role OPS or ADMIN (checked in the handler).
-[**listExpoQuestions**](DeskApi.md#listexpoquestions) | **GET** /v1/desk/expo/questions | Expo Challenge question bank, newest first, with active counts per set. Role OPS, ADMIN or PUBLISHER.
 [**listFinancePayments**](DeskApi.md#listfinancepayments) | **GET** /v1/desk/finance/payments | Razorpay payments, newest first, filtered by status, plan and date, paged by cursor. Role FINANCE or ADMIN.
 [**listFlags**](DeskApi.md#listflags) | **GET** /v1/desk/ops/flags | Feature flags and emergency switches. Money flags are shown locked. Role OPS or ADMIN.
-[**listSeasonChallenges**](DeskApi.md#listseasonchallenges) | **GET** /v1/desk/challenges | Seasonal challenges with live attempt, pass and code counts. Role OPS, PUBLISHER or ADMIN.
 [**listSettings**](DeskApi.md#listsettings) | **GET** /v1/desk/ops/settings | Runtime settings (referral rewards, check-in reward, feed limits, price note) with defaults and ranges. Role OPS or ADMIN.
 [**listStaff**](DeskApi.md#liststaff) | **GET** /v1/desk/admin/staff | Admin Desk: everyone with a Desk role and when each role was given. Role ADMIN.
 [**lookupStaffByEmail**](DeskApi.md#lookupstaffbyemail) | **POST** /v1/desk/admin/staff/lookup | Admin Desk: find one account by its exact email, to give it a role. Not a search. Role ADMIN. Audited without the email.
-[**lookupStickerCode**](DeskApi.md#lookupstickercode) | **GET** /v1/desk/sticker-codes/{code} | Staff see a code's checklist (challenge, post preview by display name) before redeeming. Role OPS, ADMIN or SUPPORT_AGENT.
 [**markDeskNotificationsRead**](DeskApi.md#markdesknotificationsread) | **POST** /v1/desk/notifications/read | Mark chosen notices, or all of them, as read.
 [**markDeskTourSeen**](DeskApi.md#markdesktourseen) | **POST** /v1/desk/tours/seen | Remember that this staff member has seen a guided tour.
 [**moderationAppeals**](DeskApi.md#moderationappeals) | **GET** /v1/desk/moderation/appeals | Appeals, oldest first. Role MODERATOR or ADMIN.
@@ -113,9 +107,7 @@ Method | HTTP request | Description
 [**onboardDeskInstitution**](DeskApi.md#onboarddeskinstitution) | **POST** /v1/desk/institutions/onboard | Role ADMIN. Create an institution with its administrator contact, optional first seat plan and mentors, and email each invitation with a single-use, expiring set-up link. Audited.
 [**opsSummary**](DeskApi.md#opssummary) | **GET** /v1/desk/ops/summary | Ops home: exam changes waiting, alert drafts waiting, alerts sent this week, flags on, watched official pages. Role OPS or ADMIN.
 [**papersServiceStatus**](DeskApi.md#papersservicestatus) | **GET** /v1/desk/papers/service | Whether the papers service is set up and awake, and its last run. Role OPS or ADMIN.
-[**publishSeasonChallenge**](DeskApi.md#publishseasonchallenge) | **POST** /v1/desk/challenges/{challengeId}/publish | Publish: needs enough active questions in its set. Role OPS or ADMIN. Audited.
 [**questionForReview**](DeskApi.md#questionforreview) | **GET** /v1/desk/review/questions/{questionId} | One question with its marked answer and source. Role REVIEWER or ADMIN.
-[**redeemStickerCode**](DeskApi.md#redeemstickercode) | **POST** /v1/desk/sticker-codes/redeem | Staff check a visitor's code and mark it used (one sticker per code). Role OPS, ADMIN or SUPPORT_AGENT. Audited.
 [**refundFinancePayment**](DeskApi.md#refundfinancepayment) | **POST** /v1/desk/finance/payments/{purchaseId}/refund | Refund a payment through Razorpay (server side). Follows the documented rule: double charge or not delivered in full; Sparks only when the law requires; other reasons are Admin only. Audited.
 [**rejectExamChange**](DeskApi.md#rejectexamchange) | **POST** /v1/desk/exam-changes/{changeId}/reject | 
 [**rekeyPapersService**](DeskApi.md#rekeypapersservice) | **POST** /v1/desk/papers/rekey | Ask the papers service to read stuck answer keys again and pair them with their papers. Role OPS or ADMIN. Audited.
@@ -135,7 +127,6 @@ Method | HTTP request | Description
 [**runPapersService**](DeskApi.md#runpapersservice) | **POST** /v1/desk/papers/run | Ask the papers service to fetch new official papers from tnpsc.gov.in now. Role OPS or ADMIN. Audited.
 [**saveCosmetic**](DeskApi.md#savecosmetic) | **POST** /v1/desk/cosmetics | Add or edit one item, including its unlock rule, price and artwork. Disable an item with active=false. Role OPS or ADMIN. Audited.
 [**saveDistractingApp**](DeskApi.md#savedistractingapp) | **POST** /v1/desk/ops/distracting-apps | Add or edit one entry. Essential apps (phone, messages, maps, banking, HeyMey) are refused. Role OPS or ADMIN. Audited.
-[**saveExpoQuestion**](DeskApi.md#saveexpoquestion) | **POST** /v1/desk/expo/questions | Create or edit one Expo Challenge question (audited). Saving publishes it when active; inactive questions are never drawn.
 [**saveSavedReply**](DeskApi.md#savesavedreply) | **POST** /v1/desk/support/saved-replies | Create or edit a saved reply. Audited. Role SUPPORT_AGENT or ADMIN.
 [**savedReplies**](DeskApi.md#savedreplies) | **GET** /v1/desk/support/saved-replies | Saved replies, most used first. Role SUPPORT_AGENT or ADMIN.
 [**searchAudit**](DeskApi.md#searchaudit) | **GET** /v1/desk/admin/audit | Audit log, newest first. Read-only. Role ADMIN.
@@ -173,7 +164,6 @@ Method | HTTP request | Description
 [**updateDeskSubject**](DeskApi.md#updatedesksubject) | **PATCH** /v1/desk/syllabus/subjects/{code} | Rename or reorder a subject. Audited.
 [**updateDeskTopic**](DeskApi.md#updatedesktopic) | **PATCH** /v1/desk/syllabus/topics/{topicId} | Rename, move to another level, reorder, retire or restore a topic, or change its exams. The id never changes. Audited.
 [**updateDeskTrack**](DeskApi.md#updatedesktrack) | **PATCH** /v1/desk/tracks/{code} | Publish or hide an exam, mark it verified, set its pattern and notification link. Audited.
-[**updateSeasonChallenge**](DeskApi.md#updateseasonchallenge) | **POST** /v1/desk/challenges/{challengeId} | Change a challenge's settings. An archived challenge is locked; a live one keeps its code prefix. Role OPS or ADMIN. Audited with before and after.
 [**verifyDeskTotp**](DeskApi.md#verifydesktotp) | **POST** /v1/auth/desk/totp/verify | Complete Desk sign-in with the authenticator code.
 
 
@@ -469,55 +459,6 @@ Name | Type | Description  | Notes
 ### HTTP request headers
 
  - **Content-Type**: application/json
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **archiveSeasonChallenge**
-> SeasonChallenge archiveSeasonChallenge(challengeId, idempotencyKey)
-
-Archive a challenge: learners can no longer start it. Role OPS or ADMIN. Audited.
-
-### Example
-```dart
-import 'package:hm_api/api.dart';
-// TODO Configure HTTP Bearer authorization: bearerAuth
-// Case 1. Use String Token
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken('YOUR_ACCESS_TOKEN');
-// Case 2. Use Function which generate token.
-// String yourTokenGeneratorFunction() { ... }
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken(yourTokenGeneratorFunction);
-
-final api_instance = DeskApi();
-final challengeId = 38400000-8cf0-11bd-b23e-10b96e4ef00d; // String | 
-final idempotencyKey = 38400000-8cf0-11bd-b23e-10b96e4ef00d; // String | 
-
-try {
-    final result = api_instance.archiveSeasonChallenge(challengeId, idempotencyKey);
-    print(result);
-} catch (e) {
-    print('Exception when calling DeskApi->archiveSeasonChallenge: $e\n');
-}
-```
-
-### Parameters
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **challengeId** | **String**|  | 
- **idempotencyKey** | **String**|  | 
-
-### Return type
-
-[**SeasonChallenge**](SeasonChallenge.md)
-
-### Authorization
-
-[bearerAuth](../README.md#bearerAuth)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
  - **Accept**: application/json
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
@@ -1253,55 +1194,6 @@ Name | Type | Description  | Notes
 ### Return type
 
 [**DeskSyllabusTopic**](DeskSyllabusTopic.md)
-
-### Authorization
-
-[bearerAuth](../README.md#bearerAuth)
-
-### HTTP request headers
-
- - **Content-Type**: application/json
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **createSeasonChallenge**
-> SeasonChallenge createSeasonChallenge(idempotencyKey, challengeBody)
-
-Create a draft challenge for any season, event or venue. Role OPS or ADMIN. Audited.
-
-### Example
-```dart
-import 'package:hm_api/api.dart';
-// TODO Configure HTTP Bearer authorization: bearerAuth
-// Case 1. Use String Token
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken('YOUR_ACCESS_TOKEN');
-// Case 2. Use Function which generate token.
-// String yourTokenGeneratorFunction() { ... }
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken(yourTokenGeneratorFunction);
-
-final api_instance = DeskApi();
-final idempotencyKey = 38400000-8cf0-11bd-b23e-10b96e4ef00d; // String | 
-final challengeBody = ChallengeBody(); // ChallengeBody | 
-
-try {
-    final result = api_instance.createSeasonChallenge(idempotencyKey, challengeBody);
-    print(result);
-} catch (e) {
-    print('Exception when calling DeskApi->createSeasonChallenge: $e\n');
-}
-```
-
-### Parameters
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **idempotencyKey** | **String**|  | 
- **challengeBody** | [**ChallengeBody**](ChallengeBody.md)|  | [optional] 
-
-### Return type
-
-[**SeasonChallenge**](SeasonChallenge.md)
 
 ### Authorization
 
@@ -3236,49 +3128,6 @@ This endpoint does not need any parameter.
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **getStallStats**
-> StallStats getStallStats()
-
-Stall dashboard: challenges started, submitted and passed, sticker codes issued and redeemed. Role OPS, ADMIN or SUPPORT_AGENT.
-
-### Example
-```dart
-import 'package:hm_api/api.dart';
-// TODO Configure HTTP Bearer authorization: bearerAuth
-// Case 1. Use String Token
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken('YOUR_ACCESS_TOKEN');
-// Case 2. Use Function which generate token.
-// String yourTokenGeneratorFunction() { ... }
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken(yourTokenGeneratorFunction);
-
-final api_instance = DeskApi();
-
-try {
-    final result = api_instance.getStallStats();
-    print(result);
-} catch (e) {
-    print('Exception when calling DeskApi->getStallStats: $e\n');
-}
-```
-
-### Parameters
-This endpoint does not need any parameter.
-
-### Return type
-
-[**StallStats**](StallStats.md)
-
-### Authorization
-
-[bearerAuth](../README.md#bearerAuth)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
 # **grantStaffRole**
 > StaffRoleChanged grantStaffRole(idempotencyKey, grantStaffRoleBody)
 
@@ -4191,53 +4040,6 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **listExpoQuestions**
-> ExpoQuestionList listExpoQuestions(setName)
-
-Expo Challenge question bank, newest first, with active counts per set. Role OPS, ADMIN or PUBLISHER.
-
-### Example
-```dart
-import 'package:hm_api/api.dart';
-// TODO Configure HTTP Bearer authorization: bearerAuth
-// Case 1. Use String Token
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken('YOUR_ACCESS_TOKEN');
-// Case 2. Use Function which generate token.
-// String yourTokenGeneratorFunction() { ... }
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken(yourTokenGeneratorFunction);
-
-final api_instance = DeskApi();
-final setName = setName_example; // String | 
-
-try {
-    final result = api_instance.listExpoQuestions(setName);
-    print(result);
-} catch (e) {
-    print('Exception when calling DeskApi->listExpoQuestions: $e\n');
-}
-```
-
-### Parameters
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **setName** | **String**|  | [optional] 
-
-### Return type
-
-[**ExpoQuestionList**](ExpoQuestionList.md)
-
-### Authorization
-
-[bearerAuth](../README.md#bearerAuth)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
 # **listFinancePayments**
 > FinancePaymentPage listFinancePayments(status, plan, from, to, before, limit)
 
@@ -4326,49 +4128,6 @@ This endpoint does not need any parameter.
 ### Return type
 
 [**FlagsView**](FlagsView.md)
-
-### Authorization
-
-[bearerAuth](../README.md#bearerAuth)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **listSeasonChallenges**
-> SeasonChallengeList listSeasonChallenges()
-
-Seasonal challenges with live attempt, pass and code counts. Role OPS, PUBLISHER or ADMIN.
-
-### Example
-```dart
-import 'package:hm_api/api.dart';
-// TODO Configure HTTP Bearer authorization: bearerAuth
-// Case 1. Use String Token
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken('YOUR_ACCESS_TOKEN');
-// Case 2. Use Function which generate token.
-// String yourTokenGeneratorFunction() { ... }
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken(yourTokenGeneratorFunction);
-
-final api_instance = DeskApi();
-
-try {
-    final result = api_instance.listSeasonChallenges();
-    print(result);
-} catch (e) {
-    print('Exception when calling DeskApi->listSeasonChallenges: $e\n');
-}
-```
-
-### Parameters
-This endpoint does not need any parameter.
-
-### Return type
-
-[**SeasonChallengeList**](SeasonChallengeList.md)
 
 ### Authorization
 
@@ -4510,53 +4269,6 @@ Name | Type | Description  | Notes
 ### HTTP request headers
 
  - **Content-Type**: application/json
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **lookupStickerCode**
-> StickerCodeLookup lookupStickerCode(code)
-
-Staff see a code's checklist (challenge, post preview by display name) before redeeming. Role OPS, ADMIN or SUPPORT_AGENT.
-
-### Example
-```dart
-import 'package:hm_api/api.dart';
-// TODO Configure HTTP Bearer authorization: bearerAuth
-// Case 1. Use String Token
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken('YOUR_ACCESS_TOKEN');
-// Case 2. Use Function which generate token.
-// String yourTokenGeneratorFunction() { ... }
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken(yourTokenGeneratorFunction);
-
-final api_instance = DeskApi();
-final code = code_example; // String | 
-
-try {
-    final result = api_instance.lookupStickerCode(code);
-    print(result);
-} catch (e) {
-    print('Exception when calling DeskApi->lookupStickerCode: $e\n');
-}
-```
-
-### Parameters
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **code** | **String**|  | 
-
-### Return type
-
-[**StickerCodeLookup**](StickerCodeLookup.md)
-
-### Authorization
-
-[bearerAuth](../README.md#bearerAuth)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
  - **Accept**: application/json
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
@@ -5237,55 +4949,6 @@ This endpoint does not need any parameter.
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **publishSeasonChallenge**
-> SeasonChallenge publishSeasonChallenge(challengeId, idempotencyKey)
-
-Publish: needs enough active questions in its set. Role OPS or ADMIN. Audited.
-
-### Example
-```dart
-import 'package:hm_api/api.dart';
-// TODO Configure HTTP Bearer authorization: bearerAuth
-// Case 1. Use String Token
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken('YOUR_ACCESS_TOKEN');
-// Case 2. Use Function which generate token.
-// String yourTokenGeneratorFunction() { ... }
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken(yourTokenGeneratorFunction);
-
-final api_instance = DeskApi();
-final challengeId = 38400000-8cf0-11bd-b23e-10b96e4ef00d; // String | 
-final idempotencyKey = 38400000-8cf0-11bd-b23e-10b96e4ef00d; // String | 
-
-try {
-    final result = api_instance.publishSeasonChallenge(challengeId, idempotencyKey);
-    print(result);
-} catch (e) {
-    print('Exception when calling DeskApi->publishSeasonChallenge: $e\n');
-}
-```
-
-### Parameters
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **challengeId** | **String**|  | 
- **idempotencyKey** | **String**|  | 
-
-### Return type
-
-[**SeasonChallenge**](SeasonChallenge.md)
-
-### Authorization
-
-[bearerAuth](../README.md#bearerAuth)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
 # **questionForReview**
 > QuestionForReview questionForReview(questionId)
 
@@ -5329,55 +4992,6 @@ Name | Type | Description  | Notes
 ### HTTP request headers
 
  - **Content-Type**: Not defined
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **redeemStickerCode**
-> StickerCodeRedeemed redeemStickerCode(idempotencyKey, redeemStickerCodeBody)
-
-Staff check a visitor's code and mark it used (one sticker per code). Role OPS, ADMIN or SUPPORT_AGENT. Audited.
-
-### Example
-```dart
-import 'package:hm_api/api.dart';
-// TODO Configure HTTP Bearer authorization: bearerAuth
-// Case 1. Use String Token
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken('YOUR_ACCESS_TOKEN');
-// Case 2. Use Function which generate token.
-// String yourTokenGeneratorFunction() { ... }
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken(yourTokenGeneratorFunction);
-
-final api_instance = DeskApi();
-final idempotencyKey = 38400000-8cf0-11bd-b23e-10b96e4ef00d; // String | 
-final redeemStickerCodeBody = RedeemStickerCodeBody(); // RedeemStickerCodeBody | 
-
-try {
-    final result = api_instance.redeemStickerCode(idempotencyKey, redeemStickerCodeBody);
-    print(result);
-} catch (e) {
-    print('Exception when calling DeskApi->redeemStickerCode: $e\n');
-}
-```
-
-### Parameters
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **idempotencyKey** | **String**|  | 
- **redeemStickerCodeBody** | [**RedeemStickerCodeBody**](RedeemStickerCodeBody.md)|  | [optional] 
-
-### Return type
-
-[**StickerCodeRedeemed**](StickerCodeRedeemed.md)
-
-### Authorization
-
-[bearerAuth](../README.md#bearerAuth)
-
-### HTTP request headers
-
- - **Content-Type**: application/json
  - **Accept**: application/json
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
@@ -6315,55 +5929,6 @@ Name | Type | Description  | Notes
 ### Return type
 
 [**DeskDistractingApp**](DeskDistractingApp.md)
-
-### Authorization
-
-[bearerAuth](../README.md#bearerAuth)
-
-### HTTP request headers
-
- - **Content-Type**: application/json
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **saveExpoQuestion**
-> ExpoQuestion saveExpoQuestion(idempotencyKey, expoQuestionInput)
-
-Create or edit one Expo Challenge question (audited). Saving publishes it when active; inactive questions are never drawn.
-
-### Example
-```dart
-import 'package:hm_api/api.dart';
-// TODO Configure HTTP Bearer authorization: bearerAuth
-// Case 1. Use String Token
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken('YOUR_ACCESS_TOKEN');
-// Case 2. Use Function which generate token.
-// String yourTokenGeneratorFunction() { ... }
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken(yourTokenGeneratorFunction);
-
-final api_instance = DeskApi();
-final idempotencyKey = 38400000-8cf0-11bd-b23e-10b96e4ef00d; // String | 
-final expoQuestionInput = ExpoQuestionInput(); // ExpoQuestionInput | 
-
-try {
-    final result = api_instance.saveExpoQuestion(idempotencyKey, expoQuestionInput);
-    print(result);
-} catch (e) {
-    print('Exception when calling DeskApi->saveExpoQuestion: $e\n');
-}
-```
-
-### Parameters
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **idempotencyKey** | **String**|  | 
- **expoQuestionInput** | [**ExpoQuestionInput**](ExpoQuestionInput.md)|  | [optional] 
-
-### Return type
-
-[**ExpoQuestion**](ExpoQuestion.md)
 
 ### Authorization
 
@@ -8197,57 +7762,6 @@ Name | Type | Description  | Notes
 ### Return type
 
 [**DeskTrack**](DeskTrack.md)
-
-### Authorization
-
-[bearerAuth](../README.md#bearerAuth)
-
-### HTTP request headers
-
- - **Content-Type**: application/json
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **updateSeasonChallenge**
-> SeasonChallenge updateSeasonChallenge(challengeId, idempotencyKey, challengePatchBody)
-
-Change a challenge's settings. An archived challenge is locked; a live one keeps its code prefix. Role OPS or ADMIN. Audited with before and after.
-
-### Example
-```dart
-import 'package:hm_api/api.dart';
-// TODO Configure HTTP Bearer authorization: bearerAuth
-// Case 1. Use String Token
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken('YOUR_ACCESS_TOKEN');
-// Case 2. Use Function which generate token.
-// String yourTokenGeneratorFunction() { ... }
-//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken(yourTokenGeneratorFunction);
-
-final api_instance = DeskApi();
-final challengeId = 38400000-8cf0-11bd-b23e-10b96e4ef00d; // String | 
-final idempotencyKey = 38400000-8cf0-11bd-b23e-10b96e4ef00d; // String | 
-final challengePatchBody = ChallengePatchBody(); // ChallengePatchBody | 
-
-try {
-    final result = api_instance.updateSeasonChallenge(challengeId, idempotencyKey, challengePatchBody);
-    print(result);
-} catch (e) {
-    print('Exception when calling DeskApi->updateSeasonChallenge: $e\n');
-}
-```
-
-### Parameters
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **challengeId** | **String**|  | 
- **idempotencyKey** | **String**|  | 
- **challengePatchBody** | [**ChallengePatchBody**](ChallengePatchBody.md)|  | [optional] 
-
-### Return type
-
-[**SeasonChallenge**](SeasonChallenge.md)
 
 ### Authorization
 

@@ -22,7 +22,6 @@ describe("audit meta", () => {
   it("ranks actions by how much they matter", () => {
     expect(severityOf("role.grant")).toBe("critical");
     expect(severityOf("refund.request")).toBe("critical");
-    expect(severityOf("expo_question.delete")).toBe("warning");
     expect(severityOf("challenge.create")).toBe("notice");
     expect(severityOf("auth.session_started")).toBe("info");
   });

@@ -387,7 +387,7 @@ describe("content practice API (BOLT-0010 additions)", () => {
     const reports: unknown[] = [];
     const bank = [makeQuestion(1, TOPIC_A), makeQuestion(2, TOPIC_B)];
     const store: PracticeContentStore = {
-      candidateIds: async () => bank.map((b) => b.question.id),
+      randomIds: async ({ count }) => bank.map((b) => b.question.id).slice(0, count),
       latest: async (ids) => bank.filter((b) => ids.includes(b.question.id)),
       atVersion: async () => bank,
       pyqYears: async () => [{ year: 2024, count: 1 }],

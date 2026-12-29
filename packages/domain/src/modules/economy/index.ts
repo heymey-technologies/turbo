@@ -64,7 +64,7 @@ export interface EconomyProgressionApi {
   /** Subscriber for learning events (mastery.lamp_changed, exam_hall.mock_submitted). Idempotent per source event. */
   onLearningEvent(event: DomainEvent): Promise<void>;
   /**
-   * Award a trophy by catalogue code (e.g. `expo_challenge` when the Expo Challenge is finished). Idempotent: returns
+   * Award a trophy by catalogue code. Idempotent: returns
    * false if the user already has it. Pays the catalogue's Points (never Sparks) in the same transaction.
    */
   awardTrophy(userId: string, code: string): Promise<boolean>;

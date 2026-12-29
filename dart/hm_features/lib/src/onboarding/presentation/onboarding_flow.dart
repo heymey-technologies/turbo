@@ -14,7 +14,9 @@ import '../../guardian/presentation/minor_steps.dart';
 import 'dob_step.dart';
 import 'later_steps.dart';
 import 'sign_in_steps.dart';
+import 'passkey_offer.dart';
 import 'story_intro.dart';
+import '../data/sign_in_platform.dart';
 
 /// Onboarding (§17.1): value before login. When it finishes the session becomes signed in and the
 /// app router opens the shell.
@@ -44,6 +46,15 @@ class _OnboardingFlowState extends ConsumerState<OnboardingFlow> {
         ref
             .read(planSetupPendingProvider.notifier)
             .set(ref.read(onboardingControllerProvider.notifier).newAccount);
+        // Offer a passkey once on Today, only on a phone that supports one and never for a guest or a minor.
+        final nc = ref.read(onboardingControllerProvider.notifier);
+        ref
+            .read(passkeyOfferPendingProvider.notifier)
+            .set(
+              !nc.isGuest &&
+                  !ref.read(onboardingControllerProvider).isMinor &&
+                  ref.read(signInPlatformProvider).supportsPasskeys,
+            );
         ref.read(sessionProvider.notifier).markSignedIn();
         // The invite code typed on the last step is claimed once, now that the account exists.
         unawaited(
@@ -59,6 +70,7 @@ class _OnboardingFlowState extends ConsumerState<OnboardingFlow> {
     final step = ref.watch(onboardingControllerProvider.select((s) => s.step));
     final c = ref.read(onboardingControllerProvider.notifier);
     final canGoBack = switch (step) {
+      OnboardingStep.under18 ||
       OnboardingStep.guardianEmail ||
       OnboardingStep.guardianWait ||
       OnboardingStep.answers ||

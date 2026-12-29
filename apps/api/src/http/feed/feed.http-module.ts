@@ -17,7 +17,7 @@ const log = new Logger("feed");
 
 /**
  * Feed (plan v2 Phase 2). People come from users (display name + avatar), the track from exams, safety from moderation.
- * Global: the stall checklist (expo) reads qualifying posts through FEED_API (D-2026-11-30-10).
+ * Global: other modules read qualifying posts through FEED_API (D-2026-11-30-10).
  */
 @Global()
 @Module({

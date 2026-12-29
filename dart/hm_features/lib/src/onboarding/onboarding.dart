@@ -14,5 +14,6 @@ export 'domain/age_gate.dart';
 export 'domain/avatar_choice.dart';
 export 'domain/profile_draft.dart';
 export 'presentation/onboarding_flow.dart';
+export 'presentation/passkey_offer.dart';
 export 'presentation/profile_required_sheet.dart';
 export 'presentation/story.dart';

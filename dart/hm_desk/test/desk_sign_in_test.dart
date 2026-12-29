@@ -77,9 +77,6 @@ Future<void> pumpDesk(WidgetTester tester, FakeDeskAuth fake) async {
     ProviderScope(
       overrides: [
         deskAuthRepositoryProvider.overrideWithValue(fake),
-        dashboardStallProvider.overrideWith(
-          (_) async => {'challengesStarted': 3, 'challengesPassed': 2},
-        ),
         pendingExamChangesProvider.overrideWith((_) async => []),
         staffListProvider.overrideWith((_) async => []),
         deskNoticesProvider.overrideWith((_) async => []),
@@ -175,9 +172,6 @@ void main() {
     await tester.enterText(find.byKey(const Key('hm-code-field')), '111111');
     await tester.pumpAndSettle();
     expect(find.byType(DeskHome), findsOneWidget);
-    await tester.tap(find.byKey(const Key('nav-group-Stall and expo')));
-    await tester.pumpAndSettle();
-    expect(find.byKey(const Key('nav-stickers')), findsOneWidget);
 
     await tester.tap(find.byKey(const Key('desk-logout')));
     await tester.pumpAndSettle();

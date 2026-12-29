@@ -6,17 +6,13 @@
     "PracticeAnswer",
     "PracticeDayCounter",
     "MistakeTally",
-    "ConceptDrill",
-    "ExpoChallenge",
-    "StickerCode"
+    "ConceptDrill"
   ],
   "responsibilities": [
     "Practice + recall checks",
     "30/day free limit (IST day)",
     "mistake loop drills",
-    "offline answers accepted once by client UUID",
-    "stall expo challenge and one sticker code per user (BOLT-0112)",
-    "stall checklist: clean pass, then a feed post, before the sticker code (D-2026-11-30-10)"
+    "offline answers accepted once by client UUID"
   ],
   "dependsOn": [
     "content",

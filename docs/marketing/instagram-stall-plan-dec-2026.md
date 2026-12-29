@@ -1,5 +1,7 @@
 # HeyMey on Instagram: stall campaign, 1 to 25 December 2026
 
+> **Stall ended.** The expo ran 9 to 13 December 2026 and is over. This plan is kept as history. The Expo Challenge and sticker codes were retired (D-2026-12-23-01); `heymey.app/try` remains the install page.
+
 Organic posts and stories only. No videos, no paid ads, no reels with footage.
 Stall: **Hall A, Stall No. 130 · 9 to 13 December 2026 · CODISSIA Trade Fair Complex, Coimbatore**
 (Products of PSG Products expo, part of the centenary celebrations of PSG & Sons' Charities.)

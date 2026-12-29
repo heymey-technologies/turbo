@@ -67,7 +67,7 @@ Use this only when an older build is broken or unsafe, or the API changed in a w
 ```sh
 curl -s "https://api.heymey.app/v1/app/version?platform=android&channel=sideload"
 curl -s "https://api.heymey.app/v1/app/version?platform=android&channel=play"
-curl -sL "https://github.com/hellomey/turbo/releases/download/latest/heymey-latest.json"
+curl -sL "https://github.com/heymey-technologies/turbo/releases/download/latest/heymey-latest.json"
 ```
 
 The `latestBuild` from the API should equal `versionCode` in the JSON file (allow 5 minutes for the cache).

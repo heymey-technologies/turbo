@@ -253,13 +253,6 @@ class ErrorEnvelopeErrorCodeEnum {
   static const STUDIO_NOT_DRAFT = ErrorEnvelopeErrorCodeEnum._(r'STUDIO_NOT_DRAFT');
   static const REVIEW_SOURCE_MISSING = ErrorEnvelopeErrorCodeEnum._(r'REVIEW_SOURCE_MISSING');
   static const SYNC_ACTION_TOO_OLD = ErrorEnvelopeErrorCodeEnum._(r'SYNC_ACTION_TOO_OLD');
-  static const EXPO_CHALLENGE_NOT_FOUND = ErrorEnvelopeErrorCodeEnum._(r'EXPO_CHALLENGE_NOT_FOUND');
-  static const EXPO_CHALLENGE_EXPIRED = ErrorEnvelopeErrorCodeEnum._(r'EXPO_CHALLENGE_EXPIRED');
-  static const EXPO_CHALLENGE_ALREADY_SUBMITTED = ErrorEnvelopeErrorCodeEnum._(r'EXPO_CHALLENGE_ALREADY_SUBMITTED');
-  static const EXPO_CHALLENGE_UNAVAILABLE = ErrorEnvelopeErrorCodeEnum._(r'EXPO_CHALLENGE_UNAVAILABLE');
-  static const EXPO_CHALLENGE_NOT_PASSED = ErrorEnvelopeErrorCodeEnum._(r'EXPO_CHALLENGE_NOT_PASSED');
-  static const STICKER_CODE_NOT_FOUND = ErrorEnvelopeErrorCodeEnum._(r'STICKER_CODE_NOT_FOUND');
-  static const STICKER_CODE_ALREADY_REDEEMED = ErrorEnvelopeErrorCodeEnum._(r'STICKER_CODE_ALREADY_REDEEMED');
   static const ROLE_NOT_ALLOWED = ErrorEnvelopeErrorCodeEnum._(r'ROLE_NOT_ALLOWED');
   static const USER_NOT_FOUND = ErrorEnvelopeErrorCodeEnum._(r'USER_NOT_FOUND');
   static const LAST_ADMIN = ErrorEnvelopeErrorCodeEnum._(r'LAST_ADMIN');
@@ -464,13 +457,6 @@ class ErrorEnvelopeErrorCodeEnum {
     STUDIO_NOT_DRAFT,
     REVIEW_SOURCE_MISSING,
     SYNC_ACTION_TOO_OLD,
-    EXPO_CHALLENGE_NOT_FOUND,
-    EXPO_CHALLENGE_EXPIRED,
-    EXPO_CHALLENGE_ALREADY_SUBMITTED,
-    EXPO_CHALLENGE_UNAVAILABLE,
-    EXPO_CHALLENGE_NOT_PASSED,
-    STICKER_CODE_NOT_FOUND,
-    STICKER_CODE_ALREADY_REDEEMED,
     ROLE_NOT_ALLOWED,
     USER_NOT_FOUND,
     LAST_ADMIN,
@@ -710,13 +696,6 @@ class ErrorEnvelopeErrorCodeEnumTypeTransformer {
         case r'STUDIO_NOT_DRAFT': return ErrorEnvelopeErrorCodeEnum.STUDIO_NOT_DRAFT;
         case r'REVIEW_SOURCE_MISSING': return ErrorEnvelopeErrorCodeEnum.REVIEW_SOURCE_MISSING;
         case r'SYNC_ACTION_TOO_OLD': return ErrorEnvelopeErrorCodeEnum.SYNC_ACTION_TOO_OLD;
-        case r'EXPO_CHALLENGE_NOT_FOUND': return ErrorEnvelopeErrorCodeEnum.EXPO_CHALLENGE_NOT_FOUND;
-        case r'EXPO_CHALLENGE_EXPIRED': return ErrorEnvelopeErrorCodeEnum.EXPO_CHALLENGE_EXPIRED;
-        case r'EXPO_CHALLENGE_ALREADY_SUBMITTED': return ErrorEnvelopeErrorCodeEnum.EXPO_CHALLENGE_ALREADY_SUBMITTED;
-        case r'EXPO_CHALLENGE_UNAVAILABLE': return ErrorEnvelopeErrorCodeEnum.EXPO_CHALLENGE_UNAVAILABLE;
-        case r'EXPO_CHALLENGE_NOT_PASSED': return ErrorEnvelopeErrorCodeEnum.EXPO_CHALLENGE_NOT_PASSED;
-        case r'STICKER_CODE_NOT_FOUND': return ErrorEnvelopeErrorCodeEnum.STICKER_CODE_NOT_FOUND;
-        case r'STICKER_CODE_ALREADY_REDEEMED': return ErrorEnvelopeErrorCodeEnum.STICKER_CODE_ALREADY_REDEEMED;
         case r'ROLE_NOT_ALLOWED': return ErrorEnvelopeErrorCodeEnum.ROLE_NOT_ALLOWED;
         case r'USER_NOT_FOUND': return ErrorEnvelopeErrorCodeEnum.USER_NOT_FOUND;
         case r'LAST_ADMIN': return ErrorEnvelopeErrorCodeEnum.LAST_ADMIN;

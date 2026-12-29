@@ -26,7 +26,7 @@ const CLASS: Record<string, Kind> = {
   deletePasskey: "owner", completeLesson: "catalog", startTopicCheck: "catalog", submitTopicCheck: "owner", answerPracticeQuestion: "owner",
   reportQuestion: "catalog", getMockBrief: "catalog", startMockAttempt: "catalog", getMockAttempt: "owner", saveMockAnswers: "owner",
   submitMockAttempt: "owner", getMockReport: "owner", getMyStatewideRank: "catalog", updatePlanItem: "owner", getSundayReport: "owner",
-  deletePushToken: "owner", submitExpoChallenge: "catalog", myTicket: "owner", replyToMyTicket: "owner", appealSanction: "owner",
+  deletePushToken: "owner", myTicket: "owner", replyToMyTicket: "owner", appealSanction: "owner",
   requestJoinSquad: "shared", squadJoinRequests: "member", answerSquadJoinRequest: "member", leaveSquad: "member", squadDetail: "member",
   setSquadPrivacy: "member", squadMessages: "member", postSquadMessage: "member", reportSquadMessage: "member", nudgeSquadMate: "member",
   markSquadRead: "member", finishFocus: "owner", updateFocusTask: "owner", deleteFocusTask: "owner", submitConfidenceDuel: "owner",

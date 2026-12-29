@@ -21,7 +21,7 @@ sets what each separate staff account may do once the team has its own.
 | MODERATOR | Moderation queue, feed hide/restore, study room close | Support, finance, content |
 | REVIEWER | Review queue, paper-question review, bulk verify | Studio authoring, ops settings |
 | CREATOR | Studio (lessons, questions), syllabus topics, media signing | Publishing decisions, ops |
-| PUBLISHER | Challenge and Expo question lists (read), Expo questions | Everything else |
+| PUBLISHER | Nothing in Desk now. Its Expo tools were retired in December 2026 (D-2026-12-23-01). | Everything |
 | OPS | Tracks, syllabus, papers, coverage, exam alerts, mocks, switches, growth, cosmetics | Feature flags, platform settings, staff, finance, audit |
 | FINANCE | Payments, refunds, finance summary and export, Sparks overview, AI usage | Everything outside money |
 | INSTITUTION_ADMIN | Their own institution (membership checked in the database) | Any other institution, all Desk areas |
@@ -273,14 +273,14 @@ are covered by `desk-role-gate.spec.ts`. `/v1/desk/notifications` and `/v1/desk/
 | `POST /v1/desk/challenges/:challengeId/publish` | Ops |
 | `POST /v1/desk/challenges/:challengeId/archive` | Ops |
 
-### expo
+### expo (retired December 2026; Desk no longer calls these routes)
 
 | Route | Roles besides Admin |
 | --- | --- |
 | `GET /v1/desk/expo/questions` | Publisher, Ops |
 | `POST /v1/desk/expo/questions` | Publisher, Ops |
 
-### sticker-codes
+### sticker-codes (retired December 2026; Desk no longer calls these routes)
 
 | Route | Roles besides Admin |
 | --- | --- |

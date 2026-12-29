@@ -37,8 +37,6 @@ route that stores user data is added. Google's guide: <https://support.google.co
 
 - The list of launchable apps and which app is in front, for focus blocking. It never leaves the phone.
 - Camera frames for cam focus.
-- Screen captures during the Expo Challenge: the app only counts them (and times it left the app) and sends the counts
-  with the answers (`leftApp` in the challenge contract). No image is taken or sent.
 
 ## Security section
 

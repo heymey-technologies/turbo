@@ -8,10 +8,6 @@ import {
   BuildMocksBody,
   BuildMocksResult,
   MockCoverage,
-  ChallengeBody,
-  ChallengePatchBody,
-  SeasonChallenge,
-  SeasonChallengeList,
   DeskGrowthInsights,
   EmailUsage,
   FinanceAttention,
@@ -50,7 +46,6 @@ const perUser = (limit: number, windowSeconds: number) => [{ scope: "user" as co
 const inst = z.object({ institutionId: z.uuid() });
 const invite = inst.extend({ inviteId: z.uuid() });
 const purchase = z.object({ purchaseId: z.uuid() });
-const challenge = z.object({ challengeId: z.uuid() });
 
 /** r22 Desk operations. Roles are checked on the server in each controller; the contract only says who may sign in. */
 export const deskOpsRoutes: HmRoute[] = [
@@ -223,40 +218,5 @@ export const deskOpsRoutes: HmRoute[] = [
     summary: "CSV of audit entries matching the filters (up to 5,000, newest first). Role ADMIN. The export itself is audited.",
     request: { query: AuditExportQuery },
     responses: { 200: { description: "CSV text", ...json(AuditExport) }, ...authErrors },
-  },
-  // ---- Seasonal challenges
-  {
-    method: "get", path: "/v1/desk/challenges", tags: ["expo", "desk"], operationId: "listSeasonChallenges",
-    auth: "desk", idempotent: false, security: bearer, rateLimit: perUser(120, 600),
-    summary: "Seasonal challenges with live attempt, pass and code counts. Role OPS, PUBLISHER or ADMIN.",
-    responses: { 200: { description: "Challenges", ...json(SeasonChallengeList) }, ...authErrors },
-  },
-  {
-    method: "post", path: "/v1/desk/challenges", tags: ["expo", "desk"], operationId: "createSeasonChallenge",
-    auth: "desk", idempotent: true, security: bearer, rateLimit: perUser(20, 600),
-    summary: "Create a draft challenge for any season, event or venue. Role OPS or ADMIN. Audited.",
-    request: { headers: idempotency, body: json(ChallengeBody) },
-    responses: { 200: { description: "Created", ...json(SeasonChallenge) }, ...authErrors, 409: err("CHALLENGE_PREFIX_TAKEN") },
-  },
-  {
-    method: "post", path: "/v1/desk/challenges/{challengeId}", tags: ["expo", "desk"], operationId: "updateSeasonChallenge",
-    auth: "desk", idempotent: true, security: bearer, rateLimit: perUser(60, 600),
-    summary: "Change a challenge's settings. An archived challenge is locked; a live one keeps its code prefix. Role OPS or ADMIN. Audited with before and after.",
-    request: { headers: idempotency, params: challenge, body: json(ChallengePatchBody) },
-    responses: { 200: { description: "Updated", ...json(SeasonChallenge) }, ...authErrors, 404: err("CHALLENGE_NOT_FOUND"), 409: err("CHALLENGE_LOCKED or CHALLENGE_PREFIX_TAKEN") },
-  },
-  {
-    method: "post", path: "/v1/desk/challenges/{challengeId}/publish", tags: ["expo", "desk"], operationId: "publishSeasonChallenge",
-    auth: "desk", idempotent: true, security: bearer, rateLimit: perUser(30, 600),
-    summary: "Publish: needs enough active questions in its set. Role OPS or ADMIN. Audited.",
-    request: { headers: idempotency, params: challenge },
-    responses: { 200: { description: "Published", ...json(SeasonChallenge) }, ...authErrors, 404: err("CHALLENGE_NOT_FOUND"), 409: err("CHALLENGE_NOT_READY or CHALLENGE_LOCKED") },
-  },
-  {
-    method: "post", path: "/v1/desk/challenges/{challengeId}/archive", tags: ["expo", "desk"], operationId: "archiveSeasonChallenge",
-    auth: "desk", idempotent: true, security: bearer, rateLimit: perUser(30, 600),
-    summary: "Archive a challenge: learners can no longer start it. Role OPS or ADMIN. Audited.",
-    request: { headers: idempotency, params: challenge },
-    responses: { 200: { description: "Archived", ...json(SeasonChallenge) }, ...authErrors, 404: err("CHALLENGE_NOT_FOUND") },
   },
 ];

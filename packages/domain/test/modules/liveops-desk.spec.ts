@@ -33,7 +33,7 @@ describe("flags and switches are read by the server (r22)", () => {
     let now = new Date("2026-12-02T00:00:00Z");
     const store = flagStore({ flags: { "squads.chat": false }, switches: { pause_games: true } });
     const reader = createFlagReader({ store, clock: { now: () => now } });
-    expect(await reader.isOn("expo.challenge")).toBe(true); // default on, nobody set it
+    expect(await reader.isOn("growth.pro_nudges")).toBe(true); // default on, nobody set it
     expect(await reader.isOn("squads.chat")).toBe(false); // set off
     expect(await reader.isOn("pause_games")).toBe(true);
     expect(await reader.isOn("pause_store")).toBe(false);
@@ -77,7 +77,7 @@ describe("flags and switches are read by the server (r22)", () => {
   it("setting a flag tells the reader to drop its cache", async () => {
     let dropped = 0;
     const ops = createLiveopsModule({ store: flagStore(), audit: { record: async () => {}, recordIn: async () => {} }, onFlagChange: () => void dropped++ });
-    await ops.setFlag(admin, "expo.challenge", false);
+    await ops.setFlag(admin, "growth.pro_nudges", false);
     await ops.setSwitch(admin, "pause_games", true, "A game is misbehaving");
     expect(dropped).toBe(2);
   });

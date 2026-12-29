@@ -25,7 +25,6 @@ import { OpsHttpModule } from "./http/ops/ops.http-module.js";
 import { ExamHallHttpModule } from "./http/exam-hall/exam-hall.http-module.js";
 import { ExamAlertsHttpModule } from "./http/exams/exam-alerts.http-module.js";
 import { ExamsHttpModule } from "./http/exams/exams.http-module.js";
-import { ExpoHttpModule } from "./http/expo/expo.http-module.js";
 import { MasteryHttpModule } from "./http/mastery/mastery.http-module.js";
 import { PlanHttpModule } from "./http/plan/plan.http-module.js";
 import { PracticeHttpModule } from "./http/practice/practice.http-module.js";
@@ -73,7 +72,6 @@ import { PlatformGuard } from "./platform/platform.guard.js";
     PracticeHttpModule,
     ReadinessHttpModule,
     PlanHttpModule, // BOLT-0012
-    ExpoHttpModule, // BOLT-0112
     EconomyHttpModule, // BOLT-0113
     CosmeticsHttpModule, // avatars and cosmetics
     GamesHttpModule, // BOLT-0115

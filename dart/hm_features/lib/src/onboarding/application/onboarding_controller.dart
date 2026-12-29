@@ -299,6 +299,10 @@ class OnboardingController extends Notifier<OnboardingState> {
 
   void back() {
     final s = state.step;
+    if (s == OnboardingStep.under18) {
+      restart();
+      return;
+    }
     final previous = switch (s) {
       OnboardingStep.guardianEmail => OnboardingStep.dob,
       OnboardingStep.guardianWait => OnboardingStep.guardianEmail,

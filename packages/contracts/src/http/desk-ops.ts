@@ -232,46 +232,6 @@ export const AuditExportQuery = z.object({
 });
 export const AuditExport = z.object({ filename: z.string(), rows: z.number().int(), truncated: z.boolean(), csv: z.string() }).openapi("AuditExport");
 
-// ---------------------------------------------------------------------------------------------------- Seasonal challenges
-
-export const ChallengeStatus = z.enum(["draft", "live", "archived"]).openapi("ChallengeStatus");
-export const ChallengePhase = z.enum(["draft", "scheduled", "running", "ended", "archived"]).openapi("ChallengePhase");
-
-export const ChallengeSettings = z.object({
-  name: z.string().trim().min(3).max(80),
-  venueTag: z.string().trim().min(1).max(40),
-  startsAt: z.iso.datetime(),
-  endsAt: z.iso.datetime(),
-  passPercent: z.int().min(1).max(100),
-  questionCount: z.int().min(3).max(50),
-  timeLimitSeconds: z.int().min(15).max(3600),
-  blockScreenshots: z.boolean(),
-  maxLeaves: z.int().min(0).max(10),
-  codePrefix: z.string().trim().toUpperCase().regex(/^[A-Z]{2,6}$/),
-});
-
-export const ChallengeBody = ChallengeSettings.strict().openapi("ChallengeBody");
-export const ChallengePatchBody = ChallengeSettings.partial().strict().refine((b) => Object.keys(b).length > 0, { message: "Nothing to change" }).openapi("ChallengePatchBody");
-
-export const SeasonChallenge = ChallengeSettings.extend({
-  id: z.uuid(),
-  slug: z.string(),
-  setName: z.string(),
-  status: ChallengeStatus,
-  phase: ChallengePhase,
-  activeQuestions: z.number().int(),
-  /** Live counts from real attempts. */
-  started: z.number().int(),
-  submitted: z.number().int(),
-  passed: z.number().int(),
-  codesIssued: z.number().int(),
-  codesRedeemed: z.number().int(),
-}).openapi("SeasonChallenge");
-
-export const SeasonChallengeList = z.object({ items: z.array(SeasonChallenge) }).openapi("SeasonChallengeList");
-
-export const ChallengeCodeLookupQuery = z.object({ code: z.string().trim().min(3).max(20) });
-
 /** Exam Hall mock builder (R25): per exam, the pattern against the published question pool. */
 export const MockCoverageRow = z
   .object({

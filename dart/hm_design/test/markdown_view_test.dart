@@ -103,7 +103,10 @@ void main() {
   testWidgets('a picture that cannot load shows its description', (
     tester,
   ) async {
-    await pump(tester, '![Map of the Western Ghats](https://img.example/x.png)');
+    await pump(
+      tester,
+      '![Map of the Western Ghats](https://img.example/x.png)',
+    );
     expect(find.text('Map of the Western Ghats'), findsOneWidget);
     expect(find.text('Load picture again'), findsOneWidget);
     expect(
@@ -169,33 +172,31 @@ void main() {
     ('dark', HmTheme.dark()),
   ]) {
     for (final (scale, suffix) in const [(1.0, '100'), (2.0, '200')]) {
-      testWidgets(
-        'long lesson golden ($name, $suffix%)',
-        tags: ['golden'],
-        (tester) async {
-          // First pass on a very tall surface to measure the lesson, then fit the surface to it.
-          await pump(
-            tester,
-            sampleLesson,
-            scale: scale,
-            theme: theme,
-            size: const Size(360, 12000),
-          );
-          final h = tester.getSize(find.byType(HmMarkdown).first).height;
-          await pump(
-            tester,
-            sampleLesson,
-            scale: scale,
-            theme: theme,
-            size: Size(360, h + 2 * HmSpace.lg),
-          );
-          expect(tester.takeException(), isNull);
-          await expectLater(
-            find.byType(MaterialApp),
-            matchesGoldenFile('goldens/lesson_markdown_${name}_$suffix.png'),
-          );
-        },
-      );
+      testWidgets('long lesson golden ($name, $suffix%)', tags: ['golden'], (
+        tester,
+      ) async {
+        // First pass on a very tall surface to measure the lesson, then fit the surface to it.
+        await pump(
+          tester,
+          sampleLesson,
+          scale: scale,
+          theme: theme,
+          size: const Size(360, 12000),
+        );
+        final h = tester.getSize(find.byType(HmMarkdown).first).height;
+        await pump(
+          tester,
+          sampleLesson,
+          scale: scale,
+          theme: theme,
+          size: Size(360, h + 2 * HmSpace.lg),
+        );
+        expect(tester.takeException(), isNull);
+        await expectLater(
+          find.byType(MaterialApp),
+          matchesGoldenFile('goldens/lesson_markdown_${name}_$suffix.png'),
+        );
+      });
     }
   }
 }

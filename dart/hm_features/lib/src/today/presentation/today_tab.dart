@@ -8,7 +8,6 @@ import '../../engage/application/analytics.dart';
 import '../../engage/application/engage_providers.dart';
 import '../../engage/domain/next_action.dart';
 import '../../engage/presentation/next_action_hero.dart';
-import '../../expo/presentation/expo_hero_tile.dart';
 import '../../growth/growth.dart';
 import '../../plan/application/plan_controller.dart';
 import '../../plan/domain/plan_models.dart';
@@ -42,7 +41,6 @@ class TodayTab extends ConsumerWidget {
     this.onStartItem,
     this.onOpenRelight,
     this.onStartPocket,
-    this.onOpenExpo,
     this.onOpenInvite,
     this.topBar,
     this.onWritePost,
@@ -58,9 +56,6 @@ class TodayTab extends ConsumerWidget {
   final VoidCallback? onOpenReadiness;
   final VoidCallback? onOpenAlerts;
   final VoidCallback? onOpenProfile;
-
-  /// Opens the Expo Challenge (BOLT-0111). The hero tile is hidden when null.
-  final VoidCallback? onOpenExpo;
 
   /// Opens the Invite screen (plan v2 Phase 4) from the Today invite tile.
   final VoidCallback? onOpenInvite;
@@ -141,7 +136,6 @@ class TodayTab extends ConsumerWidget {
       onStartItem: onStartItem,
       onOpenRelight: onOpenRelight,
       onStartPocket: onStartPocket,
-      onOpenExpo: onOpenExpo,
       onOpenInvite: onOpenInvite,
       topBar: topBar,
       onWritePost: onWritePost,
@@ -199,7 +193,6 @@ class TodayBody extends StatelessWidget {
     this.onRetry,
     this.needsExam = false,
     this.onChooseExam,
-    this.onOpenExpo,
     this.onOpenInvite,
     this.topBar,
     this.onWritePost,
@@ -208,9 +201,6 @@ class TodayBody extends StatelessWidget {
     this.onOpenAlerts,
     this.onOpenProfile,
   });
-
-  /// Opens the Expo Challenge. The hero tile is hidden when null.
-  final VoidCallback? onOpenExpo;
 
   /// Opens the Invite screen (plan v2 Phase 4) from the Today invite tile.
   final VoidCallback? onOpenInvite;
@@ -285,10 +275,6 @@ class TodayBody extends StatelessWidget {
         ),
       SizedBox(height: topBar != null ? HmSpace.sm : HmSpace.xl),
       enter(_hero(context)),
-      if (onOpenExpo != null) ...[
-        gap,
-        enter(ExpoEntryTile(onOpen: onOpenExpo!, onInvite: onOpenInvite)),
-      ],
       if (today case AsyncError(:final error)) ...[
         gap,
         enter(

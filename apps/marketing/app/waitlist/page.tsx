@@ -15,8 +15,8 @@ export default function WaitlistPage() {
         you yet.
       </p>
       <p>
-        We are building a waitlist that needs no account. It isn&apos;t open yet. Ask
-        at the stall and we will tell you when it is.
+        We are building a waitlist that needs no account. It isn&apos;t open yet.
+        Check back here soon.
       </p>
       <DraftNotice />
     </StallShell>

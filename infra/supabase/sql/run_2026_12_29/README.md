@@ -1,0 +1,46 @@
+# SQL to run in Supabase, in order (prepared 29 December 2026)
+
+Open **heymey-prod** in Supabase, then **SQL Editor**. For each file: open it, copy everything, paste, press **Run**, wait for the result, go to
+the next number. Every file can be run twice without harm. If one shows an error, stop there and keep the message.
+
+## Before you start
+
+1. Run the backup: GitHub, Actions, **db-backup**, Run workflow, tick **full** if it is shown. Wait for the green tick.
+2. Run `00a_what_has_been_run.sql`. It changes nothing and lists each file as DONE, PARTLY or NOT RUN.
+3. Run `00b_learners_per_exam.sql` and save the result. It decides whether step 24 is safe for you.
+
+## Run order
+
+| File | What it does | Learners notice |
+| --- | --- | --- |
+| `00a` to `00d` | Read-only reports: what has run, learners per exam, biggest reads, what uses space | Nothing |
+| `01` | Missing small tables and settings (files 052 to 083) | Nothing |
+| `02` to `05` | Older lessons and check questions for CS Executive, TN TET and others, waiting | Nothing |
+| `06` to `09` | Official topic lists: Group 4, Group 2 and 2A, CA Foundation, CS Executive | Nothing |
+| `10` to `14` | Group 4 lessons and questions, waiting | Nothing |
+| `15` to `20` | Group 2 and 2A lessons and questions, waiting | Nothing |
+| `21` to `22` | CA Foundation lessons and questions, waiting | Nothing |
+| **`23`** | **Publishes** the waiting content of the priority exams | New lessons and questions |
+| **`24`** | Hides other exams from the list, only those with no learners | Shorter exam list for new learners |
+| **`25`** | Stops giving out old questions that the new sets replace | Newer questions in practice |
+| `undo/UNDO_23_24_25.sql` | Puts back exactly what 23, 24 and 25 changed | |
+
+Skip files that `00a` marks DONE. `02` may stay PARTLY after you run it: a topic that already had a lesson keeps it.
+Do the first three rows at any time. Run 23 to 25 at a quiet hour, and check the app after 23 before going on.
+The app can take 5 minutes to show changes to topics and exams.
+
+## What to know before 23
+
+- **Nobody on staff has checked the new lessons and questions.** The app marks the questions as not yet verified.
+- TN TET and CS Executive are thinner than the other three. Their focus sets are not written yet; they get the older lessons and questions.
+- Never run `051` after these files. It publishes everything waiting without the checks that 23 makes.
+
+## Why nothing is deleted
+
+Learners' lamps, answers, mistakes and mocks point at the old topics and questions. Deleting those rows would wipe their progress, so 23 and 25 take old
+content out of use instead. Learners who chose an exam outside the priority list keep it.
+
+## Tested
+
+The whole folder was run in order, then again, then undone, on Postgres 17 with 1,500 made-up learners: no errors, learners' lamps, answers and
+exam choices identical, and the undo restored the earlier state. That database was built from this repository, not copied from production.

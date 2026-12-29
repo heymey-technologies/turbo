@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { AndroidReleaseFeed, parseManifest, RELEASE_CACHE_MS } from "../src/health/android-release.js";
+import { ANDROID_RELEASE_MANIFEST_URL, AndroidReleaseFeed, parseManifest, PREVIOUS_RELEASE_MANIFEST_URL, RELEASE_CACHE_MS } from "../src/health/android-release.js";
 import { ANDROID_DOWNLOAD_URL, AppVersionController, DEFAULT_RELEASE_NOTES, PLAY_LISTING_URL } from "../src/health/app-version.controller.js";
 
 const settingsWith = (values: Record<string, string | number>) =>
@@ -135,6 +135,24 @@ describe("AndroidReleaseFeed", () => {
     t = RELEASE_CACHE_MS;
     expect((await feed.latest())?.versionCode).toBe(102);
     expect(calls).toBe(2);
+  });
+
+  it("reads the current repository first and the previous one only when it gives no usable answer", async () => {
+    const run = async (answers: Record<string, unknown>) => {
+      const asked: string[] = [];
+      const feed = new AndroidReleaseFeed(
+        async (url) => {
+          asked.push(url);
+          return { ok: url in answers, json: async () => answers[url] };
+        },
+        () => 0,
+      );
+      return { code: (await feed.latest())?.versionCode, asked };
+    };
+    const current = { versionName: "0.1.0", versionCode: 20 };
+    const previous = { versionName: "0.1.0", versionCode: 10 };
+    expect(await run({ [ANDROID_RELEASE_MANIFEST_URL]: current, [PREVIOUS_RELEASE_MANIFEST_URL]: previous })).toEqual({ code: 20, asked: [ANDROID_RELEASE_MANIFEST_URL] });
+    expect(await run({ [PREVIOUS_RELEASE_MANIFEST_URL]: previous })).toEqual({ code: 10, asked: [ANDROID_RELEASE_MANIFEST_URL, PREVIOUS_RELEASE_MANIFEST_URL] });
   });
 
   it("keeps the last good release when GitHub fails, and returns null when it never answered", async () => {

@@ -14,12 +14,10 @@ const _expected = <String, Set<DeskSection>>{
     DeskSection.paperQuestions,
     DeskSection.questionBank,
   },
-  'PUBLISHER': {DeskSection.challenges, DeskSection.expoBank},
+  'PUBLISHER': <DeskSection>{},
   'SUPPORT_AGENT': {
     DeskSection.support,
     DeskSection.users,
-    DeskSection.stall,
-    DeskSection.stickers,
     DeskSection.sparksSkins,
   },
   'MODERATOR': {DeskSection.moderation, DeskSection.feed},
@@ -41,10 +39,6 @@ const _expected = <String, Set<DeskSection>>{
     DeskSection.focusApps,
     DeskSection.flags,
     DeskSection.sparksSkins,
-    DeskSection.stall,
-    DeskSection.stickers,
-    DeskSection.challenges,
-    DeskSection.expoBank,
   },
   'FINANCE': {DeskSection.finance, DeskSection.sparksSkins},
   'INSTITUTION_ADMIN': {DeskSection.institutions},
@@ -216,7 +210,7 @@ void main() {
         roles: ['SUPPORT_AGENT'],
       );
       expect(find.byKey(const Key('nav-support')), findsOneWidget);
-      expect(find.byKey(const Key('nav-stickers')), findsOneWidget);
+      expect(find.byKey(const Key('nav-users')), findsOneWidget);
     });
 
     testWidgets('tapping a page reports it', (tester) async {

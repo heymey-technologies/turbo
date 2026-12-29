@@ -82,6 +82,19 @@ void main() {
   });
 
   group('DOB gate', () {
+    testWidgets('the system Back button on the 18+ screen restarts, no trap', (
+      tester,
+    ) async {
+      final h = await pumpFlow(tester);
+      h.controller.submitDateOfBirth(DateTime(2013, 10, 21));
+      await tester.pumpAndSettle();
+      expect(h.state.step, OnboardingStep.under18);
+      h.controller.back();
+      await tester.pumpAndSettle();
+      expect(h.state.step, OnboardingStep.dob);
+      expect(h.state.draft.dateOfBirth, isNull);
+    });
+
     testWidgets('under 13 shows the waitlist message and stores nothing', (
       tester,
     ) async {

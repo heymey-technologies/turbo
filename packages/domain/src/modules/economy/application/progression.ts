@@ -129,7 +129,7 @@ async function unlock(d: ProgressionDeps, userId: string, def: TrophyDefRow): Pr
   return d.repo.awardTrophy(userId, def.code, d.clock.now(), points > 0 ? { points } : undefined);
 }
 
-/** Award a trophy that a module reports as an event (e.g. expo_challenge). Idempotent. Unknown or switched-off codes are refused. */
+/** Award a trophy that a module reports as an event . Idempotent. Unknown or switched-off codes are refused. */
 export async function awardTrophy(d: ProgressionDeps, userId: string, code: string): Promise<boolean> {
   const def = (await d.repo.trophyCatalogue()).find((t) => t.code === code);
   if (!def) throw new DomainError("VALIDATION_FAILED", { trophy: code });
@@ -167,6 +167,9 @@ export async function evaluateTrophies(d: ProgressionDeps, userId: string): Prom
   return unlocked;
 }
 
+/** Trophies of ended events: never listed, though earned rows stay in the database (D-2026-12-23-01). */
+const RETIRED_TROPHIES = new Set(["expo_challenge"]);
+
 /** The whole catalogue with my real progress. Evaluates first, so a missed hook never leaves a trophy locked. */
 export async function listTrophies(d: ProgressionDeps, userId: string): Promise<z.infer<typeof TrophyList>> {
   await evaluateTrophies(d, userId);
@@ -175,6 +178,7 @@ export async function listTrophies(d: ProgressionDeps, userId: string): Promise<
   const cache = new Map<string, number | null>();
   const items: z.infer<typeof TrophyList>["items"] = [];
   for (const def of catalogue) {
+    if (RETIRED_TROPHIES.has(def.code)) continue;
     const got = mine.get(def.code);
     const current = got ? def.threshold : ((await measure(d, userId, def.criteria, cache)) ?? 0);
     items.push({
