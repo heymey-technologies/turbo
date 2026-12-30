@@ -1,0 +1,571 @@
+# SSC CGL Tier 2, Paper 2 Statistics lessons, part 2: correlation and regression, probability, random variables, sampling.
+# Written to the focus-exam lesson standard (docs/content/FOCUS_EXAMS.md) for aptitude topics. Drafted by Ezhuthu; review by Thirutham.
+review_status: in_review
+source_citation: "HeyMey original lesson written to the focus-exam lesson standard against the SSC CGL 2025 notice syllabus and the government sources in each lesson's references. In review, not yet verified."
+lessons:
+
+  - topic_id: 0231dc7a-b7ad-769e-8a7f-6dfe09790714
+    title: "Correlation and Regression"
+    reading_minutes: 8
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-II 13.11, Paper II Statistics), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 11 Statistics for Economics, chapter on correlation"
+      - "IGNOU, course MST-002 Descriptive Statistics, units on correlation, regression and association of attributes"
+    body: |
+      # Correlation and Regression
+
+      ## What this topic covers
+
+      This is Topic 5 of the Statistics paper: scatter diagram, simple correlation coefficient, regression lines, Spearman's rank correlation, association of attributes, multiple regression, and multiple and partial correlation for three variables.
+
+      ## Core ideas
+
+      ### Scatter diagram and correlation
+
+      Plot the pairs (x, y). If the points rise from left to right, the correlation is positive; if they fall, it is negative. If they lie exactly on a sloping line, it is perfect.
+
+      Karl Pearson's coefficient is r = Cov(x, y)/(sₓ s_y), where Cov(x, y) = Σxy/n − x̄ȳ. It lies between −1 and +1 and has no unit.
+
+      Adding a constant to x or y does not change r. Multiplying by a positive number does not change it either. If exactly one variable is multiplied by a negative number, the sign of r is reversed.
+
+      A value of r near 0 means no **linear** relation. A curved relation may still exist. Also, correlation alone does not prove that one variable causes the other.
+
+      ### Rank correlation
+
+      Spearman's coefficient is ρ = 1 − 6Σd²/[n(n² − 1)], where d is the difference of the two ranks and there are no ties. Σd is always 0.
+
+      ### Regression lines
+
+      Two lines are fitted by least squares:
+
+      - y on x: y − ȳ = b_yx (x − x̄), with b_yx = r s_y/sₓ. Use it to estimate y.
+      - x on y: x − x̄ = b_xy (y − ȳ), with b_xy = r sₓ/s_y. Use it to estimate x.
+
+      Both pass through (x̄, ȳ). Multiplying the coefficients gives **r² = b_yx × b_xy**. The two coefficients and r have the same sign. Since r² cannot exceed 1, both coefficients cannot be more than 1 in size.
+
+      When r = ±1 the lines coincide. When r = 0 they are at right angles, parallel to the axes.
+
+      ### How much is explained
+
+      r² is the **coefficient of determination**. It is the share of the variance of y explained by the line. The rest, 1 − r², is unexplained.
+
+      ### Three variables
+
+      Multiple correlation of x₁ with x₂ and x₃ together:
+
+      R²₁.₂₃ = (r₁₂² + r₁₃² − 2r₁₂r₁₃r₂₃)/(1 − r₂₃²).
+
+      Partial correlation of x₁ and x₂ with x₃ held fixed:
+
+      r₁₂.₃ = (r₁₂ − r₁₃r₂₃)/√[(1 − r₁₃²)(1 − r₂₃²)].
+
+      R lies between 0 and 1. A partial correlation lies between −1 and +1.
+
+      ### Attributes
+
+      For a 2 × 2 table with cells a, b in the first row and c, d in the second, Yule's coefficient of association is Q = (ad − bc)/(ad + bc). It is 0 when the attributes are independent.
+
+      ## Table: correlation and regression compared
+
+      | Feature | r | Regression coefficients |
+      |---|---|---|
+      | Range | −1 to +1 | Any value, but product ≤ 1 |
+      | Symmetric in x and y | Yes | No |
+      | Change of origin | No effect | No effect |
+      | Change of scale | No effect on size | Affected |
+
+      ## Which line is which
+
+      1. Take one equation as y on x and solve it for y. Its slope is b_yx.
+      2. Take the other as x on y and solve it for x. Its coefficient is b_xy.
+      3. Multiply them. If the product is more than 1, swap the roles.
+      4. r is the root of the product, with the common sign.
+
+      ## Worked examples
+
+      ### Example 1: coefficient
+
+      Cov = 12, sₓ = 3, s_y = 5. Find r.
+
+      **Working:** 12/15 = 0.8. **Time:** 10 seconds.
+
+      ### Example 2: from regression coefficients
+
+      b_yx = −1.2 and b_xy = −0.3. Find r.
+
+      **Working:** r² = 0.36 and both are negative, so r = −0.6. **Time:** 10 seconds.
+
+      ### Example 3: ranks
+
+      For 5 pairs of ranks, Σd² = 4. Find ρ.
+
+      **Working:** 1 − 24/120 = 0.8. **Time:** 15 seconds.
+
+      ### Example 4: estimate
+
+      x̄ = 20, ȳ = 50, r = 0.5, sₓ = 4, s_y = 8. Estimate y when x = 26.
+
+      **Working:** b_yx = 0.5 × 8/4 = 1. y = 50 + 6 = 56. **Time:** 25 seconds.
+
+      ### Example 5: means from the lines
+
+      The regression lines are 2x + y = 13 and x + 2y = 11. Find the means.
+
+      **Working:** solve together: x = 5 and y = 3. **Time:** 25 seconds.
+
+      ### Example 6: partial correlation
+
+      r₁₂ = 0.6, r₁₃ = 0 and r₂₃ = 0.6. Find r₁₂.₃.
+
+      **Working:** 0.6/√(1 × 0.64) = 0.75. **Time:** 25 seconds.
+
+      ## Common traps
+
+      - Using the line of y on x to estimate x.
+      - Taking the positive root when both coefficients are negative.
+      - Dividing the covariance by the product of variances.
+      - Reading r = 0.8 as "80% explained". It is 64%.
+
+      ## How it is asked
+
+      Expect numerical items on r, regression coefficients, means from two lines and rank correlation, plus concept items on ranges, signs and the meaning of r = 0 or ±1.
+
+      ## Quick revision
+
+      - r = Cov/(sₓ s_y).
+      - r² = b_yx b_xy.
+      - The mean of b_yx and b_xy is at least |r| in size.
+      - The lines meet at the means.
+      - r = 0: lines at right angles. r = ±1: lines coincide.
+      - ρ = 1 − 6Σd²/[n(n² − 1)].
+      - Independent variables have r = 0; the reverse need not hold.
+      - Yule's Q lies between −1 and +1.
+      - 1 − r² is unexplained.
+
+      ## Exam tip
+
+      > **Exam tip:** If a question gives b_yx and b_xy with opposite signs, or with a product above 1, the data are inconsistent.
+
+  - topic_id: 565dba28-b036-7d92-8538-e6fa0e7dc790
+    title: "Probability Theory"
+    reading_minutes: 7
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-II 13.11, Paper II Statistics), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 11 and Class 12 Mathematics, chapters on probability"
+      - "IGNOU, course MST-003 Probability Theory"
+    body: |
+      # Probability Theory
+
+      ## What this topic covers
+
+      This is Topic 6 of the Statistics paper: the meaning and definitions of probability, conditional probability, compound probability, independent events and Bayes' theorem.
+
+      ## Core ideas
+
+      ### Words you need
+
+      A **random experiment** has a known set of possible outcomes, the **sample space**. An **event** is a part of the sample space. Events are **mutually exclusive** if they cannot happen together, and **exhaustive** if at least one must happen.
+
+      ### Three definitions
+
+      - **Classical:** favourable outcomes ÷ all outcomes, when outcomes are finite in number and equally likely.
+      - **Statistical (empirical):** the value that the relative frequency approaches as trials increase.
+      - **Axiomatic:** probability is a function with P(A) ≥ 0, P(S) = 1, and P(A ∪ B ∪ ...) = P(A) + P(B) + ... for mutually exclusive events. The other rules follow from these.
+
+      ### Addition
+
+      P(A ∪ B) = P(A) + P(B) − P(A ∩ B). For three events, add the singles, subtract the pairs and add the triple.
+
+      Since P(A ∪ B) ≤ 1, we get P(A ∩ B) ≥ P(A) + P(B) − 1. Also P(A ∩ B) cannot exceed the smaller of P(A) and P(B).
+
+      ### Conditional and compound probability
+
+      P(A | B) = P(A ∩ B)/P(B), for P(B) > 0. The new sample space is B. Turning it round gives the multiplication rule: P(A ∩ B) = P(B) × P(A | B).
+
+      ### Independence
+
+      A and B are independent if P(A ∩ B) = P(A) × P(B), that is, if knowing B does not change the chance of A. If A and B are independent, so are A and not-B, and not-A and not-B.
+
+      Independent and mutually exclusive are different ideas. If two events with non-zero probabilities cannot happen together, then one happening makes the other impossible, so they are **dependent**.
+
+      For three events to be mutually independent, every pair and also the triple must satisfy the product rule.
+
+      ### Total probability and Bayes' theorem
+
+      Let B₁, B₂, ... be mutually exclusive and exhaustive causes. Then
+
+      P(A) = Σ P(Bᵢ) P(A | Bᵢ), and
+
+      P(Bᵢ | A) = P(Bᵢ) P(A | Bᵢ) ÷ P(A).
+
+      Bayes' theorem goes from the effect back to the cause.
+
+      ### Odds
+
+      Odds of a : b **in favour** mean probability a/(a + b). Odds of a : b **against** mean probability b/(a + b).
+
+      ## Table: which rule
+
+      | Words in the question | Rule |
+      |---|---|
+      | At least one | 1 − P(none) |
+      | Given that, if it is known | Conditional probability |
+      | Both, one after the other | Multiplication |
+      | Either, or | Addition |
+      | Found defective; which machine? | Bayes' theorem |
+
+      ## A method for Bayes questions
+
+      1. List the causes with their starting probabilities.
+      2. Beside each write the chance of the observed effect.
+      3. Multiply along each row.
+      4. Divide the row you want by the sum of all rows.
+
+      ## Worked examples
+
+      ### Example 1: conditional
+
+      P(A) = 0.3, P(B) = 0.5, P(A ∩ B) = 0.1. Find P(A | B).
+
+      **Working:** 0.1/0.5 = 0.2. **Time:** 10 seconds.
+
+      ### Example 2: independence
+
+      A and B are independent with P(A) = 0.4 and P(A ∪ B) = 0.7. Find P(B).
+
+      **Working:** 1 − 0.7 = 0.6 × (1 − P(B)), so 1 − P(B) = 0.5 and P(B) = 0.5. **Time:** 25 seconds.
+
+      ### Example 3: selection
+
+      A committee of 2 is drawn from 4 men and 3 women. Find the chance of one of each.
+
+      **Working:** 4 × 3/21 = 4/7. **Time:** 20 seconds.
+
+      ### Example 4: total probability
+
+      Box 1 has 2 good and 2 bad pens, Box 2 has 3 good and 1 bad. A box is chosen at random and a pen drawn. Find the chance of a good pen.
+
+      **Working:** ½ × ½ + ½ × ¾ = 5/8. **Time:** 25 seconds.
+
+      ### Example 5: Bayes
+
+      In Example 4 the pen is good. Find the chance that it came from Box 2.
+
+      **Working:** (3/8) ÷ (5/8) = 3/5. **Time:** 20 seconds.
+
+      ### Example 6: at least one
+
+      Two guards spot an intruder with probabilities 0.8 and 0.7 independently. Find the chance that he is spotted.
+
+      **Working:** 1 − 0.2 × 0.3 = 0.94. **Time:** 15 seconds.
+
+      ## Common traps
+
+      - Confusing P(A | B) with P(B | A).
+      - Treating mutually exclusive events as independent.
+      - Pooling the contents of two boxes when a box is chosen first. The boxes, not the balls, are equally likely.
+      - Reading odds against as odds in favour.
+
+      ## How it is asked
+
+      Numerical items use dice, cards, urns, machines and solvers. Concept items test the definitions, and the difference between exclusive and independent events.
+
+      ## Quick revision
+
+      - P(not A) = 1 − P(A).
+      - P(A ∪ B) = P(A) + P(B) − P(A ∩ B).
+      - P(A | B) = P(A ∩ B)/P(B).
+      - Independent: P(A ∩ B) = P(A)P(B).
+      - Exactly one of A, B: P(A) + P(B) − 2P(A ∩ B).
+      - Exclusive with non-zero chances: dependent.
+      - Bayes: row product ÷ sum of row products.
+      - Classical definition needs equally likely outcomes.
+      - Three events: check pairs and the triple.
+
+      ## Exam tip
+
+      > **Exam tip:** For Bayes questions imagine 1,000 items. Counting how many come from each cause is quicker than handling decimals.
+
+  - topic_id: d6321a2b-cd5a-7205-84b8-9e1d0c7ede5a
+    title: "Random Variable and Probability Distributions"
+    reading_minutes: 8
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-II 13.11, Paper II Statistics), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 12 Mathematics, chapter on probability (random variables)"
+      - "IGNOU, course MST-003 Probability Theory, units on random variables and standard distributions"
+    body: |
+      # Random Variable and Probability Distributions
+
+      ## What this topic covers
+
+      This is Topic 7 of the Statistics paper: random variables and probability functions, expectation and variance, higher moments, the binomial, Poisson, normal and exponential distributions, and the joint distribution of two discrete random variables.
+
+      ## Core ideas
+
+      ### Random variable
+
+      A random variable gives a number to each outcome of an experiment. It is **discrete** if its values can be listed (number of heads) and **continuous** if it can take any value in an interval (waiting time).
+
+      - Discrete: probabilities p(x) ≥ 0 with Σp(x) = 1.
+      - Continuous: a density f(x) ≥ 0 with total area ∫f(x)dx = 1. The chance of any single exact value is 0.
+
+      The distribution function is F(x) = P(X ≤ x). It never decreases, and goes from 0 to 1.
+
+      ### Expectation and variance
+
+      E(X) = Σx p(x). Var(X) = E(X²) − [E(X)]².
+
+      - E(aX + b) = aE(X) + b. Var(aX + b) = a² Var(X).
+      - E(X + Y) = E(X) + E(Y), always.
+      - Var(X ± Y) = Var(X) + Var(Y) ± 2Cov(X, Y). For independent variables the covariance is 0, so variances **add** even for a difference.
+
+      ### Binomial
+
+      n independent trials, each with success probability p:
+
+      P(X = x) = nCx pˣ qⁿ⁻ˣ, with q = 1 − p. Mean np, variance npq. So the variance is less than the mean, and variance ÷ mean = q.
+
+      ### Poisson
+
+      It counts rare events in a fixed interval: P(X = x) = e^(−λ) λˣ/x!. Mean and variance are both λ. It is the limit of the binomial when n is large, p is small and np = λ. The sum of independent Poisson variables is Poisson, with the means added.
+
+      ### Normal
+
+      A symmetrical bell curve fixed by its mean μ and SD σ. Mean = median = mode, β₁ = 0 and β₂ = 3. The curve bends (has points of inflexion) at μ ± σ. Standardise with z = (x − μ)/σ.
+
+      ### Exponential
+
+      It describes waiting times: f(x) = θe^(−θx) for x ≥ 0. Mean 1/θ, variance 1/θ², and P(X > t) = e^(−θt). It has no memory: the chance of waiting a further t does not depend on the time already spent.
+
+      ### Joint distribution
+
+      For two discrete variables, p(x, y) = P(X = x, Y = y). Adding along a row or column gives a **marginal** distribution. A conditional distribution is joint ÷ marginal. X and Y are independent if p(x, y) = p(x)p(y) for every pair. Cov(X, Y) = E(XY) − E(X)E(Y).
+
+      ## Table: standard distributions
+
+      | Distribution | Type | Mean | Variance |
+      |---|---|---|---|
+      | Binomial (n, p) | Discrete | np | npq |
+      | Poisson (λ) | Discrete | λ | λ |
+      | Normal (μ, σ) | Continuous | μ | σ² |
+      | Exponential (θ) | Continuous | 1/θ | 1/θ² |
+
+      | Normal curve range | Share of the total |
+      |---|---|
+      | μ ± σ | About 68.27% |
+      | μ ± 2σ | About 95.45% |
+      | μ ± 3σ | About 99.73% |
+
+      ## A method you can follow
+
+      1. Decide whether the variable is discrete or continuous.
+      2. Use "total probability = 1" to find any unknown constant.
+      3. Name the distribution and its parameters.
+      4. Use mean and variance formulas before summing by hand.
+
+      ## Worked examples
+
+      ### Example 1: unknown constant
+
+      p(x) = kx for x = 1, 2, 3, 4. Find k and E(X).
+
+      **Working:** 10k = 1, so k = 0.1. E(X) = 0.1(1 + 4 + 9 + 16) = 3. **Time:** 30 seconds.
+
+      ### Example 2: binomial
+
+      Find the chance of exactly 3 heads in 5 tosses of a fair coin.
+
+      **Working:** 10/32 = 5/16. **Time:** 15 seconds.
+
+      ### Example 3: binomial parameters
+
+      A binomial variable has mean 8 and variance 6. Find n.
+
+      **Working:** q = 6/8 = 3/4, p = 1/4 and n = 32. **Time:** 15 seconds.
+
+      ### Example 4: Poisson
+
+      A Poisson variable has mean 3. Find P(X = 0) + P(X = 1).
+
+      **Working:** e⁻³ + 3e⁻³ = 4e⁻³, about 0.199. **Time:** 20 seconds.
+
+      ### Example 5: normal
+
+      Marks are normal with mean 60 and SD 8. About what share score between 44 and 76?
+
+      **Working:** this is 60 ± 2 × 8, so about 95.45%. **Time:** 15 seconds.
+
+      ### Example 6: density
+
+      f(x) = kx on 0 ≤ x ≤ 4. Find k.
+
+      **Working:** the area is k × 16/2 = 8k = 1, so k = 1/8. **Time:** 20 seconds.
+
+      ## Common traps
+
+      - Subtracting variances for X − Y.
+      - Adding b to the variance of aX + b.
+      - Accepting a binomial with variance larger than its mean. It cannot exist.
+      - Treating Cov = 0 as proof of independence.
+
+      ## How it is asked
+
+      Expect items that give a mean and a variance and ask for a parameter, a short probability table with an unknown k, or a property of one of the four distributions.
+
+      ## Quick revision
+
+      - Var(X) = E(X²) − [E(X)]².
+      - Binomial: variance < mean. Poisson: equal.
+      - Poisson with P(r) = P(r + 1) has λ = r + 1.
+      - Normal: β₂ = 3, inflexion at μ ± σ.
+      - Exponential: mean = SD.
+      - No memory: exponential.
+      - Sums of independent normals are normal.
+      - Marginals come from adding the joint table.
+      - Middle 50% of the normal curve lies within 0.6745σ of the mean.
+
+      ## Exam tip
+
+      > **Exam tip:** Divide variance by mean first. Below 1 points to a binomial with q equal to the ratio, and exactly 1 fits a Poisson.
+
+  - topic_id: f3f46a76-0c0b-73d8-8912-067e663f57ec
+    title: "Sampling Theory"
+    reading_minutes: 8
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-II 13.11, Paper II Statistics), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 11 Statistics for Economics, chapter on collection of data (census, sample, sampling and non-sampling errors)"
+      - "IGNOU, course MST-005 Statistical Techniques, units on sampling"
+    body: |
+      # Sampling Theory
+
+      ## What this topic covers
+
+      This is Topic 8 of the Statistics paper: population and sample, parameter and statistic, sampling and non-sampling errors, probability and non-probability methods of sampling, sampling distributions, and decisions on sample size.
+
+      ## Core ideas
+
+      ### Population and sample
+
+      The **population** is the whole set under study. A **sample** is the part examined. A complete count is a **census**. A number that describes the population, such as μ or σ, is a **parameter**. A number calculated from the sample, such as x̄ or s, is a **statistic**. The parameter is fixed. The statistic changes from sample to sample.
+
+      The list of all units is the **sampling frame**.
+
+      ### Errors
+
+      - **Sampling error** arises because only a part was studied. It falls as the sample grows and is absent in a census.
+      - **Non-sampling error** comes from wrong answers, non-response, poor questions, or mistakes in recording and processing. It can occur in a census too, and may grow with the size of the survey.
+
+      ### Probability sampling
+
+      Each unit has a known, non-zero chance of selection.
+
+      - **Simple random sampling (SRS):** every sample of size n is equally likely. From N units there are NCn samples without replacement, and Nⁿ ordered samples with replacement.
+      - **Stratified:** divide the population into groups (strata) that are alike **inside**, and sample from every group.
+      - **Systematic:** choose a random start from 1 to k, then every k-th unit, with k = N/n.
+      - **Cluster:** divide into clusters that are **mixed** inside, choose some clusters at random, and study all their units.
+      - **Multistage:** sample in steps, such as districts, then villages, then households. Different units are used at each stage.
+      - **Multiphase:** collect simple facts from a large sample, then fuller facts from a part of the same sample. The same type of unit is used in each phase.
+
+      ### Non-probability sampling
+
+      **Purposive** (chosen by judgement), **convenience** (whoever is at hand) and **quota** (fixed numbers of each type, chosen freely by the interviewer). The chance of selection is not known, so sampling error cannot be measured in the usual way.
+
+      ### Allocation in stratified sampling
+
+      - Proportional: nᵢ is proportional to Nᵢ.
+      - Neyman (optimum for a fixed sample size): nᵢ is proportional to Nᵢσᵢ.
+
+      ### Sampling distribution
+
+      The distribution of a statistic over all possible samples is its sampling distribution, and its SD is the **standard error (SE)**. For the sample mean:
+
+      - with replacement, or from a very large population: SE = σ/√n;
+      - without replacement: SE = (σ/√n) × √[(N − n)/(N − 1)].
+
+      The **central limit theorem** says that for large n the sample mean is approximately normal, whatever the shape of the population, if its variance is finite.
+
+      ### Sample size
+
+      To estimate a mean within E, with z from the normal table, n = (zσ/E)². For a proportion, n = z²pq/E². If p is unknown, p = 0.5 gives the safest, largest size. Round up.
+
+      ## Table: strata and clusters
+
+      | Point | Stratified | Cluster |
+      |---|---|---|
+      | Inside a group | Alike | Mixed |
+      | Between groups | Different | Alike |
+      | Groups studied | All | Some |
+      | Main gain | Precision | Lower cost |
+
+      ## Steps in a sample survey
+
+      1. State the aim and define the population.
+      2. Prepare the frame and choose the design.
+      3. Decide the sample size.
+      4. Collect the data and check them.
+      5. Estimate the parameter and its standard error.
+
+      ## Worked examples
+
+      ### Example 1: number of samples
+
+      How many samples of 3 can be drawn from 7 units without replacement?
+
+      **Working:** 7C3 = 35. **Time:** 10 seconds.
+
+      ### Example 2: standard error
+
+      σ = 12 and n = 36. Find the SE of the mean.
+
+      **Working:** 12/6 = 2. **Time:** 10 seconds.
+
+      ### Example 3: systematic sample
+
+      N = 120 and n = 15. The random start is 3. Write the first four units.
+
+      **Working:** k = 8, so 3, 11, 19, 27. **Time:** 15 seconds.
+
+      ### Example 4: proportional allocation
+
+      Strata have 300 and 500 units. How is a sample of 40 divided?
+
+      **Working:** 3 : 5 gives 15 and 25. **Time:** 15 seconds.
+
+      ### Example 5: Neyman allocation
+
+      In Example 4 the SDs are 10 and 2. Divide the same sample.
+
+      **Working:** 300 × 10 : 500 × 2 = 3 : 1, so 30 and 10. **Time:** 20 seconds.
+
+      ### Example 6: sample size
+
+      Estimate a proportion within 0.05 with z = 2 and p = 0.5.
+
+      **Working:** 4 × 0.25/0.0025 = 400. **Time:** 20 seconds.
+
+      ## Common traps
+
+      - Saying a census has no errors. It has no sampling error.
+      - Doubling the sample to halve the SE. It must be 4 times as large.
+      - Treating quota sampling as a form of random sampling.
+      - Swapping the ideal features of strata and clusters.
+
+      ## How it is asked
+
+      Concept items describe a survey and ask for the method, or ask which error is present. Numerical items use the standard error, allocation, systematic selection and sample size.
+
+      ## Quick revision
+
+      - Parameter: population. Statistic: sample.
+      - SE of mean = σ/√n.
+      - 4 times the sample gives half the SE.
+      - Strata alike inside; clusters mixed inside.
+      - Systematic: every k-th unit after a random start.
+      - Quota, purposive, convenience: non-probability.
+      - Finite correction: √[(N − n)/(N − 1)].
+      - p = 0.5 gives the largest sample size.
+      - A bigger sample does not cure non-sampling error.
+
+      ## Exam tip
+
+      > **Exam tip:** In a description, look for the words "every tenth", "from each group", "all households of the chosen villages" or "whoever was available". They name the method.

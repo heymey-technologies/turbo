@@ -194,6 +194,7 @@ Class | Method | HTTP request | Description
 *DeskApi* | [**confirmDeskPaperQuestionTopic**](doc//DeskApi.md#confirmdeskpaperquestiontopic) | **POST** /v1/desk/paper-questions/{id}/topic | Confirm, change or clear the topic of a draft question. Role REVIEWER, OPS or ADMIN. Audited.
 *DeskApi* | [**cosmeticArtworkTicket**](doc//DeskApi.md#cosmeticartworkticket) | **POST** /v1/desk/cosmetics/artwork-ticket | A short-lived signed upload for one artwork image on Cloudinary. 503 ARTWORK_UPLOADS_DISABLED when uploads are not set up. Role OPS or ADMIN.
 *DeskApi* | [**createAlertDraft**](doc//DeskApi.md#createalertdraft) | **POST** /v1/desk/ops/alert-drafts | Write an Exam Alert. It must link an official page. A second person publishes it. Role OPS or ADMIN. Audited.
+*DeskApi* | [**createCurrentAffairs**](doc//DeskApi.md#createcurrentaffairs) | **POST** /v1/desk/current-affairs | Write a card. It is saved as a draft. The source must be an https page on an official site. Roles CREATOR, REVIEWER, ADMIN. Audited.
 *DeskApi* | [**createDeskBatch**](doc//DeskApi.md#createdeskbatch) | **POST** /v1/desk/institutions/{institutionId}/batches | Create a batch with its first invite code. ADMIN, or an INSTITUTION_ADMIN of this institution. Audited.
 *DeskApi* | [**createDeskInstitution**](doc//DeskApi.md#createdeskinstitution) | **POST** /v1/desk/institutions | Role ADMIN. Create an institution. Audited.
 *DeskApi* | [**createDeskSeatPlan**](doc//DeskApi.md#createdeskseatplan) | **POST** /v1/desk/institutions/{institutionId}/seat-plans | Role ADMIN. Record a seat plan after an invoice or offline payment. Audited. Price falls back to seats x the Desk default seat price.
@@ -218,6 +219,7 @@ Class | Method | HTTP request | Description
 *DeskApi* | [**deskUsers**](doc//DeskApi.md#deskusers) | **GET** /v1/desk/users | Search and list learners: by display name or email prefix, with track, plan and activity filters. Email is never returned. Role SUPPORT_AGENT, OPS or ADMIN.
 *DeskApi* | [**discardAlertDraft**](doc//DeskApi.md#discardalertdraft) | **POST** /v1/desk/ops/alert-drafts/{draftId}/discard | Discard a draft. Role OPS or ADMIN. Audited.
 *DeskApi* | [**draftDeskLesson**](doc//DeskApi.md#draftdesklesson) | **POST** /v1/desk/syllabus/topics/{topicId}/lesson-draft | Ask the AI gateway (free models first) for a lesson DRAFT for this topic. Saved as a Studio draft; never shown to learners until a reviewer approves it. Off unless the setting ai.lesson_drafts_enabled is 1. Role CREATOR or ADMIN.
+*DeskApi* | [**editCurrentAffairs**](doc//DeskApi.md#editcurrentaffairs) | **PATCH** /v1/desk/current-affairs/{cardId} | Replace the text of a draft or withdrawn card, which makes it a draft again. A published card must be withdrawn first. Content editors edit their own. Audited.
 *DeskApi* | [**endDeskProductPromo**](doc//DeskApi.md#enddeskproductpromo) | **POST** /v1/desk/billing/products/{productId}/promo/end | End a promo now: the product returns to its list price. Role ADMIN. Audited.
 *DeskApi* | [**enrollDeskTotp**](doc//DeskApi.md#enrolldesktotp) | **POST** /v1/auth/desk/totp/enroll | First Desk sign-in: create the authenticator secret for this staff/partner account.
 *DeskApi* | [**exportAudit**](doc//DeskApi.md#exportaudit) | **GET** /v1/desk/admin/audit/export | CSV of audit entries matching the filters (up to 5,000, newest first). Role ADMIN. The export itself is audited.
@@ -245,6 +247,7 @@ Class | Method | HTTP request | Description
 *DeskApi* | [**lessonForReview**](doc//DeskApi.md#lessonforreview) | **GET** /v1/desk/review/lessons/{lessonId} | One lesson with its source. Role REVIEWER or ADMIN.
 *DeskApi* | [**listAutomationLog**](doc//DeskApi.md#listautomationlog) | **GET** /v1/desk/automation-log | Everything the automation did (questions and alerts published, take-downs, topic tags), newest first. Role OPS or ADMIN.
 *DeskApi* | [**listDeskChanges**](doc//DeskApi.md#listdeskchanges) | **GET** /v1/desk/ops/changes | Who changed a flag, switch or setting, when, and from what to what (from the audit log). Role OPS or ADMIN.
+*DeskApi* | [**listDeskCurrentAffairs**](doc//DeskApi.md#listdeskcurrentaffairs) | **GET** /v1/desk/current-affairs | Cards of every status. Content editors see their own. Roles CREATOR, REVIEWER, ADMIN.
 *DeskApi* | [**listDeskFeed**](doc//DeskApi.md#listdeskfeed) | **GET** /v1/desk/feed | Desk Feed (plan v2 Phase 4): newest learner posts, read-only, display names only, with whether a moderator hid each. Role MODERATOR or ADMIN.
 *DeskApi* | [**listDeskInstitutions**](doc//DeskApi.md#listdeskinstitutions) | **GET** /v1/desk/institutions | ADMIN: every institution. INSTITUTION_ADMIN: only the institutions they administer.
 *DeskApi* | [**listDeskNotifications**](doc//DeskApi.md#listdesknotifications) | **GET** /v1/desk/notifications | The signed-in staff member's notices (queues their roles can work) with read state, filters and paging.
@@ -276,6 +279,7 @@ Class | Method | HTTP request | Description
 *DeskApi* | [**onboardDeskInstitution**](doc//DeskApi.md#onboarddeskinstitution) | **POST** /v1/desk/institutions/onboard | Role ADMIN. Create an institution with its administrator contact, optional first seat plan and mentors, and email each invitation with a single-use, expiring set-up link. Audited.
 *DeskApi* | [**opsSummary**](doc//DeskApi.md#opssummary) | **GET** /v1/desk/ops/summary | Ops home: exam changes waiting, alert drafts waiting, alerts sent this week, flags on, watched official pages. Role OPS or ADMIN.
 *DeskApi* | [**papersServiceStatus**](doc//DeskApi.md#papersservicestatus) | **GET** /v1/desk/papers/service | Whether the papers service is set up and awake, and its last run. Role OPS or ADMIN.
+*DeskApi* | [**publishCurrentAffairs**](doc//DeskApi.md#publishcurrentaffairs) | **POST** /v1/desk/current-affairs/{cardId}/publish | Show the card to learners. Refused if the card changed after the reviewer read it. Role REVIEWER or ADMIN. Audited.
 *DeskApi* | [**questionForReview**](doc//DeskApi.md#questionforreview) | **GET** /v1/desk/review/questions/{questionId} | One question with its marked answer and source. Role REVIEWER or ADMIN.
 *DeskApi* | [**refundFinancePayment**](doc//DeskApi.md#refundfinancepayment) | **POST** /v1/desk/finance/payments/{purchaseId}/refund | Refund a payment through Razorpay (server side). Follows the documented rule: double charge or not delivered in full; Sparks only when the law requires; other reasons are Admin only. Audited.
 *DeskApi* | [**rejectExamChange**](doc//DeskApi.md#rejectexamchange) | **POST** /v1/desk/exam-changes/{changeId}/reject | 
@@ -334,6 +338,7 @@ Class | Method | HTTP request | Description
 *DeskApi* | [**updateDeskTopic**](doc//DeskApi.md#updatedesktopic) | **PATCH** /v1/desk/syllabus/topics/{topicId} | Rename, move to another level, reorder, retire or restore a topic, or change its exams. The id never changes. Audited.
 *DeskApi* | [**updateDeskTrack**](doc//DeskApi.md#updatedesktrack) | **PATCH** /v1/desk/tracks/{code} | Publish or hide an exam, mark it verified, set its pattern and notification link. Audited.
 *DeskApi* | [**verifyDeskTotp**](doc//DeskApi.md#verifydesktotp) | **POST** /v1/auth/desk/totp/verify | Complete Desk sign-in with the authenticator code.
+*DeskApi* | [**withdrawCurrentAffairs**](doc//DeskApi.md#withdrawcurrentaffairs) | **POST** /v1/desk/current-affairs/{cardId}/withdraw | Stop showing a published card. Role REVIEWER or ADMIN. Audited.
 *EconomyApi* | [**checkIn**](doc//EconomyApi.md#checkin) | **POST** /v1/me/check-in | Daily check-in, once per IST day: small XP + Points. Missing a day resets nothing.
 *EconomyApi* | [**getChest**](doc//EconomyApi.md#getchest) | **GET** /v1/me/chest | Today's daily chest: status and the public odds. Points only, never Sparks or money.
 *EconomyApi* | [**getMyProgress**](doc//EconomyApi.md#getmyprogress) | **GET** /v1/me/progress | XP and level (from learning only), Points (never bought) and trophies.
@@ -358,17 +363,23 @@ Class | Method | HTTP request | Description
 *ExamHallApi* | [**submitMockAttempt**](doc//ExamHallApi.md#submitmockattempt) | **POST** /v1/mock-attempts/{attemptId}/submit | Submit and score on the server with the paper's marking scheme.
 *ExamsApi* | [**approveExamChange**](doc//ExamsApi.md#approveexamchange) | **POST** /v1/desk/exam-changes/{changeId}/approve | Human-approved: publishes an Exam Alert (exams.notification_published) to followers. Audited.
 *ExamsApi* | [**checkEligibility**](doc//ExamsApi.md#checkeligibility) | **POST** /v1/eligibility/check | Eligibility Checker. A pure computation: nothing is stored. Under 18 returns UNDER_18.
+*ExamsApi* | [**createCurrentAffairs**](doc//ExamsApi.md#createcurrentaffairs) | **POST** /v1/desk/current-affairs | Write a card. It is saved as a draft. The source must be an https page on an official site. Roles CREATOR, REVIEWER, ADMIN. Audited.
+*ExamsApi* | [**editCurrentAffairs**](doc//ExamsApi.md#editcurrentaffairs) | **PATCH** /v1/desk/current-affairs/{cardId} | Replace the text of a draft or withdrawn card, which makes it a draft again. A published card must be withdrawn first. Content editors edit their own. Audited.
 *ExamsApi* | [**getExam**](doc//ExamsApi.md#getexam) | **GET** /v1/exams/{code} | 
 *ExamsApi* | [**getExamStructure**](doc//ExamsApi.md#getexamstructure) | **GET** /v1/exams/{code}/structure | Stages, papers and marking schemes (exam-agnostic, ADR-0013). Unverified schemes say so.
 *ExamsApi* | [**getMyExams**](doc//ExamsApi.md#getmyexams) | **GET** /v1/me/exams | 
+*ExamsApi* | [**listCurrentAffairs**](doc//ExamsApi.md#listcurrentaffairs) | **GET** /v1/me/current-affairs | Published cards from the last 60 days for the exams I follow and for every exam, newest event first. A change in Desk can take 5 minutes to show.
+*ExamsApi* | [**listDeskCurrentAffairs**](doc//ExamsApi.md#listdeskcurrentaffairs) | **GET** /v1/desk/current-affairs | Cards of every status. Content editors see their own. Roles CREATOR, REVIEWER, ADMIN.
 *ExamsApi* | [**listDeskTracks**](doc//ExamsApi.md#listdesktracks) | **GET** /v1/desk/tracks | Desk Tracks (plan v2): every exam in the catalogue with its review state. Role OPS or ADMIN.
 *ExamsApi* | [**listExamChanges**](doc//ExamsApi.md#listexamchanges) | **GET** /v1/desk/exam-changes | Ops queue of official-site changes waiting for a human check. Role OPS or ADMIN (checked in the handler).
 *ExamsApi* | [**listExams**](doc//ExamsApi.md#listexams) | **GET** /v1/exams | 
 *ExamsApi* | [**listMyExamAlerts**](doc//ExamsApi.md#listmyexamalerts) | **GET** /v1/me/exam-alerts | Human-checked Exam Alerts for the exams I follow, newest first.
+*ExamsApi* | [**publishCurrentAffairs**](doc//ExamsApi.md#publishcurrentaffairs) | **POST** /v1/desk/current-affairs/{cardId}/publish | Show the card to learners. Refused if the card changed after the reviewer read it. Role REVIEWER or ADMIN. Audited.
 *ExamsApi* | [**putMyExams**](doc//ExamsApi.md#putmyexams) | **PUT** /v1/me/exams | 
 *ExamsApi* | [**receiveSiteChange**](doc//ExamsApi.md#receivesitechange) | **POST** /v1/webhooks/changedetection | changedetection.io site-change webhook. Stores a pending change; NOTHING is sent to users (§17.5).
 *ExamsApi* | [**rejectExamChange**](doc//ExamsApi.md#rejectexamchange) | **POST** /v1/desk/exam-changes/{changeId}/reject | 
 *ExamsApi* | [**updateDeskTrack**](doc//ExamsApi.md#updatedesktrack) | **PATCH** /v1/desk/tracks/{code} | Publish or hide an exam, mark it verified, set its pattern and notification link. Audited.
+*ExamsApi* | [**withdrawCurrentAffairs**](doc//ExamsApi.md#withdrawcurrentaffairs) | **POST** /v1/desk/current-affairs/{cardId}/withdraw | Stop showing a published card. Role REVIEWER or ADMIN. Audited.
 *FeedApi* | [**addComment**](doc//FeedApi.md#addcomment) | **POST** /v1/posts/{postId}/comments | 
 *FeedApi* | [**addReply**](doc//FeedApi.md#addreply) | **POST** /v1/comments/{commentId}/replies | Reply to a comment or to a reply (it attaches to the top-level comment). @name mentions notify real accounts once.
 *FeedApi* | [**answerFollowRequest**](doc//FeedApi.md#answerfollowrequest) | **POST** /v1/me/follow-requests/{userId} | Accept (they become my follower) or reject a follow request.
@@ -782,6 +793,10 @@ Class | Method | HTTP request | Description
  - [CreateSeatPlanBody](doc//CreateSeatPlanBody.md)
  - [CreateSquadBody](doc//CreateSquadBody.md)
  - [CreateSubscriptionBody](doc//CreateSubscriptionBody.md)
+ - [CurrentAffairsCard](doc//CurrentAffairsCard.md)
+ - [CurrentAffairsCategory](doc//CurrentAffairsCategory.md)
+ - [CurrentAffairsPage](doc//CurrentAffairsPage.md)
+ - [CurrentAffairsStatus](doc//CurrentAffairsStatus.md)
  - [CurrentFocus](doc//CurrentFocus.md)
  - [DailySpinResult](doc//DailySpinResult.md)
  - [DailySpinState](doc//DailySpinState.md)
@@ -800,6 +815,8 @@ Class | Method | HTTP request | Description
  - [DeskChangesItemsInner](doc//DeskChangesItemsInner.md)
  - [DeskCosmeticItem](doc//DeskCosmeticItem.md)
  - [DeskCosmeticPage](doc//DeskCosmeticPage.md)
+ - [DeskCurrentAffairsCard](doc//DeskCurrentAffairsCard.md)
+ - [DeskCurrentAffairsPage](doc//DeskCurrentAffairsPage.md)
  - [DeskDistractingApp](doc//DeskDistractingApp.md)
  - [DeskDistractingAppList](doc//DeskDistractingAppList.md)
  - [DeskFeedBulkBody](doc//DeskFeedBulkBody.md)
@@ -1256,6 +1273,7 @@ Class | Method | HTTP request | Description
  - [ProductPromo](doc//ProductPromo.md)
  - [ProfileAnswers](doc//ProfileAnswers.md)
  - [PublicProfile](doc//PublicProfile.md)
+ - [PublishCurrentAffairsBody](doc//PublishCurrentAffairsBody.md)
  - [PurchaseView](doc//PurchaseView.md)
  - [PurchaseViewRefund](doc//PurchaseViewRefund.md)
  - [PushTokenAck](doc//PushTokenAck.md)
@@ -1348,6 +1366,7 @@ Class | Method | HTTP request | Description
  - [RoomState](doc//RoomState.md)
  - [RotateInviteBody](doc//RotateInviteBody.md)
  - [SaveCosmeticBody](doc//SaveCosmeticBody.md)
+ - [SaveCurrentAffairsBody](doc//SaveCurrentAffairsBody.md)
  - [SaveDistractingAppBody](doc//SaveDistractingAppBody.md)
  - [SaveLessonBody](doc//SaveLessonBody.md)
  - [SaveMockAnswersBody](doc//SaveMockAnswersBody.md)

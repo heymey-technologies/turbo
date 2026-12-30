@@ -1,0 +1,1109 @@
+# SSC CGL questions for Quantitative Aptitude, part 3: algebra, geometry, mensuration, trigonometry, statistical charts, statistics and probability.
+# Original HeyMey questions, not copied from any previous-year paper. Shown as "practice set, not official" until verified.
+# Drafted by Ezhuthu; review by Thirutham. Chart data are made up for practice and are given in words so that no image is needed.
+set: fx-ssc-quant-3
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original questions written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md) against the SSC CGL 2025 notice syllabus and the government sources cited in content/lessons/fx-ssc-quant-3.yaml. Not taken from any previous-year paper. In review."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-30
+  exam: ssc-cgl
+questions:
+  # ---------------------------------------------------------------------------
+  # Topic 11: Algebra
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a511-4000-8000-000000000001
+    topic_id: a7cb2f97-8085-7c02-8025-a357f3889279
+    difficulty: 2
+    stem: "If x − 1/x = 6, what is the value of x³ − 1/x³?"
+    options:
+      - { id: a, text: "198" }
+      - { id: b, text: "216" }
+      - { id: c, text: "222" }
+      - { id: d, text: "234" }
+    correct: d
+    explanation: >-
+      Cube the relation: (x − 1/x)³ = x³ − 1/x³ − 3(x − 1/x). So x³ − 1/x³ = 216 + 3 × 6 = 234. Check by factors: x³ − 1/x³ =
+      (x − 1/x)(x² + 1 + 1/x²), and x² + 1/x² = 36 + 2 = 38, so the value is 6 × 39 = 234. Option a uses the minus sign, which
+      belongs to the x + 1/x form.
+
+  - id: 6a140000-a511-4000-8000-000000000002
+    topic_id: a7cb2f97-8085-7c02-8025-a357f3889279
+    difficulty: 1
+    stem: "If a + b = 11 and ab = 24, what is the value of a² + b²?"
+    options:
+      - { id: a, text: "49" }
+      - { id: b, text: "73" }
+      - { id: c, text: "97" }
+      - { id: d, text: "121" }
+    correct: b
+    explanation: >-
+      a² + b² = (a + b)² − 2ab = 121 − 48 = 73. Check with the numbers themselves: 8 and 3 add to 11 and multiply to 24, and
+      64 + 9 = 73. Option c subtracts ab once instead of twice. Option d is (a + b)², which also contains the middle term
+      2ab.
+
+  - id: 6a140000-a511-4000-8000-000000000003
+    topic_id: a7cb2f97-8085-7c02-8025-a357f3889279
+    difficulty: 4
+    stem: "If a = 34, b = 33 and c = 33, what is the value of a³ + b³ + c³ − 3abc?"
+    options:
+      - { id: a, text: "100" }
+      - { id: b, text: "200" }
+      - { id: c, text: "50" }
+      - { id: d, text: "0" }
+    correct: a
+    explanation: >-
+      The expression equals (a + b + c) × half of [(a − b)² + (b − c)² + (c − a)²]. That is 100 × (1 + 0 + 1)/2 = 100. Check in
+      full: 34³ = 39,304 and 33³ = 35,937, so the cubes add to 111,178; 3 × 34 × 33 × 33 = 111,078; the difference is 100.
+      Option b forgets the half. Option d would need a + b + c = 0 or all three numbers equal.
+
+  - id: 6a140000-a511-4000-8000-000000000004
+    topic_id: a7cb2f97-8085-7c02-8025-a357f3889279
+    difficulty: 2
+    stem: "The simplest form of 6/(√11 − √5) is:"
+    options:
+      - { id: a, text: "√11 − √5" }
+      - { id: b, text: "6(√11 + √5)" }
+      - { id: c, text: "√11 + √5" }
+      - { id: d, text: "(√11 + √5)/6" }
+    correct: c
+    explanation: >-
+      Multiply top and bottom by the conjugate √11 + √5. The bottom becomes 11 − 5 = 6, which cancels the 6 on top, leaving
+      √11 + √5. Check with decimals: √11 is about 3.317 and √5 about 2.236, so 6/1.081 is about 5.55, and 3.317 + 2.236 =
+      5.553. Option b forgets to divide by the new denominator.
+
+  - id: 6a140000-a511-4000-8000-000000000005
+    topic_id: a7cb2f97-8085-7c02-8025-a357f3889279
+    difficulty: 3
+    stem: "If x = 3 + 2√2, what is the value of √x − 1/√x?"
+    options:
+      - { id: a, text: "2√2" }
+      - { id: b, text: "4" }
+      - { id: c, text: "√2" }
+      - { id: d, text: "2" }
+    correct: d
+    explanation: >-
+      3 + 2√2 = (√2 + 1)², so √x = √2 + 1 and 1/√x = √2 − 1. The difference is 2. Check by squaring: (√x − 1/√x)² =
+      x + 1/x − 2 = 6 − 2 = 4, whose positive root is 2. Option a is √x + 1/√x. Option b is the square, where the root has not
+      been taken.
+
+  - id: 6a140000-a511-4000-8000-000000000006
+    topic_id: a7cb2f97-8085-7c02-8025-a357f3889279
+    difficulty: 2
+    stem: "What is the area, in square units, of the triangle formed by the line 3x + 4y = 24 and the two axes?"
+    options:
+      - { id: a, text: "12" }
+      - { id: b, text: "24" }
+      - { id: c, text: "48" }
+      - { id: d, text: "14" }
+    correct: b
+    explanation: >-
+      Putting y = 0 gives x = 8, and x = 0 gives y = 6. The triangle is right-angled at the origin with sides 8 and 6, so its
+      area is 8 × 6 ÷ 2 = 24. Check by formula: c²/(2ab) = 576/24 = 24. Option c forgets to halve. Option d adds the
+      intercepts.
+
+  - id: 6a140000-a511-4000-8000-000000000007
+    topic_id: a7cb2f97-8085-7c02-8025-a357f3889279
+    difficulty: 3
+    stem: "For what value of k do the equations 3x + ky = 8 and 6x + 10y = 5 have no solution?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "20" }
+      - { id: c, text: "10" }
+      - { id: d, text: "3" }
+    correct: a
+    explanation: >-
+      There is no solution when the lines are parallel: 3/6 = k/10, with a different ratio of constants. So k = 5. The constant
+      ratio is 8/5, which is not 1/2, so the lines do not coincide. Check: doubling 3x + 5y = 8 gives 6x + 10y = 16, which
+      cannot be true together with 6x + 10y = 5. Option b multiplies by 2 instead of dividing.
+
+  - id: 6a140000-a511-4000-8000-000000000008
+    topic_id: a7cb2f97-8085-7c02-8025-a357f3889279
+    difficulty: 4
+    stem: "If a, b and c are real and a² + b² + c² = 2(3a − 2b + c) − 14, what is the value of a + b + c?"
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "0" }
+      - { id: c, text: "2" }
+      - { id: d, text: "−2" }
+    correct: c
+    explanation: >-
+      Bring all terms to one side: a² − 6a + b² + 4b + c² − 2c + 14 = 0. As 14 = 9 + 4 + 1, this is (a − 3)² + (b + 2)² +
+      (c − 1)² = 0. Each square must be zero, so a = 3, b = −2, c = 1 and the sum is 2. Check: the left side is 9 + 4 + 1 = 14
+      and the right side is 2(9 + 4 + 1) − 14 = 14. Option a takes b as +2.
+
+  - id: 6a140000-a511-4000-8000-000000000009
+    topic_id: a7cb2f97-8085-7c02-8025-a357f3889279
+    difficulty: 2
+    stem: "If (x − 2) is a factor of x³ − 4x² + kx + 6, what is the value of k?"
+    options:
+      - { id: a, text: "−1" }
+      - { id: b, text: "1" }
+      - { id: c, text: "7" }
+      - { id: d, text: "−9" }
+    correct: b
+    explanation: >-
+      A factor (x − 2) means the expression is 0 at x = 2: 8 − 16 + 2k + 6 = 0, so 2k = 2 and k = 1. Check:
+      (x − 2)(x² − 2x − 3) = x³ − 4x² + x + 6. Option a loses a sign in the last step. Option c takes the constant as −6. Option d
+      comes from putting x = −2: −8 − 16 − 2k + 6 = 0 gives k = −9. The factor x − 2 needs x = +2.
+
+  - id: 6a140000-a511-4000-8000-000000000010
+    topic_id: a7cb2f97-8085-7c02-8025-a357f3889279
+    difficulty: 3
+    stem: "If x + 1/x = √7, what is the value of x⁴ + 1/x⁴?"
+    options:
+      - { id: a, text: "21" }
+      - { id: b, text: "25" }
+      - { id: c, text: "47" }
+      - { id: d, text: "23" }
+    correct: d
+    explanation: >-
+      Square once: x² + 1/x² = 7 − 2 = 5. Square again: x⁴ + 1/x⁴ = 25 − 2 = 23. Check: let y = x², so y + 1/y = 5 and
+      y² + 1/y² = 5² − 2 = 23. Option b forgets the − 2 in the second step. Option c is 7² − 2, which skips the first
+      subtraction.
+
+  - id: 6a140000-a511-4000-8000-000000000011
+    topic_id: a7cb2f97-8085-7c02-8025-a357f3889279
+    difficulty: 4
+    stem: "Which of these is the greatest: √2, the cube root of 3, the fourth root of 5, or the sixth root of 10?"
+    options:
+      - { id: a, text: "The fourth root of 5" }
+      - { id: b, text: "The cube root of 3" }
+      - { id: c, text: "√2" }
+      - { id: d, text: "The sixth root of 10" }
+    correct: a
+    explanation: >-
+      The orders 2, 3, 4 and 6 have LCM 12, so raise each to the 12th power. √2 gives 2⁶ = 64, the cube root of 3 gives
+      3⁴ = 81, the fourth root of 5 gives 5³ = 125 and the sixth root of 10 gives 10² = 100. The largest is the fourth root of
+      5. Check with decimals: 1.414, 1.442, 1.495 and 1.468. The number under the root alone does not decide the size.
+
+  - id: 6a140000-a511-4000-8000-000000000012
+    topic_id: a7cb2f97-8085-7c02-8025-a357f3889279
+    difficulty: 3
+    stem: "How far from the origin is the point where the lines x + 2y = 8 and 2x − y = 1 meet?"
+    options:
+      - { id: a, text: "5 units" }
+      - { id: b, text: "√5 units" }
+      - { id: c, text: "√13 units" }
+      - { id: d, text: "13 units" }
+    correct: c
+    explanation: >-
+      From the second line, y = 2x − 1. Then x + 4x − 2 = 8, so x = 2 and y = 3. The distance from the origin is
+      √(2² + 3²) = √13. Check: 2 + 6 = 8 and 4 − 3 = 1. Option a adds the coordinates. Option d forgets the square root, and
+      option b subtracts the squares.
+
+  # ---------------------------------------------------------------------------
+  # Topic 12: Geometry
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a512-4000-8000-000000000001
+    topic_id: b44b4a67-dc9b-7b04-8d01-46a5b37a446e
+    difficulty: 2
+    stem: "I is the incentre of triangle ABC and angle A = 50°. What is angle BIC?"
+    options:
+      - { id: a, text: "65°" }
+      - { id: b, text: "100°" }
+      - { id: c, text: "115°" }
+      - { id: d, text: "130°" }
+    correct: c
+    explanation: >-
+      BI and CI bisect angles B and C. As B + C = 130°, half of this is 65°, and angle BIC = 180° − 65° = 115°. Check with the
+      rule 90° + A/2 = 90° + 25° = 115°. Option a is the sum of the half angles. Option b is 2A, the angle at the
+      circumcentre, and option d is 180° − A, the angle at the orthocentre.
+
+  - id: 6a140000-a512-4000-8000-000000000002
+    topic_id: b44b4a67-dc9b-7b04-8d01-46a5b37a446e
+    difficulty: 3
+    stem: "In an acute-angled triangle ABC, angle A = 64° and H is the orthocentre. What is angle BHC?"
+    options:
+      - { id: a, text: "128°" }
+      - { id: b, text: "116°" }
+      - { id: c, text: "122°" }
+      - { id: d, text: "64°" }
+    correct: b
+    explanation: >-
+      Let the heights from B and C meet AC and AB at E and F. In quadrilateral AFHE the angles at E and F are 90°, so angle
+      FHE = 180° − 64° = 116°. Angle BHC is vertically opposite to it, so it is also 116°. Check: angle HBC = 90° − C and
+      HCB = 90° − B, which add to 64°. Option a is for the circumcentre and option c for the incentre.
+
+  - id: 6a140000-a512-4000-8000-000000000003
+    topic_id: b44b4a67-dc9b-7b04-8d01-46a5b37a446e
+    difficulty: 3
+    stem: "The hypotenuse of a right-angled triangle is 30 cm. How far is the centroid from the vertex of the right angle?"
+    options:
+      - { id: a, text: "10 cm" }
+      - { id: b, text: "15 cm" }
+      - { id: c, text: "5 cm" }
+      - { id: d, text: "20 cm" }
+    correct: a
+    explanation: >-
+      The median to the hypotenuse is half of it, 15 cm. The centroid lies 2/3 of the way along the median from the vertex, so
+      the distance is 10 cm. Check with legs 18 and 24 on the axes: the centroid is (6, 8), and √(36 + 64) = 10. Option b is
+      the whole median. Option c is the distance from the centroid to the hypotenuse's midpoint.
+
+  - id: 6a140000-a512-4000-8000-000000000004
+    topic_id: b44b4a67-dc9b-7b04-8d01-46a5b37a446e
+    difficulty: 2
+    stem: "Two similar triangles have areas 64 cm² and 121 cm². A median of the smaller triangle is 12 cm. How long is the matching median of the larger?"
+    options:
+      - { id: a, text: "13.5 cm" }
+      - { id: b, text: "15 cm" }
+      - { id: c, text: "22.7 cm" }
+      - { id: d, text: "16.5 cm" }
+    correct: d
+    explanation: >-
+      The ratio of areas is the square of the ratio of matching lengths, so the lengths are in the ratio 8 : 11. The median is
+      12 × 11/8 = 16.5 cm. Check: (16.5/12)² = 1.375² = 1.890625 = 121/64. Option c uses the area ratio directly
+      (12 × 121/64), which is the usual mistake. Option b adds 11 − 8 = 3 to the median.
+
+  - id: 6a140000-a512-4000-8000-000000000005
+    topic_id: b44b4a67-dc9b-7b04-8d01-46a5b37a446e
+    difficulty: 1
+    stem: "A point is 25 cm from the centre of a circle of radius 7 cm. How long is a tangent drawn from the point to the circle?"
+    options:
+      - { id: a, text: "18 cm" }
+      - { id: b, text: "24 cm" }
+      - { id: c, text: "26 cm" }
+      - { id: d, text: "32 cm" }
+    correct: b
+    explanation: >-
+      The radius meets the tangent at a right angle, so the 25 cm line is the hypotenuse. The tangent is √(25² − 7²) =
+      √(625 − 49) = √576 = 24 cm. Check: 7² + 24² = 49 + 576 = 625. Option a subtracts the lengths. Option c is close to
+      √(25² + 7²), which treats the 25 cm line as a shorter side.
+
+  - id: 6a140000-a512-4000-8000-000000000006
+    topic_id: b44b4a67-dc9b-7b04-8d01-46a5b37a446e
+    difficulty: 3
+    stem: "Two parallel chords of lengths 16 cm and 30 cm lie on opposite sides of the centre of a circle of radius 17 cm. What is the distance between them?"
+    options:
+      - { id: a, text: "7 cm" }
+      - { id: b, text: "14 cm" }
+      - { id: c, text: "23 cm" }
+      - { id: d, text: "22 cm" }
+    correct: c
+    explanation: >-
+      The half chords are 8 and 15. Their distances from the centre are √(289 − 64) = 15 and √(289 − 225) = 8. On opposite
+      sides of the centre these add: 15 + 8 = 23 cm. Check: 8² + 15² = 17² in both right triangles. Option a, 15 − 8, is the
+      distance if both chords were on the same side.
+
+  - id: 6a140000-a512-4000-8000-000000000007
+    topic_id: b44b4a67-dc9b-7b04-8d01-46a5b37a446e
+    difficulty: 4
+    stem: "Two circles of radii 9 cm and 4 cm touch each other externally. What is the length of their direct common tangent?"
+    options:
+      - { id: a, text: "12 cm" }
+      - { id: b, text: "13 cm" }
+      - { id: c, text: "6 cm" }
+      - { id: d, text: "5 cm" }
+    correct: a
+    explanation: >-
+      The distance between the centres is 9 + 4 = 13 cm. The direct tangent is √(d² − (R − r)²) = √(169 − 25) = 12 cm. Check
+      with the short rule for touching circles, 2√(Rr) = 2√36 = 12. Option b is the distance between the centres, option d is
+      the difference of the radii, and option c forgets to double √36.
+
+  - id: 6a140000-a512-4000-8000-000000000008
+    topic_id: b44b4a67-dc9b-7b04-8d01-46a5b37a446e
+    difficulty: 2
+    stem: "ABCD is a cyclic quadrilateral with angle A = (3x + 10)° and angle C = (2x + 20)°. What is the larger of these two angles?"
+    options:
+      - { id: a, text: "80°" }
+      - { id: b, text: "90°" }
+      - { id: c, text: "96°" }
+      - { id: d, text: "100°" }
+    correct: d
+    explanation: >-
+      A and C are opposite angles, so they add to 180°: 5x + 30 = 180 and x = 30. Then A = 100° and C = 80°, and the larger is
+      100°. Check: 100 + 80 = 180. Option a is the smaller angle. Setting the two angles equal would give x = 10, but opposite
+      angles of a cyclic quadrilateral are supplementary, not equal.
+
+  - id: 6a140000-a512-4000-8000-000000000009
+    topic_id: b44b4a67-dc9b-7b04-8d01-46a5b37a446e
+    difficulty: 2
+    stem: "In triangle ABC, AB = 12 cm, AC = 18 cm and BC = 20 cm. The bisector of angle A meets BC at D. What is BD?"
+    options:
+      - { id: a, text: "10 cm" }
+      - { id: b, text: "8 cm" }
+      - { id: c, text: "12 cm" }
+      - { id: d, text: "13 1/3 cm" }
+    correct: b
+    explanation: >-
+      The angle bisector divides BC in the ratio of the other two sides: BD : DC = 12 : 18 = 2 : 3. So BD = 2/5 of 20 = 8 cm.
+      Check: DC = 12 and 8/12 = 12/18. Option c is DC. Option a treats the bisector as a median, which is true only when
+      AB = AC. Option d takes 12/18 of 20.
+
+  - id: 6a140000-a512-4000-8000-000000000010
+    topic_id: b44b4a67-dc9b-7b04-8d01-46a5b37a446e
+    difficulty: 3
+    stem: "From a point P outside a circle, a tangent PT of length 12 cm is drawn. A line through P cuts the circle at A and B, with PA = 8 cm and A nearer to P. What is the length of the chord AB?"
+    options:
+      - { id: a, text: "10 cm" }
+      - { id: b, text: "18 cm" }
+      - { id: c, text: "4 cm" }
+      - { id: d, text: "12 cm" }
+    correct: a
+    explanation: >-
+      PT² = PA × PB, so 144 = 8 × PB and PB = 18 cm. The chord is AB = PB − PA = 18 − 8 = 10 cm. Check: 8 × (8 + 10) = 144.
+      Option b stops at PB and forgets to subtract PA. Always measure both lengths in the rule from the outside point P.
+
+  - id: 6a140000-a512-4000-8000-000000000011
+    topic_id: b44b4a67-dc9b-7b04-8d01-46a5b37a446e
+    difficulty: 3
+    stem: "Two sides of a triangle are 7 cm and 12 cm. If the third side is a whole number of centimetres, how many different values can it take?"
+    options:
+      - { id: a, text: "11" }
+      - { id: b, text: "12" }
+      - { id: c, text: "13" }
+      - { id: d, text: "15" }
+    correct: c
+    explanation: >-
+      The third side must be more than 12 − 7 = 5 and less than 12 + 7 = 19. The whole numbers from 6 to 18 fit, and there are
+      18 − 6 + 1 = 13 of them. Check by the shortcut: 2 × (smaller side) − 1 = 13. Option d counts 5 and 19 as well, but with
+      those lengths the triangle would be flat.
+
+  - id: 6a140000-a512-4000-8000-000000000012
+    topic_id: b44b4a67-dc9b-7b04-8d01-46a5b37a446e
+    difficulty: 3
+    stem: "A chord AB makes an angle of 110° at the centre of a circle. C is a point on the minor arc AB. What is angle ACB?"
+    options:
+      - { id: a, text: "55°" }
+      - { id: b, text: "110°" }
+      - { id: c, text: "70°" }
+      - { id: d, text: "125°" }
+    correct: d
+    explanation: >-
+      A point on the major arc sees AB at half the central angle, 55°. C is on the minor arc, and the two points together with A
+      and B make a cyclic quadrilateral, so angle ACB = 180° − 55° = 125°. Check: C stands on the major arc AB of
+      360° − 110° = 250°, and half of 250° is 125°. Option a is the angle for a point on the major arc.
+
+  # ---------------------------------------------------------------------------
+  # Topic 13: Mensuration
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a513-4000-8000-000000000001
+    topic_id: e18966a9-40fe-7a2b-8441-e62b62df8748
+    difficulty: 2
+    stem: "What is the area of a triangle with sides 17 cm, 25 cm and 28 cm?"
+    options:
+      - { id: a, text: "196 cm²" }
+      - { id: b, text: "210 cm²" }
+      - { id: c, text: "238 cm²" }
+      - { id: d, text: "420 cm²" }
+    correct: b
+    explanation: >-
+      Half the perimeter is 35. By Heron's formula the area is √(35 × 18 × 10 × 7) = √44,100 = 210 cm². Check with a height: a
+      height of 15 cm on the side of 28 cm splits it into 8 and 20, since 8² + 15² = 17² and 20² + 15² = 25². The area is
+      28 × 15 ÷ 2 = 210. Option d forgets the half. Option c is 28 × 17 ÷ 2, which treats a slanting side as the height.
+
+  - id: 6a140000-a513-4000-8000-000000000002
+    topic_id: e18966a9-40fe-7a2b-8441-e62b62df8748
+    difficulty: 1
+    stem: "The diagonals of a rhombus are 30 cm and 16 cm. What is its perimeter?"
+    options:
+      - { id: a, text: "68 cm" }
+      - { id: b, text: "92 cm" }
+      - { id: c, text: "136 cm" }
+      - { id: d, text: "240 cm" }
+    correct: a
+    explanation: >-
+      The diagonals cross at right angles and halve each other, so each side is √(15² + 8²) = 17 cm. The perimeter is 4 × 17 =
+      68 cm. Check with area: 30 × 16 ÷ 2 = 240 = 17 × height, so the height is about 14.1, less than the side, as it should be.
+      Option c uses the full diagonals (√(900 + 256) = 34). Option d is the area.
+
+  - id: 6a140000-a513-4000-8000-000000000003
+    topic_id: e18966a9-40fe-7a2b-8441-e62b62df8748
+    difficulty: 2
+    stem: "What is the area of a regular hexagon of side 8 cm?"
+    options:
+      - { id: a, text: "48√3 cm²" }
+      - { id: b, text: "64√3 cm²" }
+      - { id: c, text: "96√3 cm²" }
+      - { id: d, text: "16√3 cm²" }
+    correct: c
+    explanation: >-
+      A regular hexagon is made of six equilateral triangles with the same side. Each has area (√3/4) × 64 = 16√3, so the
+      hexagon has area 6 × 16√3 = 96√3 cm². Check: half × perimeter × distance from the centre to a side = ½ × 48 × 4√3 = 96√3.
+      Option d is one triangle, and option a is only three of them.
+
+  - id: 6a140000-a513-4000-8000-000000000004
+    topic_id: e18966a9-40fe-7a2b-8441-e62b62df8748
+    difficulty: 2
+    stem: "The outer circumference of a circular running track is 66 m more than its inner circumference. What is the width of the track? (Take π = 22/7.)"
+    options:
+      - { id: a, text: "7 m" }
+      - { id: b, text: "21 m" }
+      - { id: c, text: "33 m" }
+      - { id: d, text: "10.5 m" }
+    correct: d
+    explanation: >-
+      The difference is 2πR − 2πr = 2π(R − r), so the width is 66 ÷ (2 × 22/7) = 66 × 7/44 = 10.5 m. Check: 2 × 22/7 × 10.5 = 66.
+      The size of the track does not matter. Option b divides 66 by π alone, which gives the difference of the
+      diameters. That is twice the width.
+
+  - id: 6a140000-a513-4000-8000-000000000005
+    topic_id: e18966a9-40fe-7a2b-8441-e62b62df8748
+    difficulty: 2
+    stem: "A cone has base radius 7 cm and vertical height 24 cm. What is its curved surface area? (Take π = 22/7.)"
+    options:
+      - { id: a, text: "528 cm²" }
+      - { id: b, text: "550 cm²" }
+      - { id: c, text: "704 cm²" }
+      - { id: d, text: "1,232 cm²" }
+    correct: b
+    explanation: >-
+      The slant height is √(7² + 24²) = 25 cm. The curved surface is πrl = 22/7 × 7 × 25 = 550 cm². Check: the total surface is
+      550 + 154 = 704, which equals πr(l + r) = 22 × 32. Option a uses the vertical height in place of the slant height. Option
+      c is the total surface, and option d is the number for the volume in cm³.
+
+  - id: 6a140000-a513-4000-8000-000000000006
+    topic_id: e18966a9-40fe-7a2b-8441-e62b62df8748
+    difficulty: 3
+    stem: "A solid metal sphere of radius 6 cm is melted and made into cones of base radius 3 cm and height 4 cm. How many cones are made, if no metal is wasted?"
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "12" }
+      - { id: c, text: "24" }
+      - { id: d, text: "72" }
+    correct: c
+    explanation: >-
+      The sphere has volume 4/3 × π × 216 = 288π cm³. Each cone has volume 1/3 × π × 9 × 4 = 12π cm³. The number is
+      288 ÷ 12 = 24. Check: 24 × 12π = 288π. Option a uses cylinders of the same size (36π), leaving out the 1/3. Option d
+      leaves the 1/3 in the cone but drops it from the sphere.
+
+  - id: 6a140000-a513-4000-8000-000000000007
+    topic_id: e18966a9-40fe-7a2b-8441-e62b62df8748
+    difficulty: 3
+    stem: "The radius of a cylinder is increased by 20% and its height is reduced by 25%. What is the change in its volume?"
+    options:
+      - { id: a, text: "An increase of 8%" }
+      - { id: b, text: "A decrease of 10%" }
+      - { id: c, text: "A decrease of 5%" }
+      - { id: d, text: "An increase of 15%" }
+    correct: a
+    explanation: >-
+      Volume depends on r² × h. The new factor is 1.2 × 1.2 × 0.75 = 1.08, a rise of 8%. Check with r = 10 and h = 4: r²h = 400
+      becomes 12² × 3 = 432, which is 8% more. Option b counts the radius once (1.2 × 0.75 = 0.9). Options c and d add
+      percentages, which does not work for repeated multiplication.
+
+  - id: 6a140000-a513-4000-8000-000000000008
+    topic_id: e18966a9-40fe-7a2b-8441-e62b62df8748
+    difficulty: 3
+    stem: "The base of a right prism is a right-angled triangle with sides 6 cm, 8 cm and 10 cm. The height of the prism is 15 cm. What is its total surface area?"
+    options:
+      - { id: a, text: "360 cm²" }
+      - { id: b, text: "384 cm²" }
+      - { id: c, text: "720 cm²" }
+      - { id: d, text: "408 cm²" }
+    correct: d
+    explanation: >-
+      The lateral surface is the base perimeter × height = 24 × 15 = 360 cm². Each triangular end has area 6 × 8 ÷ 2 = 24 cm²,
+      and there are two. The total is 360 + 48 = 408 cm². Check by faces: 90 + 120 + 150 + 24 + 24 = 408. Option a leaves out
+      both ends and option b includes only one.
+
+  - id: 6a140000-a513-4000-8000-000000000009
+    topic_id: e18966a9-40fe-7a2b-8441-e62b62df8748
+    difficulty: 3
+    stem: "A right pyramid has a square base of side 10 cm and a vertical height of 12 cm. What is the area of its four triangular faces together?"
+    options:
+      - { id: a, text: "240 cm²" }
+      - { id: b, text: "260 cm²" }
+      - { id: c, text: "360 cm²" }
+      - { id: d, text: "400 cm²" }
+    correct: b
+    explanation: >-
+      The slant height of a face is √(12² + 5²) = 13 cm, where 5 is half the base side. Each face has area ½ × 10 × 13 = 65, so
+      four faces make 260 cm². Check: ½ × perimeter × slant height = ½ × 40 × 13 = 260. Option a uses the vertical height, 12.
+      Option c adds the square base of 100 cm², which the question does not ask for.
+
+  - id: 6a140000-a513-4000-8000-000000000010
+    topic_id: e18966a9-40fe-7a2b-8441-e62b62df8748
+    difficulty: 2
+    stem: "A hemispherical bowl has an inner radius of 10.5 cm. How much water can it hold? (Take π = 22/7.)"
+    options:
+      - { id: a, text: "2,425.5 cm³" }
+      - { id: b, text: "4,851 cm³" }
+      - { id: c, text: "3,638.25 cm³" }
+      - { id: d, text: "693 cm³" }
+    correct: a
+    explanation: >-
+      Volume = 2/3 × 22/7 × 10.5³. First 22/7 × 10.5 = 33. Then 33 × 10.5 × 10.5 = 3,638.25, and 2/3 of this is 2,425.5 cm³.
+      Check: a whole sphere of this radius holds 4,851 cm³, and half of that is 2,425.5. Option b is the full sphere, option c
+      forgets the 2/3, and option d is the number for the curved surface area.
+
+  - id: 6a140000-a513-4000-8000-000000000011
+    topic_id: e18966a9-40fe-7a2b-8441-e62b62df8748
+    difficulty: 2
+    stem: "A wire bent into a circle of radius 28 cm is straightened and bent into a square. What is the area of the square? (Take π = 22/7.)"
+    options:
+      - { id: a, text: "2,464 cm²" }
+      - { id: b, text: "1,764 cm²" }
+      - { id: c, text: "1,936 cm²" }
+      - { id: d, text: "3,136 cm²" }
+    correct: c
+    explanation: >-
+      The length of the wire stays the same: 2 × 22/7 × 28 = 176 cm. Each side of the square is 176 ÷ 4 = 44 cm, and the area is
+      44² = 1,936 cm². Check: for the same length of boundary a circle encloses more than a square, and the circle's area is
+      2,464. Option a keeps the area the same, but bending a wire keeps its length, not the area enclosed.
+
+  - id: 6a140000-a513-4000-8000-000000000012
+    topic_id: e18966a9-40fe-7a2b-8441-e62b62df8748
+    difficulty: 3
+    stem: "The length, breadth and height of a cuboid are in the ratio 3 : 2 : 1, and its total surface area is 352 cm². What is its volume?"
+    options:
+      - { id: a, text: "96 cm³" }
+      - { id: b, text: "192 cm³" }
+      - { id: c, text: "256 cm³" }
+      - { id: d, text: "384 cm³" }
+    correct: d
+    explanation: >-
+      Let the sides be 3x, 2x and x. The surface area is 2(6x² + 2x² + 3x²) = 22x² = 352, so x² = 16 and x = 4. The sides are 12,
+      8 and 4 cm, and the volume is 384 cm³. Check: 2(96 + 32 + 48) = 2 × 176 = 352. Option a is 6x² with x = 4, which uses the
+      square where the cube is needed.
+
+  # ---------------------------------------------------------------------------
+  # Topic 14: Trigonometry
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a514-4000-8000-000000000001
+    topic_id: 9750119d-6b17-719c-888a-5c0f89db66f4
+    difficulty: 2
+    stem: "If tan θ = 8/15, what is the value of (cos θ + sin θ)/(cos θ − sin θ)?"
+    options:
+      - { id: a, text: "23/7" }
+      - { id: b, text: "7/23" }
+      - { id: c, text: "17/7" }
+      - { id: d, text: "8/7" }
+    correct: a
+    explanation: >-
+      Divide top and bottom by cos θ: (1 + 8/15)/(1 − 8/15) = (23/15)/(7/15) = 23/7. Check with a triangle of sides 8, 15 and
+      17: sin θ = 8/17 and cos θ = 15/17, so the value is (15 + 8)/(15 − 8) = 23/7. Option b is upside down. Option c puts the
+      hypotenuse in the numerator.
+
+  - id: 6a140000-a514-4000-8000-000000000002
+    topic_id: 9750119d-6b17-719c-888a-5c0f89db66f4
+    difficulty: 4
+    stem: "What is the value of sin² 5° + sin² 10° + sin² 15° + ... + sin² 85°, in steps of 5°?"
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "9" }
+      - { id: c, text: "17" }
+      - { id: d, text: "8.5" }
+    correct: d
+    explanation: >-
+      There are 85 ÷ 5 = 17 terms. Since sin 85° = cos 5°, the first and last terms add to 1, and so do 10° and 80°, and so on.
+      That makes 8 pairs, with sin² 45° = 1/2 left in the middle. The total is 8.5. Check: the average term is 1/2, and
+      17 × 1/2 = 8.5. Option a forgets the middle term, and option b counts it as 1.
+
+  - id: 6a140000-a514-4000-8000-000000000003
+    topic_id: 9750119d-6b17-719c-888a-5c0f89db66f4
+    difficulty: 3
+    stem: "The angle of elevation of the top of a tower is 30°. After walking 40 m straight towards the tower, the observer finds it is 60°. How high is the tower?"
+    options:
+      - { id: a, text: "20 m" }
+      - { id: b, text: "20√3 m" }
+      - { id: c, text: "40√3 m" }
+      - { id: d, text: "40/√3 m" }
+    correct: b
+    explanation: >-
+      Let the height be h. The distances are h√3 at 30° and h/√3 at 60°. Their difference is h(3 − 1)/√3 = 2h/√3 = 40, so
+      h = 20√3 m. Check: the nearer point is 20 m away and the farther 60 m, and tan 30° = 20√3/60 = 1/√3. Option a is the
+      distance from the nearer point to the tower.
+
+  - id: 6a140000-a514-4000-8000-000000000004
+    topic_id: 9750119d-6b17-719c-888a-5c0f89db66f4
+    difficulty: 3
+    stem: "If θ is acute and sec θ + tan θ = 5/2, what is the value of sin θ?"
+    options:
+      - { id: a, text: "20/29" }
+      - { id: b, text: "20/21" }
+      - { id: c, text: "21/29" }
+      - { id: d, text: "2/5" }
+    correct: c
+    explanation: >-
+      Since sec² θ − tan² θ = 1, sec θ − tan θ = 2/5. Adding gives sec θ = 29/20 and subtracting gives tan θ = 21/20. Then
+      sin θ = tan θ ÷ sec θ = 21/29. Check: 20² + 21² = 841 = 29², and 29/20 + 21/20 = 50/20 = 5/2. Option a is cos θ, option b
+      is cot θ, and option d is sec θ − tan θ.
+
+  - id: 6a140000-a514-4000-8000-000000000005
+    topic_id: 9750119d-6b17-719c-888a-5c0f89db66f4
+    difficulty: 2
+    stem: "If sin (3x − 20)° = cos (x + 10)° and both angles are acute, what is x?"
+    options:
+      - { id: a, text: "20" }
+      - { id: b, text: "25" }
+      - { id: c, text: "15" }
+      - { id: d, text: "30" }
+    correct: b
+    explanation: >-
+      The sine of an acute angle equals the cosine of its complement, so the two angles add to 90°: 3x − 20 + x + 10 = 90. Then
+      4x = 100 and x = 25. Check: the angles are 55° and 35°, and sin 55° = cos 35°. Option c makes the two angles equal, which
+      gives sin 25° and cos 25°, and these are different.
+
+  - id: 6a140000-a514-4000-8000-000000000006
+    topic_id: 9750119d-6b17-719c-888a-5c0f89db66f4
+    difficulty: 3
+    stem: "What is the value of sin⁶ θ + cos⁶ θ + 3 sin² θ cos² θ?"
+    options:
+      - { id: a, text: "0" }
+      - { id: b, text: "2" }
+      - { id: c, text: "3" }
+      - { id: d, text: "1" }
+    correct: d
+    explanation: >-
+      Let a = sin² θ and b = cos² θ, so a + b = 1. Then a³ + b³ = (a + b)³ − 3ab(a + b) = 1 − 3ab. Adding 3ab gives 1. Check at
+      θ = 45°: 1/8 + 1/8 + 3 × 1/4 = 1/4 + 3/4 = 1. The value is the same for every θ, so testing one easy angle is enough in
+      the exam.
+
+  - id: 6a140000-a514-4000-8000-000000000007
+    topic_id: 9750119d-6b17-719c-888a-5c0f89db66f4
+    difficulty: 2
+    stem: "A ladder 10 m long leans against a vertical wall and makes an angle of 60° with the wall. How high up the wall does it reach?"
+    options:
+      - { id: a, text: "5 m" }
+      - { id: b, text: "5√3 m" }
+      - { id: c, text: "10√3 m" }
+      - { id: d, text: "20 m" }
+    correct: a
+    explanation: >-
+      The angle is with the wall, so the height is the side next to it: 10 × cos 60° = 5 m. Check: the ladder makes 30° with the
+      ground, and 10 × sin 30° = 5 m. Option b reads the 60° as the angle with the ground. Options c and d are longer than the
+      ladder itself, which is impossible.
+
+  - id: 6a140000-a514-4000-8000-000000000008
+    topic_id: 9750119d-6b17-719c-888a-5c0f89db66f4
+    difficulty: 3
+    stem: "What is the greatest value of 8 sin θ + 15 cos θ?"
+    options:
+      - { id: a, text: "23" }
+      - { id: b, text: "15" }
+      - { id: c, text: "17" }
+      - { id: d, text: "7" }
+    correct: c
+    explanation: >-
+      The greatest value of a sin θ + b cos θ is √(a² + b²) = √(64 + 225) = √289 = 17. Check: when sin θ = 8/17 and
+      cos θ = 15/17, the value is 64/17 + 225/17 = 17. Option a would need sin θ and cos θ to be 1 at the same angle, which
+      never happens. Option b is the value at θ = 0° only.
+
+  - id: 6a140000-a514-4000-8000-000000000009
+    topic_id: 9750119d-6b17-719c-888a-5c0f89db66f4
+    difficulty: 4
+    stem: "From the top of a building 60 m high, the angles of depression of two cars on opposite sides of it, in line with its base, are 45° and 30°. How far apart are the cars?"
+    options:
+      - { id: a, text: "60√3 m" }
+      - { id: b, text: "60(√3 − 1) m" }
+      - { id: c, text: "120 m" }
+      - { id: d, text: "60(√3 + 1) m" }
+    correct: d
+    explanation: >-
+      An angle of depression equals the angle of elevation from the car. The first car is 60 ÷ tan 45° = 60 m away and the second
+      is 60 ÷ tan 30° = 60√3 m away. They are on opposite sides, so the distances add: 60(√3 + 1) m, about 164 m. Check:
+      tan 30° = 60/(60√3) = 1/√3. Option b is the distance if both cars were on the same side.
+
+  - id: 6a140000-a514-4000-8000-000000000010
+    topic_id: 9750119d-6b17-719c-888a-5c0f89db66f4
+    difficulty: 4
+    stem: "If cos θ + sin θ = √2 cos θ, where θ is acute, then cos θ − sin θ is equal to:"
+    options:
+      - { id: a, text: "√2 cos θ" }
+      - { id: b, text: "√2 sin θ" }
+      - { id: c, text: "−√2 sin θ" }
+      - { id: d, text: "sin θ/√2" }
+    correct: b
+    explanation: >-
+      Add the squares: (cos θ + sin θ)² + (cos θ − sin θ)² = 2. So (cos θ − sin θ)² = 2 − 2 cos² θ = 2 sin² θ, and the value is
+      √2 sin θ. The sign is positive because sin θ = (√2 − 1) cos θ is smaller than cos θ. Check: with cos θ = 1 unit and
+      sin θ = 0.414, the difference is 0.586 and √2 × 0.414 = 0.586.
+
+  - id: 6a140000-a514-4000-8000-000000000011
+    topic_id: 9750119d-6b17-719c-888a-5c0f89db66f4
+    difficulty: 1
+    stem: "What is the value of 4 sin² 60° + 3 tan² 30° − 2 sin 45° cos 45°?"
+    options:
+      - { id: a, text: "3" }
+      - { id: b, text: "2" }
+      - { id: c, text: "4" }
+      - { id: d, text: "5" }
+    correct: a
+    explanation: >-
+      sin² 60° = 3/4, so the first term is 3. tan² 30° = 1/3, so the second is 1. sin 45° cos 45° = 1/2, so the third is 1. The
+      value is 3 + 1 − 1 = 3. Check the third term another way: 2 sin 45° cos 45° = sin 90° = 1. Option c leaves out the last
+      term, and option d adds it instead of subtracting.
+
+  - id: 6a140000-a514-4000-8000-000000000012
+    topic_id: 9750119d-6b17-719c-888a-5c0f89db66f4
+    difficulty: 4
+    stem: "If tan θ + cot θ = 4, what is the value of sin⁴ θ + cos⁴ θ?"
+    options:
+      - { id: a, text: "3/4" }
+      - { id: b, text: "15/16" }
+      - { id: c, text: "7/8" }
+      - { id: d, text: "1/2" }
+    correct: c
+    explanation: >-
+      tan θ + cot θ = 1/(sin θ cos θ), so sin θ cos θ = 1/4. Then sin⁴ θ + cos⁴ θ = 1 − 2(sin θ cos θ)² = 1 − 2/16 = 7/8. Check
+      with θ = 15°, where sin 30° = 2 sin θ cos θ = 1/2: sin² 15° is about 0.067 and cos² 15° about 0.933, and their squares add
+      to 0.0045 + 0.8705 = 0.875. Option b forgets the 2.
+
+  # ---------------------------------------------------------------------------
+  # Topic 15: Statistical Charts
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a515-4000-8000-000000000001
+    topic_id: 9e94ec3c-1256-7ffd-8f61-1d2a4fbda511
+    difficulty: 1
+    stem: "A pie chart shows how a family spends Rs 48,000 a month: food 120°, rent 75°, education 60°, transport 45° and other items 60°. How much is spent on rent?"
+    options:
+      - { id: a, text: "Rs 7,500" }
+      - { id: b, text: "Rs 10,000" }
+      - { id: c, text: "Rs 12,000" }
+      - { id: d, text: "Rs 16,000" }
+    correct: b
+    explanation: >-
+      The full circle, 360°, stands for Rs 48,000. Rent = 75/360 × 48,000 = Rs 10,000. Check: 60° is one-sixth, Rs 8,000, and 15°
+      more is Rs 2,000, which add to 10,000. Option d is the amount for food (120°). Reading 75° as 75% is a common slip;
+      degrees must be divided by 360, not by 100.
+
+  - id: 6a140000-a515-4000-8000-000000000002
+    topic_id: 9e94ec3c-1256-7ffd-8f61-1d2a4fbda511
+    difficulty: 3
+    stem: "In a pie chart of a household budget the sector for food is 120° and the sector for transport is 45°. Spending on food is what percent more than spending on transport?"
+    options:
+      - { id: a, text: "62.5%" }
+      - { id: b, text: "75%" }
+      - { id: c, text: "37.5%" }
+      - { id: d, text: "166 2/3%" }
+    correct: d
+    explanation: >-
+      Amounts are in the ratio of the angles, so the total is not needed. Food exceeds transport by 75 on a base of 45:
+      75/45 = 166 2/3%. Check: 45 + 166 2/3% of 45 = 45 + 75 = 120. Option a divides by food, which answers how much less
+      transport is than food. Option b reads the difference in degrees as a percentage.
+
+  - id: 6a140000-a515-4000-8000-000000000003
+    topic_id: 9e94ec3c-1256-7ffd-8f61-1d2a4fbda511
+    difficulty: 2
+    stem: "A bar diagram shows that a shop sold 240, 180, 300, 360 and 420 fans in five successive years. In how many years were sales above the average for the five years?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "3" }
+      - { id: c, text: "1" }
+      - { id: d, text: "4" }
+    correct: a
+    explanation: >-
+      The total is 240 + 180 + 300 + 360 + 420 = 1,500, so the average is 300. Only 360 and 420 are above it, so the answer is
+      2 years. Check with differences from 300: −60, −120, 0, +60 and +120 add to 0, which confirms the average. Option b counts
+      the third year as well, but its sales were equal to the average, not above it.
+
+  - id: 6a140000-a515-4000-8000-000000000004
+    topic_id: 9e94ec3c-1256-7ffd-8f61-1d2a4fbda511
+    difficulty: 3
+    stem: "A bar diagram gives a factory's output, in tonnes, for years 1 to 5 as 240, 180, 300, 360 and 420. In which year was the percentage rise over the previous year the greatest?"
+    options:
+      - { id: a, text: "Year 5" }
+      - { id: b, text: "Year 4" }
+      - { id: c, text: "Year 3" }
+      - { id: d, text: "Year 2" }
+    correct: c
+    explanation: >-
+      Year 2 shows a fall of 25%. In year 3 output rose from 180 to 300, which is 120/180 = 66 2/3%. In year 4 the rise was 60/300
+      = 20%, and in year 5 it was 60/360 = 16 2/3%. The greatest is year 3. Check: 180 × 5/3 = 300. The tallest bar, year 5, does
+      not mean the fastest growth.
+
+  - id: 6a140000-a515-4000-8000-000000000005
+    topic_id: 9e94ec3c-1256-7ffd-8f61-1d2a4fbda511
+    difficulty: 3
+    stem: "In a frequency table with unequal classes the smallest class width is 10. The class 30–60 has a frequency of 27. What height should its rectangle have in the histogram, if the height for a class of width 10 is its own frequency?"
+    options:
+      - { id: a, text: "2.7" }
+      - { id: b, text: "9" }
+      - { id: c, text: "13.5" }
+      - { id: d, text: "27" }
+    correct: b
+    explanation: >-
+      In a histogram the area shows the frequency, so the height is adjusted for width. The class 30–60 is 30 wide, three times the
+      smallest width, so the height is 27 ÷ 3 = 9. Check: area = 9 × 30 = 270, and a class of width 10 with frequency 27 would also
+      have area 27 × 10 = 270. Option d draws the raw frequency and makes the class look three times as important.
+
+  - id: 6a140000-a515-4000-8000-000000000006
+    topic_id: 9e94ec3c-1256-7ffd-8f61-1d2a4fbda511
+    difficulty: 1
+    stem: "In a frequency polygon, which point represents the class 20–30 with a frequency of 14?"
+    options:
+      - { id: a, text: "(20, 14)" }
+      - { id: b, text: "(30, 14)" }
+      - { id: c, text: "(14, 25)" }
+      - { id: d, text: "(25, 14)" }
+    correct: d
+    explanation: >-
+      A frequency polygon plots each class mark against its frequency. The class mark is (20 + 30) ÷ 2 = 25, so the point is
+      (25, 14). Check: this is also the midpoint of the top of the rectangle drawn on 20–30 in a histogram. Options a and b use the
+      class limits; the upper limit is used for a "less than" ogive. Option c swaps the axes.
+
+  - id: 6a140000-a515-4000-8000-000000000007
+    topic_id: 9e94ec3c-1256-7ffd-8f61-1d2a4fbda511
+    difficulty: 2
+    stem: "A histogram of marks shows these frequencies: 0–10: 6, 10–20: 14, 20–30: 20, 30–40: 12, 40–50: 8. What percent of the students scored 30 or more?"
+    options:
+      - { id: a, text: "33 1/3%" }
+      - { id: b, text: "20%" }
+      - { id: c, text: "40%" }
+      - { id: d, text: "66 2/3%" }
+    correct: a
+    explanation: >-
+      The total is 6 + 14 + 20 + 12 + 8 = 60 students. Those with 30 or more are in the last two classes: 12 + 8 = 20. The share is
+      20/60 = 33 1/3%. Check: 40 students scored below 30, and 40/60 = 66 2/3%, which is option d. Option b gives the number of
+      students, not the percentage.
+
+  - id: 6a140000-a515-4000-8000-000000000008
+    topic_id: 9e94ec3c-1256-7ffd-8f61-1d2a4fbda511
+    difficulty: 3
+    stem: "The classes of a frequency distribution are 10–20, 20–30, 30–40, 40–50 and 50–60. At which two points on the horizontal axis should its frequency polygon be closed?"
+    options:
+      - { id: a, text: "10 and 60" }
+      - { id: b, text: "0 and 70" }
+      - { id: c, text: "5 and 65" }
+      - { id: d, text: "15 and 55" }
+    correct: c
+    explanation: >-
+      The polygon is closed by adding one class of zero frequency at each end. These are 0–10 and 60–70, with class marks 5 and 65.
+      Check: the plotted marks are 15, 25, 35, 45 and 55, and the gap of 10 continues to 5 and 65. Option d gives the first and
+      last plotted points, which are above the axis. Option a gives the limits of the data.
+
+  - id: 6a140000-a515-4000-8000-000000000009
+    topic_id: 9e94ec3c-1256-7ffd-8f61-1d2a4fbda511
+    difficulty: 2
+    stem: "Of 200 students surveyed, 45 like chess best. What angle should represent them in a pie chart?"
+    options:
+      - { id: a, text: "22.5°" }
+      - { id: b, text: "45°" }
+      - { id: c, text: "90°" }
+      - { id: d, text: "81°" }
+    correct: d
+    explanation: >-
+      The share is 45/200 = 22.5%. The angle is 45/200 × 360° = 81°. Check: 1% is 3.6°, and 22.5 × 3.6 = 81. Option a gives the
+      percentage as if it were degrees. Option b uses the count itself. A quarter of the circle is 90° and stands for 50 students,
+      so 45 students need a little less than 90°.
+
+  - id: 6a140000-a515-4000-8000-000000000010
+    topic_id: 9e94ec3c-1256-7ffd-8f61-1d2a4fbda511
+    difficulty: 3
+    stem: "A multiple bar diagram gives the quarterly output, in thousands, of two plants. Plant A: 40, 50, 60, 50. Plant B: 35, 45, 75, 65. By what percent is Plant B's yearly output more than Plant A's?"
+    options:
+      - { id: a, text: "9 1/11%" }
+      - { id: b, text: "10%" }
+      - { id: c, text: "20%" }
+      - { id: d, text: "110%" }
+    correct: b
+    explanation: >-
+      Plant A makes 40 + 50 + 60 + 50 = 200 thousand and Plant B makes 35 + 45 + 75 + 65 = 220 thousand. The extra 20 on a base of
+      200 is 10%. Check by quarters: B − A is −5, −5, +15 and +15, which adds to 20. Option a uses Plant B as the base. Option c
+      reads the difference of 20 thousand as a percentage. Option d is B as a percentage of A.
+
+  - id: 6a140000-a515-4000-8000-000000000011
+    topic_id: 9e94ec3c-1256-7ffd-8f61-1d2a4fbda511
+    difficulty: 4
+    stem: "Two pie charts show the subjects chosen in a college. In the first year 40% of 900 students chose Science; in the second year 35% of 1,200 students did. How did the number of Science students change?"
+    options:
+      - { id: a, text: "It rose by 16 2/3%" }
+      - { id: b, text: "It fell by 5%" }
+      - { id: c, text: "It rose by 14 2/7%" }
+      - { id: d, text: "It fell by 12.5%" }
+    correct: a
+    explanation: >-
+      Science students numbered 40% of 900 = 360 and then 35% of 1,200 = 420. The rise is 60 on 360 = 16 2/3%. Check: 360 × 7/6 =
+      420. Options b and d compare the shares without the totals. The share fell, but the college grew, so the number rose. Option
+      c uses the later figure, 420, as the base.
+
+  - id: 6a140000-a515-4000-8000-000000000012
+    topic_id: 9e94ec3c-1256-7ffd-8f61-1d2a4fbda511
+    difficulty: 2
+    stem: "Which statement correctly describes a histogram?"
+    options:
+      - { id: a, text: "Its rectangles are separated by equal gaps" }
+      - { id: b, text: "It is the best chart for showing parts of one whole" }
+      - { id: c, text: "The area of each rectangle is proportional to the class frequency" }
+      - { id: d, text: "Its heights must equal the frequencies even when class widths differ" }
+    correct: c
+    explanation: >-
+      A histogram represents a continuous distribution, and the area of each rectangle is proportional to the frequency of its
+      class. So when the widths differ, the heights must be adjusted, which makes option d wrong. The rectangles touch because the
+      classes are continuous; gaps belong to a bar diagram, so option a is wrong. Parts of one whole are shown by a pie chart or a
+      sub-divided bar.
+
+  # ---------------------------------------------------------------------------
+  # Topic 16: Statistics and Probability (Tier 2)
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a516-4000-8000-000000000001
+    topic_id: 117665e9-773a-7ec6-80be-82b5c608fd32
+    difficulty: 2
+    stem: "The mean of x, x + 2, x + 4, x + 6 and x + 8 is 13. What is the mean of the last three of these numbers?"
+    options:
+      - { id: a, text: "11" }
+      - { id: b, text: "13" }
+      - { id: c, text: "17" }
+      - { id: d, text: "15" }
+    correct: d
+    explanation: >-
+      The numbers are evenly spaced, so the mean is the middle one: x + 4 = 13 and x = 9. The last three are 13, 15 and 17, with
+      mean 15. Check: 9 + 11 + 13 + 15 + 17 = 65, and 65 ÷ 5 = 13. Shortcut: the mean of the last three is x + 6, which is 2 more
+      than 13. Option a is the mean of the first three.
+
+  - id: 6a140000-a516-4000-8000-000000000002
+    topic_id: 117665e9-773a-7ec6-80be-82b5c608fd32
+    difficulty: 1
+    stem: "What is the median of 12, 7, 19, 24, 15, 9, 31 and 18?"
+    options:
+      - { id: a, text: "15" }
+      - { id: b, text: "16.5" }
+      - { id: c, text: "18" }
+      - { id: d, text: "19.5" }
+    correct: b
+    explanation: >-
+      In order the values are 7, 9, 12, 15, 18, 19, 24, 31. There are 8 of them, so the median is the average of the 4th and 5th:
+      (15 + 18) ÷ 2 = 16.5. Check: four values lie below 16.5 and four above. Option d averages the 4th and 5th values of the list
+      as given, (24 + 15) ÷ 2, without arranging it. Options a and c take only one middle value.
+
+  - id: 6a140000-a516-4000-8000-000000000003
+    topic_id: 117665e9-773a-7ec6-80be-82b5c608fd32
+    difficulty: 2
+    stem: "For a moderately skewed distribution the mean is 26 and the median is 28. What is the approximate value of the mode?"
+    options:
+      - { id: a, text: "32" }
+      - { id: b, text: "30" }
+      - { id: c, text: "22" }
+      - { id: d, text: "27" }
+    correct: a
+    explanation: >-
+      The empirical relation is mode = 3 × median − 2 × mean = 84 − 52 = 32. Check with the other form, mean − mode =
+      3(mean − median): 26 − 32 = −6 and 3 × (26 − 28) = −6. Option c swaps the mean and the median. Option b assumes the median is
+      exactly midway between the mean and the mode, which is not what the relation says.
+
+  - id: 6a140000-a516-4000-8000-000000000004
+    topic_id: 117665e9-773a-7ec6-80be-82b5c608fd32
+    difficulty: 3
+    stem: "What is the standard deviation of the five numbers 4, 8, 12, 16 and 20, taken as the whole population?"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "32" }
+      - { id: c, text: "4√2" }
+      - { id: d, text: "2√10" }
+    correct: c
+    explanation: >-
+      The mean is 12. The deviations are −8, −4, 0, 4 and 8, with squares adding to 160. The variance is 160 ÷ 5 = 32 and the SD is
+      √32 = 4√2. Check: the numbers are 4 times 1, 2, 3, 4, 5, whose variance is (25 − 1)/12 = 2, so the SD is 4√2. Option b is the
+      variance. Option d divides by 4, which is used only to estimate from a sample.
+
+  - id: 6a140000-a516-4000-8000-000000000005
+    topic_id: 117665e9-773a-7ec6-80be-82b5c608fd32
+    difficulty: 3
+    stem: "The standard deviation of a set of numbers is 6. Each number is multiplied by −3 and then 5 is added. What is the new standard deviation?"
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "23" }
+      - { id: c, text: "−18" }
+      - { id: d, text: "18" }
+    correct: d
+    explanation: >-
+      Adding 5 shifts every number and leaves the spread alone. Multiplying by −3 makes every gap from the mean 3 times as large, so
+      the SD is |−3| × 6 = 18. Check with 0 and 12, whose SD is 6: they become 5 and −31, whose mean is −13 and whose SD is 18.
+      Option c is impossible because an SD is never negative. Option b adds the 5.
+
+  - id: 6a140000-a516-4000-8000-000000000006
+    topic_id: 117665e9-773a-7ec6-80be-82b5c608fd32
+    difficulty: 2
+    stem: "Two fair dice are thrown together. What is the probability that the sum is at least 10?"
+    options:
+      - { id: a, text: "1/12" }
+      - { id: b, text: "1/6" }
+      - { id: c, text: "5/36" }
+      - { id: d, text: "1/4" }
+    correct: b
+    explanation: >-
+      "At least 10" means 10, 11 or 12. The numbers of ways are 3, 2 and 1, a total of 6 out of 36, so the probability is 1/6.
+      Check by listing: (4,6), (5,5), (6,4), (5,6), (6,5), (6,6). Option a counts only sums above 10 (3 ways), leaving out 10
+      itself.
+
+  - id: 6a140000-a516-4000-8000-000000000007
+    topic_id: 117665e9-773a-7ec6-80be-82b5c608fd32
+    difficulty: 3
+    stem: "One card is drawn from a well-shuffled pack of 52. What is the probability that it is a red card or a queen?"
+    options:
+      - { id: a, text: "15/26" }
+      - { id: b, text: "1/2" }
+      - { id: c, text: "7/13" }
+      - { id: d, text: "6/13" }
+    correct: c
+    explanation: >-
+      There are 26 red cards and 4 queens, but the 2 red queens are in both groups. So the count is 26 + 4 − 2 = 28, and the
+      probability is 28/52 = 7/13. Check: take the 26 red cards and add only the 2 black queens, 28 again. Option a counts the red
+      queens twice (30/52). Option d is the probability of neither.
+
+  - id: 6a140000-a516-4000-8000-000000000008
+    topic_id: 117665e9-773a-7ec6-80be-82b5c608fd32
+    difficulty: 3
+    stem: "A bag has 5 red, 4 blue and 3 green balls. Two balls are drawn one after the other without replacement. What is the probability that both are red?"
+    options:
+      - { id: a, text: "5/33" }
+      - { id: b, text: "25/144" }
+      - { id: c, text: "10/33" }
+      - { id: d, text: "5/12" }
+    correct: a
+    explanation: >-
+      The first ball is red with probability 5/12. Then 4 red balls are left among 11, so the second is red with probability 4/11.
+      The product is 20/132 = 5/33. Check by combinations: 10 pairs of red balls out of 66 pairs = 5/33. Option b keeps 12 balls
+      for the second draw, which would need replacement. Option d is the first draw alone.
+
+  - id: 6a140000-a516-4000-8000-000000000009
+    topic_id: 117665e9-773a-7ec6-80be-82b5c608fd32
+    difficulty: 2
+    stem: "The classes 0–10, 10–20, 20–30 and 30–40 have frequencies 4, 6, 8 and 2. What is the mean of the distribution?"
+    options:
+      - { id: a, text: "18" }
+      - { id: b, text: "20" }
+      - { id: c, text: "24" }
+      - { id: d, text: "19" }
+    correct: d
+    explanation: >-
+      The class marks are 5, 15, 25 and 35. Σfx = 20 + 90 + 200 + 70 = 380 and Σf = 20, so the mean is 19. Check with an assumed
+      mean of 25: Σfd = 4(−20) + 6(−10) + 0 + 2(10) = −120, and 25 − 120/20 = 19. Option b averages the class marks without using
+      the frequencies. Option c comes from the upper limits, which gives 5 more than the right value.
+
+  - id: 6a140000-a516-4000-8000-000000000010
+    topic_id: 117665e9-773a-7ec6-80be-82b5c608fd32
+    difficulty: 3
+    stem: "A fair coin is tossed four times. What is the probability of getting exactly two heads?"
+    options:
+      - { id: a, text: "1/2" }
+      - { id: b, text: "3/8" }
+      - { id: c, text: "1/4" }
+      - { id: d, text: "11/16" }
+    correct: b
+    explanation: >-
+      There are 2⁴ = 16 outcomes. The two heads can fall in 4C2 = 6 ways, so the probability is 6/16 = 3/8. Check: the numbers of
+      outcomes with 0, 1, 2, 3 and 4 heads are 1, 4, 6, 4 and 1, which add to 16. Option a assumes that half heads must have
+      probability one half. Option d is the probability of at least two heads.
+
+  - id: 6a140000-a516-4000-8000-000000000011
+    topic_id: 117665e9-773a-7ec6-80be-82b5c608fd32
+    difficulty: 2
+    stem: "What is the standard deviation of the first seven natural numbers?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "4" }
+      - { id: c, text: "3.5" }
+      - { id: d, text: "28" }
+    correct: a
+    explanation: >-
+      The mean is 4 and the deviations are −3, −2, −1, 0, 1, 2 and 3. Their squares add to 28, so the variance is 28 ÷ 7 = 4 and the
+      SD is 2. Check with the formula (n² − 1)/12 = 48/12 = 4, whose root is 2. Option b is the variance (and also the mean), and
+      option d is the sum of the squares before dividing.
+
+  - id: 6a140000-a516-4000-8000-000000000012
+    topic_id: 117665e9-773a-7ec6-80be-82b5c608fd32
+    difficulty: 4
+    stem: "The probabilities that A and B solve a problem, working independently, are 2/5 and 3/7. What is the probability that the problem is solved?"
+    options:
+      - { id: a, text: "6/35" }
+      - { id: b, text: "29/35" }
+      - { id: c, text: "23/35" }
+      - { id: d, text: "17/35" }
+    correct: c
+    explanation: >-
+      The problem is solved unless both fail. P(both fail) = 3/5 × 4/7 = 12/35, so the answer is 1 − 12/35 = 23/35. Check:
+      2/5 + 3/7 − 6/35 = 14/35 + 15/35 − 6/35 = 23/35. Option a is the chance that both solve it. Option b adds the probabilities
+      without removing the overlap. Option d is the chance that exactly one solves it.

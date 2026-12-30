@@ -1,0 +1,646 @@
+# SSC CGL lessons for Quantitative Aptitude and Mathematical Abilities (shared with CHSL), part 2: profit and loss, partnership, mixtures, time and distance, time and work.
+# Written to the focus-exam lesson standard (docs/content/FOCUS_EXAMS.md) for aptitude topics. Drafted by Ezhuthu; review by Thirutham.
+review_status: in_review
+source_citation: "HeyMey original lesson written to the focus-exam lesson standard against the SSC CGL 2025 notice syllabus and the government sources in each lesson's references. In review, not yet verified."
+lessons:
+
+  - topic_id: fac26620-2985-7883-8792-ce157b8df936
+    title: "Profit, Loss and Discount"
+    reading_minutes: 7
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 7 and Class 8 Mathematics, chapter on comparing quantities"
+    body: |
+      # Profit, Loss and Discount
+
+      ## What this topic covers
+
+      This topic follows an article from the price a trader pays to the price a customer pays. It covers profit and loss percentages, marked price and discount, repeated discounts, false weights and equal selling prices. It maps to the "Profit and Loss" and "Discount" lines of the SSC CGL quantitative syllabus.
+
+      ## Core ideas
+
+      ### Three prices and three bases
+
+      - **Cost price (CP)** is what the trader pays, including costs such as transport.
+      - **Marked price (MP)** is the price on the label.
+      - **Selling price (SP)** is what the customer pays.
+
+      Profit = SP − CP and loss = CP − SP. **Profit and loss percentages are measured on CP. Discount percentages are measured on MP.** Most mistakes come from mixing these two bases.
+
+      ### Multipliers
+
+      A profit of 15% means SP = 1.15 × CP. A loss of 15% means SP = 0.85 × CP. A discount of 15% means SP = 0.85 × MP. Joining the last two ideas:
+
+      CP × (1 + profit%) = MP × (1 − discount%).
+
+      This one line solves nearly every marked-price question.
+
+      ### Successive discounts
+
+      Discounts given one after another are multiplied. Discounts of 20% and 10% leave 0.8 × 0.9 = 0.72 of the price, a single discount of 28%. The order makes no difference.
+
+      ### Articles bought and sold
+
+      If the CP of m articles equals the SP of n articles, then profit % = (m − n)/n × 100. When m is smaller than n, the answer is a loss.
+
+      When goods are bought at one rate and sold at another, find the price of one article on each side.
+
+      ### Equal selling prices
+
+      If two articles are sold at the same price, one at x% profit and one at x% loss, there is always an overall loss of x²/100 percent. The article sold at a loss had the higher cost, so its loss is larger than the other's gain.
+
+      ### False weights
+
+      A trader who gives 800 g and charges for 1,000 g gains 200 on 800, which is 25%. If he also raises the price, multiply the price factor by (1,000 ÷ weight given).
+
+      ## Table: common question types
+
+      | Given | Quick relation |
+      |---|---|
+      | Profit is k% of SP | Profit on CP = k/(100 − k) × 100 |
+      | Profit at one price equals loss at another | CP = average of the two prices |
+      | Two profit percentages with the money gap | CP = gap ÷ difference in percent |
+      | Discounts a% and b% | Single discount = a + b − ab/100 |
+      | Buy x get y free | Discount = y/(x + y) × 100 |
+
+      ## A method you can follow
+
+      1. Mark which price each percentage is based on.
+      2. Take CP = 100 if no price is given.
+      3. Use multipliers to move between prices.
+      4. Check the final profit or loss against CP.
+
+      ## Worked examples
+
+      ### Example 1: marked price
+
+      Goods are marked 50% above cost and sold at a 30% discount. Find the profit or loss percent.
+
+      **Working:** 1.5 × 0.7 = 1.05, so a profit of 5%. **Time:** 15 seconds.
+
+      ### Example 2: from one selling price to another
+
+      A chair sold for Rs 1,050 brings a loss of 16%. Find the selling price for a gain of 12%.
+
+      **Working:** CP = 1,050 ÷ 0.84 = 1,250. New SP = 1,250 × 1.12 = Rs 1,400. **Shortcut:** 1,050 × 112/84 = 1,400. **Time:** 30 seconds.
+
+      ### Example 3: article counts
+
+      The cost of 14 pens equals the selling price of 10 pens. Find the profit percent.
+
+      **Working:** (14 − 10)/10 = 40%. **Time:** 10 seconds.
+
+      ### Example 4: equal selling prices
+
+      Two phones are sold at Rs 9,900 each, one at 10% profit and one at 10% loss. Find the overall result.
+
+      **Working:** costs are 9,900 ÷ 1.1 = 9,000 and 9,900 ÷ 0.9 = 11,000, a total of 20,000. Sales are 19,800. The loss is Rs 200, or 1%. **Time:** 35 seconds.
+
+      ### Example 5: false weight
+
+      A trader sells at cost price but gives 960 g for a kilogram. Find his gain.
+
+      **Working:** 40 ÷ 960 = 4 1/6%. **Time:** 15 seconds.
+
+      ### Example 6: discount to be allowed
+
+      Goods costing Rs 640 are marked at Rs 1,000. What discount gives a profit of 25%?
+
+      **Working:** SP = 800, so the discount is 200 on 1,000 = 20%. **Time:** 20 seconds.
+
+      ## Common traps
+
+      - Taking the discount on the cost price.
+      - Saying that x% profit and x% loss at the same selling price cancel out.
+      - Dividing a false-weight gain by 1,000 g instead of the weight actually given.
+      - Adding successive discounts.
+
+      ## How it is asked
+
+      Questions give two of the three prices, or percentages only, and ask for the third. Longer ones change both the buying and the selling price and ask for the original cost.
+
+      ## Quick revision
+
+      - Profit and loss on CP; discount on MP.
+      - MP/CP = (100 + profit%)/(100 − discount%).
+      - 20% profit on SP is 25% profit on CP.
+      - Same SP, x% up and x% down: loss of x²/100 percent.
+      - m CP = n SP: profit (m − n)/n.
+      - Buy 4 get 1 free is a 20% discount.
+      - Equal profit and loss amounts: CP is midway.
+      - Loss % can never exceed 100; profit % can.
+
+      ## Exam tip
+
+      > **Exam tip:** Convert percentages to fractions where they are neat. A gain of 1/4 after a discount of 1/6 means MP/CP = 5/4 × 6/5 = 3/2.
+
+  - topic_id: 5253dea6-24df-767d-80fc-1d4e977c7267
+    title: "Partnership Business"
+    reading_minutes: 6
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 6 Mathematics, chapter on ratio and proportion; Class 11 Accountancy, introductory chapters on forms of business"
+    body: |
+      # Partnership Business
+
+      ## What this topic covers
+
+      In a partnership two or more people put money into a business and share its profit or loss. This lesson shows how to split the profit when capitals, times or both differ, and how to handle managers' pay and changes during the year. It maps to the "Partnership Business" line of the SSC CGL quantitative syllabus.
+
+      ## Core ideas
+
+      ### Money multiplied by time
+
+      Unless the question states another agreement, profit is shared in the ratio of **capital × time**. Rs 10,000 used for 12 months earns the same share as Rs 20,000 used for 6 months.
+
+      - Same time: share in the ratio of capitals. This is called a simple partnership.
+      - Same capital: share in the ratio of times.
+      - Both differ: share in the ratio of the products. This is a compound partnership.
+
+      ### Changes during the year
+
+      When a partner adds or withdraws money, split the year at that point. Find capital × months for each piece and add. If A has Rs 30,000 for 4 months and then Rs 45,000 for 8 months, A's total is 120 + 360 = 480 (thousand rupee-months).
+
+      ### Joining late
+
+      A partner who joins after 3 months has money in the business for 9 months of the year, not 3. Read "after" and "for" with care.
+
+      ### Working and sleeping partners
+
+      A **working partner** manages the business and may be paid a salary or a percentage of the profit first. A **sleeping partner** only invests. Take the manager's payment off the profit, then divide what is left by capital × time. The manager gets the payment and also an ordinary share.
+
+      ### Working backwards
+
+      Profit ratio = capital ratio × time ratio. So
+
+      - time ratio = profit ratio ÷ capital ratio,
+      - capital ratio = profit ratio ÷ time ratio.
+
+      ### Shared rent
+
+      A grazing field rented by several people works in the same way. Each pays in the ratio of animals × time.
+
+      ## Table: reading the question
+
+      | Statement | What to write |
+      |---|---|
+      | B joins after 5 months | B's time = 7 months |
+      | A withdraws one-third after 6 months | c × 6 + (2c/3) × 6 |
+      | Manager gets 8% of the profit | Share out only 92% |
+      | 3 times A's capital = 4 times B's | A : B = 4 : 3 |
+      | A puts in 1/3 of the capital for 1/2 the time | A's product = 1/6 |
+
+      ## A method you can follow
+
+      1. Draw a small table: partner, capital, months, product.
+      2. Cancel common factors in the products.
+      3. Remove any salary or interest from the profit first.
+      4. Divide the rest and answer for the person named.
+
+      ## Worked examples
+
+      ### Example 1: equal time
+
+      P and Q invest Rs 35,000 and Rs 25,000 for a year. The profit is Rs 24,000. Find P's share.
+
+      **Working:** the ratio is 7 : 5, so P gets 7/12 of 24,000 = Rs 14,000. **Time:** 15 seconds.
+
+      ### Example 2: late entry
+
+      P starts with Rs 20,000. Q joins after 3 months with Rs 40,000. Find the profit ratio at the end of the year.
+
+      **Working:** 20 × 12 : 40 × 9 = 240 : 360 = 2 : 3. **Time:** 20 seconds.
+
+      ### Example 3: capital added
+
+      P invests Rs 50,000 for the year. Q starts with Rs 30,000 and adds Rs 30,000 after 8 months. Find the profit ratio.
+
+      **Working:** P: 600. Q: 30 × 8 + 60 × 4 = 480. Ratio 5 : 4. **Time:** 30 seconds.
+
+      ### Example 4: manager's pay
+
+      P and Q share profits in the ratio 3 : 2 after P takes 15% for managing. The profit is Rs 40,000. Find P's total.
+
+      **Working:** P first gets 6,000. Of the remaining 34,000, P gets 3/5 = 20,400. The total is Rs 26,400. **Time:** 35 seconds.
+
+      ### Example 5: finding the time
+
+      Capitals are in the ratio 4 : 3 and profits in the ratio 8 : 9. Find the ratio of times.
+
+      **Working:** 8/4 : 9/3 = 2 : 3. **Time:** 15 seconds.
+
+      ### Example 6: difference of shares
+
+      Profit shares are in the ratio 9 : 5, and one partner gets Rs 6,000 more. Find the whole profit.
+
+      **Working:** 4 parts = 6,000, so 14 parts = Rs 21,000. **Time:** 15 seconds.
+
+      ## Common traps
+
+      - Using the month of joining as the period of investment.
+      - Forgetting that the manager also gets a share as an investor.
+      - Counting only the amount added, not the full capital, in the second part of the year.
+      - Turning 2A = 3B into 2 : 3.
+
+      ## How it is asked
+
+      Expect a business with two or three partners, a yearly profit, and one complication: a late entry, a withdrawal, a manager's payment, or an unknown time.
+
+      ## Quick revision
+
+      - Share is proportional to capital × time.
+      - Time ratio = profit ratio ÷ capital ratio.
+      - "After 4 months" in a year means 8 months invested.
+      - Manager's payment comes off first.
+      - Losses are shared in the same ratio as profits unless stated otherwise.
+      - Use thousands of rupees to keep products small.
+      - A difference of shares can fix the value of one part.
+      - Rent for shared grazing: animals × time.
+
+      ## Exam tip
+
+      > **Exam tip:** Cancel before you multiply. 45,000 × 8 against 60,000 × 12 is 3 × 8 against 4 × 12, which is 1 : 2.
+
+  - topic_id: c82dc91e-2fec-77df-8d08-8f6d50dcb861
+    title: "Mixture and Alligation"
+    reading_minutes: 7
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 7 and Class 8 Mathematics, chapters on comparing quantities and data handling (averages)"
+    body: |
+      # Mixture and Alligation
+
+      ## What this topic covers
+
+      Mixture questions combine two or more things of different price, strength or average. Alligation is a quick way to find the ratio in which they were mixed. The lesson also covers adding water, drawing out and replacing, and mixing alloys. It maps to the "Mixture and Alligation" line of the SSC CGL quantitative syllabus.
+
+      ## Core ideas
+
+      ### The mean lies between the two values
+
+      A mixture's price, strength or average must lie between those of its parts. It lies closer to the part used in the larger amount. Use this to reject options.
+
+      ### The rule of alligation
+
+      Let a cheaper item cost c, a dearer item d and the mixture m per kilogram. Then
+
+      quantity of cheaper : quantity of dearer = (d − m) : (m − c).
+
+      Each difference is written **opposite** its own item. The rule comes from the fact that the loss on one part balances the gain on the other: x(m − c) = y(d − m).
+
+      It works for any average: prices, percentages of acid, profit rates, marks, speeds over time.
+
+      > **Remember:** Use values of the same kind. If the mixture's selling price is given with a profit, find the mixture's cost price first.
+
+      ### Adding one ingredient
+
+      When only water is added, the milk stays the same. Write the milk in both ratios and compare. When only milk is added, keep the water fixed.
+
+      ### Drawing out and replacing
+
+      A vessel holds V litres of pure liquid. Each time, r litres are drawn out and replaced with water. After n rounds the pure liquid left is
+
+      V × (1 − r/V)^n.
+
+      If the vessel begins with a mixture, use the starting amount of milk in place of V in front, but keep r/V inside.
+
+      ### Mixing two mixtures
+
+      Take the fraction of one ingredient in each mixture, not the ratio terms. For milk to water 3 : 2 the fraction of milk is 3/5. With equal quantities, average the fractions. With unequal quantities, weight them.
+
+      ## Table: which value to use
+
+      | Question about | Value for alligation |
+      |---|---|
+      | Prices | Cost per kilogram of each and of the mixture |
+      | Acid or alcohol | Percent or fraction of one ingredient |
+      | Parts sold at different profits | Profit percent, with loss as negative |
+      | Two groups of students | Average marks of each and of all |
+      | Water added free | Price of water = 0 |
+
+      ## A method you can follow
+
+      1. Choose one quantity to track, such as milk.
+      2. Decide whether anything stays fixed.
+      3. If two parts are combined, use alligation on that quantity.
+      4. If liquid is drawn and replaced, use the power formula.
+
+      ## Worked examples
+
+      ### Example 1: prices
+
+      In what ratio should rice at Rs 40 and Rs 55 per kg be mixed to get rice worth Rs 45 per kg?
+
+      **Working:** (55 − 45) : (45 − 40) = 10 : 5 = 2 : 1. Check: (2 × 40 + 55)/3 = 45. **Time:** 15 seconds.
+
+      ### Example 2: adding water
+
+      30 litres of a mixture has milk and water in the ratio 4 : 1. How much water makes it 3 : 1?
+
+      **Working:** milk is 24 litres and stays. Water needed = 8, present = 6, so add 2 litres. **Time:** 25 seconds.
+
+      ### Example 3: replacement
+
+      From 60 litres of milk, 6 litres are drawn and replaced with water. This is done twice in all. How much milk is left?
+
+      **Working:** 60 × 0.9² = 48.6 litres. **Time:** 20 seconds.
+
+      ### Example 4: strengths
+
+      How much 50% acid must be added to 12 litres of 20% acid to make it 30%?
+
+      **Working:** ratio of 20% to 50% = (50 − 30) : (30 − 20) = 2 : 1. So add 6 litres. **Time:** 20 seconds.
+
+      ### Example 5: two profit rates
+
+      A dealer sells part of 90 kg at 5% profit and the rest at 20% profit, and gains 15% overall. How much was sold at 20%?
+
+      **Working:** (20 − 15) : (15 − 5) = 1 : 2. So 60 kg was sold at 20%. **Time:** 25 seconds.
+
+      ### Example 6: gain by adding water
+
+      A seller mixes water with milk and sells at the cost price of milk, gaining 20%. Find the ratio of water to milk.
+
+      **Working:** the gain comes from the water alone, so water : milk = 20 : 100 = 1 : 5. **Time:** 15 seconds.
+
+      ## Common traps
+
+      - Writing the differences on the wrong side. The part closer to the mean has the larger quantity.
+      - Adding ratio terms of two mixtures, such as 5 : 3 and 7 : 9 giving 12 : 12. The terms are fractions of different totals.
+      - Subtracting the same amount of milk at each replacement. Later draws contain some water.
+      - Using a selling price beside cost prices.
+
+      ## How it is asked
+
+      Most questions fit one of five shapes: find a ratio, find an amount to add, find what is left after replacement, find the capacity, or combine two alloys.
+
+      ## Quick revision
+
+      - Cheaper : dearer = (d − m) : (m − c).
+      - The mean always lies between the two values.
+      - Fixed ingredient first when something is added.
+      - Milk left = V(1 − r/V)^n.
+      - Water has price 0 and acid strength 0%.
+      - Gain of g% from water: water : milk = g : 100.
+      - Equal quantities: average the fractions.
+      - Check by finding the mean of your answer.
+
+      ## Exam tip
+
+      > **Exam tip:** Before calculating, decide which part must be larger. If the mean is nearer the cheaper price, any option with more of the dearer item is wrong.
+
+  - topic_id: 1cd6a851-251c-7719-807a-5eb2eeacab6b
+    title: "Time and Distance"
+    reading_minutes: 7
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 7 Science, chapter on motion and time; Class 8 Mathematics, chapter on direct and inverse proportions"
+    body: |
+      # Time and Distance
+
+      ## What this topic covers
+
+      This topic links speed, time and distance, and applies the link to average speed, trains, boats, races, chases and late arrivals. It maps to the "Time and Distance" line of the SSC CGL quantitative syllabus.
+
+      ## Core ideas
+
+      ### The basic relation
+
+      Distance = speed × time. To change km/h to m/s, multiply by 5/18. To go back, multiply by 18/5. So 18 km/h = 5 m/s, 36 = 10, 54 = 15, 72 = 20 and 90 = 25.
+
+      For a fixed distance, speed and time are in **inverse** ratio. If speed becomes 3/4, time becomes 4/3. For a fixed time, distance and speed are in direct ratio.
+
+      ### Average speed
+
+      Average speed = total distance ÷ total time. It is not the average of the speeds unless equal **times** were spent at each. For two equal distances at speeds x and y, the average is 2xy/(x + y).
+
+      ### Relative speed
+
+      Two bodies moving towards each other close the gap at the sum of their speeds. Moving in the same direction, the gap changes at the difference.
+
+      ### Trains
+
+      - Passing a pole or a standing person: distance = length of the train.
+      - Passing a platform or bridge: distance = train + platform.
+      - Passing another train: distance = sum of both lengths, at the relative speed.
+
+      ### Boats
+
+      Downstream speed = b + s and upstream speed = b − s, where b is the speed in still water and s the speed of the stream. So b is half the sum and s is half the difference.
+
+      ### Late and early
+
+      If a person is late by a minutes at one speed and early by b minutes at another, the two travel times differ by a + b. If both are late, or both early, use the difference.
+
+      ### Races and circular tracks
+
+      "A beats B by 20 m in a 100 m race" means B covers 80 m while A covers 100 m. On a circular track, runners meet again at the **starting point** after the LCM of their lap times. They meet **anywhere** after (track length ÷ relative speed).
+
+      ## Table: distance and speed to use
+
+      | Situation | Distance | Speed |
+      |---|---|---|
+      | Train and platform | Train + platform | Train's speed |
+      | Two trains, opposite directions | Sum of lengths | Sum |
+      | Two trains, same direction | Sum of lengths | Difference |
+      | Police and thief | The gap | Difference |
+      | Two people walking towards each other | The gap | Sum |
+
+      ## A method you can follow
+
+      1. Put all units in one system before you start.
+      2. Decide the distance that must be covered.
+      3. Decide the speed, relative if both move.
+      4. Divide, then convert the time into the unit asked for.
+
+      ## Worked examples
+
+      ### Example 1: train and bridge
+
+      A train 120 m long crosses a 230 m bridge at 63 km/h. Find the time.
+
+      **Working:** 63 × 5/18 = 17.5 m/s. Time = 350 ÷ 17.5 = 20 seconds. **Time:** 25 seconds.
+
+      ### Example 2: average speed
+
+      A person goes out at 24 km/h and returns at 40 km/h. Find the average speed.
+
+      **Working:** 2 × 24 × 40 ÷ 64 = 30 km/h. **Time:** 15 seconds.
+
+      ### Example 3: slower than usual
+
+      Walking at 3/4 of the usual speed, a clerk is 20 minutes late. Find the usual time.
+
+      **Working:** the time becomes 4/3, so the extra 1/3 is 20 minutes and the usual time is 60 minutes. **Time:** 15 seconds.
+
+      ### Example 4: boats
+
+      A boat goes 30 km downstream in 2 hours and returns in 3 hours. Find its speed in still water.
+
+      **Working:** speeds are 15 and 10, so b = 12.5 km/h and the stream is 2.5 km/h. **Time:** 20 seconds.
+
+      ### Example 5: chase
+
+      A thief has a 300 m start and runs at 8 km/h. A constable follows at 10 km/h. When is he caught?
+
+      **Working:** gap 0.3 km ÷ 2 km/h = 0.15 h = 9 minutes. **Time:** 20 seconds.
+
+      ### Example 6: stoppages
+
+      A bus averages 60 km/h without stops and 45 km/h with stops. For how long does it stop in an hour?
+
+      **Working:** it loses 15 km each hour, which takes 15/60 hour = 15 minutes at full speed. **Time:** 15 seconds.
+
+      ## Common traps
+
+      - Averaging 40 and 60 to get 50 for a return journey. The answer is 48.
+      - Leaving out the train's own length at a platform.
+      - Multiplying by 18/5 when going from km/h to m/s.
+      - In stoppage questions, dividing by the slower speed.
+
+      ## How it is asked
+
+      The stories vary, but each needs one distance and one speed. Trains, boats and "late by some minutes" are the usual settings; circular tracks and races are the harder ones.
+
+      ## Quick revision
+
+      - km/h to m/s: × 5/18.
+      - Same distance: speed ratio a : b gives time ratio b : a.
+      - Equal distances: average speed 2xy/(x + y).
+      - Opposite directions add, same direction subtract.
+      - Still water: half the sum. Stream: half the difference.
+      - Speed k times gives time 1/k times.
+      - Stop per hour = drop in speed ÷ full speed.
+      - Meeting at the start: LCM of lap times.
+
+      ## Exam tip
+
+      > **Exam tip:** In km/h with minutes, use km per minute. 60 km/h is 1 km a minute, 45 is 3/4, and 90 is 1.5.
+
+  - topic_id: fd21d2f3-1aa9-7edf-83ec-9fdef71408b8
+    title: "Time and Work"
+    reading_minutes: 7
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 8 Mathematics, chapter on direct and inverse proportions"
+    body: |
+      # Time and Work
+
+      ## What this topic covers
+
+      This topic asks how long people or pipes take to finish a job, alone or together. It covers daily rates, groups of men and women, people who leave early, alternate days, wages, food supplies, and pipes and cisterns. It maps to the "Time and Work" line of the SSC CGL quantitative syllabus.
+
+      ## Core ideas
+
+      ### Rates add, days do not
+
+      A person who finishes a job in 12 days does 1/12 of it each day. If another does 1/15 a day, together they do 1/12 + 1/15 = 9/60 = 3/20 a day and take 20/3 days.
+
+      ### The LCM method
+
+      Avoid fractions by choosing the size of the job. Let the job be the LCM of the days. For 12 and 15 days the job is 60 units. The daily outputs are 5 and 4 units, 9 in all, and 60 ÷ 9 = 6 2/3 days.
+
+      Every later step becomes whole-number arithmetic: units done, units left, units per day.
+
+      ### Efficiency
+
+      Efficiency is work per day. It is in inverse ratio to time. If A is twice as efficient as B, A takes half the time. If A is 25% more efficient, the efficiency ratio is 5 : 4 and the time ratio is 4 : 5.
+
+      ### Many workers
+
+      For a team of equal workers, M × D × H ÷ W stays constant. M is the number of workers, D the days, H the hours a day and W the amount of work.
+
+      When men and women work together, change all to one kind. If 4 men do as much as 6 women, one man equals 1.5 women.
+
+      ### Food supplies
+
+      Provisions work like a job measured in person-days. If the group changes after some days, find the person-days left and divide by the new number of people.
+
+      ### Wages
+
+      Wages are shared in the ratio of work done, not days worked. When all work for the same number of days, that is the ratio of their efficiencies.
+
+      ### Pipes
+
+      A filling pipe does positive work and an emptying pipe or leak does negative work. Use the LCM method with signs.
+
+      ## Table: setting up
+
+      | Statement | Write |
+      |---|---|
+      | A takes 18 days | A does 1/18 a day |
+      | A leaves 3 days before the end | The others work alone for the last 3 days |
+      | A and B on alternate days | Count the work of a two-day cycle |
+      | Tank fills in 6 h, with a leak in 8 h | Leak = 1/6 − 1/8 |
+      | 5 men or 8 women | 5m = 8w |
+
+      ## A method you can follow
+
+      1. Take the LCM of the given times as the total work.
+      2. Write each person's units a day, with a minus sign for a leak.
+      3. Follow the story stage by stage, subtracting units done.
+      4. Divide what is left by the current rate.
+
+      ## Worked examples
+
+      ### Example 1: two workers
+
+      A takes 10 days and B takes 15. How long together?
+
+      **Working:** 30 units; 3 + 2 = 5 a day; 6 days. **Time:** 10 seconds.
+
+      ### Example 2: one leaves
+
+      A can do a job in 12 days and B in 18. They work together for 4 days and then B leaves. How long does A need to finish?
+
+      **Working:** 36 units, rates 3 and 2. After 4 days, 20 are done and 16 are left. A needs 16/3 = 5 1/3 days. **Time:** 30 seconds.
+
+      ### Example 3: alternate days
+
+      A takes 6 days and B takes 8. They work on alternate days, A first. When does the job end?
+
+      **Working:** 24 units, rates 4 and 3, so 7 in two days. After 6 days 21 units are done. A does the last 3 in 3/4 of a day. Total 6 3/4 days. **Time:** 35 seconds.
+
+      ### Example 4: team size
+
+      18 workers finish a job in 20 days. How many finish it in 15 days?
+
+      **Working:** 18 × 20 ÷ 15 = 24. **Time:** 10 seconds.
+
+      ### Example 5: provisions
+
+      A camp has food for 60 people for 30 days. After 6 days 12 more people arrive. How long will the food last from then?
+
+      **Working:** left: 60 × 24 = 1,440 person-days. Now 72 people, so 20 days. **Time:** 25 seconds.
+
+      ### Example 6: pipes
+
+      One pipe fills a tank in 5 hours and another empties it in 20 hours. With both open, when does it fill?
+
+      **Working:** 20 units; +4 − 1 = 3 an hour; 6 hours 40 minutes. **Time:** 20 seconds.
+
+      ## Common traps
+
+      - Adding or averaging days. Two people together always take less time than the faster one alone.
+      - Treating "A is 60% more efficient" as "A takes 60% less time".
+      - Splitting wages by days when workers have different speeds.
+      - In provision questions, using the original number of days instead of the days left.
+
+      ## How it is asked
+
+      Short questions give two or three times and ask for the combined time. Longer ones add a stage: someone leaves, someone joins, or the days alternate.
+
+      ## Quick revision
+
+      - Rate = 1 ÷ time.
+      - Two workers together: ab/(a + b) days.
+      - Efficiency ratio is the inverse of time ratio.
+      - M × D × H/W is constant.
+      - Leak time: ab/(b − a), where a is the time without the leak and b with it.
+      - Wages follow work done.
+      - Alternate days: count full cycles, then look at the remainder.
+      - Order matters on alternate days when a part-day is left.
+
+      ## Exam tip
+
+      > **Exam tip:** The combined time is less than the smallest single time. This check removes at least one option in many questions.

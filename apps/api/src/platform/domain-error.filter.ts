@@ -2,6 +2,7 @@ import { type ArgumentsHost, Catch, type ExceptionFilter, HttpException, Logger 
 import type { FastifyReply, FastifyRequest } from "fastify";
 import { ERROR_CODES, type ErrorCode, type ErrorEnvelope } from "@heymey/contracts";
 import { DomainError } from "@heymey/domain/shared";
+import { reportError } from "./error-report.js";
 
 const STATUS: Partial<Record<ErrorCode, number>> = {
   VALIDATION_FAILED: 400,
@@ -249,6 +250,7 @@ export class DomainErrorFilter implements ExceptionFilter {
       // Database errors can echo values (emails, codes): redact before logging (SEC-L5).
       const raw = exception instanceof Error ? (exception.stack ?? exception.message) : String(exception);
       this.log.error({ requestId: req.id, err: redactForLog(raw) });
+      void reportError(exception, { requestId: String(req.id), method: req.method, route: req.routeOptions?.url ?? "unknown" });
       status = 500;
       code = "INTERNAL_ERROR";
       details = { requestId: String(req.id) };

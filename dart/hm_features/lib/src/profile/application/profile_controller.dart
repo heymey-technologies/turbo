@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hm_core/hm_core.dart';
@@ -215,6 +217,8 @@ class SaveProgressController extends Notifier<SaveProgressState> {
         merged: progress != 'not_merged',
       );
       ref.invalidate(meProvider);
+      // The session may belong to another account now, so this phone's push token moves to it.
+      unawaited(ref.read(pushRegistrarProvider).registerIfAvailable());
       // The guest kept the invite code until now; the account exists with an email, so claim it once.
       // It never throws and keeps the code when the network fails, so it cannot break saving progress.
       await claimPendingInviteCode(

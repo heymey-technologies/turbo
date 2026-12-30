@@ -249,7 +249,7 @@ final routerProvider = Provider<GoRouter>((ref) {
                           onOpenInvite: () => context.push('/invite'),
                           onOpenLeaderboard: () => context.push('/leaderboard'),
                           onOpenReadiness: () => context.push('/readiness'),
-                          onOpenAlerts: () => context.push('/alerts'),
+                          onOpenAlerts: () => context.go('/alerts'),
                           onOpenProfile: () => context.push('/profile'),
                           onOpenFocus: () => context.push('/focus'),
                           onOpenPapers: () => context.push('/papers'),
@@ -325,7 +325,7 @@ final routerProvider = Provider<GoRouter>((ref) {
             child: ProfileTab(
               onOpenReadiness: () => context.push('/readiness'),
               onOpenReports: () => context.push('/reports'),
-              onOpenAlerts: () => context.push('/alerts'),
+              onOpenAlerts: () => context.go('/alerts'),
               onOpenAlertSettings: () => context.push('/alert-settings'),
               onReplayStory: () => context.push('/story'),
               onOpenLeaderboard: () => context.push('/leaderboard'),

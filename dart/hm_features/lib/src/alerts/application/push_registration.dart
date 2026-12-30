@@ -3,15 +3,34 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hm_core/hm_core.dart';
 
 import 'alerts_controller.dart' show alertsRepositoryProvider;
+import 'push_messages.dart';
 
-/// Where the phone's push token comes from (FCM / APNs). Firebase is not set up yet, so the app uses
-/// [NoopPushTokenSource] and never registers a token (U-notifications invariant 9, senderMode `log_only`).
+/// Push on this phone: its token, and the messages that arrive. The app plugs in Firebase when the build carries
+/// Firebase values (apps/mobile, `firebase_push.dart`); every other build uses [NoopPushTokenSource].
 abstract interface class PushTokenSource {
   /// `android` or `ios` (contract `RegisterPushTokenBody.platform`).
   String get platform;
 
-  /// The current token, or null when push is not available.
+  /// Whether this build can receive pushes at all.
+  bool get available;
+
+  /// The current token, or null when push is not available or the phone does not allow notifications.
   Future<String?> token();
+
+  /// New tokens, when the phone replaces the old one.
+  Stream<String> get refreshes;
+
+  /// Throws this phone's token away, so nothing meant for the last account reaches it. Never throws.
+  Future<void> forget();
+
+  /// The push whose tap started the app, once.
+  Future<PushMessage?> takeLaunchMessage();
+
+  /// Pushes tapped while the app was running in the background.
+  Stream<PushMessage> get opened;
+
+  /// Pushes that arrive while the app is open. The phone shows nothing for these.
+  Stream<PushMessage> get foreground;
 }
 
 class NoopPushTokenSource implements PushTokenSource {
@@ -22,7 +41,25 @@ class NoopPushTokenSource implements PushTokenSource {
       defaultTargetPlatform == TargetPlatform.iOS ? 'ios' : 'android';
 
   @override
+  bool get available => false;
+
+  @override
   Future<String?> token() async => null;
+
+  @override
+  Stream<String> get refreshes => const Stream.empty();
+
+  @override
+  Future<void> forget() async {}
+
+  @override
+  Future<PushMessage?> takeLaunchMessage() async => null;
+
+  @override
+  Stream<PushMessage> get opened => const Stream.empty();
+
+  @override
+  Stream<PushMessage> get foreground => const Stream.empty();
 }
 
 final pushTokenSourceProvider = Provider<PushTokenSource>(
@@ -47,15 +84,24 @@ class PushRegistrar {
   /// Returns true when a token was sent. Never throws: push is optional.
   Future<bool> registerIfAvailable() async {
     try {
-      final source = _ref.read(pushTokenSourceProvider);
-      final token = await source.token();
-      if (token == null || token.isEmpty) return false;
+      return await register(
+        await _ref.read(pushTokenSourceProvider).token() ?? '',
+      );
+    } on Object {
+      return false;
+    }
+  }
+
+  /// Sends [token] to the server for the signed-in account. Returns true when it was sent; never throws.
+  Future<bool> register(String token) async {
+    if (token.isEmpty) return false;
+    try {
       final deviceId = await _ref.read(deviceIdStoreProvider).deviceId();
       await _ref
           .read(alertsRepositoryProvider)
           .registerPushToken(
             deviceId: deviceId,
-            platform: source.platform,
+            platform: _ref.read(pushTokenSourceProvider).platform,
             token: token,
           );
       return true;

@@ -378,6 +378,25 @@ CREATE TABLE IF NOT EXISTS "ExamAlertDraft" (
     CONSTRAINT "ExamAlertDraft_pkey" PRIMARY KEY ("id")
 );
 
+CREATE TABLE IF NOT EXISTS "CurrentAffairsCard" (
+    "id" UUID NOT NULL,
+    "title" TEXT NOT NULL,
+    "summary" TEXT NOT NULL,
+    "sourceName" TEXT NOT NULL,
+    "sourceUrl" TEXT NOT NULL,
+    "eventDate" DATE NOT NULL,
+    "category" TEXT NOT NULL,
+    "examCodes" TEXT[] DEFAULT ARRAY[]::TEXT[],
+    "status" TEXT NOT NULL DEFAULT 'draft',
+    "createdBy" UUID NOT NULL,
+    "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    "updatedAt" TIMESTAMP(3) NOT NULL,
+    "publishedBy" UUID,
+    "publishedAt" TIMESTAMP(3),
+
+    CONSTRAINT "CurrentAffairsCard_pkey" PRIMARY KEY ("id")
+);
+
 CREATE TABLE IF NOT EXISTS "Subject" (
     "id" UUID NOT NULL,
     "code" TEXT NOT NULL,
@@ -460,6 +479,7 @@ CREATE UNIQUE INDEX IF NOT EXISTS "ExamWatchChange_watchUuid_changeId_key" ON "E
 CREATE UNIQUE INDEX IF NOT EXISTS "ExamAlert_changeId_key" ON "ExamAlert"("changeId");
 CREATE INDEX IF NOT EXISTS "ExamAlert_examId_publishedAt_idx" ON "ExamAlert"("examId", "publishedAt");
 CREATE INDEX IF NOT EXISTS "ExamAlertDraft_status_createdAt_idx" ON "ExamAlertDraft"("status", "createdAt");
+CREATE INDEX IF NOT EXISTS "CurrentAffairsCard_status_eventDate_id_idx" ON "CurrentAffairsCard"("status", "eventDate", "id");
 CREATE UNIQUE INDEX IF NOT EXISTS "Subject_code_key" ON "Subject"("code");
 CREATE UNIQUE INDEX IF NOT EXISTS "Topic_code_key" ON "Topic"("code");
 CREATE INDEX IF NOT EXISTS "Topic_subjectId_order_idx" ON "Topic"("subjectId", "order");
@@ -508,6 +528,6 @@ EXCEPTION WHEN duplicate_object THEN NULL; END $$;
 COMMIT;
 
 -- Verify: missing must be 0.
-SELECT '003_tracks_content' AS file, 26 AS expected_tables,
-  26 - count(to_regclass(format('public.%I', t))) AS missing
-FROM unnest(ARRAY['Lesson', 'Source', 'Question', 'QuestionVersion', 'Correction', 'QuestionReport', 'ContentPack', 'PastPaper', 'PaperQuestionDraft', 'Exam', 'EligibilityRule', 'UserExamChoice', 'ExamFamily', 'ExamStage', 'Paper', 'MarkingScheme', 'PaperSection', 'ExamAttemptCycle', 'ExamWatchChange', 'ExamAlert', 'ExamAlertDraft', 'Subject', 'Topic', 'TopicExamTag', 'TextbookRef', 'GlossaryTerm']::text[]) AS t;
+SELECT '003_tracks_content' AS file, 27 AS expected_tables,
+  27 - count(to_regclass(format('public.%I', t))) AS missing
+FROM unnest(ARRAY['Lesson', 'Source', 'Question', 'QuestionVersion', 'Correction', 'QuestionReport', 'ContentPack', 'PastPaper', 'PaperQuestionDraft', 'Exam', 'EligibilityRule', 'UserExamChoice', 'ExamFamily', 'ExamStage', 'Paper', 'MarkingScheme', 'PaperSection', 'ExamAttemptCycle', 'ExamWatchChange', 'ExamAlert', 'ExamAlertDraft', 'CurrentAffairsCard', 'Subject', 'Topic', 'TopicExamTag', 'TextbookRef', 'GlossaryTerm']::text[]) AS t;

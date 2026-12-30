@@ -422,6 +422,14 @@ class ApiClient {
           return CreateSquadBody.fromJson(value);
         case 'CreateSubscriptionBody':
           return CreateSubscriptionBody.fromJson(value);
+        case 'CurrentAffairsCard':
+          return CurrentAffairsCard.fromJson(value);
+        case 'CurrentAffairsCategory':
+          return CurrentAffairsCategoryTypeTransformer().decode(value);
+        case 'CurrentAffairsPage':
+          return CurrentAffairsPage.fromJson(value);
+        case 'CurrentAffairsStatus':
+          return CurrentAffairsStatusTypeTransformer().decode(value);
         case 'CurrentFocus':
           return CurrentFocus.fromJson(value);
         case 'DailySpinResult':
@@ -458,6 +466,10 @@ class ApiClient {
           return DeskCosmeticItem.fromJson(value);
         case 'DeskCosmeticPage':
           return DeskCosmeticPage.fromJson(value);
+        case 'DeskCurrentAffairsCard':
+          return DeskCurrentAffairsCard.fromJson(value);
+        case 'DeskCurrentAffairsPage':
+          return DeskCurrentAffairsPage.fromJson(value);
         case 'DeskDistractingApp':
           return DeskDistractingApp.fromJson(value);
         case 'DeskDistractingAppList':
@@ -1370,6 +1382,8 @@ class ApiClient {
           return ProfileAnswers.fromJson(value);
         case 'PublicProfile':
           return PublicProfile.fromJson(value);
+        case 'PublishCurrentAffairsBody':
+          return PublishCurrentAffairsBody.fromJson(value);
         case 'PurchaseView':
           return PurchaseView.fromJson(value);
         case 'PurchaseViewRefund':
@@ -1554,6 +1568,8 @@ class ApiClient {
           return RotateInviteBody.fromJson(value);
         case 'SaveCosmeticBody':
           return SaveCosmeticBody.fromJson(value);
+        case 'SaveCurrentAffairsBody':
+          return SaveCurrentAffairsBody.fromJson(value);
         case 'SaveDistractingAppBody':
           return SaveDistractingAppBody.fromJson(value);
         case 'SaveLessonBody':

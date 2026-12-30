@@ -19,6 +19,8 @@
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
     <uses-feature android:name="android.hardware.microphone" android:required="false"/>
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" tools:node="remove"/>
+    <!-- HeyMey never uses the advertising id, whatever a library asks for. -->
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" tools:node="remove"/>
     <uses-feature android:name="android.hardware.camera.any" android:required="false"/>
     <application
         android:label="HeyMey"
@@ -69,6 +71,33 @@
         </provider>
         <!-- Release 2.3: the daily study reminder at the time the learner chose. Not exported. -->
         <receiver android:name=".ReminderReceiver" android:exported="false"/>
+        <!-- Pushes that carry only a template key (exam news, Sunday Report, new follower): this writes the words and
+             shows the notification while the app is closed. Only Google Play services can send to it. Never called
+             in a build without Firebase values, because such a build has no push token. -->
+        <receiver
+            android:name=".PushReceiver"
+            android:exported="true"
+            android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <!-- Measures app start for performance tracing, which HeyMey does not use. -->
+        <provider
+            android:name="io.sentry.android.core.SentryPerformanceProvider"
+            android:authorities="${applicationId}.SentryPerformanceProvider"
+            tools:node="remove"/>
+        <!-- The app asks for a push token itself, after sign-in and permission; never on first start. -->
+        <meta-data
+            android:name="firebase_messaging_auto_init_enabled"
+            android:value="false"/>
+        <meta-data
+            android:name="delivery_metrics_exported_to_big_query_enabled"
+            android:value="false"/>
+        <!-- Pushes that carry their own words are drawn by Firebase in this channel (PushReceiver.createChannel). -->
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="alerts"/>
         <!-- Don't delete the meta-data below.
              This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
         <meta-data

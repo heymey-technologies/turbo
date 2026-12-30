@@ -68,7 +68,7 @@ comes from the server, which is the point.
 ## 4. Placeholder data (do not report as bugs)
 
 - Exam patterns, mocks and questions are **SEED** placeholders marked "verify". They are not real exam facts.
-- Push notifications are only logged; Firebase and APNs are not set up yet.
+- Push notifications reach Android only, and only in builds with the `FIREBASE_*` values (`docs/DEPLOYMENT_SECRETS.md`).
 - Pro features show as locked and there is no buy button. Billing comes in Phase 3.
 
 ## 5. Reporting a bug

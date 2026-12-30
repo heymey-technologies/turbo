@@ -14,12 +14,14 @@ Exams, notifications, eligibility rules, vacancies, cutoffs.
 - EligibilityRule
 - Vacancy
 - Cutoff
+- CurrentAffairsCard
 
 ## Responsibilities
 - Eligibility engine (age relaxations, qualification, community, PSTM)
 - exam pages
 - Exam Alerts source data (human-checked)
 - changedetection webhook intake
+- Current affairs cards (staff-written, published by a reviewer)
 
 ## May depend on (public `index.ts` only)
 - `syllabus`

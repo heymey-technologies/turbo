@@ -990,14 +990,14 @@ questions:
   - id: 5e350000-0010-4000-8000-000000000092
     topic_id: c4fc19c6-c326-7757-848d-2cc040c6f123
     difficulty: 1
-    stem: "MGNREGA guarantees up to how many days of wage employment a year to a rural household that asks for it?"
+    stem: "As enacted in 2005, MGNREGA guaranteed up to how many days of wage employment a year to a rural household that asks for it?"
     options:
       - { id: a, text: "50 days" }
       - { id: b, text: "100 days" }
       - { id: c, text: "150 days" }
       - { id: d, text: "200 days" }
     correct: b
-    explanation: "The Act provides at least 100 days of unskilled manual work per household in a financial year."
+    explanation: "The 2005 Act promised 100 days of unskilled manual work per rural household in a financial year. Parliament passed a new rural employment law in December 2025, so read the question for the Act it names."
   - id: 5e350000-0010-4000-8000-000000000093
     topic_id: c4fc19c6-c326-7757-848d-2cc040c6f123
     difficulty: 1
@@ -2042,7 +2042,7 @@ questions:
       - { id: c, text: "Either p or q; not p; therefore q" }
       - { id: d, text: "If p then q; p; therefore q" }
     correct: d
-    explanation: "Modus ponens affirms the antecedent to conclude the consequent; the first option is modus tollens."
+    explanation: "Modus ponens affirms the antecedent to conclude the consequent; denying the consequent to deny the antecedent is modus tollens."
   - id: 5e350000-0010-4000-8000-000000000188
     topic_id: bc903d6c-7269-7fca-8d64-980fc50891f3
     difficulty: 3

@@ -157,3 +157,15 @@ export function createTracksDesk(deps: { prisma: PrismaClient; audit: tracksDesk
   const d: tracksDesk.TracksDeskDeps = { store: new PrismaTracksDeskStore(deps.prisma), audit: deps.audit, now: deps.now ?? (() => new Date()) };
   return { list: () => tracksDesk.listTracks(d), update: (a, c, p) => tracksDesk.updateTrack(d, a, c, p) };
 }
+
+// ---- Current affairs cards: written by staff from official pages, published by a reviewer.
+import { currentAffairs, type CurrentAffairsApi, type CurrentAffairsStore } from "./application/current-affairs.js";
+import { PrismaCurrentAffairsStore } from "./infrastructure/prisma-current-affairs-store.js";
+export type { CardRow, CurrentAffairsApi, CurrentAffairsStore } from "./application/current-affairs.js";
+export { canPublishCurrentAffairs, canWriteCurrentAffairs, isOfficialSource } from "./application/current-affairs.js";
+
+export function createCurrentAffairs(
+  deps: ({ prisma: PrismaClient } | { store: CurrentAffairsStore }) & { audit: Pick<AuditApi, "recordIn">; clock: Clock; /** Keep each learner page in this process that long. */ cacheMs: number },
+): CurrentAffairsApi {
+  return currentAffairs({ store: "store" in deps ? deps.store : new PrismaCurrentAffairsStore(deps.prisma), audit: deps.audit, clock: deps.clock, cacheMs: deps.cacheMs });
+}

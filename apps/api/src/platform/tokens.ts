@@ -42,6 +42,7 @@ export const AUDIT_READER = Symbol("AUDIT_READER"); // BOLT-0130
 export const EMAIL_USAGE = Symbol("EMAIL_USAGE"); // Desk Email and OTP usage (ADMIN)
 export const NOTIFICATIONS_API = Symbol("NOTIFICATIONS_API"); // BOLT-0014
 export const EXAM_ALERTS_API = Symbol("EXAM_ALERTS_API"); // BOLT-0014
+export const CURRENT_AFFAIRS_API = Symbol("CURRENT_AFFAIRS_API"); // staff-written current affairs cards
 export const EXAM_HALL_API = Symbol("EXAM_HALL_API"); // BOLT-0011
 export const EXAM_CATALOGUE_API = Symbol("EXAM_CATALOGUE_API"); // BOLT-0011
 export const MASTERY_API = Symbol("MASTERY_API"); // BOLT-0009

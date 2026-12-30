@@ -45,7 +45,7 @@ Dates are no longer fixed; the founder sets them. Work follows the phases in the
 | Email | Brevo from `notifications@heymey.app` (300/day) → Gmail SMTP `heymeyapp@gmail.com` (500/day) → other providers when quotas run out | SPF, DKIM and DMARC on heymey.app. |
 | Push | Firebase Cloud Messaging | APNs when iOS ships. |
 | AI | `packages/ai-gateway` only: OpenRouter and Gemini, free models first | Budgets, fallbacks, no personal data in prompts, log costs. |
-| Payments | Razorpay (account of HeyMey Technologies; **test mode** now) | Orders for one-time payments, Subscriptions for Pro; the webhook is the source of truth. Keys `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET`: test keys in the git-ignored root `.env` (local) and Vercel staging, live keys only in Vercel production. The secret never reaches the app. Flag `billing.live=false` until the founder switches to live keys. Play Store build's billing approach is a founder decision. |
+| Payments | Razorpay (account of HeyMey Technologies; **LIVE** since December 2026, with real paying customers) | Orders for one-time payments, Subscriptions for Pro; the webhook is the source of truth. Keys `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET`: test keys in the git-ignored root `.env` (local) and Vercel staging, live keys only in Vercel production (`BILLING_LIVE=true`). The secret never reaches the app. Every change to billing code can touch real money: it needs tests, a Kanakku review and the founder's yes. Play Store build's billing approach is a founder decision. |
 | Observability | Sentry (Flutter + NestJS), PostHog (after consent), Vercel logs, UptimeRobot | Strip personal data from events. |
 | CI/CD | GitHub Actions → Vercel; `prisma migrate deploy`; APK build; daily papers job | Production deploys only from `main` after CI is green. |
 
@@ -54,8 +54,7 @@ Free-tier facts every agent must respect:
   founder removed the backup project and its jobs (D-2026-12-29-02). So a lost row cannot be restored: every data change needs
   a tested script that keeps the old rows and has an undo.
 - Free tiers only until real revenue.
-- Vercel Hobby is for **non-commercial** use. Before the first real payment or paid promotion, the founder moves the team
-  to Pro. Flag this in the release checklist; do not decide it yourself.
+- Vercel is on the **Pro** plan (D-2026-12-30-01), so commercial use is fine. Supabase is still Free: keep traffic and storage low.
 - Move `infra/` Docker files to `infra/legacy-docker/` with a README. Do not delete git history. Local development runs
   `pnpm dev` against the **staging** Supabase project.
 
@@ -145,8 +144,8 @@ in bulk afterwards in Desk (Automation log, with bulk undo). A question with no 
 UPSC Mains and other descriptive papers are shown read-only as question papers, never as phone mocks.
 Learners see only official PYQs; other material is a reference for original, reviewed questions only, never copied
 and never with watermarks removed (D-2026-12-02-03, `docs/content/MOCKS_AND_PYQ_POLICY.md`).
-**Priority exams for testers:** CA, CS, TNPSC, UPSC, TET, TRB. **Free tiers only** until revenue (Vercel Hobby, Supabase
-Free, Render free with ~50 s cold start): design jobs to be chunked, idempotent and cold-start tolerant.
+**Priority exams for testers:** CA, CS, TNPSC, UPSC, TET, TRB. Vercel is on Pro; everything else stays
+on free tiers (Supabase Free, Cloudinary free): design jobs to be chunked, idempotent and cold-start tolerant.
 **Release flow:** everything lands in `dev`; `main` is merged only after the founder has set env vars and run SQL.
 The Android app must stay Play Store ready (see `docs/playstore/`).
 
@@ -258,7 +257,7 @@ Details per area: `docs/r30/chat.md`, `feed.md`, `learn.md`, `ops.md`.
 - **Ops:** official syllabus data for more exams (see `content/syllabus/MISSING.md` for what is still missing), the
   Content coverage screen in Desk, and AI cleanup and dedupe of scraped questions through `packages/ai-gateway`
   (`AI_MODEL_PRIMARY`, `AI_MODEL_FALLBACKS`, `AI_DAILY_TOKEN_BUDGET`; cheap models first).
-- **Payments:** Razorpay test keys must be one matching pair from a single key generation. Regenerating a key kills the
+- **Payments:** Razorpay keys must be one matching pair from a single key generation, in the same mode (live in production). Regenerating a key kills the
   old pair; update Vercel and redeploy. Never turn on the Razorpay IP whitelist: Vercel has no fixed outbound IP.
 - **Release hygiene:** SQL files `041`-`051` are run by hand in Supabase, then `012` again. The Android release build
   can fail on a Gradle download; rerun the failed job before investigating.

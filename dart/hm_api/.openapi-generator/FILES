@@ -130,6 +130,10 @@ doc/CreateRoomBody.md
 doc/CreateSeatPlanBody.md
 doc/CreateSquadBody.md
 doc/CreateSubscriptionBody.md
+doc/CurrentAffairsCard.md
+doc/CurrentAffairsCategory.md
+doc/CurrentAffairsPage.md
+doc/CurrentAffairsStatus.md
 doc/CurrentFocus.md
 doc/DailySpinResult.md
 doc/DailySpinState.md
@@ -149,6 +153,8 @@ doc/DeskChanges.md
 doc/DeskChangesItemsInner.md
 doc/DeskCosmeticItem.md
 doc/DeskCosmeticPage.md
+doc/DeskCurrentAffairsCard.md
+doc/DeskCurrentAffairsPage.md
 doc/DeskDistractingApp.md
 doc/DeskDistractingAppList.md
 doc/DeskFeedBulkBody.md
@@ -623,6 +629,7 @@ doc/ProductList.md
 doc/ProductPromo.md
 doc/ProfileAnswers.md
 doc/PublicProfile.md
+doc/PublishCurrentAffairsBody.md
 doc/PurchaseView.md
 doc/PurchaseViewRefund.md
 doc/PushTokenAck.md
@@ -719,6 +726,7 @@ doc/RoomState.md
 doc/RoomsApi.md
 doc/RotateInviteBody.md
 doc/SaveCosmeticBody.md
+doc/SaveCurrentAffairsBody.md
 doc/SaveDistractingAppBody.md
 doc/SaveLessonBody.md
 doc/SaveMockAnswersBody.md
@@ -1048,6 +1056,10 @@ lib/model/create_room_body.dart
 lib/model/create_seat_plan_body.dart
 lib/model/create_squad_body.dart
 lib/model/create_subscription_body.dart
+lib/model/current_affairs_card.dart
+lib/model/current_affairs_category.dart
+lib/model/current_affairs_page.dart
+lib/model/current_affairs_status.dart
 lib/model/current_focus.dart
 lib/model/daily_spin_result.dart
 lib/model/daily_spin_state.dart
@@ -1066,6 +1078,8 @@ lib/model/desk_changes.dart
 lib/model/desk_changes_items_inner.dart
 lib/model/desk_cosmetic_item.dart
 lib/model/desk_cosmetic_page.dart
+lib/model/desk_current_affairs_card.dart
+lib/model/desk_current_affairs_page.dart
 lib/model/desk_distracting_app.dart
 lib/model/desk_distracting_app_list.dart
 lib/model/desk_feed_bulk_body.dart
@@ -1522,6 +1536,7 @@ lib/model/product_list.dart
 lib/model/product_promo.dart
 lib/model/profile_answers.dart
 lib/model/public_profile.dart
+lib/model/publish_current_affairs_body.dart
 lib/model/purchase_view.dart
 lib/model/purchase_view_refund.dart
 lib/model/push_token_ack.dart
@@ -1614,6 +1629,7 @@ lib/model/room_signal_list.dart
 lib/model/room_state.dart
 lib/model/rotate_invite_body.dart
 lib/model/save_cosmetic_body.dart
+lib/model/save_current_affairs_body.dart
 lib/model/save_distracting_app_body.dart
 lib/model/save_lesson_body.dart
 lib/model/save_mock_answers_body.dart
@@ -1897,6 +1913,10 @@ test/create_room_body_test.dart
 test/create_seat_plan_body_test.dart
 test/create_squad_body_test.dart
 test/create_subscription_body_test.dart
+test/current_affairs_card_test.dart
+test/current_affairs_category_test.dart
+test/current_affairs_page_test.dart
+test/current_affairs_status_test.dart
 test/current_focus_test.dart
 test/daily_spin_result_test.dart
 test/daily_spin_state_test.dart
@@ -1916,6 +1936,8 @@ test/desk_changes_items_inner_test.dart
 test/desk_changes_test.dart
 test/desk_cosmetic_item_test.dart
 test/desk_cosmetic_page_test.dart
+test/desk_current_affairs_card_test.dart
+test/desk_current_affairs_page_test.dart
 test/desk_distracting_app_list_test.dart
 test/desk_distracting_app_test.dart
 test/desk_feed_bulk_body_test.dart
@@ -2390,6 +2412,7 @@ test/product_promo_test.dart
 test/product_test.dart
 test/profile_answers_test.dart
 test/public_profile_test.dart
+test/publish_current_affairs_body_test.dart
 test/purchase_view_refund_test.dart
 test/purchase_view_test.dart
 test/push_token_ack_test.dart
@@ -2486,6 +2509,7 @@ test/room_test.dart
 test/rooms_api_test.dart
 test/rotate_invite_body_test.dart
 test/save_cosmetic_body_test.dart
+test/save_current_affairs_body_test.dart
 test/save_distracting_app_body_test.dart
 test/save_lesson_body_test.dart
 test/save_mock_answers_body_answers_inner_test.dart

@@ -1,0 +1,554 @@
+# SSC CGL Tier 2, Paper 2 Statistics lessons, part 1: data collection and presentation, central tendency, dispersion, moments.
+# Written to the focus-exam lesson standard (docs/content/FOCUS_EXAMS.md) for aptitude topics. Drafted by Ezhuthu; review by Thirutham.
+review_status: in_review
+source_citation: "HeyMey original lesson written to the focus-exam lesson standard against the SSC CGL 2025 notice syllabus and the government sources in each lesson's references. In review, not yet verified."
+lessons:
+
+  - topic_id: ecafe14a-6da9-70d4-898b-ea86ba0f04e7
+    title: "Collection, Classification and Presentation of Statistical Data"
+    reading_minutes: 8
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-II 13.11, Paper II Statistics), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 11 Statistics for Economics, chapters on collection, organisation and presentation of data"
+    body: |
+      # Collection, Classification and Presentation of Statistical Data
+
+      ## What this topic covers
+
+      This is Topic 1 of the Statistics paper in SSC CGL Tier 2. It covers primary and secondary data, methods of collecting data, tables, graphs and charts, frequency distributions and diagrams. The ideas are simple, but the terms have exact meanings, and questions test those meanings.
+
+      ## Core ideas
+
+      ### Primary and secondary data
+
+      **Primary data** are collected first-hand by the investigator for the purpose in view. **Secondary data** were collected earlier by someone else, often for another purpose. The same figures can be primary for one user and secondary for another: census figures are primary for the census office and secondary for a student who uses them.
+
+      Before using secondary data, check who collected them, when, for what purpose, with what definitions and with what coverage.
+
+      ### Methods of collecting primary data
+
+      - **Direct personal interview:** the investigator meets the informant. Accurate, but slow and costly.
+      - **Indirect oral interview:** a third person who knows the facts is asked. Used when informants are unwilling.
+      - **Information from local correspondents:** quick and cheap, with uneven quality.
+      - **Mailed questionnaire:** informants fill in the form themselves. It reaches a wide area cheaply, but needs literate and willing informants, and many forms do not come back.
+      - **Schedule filled by enumerators:** trained workers ask the questions and write the answers. It works even when informants cannot read.
+
+      A **questionnaire** is filled by the informant and a **schedule** by the enumerator.
+
+      ### Classification
+
+      Data are grouped by place (geographical), by time (chronological), by a quality such as sex or literacy (qualitative), or by size (quantitative).
+
+      ### Parts of a table
+
+      A table has a number, a **title**, **captions** (column headings), **stubs** (row headings), a **body**, and where needed a **head note** (units), a footnote and a source note.
+
+      ### Frequency distributions
+
+      - **Exclusive classes** such as 10–20, 20–30: the upper limit is not included in the class.
+      - **Inclusive classes** such as 10–19, 20–29: both limits are included. To make them continuous, find the gap between one upper limit and the next lower limit, and move each limit by half of it: 9.5–19.5, 19.5–29.5.
+      - **Class mark** = (lower + upper limit)/2.
+      - **Class width** = upper boundary − lower boundary.
+      - **Frequency density** = frequency ÷ class width.
+
+      **Sturges' rule** suggests the number of classes: k = 1 + 3.322 log₁₀ N. The width is then about range ÷ k.
+
+      ### Graphs
+
+      A histogram shows a frequency distribution by areas. A frequency polygon joins class marks. An **ogive** is a cumulative frequency curve. The "less than" ogive is drawn at upper limits and rises. The "more than" ogive is drawn at lower limits and falls. They cross at the **median**.
+
+      ## Table: which diagram for which data
+
+      | Data | Suitable diagram |
+      |---|---|
+      | One value for each separate item | Simple bar diagram |
+      | Two or three related values for each item | Multiple bar diagram |
+      | A total and its parts | Sub-divided bar or pie chart |
+      | Continuous frequency distribution | Histogram, frequency polygon |
+      | Positional values such as the median | Ogive |
+      | Values over time | Line graph |
+
+      ## Steps to build a frequency table
+
+      1. Find the largest and smallest values and the range.
+      2. Choose the number of classes and a convenient width.
+      3. Write the classes so that no value fits two of them.
+      4. Tally the values and count.
+      5. Check that the frequencies add to N.
+
+      ## Worked examples
+
+      ### Example 1: number of classes
+
+      Use Sturges' rule for N = 100.
+
+      **Working:** log₁₀ 100 = 2, so k = 1 + 6.644 = 7.644, about 8 classes. **Time:** 20 seconds.
+
+      ### Example 2: true class limits
+
+      The classes are 5–9, 10–14, 15–19. Find the boundaries and width of the second class.
+
+      **Working:** the gap is 1, so the boundaries are 9.5 and 14.5, and the width is 5. **Time:** 15 seconds.
+
+      ### Example 3: from cumulative to simple frequency
+
+      "Less than" cumulative frequencies at 20, 30 and 40 are 12, 31 and 45. Find the frequency of 30–40.
+
+      **Working:** 45 − 31 = 14. **Time:** 10 seconds.
+
+      ### Example 4: frequency density
+
+      Which class is denser: 0–5 with frequency 20, or 5–20 with frequency 45?
+
+      **Working:** 20/5 = 4 and 45/15 = 3. The first is denser. **Time:** 15 seconds.
+
+      ### Example 5: two-way table
+
+      Of 300 workers, 180 are men. 210 workers are skilled, of whom 140 are men. How many women are unskilled?
+
+      **Working:** women = 120, skilled women = 70, so unskilled women = 50. **Time:** 25 seconds.
+
+      ### Example 6: naming the method
+
+      Trained staff visit farms, ask questions and fill in a form. Which method is this?
+
+      **Working:** the enumerator writes the answers, so it is the schedule method, not the questionnaire method. **Time:** 10 seconds.
+
+      ## Common traps
+
+      - Taking 9 as the width of the class 20–29. The true width is 10.
+      - Mixing up captions (columns) and stubs (rows).
+      - Placing the value 20 in the class 10–20 under the exclusive method. It goes into 20–30.
+      - Drawing a histogram with raw frequencies when widths differ.
+
+      ## How it is asked
+
+      Items ask for a definition, the right method or diagram for a situation, a missing table entry, or a small calculation on class limits and cumulative frequencies.
+
+      ## Quick revision
+
+      - Primary: first-hand. Secondary: already collected.
+      - Questionnaire: informant fills. Schedule: enumerator fills.
+      - Caption: column. Stub: row.
+      - Exclusive: upper limit left out.
+      - Ogives cross at the median.
+      - Histogram: area shows frequency.
+      - Sturges: k = 1 + 3.322 log₁₀ N.
+      - Frequency density = frequency ÷ width.
+      - The mode can be found from a histogram; the median from an ogive.
+
+      ## Exam tip
+
+      > **Exam tip:** Look for a gap between classes before any calculation. If there is one, convert to boundaries first.
+
+  - topic_id: 26c5ca43-e899-775a-8779-5e7ca7bf936b
+    title: "Measures of Central Tendency"
+    reading_minutes: 8
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-II 13.11, Paper II Statistics), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 11 Statistics for Economics, chapter on measures of central tendency; Class 10 Mathematics, chapter on statistics"
+      - "IGNOU, course MST-002 Descriptive Statistics, unit on measures of central tendency"
+    body: |
+      # Measures of Central Tendency
+
+      ## What this topic covers
+
+      This is Topic 2 of the Statistics paper: the common measures of central tendency (mean, median and mode) and partition values (quartiles, deciles and percentiles). The geometric and harmonic means are included because they answer questions the ordinary mean cannot.
+
+      ## Core ideas
+
+      ### Arithmetic mean
+
+      For a frequency table, mean = Σfx/Σf, with x the class mark. With an assumed mean A and class width h, mean = A + h × Σfu/Σf, where u = (x − A)/h.
+
+      Two properties matter:
+
+      - The deviations from the mean add to 0.
+      - The sum of **squared** deviations is least when taken from the mean.
+
+      Combined mean of two groups = (n₁x̄₁ + n₂x̄₂)/(n₁ + n₂). Weighted mean = Σwx/Σw.
+
+      ### Median and partition values
+
+      For grouped data, with L the lower boundary, f the frequency and C the cumulative frequency **before** the class:
+
+      Median = L + (N/2 − C)/f × h.
+
+      Replace N/2 by N/4 or 3N/4 for quartiles, by kN/10 for the k-th decile and by kN/100 for the k-th percentile. The class to use is the first whose cumulative frequency reaches that number.
+
+      The sum of **absolute** deviations is least when taken from the median.
+
+      ### Mode
+
+      For grouped data with equal widths, mode = L + (f₁ − f₀)/(2f₁ − f₀ − f₂) × h. Here f₁ is the frequency of the modal class, f₀ of the class before and f₂ of the class after.
+
+      ### Geometric mean
+
+      GM is the n-th root of the product of n positive values. Use it for growth rates and ratios. Convert rates to growth factors first.
+
+      ### Harmonic mean
+
+      HM = n ÷ Σ(1/x). Use it for averages of speeds over equal distances, or prices when equal money is spent.
+
+      ### How they compare
+
+      For positive values that are not all equal, AM > GM > HM. For **two** positive values, GM² = AM × HM. In a moderately skewed distribution, mode is approximately 3 median − 2 mean.
+
+      ## Table: choosing an average
+
+      | Situation | Average |
+      |---|---|
+      | Ordinary data, no extreme values | Arithmetic mean |
+      | Open-ended classes, extreme values | Median |
+      | Most common size (shoes, shirts) | Mode |
+      | Growth rates, index numbers | Geometric mean |
+      | Speeds over equal distances | Harmonic mean |
+
+      ## A method for grouped data
+
+      1. Make the classes continuous.
+      2. Write cumulative frequencies.
+      3. Find N/2 (or the required position) and the class that contains it.
+      4. Take C from the row **above** that class.
+      5. Put the values in the formula, and check that the answer lies inside the class.
+
+      ## Worked examples
+
+      ### Example 1: median
+
+      Classes 0–10, 10–20, 20–30, 30–40 have frequencies 6, 10, 16, 8. Find the median.
+
+      **Working:** N = 40, N/2 = 20, cumulative 6, 16, 32. The class is 20–30. Median = 20 + 4/16 × 10 = 22.5. **Time:** 40 seconds.
+
+      ### Example 2: mode
+
+      In the same table, find the mode.
+
+      **Working:** f₁ = 16, f₀ = 10, f₂ = 8. Mode = 20 + 6/(32 − 18) × 10 = 20 + 4.29 = 24.29. **Time:** 35 seconds.
+
+      ### Example 3: geometric mean
+
+      Find the GM of 2, 4 and 27.
+
+      **Working:** the product is 216 and its cube root is 6. **Time:** 15 seconds.
+
+      ### Example 4: harmonic mean
+
+      Find the HM of 2, 3 and 6.
+
+      **Working:** 1/2 + 1/3 + 1/6 = 1, so HM = 3. **Time:** 15 seconds.
+
+      ### Example 5: combined mean
+
+      A group of 30 has mean 50, and a group of 20 has mean 60. Find the combined mean.
+
+      **Working:** (1,500 + 1,200)/50 = 54. **Time:** 15 seconds.
+
+      ### Example 6: first quartile
+
+      In the table of Example 1, find Q₁.
+
+      **Working:** N/4 = 10, which falls in 10–20 with C = 6. Q₁ = 10 + 4/10 × 10 = 14. **Time:** 30 seconds.
+
+      ## Common traps
+
+      - Using the cumulative frequency of the median class itself as C.
+      - Averaging growth percentages with the arithmetic mean.
+      - Averaging two group means without their sizes.
+      - Using GM² = AM × HM for three or more values. It is exact only for two.
+
+      ## How it is asked
+
+      Expect short grouped tables, properties of the averages, the choice of a suitable average, and problems on combined or corrected means.
+
+      ## Quick revision
+
+      - Σ(x − x̄) = 0.
+      - Least squares: mean. Least absolute deviations: median.
+      - AM ≥ GM ≥ HM for positive values.
+      - Q₂ = D₅ = P₅₀ = median.
+      - The mean needs every value, so it fails for open-ended classes.
+      - The mode may not be unique.
+      - If Σ(x − A) = S, then mean = A + S/n.
+      - GM cannot be used if a value is zero or negative.
+      - y = a + bx gives ȳ = a + b x̄.
+
+      ## Exam tip
+
+      > **Exam tip:** Before using the mode formula, check which neighbour is taller. The mode is pulled towards that side of the modal class.
+
+  - topic_id: a45b9053-f893-7967-8304-4213aadf8375
+    title: "Measures of Dispersion"
+    reading_minutes: 7
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-II 13.11, Paper II Statistics), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 11 Mathematics, chapter on statistics (measures of dispersion)"
+      - "IGNOU, course MST-002 Descriptive Statistics, unit on measures of dispersion"
+    body: |
+      # Measures of Dispersion
+
+      ## What this topic covers
+
+      This is Topic 3 of the Statistics paper: range, quartile deviation, mean deviation, standard deviation, and measures of relative dispersion. Dispersion tells you how far the values are spread. Two sets can have the same mean and very different spread.
+
+      ## Core ideas
+
+      ### Absolute measures
+
+      These carry the unit of the data.
+
+      - **Range** = largest − smallest. It uses only two values.
+      - **Quartile deviation (QD)** = (Q₃ − Q₁)/2. It ignores the outer quarters, so extreme values do not disturb it.
+      - **Mean deviation (MD)** = average of |x − A|, where A is usually the mean or the median. It is least about the median.
+      - **Standard deviation (SD)** = √[Σ(x − x̄)²/n]. Its square is the **variance**.
+
+      ### Computing the variance quickly
+
+      Variance = Σx²/n − x̄². For two values only, SD = half their difference.
+
+      ### Change of origin and scale
+
+      If y = a + bx, then SD of y = |b| × SD of x, and variance of y = b² × variance of x. The range, QD and MD also scale by |b| and ignore a.
+
+      ### Deviations from a value other than the mean
+
+      The mean of squared deviations from any value A is
+
+      variance + (x̄ − A)².
+
+      It is least when A = x̄. Its square root is called the root mean square deviation.
+
+      ### Combining two groups
+
+      Find the combined mean x̄ first. With d₁ = x̄₁ − x̄ and d₂ = x̄₂ − x̄,
+
+      combined variance = [n₁(s₁² + d₁²) + n₂(s₂² + d₂²)]/(n₁ + n₂).
+
+      ### Relative measures
+
+      These have no unit, so they can compare heights with weights, or rupees with dollars.
+
+      - Coefficient of range = (L − S)/(L + S).
+      - Coefficient of QD = (Q₃ − Q₁)/(Q₃ + Q₁).
+      - **Coefficient of variation (CV)** = SD/mean × 100.
+
+      A smaller CV means a more consistent, or more uniform, series.
+
+      ### In a normal distribution
+
+      Approximately, QD = 2/3 SD and MD about the mean = 4/5 SD. So 6 QD = 5 MD = 4 SD, roughly.
+
+      ## Table: comparing the measures
+
+      | Measure | Uses all values? | Works with open-ended classes? |
+      |---|---|---|
+      | Range | No | No |
+      | Quartile deviation | No | Usually yes |
+      | Mean deviation | Yes | No |
+      | Standard deviation | Yes | No |
+
+      ## A method you can follow
+
+      1. Decide whether the question wants an absolute or a relative measure.
+      2. For SD, find n, Σx and Σx².
+      3. Simplify by a change of origin or scale if values are large.
+      4. For corrections, repair Σx and Σx² separately, then recompute.
+
+      ## Worked examples
+
+      ### Example 1: SD from sums
+
+      For 8 values, Σx = 40 and Σx² = 328. Find the SD.
+
+      **Working:** 328/8 − 5² = 41 − 25 = 16, so SD = 4. **Time:** 20 seconds.
+
+      ### Example 2: mean deviation
+
+      Find the MD about the median of 4, 6, 9, 13, 18.
+
+      **Working:** median 9; deviations 5, 3, 0, 4, 9; total 21; MD = 4.2. **Time:** 20 seconds.
+
+      ### Example 3: CV
+
+      Wages have mean Rs 600 and SD Rs 90. Find the CV.
+
+      **Working:** 90/600 × 100 = 15%. **Time:** 10 seconds.
+
+      ### Example 4: change of scale
+
+      Temperatures in °C have SD 5. Find the SD in °F.
+
+      **Working:** F = 32 + 1.8C, so SD = 1.8 × 5 = 9. The 32 has no effect. **Time:** 15 seconds.
+
+      ### Example 5: combined variance
+
+      Two groups of 10 have means 4 and 8 and variances 3 and 5. Find the combined variance.
+
+      **Working:** combined mean 6, both d² = 4. Variance = (10 × 7 + 10 × 9)/20 = 8. **Time:** 40 seconds.
+
+      ### Example 6: corrected variance
+
+      Five values have mean 6 and variance 8. One value, 10, should have been 5. Correct the variance.
+
+      **Working:** Σx = 30 becomes 25, mean 5. Σx² = 5(8 + 36) = 220 becomes 220 − 100 + 25 = 145. Variance = 29 − 25 = 4. **Time:** 60 seconds.
+
+      ## Common traps
+
+      - Averaging two variances and forgetting the gap between the group means.
+      - Multiplying the variance by b instead of b².
+      - Comparing SDs when the means are far apart. Use the CV.
+      - Adjusting only the mean in a correction and leaving Σx² as it was.
+
+      ## How it is asked
+
+      Questions ask for a coefficient, a comparison of consistency, the effect of changing every value, a combined or corrected variance, or a property such as "least about the mean".
+
+      ## Quick revision
+
+      - Variance = mean of squares − square of mean.
+      - QD = half of (Q₃ − Q₁).
+      - MD is least about the median; mean square deviation about the mean.
+      - SD of two values = half their gap.
+      - SD ≥ MD about the mean, always.
+      - CV has no unit.
+      - Lower CV: more consistent.
+      - Normal curve: QD : MD : SD is about 10 : 12 : 15.
+      - All measures are 0 when all values are equal.
+
+      ## Exam tip
+
+      > **Exam tip:** For a correction question, write the old Σx and Σx² in one line and the new ones below. Most errors happen when both are done in the head.
+
+  - topic_id: e8b011a3-1cd4-7b34-8d1c-b8ce2632548f
+    title: "Moments, Skewness and Kurtosis"
+    reading_minutes: 7
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-II 13.11, Paper II Statistics), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "IGNOU, course MST-002 Descriptive Statistics, unit on moments, skewness and kurtosis"
+    body: |
+      # Moments, Skewness and Kurtosis
+
+      ## What this topic covers
+
+      This is Topic 4 of the Statistics paper: the different types of moments and the links between them, the meaning of skewness and kurtosis, and the ways to measure them. The mean and SD describe centre and spread. Skewness and kurtosis describe shape.
+
+      ## Core ideas
+
+      ### Moments
+
+      A moment is an average of powers.
+
+      - **Raw moment about A:** μ′ᵣ = Σf(x − A)ʳ/N. When A = 0 it is a moment about the origin.
+      - **Central moment:** μᵣ = Σf(x − x̄)ʳ/N, taken about the mean.
+
+      Always μ₀ = 1 and μ₁ = 0, and μ₂ is the variance. The first raw moment about A gives the mean: x̄ = A + μ′₁.
+
+      ### From raw to central
+
+      - μ₂ = μ′₂ − (μ′₁)²
+      - μ₃ = μ′₃ − 3μ′₂μ′₁ + 2(μ′₁)³
+      - μ₄ = μ′₄ − 4μ′₃μ′₁ + 6μ′₂(μ′₁)² − 3(μ′₁)⁴
+
+      A check: the coefficients in each line add to 0 (1 − 1; 1 − 3 + 2; 1 − 4 + 6 − 3).
+
+      ### Change of origin and scale
+
+      Central moments do not change when a constant is added. If every value is multiplied by b, the r-th central moment is multiplied by bʳ.
+
+      ### Skewness
+
+      Skewness is lack of symmetry. If the longer tail is on the right, the skewness is **positive** and mean > median > mode. If the longer tail is on the left, it is **negative** and mean < median < mode. In a symmetrical distribution with one peak, the three are equal, and all odd central moments are 0.
+
+      ### Measures of skewness
+
+      - Karl Pearson: (mean − mode)/SD, or 3(mean − median)/SD when the mode is not clear.
+      - Bowley: (Q₃ + Q₁ − 2 × median)/(Q₃ − Q₁). It lies between −1 and +1.
+      - By moments: β₁ = μ₃²/μ₂³ and γ₁ = μ₃/μ₂^(3/2). β₁ is never negative, so the direction comes from the sign of μ₃.
+
+      ### Kurtosis
+
+      Kurtosis is measured by β₂ = μ₄/μ₂², or by γ₂ = β₂ − 3. The normal curve, with β₂ = 3, is the standard.
+
+      ### Sheppard's corrections
+
+      Grouping values at class marks introduces a small error. For continuous data tailing off at both ends, with class width h, corrected μ₂ = μ₂ − h²/12. The first and third central moments need no correction.
+
+      ## Table: kurtosis
+
+      | Type | β₂ | γ₂ | Shape against the normal curve |
+      |---|---|---|---|
+      | Leptokurtic | More than 3 | Positive | More peaked, heavier tails |
+      | Mesokurtic | 3 | 0 | Same as normal |
+      | Platykurtic | Less than 3 | Negative | Flatter, lighter tails |
+
+      ## A method you can follow
+
+      1. Note whether the moments given are raw or central. "About the mean" means central.
+      2. If raw, convert to central.
+      3. Use μ₃ for direction, β₁ or γ₁ for size, β₂ for kurtosis.
+      4. Interpret the sign or the comparison with 3 in words.
+
+      ## Worked examples
+
+      ### Example 1: raw to central
+
+      The first two moments about 3 are 1 and 10. Find the mean and variance.
+
+      **Working:** mean = 3 + 1 = 4; variance = 10 − 1 = 9. **Time:** 15 seconds.
+
+      ### Example 2: third moment
+
+      Moments about a value are 1, 4 and 10. Find μ₃.
+
+      **Working:** 10 − 3 × 4 × 1 + 2 × 1 = 0. The third moment gives no sign of skewness. **Time:** 25 seconds.
+
+      ### Example 3: Pearson's coefficient
+
+      Mean 60, mode 66, SD 15. Find the skewness.
+
+      **Working:** (60 − 66)/15 = −0.4, negatively skewed. **Time:** 15 seconds.
+
+      ### Example 4: Bowley's coefficient
+
+      Q₁ = 10, median = 18, Q₃ = 30. Find Bowley's coefficient.
+
+      **Working:** (40 − 36)/20 = 0.2. **Time:** 15 seconds.
+
+      ### Example 5: kurtosis
+
+      μ₂ = 2 and μ₄ = 18. Describe the curve.
+
+      **Working:** β₂ = 18/4 = 4.5, more than 3, so it is leptokurtic. **Time:** 15 seconds.
+
+      ### Example 6: scale
+
+      The second central moment of x is 5. Find that of 3x − 7.
+
+      **Working:** 3² × 5 = 45. **Time:** 10 seconds.
+
+      ## Common traps
+
+      - Taking a raw second moment as the variance.
+      - Reading direction from β₁, which is a square.
+      - Forgetting to subtract 3 for γ₂.
+      - Saying that mean > mode is negative skewness. It is positive.
+
+      ## How it is asked
+
+      Numerical items give two to four moments and ask for the variance, μ₃, β₁, β₂ or the type of curve. Concept items ask about signs, the order of the averages, and symmetry.
+
+      ## Quick revision
+
+      - μ₁ = 0 and μ₂ = variance.
+      - Symmetry: odd central moments are 0.
+      - Right tail longer: positive, mean largest.
+      - β₂ = 3 for the normal curve.
+      - γ₁ keeps the sign of μ₃.
+      - Bowley's measure works with open-ended classes.
+      - bʳ multiplies the r-th central moment.
+      - β₂ is never less than 1.
+      - Sheppard: subtract h²/12 from μ₂.
+
+      ## Exam tip
+
+      > **Exam tip:** The mean is pulled towards the long tail. Place the mean first and the order of the other two follows.
