@@ -51,6 +51,13 @@ class MemStore implements BillingStore {
     r.status = "refunded";
     return true;
   }
+  async markRefundedUnpaid(orderId: string, paymentId: string | null) {
+    const r = this.rows.find((x) => x.orderId === orderId && (x.status === "pending" || x.status === "failed"));
+    if (!r) return false;
+    Object.assign(r, { status: "refunded", paymentId });
+    return true;
+  }
+  async extendEntitlement() {}
   async purchasesOf(userId: string) {
     return this.rows.filter((r) => r.userId === userId);
   }
@@ -76,10 +83,17 @@ function harness(opts: { keyId?: string; live?: boolean } = {}) {
   const sparks = new Map<string, number>();
   const audits: { action: string }[] = [];
   const remote = new Map<string, { status: string; amount: number; currency: string; paymentId?: string }>();
+  /** Razorpay's status of a payment; captured unless a test says otherwise, null = Razorpay does not answer. */
+  const payments = new Map<string, string | null>();
   const clock = new FakeClock("2026-11-30T00:00:00.000Z");
   const gateway = new RazorpayGateway(
     { keyId: opts.keyId ?? "rzp_test_abc12345", keySecret: KEY_SECRET, webhookSecret: WEBHOOK_SECRET },
     (async (url: string) => {
+      const pay = /\/payments\/([^/]+)$/.exec(String(url))?.[1];
+      if (pay) {
+        const status = payments.get(pay) === undefined ? "captured" : payments.get(pay);
+        return status ? new Response(JSON.stringify({ status, method: "upi" }), { status: 200 }) : new Response("{}", { status: 500 });
+      }
       const m = /\/orders\/([^/]+)(\/payments)?$/.exec(String(url));
       if (!m) return new Response(JSON.stringify({ id: `order_${++orderSeq}` }), { status: 200 });
       const o = remote.get(m[1]!);
@@ -101,7 +115,7 @@ function harness(opts: { keyId?: string; live?: boolean } = {}) {
     clock,
     live: opts.live ?? false,
   });
-  return { billing, store, sparks, audits, remote, clock };
+  return { billing, store, sparks, audits, remote, clock, payments };
 }
 
 const user = { userId: "u1", email: "a@example.test", isGuest: false };
@@ -222,6 +236,22 @@ describe("billing security", () => {
     const body = JSON.stringify({ event: "refund.processed", payload: { payment: { entity: { id: "pay_1", order_id: o.orderId } } } });
     await h.billing.webhook(body, sign(body));
     expect(await h.billing.isPro("u1")).toBe(false);
+  });
+});
+
+describe("one-time checkout grants only money that was captured", () => {
+  it.each([["authorized"], ["failed"], [null]])("payment %s: nothing is granted, and the webhook still can", async (status) => {
+    const h = harness();
+    const o = await h.billing.createOrder(user, "pro_1m");
+    h.payments.set("pay_1", status);
+    await expect(h.billing.verify("u1", o.orderId, "pay_1", checkoutSig(o.orderId, "pay_1"))).rejects.toMatchObject({ code: "PAYMENT_GATEWAY_ERROR" });
+    expect(h.store.ents).toHaveLength(0);
+    expect(h.store.rows[0]!.status).toBe("pending");
+    const body = JSON.stringify({ event: "payment.captured", payload: { payment: { entity: { id: "pay_1", order_id: o.orderId, amount: o.amountPaise, currency: "INR" } } } });
+    await h.billing.webhook(body, sign(body));
+    // Already settled by the webhook: the app's check answers without asking Razorpay again.
+    expect((await h.billing.verify("u1", o.orderId, "pay_1", checkoutSig(o.orderId, "pay_1"))).status).toBe("already_paid");
+    expect(h.store.ents).toHaveLength(1);
   });
 });
 

@@ -1,6 +1,6 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
 import type { PaymentGateway } from "../application/payments.js";
-import type { GatewaySubscription, SubscriptionGateway } from "../application/subscriptions.js";
+import { isUnknownId, type GatewaySubscription, type SubscriptionGateway } from "../application/subscription-model.js";
 
 const sameHex = (a: string, b: string) => {
   const x = Buffer.from(a, "utf8");
@@ -35,7 +35,7 @@ async function refused(what: string, res: Response): Promise<RazorpayError> {
  */
 export class RazorpayGateway implements PaymentGateway, SubscriptionGateway {
   constructor(
-    private readonly cfg: { keyId?: string | undefined; keySecret?: string | undefined; webhookSecret?: string | undefined },
+    private readonly cfg: { keyId?: string | undefined; keySecret?: string | undefined; webhookSecret?: string | undefined; previousWebhookSecret?: string | undefined },
     private readonly fetcher: typeof fetch = fetch,
   ) {}
 
@@ -88,9 +88,10 @@ export class RazorpayGateway implements PaymentGateway, SubscriptionGateway {
   }
 
   verifyWebhook(rawBody: string, signature: string) {
-    if (!this.cfg.webhookSecret) return false;
-    const expected = createHmac("sha256", this.cfg.webhookSecret).update(rawBody).digest("hex");
-    return sameHex(expected, signature);
+    // After a rotation Razorpay still signs retries of older events with the old secret.
+    return [this.cfg.webhookSecret, this.cfg.previousWebhookSecret].some(
+      (secret) => !!secret && sameHex(createHmac("sha256", secret).update(rawBody).digest("hex"), signature),
+    );
   }
 
   // ---- Subscriptions (UPI Autopay / card mandate). Plans are created on first use; the amount is the server's price.
@@ -115,6 +116,32 @@ export class RazorpayGateway implements PaymentGateway, SubscriptionGateway {
     });
     if (!r.id) throw new Error("razorpay plan without id");
     return { id: r.id };
+  }
+
+  async fetchPlan(id: string) {
+    const r = await this.call<{ period?: string; interval?: number; item?: { amount?: number; currency?: string } }>("GET", `/plans/${encodeURIComponent(id)}`);
+    return { period: r.period ?? "", interval: r.interval ?? 0, amountPaise: r.item?.amount ?? 0, currency: r.item?.currency ?? "" };
+  }
+
+  async paidInvoices(subscriptionId: string) {
+    // 100 is Razorpay's page limit and more than one mandate can have (60 monthly charges).
+    const r = await this.call<{ items?: { status?: string; payment_id?: string | null; billing_end?: number | null; paid_at?: number | null }[] }>(
+      "GET",
+      `/invoices?subscription_id=${encodeURIComponent(subscriptionId)}&count=100`,
+    );
+    return (r.items ?? [])
+      .filter((i) => i.status === "paid" && i.payment_id)
+      .sort((a, b) => (a.paid_at ?? 0) - (b.paid_at ?? 0))
+      .map((i) => ({ paymentId: i.payment_id as string, cycleEnd: fromUnix(i.billing_end) }));
+  }
+
+  async subscriptionOfInvoice(invoiceId: string) {
+    try {
+      return (await this.call<{ subscription_id?: string | null }>("GET", `/invoices/${encodeURIComponent(invoiceId)}`)).subscription_id ?? null;
+    } catch (e) {
+      if (isUnknownId(e)) return null;
+      throw e;
+    }
   }
 
   async createSubscription(a: { planId: string; totalCount: number; notes: Record<string, string>; notifyEmail: string }) {
