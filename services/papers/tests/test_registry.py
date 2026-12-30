@@ -52,5 +52,5 @@ def test_sql_is_idempotent_text():
     assert text.count("CREATE TABLE") == text.count("CREATE TABLE IF NOT EXISTS")
     assert "DROP TABLE" not in text.upper()
     cron = (SQL_DIR / "013_jobs_cron.sql").read_text(encoding="utf8")
-    for job in ("papersvc-enqueue-crawls", "papersvc-tick", "papersvc-retry"):
-        assert f"cron.schedule('{job}'" in cron, job
+    assert "cron.schedule('papersvc-" not in cron  # no timed calls to a hosted papers service (D-2026-12-29-04)
+    assert "OR jobname LIKE 'papersvc-%'" in cron  # and old ones are removed

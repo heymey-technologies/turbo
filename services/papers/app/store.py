@@ -462,6 +462,15 @@ class Store:
         )
         return len(rows)
 
+    def reopen_downloads(self, source_ids: list[str]) -> int:
+        """Downloads of these sources that gave up (for example a file over Cloudinary's size limit) get a fresh set of attempts."""
+        rows = self.q(
+            "UPDATE \"PaperJob\" SET \"state\" = 'queued', \"attempts\" = 0, \"runAfter\" = now(), \"finishedAt\" = NULL, \"updatedAt\" = now() "
+            "WHERE \"state\" = 'dead' AND \"kind\" = 'download' AND \"sourceId\" = ANY(%s) RETURNING \"id\"",
+            (source_ids,),
+        )
+        return len(rows)
+
     def due_jobs(self) -> int:
         row = self.one("SELECT count(*)::int AS n FROM \"PaperJob\" WHERE \"state\" IN ('queued', 'failed', 'running') AND \"attempts\" < \"maxAttempts\"")
         return int(row["n"]) if row else 0

@@ -34,6 +34,11 @@ describe("ingestNotices", () => {
     expect((await ingestNotices(d, [bad])).refused).toEqual(["https://coaching.example.com/a.pdf"]);
     expect(rows.size).toBe(0);
   });
+  it("accepts the Tamil Nadu Teachers Recruitment Board (TN TET, TRB)", async () => {
+    const { d } = deps();
+    const trb = { ...notice, examCode: "tn-tet", sourcePage: "https://www.trb.tn.gov.in/", pdfUrl: "https://trb.tn.gov.in/admin/pdf/a.pdf" };
+    expect(await ingestNotices(d, [trb])).toEqual({ created: 1, duplicates: 0, refused: [] });
+  });
   it("says when the exam is not recognised", async () => {
     const { d, rows } = deps();
     await ingestNotices(d, [{ ...notice, examCode: null, dates: [] }]);

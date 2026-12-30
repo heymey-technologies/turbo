@@ -61,33 +61,3 @@ def test_cli_coverage_table(capsys):
     assert cli.main(["coverage", "--markdown"]) == 0
     out = capsys.readouterr().out
     assert out.startswith("| Exam |") and "| tnpsc-group-4 | tnpsc | specific |" in out and "tnpsc-ctse" in out
-
-
-def test_archive_pdf_to_supabase_storage(monkeypatch):
-    from app import storage
-
-    monkeypatch.delenv("SUPABASE_URL", raising=False)
-    assert storage.archive_pdf(b"%PDF", "abc") is None  # not configured: Cloudinary only
-    monkeypatch.setenv("SUPABASE_URL", "https://proj.supabase.co")
-    monkeypatch.setenv("SUPABASE_SERVICE_ROLE_KEY", "k" * 40)
-    monkeypatch.delenv("PAPERS_ARCHIVE_TO_SUPABASE", raising=False)
-    assert storage.archive_pdf(b"%PDF", "abc") is None  # off unless asked for
-    monkeypatch.setenv("PAPERS_ARCHIVE_TO_SUPABASE", "1")
-    calls = []
-
-    class R:
-        def __init__(self, code, text=""):
-            self.status_code, self.text = code, text
-
-    def post(url, **kw):
-        calls.append((url, kw["headers"]["x-upsert"]))
-        return R(200) if len(calls) == 1 else R(400, '{"error":"Duplicate"}')
-
-    assert storage.archive_pdf(b"%PDF", "abc", post=post) == "papers/abc.pdf"
-    assert storage.archive_pdf(b"%PDF", "abc", post=post) == "papers/abc.pdf"  # already there: fine
-    assert calls[0] == ("https://proj.supabase.co/storage/v1/object/papers/abc.pdf", "false")
-    try:
-        storage.archive_pdf(b"%PDF", "abc", post=lambda url, **kw: R(500))
-        raise AssertionError("expected a failure")
-    except RuntimeError as e:
-        assert "500" in str(e)

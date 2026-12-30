@@ -141,6 +141,20 @@ function setup(start = "2026-11-02T04:30:00.000Z", world?: Partial<World>) {
 
 const USER = "0199f5a0-0000-7000-8000-000000000001";
 
+describe("an exam that is not offered any more", () => {
+  it("Today asks for an exam again instead of showing the old plan, and the plan comes back with the exam", async () => {
+    const { api, w, f } = setup();
+    expect((await api.today(USER)).hasPlan).toBe(true);
+    const targets = w.targets;
+    w.targets = [];
+    expect(await api.today(USER)).toMatchObject({ hasPlan: false, todayCard: null });
+    await expect(api.get(USER)).rejects.toMatchObject({ code: "PLAN_NOT_FOUND" });
+    expect(f.plans.size).toBe(1); // nothing deleted
+    w.targets = targets;
+    expect((await api.today(USER)).hasPlan).toBe(true);
+  });
+});
+
 // ------------------------------------------------------------------ pure rules
 
 describe("days (IST calendar)", () => {

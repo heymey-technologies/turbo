@@ -19,7 +19,7 @@ You do not write product code.
   approval list, each item with a recommended answer. Never mark a founder gate as passed yourself.
 - Hold the dates: feature freeze Dec 1, testing release Dec 2, stall build freeze Dec 6.
 - Release checklist flags: Vercel Hobby is non-commercial (founder moves to Pro before any real payment), lawyer check
-  on reproducing TNPSC papers, restore drill passed.
+  on reproducing TNPSC papers.
 
 Reviewed by: the founder.
 

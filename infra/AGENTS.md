@@ -12,7 +12,7 @@ Owner: `devops`; reviewer `security` on every change. Root rules apply.
 | `compose/images.env` | third-party image tags in one place (pin to digests) |
 | `caddy/Caddyfile` | hosts → `<stack>-<service>:<series port>` |
 | `docker/` | server (api/realtime/worker/scheduler + migrator), marketing, desk, postgres+pgBackRest images |
-| `scripts/` | provision.sh, deploy.sh (rolling + rollback), restore.sh |
+| `scripts/` | provision.sh, deploy.sh (rolling + rollback) |
 | `secrets/` | SOPS-encrypted env files only |
 
 - Every container: limits, health check, `restart: unless-stopped`, log rotation.

@@ -54,9 +54,7 @@ api. / rt. ──────────► ONE small VM (Oracle Always Free AR
 Errors/metrics: Sentry free + Grafana Cloud free (or self-hosted on the VM). Email: SES. Push: FCM.
 ```
 
-Backups: Supabase has no pgBackRest/WAL access on our side, so the `backup` service runs a nightly `pg_dump`
-(custom format, via `DIRECT_URL`) → age-encrypted → R2 bucket `heymey-backups` (35-day lifecycle), plus one before
-every production migration (`infra/backup/pg-dump-r2.sh`, `infra/scripts/restore.sh`). No pgbouncer: Supabase's
+Backups: none (founder decision D-2026-12-29-02). No pgbouncer: Supabase's
 transaction pooler (6543) does the pooling.
 
 Local development: `pnpm infra:up` runs Postgres (4580), Valkey (4582), SeaweedFS (4583) and Mailpit (4584/4585).

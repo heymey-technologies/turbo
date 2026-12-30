@@ -332,6 +332,9 @@ class FakeStudyRepository implements StudyRepository {
   String? main = 'tnpsc-group-4';
 
   @override
+  List<String> pausedExamNames = const [];
+
+  @override
   Future<String?> mainExamCode() async => main;
 
   @override

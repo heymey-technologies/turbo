@@ -82,6 +82,8 @@ class Env:
     auto_publish: Callable[[], dict] | None = None
     # r30: runs the official-page watcher (watch.py) before the daily crawl; None in tests and local runs.
     watch: Callable[[str], dict] | None = None
+    # Local runs (library.py): the PDF this address gave before, or None. Nothing is downloaded twice.
+    saved: Callable[[str], bytes | None] = lambda url: None
 
 
 class Skip(Exception):
@@ -258,6 +260,8 @@ def run_download(env: Env, job: Job) -> None:
         data, reason = env.store.upload_bytes(str(upload)), ""
         if data is None or not data.startswith(b"%PDF"):
             data, reason = None, "not_pdf"
+    elif (data := env.saved(job.ref)) is not None:
+        reason = ""
     elif job.payload.get("human"):
         data, reason = env.human_fetch(job.ref, src.hosts, c["max_pdf_bytes"])
     else:

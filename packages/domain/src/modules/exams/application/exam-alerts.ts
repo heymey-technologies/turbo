@@ -141,6 +141,7 @@ export async function myExamAlerts(d: ExamAlertsDeps, userId: string, q: { curso
 export const NOTICE_HOSTS = [
   "tnpsc.gov.in", "www.tnpsc.gov.in", "apply.tnpscexams.in", "ssc.gov.in", "www.ssc.gov.in", "ibps.in", "www.ibps.in",
   "ctet.nic.in", "ugcnet.nta.ac.in", "cuet.nta.nic.in", "icai.org", "www.icai.org",
+  "trb.tn.gov.in", "www.trb.tn.gov.in",
 ];
 
 /** Fixed watch id so every notice from the papers service shares one source in the Desk queue. */

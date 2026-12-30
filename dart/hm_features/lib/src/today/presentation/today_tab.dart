@@ -151,6 +151,7 @@ class TodayTab extends ConsumerWidget {
       needsExam:
           ref.watch(mainExamCodeProvider).hasValue &&
           ref.watch(mainExamCodeProvider).value == null,
+      pausedNotice: ref.watch(pausedExamNoticeProvider),
       onChooseExam: () => openExamPicker(context, ref),
     );
     if (!calm) return body;
@@ -192,6 +193,7 @@ class TodayBody extends StatelessWidget {
     this.onMarkDone,
     this.onRetry,
     this.needsExam = false,
+    this.pausedNotice,
     this.onChooseExam,
     this.onOpenInvite,
     this.topBar,
@@ -223,6 +225,9 @@ class TodayBody extends StatelessWidget {
 
   /// True when no main exam is saved: the hero asks the learner to choose one instead of showing a plan.
   final bool needsExam;
+
+  /// Set when an exam the learner chose is not offered right now; the hero then says so.
+  final PausedExamNotice? pausedNotice;
   final VoidCallback? onChooseExam;
   final VoidCallback onOpenStudyMap;
   final VoidCallback? onOpenExamHall;
@@ -482,6 +487,19 @@ class TodayBody extends StatelessWidget {
     final n = next?.value;
     // The plan card stays the hero when the plan is what comes next (it keeps "Mark as done"); any other next
     // step (a lesson to continue, the learning path, relights) takes its place.
+    final paused = pausedNotice;
+    if (needsExam && paused != null) {
+      return HmBentoHero(
+        key: const Key('today-paused-exam'),
+        eyebrow: 'About your exam',
+        title: paused.title,
+        message: paused.message,
+        pic: HmPic.meyThink,
+        actionKey: const Key('today-paused-exam-action'),
+        actionLabel: 'Choose another exam',
+        onAction: onChooseExam,
+      );
+    }
     if (needsExam && t != null && !t.hasPlan) {
       return HmBentoHero(
         key: const Key('today-choose-exam'),

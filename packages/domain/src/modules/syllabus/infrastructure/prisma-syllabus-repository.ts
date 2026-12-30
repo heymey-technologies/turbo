@@ -3,24 +3,40 @@ import type { SyllabusRepository, TextbookRefDto } from "../application/ports.js
 import type { GlossaryListDto, GlossaryQuerySpec } from "../domain/glossary.js";
 import type { TopicRow } from "../domain/study-map.js";
 
+interface ExamTopicRecord {
+  id: string;
+  code: string;
+  name: string;
+  order: number;
+  level: string;
+  priority: number;
+  subjectCode: string;
+  subjectName: string;
+  subjectOrder: number;
+  examCodes: string[];
+}
+
 export class PrismaSyllabusRepository implements SyllabusRepository {
   constructor(private readonly prisma: PrismaClient) {}
 
   async topicsForExam(examCode: string): Promise<TopicRow[]> {
-    const rows = await this.prisma.topic.findMany({
-      where: { retiredAt: null, examTags: { some: { examCode } } },
-      include: { subject: true, examTags: true },
-      orderBy: [{ order: "asc" }, { code: "asc" }],
-    });
+    // One row per topic. Loading every tag of every topic as its own row was the largest part of the database's egress.
+    const rows = await this.prisma.$queryRaw<ExamTopicRecord[]>`
+      SELECT t."id"::text AS "id", t."code", t."name", t."order", t."level"::text AS "level", mine."priority",
+             s."code" AS "subjectCode", s."name" AS "subjectName", s."order" AS "subjectOrder",
+             ARRAY(SELECT x."examCode" FROM "TopicExamTag" x WHERE x."topicId" = t."id" ORDER BY x."examCode") AS "examCodes"
+      FROM "TopicExamTag" mine JOIN "Topic" t ON t."id" = mine."topicId" JOIN "Subject" s ON s."id" = t."subjectId"
+      WHERE mine."examCode" = ${examCode} AND t."retiredAt" IS NULL
+      ORDER BY t."order", t."code"`;
     return rows.map((t) => ({
       id: t.id,
       code: t.code,
       name: t.name,
       order: t.order,
       level: t.level as TopicRow["level"],
-      subject: { code: t.subject.code, name: t.subject.name, order: t.subject.order },
-      examCodes: t.examTags.map((tag) => tag.examCode),
-      priorities: Object.fromEntries(t.examTags.map((tag) => [tag.examCode, tag.priority])),
+      subject: { code: t.subjectCode, name: t.subjectName, order: t.subjectOrder },
+      examCodes: t.examCodes,
+      priorities: { [examCode]: t.priority },
     }));
   }
 

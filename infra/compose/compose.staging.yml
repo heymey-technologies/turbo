@@ -14,5 +14,3 @@ services:
     deploy: { resources: { limits: { cpus: "0.25", memory: 512M } } }
   changedetection:
     profiles: ["never"] # only production watches official sites
-  backup:
-    profiles: ["never"] # staging holds synthetic data only; Supabase's own daily backup is enough

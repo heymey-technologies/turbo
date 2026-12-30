@@ -90,7 +90,7 @@ describe("my exams over HTTP with a real session (§17.1 step 4)", () => {
     await makePro(userId);
     const empty = await call("GET", "/v1/me/exams", { token });
     expect(empty.statusCode).toBe(200);
-    expect(empty.json()).toEqual({ main: null, others: [] });
+    expect(empty.json()).toEqual({ main: null, others: [], paused: [] });
 
     const put = await call("PUT", "/v1/me/exams", { token, body: { mainExamCode: "tnpsc-group-4", otherExamCodes: ["tnpsc-group-2", "ssc-mts"] } });
     expect(put.statusCode).toBe(200);
@@ -131,7 +131,7 @@ describe("my exams over HTTP with a real session (§17.1 step 4)", () => {
     const a = await signIn("myexams-c1@example.com");
     const b = await signIn("myexams-c2@example.com");
     await call("PUT", "/v1/me/exams", { token: a.token, body: { mainExamCode: "ssc-chsl" } });
-    expect((await call("GET", "/v1/me/exams", { token: b.token })).json()).toEqual({ main: null, others: [] });
+    expect((await call("GET", "/v1/me/exams", { token: b.token })).json()).toEqual({ main: null, others: [], paused: [] });
   });
 
   it("unknown exam -> 404 EXAM_NOT_FOUND and the saved choice is unchanged", async () => {

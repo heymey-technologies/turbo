@@ -1681,11 +1681,18 @@
             "items": {
               "$ref": "#/components/schemas/ExamSummary"
             }
+          },
+          "paused": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ExamSummary"
+            }
           }
         },
         "required": [
           "main",
-          "others"
+          "others",
+          "paused"
         ]
       },
       "UserExamsBody": {

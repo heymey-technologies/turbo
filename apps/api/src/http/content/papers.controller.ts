@@ -115,7 +115,7 @@ export class PapersController {
       if ((await this.pipeline.runNow(actor, s.id)).queued) queued++;
     }
     await this.audit.record({ actor, action: "papers.run", target: "papers:all", after: { queued } });
-    return { started: queued > 0, message: queued > 0 ? `Queued ${queued} sources. New papers appear here as hidden when found.` : "Already queued in the last minute." };
+    return { started: queued > 0, message: queued > 0 ? `Queued ${queued} sources. They are fetched the next time the papers tool runs on the founder's computer.` : "Already queued in the last minute." };
   }
 
   /**

@@ -6,7 +6,7 @@ The ops team has checked everything in Desk and the founder wants it all live. `
 paste: no preview switch, no settings, nothing to edit. It publishes the held syllabus topics, the lessons, the practice questions,
 the previous-year questions that already exist, and it turns the official-paper drafts that have a topic into live questions.
 
-1. **Backup.** GitHub, Actions, `db-backup`, Run workflow, wait for the green tick (`docs/BACKUP.md`). Needed before production.
+1. **Before you start.** There is no backup (D-2026-12-29-02). Keep the undo file open.
 2. **Staging first.** Supabase, staging project, SQL editor. Open `infra/supabase/sql/manual/r35_publish_everything_now.sql`, copy the
    whole file, paste, press Run once. Never paste a part of it.
 3. **Read the result table** (the editor shows only the last result). Columns: `section`, `exam`, `item`, `before_n`, `after_n`.
@@ -19,7 +19,7 @@ the previous-year questions that already exist, and it turns the official-paper 
      topic chosen in Desk (Review, Paper questions) first.
    - `7 check`: every value must be 0. If not, stop and send the table to the team; undo if you want (step 6).
 4. **Look at the staging app** with a test learner (the checklist in step 6 of "Step by step" below).
-5. **Production:** fresh backup, then repeat steps 2 and 3 on the production project. Run it a second time if you like: it changes
+5. **Production:** repeat steps 2 and 3 on the production project. Run it a second time if you like: it changes
    nothing and the `3 changed` rows are 0.
 6. **Undo:** paste `r35_publish_everything_undo.sql` whole and Run. With no edit it reverses the latest r35 batch (hidden again,
    nothing deleted, learner history untouched). Rows somebody changed after the batch are skipped and counted. If an attestation was
@@ -59,9 +59,7 @@ The same exam-by-exam list and what each exam still lacks is in `docs/content/EX
 
 ## Before you start
 
-1. **Backup.** CLAUDE.md section 11 forbids production changes without a fresh backup. Open GitHub, Actions, `db-backup`, Run
-   workflow, and wait for the green tick. Check that the dump appears as an artifact (see `docs/BACKUP.md`). The undo file
-   restores only what this script changed, so the backup is the safety net for everything else.
+1. **Before you start.** There is no backup (D-2026-12-29-02). The undo file restores only what this script changed.
 2. **Staging first.** Do every step below on the staging Supabase project, open the staging app and look (step 6), and only then
    repeat on production.
 3. **Prerequisites.** The papers tables (`010`, `022`), the syllabus topics (`016`, `049`, `071`) and the content files
@@ -98,7 +96,7 @@ The same exam-by-exam list and what each exam still lacks is in `docs/content/EX
      the official paper".
    - "Report a mistake" works on a question and on a lesson.
    - A learner of another exam sees none of this exam's content (CLAUDE.md section 10a, item 1).
-7. **Production.** Fresh backup, then repeat steps 2 to 6 with the production project.
+7. **Production.** Repeat steps 2 to 6 with the production project.
 
 ## Undo
 

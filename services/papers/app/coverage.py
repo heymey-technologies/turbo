@@ -118,6 +118,11 @@ PENDING_TRACKS = ("tnpsc-group-3", "tnpsc-group-5a", "tnpsc-group-7", "tnpsc-gro
                   "kpsc", "keralapsc", "appsc", "tspsc", "mpsc", "uppsc", "bpsc", "rpsc", "wbpsc", "mppsc")
 
 
+# The exams learners can choose now (D-2026-12-29-03). Keep in step with infra/supabase/sql/run_2026_12_29/24.
+OFFERED = ("tnpsc-group-4", "tnpsc-group-2", "tnpsc-group-2a", "tn-tet", "tnpsc-group-1", "ssc-cgl", "rrb-ntpc", "tn-trb-bt",
+           "tn-trb-pg", "upsc-cse", "ugc-net")
+
+
 def sources_for(exam: str) -> tuple[str, ...]:
     c = COVERAGE.get(exam) or NOT_IN_CATALOGUE.get(exam)
     return c.sources if c and c.status != "off" else ()

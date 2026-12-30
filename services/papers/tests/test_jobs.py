@@ -308,3 +308,30 @@ def test_rekey_reads_a_stuck_key_again_and_maps_its_paper_once(store, world):
     pflags = store.q('SELECT "flags" FROM "PaperFile" WHERE "id" = %s', (paper["id"],))[0]["flags"]
     assert "no_key" not in pflags and "key_paired_by_exam_and_year_only" in pflags
     assert "parse" not in jobs.rekey(env, force=True)  # no key is flagged any more
+
+
+def test_local_library_retries_a_failed_upload_without_downloading_again(store, world, tmp_path):
+    from app.library import Library
+
+    env = make_env(store, world)
+    good = env.upload_pdf
+
+    def refuses(*_a):
+        raise RuntimeError("file too large")
+
+    def use(upload):
+        lib = Library(tmp_path, upload, env.fetch_stored, log=lambda _m: None)
+        env.upload_pdf, env.fetch_stored, env.saved = lib.upload_pdf, lib.fetch_stored, lib.saved
+
+    use(refuses)
+    run_all(env)
+    store.q("UPDATE \"PaperJob\" SET \"state\" = 'dead' WHERE \"kind\" = 'download' AND \"state\" <> 'done'")
+    assert count(store, "PaperFile") == 0
+    assert store.reopen_downloads(["another-source"]) == 0
+    assert store.reopen_downloads(["ctet"]) == 4
+
+    world.pdfs.clear()  # the official site has nothing to give now: every file must come from this computer
+    use(good)
+    jobs.tick(env, 60)
+    assert count(store, "PaperFile") == 3
+    assert {r["state"] for r in store.q('SELECT "state" FROM "PaperCandidate"')} == {"downloaded"}

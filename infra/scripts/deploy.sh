@@ -30,21 +30,15 @@ dc() { docker compose -p "$PROJECT" --env-file ports.env --env-file images.env "
 PREVIOUS=$(cat "$ROOT/.deployed-$STACK" 2>/dev/null || echo "")
 
 APPS=(api realtime worker scheduler)
-[ "$STACK" = production ] && APPS+=(backup)
 
-# 2. Images first (the backup image is needed for step 3).
+# 2. Images first.
 dc pull "${APPS[@]}"
 
-# 3. Production only: an encrypted pg_dump to R2 before any migration (fails the deploy if it fails).
-if [ "$STACK" = production ]; then
-  dc run --rm --no-deps backup once
-fi
-
-# 4. Migrations (backward compatible: expand -> migrate -> contract). prisma.config.ts prefers DIRECT_URL; values
+# 3. Migrations (backward compatible: expand -> migrate -> contract). prisma.config.ts prefers DIRECT_URL; values
 #    pass by name (-e VAR), never on the command line. Needs internet (Supabase): default bridge network.
 docker run --rm -e DIRECT_URL -e DATABASE_URL "ghcr.io/heymey/migrator:${VERSION}"
 
-# 5. Rolling restart, one service at a time, waiting for health.
+# 4. Rolling restart, one service at a time, waiting for health.
 rollback() {
   echo "health check failed - rolling back to ${PREVIOUS:-<none>}"
   if [ -n "$PREVIOUS" ]; then APP_VERSION="$PREVIOUS" dc up -d --no-deps "${APPS[@]}"; fi
