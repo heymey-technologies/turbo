@@ -79,6 +79,14 @@ export class PrismaBillingStore implements BillingStore {
     return r.count > 0;
   }
 
+  async markRefundedUnpaid(orderId: string, paymentId: string | null, raw: unknown) {
+    const r = await this.prisma.purchase.updateMany({
+      where: { storeTxnId: orderId, status: { in: ["pending", "failed"] } },
+      data: { status: "refunded", paymentId, rawPayload: json(raw) },
+    });
+    return r.count > 0;
+  }
+
   async purchasesOf(userId: string, limit: number) {
     const rows = await this.prisma.purchase.findMany({ where: { userId }, orderBy: { createdAt: "desc" }, take: limit });
     return rows.map(toRow);
@@ -91,6 +99,10 @@ export class PrismaBillingStore implements BillingStore {
 
   async addEntitlement(e: { userId: string; kind: EntitlementRow["kind"]; startsAt: Date; endsAt: Date; source: string }) {
     await this.prisma.entitlement.create({ data: e });
+  }
+
+  async extendEntitlement(source: string, endsAt: Date) {
+    await this.prisma.entitlement.updateMany({ where: { source, revokedAt: null, endsAt: { lt: endsAt } }, data: { endsAt } });
   }
 
   async revokeBySource(source: string, at: Date) {

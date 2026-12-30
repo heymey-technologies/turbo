@@ -37,6 +37,8 @@ function fakeStore(): BillingStore & { catalogue: ProductDef[]; productReads: nu
     markFailed: async () => {},
     pendingBefore: async () => [],
     markRefunded: async () => true,
+    markRefundedUnpaid: async () => false,
+    extendEntitlement: async () => {},
     purchasesOf: async (u: string) => purchases.filter((p) => p.userId === u),
     entitlementsOf: async () => [],
     addEntitlement: async () => {},

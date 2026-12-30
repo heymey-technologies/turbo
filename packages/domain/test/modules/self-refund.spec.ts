@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { selfRefundCheck, type SelfRefundFacts } from "../../src/modules/billing/index.js";
-import { U, V, captured, harness, refundEvent } from "./billing-harness.js";
+import { U, V, buyer, captured, harness, refundEvent } from "./billing-harness.js";
 
 const DAY = 24 * 60 * 60 * 1000;
 const paidAt = new Date("2026-11-30T06:00:00Z");
@@ -173,6 +173,21 @@ describe("refunds by webhook", () => {
     const p = await h.buy("pro_1m");
     await h.billing.webhook(refundEvent(p.orderId, { pay: p.paymentId!, refunded: 12_900 }), "sig");
     expect(await h.billing.isPro(U)).toBe(false);
+  });
+});
+
+describe("a refund that arrives before the capture event", () => {
+  it.each([["pro_1m"], ["sparks_100"]])("%s: the late capture grants nothing, and nothing never given is taken back", async (productId) => {
+    const h = harness();
+    const o = await h.billing.createOrder(buyer(), productId);
+    await h.billing.webhook(refundEvent(o.orderId), "sig");
+    await h.billing.webhook(refundEvent(o.orderId), "sig");
+    await h.billing.webhook(captured(o.orderId, o.amountPaise), "sig");
+    expect(h.purchases[0]).toMatchObject({ status: "refunded", paymentId: "pay_1", paidAt: null });
+    expect(h.ents).toHaveLength(0);
+    expect(h.sparks.ledger).toHaveLength(0);
+    expect(h.cns).toHaveLength(0);
+    expect(h.refundCalls).toHaveLength(0);
   });
 });
 
