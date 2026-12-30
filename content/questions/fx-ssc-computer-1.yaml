@@ -1,0 +1,653 @@
+# SSC CGL questions, Computer Knowledge, part 1. Original HeyMey questions, not copied from any previous-year paper.
+# Shown as "practice set, not official" until verified. Drafted by Ezhuthu; review by Thirutham.
+set: fx-ssc-computer-1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original questions written to the official SSC CGL indicative syllabus and the references cited in content/lessons/fx-ssc-computer-1.yaml. Not taken from any previous-year paper. In review."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-30
+  exam: ssc-cgl
+questions:
+  # Topic 32: Computer basics
+  - id: 6a140000-a632-4000-8000-000000000001
+    topic_id: b051837c-9d47-7eb5-8004-0268416cbbe8
+    difficulty: 1
+    stem: "Which part of the CPU adds two numbers and compares two values?"
+    options:
+      - { id: a, text: "Control Unit" }
+      - { id: b, text: "Arithmetic Logic Unit" }
+      - { id: c, text: "Hard disk" }
+      - { id: d, text: "Power supply unit" }
+    correct: b
+    explanation: >-
+      The Arithmetic Logic Unit (ALU) does calculations such as addition and logical work such as comparison. The Control Unit directs the other parts and tells them when to act, but it does not calculate. A hard disk stores data and is outside the CPU. The power supply unit gives electricity to the computer. The name helps: arithmetic means calculation and logic means comparison.
+
+  - id: 6a140000-a632-4000-8000-000000000002
+    topic_id: b051837c-9d47-7eb5-8004-0268416cbbe8
+    difficulty: 2
+    stem: "Leela was typing a letter when the power failed, and the unsaved text was lost. In which memory was that text held?"
+    options:
+      - { id: a, text: "ROM" }
+      - { id: b, text: "Hard disk" }
+      - { id: c, text: "Pen drive" }
+      - { id: d, text: "RAM" }
+    correct: d
+    explanation: >-
+      Work in progress is held in RAM, which is volatile: it loses its contents when the power goes. Saving copies the work to a hard disk or another permanent store. ROM keeps its contents without power, but it holds start-up instructions and not a user's letter. If the text had been saved to the hard disk or a pen drive, it would still be there. Desktop computers are affected more, as they have no battery.
+
+  - id: 6a140000-a632-4000-8000-000000000003
+    topic_id: b051837c-9d47-7eb5-8004-0268416cbbe8
+    difficulty: 3
+    stem: "Taking 1 GB as 1024 MB, how many files of 8 MB each can a 2 GB pen drive hold, if all its space can be used?"
+    options:
+      - { id: a, text: "256" }
+      - { id: b, text: "128" }
+      - { id: c, text: "250" }
+      - { id: d, text: "512" }
+    correct: a
+    explanation: >-
+      2 GB = 2 × 1024 = 2048 MB. Dividing by the size of one file, 2048 ÷ 8 = 256 files. The option 250 comes from taking 1 GB as 1000 MB, which the question does not allow. The option 128 is the answer for 1 GB, and 512 is the answer for 4 GB. In practice a little space is used by the system, but the question tells you to ignore that.
+
+  - id: 6a140000-a632-4000-8000-000000000004
+    topic_id: b051837c-9d47-7eb5-8004-0268416cbbe8
+    difficulty: 1
+    stem: "Three of these devices give output from a computer. Which one sends information into it?"
+    options:
+      - { id: a, text: "Projector" }
+      - { id: b, text: "Plotter" }
+      - { id: c, text: "Scanner" }
+      - { id: d, text: "Speaker" }
+    correct: c
+    explanation: >-
+      A scanner reads a printed page or picture and sends it into the computer, so it is an input device. A projector shows the screen on a wall, a plotter draws large plans on paper, and a speaker gives sound. These three bring information out of the computer. A scanner is often built into the same machine as a printer, and so it may be taken for an output device. Ask which way the data moves.
+
+  - id: 6a140000-a632-4000-8000-000000000005
+    topic_id: b051837c-9d47-7eb5-8004-0268416cbbe8
+    difficulty: 1
+    stem: "You delete a paragraph by mistake in a Windows program. Which keys usually bring it back at once?"
+    options:
+      - { id: a, text: "Ctrl + X" }
+      - { id: b, text: "Ctrl + Z" }
+      - { id: c, text: "Ctrl + V" }
+      - { id: d, text: "Ctrl + A" }
+    correct: b
+    explanation: >-
+      Ctrl + Z is the undo command, which reverses the last action. Ctrl + X cuts the selected text. Ctrl + V pastes what was last cut or copied, so it would help only if the paragraph had been cut and not deleted. Ctrl + A selects everything. If you undo one step too many, Ctrl + Y usually brings the action back.
+
+  - id: 6a140000-a632-4000-8000-000000000006
+    topic_id: b051837c-9d47-7eb5-8004-0268416cbbe8
+    difficulty: 2
+    stem: "Which key combination opens Windows Explorer (File Explorer)?"
+    options:
+      - { id: a, text: "Windows + E" }
+      - { id: b, text: "Windows + D" }
+      - { id: c, text: "Windows + L" }
+      - { id: d, text: "Ctrl + E" }
+    correct: a
+    explanation: >-
+      The Windows key with E opens Explorer, where you can see drives, folders and files. The Windows key with D shows the desktop, and with L it locks the computer. Ctrl + E has other uses, such as centring text in Word. The letters are easy to remember: E for Explorer, D for Desktop and L for Lock.
+
+  - id: 6a140000-a632-4000-8000-000000000007
+    topic_id: b051837c-9d47-7eb5-8004-0268416cbbe8
+    difficulty: 2
+    stem: "An office wants to be safe if the hard disk of its computer fails. Which is the best way to keep a backup of its files?"
+    options:
+      - { id: a, text: "In another folder on the same hard disk" }
+      - { id: b, text: "In the RAM of the same computer" }
+      - { id: c, text: "In the Recycle Bin" }
+      - { id: d, text: "On an external hard disk kept in another place" }
+    correct: d
+    explanation: >-
+      A backup is useful only if it survives the loss of the original. An external disk kept elsewhere is safe from failure of the computer, theft and fire in the office. A folder on the same disk would be lost with that disk. RAM is emptied when the power goes off. The Recycle Bin holds deleted files on the same disk and may be cleared at any time.
+
+  - id: 6a140000-a632-4000-8000-000000000008
+    topic_id: b051837c-9d47-7eb5-8004-0268416cbbe8
+    difficulty: 3
+    stem: "Which port carries both picture and sound from a computer to a television through one cable?"
+    options:
+      - { id: a, text: "VGA" }
+      - { id: b, text: "Ethernet" }
+      - { id: c, text: "HDMI" }
+      - { id: d, text: "PS/2" }
+    correct: c
+    explanation: >-
+      HDMI stands for High-Definition Multimedia Interface, and it carries digital picture and sound together. VGA is an older port that carries only the picture, so sound needs a separate cable. An Ethernet port joins the computer to a wired network. PS/2 is an old round port for a keyboard or mouse. The words "both picture and sound" are what separate HDMI from VGA.
+
+  - id: 6a140000-a632-4000-8000-000000000009
+    topic_id: b051837c-9d47-7eb5-8004-0268416cbbe8
+    difficulty: 3
+    stem: "Arrange these from the fastest to the slowest in giving data to the CPU: hard disk, cache, RAM."
+    options:
+      - { id: a, text: "RAM, cache, hard disk" }
+      - { id: b, text: "Cache, RAM, hard disk" }
+      - { id: c, text: "Hard disk, RAM, cache" }
+      - { id: d, text: "Cache, hard disk, RAM" }
+    correct: b
+    explanation: >-
+      Cache is a small and very fast memory in or near the CPU that keeps data needed often. RAM is larger and slower than cache. A hard disk has moving parts and is far slower than either. In general, the faster a memory is, the smaller and costlier per byte it is. That is why a computer uses all three together.
+
+  - id: 6a140000-a632-4000-8000-000000000010
+    topic_id: b051837c-9d47-7eb5-8004-0268416cbbe8
+    difficulty: 2
+    stem: "Which keys let you move from one open window to another in Windows without using the mouse?"
+    options:
+      - { id: a, text: "Alt + Tab" }
+      - { id: b, text: "Alt + F4" }
+      - { id: c, text: "Ctrl + F" }
+      - { id: d, text: "Shift + Delete" }
+    correct: a
+    explanation: >-
+      Hold Alt and press Tab to see the open windows and move among them. Alt + F4 closes the active window, so pressing it by mistake can end your work. Ctrl + F opens a search box in most programs. Shift + Delete removes a selected file for good, without sending it to the Recycle Bin. The first two begin with the same key and are often confused.
+
+  - id: 6a140000-a632-4000-8000-000000000011
+    topic_id: b051837c-9d47-7eb5-8004-0268416cbbe8
+    difficulty: 3
+    stem: |-
+      Consider the following statements about computer memory:
+      1. ROM keeps its contents when the computer is switched off.
+      2. RAM is a kind of permanent storage.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "2 only" }
+      - { id: b, text: "Both 1 and 2" }
+      - { id: c, text: "Neither 1 nor 2" }
+      - { id: d, text: "1 only" }
+    correct: d
+    explanation: >-
+      ROM is non-volatile, so its contents stay without power. This is why it holds the instructions that the computer needs when it starts. RAM is volatile and works as a temporary store for programs and data in use, so the second statement is wrong. Hard disks, solid-state drives and pen drives are the usual permanent stores for a user's files.
+
+  - id: 6a140000-a632-4000-8000-000000000012
+    topic_id: b051837c-9d47-7eb5-8004-0268416cbbe8
+    difficulty: 3
+    stem: "In Windows Explorer you select a file on the hard disk, press Ctrl + X, open another folder and press Ctrl + V. What is the result?"
+    options:
+      - { id: a, text: "There are now two copies of the file" }
+      - { id: b, text: "The file is in the Recycle Bin" }
+      - { id: c, text: "The file is in the new folder only" }
+      - { id: d, text: "The file has a new name" }
+    correct: c
+    explanation: >-
+      Ctrl + X cuts and Ctrl + V pastes, so the file moves from the old folder to the new one. With Ctrl + C in place of Ctrl + X, the file would be copied and would exist in both folders. The Recycle Bin is used when a file is deleted. To give a file a new name, select it and press F2.
+
+  # Topic 33: Software
+  - id: 6a140000-a633-4000-8000-000000000001
+    topic_id: faebeed7-664d-70c1-8e12-ba3e3ff498fb
+    difficulty: 1
+    stem: "Which of these is an example of system software?"
+    options:
+      - { id: a, text: "MS Word" }
+      - { id: b, text: "MS Excel" }
+      - { id: c, text: "Windows" }
+      - { id: d, text: "PowerPoint" }
+    correct: c
+    explanation: >-
+      Windows is an operating system. It manages memory, files, devices and other programs, so it is system software. Word, Excel and PowerPoint do particular jobs for the user (documents, calculations and presentations) and are application software. They need an operating system to run. All four come from the same company, Microsoft, so the maker does not help you to choose.
+
+  - id: 6a140000-a633-4000-8000-000000000002
+    topic_id: faebeed7-664d-70c1-8e12-ba3e3ff498fb
+    difficulty: 1
+    stem: "With which sign must a formula begin in an MS Excel cell?"
+    options:
+      - { id: a, text: "=" }
+      - { id: b, text: "#" }
+      - { id: c, text: "$" }
+      - { id: d, text: "&" }
+    correct: a
+    explanation: >-
+      The equals sign tells Excel that what follows has to be worked out, as in =A1+B1. Without it, A1+B1 would be shown as plain text. The dollar sign is used within a formula to fix a row or column. The ampersand joins pieces of text. The hash sign appears in error messages such as #DIV/0! and has no part in starting a formula.
+
+  - id: 6a140000-a633-4000-8000-000000000003
+    topic_id: faebeed7-664d-70c1-8e12-ba3e3ff498fb
+    difficulty: 2
+    stem: "In an Excel sheet, cells A1, A2, A3 and A4 contain 5, 10, 15 and 20. What does =SUM(A1:A4) show?"
+    options:
+      - { id: a, text: "25" }
+      - { id: b, text: "4" }
+      - { id: c, text: "12.5" }
+      - { id: d, text: "50" }
+    correct: d
+    explanation: >-
+      A1:A4 means all the cells from A1 to A4, so the sum is 5 + 10 + 15 + 20 = 50. The option 25 adds only the first and last cells, which is what =SUM(A1,A4) with a comma would do. The option 12.5 is the average, given by =AVERAGE(A1:A4). The option 4 is the number of cells, given by =COUNT(A1:A4).
+
+  - id: 6a140000-a633-4000-8000-000000000004
+    topic_id: faebeed7-664d-70c1-8e12-ba3e3ff498fb
+    difficulty: 1
+    stem: "What is the address of the Excel cell in the third column and the seventh row?"
+    options:
+      - { id: a, text: "7C" }
+      - { id: b, text: "C7" }
+      - { id: c, text: "G3" }
+      - { id: d, text: "D7" }
+    correct: b
+    explanation: >-
+      Columns have letters and rows have numbers. The third column is C and the seventh row is 7. The column always comes first, so the address is C7. The option 7C has the right parts in the wrong order. G3 is the seventh column and the third row. D is the fourth column.
+
+  - id: 6a140000-a633-4000-8000-000000000005
+    topic_id: faebeed7-664d-70c1-8e12-ba3e3ff498fb
+    difficulty: 4
+    stem: "Cell C1 contains the formula =A1*$B$1. If it is copied to cell C2, what formula will C2 contain?"
+    options:
+      - { id: a, text: "=A2*$B$1" }
+      - { id: b, text: "=A2*$B$2" }
+      - { id: c, text: "=A1*$B$1" }
+      - { id: d, text: "=B1*$B$1" }
+    correct: a
+    explanation: >-
+      A1 is a relative reference, so when the formula moves down one row it becomes A2. $B$1 is an absolute reference. The dollar signs fix both the column and the row, so it stays the same. The second option changes a fixed reference. The third changes nothing, which would happen only if A1 were also fixed. This is useful when each row must be multiplied by one common rate kept in a single cell.
+
+  - id: 6a140000-a633-4000-8000-000000000006
+    topic_id: faebeed7-664d-70c1-8e12-ba3e3ff498fb
+    difficulty: 2
+    stem: "In MS Word, which keys open the box for finding a word and replacing it with another?"
+    options:
+      - { id: a, text: "Ctrl + F4" }
+      - { id: b, text: "Ctrl + R" }
+      - { id: c, text: "Ctrl + H" }
+      - { id: d, text: "Ctrl + P" }
+    correct: c
+    explanation: >-
+      Ctrl + H opens Find and Replace with the Replace tab ready. Ctrl + R aligns a paragraph to the right, although many learners expect R to stand for "replace". Ctrl + P opens the print screen. Ctrl + F4 closes the current document window. Ctrl + F only finds a word. For replacing the same word in a long document, "Replace All" does the work in one step.
+
+  - id: 6a140000-a633-4000-8000-000000000007
+    topic_id: faebeed7-664d-70c1-8e12-ba3e3ff498fb
+    difficulty: 3
+    stem: "An office must send the same letter to 300 people, each with a different name and address taken from a list. Which feature of MS Word suits this job best?"
+    options:
+      - { id: a, text: "Track Changes" }
+      - { id: b, text: "Mail Merge" }
+      - { id: c, text: "Header and Footer" }
+      - { id: d, text: "Word Count" }
+    correct: b
+    explanation: >-
+      Mail Merge joins one main letter with a list of names and addresses and makes a separate letter for each person. Track Changes shows edits made to a document. A header or footer repeats the same text on every page, so it cannot change from one person to the next. Word Count gives the number of words. The words "same letter" and "different name" point to a merge.
+
+  - id: 6a140000-a633-4000-8000-000000000008
+    topic_id: faebeed7-664d-70c1-8e12-ba3e3ff498fb
+    difficulty: 2
+    stem: "Which key starts a PowerPoint slide show from the first slide?"
+    options:
+      - { id: a, text: "F1" }
+      - { id: b, text: "F2" }
+      - { id: c, text: "Esc" }
+      - { id: d, text: "F5" }
+    correct: d
+    explanation: >-
+      F5 starts the show from the first slide, whichever slide you are working on. Shift + F5 starts it from the current slide. Esc ends the show. F1 opens help in most Windows programs. F2 is used in Explorer to rename a file. In a web browser F5 has another use, to load the page again, so the answer depends on the program named in the question.
+
+  - id: 6a140000-a633-4000-8000-000000000009
+    topic_id: faebeed7-664d-70c1-8e12-ba3e3ff498fb
+    difficulty: 2
+    stem: "Which file name shows a presentation saved in the usual format of recent PowerPoint versions?"
+    options:
+      - { id: a, text: "budget.pptx" }
+      - { id: b, text: "budget.xlsx" }
+      - { id: c, text: "budget.docx" }
+      - { id: d, text: "budget.txt" }
+    correct: a
+    explanation: >-
+      The extension .pptx belongs to PowerPoint. A .xlsx file is an Excel workbook, a .docx file is a Word document and a .txt file is plain text. The first part of the name, "budget", is chosen by the user and tells nothing about the program. Older versions of PowerPoint used .ppt, and the added "x" marks the newer format.
+
+  - id: 6a140000-a633-4000-8000-000000000010
+    topic_id: faebeed7-664d-70c1-8e12-ba3e3ff498fb
+    difficulty: 4
+    stem: "Cell B1 of an Excel sheet contains 40. What does the formula =IF(B1>=40,\"Pass\",\"Fail\") show?"
+    options:
+      - { id: a, text: "Fail" }
+      - { id: b, text: "40" }
+      - { id: c, text: "Pass" }
+      - { id: d, text: "An error message" }
+    correct: c
+    explanation: >-
+      The IF function tests a condition. If it is true, Excel shows the second item, and if it is false, the third. The condition is "B1 is greater than or equal to 40". As B1 is exactly 40, it is true, and the result is Pass. With > in place of >=, the result would be Fail. The formula is written correctly, so there is no error.
+
+  - id: 6a140000-a633-4000-8000-000000000011
+    topic_id: faebeed7-664d-70c1-8e12-ba3e3ff498fb
+    difficulty: 3
+    stem: "In PowerPoint, what is the effect called that is seen when one slide changes to the next?"
+    options:
+      - { id: a, text: "Animation" }
+      - { id: b, text: "Transition" }
+      - { id: c, text: "Layout" }
+      - { id: d, text: "Slide Master" }
+    correct: b
+    explanation: >-
+      A transition is the effect between two slides, such as a fade. An animation is applied to an object within a slide, such as a line of text or a picture that appears on a click. The layout decides where the title, text and pictures are placed. The Slide Master sets the common design of all slides. Transition and animation are the pair most often confused.
+
+  - id: 6a140000-a633-4000-8000-000000000012
+    topic_id: faebeed7-664d-70c1-8e12-ba3e3ff498fb
+    difficulty: 3
+    stem: "A program in Windows has stopped responding. Which tool lets you see running programs and end that one?"
+    options:
+      - { id: a, text: "Task Manager" }
+      - { id: b, text: "Notepad" }
+      - { id: c, text: "Paint" }
+      - { id: d, text: "Recycle Bin" }
+    correct: a
+    explanation: >-
+      Task Manager lists running programs along with their use of the processor and memory, and it can end one that is stuck. Ctrl + Shift + Esc opens it. Work not saved in that program may be lost, so try waiting a little first. Notepad is a simple text editor, Paint is for drawing, and the Recycle Bin holds deleted files.
+
+  # Topic 34: Internet and e-mail
+  - id: 6a140000-a634-4000-8000-000000000001
+    topic_id: a3311e94-cb4a-71da-812f-a987567eaec9
+    difficulty: 2
+    stem: "In the web address https://www.example.com/help, which part is the protocol?"
+    options:
+      - { id: a, text: "www" }
+      - { id: b, text: "example.com" }
+      - { id: c, text: "/help" }
+      - { id: d, text: "https" }
+    correct: d
+    explanation: >-
+      The protocol is the set of rules used to transfer the page, and it comes before "://". Here it is https, in which the "s" shows that the connection is encrypted. "example.com" is the domain, and "www" is a common first part of a site's name. "/help" is the path to one page on the site. Read an address from left to right as protocol, site and page.
+
+  - id: 6a140000-a634-4000-8000-000000000002
+    topic_id: a3311e94-cb4a-71da-812f-a987567eaec9
+    difficulty: 2
+    stem: "You want to e-mail a notice to many people without letting them see one another's addresses. In which field should you put the addresses?"
+    options:
+      - { id: a, text: "To" }
+      - { id: b, text: "Bcc" }
+      - { id: c, text: "Cc" }
+      - { id: d, text: "Subject" }
+    correct: b
+    explanation: >-
+      Bcc stands for blind carbon copy. Addresses placed there are hidden from the other receivers, which protects their privacy. Addresses in "To" and "Cc" can be seen by everyone who gets the message. The subject line tells what the message is about and does not take addresses. Remember "blind" as "cannot be seen".
+
+  - id: 6a140000-a634-4000-8000-000000000003
+    topic_id: a3311e94-cb4a-71da-812f-a987567eaec9
+    difficulty: 1
+    stem: "A candidate sends a scanned photograph from her computer to an application website. This action is called:"
+    options:
+      - { id: a, text: "uploading" }
+      - { id: b, text: "downloading" }
+      - { id: c, text: "browsing" }
+      - { id: d, text: "formatting" }
+    correct: a
+    explanation: >-
+      Uploading means sending a file from your own computer to another computer, such as the server of a website. Downloading is the reverse: saving the admit card from the website to her computer would be a download. Browsing means viewing web pages. Formatting means changing the look of text, or preparing a disk for use. The direction of the file decides the word.
+
+  - id: 6a140000-a634-4000-8000-000000000004
+    topic_id: a3311e94-cb4a-71da-812f-a987567eaec9
+    difficulty: 2
+    stem: "Which of these is a web browser?"
+    options:
+      - { id: a, text: "Gmail" }
+      - { id: b, text: "Bing" }
+      - { id: c, text: "Mozilla Firefox" }
+      - { id: d, text: "Wikipedia" }
+    correct: c
+    explanation: >-
+      A browser is a program on your device that opens web pages, and Firefox is one. Chrome, Edge and Safari are others. Gmail is an e-mail service, Bing is a search engine and Wikipedia is an online encyclopedia. You need a browser, or a separate app, to use each of these three. A search engine is a website that you visit with the help of a browser.
+
+  - id: 6a140000-a634-4000-8000-000000000005
+    topic_id: a3311e94-cb4a-71da-812f-a987567eaec9
+    difficulty: 3
+    stem: "How can you tell a search engine to look for an exact phrase, with the words in the same order?"
+    options:
+      - { id: a, text: "Write the phrase in capital letters" }
+      - { id: b, text: "Put a minus sign before the phrase" }
+      - { id: c, text: "Add the word \"exact\" at the end" }
+      - { id: d, text: "Put the phrase within double quotation marks" }
+    correct: d
+    explanation: >-
+      Double quotation marks ask for the words together and in that order, as in "directive principles of state policy". Capital letters make no difference in the common search engines. A minus sign before a word leaves out pages that contain it, which is the opposite of what is wanted. The word "exact" would simply be treated as one more word to search for.
+
+  - id: 6a140000-a634-4000-8000-000000000006
+    topic_id: a3311e94-cb4a-71da-812f-a987567eaec9
+    difficulty: 2
+    stem: "Which of these is written in the correct form of an e-mail address?"
+    options:
+      - { id: a, text: "priya.k.example.com" }
+      - { id: b, text: "priya.k@example.com" }
+      - { id: c, text: "priya k@example.com" }
+      - { id: d, text: "www.priya.k@example" }
+    correct: b
+    explanation: >-
+      An e-mail address has a user name, one @ sign and a domain name, without spaces. The second option has all three parts. The first has no @ sign, so it looks like a website. The third has a space in the user name. The last has no ending such as .com after "example", and "www" belongs to web addresses and not to e-mail.
+
+  - id: 6a140000-a634-4000-8000-000000000007
+    topic_id: a3311e94-cb4a-71da-812f-a987567eaec9
+    difficulty: 2
+    stem: "A message was sent to you and five others, all in the \"To\" field. You want your answer to reach the sender and the five others. Which button should you use?"
+    options:
+      - { id: a, text: "Reply all" }
+      - { id: b, text: "Reply" }
+      - { id: c, text: "Archive" }
+      - { id: d, text: "Save draft" }
+    correct: a
+    explanation: >-
+      "Reply all" sends your answer to the sender and to everyone else in the To and Cc fields. "Reply" goes to the sender only. "Archive" takes a message out of the inbox without deleting it, and "Save draft" keeps an unfinished message without sending it. Before using "Reply all", check that everyone on the list really needs your answer.
+
+  - id: 6a140000-a634-4000-8000-000000000008
+    topic_id: a3311e94-cb4a-71da-812f-a987567eaec9
+    difficulty: 3
+    stem: "Which organisation developed and runs the Unified Payments Interface (UPI)?"
+    options:
+      - { id: a, text: "Securities and Exchange Board of India" }
+      - { id: b, text: "State Bank of India" }
+      - { id: c, text: "National Payments Corporation of India" }
+      - { id: d, text: "Life Insurance Corporation of India" }
+    correct: c
+    explanation: >-
+      The National Payments Corporation of India (NPCI) runs UPI, as well as IMPS and the RuPay card network. It was set up with the support of the Reserve Bank of India and the Indian Banks' Association. SEBI regulates the securities market. The State Bank of India is one of many banks that offer UPI to customers. The Life Insurance Corporation sells insurance.
+
+  - id: 6a140000-a634-4000-8000-000000000009
+    topic_id: a3311e94-cb4a-71da-812f-a987567eaec9
+    difficulty: 1
+    stem: "A caller says that he is from your bank and asks for the OTP that has just reached your phone. What should you do?"
+    options:
+      - { id: a, text: "Give the OTP if he knows your account number" }
+      - { id: b, text: "Send the OTP by e-mail, as that is safer" }
+      - { id: c, text: "Give only the first three digits" }
+      - { id: d, text: "Refuse, end the call and contact the bank on its official number" }
+    correct: d
+    explanation: >-
+      An OTP approves a payment or a login, and no bank asks for it. A cheat may already know your name or account number, so that proves nothing. Sending it by e-mail or giving a part of it is also unsafe. End the call and use the number printed on your card or on the bank's own website. If money has been taken, report it at once to the bank and to the helpline 1930.
+
+  - id: 6a140000-a634-4000-8000-000000000010
+    topic_id: a3311e94-cb4a-71da-812f-a987567eaec9
+    difficulty: 3
+    stem: "How many characters does an IFSC, used to identify a bank branch in online transfers, contain?"
+    options:
+      - { id: a, text: "9" }
+      - { id: b, text: "11" }
+      - { id: c, text: "12" }
+      - { id: d, text: "16" }
+    correct: b
+    explanation: >-
+      The Indian Financial System Code has 11 characters. The first four are letters for the bank, the fifth is zero, and the last six stand for the branch. The MICR code on a cheque has 9 digits. An Aadhaar number has 12 digits, and most debit cards have 16 digits. All these numbers are met in banking, which is why the options look familiar.
+
+  - id: 6a140000-a634-4000-8000-000000000011
+    topic_id: a3311e94-cb4a-71da-812f-a987567eaec9
+    difficulty: 3
+    stem: "What is the full form of RTGS, a system used for large bank transfers?"
+    options:
+      - { id: a, text: "Real Time Gross Settlement" }
+      - { id: b, text: "Rapid Transfer of Government Securities" }
+      - { id: c, text: "Real Time Group Service" }
+      - { id: d, text: "Registered Transfer and Gross Savings" }
+    correct: a
+    explanation: >-
+      RTGS stands for Real Time Gross Settlement. "Real time" means that each payment is dealt with when it is received. "Gross" means that payments are settled one by one, without being set off against others. NEFT, by contrast, settles payments in half-hourly batches. RTGS is meant for large amounts. The other options are made up of words that merely fit the letters.
+
+  - id: 6a140000-a634-4000-8000-000000000012
+    topic_id: a3311e94-cb4a-71da-812f-a987567eaec9
+    difficulty: 4
+    stem: |-
+      Consider the following statements:
+      1. The internet and the World Wide Web are the same thing.
+      2. A UPI PIN has to be entered to receive money.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Neither 1 nor 2" }
+      - { id: d, text: "Both 1 and 2" }
+    correct: c
+    explanation: >-
+      The internet is the network of connected computers, while the World Wide Web is the collection of linked pages that is reached over it. E-mail is another service of the internet. A UPI PIN approves a payment out of your account. It is never needed to receive money, and anyone who asks you to enter it for that purpose is trying to cheat you. So both statements are wrong.
+
+  # Topic 35: Networking and cyber security
+  - id: 6a140000-a635-4000-8000-000000000001
+    topic_id: c915e9aa-63b2-73b3-8d0e-1f20b143f30f
+    difficulty: 1
+    stem: "The computers in one school building are joined so that they can share files and a printer. What kind of network is this?"
+    options:
+      - { id: a, text: "WAN" }
+      - { id: b, text: "LAN" }
+      - { id: c, text: "MAN" }
+      - { id: d, text: "PAN" }
+    correct: b
+    explanation: >-
+      A Local Area Network (LAN) covers a small area such as a room, a building or a campus. A Metropolitan Area Network (MAN) covers a city. A Wide Area Network (WAN) covers a country or more, and the internet is the largest example. A Personal Area Network (PAN) joins devices around one person, such as a phone and a headset by Bluetooth.
+
+  - id: 6a140000-a635-4000-8000-000000000002
+    topic_id: c915e9aa-63b2-73b3-8d0e-1f20b143f30f
+    difficulty: 2
+    stem: "Which device joins different networks and chooses the path along which data travels between them?"
+    options:
+      - { id: a, text: "Router" }
+      - { id: b, text: "Repeater" }
+      - { id: c, text: "Hub" }
+      - { id: d, text: "Monitor" }
+    correct: a
+    explanation: >-
+      A router connects networks, for example a home network with the internet, and sends each packet of data along a suitable path. A repeater only strengthens a weak signal. A hub joins computers within one network and sends everything to all of them. A monitor is an output device and not a network device. The word "route" in the name of the device tells you its work.
+
+  - id: 6a140000-a635-4000-8000-000000000003
+    topic_id: c915e9aa-63b2-73b3-8d0e-1f20b143f30f
+    difficulty: 3
+    stem: "Which of these is a valid IPv4 address?"
+    options:
+      - { id: a, text: "192.168.1" }
+      - { id: b, text: "10.0.0.256" }
+      - { id: c, text: "172.16.300.4" }
+      - { id: d, text: "192.168.1.25" }
+    correct: d
+    explanation: >-
+      An IPv4 address has 32 bits, written as four numbers separated by dots. Each number stands for 8 bits, so it must lie between 0 and 255. The last option satisfies this. The first has only three numbers. The second contains 256 and the third contains 300, and both are above the limit. Check the count of numbers first and the range next.
+
+  - id: 6a140000-a635-4000-8000-000000000004
+    topic_id: c915e9aa-63b2-73b3-8d0e-1f20b143f30f
+    difficulty: 2
+    stem: "You receive an e-mail that looks like one from your bank, with a link to a page that asks for your password. The page is false. What is this trick called?"
+    options:
+      - { id: a, text: "Formatting" }
+      - { id: b, text: "Encryption" }
+      - { id: c, text: "Phishing" }
+      - { id: d, text: "Buffering" }
+    correct: c
+    explanation: >-
+      Phishing uses a false message or website that copies a trusted one in order to steal passwords or card details. The word is a play on "fishing", with the message as bait. Encryption is a protection: it changes data so that others cannot read it. Formatting prepares a disk or changes the look of text. Buffering is loading part of a video before it plays. Open the bank's site by typing its address yourself.
+
+  - id: 6a140000-a635-4000-8000-000000000005
+    topic_id: c915e9aa-63b2-73b3-8d0e-1f20b143f30f
+    difficulty: 2
+    stem: "All files on an office computer are suddenly locked, and a message demands payment to open them. What kind of malware is this?"
+    options:
+      - { id: a, text: "Adware" }
+      - { id: b, text: "Ransomware" }
+      - { id: c, text: "Keylogger" }
+      - { id: d, text: "Spyware" }
+    correct: b
+    explanation: >-
+      Ransomware encrypts files and asks for a ransom to unlock them. Adware shows unwanted advertisements. A keylogger records what is typed. Spyware collects information in secret, so its maker does not want you to notice it. Paying does not guarantee that the files will come back. The best protection is a recent backup kept on a device that is not always connected.
+
+  - id: 6a140000-a635-4000-8000-000000000006
+    topic_id: c915e9aa-63b2-73b3-8d0e-1f20b143f30f
+    difficulty: 4
+    stem: "Which of these is a true example of two-factor authentication?"
+    options:
+      - { id: a, text: "A password and a code produced on your own phone" }
+      - { id: b, text: "A password typed twice" }
+      - { id: c, text: "A password and the name of your first school" }
+      - { id: d, text: "Two different passwords" }
+    correct: a
+    explanation: >-
+      The factors are of different kinds: something you know (a password), something you have (a phone or key) and something you are (a fingerprint). A password with a code from your phone uses two kinds. The name of a school, a second password and the same password typed again are all things you know, so they count as one factor. A thief who learns your password still cannot log in without your phone.
+
+  - id: 6a140000-a635-4000-8000-000000000007
+    topic_id: c915e9aa-63b2-73b3-8d0e-1f20b143f30f
+    difficulty: 1
+    stem: "Which of these would be the strongest password?"
+    options:
+      - { id: a, text: "12345678" }
+      - { id: b, text: "password" }
+      - { id: c, text: "ravi1999" }
+      - { id: d, text: "Mango!river27*Lamp" }
+    correct: d
+    explanation: >-
+      A strong password is long, mixes different kinds of characters and cannot be guessed from facts about you. The last option is much longer than the others and joins unrelated words with digits and signs. "12345678" and "password" are among the first ones that attackers try. A name with a year of birth is easy to guess. Use a different password for each account, and never use an example printed in a book or an app.
+
+  - id: 6a140000-a635-4000-8000-000000000008
+    topic_id: c915e9aa-63b2-73b3-8d0e-1f20b143f30f
+    difficulty: 2
+    stem: "What is the main work of a firewall in a computer network?"
+    options:
+      - { id: a, text: "To cool the processor" }
+      - { id: b, text: "To make copies of files" }
+      - { id: c, text: "To allow or block traffic according to set rules" }
+      - { id: d, text: "To increase the speed of the internet" }
+    correct: c
+    explanation: >-
+      A firewall stands between a network and the outside and checks the data that goes in and out. It allows or blocks each connection by fixed rules. It may be a program or a separate device. A fan or heat sink cools the processor. Copies of files are made by backup software. A firewall does not raise the speed. It also does not replace an antivirus program, which looks for harmful files.
+
+  - id: 6a140000-a635-4000-8000-000000000009
+    topic_id: c915e9aa-63b2-73b3-8d0e-1f20b143f30f
+    difficulty: 3
+    stem: "What does the DNS (Domain Name System) do when you type the name of a website?"
+    options:
+      - { id: a, text: "It removes viruses from the page" }
+      - { id: b, text: "It finds the IP address that belongs to the name" }
+      - { id: c, text: "It stores your password for the site" }
+      - { id: d, text: "It changes the language of the page" }
+    correct: b
+    explanation: >-
+      Computers reach each other by IP address, but people find names easier to remember. The DNS works like a directory: it takes a name such as example.com and gives back the matching IP address. It does not check pages for viruses. Passwords may be stored by the browser or a password manager. A change of language is done by the website or by a translation tool.
+
+  - id: 6a140000-a635-4000-8000-000000000010
+    topic_id: c915e9aa-63b2-73b3-8d0e-1f20b143f30f
+    difficulty: 4
+    stem: "What is the main difference between a computer worm and a computer virus?"
+    options:
+      - { id: a, text: "A worm can spread by itself over a network, while a virus needs a file or program to carry it" }
+      - { id: b, text: "A worm harms only the monitor, while a virus harms only the keyboard" }
+      - { id: c, text: "A worm is useful software, while a virus is harmful" }
+      - { id: d, text: "A worm affects only mobile phones, while a virus affects only computers" }
+    correct: a
+    explanation: >-
+      A virus attaches itself to a file or program and spreads when someone runs or shares that file. A worm is complete in itself and copies itself from one computer to another through a network, often without any action by the user. Both are malware and both can affect many kinds of devices. Neither attacks a monitor or keyboard as such. A Trojan, a third kind, hides inside software that looks useful.
+
+  - id: 6a140000-a635-4000-8000-000000000011
+    topic_id: c915e9aa-63b2-73b3-8d0e-1f20b143f30f
+    difficulty: 4
+    stem: |-
+      Match the protocol with its use.
+      A. SMTP
+      B. FTP
+      C. HTTPS
+      1. Encrypted transfer of web pages
+      2. Sending e-mail
+      3. Transfer of files
+    options:
+      - { id: a, text: "A-1, B-3, C-2" }
+      - { id: b, text: "A-3, B-2, C-1" }
+      - { id: c, text: "A-2, B-1, C-3" }
+      - { id: d, text: "A-2, B-3, C-1" }
+    correct: d
+    explanation: >-
+      SMTP is the Simple Mail Transfer Protocol and is used to send e-mail. FTP is the File Transfer Protocol. HTTPS is the secure form of the Hypertext Transfer Protocol, which carries web pages in encrypted form. For receiving e-mail the protocols are POP3 and IMAP. The letter M in SMTP stands for mail and the F in FTP for file, so the full forms give the answer.
+
+  - id: 6a140000-a635-4000-8000-000000000012
+    topic_id: c915e9aa-63b2-73b3-8d0e-1f20b143f30f
+    difficulty: 3
+    stem: "In India, which helpline number should a person call at once to report money lost in an online financial fraud?"
+    options:
+      - { id: a, text: "1098" }
+      - { id: b, text: "139" }
+      - { id: c, text: "1930" }
+      - { id: d, text: "108" }
+    correct: c
+    explanation: >-
+      The national cyber crime helpline is 1930, and a complaint can also be made at cybercrime.gov.in, the portal of the Ministry of Home Affairs. A quick call gives a better chance of stopping the money before it is withdrawn. The number 1098 is for children in need of help, 139 is for railway enquiries and help, and 108 is for ambulance and emergency service in many States. Tell your bank as well.

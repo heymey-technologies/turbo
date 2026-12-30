@@ -70,7 +70,7 @@ select vault.update_secret((select id from vault.secrets where name='papers_serv
 
 **heymey-desk:** no change.
 
-Stay on Hobby. Claude pushes the redeploy trigger after the SQL.
+The team is on Vercel Pro. Claude pushes the redeploy trigger after the SQL.
 
 ## 4. Render (heymey-papers) → Environment
 
@@ -94,7 +94,7 @@ gh secret set ANDROID_CERT_SHA256
 gh secret list
 ```
 
-## 6. Razorpay (test mode now)
+## 6. Razorpay (live since December 2026; these were the test steps)
 
 1. Webhooks → URL `https://api.heymey.app/v1/webhooks/razorpay`, secret `<generate your own: openssl rand -hex 32>`.
    Events: payment.captured, payment.failed, order.paid, refund.processed, refund.failed, and all subscription.* events.

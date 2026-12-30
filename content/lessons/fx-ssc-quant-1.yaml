@@ -1,0 +1,633 @@
+# SSC CGL lessons for Quantitative Aptitude and Mathematical Abilities (shared with CHSL), part 1: number systems, percentages, ratio, roots and averages, interest.
+# Written to the focus-exam lesson standard (docs/content/FOCUS_EXAMS.md) for aptitude topics. Drafted by Ezhuthu; review by Thirutham.
+review_status: in_review
+source_citation: "HeyMey original lesson written to the focus-exam lesson standard against the SSC CGL 2025 notice syllabus and the government sources in each lesson's references. In review, not yet verified."
+lessons:
+
+  - topic_id: 52c3a202-48ee-7b66-806e-5121021a85cc
+    title: "Number Systems: whole numbers, decimals, fractions and relationships between numbers"
+    reading_minutes: 8
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 6 to Class 8 Mathematics, chapters on factors and multiples, fractions and decimals; Class 10 Mathematics, chapter on real numbers"
+    body: |
+      # Number Systems
+
+      ## What this topic covers
+
+      This topic is about how numbers divide, combine and compare. It covers divisibility, factors, HCF and LCM, remainders, unit digits, fractions and recurring decimals. It maps to the "Number Systems" line of the SSC CGL quantitative syllabus: whole numbers, decimals, fractions and relationships between numbers.
+
+      ## Core ideas
+
+      ### Kinds of numbers
+
+      Whole numbers are 0, 1, 2, 3 and so on. A **prime** has exactly two factors, 1 and itself; 2 is the only even prime, and 1 is not prime. Two numbers are **co-prime** when their HCF is 1, even if neither is prime (8 and 15, for example). A **rational** number can be written as p/q with whole numbers p and q, q not zero. Its decimal either stops or repeats.
+
+      ### Prime factors do most of the work
+
+      Write a number as a product of prime powers, N = p^a × q^b × r^c. Then:
+
+      - The number of factors is (a + 1)(b + 1)(c + 1).
+      - N is a perfect square when every power is even.
+      - The HCF of two numbers takes the lower power of each common prime. The LCM takes the higher power of every prime.
+
+      For two numbers, HCF × LCM = product of the numbers. This does not hold for three numbers.
+
+      ### Remainders
+
+      Dividend = divisor × quotient + remainder. Remainders can be added and multiplied before you divide. To find the remainder of 38 × 47 divided by 9, use 2 × 2 = 4 in place of the big product.
+
+      When a number leaves the same remainder r with several divisors, it has the form (LCM of the divisors) × k + r.
+
+      ### Unit digits
+
+      The unit digits of powers repeat. For 2, 3, 7 and 8 the cycle has length 4. For 4 and 9 it has length 2. Numbers ending in 0, 1, 5 and 6 never change their last digit. Divide the power by 4 and use the remainder. If the remainder is 0, use the fourth term of the cycle.
+
+      ### Zeros at the end of a factorial
+
+      Each zero needs a 2 and a 5. There are always more 2s, so count the 5s: divide n by 5, then by 25, then by 125, and add the whole-number parts.
+
+      ### Recurring decimals
+
+      A pure recurring decimal has one 9 in the denominator for each repeating digit: 0.454545... = 45/99 = 5/11. When some digits do not repeat, subtract them and add a 0 for each: 0.2333... = (23 − 2)/90 = 7/30.
+
+      ### Comparing fractions
+
+      Cross-multiply. For 4/7 and 5/9, compare 4 × 9 = 36 with 5 × 7 = 35. Since 36 is larger, 4/7 is larger.
+
+      ## Table: divisibility tests
+
+      | Divisor | Test |
+      |---|---|
+      | 3 or 9 | Digit sum is divisible by 3 or 9 |
+      | 4 | Last two digits form a multiple of 4 |
+      | 8 | Last three digits form a multiple of 8 |
+      | 11 | Difference between the two alternate digit sums is 0 or a multiple of 11 |
+      | 45, 72, 88 | Split into co-prime parts: 5 and 9, 8 and 9, 8 and 11 |
+
+      ## A method you can follow
+
+      1. Decide what is being asked: a factor, a multiple, a remainder or a size.
+      2. For "divides exactly into" think HCF. For "is divided by several numbers" think LCM.
+      3. Break numbers into primes when the question mentions factors or squares.
+      4. Test your answer in the original condition.
+
+      ## Worked examples
+
+      ### Example 1: counting factors
+
+      How many factors has 720?
+
+      **Working:** 720 = 2^4 × 3^2 × 5. Factors = 5 × 3 × 2 = 30. **Shortcut:** add one to each power and multiply. **Time:** 25 seconds.
+
+      ### Example 2: same remainder
+
+      Find the least number that leaves remainder 3 when divided by 8, 10 and 12.
+
+      **Working:** the LCM is 120, so the number is 120 + 3 = 123. (3 itself also fits the rule, but such questions want a number larger than the divisors.) **Time:** 30 seconds.
+
+      ### Example 3: greatest divisor
+
+      Find the greatest number that divides 95 and 143 leaving remainders 5 and 8.
+
+      **Working:** it divides 90 and 135 exactly. HCF(90, 135) = 45. Check: 95 = 45 × 2 + 5 and 143 = 45 × 3 + 8. **Time:** 35 seconds.
+
+      ### Example 4: unit digit
+
+      Find the unit digit of 8^43.
+
+      **Working:** the cycle is 8, 4, 2, 6. 43 leaves remainder 3 on division by 4, so the digit is 2. **Time:** 20 seconds.
+
+      ### Example 5: zeros of a factorial
+
+      How many zeros are at the end of 80!?
+
+      **Working:** 80/5 = 16 and 80/25 gives 3. Total 19. **Time:** 15 seconds.
+
+      ### Example 6: HCF and LCM
+
+      Two numbers have HCF 14 and LCM 420. One is 84. Find the other.
+
+      **Working:** other = 14 × 420 ÷ 84 = 70. Check: HCF(84, 70) = 14. **Time:** 25 seconds.
+
+      ## Common traps
+
+      - Counting multiples in a range and forgetting that both ends may count. Use (last − first)/step + 1.
+      - Testing 24 by 4 and 6. These are not co-prime; use 3 and 8.
+      - Using the first term of the unit-digit cycle when the power is a multiple of 4. It should be the fourth term.
+      - Writing 0.363636... as 36/100. The denominator is 99.
+
+      ## How it is asked
+
+      Expect short numerical questions: a missing digit, a remainder, a count of multiples, the largest of four fractions, or a pair of numbers described by HCF and LCM.
+
+      ## Quick revision
+
+      - HCF × LCM = product, for two numbers only.
+      - Number of factors: add 1 to each power, then multiply.
+      - Two numbers with HCF h are ha and hb, with a and b co-prime.
+      - Unit digits of 2, 3, 7 and 8 repeat every 4 powers.
+      - Zeros in n!: count the 5s.
+      - 0.abab... = ab/99.
+      - If N leaves remainder r on division by D, and d divides D, then N leaves the remainder of r on division by d.
+      - 1 is neither prime nor composite.
+
+      ## Exam tip
+
+      > **Exam tip:** When the options are numbers, test them. Dividing four options by 11 is often faster than solving for the digit.
+
+  - topic_id: 5dc6e1fd-1b82-7b58-8a56-2f44dc8cac5d
+    title: "Percentages"
+    reading_minutes: 7
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 7 and Class 8 Mathematics, chapter on comparing quantities"
+    body: |
+      # Percentages
+
+      ## What this topic covers
+
+      A percentage is a fraction whose denominator is 100. This lesson covers converting percentages, repeated changes, comparisons with a changing base, elections, examinations and mixtures that dry out. It maps to the "Percentages" line of the SSC CGL quantitative syllabus. Profit, discount and interest questions all rest on it.
+
+      ## Core ideas
+
+      ### Percentage of what?
+
+      Every percentage has a **base**, the quantity that counts as 100%. "A is 20% less than B" uses B as the base. "B is 25% more than A" uses A. Both can be true together, because the bases differ. Finding the base is the first step in every question.
+
+      ### Multipliers
+
+      A rise of 15% multiplies by 1.15, and a fall of 15% multiplies by 0.85. For changes one after another, multiply the multipliers. Do not add the percentages.
+
+      For two changes of a% and b% (use a minus sign for a fall), the net change is a + b + ab/100 percent. A rise of 10% followed by a fall of 10% gives 10 − 10 − 1 = −1, a fall of 1%.
+
+      ### Going back to the original
+
+      If a value after a 25% rise is 500, the original is 500 ÷ 1.25 = 400. Taking 25% off 500 gives 375, which is wrong, because the 25% was measured on the original.
+
+      ### Keeping expenditure fixed
+
+      Expenditure = price × consumption. If the price rises by r%, consumption must fall by r/(100 + r) × 100 percent to keep the spending the same. If the price falls by r%, consumption can rise by r/(100 − r) × 100 percent.
+
+      ### Things that do not change
+
+      In drying problems the solid part stays fixed while water leaves. In elections, separate the invalid votes first; the shares are usually of valid votes. In examinations, two students' marks are compared with one fixed pass mark. Write an equation for the fixed quantity.
+
+      ## Table: fractions worth memorising
+
+      | Fraction | Percent | Fraction | Percent |
+      |---|---|---|---|
+      | 1/3 | 33 1/3% | 1/8 | 12.5% |
+      | 1/6 | 16 2/3% | 3/8 | 37.5% |
+      | 1/7 | 14 2/7% | 5/8 | 62.5% |
+      | 1/9 | 11 1/9% | 1/11 | 9 1/11% |
+      | 1/12 | 8 1/3% | 1/16 | 6.25% |
+
+      ## A method you can follow
+
+      1. Name the base and call it 100 or 100x.
+      2. Turn each change into a multiplier or a fraction.
+      3. Multiply along the chain.
+      4. Match the result to the number given, and scale.
+
+      ## Worked examples
+
+      ### Example 1: chain of changes
+
+      A price of Rs 800 rises by 25% and then falls by 20%. Find the final price.
+
+      **Working:** 800 × 5/4 × 4/5 = 800. The two changes cancel. **Time:** 15 seconds.
+
+      ### Example 2: reverse percentage
+
+      After a 12% cut a salary is Rs 22,000. Find the old salary.
+
+      **Working:** 0.88 of the old salary is 22,000, so it was 22,000 ÷ 0.88 = Rs 25,000. **Time:** 25 seconds.
+
+      ### Example 3: comparison
+
+      A earns 20% more than B. By what percent does B earn less than A?
+
+      **Working:** let B = 100 and A = 120. The gap is 20 on a base of 120, which is 16 2/3%. **Shortcut:** 1/5 more one way is 1/6 less the other way. **Time:** 15 seconds.
+
+      ### Example 4: examination
+
+      A student scores 30% and fails by 15 marks. The pass mark is 35%. Find the maximum marks.
+
+      **Working:** the gap of 5% equals 15 marks, so 100% is 300. **Time:** 20 seconds.
+
+      ### Example 5: price and consumption
+
+      The price of rice rises by 25%. By how much must a family cut its use to spend the same?
+
+      **Working:** 25/125 × 100 = 20%. **Shortcut:** 1/4 up needs 1/5 down. **Time:** 10 seconds.
+
+      ### Example 6: passing two subjects
+
+      In a test 60% passed Hindi, 50% passed Science and 20% failed both. What percent passed both?
+
+      **Working:** 80% passed at least one. Both = 60 + 50 − 80 = 30%. **Time:** 25 seconds.
+
+      ## Common traps
+
+      - Adding successive percentages.
+      - Taking the reverse percentage on the new value.
+      - Using total votes when the question gives shares of valid votes.
+      - Mixing up **percent** and **percentage points**. A rise from 40% to 50% is 10 percentage points but 25 percent.
+
+      ## How it is asked
+
+      Questions usually hide the base in a story: a family budget, an election, a test, a town's population, or a change in the sides of a rectangle. The arithmetic is light once the base is right.
+
+      ## Quick revision
+
+      - Net change for a% and b%: a + b + ab/100.
+      - x% of y equals y% of x.
+      - 1/n more in one direction is 1/(n + 1) less in the other.
+      - Winning margin = (winner's share − loser's share) of valid votes.
+      - Dry fruit: solid part before = solid part after.
+      - Original = new value ÷ multiplier.
+      - Passed at least one = 100% − failed both.
+      - Same percentage up and then down always leaves a loss of a²/100 percent.
+
+      ## Exam tip
+
+      > **Exam tip:** Start with 100 when no actual value is given, and with the LCM of the fractions when the percentages are 12.5%, 16 2/3% and similar.
+
+  - topic_id: 5fc135c6-c498-7041-875f-c521ecaf5776
+    title: "Ratio and Proportion"
+    reading_minutes: 7
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 6 Mathematics, chapter on ratio and proportion; Class 8 Mathematics, chapter on direct and inverse proportions"
+    body: |
+      # Ratio and Proportion
+
+      ## What this topic covers
+
+      A ratio compares two quantities of the same kind by division. A proportion says that two ratios are equal. This lesson covers joining ratios, sharing an amount, mean and fourth proportionals, changes to a ratio, and direct and inverse variation. It maps to the "Ratio and Proportion" line of the SSC CGL quantitative syllabus.
+
+      ## Core ideas
+
+      ### Ratios have no unit
+
+      Convert both quantities to the same unit before comparing. 40 paise to Rs 2 is 40 : 200 = 1 : 5. Multiplying or dividing both terms by the same number leaves the ratio unchanged. Adding the same number to both terms changes it, unless the ratio is 1 : 1.
+
+      ### Joining ratios
+
+      If a : b = 2 : 3 and b : c = 4 : 5, make b the same in both. Multiply the first ratio by 4 and the second by 3: a : b : c = 8 : 12 : 15. When only the end ratio is needed, multiply the fractions: a/c = 2/3 × 4/5 = 8/15.
+
+      ### Equal multiples
+
+      If 2A = 3B = 5C, then A : B : C = 1/2 : 1/3 : 1/5. Multiply by the LCM, 30, to get 15 : 10 : 6. If A/2 = B/3 = C/5, the ratio is simply 2 : 3 : 5. These two forms look alike and give different answers.
+
+      ### Proportion
+
+      In a : b = c : d, the product of the outer terms equals the product of the inner terms: ad = bc.
+
+      - **Fourth proportional** to a, b, c is bc/a.
+      - **Third proportional** to a, b is b²/a.
+      - **Mean proportional** between a and b is √(ab).
+
+      ### Variation
+
+      Direct variation: y = kx, so y/x stays constant. Inverse variation: y = k/x, so xy stays constant. When a quantity depends on several others, put the direct ones on top and the inverse ones below. Find k from the first set of values and use it for the second.
+
+      ## Table: which tool to use
+
+      | The question says | Use |
+      |---|---|
+      | Share Rs N in the ratio a : b : c | One part = N ÷ (a + b + c) |
+      | Same number added to or taken from both | Terms ak and bk, then an equation |
+      | Coins of different values | Multiply the count ratio by the coin values |
+      | Income and expenditure ratios with savings | Two equations, one per person |
+      | What must be added to make four numbers proportional | (a + x)(d + x) = (b + x)(c + x) |
+
+      ## A method you can follow
+
+      1. Write each unknown as a ratio term times k.
+      2. Use the total, the difference or the changed ratio to make one equation.
+      3. Solve for k.
+      4. Answer the question that was asked. Many wrong options are the other person's share.
+
+      ## Worked examples
+
+      ### Example 1: sharing
+
+      Share Rs 2,700 in the ratio 2 : 3 : 4. Find the largest share.
+
+      **Working:** 9 parts = 2,700, so one part is 300 and the largest is Rs 1,200. **Time:** 15 seconds.
+
+      ### Example 2: joining ratios
+
+      a : b = 5 : 6 and b : c = 9 : 10. Find a : c.
+
+      **Working:** 5/6 × 9/10 = 45/60 = 3/4, so 3 : 4. **Time:** 15 seconds.
+
+      ### Example 3: same number added
+
+      Two numbers are in the ratio 3 : 5. When 10 is added to each, the ratio becomes 5 : 7. Find them.
+
+      **Working:** 7(3k + 10) = 5(5k + 10). So 21k + 70 = 25k + 50 and k = 5. The numbers are 15 and 25. Check: 25 : 35 = 5 : 7. **Shortcut:** the ratio gap stays 2 units while each term grows 2 units, so 2 units = 10. **Time:** 30 seconds.
+
+      ### Example 4: coins
+
+      A bag has 1-rupee, 50-paise and 25-paise coins in the ratio 2 : 3 : 4, worth Rs 180. How many 50-paise coins are there?
+
+      **Working:** value ratio = 2 + 1.5 + 1 = 4.5 units. One unit = 40. Number = 3 × 40 = 120. **Time:** 35 seconds.
+
+      ### Example 5: mean proportional
+
+      Find the mean proportional between 12 and 27.
+
+      **Working:** √(12 × 27) = √324 = 18. Check: 12 : 18 = 18 : 27. **Time:** 15 seconds.
+
+      ### Example 6: inverse variation
+
+      y varies inversely as the square of x, and y = 9 when x = 2. Find y when x = 3.
+
+      **Working:** k = 9 × 4 = 36, so y = 36/9 = 4. **Time:** 20 seconds.
+
+      ## Common traps
+
+      - Reading 2A = 3B as A : B = 2 : 3. It is 3 : 2.
+      - Dividing the money in a coin question by the count ratio instead of the value ratio.
+      - Taking the mean proportional as the average. The mean proportional of 4 and 9 is 6, not 6.5.
+      - Leaving quantities in different units.
+
+      ## How it is asked
+
+      Look for short statements with two ratios and one number: a total, a difference, or a new ratio after a change. Algebraic forms such as x/2 = y/3 = z/5 also appear, where you may put x = 2, y = 3 and z = 5.
+
+      ## Quick revision
+
+      - ad = bc in any proportion.
+      - Equal products mean inverse ratio of the multipliers.
+      - Third proportional: b²/a.
+      - A difference can be used just like a total: (a − b) parts.
+      - If (a + b) : (b + c) : (c + a) is given, add all three to get 2(a + b + c).
+      - Compound ratio: multiply first terms, multiply second terms.
+      - Savings = income − expenditure.
+      - Any expression whose terms have equal degree can be evaluated by putting in the ratio numbers.
+
+      ## Exam tip
+
+      > **Exam tip:** Check whether the total in the options is divisible by the sum of the ratio terms. That alone can remove two options.
+
+  - topic_id: 8796c502-119b-7e2b-81bc-115206a323e3
+    title: "Square Roots and Averages"
+    reading_minutes: 7
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 8 Mathematics, chapter on squares and square roots; Class 7 Mathematics, chapter on data handling"
+    body: |
+      # Square Roots and Averages
+
+      ## What this topic covers
+
+      The SSC CGL syllabus lists square roots and averages as separate lines, and this lesson treats both. The first half covers finding roots, roots of decimals, nested roots and the nearest perfect square. The second half covers totals, new members, misread values and overlapping groups.
+
+      ## Core ideas
+
+      ### Finding a square root
+
+      Split the number into primes and take one from each pair: 1,764 = 2² × 3² × 7², so the root is 42. For a larger number, find the two tens it lies between and use the last digit. 5,476 lies between 70² and 80² and ends in 6, so the root ends in 4 or 6. As 75² = 5,625 is larger, the root is 74.
+
+      ### Decimals
+
+      A perfect-square decimal has an even number of decimal places, and its root has half as many. √0.0169 = 0.13.
+
+      ### Roots inside roots
+
+      For √(n + √(n + √(n + ...))) going on for ever, call the whole thing x. Then x² = n + x. If n is a product of two consecutive numbers, the answer is the larger one. With a minus sign, x² = n − x, and the answer is the smaller one.
+
+      To find √(a + 2√b), look for two numbers whose sum is a and whose product is b. √(7 + 2√12) = √4 + √3 = 2 + √3.
+
+      ### Nearest perfect square
+
+      To make N a perfect square by subtracting, take away N − (lower root)². To do it by adding, add (higher root)² − N.
+
+      ### The one formula for averages
+
+      Average = sum ÷ number, so **sum = average × number**. Turn every average into a sum, and most questions become an addition or a subtraction.
+
+      ### Changes to a group
+
+      If each value goes up by k, the average goes up by k. If each is multiplied by k, so is the average. When a new member joins and the average moves by d, the new member's value is old average + d × (new number of members).
+
+      ### Evenly spaced numbers
+
+      The average of an evenly spaced list is (first + last)/2. No adding is needed.
+
+      ## Table: average questions at a glance
+
+      | Situation | Working |
+      |---|---|
+      | One member joins | New value = new total − old total |
+      | One replaces another | New − old = change in average × number |
+      | A value was misread | Correction = (right − wrong) ÷ number |
+      | Two groups share one item | Shared item = sum of both groups − grand total |
+      | Ages after n years | Every age, and the average, rises by n |
+
+      ## A method you can follow
+
+      1. Write the number of items beside each average.
+      2. Convert to sums.
+      3. Add or subtract the sums.
+      4. Divide only if the question asks for an average.
+
+      ## Worked examples
+
+      ### Example 1: root of a decimal
+
+      Find √0.0324 + √1.44.
+
+      **Working:** 0.18 + 1.2 = 1.38. **Time:** 15 seconds.
+
+      ### Example 2: least number to add
+
+      What is the least number to add to 2,000 to make a perfect square?
+
+      **Working:** 44² = 1,936 and 45² = 2,025. Add 25. **Time:** 20 seconds.
+
+      ### Example 3: nested root
+
+      Find √(20 + √(20 + √(20 + ...))).
+
+      **Working:** x² − x − 20 = 0 gives (x − 5)(x + 4) = 0, so x = 5. **Shortcut:** 20 = 4 × 5, take the larger. **Time:** 10 seconds.
+
+      ### Example 4: new member
+
+      Nine players have an average weight of 62 kg. A tenth joins and the average becomes 63 kg. Find his weight.
+
+      **Working:** 630 − 558 = 72 kg. **Shortcut:** 62 + 1 × 10 = 72. **Time:** 20 seconds.
+
+      ### Example 5: misread value
+
+      The average of 25 readings was found to be 40, but 65 had been read as 15. Find the right average.
+
+      **Working:** the correction is 50 ÷ 25 = 2, so 42. **Time:** 20 seconds.
+
+      ### Example 6: overlapping groups
+
+      The average of 9 numbers is 20. The first five average 18 and the last five average 23. Find the fifth number.
+
+      **Working:** 90 + 115 − 180 = 25. **Time:** 25 seconds.
+
+      ## Common traps
+
+      - Writing √0.9 as 0.3. 0.3² is 0.09; √0.9 is about 0.949.
+      - Averaging two averages when the groups have different sizes.
+      - Using the old number of members when a new one joins.
+      - Forgetting to age every person when a family question moves in time.
+
+      ## How it is asked
+
+      Root questions are usually a single expression. Average questions are short stories about teams, students, innings, ages or temperatures, with one unknown value.
+
+      ## Quick revision
+
+      - Perfect squares never end in 2, 3, 7 or 8.
+      - √a × √b = √(ab), but √a + √b is not √(a + b).
+      - Sum = average × number.
+      - The average of the first n natural numbers is (n + 1)/2.
+      - The average of the first n odd numbers is n; of the first n even numbers, n + 1.
+      - Average of evenly spaced terms = (first + last)/2.
+      - Correction = (right − wrong)/number.
+      - Rise in average × new number + old average = new member's value.
+
+      ## Exam tip
+
+      > **Exam tip:** Work with differences from the average. For scores 58, 62, 66 against an assumed average of 60, the differences are −2, 2 and 6. Their mean is 2, so the average is 62.
+
+  - topic_id: d7126a16-1dfa-7293-8253-0eedd545156f
+    title: "Interest: simple and compound"
+    reading_minutes: 7
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 7 and Class 8 Mathematics, chapter on comparing quantities (simple and compound interest)"
+    body: |
+      # Interest: simple and compound
+
+      ## What this topic covers
+
+      Interest is the charge for using money. This lesson covers simple interest, compound interest, the difference between them, half-yearly compounding, instalments and depreciation. It maps to the "Interest" line of the SSC CGL quantitative syllabus.
+
+      ## Core ideas
+
+      ### Simple interest
+
+      The **principal** P is the money lent. The **rate** R is the interest on Rs 100 for one year. Simple interest is charged on the original principal every year:
+
+      SI = P × R × T ÷ 100, and Amount = P + SI.
+
+      The interest is the same each year. So if a sum amounts to X after 3 years and Y after 5 years, then Y − X is exactly two years' interest.
+
+      ### Compound interest
+
+      Here each year's interest joins the principal, and the next year's interest is charged on the larger sum.
+
+      Amount = P × (1 + R/100)^T, and CI = Amount − P.
+
+      The amounts form a chain in which each is the one before times (1 + R/100). Two amounts one year apart therefore give the rate at once: the increase divided by the earlier amount.
+
+      ### Compounding more often
+
+      For half-yearly compounding, halve the rate and double the number of periods. For quarterly, divide the rate by 4 and multiply the years by 4.
+
+      ### The gap between CI and SI
+
+      For the first year they are equal. After that:
+
+      - 2 years: CI − SI = P × (R/100)².
+      - 3 years: CI − SI = P × (R/100)² × (3 + R/100).
+
+      The two-year gap is one year's interest on the first year's interest. That gives a quick way to find R from the two interest figures.
+
+      ### Instalments
+
+      Under compound interest, a payment made after n years is worth payment ÷ (1 + R/100)^n today. The loan equals the total of these present values.
+
+      ### Depreciation
+
+      A value that falls by R% each year is multiplied by (1 − R/100) each year.
+
+      ## Table: useful multipliers
+
+      | Rate | 2 years | 3 years |
+      |---|---|---|
+      | 5% | 1.1025 | 1.157625 |
+      | 10% | 1.21 | 1.331 |
+      | 20% | 1.44 | 1.728 |
+      | 12.5% | 81/64 | 729/512 |
+
+      ## A method you can follow
+
+      1. Note whether the interest is simple or compound, and how often it is added.
+      2. For simple interest, find one year's interest first.
+      3. For compound interest, work with the multiplier.
+      4. Check that you answer with interest or with amount, as asked.
+
+      ## Worked examples
+
+      ### Example 1: simple interest
+
+      Find the simple interest on Rs 7,500 at 6% for 4 years.
+
+      **Working:** 6% × 4 = 24%, and 24% of 7,500 is Rs 1,800. **Time:** 15 seconds.
+
+      ### Example 2: doubling
+
+      A sum doubles in 8 years at simple interest. What is the rate?
+
+      **Working:** interest is 100% in 8 years, so 12.5% a year. **Time:** 10 seconds.
+
+      ### Example 3: compound interest
+
+      Find the compound interest on Rs 5,000 at 20% for 2 years.
+
+      **Working:** 5,000 × 1.44 = 7,200, so CI = Rs 2,200. **Shortcut:** the two-year effective rate is 20 + 20 + 4 = 44%. **Time:** 15 seconds.
+
+      ### Example 4: the gap
+
+      The difference between CI and SI on a sum for 2 years at 8% is Rs 32. Find the sum.
+
+      **Working:** P × 0.0064 = 32, so P = Rs 5,000. **Time:** 20 seconds.
+
+      ### Example 5: amounts one year apart
+
+      A sum at compound interest is Rs 4,400 after 2 years and Rs 4,840 after 3 years. Find the rate.
+
+      **Working:** 440 ÷ 4,400 = 10%. **Time:** 10 seconds.
+
+      ### Example 6: instalments
+
+      A loan at 20% compound interest is cleared by two yearly payments of Rs 3,600. Find the loan.
+
+      **Working:** 3,600 ÷ 1.2 + 3,600 ÷ 1.44 = 3,000 + 2,500 = Rs 5,500. Check: 5,500 × 1.2 − 3,600 = 3,000, and 3,000 × 1.2 = 3,600. **Time:** 45 seconds.
+
+      ## Common traps
+
+      - Dividing the simple-interest difference by the later amount instead of the principal.
+      - Using the full yearly rate for each half-year.
+      - Saying a sum that doubles in n years at compound interest becomes 8 times in 8n years. It takes 3n years, because 8 = 2³.
+      - Giving the amount when the interest was asked.
+
+      ## How it is asked
+
+      Common shapes are: find the sum from CI − SI, find the rate from two amounts, split a sum lent at two rates, and find the interest when it is compounded half-yearly.
+
+      ## Quick revision
+
+      - SI is equal every year; CI grows every year.
+      - Two-year gap: P(R/100)².
+      - At CI, k times in n years means k^m times in mn years.
+      - At SI, becoming k times means interest of (k − 1) times P.
+      - Half-yearly: R/2 and 2T.
+      - Rate from CI and SI for 2 years: gap ÷ (half of SI) × 100.
+      - Present value = payment ÷ multiplier.
+      - Depreciation uses a minus sign.
+
+      ## Exam tip
+
+      > **Exam tip:** At 10%, build a compound amount by adding a tenth each time: 6,000, 6,600, 7,260, 7,986. This is quicker and safer than cubing 1.1.

@@ -24,6 +24,7 @@ import '../../desk_review/presentation/review_screens.dart';
 import '../../desk_review/presentation/question_bank_screen.dart';
 import '../../desk_moderation/presentation/feed_screen.dart';
 import '../../desk_moderation/presentation/moderation_screens.dart';
+import '../../desk_studio/presentation/current_affairs_screen.dart';
 import '../../desk_studio/presentation/studio_screens.dart';
 import '../../desk_support/presentation/support_screens.dart';
 import '../../desk_users/presentation/users_screens.dart';
@@ -93,6 +94,12 @@ enum DeskSection {
     'OPS',
     'ADMIN',
   }),
+  currentAffairs(
+    'Content and papers',
+    'Current affairs',
+    Icons.newspaper_outlined,
+    {'CREATOR', 'REVIEWER', 'ADMIN'},
+  ),
   tracks('Content and papers', 'Tracks', Icons.layers_outlined, {
     'OPS',
     'ADMIN',
@@ -228,6 +235,9 @@ enum DeskSection {
     DeskSection.corrections => const CorrectionLogScreen(),
     DeskSection.paperQuestions => const PaperQuestionsScreen(),
     DeskSection.studio => const StudioScreen(),
+    DeskSection.currentAffairs => DeskCurrentAffairsScreen(
+      canPublish: held.contains('REVIEWER') || held.contains('ADMIN'),
+    ),
     DeskSection.opsHome => const _OpsHost(),
     DeskSection.examChanges => const ExamChangesScreen(),
     DeskSection.examAlerts => const ExamAlertsScreen(),

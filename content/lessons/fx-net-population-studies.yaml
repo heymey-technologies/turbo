@@ -1,0 +1,445 @@
+review_status: in_review
+source_citation: "HeyMey original lesson (in review). Written from the official NTA UGC NET syllabus for Population Studies, subject code 15 (ugcnet.nta.ac.in)."
+lessons:
+  - topic_id: 9eed965c-9c36-79cc-8815-e3f6dda225ea
+    title: "Introduction and sources of population data"
+    reading_minutes: 4
+    body: |
+      # Introduction and sources of population data
+
+      Demography studies the size, structure and change of populations through fertility, mortality and migration. Good analysis starts with knowing where each number comes from and how it can go wrong.
+
+      ## Sources in India
+
+      | Source | What it gives | Run by |
+      |---|---|---|
+      | Census | Full count, normally every ten years | Registrar General and Census Commissioner, Ministry of Home Affairs |
+      | Civil Registration System | Births and deaths as they are registered | States, under the Registration of Births and Deaths Act, 1969 |
+      | Sample Registration System | Yearly estimates of birth, death and infant death rates | Office of the Registrar General |
+      | National Family Health Survey | Fertility, family planning, child health, nutrition | Ministry of Health, with IIPS Mumbai as nodal agency |
+
+      ## Core ideas
+      - A census has four essential features: individual enumeration, universality within a defined territory, simultaneity and defined periodicity.
+      - The first census effort in India in 1872 was not carried out at the same time everywhere. The first synchronous census was in 1881. Counting from 1872, the 2011 Census was the fifteenth, and the seventh after Independence.
+      - A de facto count records people where they are at the census time. A de jure count records them at their usual residence. India uses an extended de facto method.
+      - The SRS is a dual record system. A local enumerator records events continuously, a supervisor makes an independent half-yearly survey, and the two lists are matched. Unmatched events are checked in the field.
+
+      ## Errors
+      - Coverage error: people or events are missed or counted twice.
+      - Content error: the person is counted but a detail is wrong. Reporting ages as 30 or 35 instead of 31 or 34 (age heaping) is the standard example.
+      - A Post-Enumeration Survey re-checks a sample of areas to measure both kinds.
+
+      ## Worked example
+      The Chandrasekaran-Deming method estimates events missed by two lists. Registration records 90 births, the survey records 80, and 72 appear in both. The estimate of the true number is 90 x 80 / 72 = 100. The lists together found 90 + 80 - 72 = 98, so about 2 births were missed by both. The method assumes that the two lists are independent.
+
+      ## Common traps
+      - 1872 was the first attempt, 1881 the first synchronous census.
+      - SRS is a sample system. The Civil Registration System aims to cover every event.
+      - Age heaping is content error, not coverage error.
+      - The census office is under Home Affairs, not Statistics or Health.
+
+      ## Exam tip
+      For any indicator, name the best source: total count (census), yearly vital rates (SRS), family planning use (NFHS).
+
+  - topic_id: 26849e24-8a1f-7ca6-8471-0ff2b668b595
+    title: "Methods of demographic analysis"
+    reading_minutes: 5
+    body: |
+      # Methods of demographic analysis
+
+      Demographic methods turn raw counts into rates that can be compared. Learn what goes in the numerator, what goes in the denominator, and why.
+
+      ## Basic measures
+
+      | Measure | Formula |
+      |---|---|
+      | Crude birth rate | Live births / mid-year population x 1,000 |
+      | Crude death rate | Deaths / mid-year population x 1,000 |
+      | Rate of natural increase | CBR - CDR (per 1,000) |
+      | Total fertility rate | 5 x sum of the five-year age-specific fertility rates |
+      | Gross reproduction rate | As TFR, but daughters only |
+      | Net reproduction rate | GRR adjusted for the survival of women |
+      | Doubling time | About 70 / growth rate in per cent |
+
+      The balancing equation is P2 = P1 + (births - deaths) + (in-migrants - out-migrants).
+
+      ## Core ideas
+      - Crude rates depend on age structure. An old population can have a high crude death rate even with good health.
+      - Direct standardisation applies the age-specific rates of each population to one common standard age distribution.
+      - Indirect standardisation applies standard rates to the population's own age structure. Observed deaths divided by expected deaths gives the standardised mortality ratio.
+      - The Lexis diagram plots calendar time against age. Life lines run diagonally, so age, period and cohort can be read together.
+      - A life table follows a hypothetical cohort, usually 100,000 births, called the radix l0. Its columns include qx (probability of dying), lx (survivors), dx (deaths), Lx (person-years lived), Tx (total years left) and ex, where ex = Tx / lx.
+      - An NRR of 1 means a generation of women just replaces itself after allowing for mortality.
+
+      ## Worked example
+      Age-specific fertility rates per woman are 0.04, 0.16, 0.14, 0.07, 0.03, 0.01 and 0.00 for the seven groups from 15-19 to 45-49.
+
+      - The sum is 0.45, so TFR = 5 x 0.45 = 2.25.
+      - If 100 of every 205 births are girls, GRR = 2.25 x 100 / 205 = 1.10.
+      - If on average 95 per cent of women survive to bear daughters at those ages, NRR is about 1.10 x 0.95 = 1.04.
+
+      The population would slightly more than replace itself over a generation.
+
+      Now a growth sum: CBR 25 and CDR 9 give natural increase of 16 per 1,000, or 1.6 per cent. Doubling time is about 70 / 1.6 = 44 years.
+
+      ## Common traps
+      - Divide a rate per 1,000 by ten to get per cent. 16 per 1,000 is 1.6 per cent, not 16.
+      - Multiply by 5 for five-year groups, but not for single-year rates.
+      - GRR ignores mortality, NRR includes it. NRR cannot exceed GRR.
+      - TFR is a period measure of a synthetic cohort, not the actual family size of any group.
+
+      ## Exam tip
+      Write units beside every number. Most wrong options come from a missed factor of 5, 10 or 1,000.
+
+  - topic_id: ee897685-994e-77c0-843c-1d87928903e1
+    title: "Population composition and change"
+    reading_minutes: 4
+    body: |
+      # Population composition and change
+
+      Composition describes a population by age, sex, marital status, literacy, work and other features. Change explains how these features and the total size move over time.
+
+      ## Age and sex structure
+      - An expansive pyramid has a broad base and shows high fertility. A stationary pyramid has nearly straight sides. A constrictive one narrows at the base and shows falling fertility.
+      - The median age divides the population into two equal halves. Fertility decline raises it.
+      - India defines the sex ratio as females per 1,000 males. Many other countries use males per 100 females. Census 2011 recorded 943 overall and 919 for ages 0 to 6. In 2001 the child sex ratio was 927.
+      - Total dependency ratio = (persons 0-14 + persons 65 and over) / persons 15-64 x 100.
+      - A demographic dividend is possible when the share of working-age people is high. It needs jobs, skills and health to become real.
+      - Whipple's index measures preference for ages ending in 0 and 5. A value of 100 means no preference and 500 means all ages are reported in those digits. Myers' index checks all ten digits.
+
+      ## Theories of change
+
+      | Theory | Main claim |
+      |---|---|
+      | Malthus | Population tends to grow geometrically, food arithmetically. Preventive and positive checks restore balance |
+      | Marx | Surplus population arises from capitalism, not from a natural law |
+      | Demographic transition | Move from high birth and death rates to low ones |
+      | Optimum population | The size that gives the highest income per head for given resources and technology |
+
+      Stages of transition: in stage 1 both rates are high and growth is slow. In stage 2 deaths fall while births stay high, so growth speeds up. In stage 3 births fall. In stage 4 both are low. The theory is linked with Warren Thompson and Frank Notestein.
+
+      ## Worked example
+      A population of 1,000 has 280 children aged 0 to 14, 660 aged 15 to 64 and 60 aged 65 and over.
+
+      - Child dependency = 280 / 660 x 100 = 42.4.
+      - Old-age dependency = 60 / 660 x 100 = 9.1.
+      - Total dependency = 340 / 660 x 100 = 51.5.
+
+      So about 52 dependants rely on every 100 people of working age. If fertility falls for a decade, the first figure falls long before the second rises. That interval is the window for the dividend.
+
+      ## Common traps
+      - The denominator of the dependency ratio is the working-age group, not the total population.
+      - Growth is fastest when deaths have fallen and births have not, so it is not fastest in stage 1.
+      - 943 is the overall sex ratio for 2011, 919 the child sex ratio.
+      - The dividend is an opportunity. It does not follow automatically from numbers.
+
+      ## Exam tip
+      Read whether a sex ratio is given as females per 1,000 males or males per 100 females before you compare.
+
+  - topic_id: 9fbd1334-46b5-7afe-8e66-74fce67e550e
+    title: "Nuptiality and fertility"
+    reading_minutes: 4
+    body: |
+      # Nuptiality and fertility
+
+      Nuptiality is the study of marriage as a population process. In societies where most births occur within marriage, its timing and extent strongly affect fertility.
+
+      ## Terms
+      - Fecundity is the biological capacity to bear children. Fertility is actual childbearing.
+      - Parity is the number of live births a woman has had. Gravidity is the number of pregnancies.
+      - The total marital fertility rate uses only currently married women in its denominators, so it is higher than the TFR when many women are unmarried.
+      - Replacement-level TFR is about 2.1 where mortality is low. It is higher where many girls die before the end of childbearing.
+      - NFHS-5 (2019 to 2021) put India's TFR at 2.0.
+      - Under the Prohibition of Child Marriage Act, 2006, the minimum age at marriage is 18 for women and 21 for men.
+
+      ## Frameworks
+
+      | Name | Contribution |
+      |---|---|
+      | Kingsley Davis and Judith Blake (1956) | Eleven intermediate variables, grouped under intercourse, conception and gestation |
+      | John Bongaarts | Proximate determinants. The four main ones are marriage, contraception, induced abortion and postpartum infecundability |
+      | John Hajnal | Singulate mean age at marriage (SMAM) from proportions single |
+      | Ansley Coale | Princeton indices: If overall, Ig marital, Im proportion married |
+      | Gary Becker | Economic theory, demand for children and quality versus quantity |
+      | J. C. Caldwell | Wealth flows. Fertility falls when net wealth flows from parents to children |
+
+      In Bongaarts' model, TFR = Cm x Cc x Ca x Ci x TF. TF is total fecundity, taken on average as about 15.3 births, and each C is an index between 0 and 1.
+
+      ## Worked example
+      Suppose Cm = 0.70, Cc = 0.50, Ca = 0.95 and Ci = 0.60. Then TFR = 0.70 x 0.50 x 0.95 x 0.60 x 15.3 = 0.1995 x 15.3 = 3.05. The lowest index has the strongest effect on lowering fertility, so here contraception (0.50) matters most. If its use rises until Cc = 0.35, TFR falls to 3.05 x 0.35 / 0.50 = 2.1, close to replacement.
+
+      ## Common traps
+      - In French and some other languages the terms fertility and fecundity are reversed. Follow the English usage in this exam.
+      - An index near 1 has little effect, an index near 0 a large one.
+      - Education and income are background factors. They work through the proximate determinants.
+      - Replacement TFR of 2.1 does not stop growth at once. A young age structure keeps births high for years, which is population momentum.
+
+      ## Exam tip
+      If a factor acts directly on the chance of a birth, it is proximate. If it needs another step, it is a background variable.
+
+  - topic_id: 09ccae07-075b-726c-8431-de968e165c19
+    title: "Mortality, morbidity and health"
+    reading_minutes: 4
+    body: |
+      # Mortality, morbidity and health
+
+      Mortality is death and morbidity is illness. The unit asks for exact definitions, since each rate has its own denominator and age limit.
+
+      ## Rates
+
+      | Measure | Numerator | Denominator |
+      |---|---|---|
+      | Infant mortality rate | Deaths under one year | 1,000 live births |
+      | Neonatal mortality rate | Deaths in the first 28 days | 1,000 live births |
+      | Post-neonatal mortality rate | Deaths from 28 days to under one year | 1,000 live births |
+      | Under-five mortality rate | Deaths before the fifth birthday | 1,000 live births |
+      | Maternal mortality ratio | Maternal deaths | 100,000 live births |
+      | Maternal mortality rate | Maternal deaths | Women aged 15 to 49 |
+      | Case fatality rate | Deaths from a disease | Diagnosed cases of it, given in per cent |
+
+      ## Core ideas
+      - Incidence counts new cases in a period. Prevalence counts all existing cases. In a steady state, prevalence is about incidence x average duration.
+      - A DALY is one lost year of healthy life. DALY = years of life lost (YLL) + years lived with disability (YLD).
+      - Life expectancy at birth, e0, is the average number of years a newborn would live if current age-specific death rates stayed the same.
+      - Abdel Omran's epidemiological transition (1971) has three stages: pestilence and famine, receding pandemics, and degenerative and man-made diseases. Later writers added more.
+      - Bourgeois-Pichat's biometric method splits infant deaths into endogenous (congenital and birth-related) and exogenous (infection, environment).
+      - Gompertz found that the force of mortality rises exponentially with age among adults.
+
+      ## Worked example
+      A district records 20,000 live births, 600 infant deaths of which 400 occur in the first 28 days, and 24 maternal deaths.
+
+      - IMR = 600 / 20,000 x 1,000 = 30.
+      - Neonatal rate = 400 / 20,000 x 1,000 = 20, so the post-neonatal rate is 10.
+      - MMR = 24 / 20,000 x 100,000 = 120.
+
+      Two-thirds of infant deaths are neonatal. Better care at delivery and in the first week would save more lives here than measures aimed at older infants.
+
+      ## Common traps
+      - A treatment that keeps patients alive without curing them raises prevalence, although incidence is unchanged.
+      - The maternal mortality ratio uses live births, the maternal mortality rate uses women.
+      - Life expectancy of 45 does not mean that most adults die at 45. High infant deaths pull the average down.
+      - Neonatal means 28 completed days. Early neonatal means the first 7 days.
+
+      ## Exam tip
+      Check the base first: 1,000 for infant measures, 100,000 for the maternal ratio, 100 for case fatality.
+
+  - topic_id: 0adb6c14-c08b-7feb-815a-def8194b0b96
+    title: "Urbanization and migration"
+    reading_minutes: 4
+    body: |
+      # Urbanization and migration
+
+      Urbanization is the rise in the share of people living in towns and cities. Migration is a change of usual residence across a boundary. Natural increase, migration, and the reclassification of villages as towns together produce urban growth.
+
+      ## Urban definitions in India
+      - A statutory town is notified by law and has a municipality, corporation, cantonment board or similar body, whatever its size.
+      - A census town meets three tests: population of at least 5,000, at least 75 per cent of male main workers in non-agricultural work, and density of at least 400 persons per square kilometre.
+      - An urban agglomeration is a continuous spread of a town with its outgrowths, or of adjoining towns.
+      - A million-plus city has at least 10 lakh people.
+      - Census 2011 put the urban share at about 31.1 per cent. In 2001 it was 27.8.
+
+      ## Theories of migration
+
+      | Thinker | Idea |
+      |---|---|
+      | E. G. Ravenstein (1880s) | Laws of migration: most moves are short, long moves go to large centres, each stream has a counter-stream |
+      | Everett Lee (1966) | Factors at origin, factors at destination, intervening obstacles, personal factors |
+      | Samuel Stouffer | Movement depends on intervening opportunities, not on distance itself |
+      | Harris and Todaro | The gap between expected urban income and rural income |
+      | Wilbur Zelinsky | Mobility transition linked to modernisation |
+      | George Zipf | Gravity-type reasoning and the rank-size rule |
+
+      ## Measuring migration
+      A lifetime migrant is a person whose place of birth differs from the place of enumeration. The census also asks for the place of last residence and duration of stay. Place-of-birth data miss return migration.
+
+      ## Worked example
+      Rural income is Rs 10,000 a month. An urban job pays Rs 24,000, but the chance of getting one is 50 per cent. Expected urban income is 24,000 x 0.5 = Rs 12,000, so people move. If more arrivals push the chance down to 40 per cent, expected income is Rs 9,600 and the pull ends. The model explains why migration continues despite city unemployment, and why urban job creation alone can attract still more migrants.
+
+      A rank-size check: if the largest city has 12 million people, the rule predicts 6 million for the second and 4 million for the third.
+
+      ## Common traps
+      - Harris-Todaro uses expected income, not the actual wage.
+      - Ravenstein stressed short distances. Stouffer replaced distance with opportunities.
+      - A statutory town need not meet the census-town tests.
+      - Urban growth is an increase in numbers, urbanization an increase in share.
+
+      ## Exam tip
+      Learn the census-town figures as 5,000, 75 and 400, and note that the work test refers to male main workers.
+
+  - topic_id: 462fbc84-1a42-75ff-8804-17f1b737a204
+    title: "Population, development and environment"
+    reading_minutes: 4
+    body: |
+      # Population, development and environment
+
+      Does population growth hold back development and harm nature, or can it lead to new solutions? The unit sets pessimist and optimist views side by side and adds the main reports and indices.
+
+      ## The debate
+
+      | View | Thinker or source | Claim |
+      |---|---|---|
+      | Pessimist | Malthus | Numbers outrun food |
+      | Neo-Malthusian | *The Limits to Growth* (1972), report to the Club of Rome | Growth meets resource and pollution limits |
+      | Optimist | Ester Boserup | Population pressure leads to more intensive farming |
+      | Optimist | Julian Simon | People are the ultimate resource |
+      | Optimum theory | Edwin Cannan | One population size gives the highest income per head |
+
+      ## Core ideas
+      - Carrying capacity is the largest population an area can support over time without damage to its resources.
+      - The IPAT identity (Ehrlich and Holdren) states Impact = Population x Affluence x Technology.
+      - The ecological footprint measures human demand on nature as an area of productive land and water. It is compared with biocapacity.
+      - Sustainable development, in the words of the Brundtland Commission's *Our Common Future* (1987), meets present needs without harming the ability of future generations to meet theirs.
+      - The Human Development Index combines health (life expectancy at birth), education (expected and mean years of schooling) and standard of living (GNI per head). Since 2010 it has used a geometric mean.
+
+      ## Conferences and goals
+      1. Bucharest 1974: "development is the best contraceptive" became the well-known phrase.
+      2. Mexico City 1984: second intergovernmental conference.
+      3. Cairo 1994 (ICPD): shift from targets to reproductive health and rights.
+      4. 2000: eight Millennium Development Goals.
+      5. 2015: seventeen Sustainable Development Goals, for 2030.
+
+      ## Worked example
+      In a country, population rises 20 per cent, income per head rises 50 per cent and technology cuts impact per unit of output by 30 per cent. The new impact is 1.2 x 1.5 x 0.7 = 1.26 times the old. Impact rises by 26 per cent although technology improved. To hold it at the old level, impact per unit must fall to 1 / (1.2 x 1.5) = 0.56, a cut of about 44 per cent.
+
+      ## Common traps
+      - IPAT multiplies. Do not add the percentage changes.
+      - Boserup and Malthus reverse cause and effect: for Boserup population drives food output.
+      - *The Limits to Growth* went to the Club of Rome, *Our Common Future* came from the Brundtland Commission.
+      - The MDGs numbered 8, the SDGs 17.
+
+      ## Exam tip
+      Pair every report with year, body and one phrase. The reports are often offered as options for one another.
+
+  - topic_id: 5630616f-0464-703b-8949-2c68619ed3ed
+    title: "Gender and special groups"
+    reading_minutes: 4
+    body: |
+      # Gender and special groups
+
+      Averages hide differences. This unit looks at women, children, older persons, persons with disabilities, transgender persons and socially disadvantaged groups.
+
+      ## Gender
+      - Sex refers to biological characteristics. Gender refers to roles and expectations created by society.
+      - The natural sex ratio at birth is about 105 boys per 100 girls. That is roughly 950 girls per 1,000 boys.
+      - Son preference pushes the ratio toward boys through sex selection before birth and neglect after it.
+      - Amartya Sen used the phrase missing women for women who would be alive if they had received the same care as men.
+      - The Gender Development Index is the ratio of female HDI to male HDI. The Gender Inequality Index is different: it uses reproductive health, empowerment and labour market participation.
+
+      ## Laws
+
+      | Law | Year | Point |
+      |---|---|---|
+      | Dowry Prohibition Act | 1961 | Giving and taking dowry are offences |
+      | PCPNDT Act | 1994 | Bans sex determination before birth. The name was widened by a 2003 amendment |
+      | Maintenance and Welfare of Parents and Senior Citizens Act | 2007 | Children and heirs must maintain parents and senior citizens |
+      | Rights of Persons with Disabilities Act | 2016 | 21 specified disabilities, up from 7 |
+      | Transgender Persons (Protection of Rights) Act | 2019 | Bans discrimination and provides for recognition of identity |
+
+      ## Ageing
+      - Population ageing is a rise in the share of older people. Falling fertility is its main cause, and longer life adds to it.
+      - Old-age dependency ratio = older persons / working-age persons x 100.
+      - Feminisation of ageing means that women outnumber men at the oldest ages, many of them widowed and without income of their own.
+      - In Indian policy a senior citizen is a person aged 60 or above. Some international measures use 65.
+
+      ## Worked example
+      A district records 46,000 girls and 50,000 boys born in a year. The ratio is 46,000 / 50,000 x 1,000 = 920 girls per 1,000 boys. At the natural level of about 950, there would be 47,500 girls. About 1,500 girls are missing at birth in one year. Because this is the ratio at birth, later neglect cannot explain it. It points to sex selection before birth, the subject of the PCPNDT Act.
+
+      ## Common traps
+      - The child sex ratio (0 to 6) reflects birth and early deaths. The sex ratio at birth reflects births only.
+      - The PCPNDT Act does not ban ultrasound. It regulates it and bans its use to find sex.
+      - GDI compares the HDI of the two sexes. GII measures loss from inequality.
+      - A sex ratio in favour of women at age 80 is due to longevity, not to better status.
+
+      ## Exam tip
+      In ratio questions, note the age group before you name the cause.
+
+  - topic_id: 9edc8f72-d370-7acd-806a-0bae51fa6682
+    title: "Population and health policies and programmes"
+    reading_minutes: 4
+    body: |
+      # Population and health policies and programmes
+
+      India moved from clinic-based family planning to targets, and then to reproductive health and rights. The order of events is the backbone of the unit.
+
+      ## Timeline
+      1. 1952: the national family planning programme begins. India was among the first countries to adopt one officially.
+      2. 1971: the Medical Termination of Pregnancy Act.
+      3. 1975: the Integrated Child Development Services scheme, 2 October.
+      4. 1976: a National Population Policy during the Emergency. The use of pressure in sterilisation led to a loss of public trust, and in 1977 the programme was renamed family welfare.
+      5. 1983: the first National Health Policy.
+      6. 1996: the target-free approach, later called community needs assessment.
+      7. 1997: the Reproductive and Child Health programme, after the Cairo conference of 1994.
+      8. 2000: the National Population Policy.
+      9. 2005: the National Rural Health Mission and Janani Suraksha Yojana. NRHM later became part of the National Health Mission.
+      10. 2017: the current National Health Policy, after those of 1983 and 2002.
+      11. 2018: Ayushman Bharat, with health and wellness centres and PM-JAY.
+
+      ## Policy goals and schemes
+      - NPP 2000 set three objectives. The immediate one was to meet unmet needs for contraception and health care. The medium-term one was to bring TFR to replacement level by 2010. The long-term one was a stable population by 2045.
+      - Janani Suraksha Yojana gives cash assistance to encourage delivery in a health facility.
+      - ASHA workers link the village and the health system.
+      - PM-JAY covers up to Rs 5 lakh per family per year for secondary and tertiary hospital care.
+
+      | Need | Scheme or service |
+      |---|---|
+      | Safe delivery | Janani Suraksha Yojana |
+      | Free care for mother and sick infant in public facilities | Janani Shishu Suraksha Karyakram (2011) |
+      | Nutrition and pre-school | ICDS |
+      | Hospital cost | PM-JAY |
+
+      ## Worked example
+      Of 1,000 married women in a survey, 560 use contraception. Another 90 want no more children, or want to wait at least two years, but use nothing. Unmet need is 90 / 1,000 = 9 per cent. Total demand is 56 + 9 = 65 per cent, so 56 / 65 = 86 per cent of demand is satisfied. Unmet need tells the planner where services, not persuasion, are lacking.
+
+      ## Common traps
+      - The replacement goal of NPP 2000 was for 2010, population stabilisation for 2045.
+      - RCH began in 1997, the target-free approach in 1996.
+      - JSY gives cash for institutional delivery, JSSK gives free services.
+      - The latest National Health Policy is of 2017, not 2002.
+
+      ## Exam tip
+      Use Cairo 1994 as a divider. Targets belong before it, rights and reproductive health after it.
+
+  - topic_id: be26384c-bc36-76d8-833b-b9ca12d5f7de
+    title: "Research methodology and programme evaluation"
+    reading_minutes: 5
+    body: |
+      # Research methodology and programme evaluation
+
+      Population studies rely on large surveys. This unit tests how samples are drawn, which statistical test fits which data, and how we know that a programme worked.
+
+      ## Sampling
+      - A sampling frame lists all units from which the sample is drawn. A poor frame causes coverage error.
+      - Simple random sampling gives each unit an equal chance.
+      - Stratified sampling divides the population into groups that are alike inside, then samples every group.
+      - Cluster sampling selects groups that are ideally mixed inside, such as villages, and studies units only in the selected groups.
+      - PPS sampling gives larger units a proportionally higher chance. If a fixed number of households is then taken in each village, every household ends up with nearly the same overall chance.
+
+      ## Choosing a test
+
+      | Data | Test |
+      |---|---|
+      | Two categorical variables | Chi-square |
+      | Means of two groups | t-test |
+      | Means of three or more groups | ANOVA |
+      | Binary outcome with several predictors | Logistic regression |
+      | Continuous outcome with several predictors | Linear regression |
+      | Consistency of scale items | Cronbach's alpha |
+
+      A Likert item records agreement on a graded scale. A Type I error rejects a true null hypothesis. A Type II error fails to reject a false one.
+
+      ## Programme evaluation
+      - The logical chain is input, process, output, outcome, impact.
+      - Monitoring is continuous. Evaluation is done at set points and judges merit.
+      - An impact evaluation needs a counterfactual: what would have happened without the programme. A randomised trial provides the strongest one. Difference-in-differences and matching are used when random assignment is not possible.
+
+      ## Worked example
+      Institutional delivery rose from 40 to 65 per cent in programme blocks and from 42 to 55 per cent in similar blocks without the programme. A before-and-after figure would claim 25 points. The comparison blocks rose 13 points on their own. Difference-in-differences gives 25 - 13 = 12 points as the effect. This assumes that both sets of blocks would have followed the same trend.
+
+      ## Common traps
+      - Strata should be alike inside and different from one another. Clusters should be the reverse.
+      - Chi-square works on counts, not on percentages or means.
+      - Output is what the programme delivers (women trained). Outcome is the change that follows (births in hospital).
+      - An odds ratio from logistic regression is not the same as a ratio of probabilities.
+
+      ## Exam tip
+      Look first at the outcome variable: a category, a mean, or yes/no. That alone picks the test in most questions.

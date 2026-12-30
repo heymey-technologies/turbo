@@ -1,0 +1,1276 @@
+# SSC CGL questions, English Language and Comprehension, part 1. Original HeyMey questions, not copied from any previous-year paper.
+# Shown as "practice set, not official" until verified. Drafted by Ezhuthu; review by Thirutham.
+set: fx-ssc-english-1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original questions written to the official SSC CGL indicative syllabus and the references cited in content/lessons/fx-ssc-english-1.yaml. Not taken from any previous-year paper. In review."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-30
+  exam: ssc-cgl
+questions:
+  # Topic 13: Spot the error
+  - id: 6a140000-a613-4000-8000-000000000001
+    topic_id: 728f7388-72bd-7222-81ed-e728d2614b21
+    difficulty: 2
+    stem: "Find the part with an error. (P) Neither of the two candidates / (Q) have submitted / (R) the original certificates."
+    options:
+      - { id: a, text: "P" }
+      - { id: b, text: "Q" }
+      - { id: c, text: "R" }
+      - { id: d, text: "No error" }
+    correct: b
+    explanation: >-
+      "Neither" is the subject and it is singular, so the verb must be "has submitted". The plural noun "candidates" stands next
+      to the verb and tempts you to write "have", but it only follows "of". Part P is right, because "neither of" is followed by a
+      plural noun. Part R is right as well. The corrected sentence is "Neither of the two candidates has submitted the original
+      certificates."
+
+  - id: 6a140000-a613-4000-8000-000000000002
+    topic_id: 728f7388-72bd-7222-81ed-e728d2614b21
+    difficulty: 2
+    stem: "Find the part with an error. (P) He is senior / (Q) than me / (R) in this department."
+    options:
+      - { id: a, text: "P" }
+      - { id: b, text: "R" }
+      - { id: c, text: "Q" }
+      - { id: d, text: "No error" }
+    correct: c
+    explanation: >-
+      "Senior" is followed by "to", not "than". The sentence should be "He is senior to me in this department." The same rule holds
+      for "junior", "superior", "inferior" and "prior". The word "than" goes with comparative forms such as "older" or "taller", so
+      "older than me" is fine. Parts P and R follow ordinary usage and need no change.
+
+  - id: 6a140000-a613-4000-8000-000000000003
+    topic_id: 728f7388-72bd-7222-81ed-e728d2614b21
+    difficulty: 3
+    stem: "Find the part with an error. (P) The number of accidents / (Q) on this road / (R) have fallen sharply."
+    options:
+      - { id: a, text: "R" }
+      - { id: b, text: "P" }
+      - { id: c, text: "Q" }
+      - { id: d, text: "No error" }
+    correct: a
+    explanation: >-
+      "The number of" takes a singular verb, because the subject is the one word "number". Part R should be "has fallen sharply".
+      Compare "A number of accidents have taken place", where "a number of" means "several" and takes a plural verb. Parts P and Q
+      are correct. The plural noun "accidents" before the verb is what misleads the reader.
+
+  - id: 6a140000-a613-4000-8000-000000000004
+    topic_id: 728f7388-72bd-7222-81ed-e728d2614b21
+    difficulty: 2
+    stem: "Find the part with an error. (P) She has been working here / (Q) since five years / (R) without a break."
+    options:
+      - { id: a, text: "P" }
+      - { id: b, text: "R" }
+      - { id: c, text: "No error" }
+      - { id: d, text: "Q" }
+    correct: d
+    explanation: >-
+      "Five years" is a length of time, so it needs "for": "She has been working here for five years without a break." "Since" goes
+      with the point at which something began, as in "since 2015" or "since Monday". Part P uses the right tense for an action that
+      began in the past and still goes on. Part R is correct.
+
+  - id: 6a140000-a613-4000-8000-000000000005
+    topic_id: 728f7388-72bd-7222-81ed-e728d2614b21
+    difficulty: 1
+    stem: "Find the part with an error. (P) One of my friend / (Q) lives in Kochi / (R) with her parents."
+    options:
+      - { id: a, text: "Q" }
+      - { id: b, text: "P" }
+      - { id: c, text: "R" }
+      - { id: d, text: "No error" }
+    correct: b
+    explanation: >-
+      "One of" means one out of several, so the noun after it must be plural: "One of my friends". The verb stays singular because
+      the subject is "one", so "lives" in part Q is right. Changing it to "live" would create a second error. Part R is correct, as
+      "her" refers to one friend.
+
+  - id: 6a140000-a613-4000-8000-000000000006
+    topic_id: 728f7388-72bd-7222-81ed-e728d2614b21
+    difficulty: 2
+    stem: "Find the part with an error. (P) The news about the floods / (Q) were broadcast / (R) on every channel."
+    options:
+      - { id: a, text: "Q" }
+      - { id: b, text: "P" }
+      - { id: c, text: "R" }
+      - { id: d, text: "No error" }
+    correct: a
+    explanation: >-
+      "News" ends in -s but is singular, so the verb must be "was broadcast". The plural word "floods" is not the subject. The form
+      "broadcast" is right as a past participle, since the verb does not change: broadcast, broadcast, broadcast. Other nouns that
+      look plural but take a singular verb are mathematics, physics and measles.
+
+  - id: 6a140000-a613-4000-8000-000000000007
+    topic_id: 728f7388-72bd-7222-81ed-e728d2614b21
+    difficulty: 2
+    stem: "Find the part with an error. (P) If he will come early, / (Q) we shall catch / (R) the morning train."
+    options:
+      - { id: a, text: "R" }
+      - { id: b, text: "Q" }
+      - { id: c, text: "P" }
+      - { id: d, text: "No error" }
+    correct: c
+    explanation: >-
+      A condition about the future takes the simple present in the "if" clause, so part P should be "If he comes early". The future
+      form belongs in the main clause, and "we shall catch" in part Q is right. The same rule holds after "when", "until", "before"
+      and "as soon as" when they refer to the future.
+
+  - id: 6a140000-a613-4000-8000-000000000008
+    topic_id: 728f7388-72bd-7222-81ed-e728d2614b21
+    difficulty: 3
+    stem: "Find the part with an error. (P) No sooner did the bell ring / (Q) when the pupils / (R) ran out."
+    options:
+      - { id: a, text: "P" }
+      - { id: b, text: "R" }
+      - { id: c, text: "No error" }
+      - { id: d, text: "Q" }
+    correct: d
+    explanation: >-
+      "No sooner" is always followed by "than": "No sooner did the bell ring than the pupils ran out." The word "when" goes with
+      "hardly" and "scarcely", as in "Hardly had the bell rung when the pupils ran out." Part P is correct, because "no sooner" at
+      the start of a sentence puts the helping verb "did" before the subject.
+
+  - id: 6a140000-a613-4000-8000-000000000009
+    topic_id: 728f7388-72bd-7222-81ed-e728d2614b21
+    difficulty: 3
+    stem: "Find the part with an error. (P) He asked me / (Q) where was the station / (R) and how to reach it."
+    options:
+      - { id: a, text: "Q" }
+      - { id: b, text: "P" }
+      - { id: c, text: "R" }
+      - { id: d, text: "No error" }
+    correct: a
+    explanation: >-
+      A question inside another sentence follows the word order of a statement, with the subject before the verb. Part Q should be
+      "where the station was". The order "where was the station" is right only in a direct question. Part R is correct, because "how
+      to reach it" is a phrase and "reach" needs no preposition after it.
+
+  - id: 6a140000-a613-4000-8000-000000000010
+    topic_id: 728f7388-72bd-7222-81ed-e728d2614b21
+    difficulty: 2
+    stem: "Find the part with an error. (P) The old furnitures / (Q) in the hall / (R) will be sold on Monday."
+    options:
+      - { id: a, text: "R" }
+      - { id: b, text: "P" }
+      - { id: c, text: "Q" }
+      - { id: d, text: "No error" }
+    correct: b
+    explanation: >-
+      "Furniture" is an uncountable noun and has no plural form, so part P should be "The old furniture". To count, say "pieces of
+      furniture". Luggage, advice, information and equipment behave in the same way. Part R is correct: "on" is used with days, and
+      "will be sold" is the right passive form for the future.
+
+  - id: 6a140000-a613-4000-8000-000000000011
+    topic_id: 728f7388-72bd-7222-81ed-e728d2614b21
+    difficulty: 4
+    stem: "Find the part with an error. (P) Each of the players / (Q) was given / (R) a medal after the match."
+    options:
+      - { id: a, text: "P" }
+      - { id: b, text: "Q" }
+      - { id: c, text: "R" }
+      - { id: d, text: "No error" }
+    correct: d
+    explanation: >-
+      "Each" is singular, so "was given" is right even though "players" is plural. "Each of" is correctly followed by a plural noun
+      with "the". The passive form suits the meaning, as the players received the medals. The article "a" before "medal" is also
+      right. When every check passes, choose "No error" with confidence. Do not invent a fault.
+
+  - id: 6a140000-a613-4000-8000-000000000012
+    topic_id: 728f7388-72bd-7222-81ed-e728d2614b21
+    difficulty: 3
+    stem: "Find the part with an error. (P) The committee / (Q) discussed about the proposal / (R) for nearly two hours."
+    options:
+      - { id: a, text: "P" }
+      - { id: b, text: "R" }
+      - { id: c, text: "Q" }
+      - { id: d, text: "No error" }
+    correct: c
+    explanation: >-
+      The verb "discuss" takes a direct object, so "about" is not needed: "The committee discussed the proposal for nearly two hours."
+      The noun "discussion" does take "about" or "on", and this is where the confusion begins. Part R is right, since "for" goes with a
+      length of time and "nearly" is an adverb meaning "almost".
+
+  # Topic 14: Fill in the blanks
+  - id: 6a140000-a614-4000-8000-000000000001
+    topic_id: f335b0b7-89f3-773e-8dd8-2e3b45976f4e
+    difficulty: 1
+    stem: "Fill in the blank. The manager was accused ____ misusing the funds."
+    options:
+      - { id: a, text: "of" }
+      - { id: b, text: "for" }
+      - { id: c, text: "with" }
+      - { id: d, text: "in" }
+    correct: a
+    explanation: >-
+      "Accuse" takes the preposition "of": someone is accused of a wrong act. "Charge" takes "with", as in "charged with theft", so
+      "with" is the usual trap. "Blame" takes "for", as in "blamed for the delay". "In" does not go with "accuse" at all. Learn such
+      verbs together with their prepositions, because the meaning alone will not tell you which one to use.
+
+  - id: 6a140000-a614-4000-8000-000000000002
+    topic_id: f335b0b7-89f3-773e-8dd8-2e3b45976f4e
+    difficulty: 3
+    stem: "Fill in the blank. He is not ____ honest man he pretends to be."
+    options:
+      - { id: a, text: "an" }
+      - { id: b, text: "a" }
+      - { id: c, text: "some" }
+      - { id: d, text: "the" }
+    correct: d
+    explanation: >-
+      The clause "he pretends to be" tells us which honest man is meant, so the definite article "the" is needed. "An honest man" is
+      right in a general sentence such as "He is an honest man", but not when a clause makes the noun particular. "A" is wrong in any
+      case, as "honest" begins with a vowel sound. "Some honest man" would mean an unknown person.
+
+  - id: 6a140000-a614-4000-8000-000000000003
+    topic_id: f335b0b7-89f3-773e-8dd8-2e3b45976f4e
+    difficulty: 2
+    stem: "Fill in the blank. By the time the doctor arrived, the visitor ____."
+    options:
+      - { id: a, text: "leaves" }
+      - { id: b, text: "had left" }
+      - { id: c, text: "has left" }
+      - { id: d, text: "will leave" }
+    correct: b
+    explanation: >-
+      Two past actions are described, and one was finished before the other. The earlier one takes the past perfect, "had left", and
+      the later one takes the simple past, "arrived". "Has left" connects the past with the present, and "leaves" and "will leave" do
+      not match the past verb "arrived". "By the time" is a strong signal for a perfect tense.
+
+  - id: 6a140000-a614-4000-8000-000000000004
+    topic_id: f335b0b7-89f3-773e-8dd8-2e3b45976f4e
+    difficulty: 2
+    stem: "Fill in the blank. ____ he was tired, he finished the work before going home."
+    options:
+      - { id: a, text: "Unless" }
+      - { id: b, text: "Because" }
+      - { id: c, text: "Although" }
+      - { id: d, text: "Despite" }
+    correct: c
+    explanation: >-
+      The two halves contrast: being tired should stop a person, but he finished the work. "Although" joins such clauses. "Despite" has
+      the same sense but takes a noun or an -ing form, as in "Despite being tired". "Because" would make tiredness the reason for
+      finishing, which is not sensible. "Unless" means "if not" and does not fit a completed past event.
+
+  - id: 6a140000-a614-4000-8000-000000000005
+    topic_id: f335b0b7-89f3-773e-8dd8-2e3b45976f4e
+    difficulty: 2
+    stem: "Fill in the blank. There is very ____ water in the tank, so we must use it carefully."
+    options:
+      - { id: a, text: "little" }
+      - { id: b, text: "few" }
+      - { id: c, text: "many" }
+      - { id: d, text: "fewer" }
+    correct: a
+    explanation: >-
+      Water is uncountable, so it takes "little". "Few", "fewer" and "many" go with things that can be counted, such as buckets or
+      bottles. The second half of the sentence, "we must use it carefully", shows that the amount is small, which agrees with
+      "little". Note that "a little" would mean "some", but it cannot follow "very".
+
+  - id: 6a140000-a614-4000-8000-000000000006
+    topic_id: f335b0b7-89f3-773e-8dd8-2e3b45976f4e
+    difficulty: 3
+    stem: "Fill in the blank. She was awarded a scholarship on ____ of her excellent results."
+    options:
+      - { id: a, text: "behalf" }
+      - { id: b, text: "spite" }
+      - { id: c, text: "terms" }
+      - { id: d, text: "account" }
+    correct: d
+    explanation: >-
+      "On account of" means "because of", and the results are the reason for the scholarship. "On behalf of" means "as the
+      representative of", as in "He signed on behalf of the club". "Spite" is used in "in spite of", which begins with "in" and shows
+      contrast. "Terms" is used in "in terms of" and "on good terms". Learn such phrases as whole units.
+
+  - id: 6a140000-a614-4000-8000-000000000007
+    topic_id: f335b0b7-89f3-773e-8dd8-2e3b45976f4e
+    difficulty: 2
+    stem: "Fill in the blank. The meeting was put ____ until Friday because the chairperson was ill."
+    options:
+      - { id: a, text: "out" }
+      - { id: b, text: "off" }
+      - { id: c, text: "up" }
+      - { id: d, text: "through" }
+    correct: b
+    explanation: >-
+      "Put off" means "postpone", which fits "until Friday". "Put out" means to extinguish a fire or a light. "Put up" can mean to
+      build, to raise or to give someone a place to stay. "Put through" means to connect a telephone call. The words "until Friday"
+      are the clue, since they show that the meeting will take place later.
+
+  - id: 6a140000-a614-4000-8000-000000000008
+    topic_id: f335b0b7-89f3-773e-8dd8-2e3b45976f4e
+    difficulty: 3
+    stem: "Fill in the blank. You had better ____ a doctor before the fever gets worse."
+    options:
+      - { id: a, text: "to see" }
+      - { id: b, text: "seeing" }
+      - { id: c, text: "see" }
+      - { id: d, text: "seen" }
+    correct: c
+    explanation: >-
+      "Had better" gives strong advice and is followed by the plain form of the verb, without "to": "You had better see a doctor." The
+      word "had" makes some learners choose "seen", but the phrase refers to the present or the future, not to a finished past. "To
+      see" and "seeing" are wrong after it. The negative is "had better not see".
+
+  - id: 6a140000-a614-4000-8000-000000000009
+    topic_id: f335b0b7-89f3-773e-8dd8-2e3b45976f4e
+    difficulty: 3
+    stem: "Fill in the blank. The evidence was so ____ that the judges had no doubt about the matter."
+    options:
+      - { id: a, text: "scanty" }
+      - { id: b, text: "ambiguous" }
+      - { id: c, text: "flimsy" }
+      - { id: d, text: "convincing" }
+    correct: d
+    explanation: >-
+      "So ... that" shows a result. The result here is "no doubt", so the evidence must have been strong, that is, convincing.
+      "Ambiguous" evidence can be read in two ways and would create doubt. "Flimsy" means weak, and "scanty" means very little in
+      amount. All three wrong options point in the opposite direction, so deciding whether you need a favourable word is enough.
+
+  - id: 6a140000-a614-4000-8000-000000000010
+    topic_id: f335b0b7-89f3-773e-8dd8-2e3b45976f4e
+    difficulty: 2
+    stem: "Fill in the two blanks in order. Rahim is good ____ mathematics but weak ____ drawing."
+    options:
+      - { id: a, text: "at, in" }
+      - { id: b, text: "in, of" }
+      - { id: c, text: "for, in" }
+      - { id: d, text: "at, of" }
+    correct: a
+    explanation: >-
+      We say "good at" a subject or skill and "weak in" a subject. "Good for" means useful or healthy, as in "Walking is good for you",
+      so it does not suit a school subject. "Weak of" is not English usage. When there are two blanks, both words must fit. The last
+      option has the first word right and the second wrong, so check to the end.
+
+  - id: 6a140000-a614-4000-8000-000000000011
+    topic_id: f335b0b7-89f3-773e-8dd8-2e3b45976f4e
+    difficulty: 3
+    stem: "Fill in the blank. If I ____ you, I would accept the offer at once."
+    options:
+      - { id: a, text: "am" }
+      - { id: b, text: "were" }
+      - { id: c, text: "had been" }
+      - { id: d, text: "will be" }
+    correct: b
+    explanation: >-
+      The sentence imagines something that is not real: I can never be you. For an unreal present condition English uses "were" in the
+      "if" clause and "would" in the main clause. "Am" suits a real condition. "Will be" is not used in an "if" clause of this kind.
+      "Had been" refers to the past and would need "would have accepted" in the main clause.
+
+  - id: 6a140000-a614-4000-8000-000000000012
+    topic_id: f335b0b7-89f3-773e-8dd8-2e3b45976f4e
+    difficulty: 2
+    stem: "Fill in the two blanks in order. ____ honest officer and ____ university student were on the panel."
+    options:
+      - { id: a, text: "A, an" }
+      - { id: b, text: "An, an" }
+      - { id: c, text: "An, a" }
+      - { id: d, text: "A, a" }
+    correct: c
+    explanation: >-
+      The choice depends on the first sound, not the first letter. The "h" in "honest" is silent, so the word begins with a vowel sound
+      and takes "an". "University" begins with a "y" sound, which is a consonant sound, so it takes "a". The second option follows the
+      spelling of "university", and the fourth follows the spelling of "honest". Say the word aloud before you choose.
+
+  # Topic 15: Synonyms and homonyms
+  - id: 6a140000-a615-4000-8000-000000000001
+    topic_id: 151bc0ee-ac59-7a73-82b4-79503dff2b98
+    difficulty: 2
+    stem: "Select the word nearest in meaning to ALLEVIATE."
+    options:
+      - { id: a, text: "Raise" }
+      - { id: b, text: "Worsen" }
+      - { id: c, text: "Accuse" }
+      - { id: d, text: "Relieve" }
+    correct: d
+    explanation: >-
+      To alleviate pain or poverty is to make it less severe, so "relieve" is nearest. "Worsen" is the opposite. "Raise" is a trap for
+      those who connect the word with "elevate", which looks similar but means "lift up". "Accuse" may be chosen by mixing it up with
+      "allege". Example: "The new ward helped to alleviate the crowding in the hospital."
+
+  - id: 6a140000-a615-4000-8000-000000000002
+    topic_id: 151bc0ee-ac59-7a73-82b4-79503dff2b98
+    difficulty: 3
+    stem: "Select the word nearest in meaning to RETICENT."
+    options:
+      - { id: a, text: "Talkative" }
+      - { id: b, text: "Reserved" }
+      - { id: c, text: "Recent" }
+      - { id: d, text: "Careless" }
+    correct: b
+    explanation: >-
+      A reticent person does not say much about his thoughts or feelings, so "reserved" is nearest. "Talkative" is the opposite.
+      "Recent" only looks a little like the given word and is about time. "Careless" is about lack of attention. Example: "She was
+      reticent about the reasons for her resignation."
+
+  - id: 6a140000-a615-4000-8000-000000000003
+    topic_id: 151bc0ee-ac59-7a73-82b4-79503dff2b98
+    difficulty: 3
+    stem: "Select the word nearest in meaning to IMMINENT."
+    options:
+      - { id: a, text: "Impending" }
+      - { id: b, text: "Famous" }
+      - { id: c, text: "Distant" }
+      - { id: d, text: "Harmless" }
+    correct: a
+    explanation: >-
+      "Imminent" means about to happen, and "impending" has the same sense. Both are often used of something unpleasant, such as danger
+      or a storm. "Famous" is the meaning of "eminent", a word that looks and sounds similar. "Distant" is close to the opposite.
+      "Harmless" is not related. Example: "The dark clouds showed that rain was imminent."
+
+  - id: 6a140000-a615-4000-8000-000000000004
+    topic_id: 151bc0ee-ac59-7a73-82b4-79503dff2b98
+    difficulty: 2
+    stem: "Select the word nearest in meaning to LETHARGIC."
+    options:
+      - { id: a, text: "Deadly" }
+      - { id: b, text: "Energetic" }
+      - { id: c, text: "Sluggish" }
+      - { id: d, text: "Cheerful" }
+    correct: c
+    explanation: >-
+      A lethargic person lacks energy and moves slowly, so "sluggish" is nearest. "Deadly" is the meaning of "lethal", which shares its
+      first letters with the given word but not its sense. "Energetic" is the opposite. "Cheerful" is about mood. Example: "The heat
+      made everyone lethargic in the afternoon."
+
+  - id: 6a140000-a615-4000-8000-000000000005
+    topic_id: 151bc0ee-ac59-7a73-82b4-79503dff2b98
+    difficulty: 4
+    stem: "Select the word nearest in meaning to CORROBORATE."
+    options:
+      - { id: a, text: "Work together" }
+      - { id: b, text: "Confirm" }
+      - { id: c, text: "Contradict" }
+      - { id: d, text: "Weaken" }
+    correct: b
+    explanation: >-
+      To corroborate a statement is to support it with further evidence, so "confirm" is nearest. "Work together" is the meaning of
+      "collaborate", which is easily confused with it. "Contradict" and "weaken" point the other way, since they make a statement less
+      believable. Example: "Two witnesses corroborated his account of the accident."
+
+  - id: 6a140000-a615-4000-8000-000000000006
+    topic_id: 151bc0ee-ac59-7a73-82b4-79503dff2b98
+    difficulty: 2
+    stem: "Select the word nearest in meaning to HAUGHTY."
+    options:
+      - { id: a, text: "Modest" }
+      - { id: b, text: "Mischievous" }
+      - { id: c, text: "Tall" }
+      - { id: d, text: "Arrogant" }
+    correct: d
+    explanation: >-
+      A haughty person thinks that he is better than others, so "arrogant" is nearest. "Modest" is the opposite. "Mischievous" is the
+      meaning of "naughty", which rhymes with the given word. "Tall" may tempt those who connect the word with "height". Example: "His
+      haughty manner made it hard for him to find friends."
+
+  - id: 6a140000-a615-4000-8000-000000000007
+    topic_id: 151bc0ee-ac59-7a73-82b4-79503dff2b98
+    difficulty: 2
+    stem: "Choose the pair of words that fills the blanks in order. The bus was ____ when I bought pens at the ____ shop."
+    options:
+      - { id: a, text: "stationary, stationery" }
+      - { id: b, text: "stationery, stationary" }
+      - { id: c, text: "stationary, stationary" }
+      - { id: d, text: "stationery, stationery" }
+    correct: a
+    explanation: >-
+      "Stationary" with an "a" means not moving, which describes the bus. "Stationery" with an "e" means paper, pens and similar things,
+      which a shop sells. A way to remember it is that "envelope" begins with "e", and envelopes are stationery. The second option has
+      both words in the wrong places. The other two use one spelling for both meanings.
+
+  - id: 6a140000-a615-4000-8000-000000000008
+    topic_id: 151bc0ee-ac59-7a73-82b4-79503dff2b98
+    difficulty: 3
+    stem: "Choose the pair of words that fills the blanks in order. The school ____ said that honesty was a ____ he would never give up."
+    options:
+      - { id: a, text: "principle, principal" }
+      - { id: b, text: "principal, principal" }
+      - { id: c, text: "principal, principle" }
+      - { id: d, text: "principle, principle" }
+    correct: c
+    explanation: >-
+      "Principal" can mean the head of a school or, as an adjective, "main". "Principle" is always a noun and means a rule or belief that
+      guides conduct. The first blank needs a person and the second needs a belief. The first option reverses the two. The remaining
+      options use one word for both. The two words sound the same, so only spelling separates them.
+
+  - id: 6a140000-a615-4000-8000-000000000009
+    topic_id: 151bc0ee-ac59-7a73-82b4-79503dff2b98
+    difficulty: 3
+    stem: "Choose the word that fills the blank. The visitors paid her a ____ on her excellent cooking."
+    options:
+      - { id: a, text: "complement" }
+      - { id: b, text: "compliment" }
+      - { id: c, text: "complaint" }
+      - { id: d, text: "compartment" }
+    correct: b
+    explanation: >-
+      A "compliment" is an expression of praise, and we "pay" someone a compliment. A "complement" is something that completes another
+      thing, as in "Curd is a good complement to spicy rice". A complaint would not go with "excellent", and we "make" a complaint and do
+      not "pay" one. A compartment is a separate section, as in a train.
+
+  - id: 6a140000-a615-4000-8000-000000000010
+    topic_id: 151bc0ee-ac59-7a73-82b4-79503dff2b98
+    difficulty: 2
+    stem: "Which one word fits both sentences? (i) They sat on the ____ of the river. (ii) She opened an account in the ____."
+    options:
+      - { id: a, text: "side" }
+      - { id: b, text: "shore" }
+      - { id: c, text: "office" }
+      - { id: d, text: "bank" }
+    correct: d
+    explanation: >-
+      "Bank" means the land along the side of a river and also a place that keeps money. It has one spelling and one sound but two
+      unrelated meanings, so it is a homonym. "Side" fits only the first sentence. "Shore" is used for the sea or a lake and does not
+      fit the second. "Office" could fit the second at most.
+
+  - id: 6a140000-a615-4000-8000-000000000011
+    topic_id: 151bc0ee-ac59-7a73-82b4-79503dff2b98
+    difficulty: 3
+    stem: "In which sentence does the word 'light' mean 'not heavy'?"
+    options:
+      - { id: a, text: "Please light the lamp before dark." }
+      - { id: b, text: "The light in this room is poor." }
+      - { id: c, text: "She carried a light bag on her shoulder." }
+      - { id: d, text: "They switched off the light at ten." }
+    correct: c
+    explanation: >-
+      In the third sentence "light" is an adjective that describes the bag, and it means "not heavy". In the first sentence it is a verb
+      meaning "set burning". In the second it is a noun meaning brightness, and in the fourth it is a noun meaning a lamp. The work that a
+      word does in the sentence is often the quickest guide to its meaning.
+
+  - id: 6a140000-a615-4000-8000-000000000012
+    topic_id: 151bc0ee-ac59-7a73-82b4-79503dff2b98
+    difficulty: 3
+    stem: "Which sentence uses the words 'affect' and 'effect' correctly?"
+    options:
+      - { id: a, text: "The noise did not affect her work, and it had no effect on her mood." }
+      - { id: b, text: "The noise did not effect her work, and it had no affect on her mood." }
+      - { id: c, text: "The noise did not effect her work, and it had no effect on her mood." }
+      - { id: d, text: "The noise did not affect her work, and it had no affect on her mood." }
+    correct: a
+    explanation: >-
+      "Affect" is usually a verb meaning "to influence", and "effect" is usually a noun meaning "result". The first blank follows "did
+      not", so it needs the verb "affect". The second follows "no", so it needs the noun "effect". "Effect" can also be a verb meaning "to
+      bring about", as in "effect a change", but noise does not bring about her work, so that sense does not fit.
+
+  # Topic 16: Antonyms
+  - id: 6a140000-a616-4000-8000-000000000001
+    topic_id: 1cd3b428-43bd-7119-8bfd-74cc4bf8500f
+    difficulty: 3
+    stem: "Select the word most nearly opposite in meaning to ZENITH."
+    options:
+      - { id: a, text: "Peak" }
+      - { id: b, text: "Horizon" }
+      - { id: c, text: "Nadir" }
+      - { id: d, text: "Middle" }
+    correct: c
+    explanation: >-
+      The zenith is the highest point, and the nadir is the lowest point. In astronomy the two words name points directly above and
+      directly below the observer. "Peak" is a synonym. The horizon is the line where land and sky seem to meet, which is neither the
+      highest nor the lowest point. "Middle" lies between the two ends and so is not the opposite.
+
+  - id: 6a140000-a616-4000-8000-000000000002
+    topic_id: 1cd3b428-43bd-7119-8bfd-74cc4bf8500f
+    difficulty: 2
+    stem: "Select the word most nearly opposite in meaning to DORMANT."
+    options:
+      - { id: a, text: "Active" }
+      - { id: b, text: "Sleepy" }
+      - { id: c, text: "Hidden" }
+      - { id: d, text: "Extinct" }
+    correct: a
+    explanation: >-
+      "Dormant" means not active at present, though it may become active later, as with a dormant volcano. Its opposite is "active".
+      "Sleepy" is close in meaning, since the word comes from a root meaning sleep. "Hidden" is not an opposite either. An extinct volcano is
+      not expected to erupt again, so "extinct" goes further in the same direction.
+
+  - id: 6a140000-a616-4000-8000-000000000003
+    topic_id: 1cd3b428-43bd-7119-8bfd-74cc4bf8500f
+    difficulty: 1
+    stem: "Select the word most nearly opposite in meaning to LENIENT."
+    options:
+      - { id: a, text: "Gentle" }
+      - { id: b, text: "Lazy" }
+      - { id: c, text: "Fair" }
+      - { id: d, text: "Strict" }
+    correct: d
+    explanation: >-
+      A lenient person does not punish severely or insist on every rule, so the opposite is "strict". "Gentle" is close in meaning to the
+      given word. "Lazy" is about unwillingness to work. "Fair" means just, and a fair person may be strict or lenient. Example: "The first
+      teacher was lenient, but her successor was strict about deadlines."
+
+  - id: 6a140000-a616-4000-8000-000000000004
+    topic_id: 1cd3b428-43bd-7119-8bfd-74cc4bf8500f
+    difficulty: 2
+    stem: "Select the word most nearly opposite in meaning to MELANCHOLY."
+    options:
+      - { id: a, text: "Gloomy" }
+      - { id: b, text: "Cheerful" }
+      - { id: c, text: "Musical" }
+      - { id: d, text: "Quiet" }
+    correct: b
+    explanation: >-
+      "Melancholy" means deep and lasting sadness, or very sad, so its opposite is "cheerful". "Gloomy" is a synonym. "Musical" may tempt
+      those who connect the word with "melody", but the two have nothing in common. "Quiet" describes sound or behaviour, and a quiet
+      person need not be sad. Fix the meaning first and then look for its opposite.
+
+  - id: 6a140000-a616-4000-8000-000000000005
+    topic_id: 1cd3b428-43bd-7119-8bfd-74cc4bf8500f
+    difficulty: 1
+    stem: "Select the word most nearly opposite in meaning to COMMENCE."
+    options:
+      - { id: a, text: "Conclude" }
+      - { id: b, text: "Begin" }
+      - { id: c, text: "Command" }
+      - { id: d, text: "Continue" }
+    correct: a
+    explanation: >-
+      To commence is to begin, so the opposite is "conclude", which means to bring to an end. "Begin" is the synonym placed there as a trap.
+      "Command" only looks similar. "Continue" means to go on, which is neither starting nor ending. Example: "The meeting commenced at ten
+      and concluded at noon."
+
+  - id: 6a140000-a616-4000-8000-000000000006
+    topic_id: 1cd3b428-43bd-7119-8bfd-74cc4bf8500f
+    difficulty: 1
+    stem: "Select the word most nearly opposite in meaning to FRAGILE."
+    options:
+      - { id: a, text: "Delicate" }
+      - { id: b, text: "Costly" }
+      - { id: c, text: "Sturdy" }
+      - { id: d, text: "Smooth" }
+    correct: c
+    explanation: >-
+      A fragile thing breaks easily, so its opposite is "sturdy", which means strong and not easily damaged. "Delicate" is a synonym. Many
+      fragile things are costly, but price is not part of the meaning. "Smooth" describes a surface. Example: "Pack the fragile cups in a
+      sturdy box."
+
+  - id: 6a140000-a616-4000-8000-000000000007
+    topic_id: 1cd3b428-43bd-7119-8bfd-74cc4bf8500f
+    difficulty: 4
+    stem: "Select the word most nearly opposite in meaning to EXONERATE."
+    options:
+      - { id: a, text: "Pardon" }
+      - { id: b, text: "Clear" }
+      - { id: c, text: "Examine" }
+      - { id: d, text: "Convict" }
+    correct: d
+    explanation: >-
+      To exonerate someone is to declare officially that the person is free from blame. The opposite is "convict", to declare someone guilty.
+      "Clear" is a synonym in this sense. "Pardon" means to excuse a person from punishment, which is also a favourable act. "Examine" means
+      to look at closely and says nothing about the result.
+
+  - id: 6a140000-a616-4000-8000-000000000008
+    topic_id: 1cd3b428-43bd-7119-8bfd-74cc4bf8500f
+    difficulty: 1
+    stem: "Select the word most nearly opposite in meaning to ARTIFICIAL."
+    options:
+      - { id: a, text: "Beautiful" }
+      - { id: b, text: "Natural" }
+      - { id: c, text: "Artistic" }
+      - { id: d, text: "False" }
+    correct: b
+    explanation: >-
+      Something artificial is made by people and does not occur in nature, so the opposite is "natural". "Artistic" shares its first letters
+      but means showing skill in art. "False" is close to a synonym, as in "artificial teeth". "Beautiful" can describe either artificial or
+      natural things. Example: "The lake is artificial, but the hill behind it is natural."
+
+  - id: 6a140000-a616-4000-8000-000000000009
+    topic_id: 1cd3b428-43bd-7119-8bfd-74cc4bf8500f
+    difficulty: 4
+    stem: "Select the word most nearly opposite in meaning to SUPERFLUOUS."
+    options:
+      - { id: a, text: "Essential" }
+      - { id: b, text: "Excessive" }
+      - { id: c, text: "Superior" }
+      - { id: d, text: "Fluent" }
+    correct: a
+    explanation: >-
+      Something superfluous is more than is needed and could be left out. The opposite is "essential", something that cannot be left out.
+      "Excessive" is close to a synonym. "Superior" and "fluent" each share a part of the word's form but not its meaning. Example: "Remove
+      superfluous words and keep the essential points."
+
+  - id: 6a140000-a616-4000-8000-000000000010
+    topic_id: 1cd3b428-43bd-7119-8bfd-74cc4bf8500f
+    difficulty: 1
+    stem: "Select the word most nearly opposite in meaning to TEMPORARY."
+    options:
+      - { id: a, text: "Brief" }
+      - { id: b, text: "Modern" }
+      - { id: c, text: "Permanent" }
+      - { id: d, text: "Sudden" }
+    correct: c
+    explanation: >-
+      "Temporary" means lasting for a limited time, so the opposite is "permanent", meaning lasting for ever or for a very long time. "Brief"
+      is close in meaning to the given word. "Modern" may be chosen by mixing up "temporary" with "contemporary". "Sudden" tells how quickly
+      something begins and not how long it lasts.
+
+  - id: 6a140000-a616-4000-8000-000000000011
+    topic_id: 1cd3b428-43bd-7119-8bfd-74cc4bf8500f
+    difficulty: 3
+    stem: "Select the word most nearly opposite in meaning to AFFLUENT."
+    options:
+      - { id: a, text: "Wealthy" }
+      - { id: b, text: "Silent" }
+      - { id: c, text: "Healthy" }
+      - { id: d, text: "Poor" }
+    correct: d
+    explanation: >-
+      "Affluent" means having plenty of money, so its opposite is "poor". "Wealthy" is a synonym. "Silent" may tempt those who mix up
+      "affluent" with "fluent", which is about ease in speaking. "Healthy" is not related to money. Example: "The scheme moved funds from
+      affluent areas to poor ones."
+
+  - id: 6a140000-a616-4000-8000-000000000012
+    topic_id: 1cd3b428-43bd-7119-8bfd-74cc4bf8500f
+    difficulty: 2
+    stem: "Select the word most nearly opposite in meaning to AMPLIFY."
+    options:
+      - { id: a, text: "Enlarge" }
+      - { id: b, text: "Reduce" }
+      - { id: c, text: "Explain" }
+      - { id: d, text: "Repeat" }
+    correct: b
+    explanation: >-
+      To amplify is to make something larger, stronger or louder, so the opposite is "reduce". "Enlarge" is a synonym. "Explain" is close to
+      another use of the word, to amplify a statement by adding detail, so it is not an opposite. "Repeat" means to do or say again. The word
+      "ample", meaning plentiful, belongs to the same family and helps you to remember the sense.
+
+  # Topic 17: Spellings
+  - id: 6a140000-a617-4000-8000-000000000001
+    topic_id: 1f69fa42-67b6-769a-8a1e-76697fabc239
+    difficulty: 2
+    stem: "One of these four words is misspelt: Accommodate, Definately, Privilege, Calendar. Which is it?"
+    options:
+      - { id: a, text: "Accommodate" }
+      - { id: b, text: "Calendar" }
+      - { id: c, text: "Privilege" }
+      - { id: d, text: "Definately" }
+    correct: d
+    explanation: >-
+      The correct form is "definitely", from "definite", which contains "finite" and has no "a". "Accommodate" rightly has two c's and two
+      m's. "Privilege" has no "d", although many people add one. "Calendar" ends in -ar. A calender with -er is a machine for pressing paper
+      or cloth, so the two should not be mixed up.
+
+  - id: 6a140000-a617-4000-8000-000000000002
+    topic_id: 1f69fa42-67b6-769a-8a1e-76697fabc239
+    difficulty: 4
+    stem: "Which is the correct spelling of the word that means 'to take the place of'?"
+    options:
+      - { id: a, text: "Supersede" }
+      - { id: b, text: "Superceed" }
+      - { id: c, text: "Superseed" }
+      - { id: d, text: "Supersead" }
+    correct: a
+    explanation: >-
+      The word is "supersede", from a Latin root meaning "to sit above", and it ends in -sede. The other endings come from mixing it up with
+      words such as "precede" and "concede", which end in -cede, or "succeed", "proceed" and "exceed", which end in -ceed. Example: "The new
+      rules supersede the old ones."
+
+  - id: 6a140000-a617-4000-8000-000000000003
+    topic_id: 1f69fa42-67b6-769a-8a1e-76697fabc239
+    difficulty: 2
+    stem: "One of these four words is misspelt: Recommend, Embarrass, Occassion, Possess. Which is it?"
+    options:
+      - { id: a, text: "Recommend" }
+      - { id: b, text: "Occassion" }
+      - { id: c, text: "Embarrass" }
+      - { id: d, text: "Possess" }
+    correct: b
+    explanation: >-
+      The correct form is "occasion", with two c's and one s. "Recommend" is right: one c and two m's, since it is "re" plus "commend".
+      "Embarrass" has two r's and two s's. "Possess" has two pairs of s. As three of the four words really have double letters, the extra "s"
+      in the wrong one is easy to miss.
+
+  - id: 6a140000-a617-4000-8000-000000000004
+    topic_id: 1f69fa42-67b6-769a-8a1e-76697fabc239
+    difficulty: 4
+    stem: "Which is the correct spelling of the word that means 'communication between groups that work together'?"
+    options:
+      - { id: a, text: "Liason" }
+      - { id: b, text: "Liasion" }
+      - { id: c, text: "Liaison" }
+      - { id: d, text: "Laiason" }
+    correct: c
+    explanation: >-
+      "Liaison" has an "i" on each side of the "a": l-i-a-i-s-o-n. "Liason" drops the second "i", which is the commonest mistake. "Liasion"
+      moves it to the ending, as if the word ended like "occasion". "Laiason" changes the order at the start. Example: "The officer acts as
+      liaison between the two departments."
+
+  - id: 6a140000-a617-4000-8000-000000000005
+    topic_id: 1f69fa42-67b6-769a-8a1e-76697fabc239
+    difficulty: 1
+    stem: "One of these four words is misspelt: Receive, Believe, Seize, Cheif. Which is it?"
+    options:
+      - { id: a, text: "Cheif" }
+      - { id: b, text: "Receive" }
+      - { id: c, text: "Believe" }
+      - { id: d, text: "Seize" }
+    correct: a
+    explanation: >-
+      The correct form is "chief". For the "ee" sound, write "ie" unless the letter before is "c". In "chief" the letter before is "h", so the
+      rule gives "ie". "Receive" has "ei" because it follows "c". "Believe" follows the ordinary rule. "Seize" is a true exception and is
+      correctly spelt here.
+
+  - id: 6a140000-a617-4000-8000-000000000006
+    topic_id: 1f69fa42-67b6-769a-8a1e-76697fabc239
+    difficulty: 3
+    stem: "Which is the correct spelling of the word that means 'steady effort in spite of difficulty'?"
+    options:
+      - { id: a, text: "Perseverence" }
+      - { id: b, text: "Perserverance" }
+      - { id: c, text: "Persevarance" }
+      - { id: d, text: "Perseverance" }
+    correct: d
+    explanation: >-
+      The noun "perseverance" is formed from "persevere" plus -ance, so the middle is "sever" and the end is -ance. The first option ends in
+      -ence. The second adds an extra "r" before the "v", which is a common slip in speech as well. The third has an "a" in the middle. Other nouns
+      in -ance are guidance, maintenance and appearance.
+
+  - id: 6a140000-a617-4000-8000-000000000007
+    topic_id: 1f69fa42-67b6-769a-8a1e-76697fabc239
+    difficulty: 3
+    stem: "One of these four words is misspelt: Argument, Truely, Ninth, Wholly. Which is it?"
+    options:
+      - { id: a, text: "Ninth" }
+      - { id: b, text: "Truely" }
+      - { id: c, text: "Argument" }
+      - { id: d, text: "Wholly" }
+    correct: b
+    explanation: >-
+      The correct form is "truly". Most words keep a final "e" before an ending that starts with a consonant, as in "hopeful", but "true"
+      loses it. "Argument" (from argue), "ninth" (from nine) and "wholly" (from whole) are also exceptions that drop the "e", and all three are
+      spelt correctly here. Learn the four words together as one small group.
+
+  - id: 6a140000-a617-4000-8000-000000000008
+    topic_id: 1f69fa42-67b6-769a-8a1e-76697fabc239
+    difficulty: 3
+    stem: "Which is the correct spelling of the word that means 'playfully causing trouble'?"
+    options:
+      - { id: a, text: "Mischievious" }
+      - { id: b, text: "Mischevous" }
+      - { id: c, text: "Mischievous" }
+      - { id: d, text: "Mischeivous" }
+    correct: c
+    explanation: >-
+      The word is "mischief" with "f" changed to "v" and -ous added, so it is "mischievous", with three syllables. The first option adds an "i"
+      after "v", which matches a common mistake in speech. The second leaves out the "i" before "e". The fourth writes "ei" for "ie". Linking
+      the word with "mischief" settles the order of the vowels.
+
+  - id: 6a140000-a617-4000-8000-000000000009
+    topic_id: 1f69fa42-67b6-769a-8a1e-76697fabc239
+    difficulty: 3
+    stem: "Find the misspelt word in this sentence. 'The committee was grateful for her guidence during the enquiry.'"
+    options:
+      - { id: a, text: "guidence" }
+      - { id: b, text: "committee" }
+      - { id: c, text: "grateful" }
+      - { id: d, text: "enquiry" }
+    correct: a
+    explanation: >-
+      The correct form is "guidance", ending in -ance. "Committee" rightly has double m, double t and double e. "Grateful" is correct; writing
+      "greatful" is a common mistake, as the word comes from a root meaning "pleasing" and not from "great". "Enquiry" is an accepted British
+      form, and "inquiry" is also used.
+
+  - id: 6a140000-a617-4000-8000-000000000010
+    topic_id: 1f69fa42-67b6-769a-8a1e-76697fabc239
+    difficulty: 2
+    stem: "Which is the correct spelling of the word that means 'the way in which a word is spoken'?"
+    options:
+      - { id: a, text: "Pronounciation" }
+      - { id: b, text: "Pronuncation" }
+      - { id: c, text: "Pronunsiation" }
+      - { id: d, text: "Pronunciation" }
+    correct: d
+    explanation: >-
+      The verb is "pronounce", but the noun is "pronunciation", with "nun" in the middle. The first option keeps the "o" of the verb, which is
+      the commonest mistake. The second loses the "i" after "c", and the third writes "s" for "c". A similar change is seen in "announce" and
+      "annunciation", or "denounce" and "denunciation".
+
+  - id: 6a140000-a617-4000-8000-000000000011
+    topic_id: 1f69fa42-67b6-769a-8a1e-76697fabc239
+    difficulty: 2
+    stem: "One of these four words is misspelt: Withhold, Fulfil, Untill, Skilful. Which is it?"
+    options:
+      - { id: a, text: "Withhold" }
+      - { id: b, text: "Fulfil" }
+      - { id: c, text: "Untill" }
+      - { id: d, text: "Skilful" }
+    correct: c
+    explanation: >-
+      The correct form is "until", with one "l", although "till" has two. "Withhold" is right with two h's, because it joins "with" and "hold".
+      "Fulfil" and "skilful" are the British forms; American English writes "fulfill" and "skillful". Three of the words have doubtful single
+      or double letters, so check each one on its own.
+
+  - id: 6a140000-a617-4000-8000-000000000012
+    topic_id: 1f69fa42-67b6-769a-8a1e-76697fabc239
+    difficulty: 5
+    stem: "Which is the correct spelling of the word that means 'an expert judge in matters of taste'?"
+    options:
+      - { id: a, text: "Connoiseur" }
+      - { id: b, text: "Connoisseur" }
+      - { id: c, text: "Conoisseur" }
+      - { id: d, text: "Connossieur" }
+    correct: b
+    explanation: >-
+      "Connoisseur" has two n's, then "oi", two s's and the ending -eur. The first option has one "s", and the third has one "n". The fourth
+      puts the "i" in the wrong place. It may help to split it as con-nois-seur. The ending -eur, from French, is also seen in "amateur" and
+      "entrepreneur".
+
+  # Topic 18: Idioms and phrases
+  - id: 6a140000-a618-4000-8000-000000000001
+    topic_id: 4fc68a34-43bf-73d5-819d-e978744a67c3
+    difficulty: 2
+    stem: "What is meant by the expression 'to bite the bullet'?"
+    options:
+      - { id: a, text: "To speak rudely to an enemy" }
+      - { id: b, text: "To accept something unpleasant with courage" }
+      - { id: c, text: "To eat in a great hurry" }
+      - { id: d, text: "To escape from danger" }
+    correct: b
+    explanation: >-
+      To bite the bullet is to face something hard or unpleasant bravely because it cannot be put off any longer. Example: "He bit the bullet
+      and told his family about the loss." Escaping danger is closer to "dodge the bullet", an idiom that shares a word. The option about eating
+      comes from the literal sense of "bite", and speaking rudely is not part of the meaning.
+
+  - id: 6a140000-a618-4000-8000-000000000002
+    topic_id: 4fc68a34-43bf-73d5-819d-e978744a67c3
+    difficulty: 1
+    stem: "What does 'spill the beans' mean in this sentence? 'We had planned a surprise, but Tara spilled the beans.'"
+    options:
+      - { id: a, text: "Dropped the food" }
+      - { id: b, text: "Arrived too late" }
+      - { id: c, text: "Refused to help" }
+      - { id: d, text: "Revealed the secret" }
+    correct: d
+    explanation: >-
+      To spill the beans is to tell something that should have been kept secret, often without meaning to. The word "but" shows that the
+      surprise was spoiled, which fits. Dropping food is the literal meaning. Arriving late or refusing to help could also upset a plan, but
+      neither is what the idiom says. "Let the cat out of the bag" has the same meaning.
+
+  - id: 6a140000-a618-4000-8000-000000000003
+    topic_id: 4fc68a34-43bf-73d5-819d-e978744a67c3
+    difficulty: 2
+    stem: "A person who 'sits on the fence' in a dispute is one who:"
+    options:
+      - { id: a, text: "avoids supporting either side" }
+      - { id: b, text: "guards the property" }
+      - { id: c, text: "supports the stronger side" }
+      - { id: d, text: "started the quarrel" }
+    correct: a
+    explanation: >-
+      A fence lies between two pieces of land, and a person sitting on it is on neither side. So the idiom means to avoid taking a side or making
+      a decision. It often carries mild criticism. It does not mean joining the stronger side, starting the quarrel or guarding anything.
+      Example: "The members could not sit on the fence once the vote was called."
+
+  - id: 6a140000-a618-4000-8000-000000000004
+    topic_id: 4fc68a34-43bf-73d5-819d-e978744a67c3
+    difficulty: 2
+    stem: "'After years of rivalry, the two families decided to bury the hatchet.' What did they decide to do?"
+    options:
+      - { id: a, text: "Sell their old tools" }
+      - { id: b, text: "Take the matter to court" }
+      - { id: c, text: "End the quarrel and make peace" }
+      - { id: d, text: "Hide the truth from others" }
+    correct: c
+    explanation: >-
+      A hatchet is a small axe. To bury it is to put a weapon away, so the idiom means to stop quarrelling and make peace. "After years of
+      rivalry" and "decided" both point to an end of the conflict. Going to court would carry the quarrel on. Hiding the truth is suggested by
+      the word "bury", but it is not the meaning.
+
+  - id: 6a140000-a618-4000-8000-000000000005
+    topic_id: 4fc68a34-43bf-73d5-819d-e978744a67c3
+    difficulty: 2
+    stem: "If someone is ready to help 'at the drop of a hat', the person helps:"
+    options:
+      - { id: a, text: "only when asked politely" }
+      - { id: b, text: "immediately, without hesitation" }
+      - { id: c, text: "for a small payment" }
+      - { id: d, text: "once in a while" }
+    correct: b
+    explanation: >-
+      The expression means "at once, without needing much reason". Dropping a hat was a way of giving a signal to begin, so the person starts the
+      moment the signal is given. It says nothing about politeness or money. "Once in a while" means "sometimes", which misses the idea of
+      speed. Example: "She will travel at the drop of a hat."
+
+  - id: 6a140000-a618-4000-8000-000000000006
+    topic_id: 4fc68a34-43bf-73d5-819d-e978744a67c3
+    difficulty: 2
+    stem: "What is 'a feather in one's cap'?"
+    options:
+      - { id: a, text: "An achievement to be proud of" }
+      - { id: b, text: "A useless ornament" }
+      - { id: c, text: "A light and easy task" }
+      - { id: d, text: "A sign of carelessness" }
+    correct: a
+    explanation: >-
+      The expression comes from the custom of wearing a feather as a mark of success, so it means an achievement that brings honour. Example:
+      "Winning the State award was a feather in her cap." A feather is light, which makes "an easy task" tempting, but weight is not the point.
+      The other two options are unfavourable, while the idiom is always favourable.
+
+  - id: 6a140000-a618-4000-8000-000000000007
+    topic_id: 4fc68a34-43bf-73d5-819d-e978744a67c3
+    difficulty: 1
+    stem: "'After the warning, Suresh promised to turn over a new leaf.' What did he promise?"
+    options:
+      - { id: a, text: "To read more books" }
+      - { id: b, text: "To plant a tree" }
+      - { id: c, text: "To leave the town" }
+      - { id: d, text: "To change his behaviour for the better" }
+    correct: d
+    explanation: >-
+      Here "leaf" means a page of a book. Turning to a new page suggests a fresh start, so the idiom means to begin to behave better. The warning
+      in the sentence supports this sense. Reading books and planting trees come from the literal meanings of "leaf". "Leave the town" plays on
+      the sound of the word but is not connected with it.
+
+  - id: 6a140000-a618-4000-8000-000000000008
+    topic_id: 4fc68a34-43bf-73d5-819d-e978744a67c3
+    difficulty: 2
+    stem: "'I meant to apply for the course, but I missed the boat.' What does the speaker mean?"
+    options:
+      - { id: a, text: "The journey was cancelled" }
+      - { id: b, text: "The fee was too high" }
+      - { id: c, text: "The chance was lost because of delay" }
+      - { id: d, text: "The course was not useful" }
+    correct: c
+    explanation: >-
+      To miss the boat is to lose an opportunity by being too slow. The speaker intended to apply but did not do so in time. No real boat or
+      journey is involved. The fee and the usefulness of the course are possible reasons for not applying, but the idiom does not express them.
+      "Miss the bus" is used in the same sense in Indian English.
+
+  - id: 6a140000-a618-4000-8000-000000000009
+    topic_id: 4fc68a34-43bf-73d5-819d-e978744a67c3
+    difficulty: 3
+    stem: "'We have made our offer. The ball is in your court now.' What does the speaker want to say?"
+    options:
+      - { id: a, text: "It is your turn to act or decide" }
+      - { id: b, text: "You have lost the game" }
+      - { id: c, text: "The matter will go before a judge" }
+      - { id: d, text: "You must repeat the offer" }
+    correct: a
+    explanation: >-
+      In tennis, when the ball is on your side of the net, you must play the next stroke. So the idiom means that the next step is yours. The first
+      sentence, "We have made our offer", supports this. The court here is a tennis court and not a court of law. No one has won or lost, as the
+      matter is still open.
+
+  - id: 6a140000-a618-4000-8000-000000000010
+    topic_id: 4fc68a34-43bf-73d5-819d-e978744a67c3
+    difficulty: 3
+    stem: "'The bridge failed because the builder had cut corners.' What had the builder done?"
+    options:
+      - { id: a, text: "Changed the shape of the bridge" }
+      - { id: b, text: "Finished the work before time by hiring more workers" }
+      - { id: c, text: "Asked for more money" }
+      - { id: d, text: "Saved money or effort by not doing the work properly" }
+    correct: d
+    explanation: >-
+      To cut corners is to do a job in the cheapest or quickest way while leaving out what is needed for quality. The failure of the bridge is the
+      result. Changing the shape is a literal reading. Finishing early with more workers would not lower the quality. Asking for more money is the
+      opposite of trying to save it.
+
+  - id: 6a140000-a618-4000-8000-000000000011
+    topic_id: 4fc68a34-43bf-73d5-819d-e978744a67c3
+    difficulty: 2
+    stem: "'He broke the rules, and now he must face the music.' What must he do?"
+    options:
+      - { id: a, text: "Attend a concert" }
+      - { id: b, text: "Accept the unpleasant results of his action" }
+      - { id: c, text: "Hear good news" }
+      - { id: d, text: "Apologise by singing" }
+    correct: b
+    explanation: >-
+      To face the music is to accept criticism or punishment for something you have done. The first half of the sentence, about breaking the
+      rules, makes this clear. "Hear good news" is closer to "music to one's ears", a different idiom that shares the word "music". The other two
+      options take the word literally.
+
+  - id: 6a140000-a618-4000-8000-000000000012
+    topic_id: 4fc68a34-43bf-73d5-819d-e978744a67c3
+    difficulty: 3
+    stem: "Which expression can replace 'tried every possible way' in this sentence? 'The team tried every possible way to find the lost child.'"
+    options:
+      - { id: a, text: "left no stone unturned" }
+      - { id: b, text: "threw in the towel" }
+      - { id: c, text: "made a mountain out of a molehill" }
+      - { id: d, text: "put all their eggs in one basket" }
+    correct: a
+    explanation: >-
+      To leave no stone unturned is to try everything possible, which matches the sentence. To throw in the towel is to give up, the opposite of
+      what the team did. To make a mountain out of a molehill is to treat a small problem as a large one. To put all your eggs in one basket is to
+      depend on a single plan, while the team tried many ways.
+
+  # Topic 19: One-word substitution
+  - id: 6a140000-a619-4000-8000-000000000001
+    topic_id: 17ca1aa4-f565-7257-84c2-3556b4bd088b
+    difficulty: 2
+    stem: "Which single word means 'able to use both hands equally well'?"
+    options:
+      - { id: a, text: "Ambiguous" }
+      - { id: b, text: "Dexterous" }
+      - { id: c, text: "Ambidextrous" }
+      - { id: d, text: "Bilingual" }
+    correct: c
+    explanation: >-
+      "Ambi-" means "both" and the second part comes from a Latin word for "right hand" or "skilful", so an ambidextrous person is skilful with
+      both hands. "Dexterous" means skilful with the hands but says nothing about using both equally. "Ambiguous" means having more than one
+      possible meaning. "Bilingual" means able to use two languages.
+
+  - id: 6a140000-a619-4000-8000-000000000002
+    topic_id: 17ca1aa4-f565-7257-84c2-3556b4bd088b
+    difficulty: 3
+    stem: "Which single word describes an award that is given to a person after his or her death?"
+    options:
+      - { id: a, text: "Posthumous" }
+      - { id: b, text: "Honorary" }
+      - { id: c, text: "Obituary" }
+      - { id: d, text: "Postponed" }
+    correct: a
+    explanation: >-
+      "Posthumous" means happening after a person's death. An honorary award is given as an honour without the usual requirements, and the person
+      may be living. An obituary is a notice or article about a person who has died, so it is a kind of writing and not a kind of award.
+      "Postponed" means moved to a later time. The prefix "post-" means "after".
+
+  - id: 6a140000-a619-4000-8000-000000000003
+    topic_id: 17ca1aa4-f565-7257-84c2-3556b4bd088b
+    difficulty: 3
+    stem: "Which single word means 'incapable of making a mistake'?"
+    options:
+      - { id: a, text: "Invincible" }
+      - { id: b, text: "Inevitable" }
+      - { id: c, text: "Incorrigible" }
+      - { id: d, text: "Infallible" }
+    correct: d
+    explanation: >-
+      "Infallible" means never wrong. The related word "fallible" means "liable to make mistakes". "Invincible" means that cannot be defeated.
+      "Inevitable" means that cannot be avoided. "Incorrigible" means that cannot be corrected or reformed. All four begin with "in-" meaning
+      "not", so the difference lies in the middle of each word.
+
+  - id: 6a140000-a619-4000-8000-000000000004
+    topic_id: 17ca1aa4-f565-7257-84c2-3556b4bd088b
+    difficulty: 2
+    stem: "Which single word means 'a false name used by a writer'?"
+    options:
+      - { id: a, text: "Synonym" }
+      - { id: b, text: "Pseudonym" }
+      - { id: c, text: "Homonym" }
+      - { id: d, text: "Signature" }
+    correct: b
+    explanation: >-
+      "Pseudo-" means "false" and "-onym" means "name", so a pseudonym is a false name, often called a pen name. A synonym is a word with the same
+      meaning as another. A homonym is a word that sounds or looks like another but differs in meaning. A signature is a person's name written by
+      that person.
+
+  - id: 6a140000-a619-4000-8000-000000000005
+    topic_id: 17ca1aa4-f565-7257-84c2-3556b4bd088b
+    difficulty: 1
+    stem: "Which single word means 'a person who never drinks alcohol'?"
+    options:
+      - { id: a, text: "Teetotaller" }
+      - { id: b, text: "Vegetarian" }
+      - { id: c, text: "Glutton" }
+      - { id: d, text: "Hermit" }
+    correct: a
+    explanation: >-
+      A teetotaller does not drink alcohol at all. A vegetarian does not eat meat. A glutton eats far too much. A hermit lives alone, away from
+      other people, often for religious reasons. The spelling is worth noting too: it begins with "tee" and has a double "l" in British usage.
+
+  - id: 6a140000-a619-4000-8000-000000000006
+    topic_id: 17ca1aa4-f565-7257-84c2-3556b4bd088b
+    difficulty: 2
+    stem: "Which single word means 'a place where dead bodies are kept before burial or cremation'?"
+    options:
+      - { id: a, text: "Cemetery" }
+      - { id: b, text: "Infirmary" }
+      - { id: c, text: "Granary" }
+      - { id: d, text: "Mortuary" }
+    correct: d
+    explanation: >-
+      A mortuary is a room or building where dead bodies are kept for a time. A cemetery is the ground where the dead are buried, so it comes
+      later. An infirmary is a place where sick people are cared for. A granary is a store for grain. The root "mort", meaning death, also appears
+      in "mortal" and "mortality".
+
+  - id: 6a140000-a619-4000-8000-000000000007
+    topic_id: 17ca1aa4-f565-7257-84c2-3556b4bd088b
+    difficulty: 2
+    stem: "Which single word means 'a person who works for the good of others, especially by giving money'?"
+    options:
+      - { id: a, text: "Misanthrope" }
+      - { id: b, text: "Anthropologist" }
+      - { id: c, text: "Philanthropist" }
+      - { id: d, text: "Philatelist" }
+    correct: c
+    explanation: >-
+      "Phil-" means "loving" and "anthrop" means "human being", so a philanthropist loves and helps mankind. A misanthrope dislikes people in
+      general. An anthropologist studies human societies. A philatelist collects postage stamps. The options share roots, so work out both parts
+      of the word before choosing.
+
+  - id: 6a140000-a619-4000-8000-000000000008
+    topic_id: 17ca1aa4-f565-7257-84c2-3556b4bd088b
+    difficulty: 2
+    stem: "Which single word describes a decision to which every member agrees?"
+    options:
+      - { id: a, text: "Anonymous" }
+      - { id: b, text: "Unanimous" }
+      - { id: c, text: "Majority" }
+      - { id: d, text: "Voluntary" }
+    correct: b
+    explanation: >-
+      "Unanimous" comes from roots meaning "one mind", and describes a decision with everyone in agreement. "Anonymous" looks similar but means
+      without a name. A majority decision needs only more than half of the members. "Voluntary" means done by free choice. Example: "The
+      resolution was passed by a unanimous vote."
+
+  - id: 6a140000-a619-4000-8000-000000000009
+    topic_id: 17ca1aa4-f565-7257-84c2-3556b4bd088b
+    difficulty: 1
+    stem: "Which single word means 'an animal, such as a frog, that can live both on land and in water'?"
+    options:
+      - { id: a, text: "Amphibian" }
+      - { id: b, text: "Reptile" }
+      - { id: c, text: "Mammal" }
+      - { id: d, text: "Carnivore" }
+    correct: a
+    explanation: >-
+      "Amphi-" means "both" and "bio" means "life". Amphibians, such as frogs and toads, usually spend their early life in water and their adult
+      life largely on land. Reptiles, such as lizards, breathe with lungs all their lives and have dry, scaly skin. Mammals feed their young on
+      milk. A carnivore is any animal that eats meat.
+
+  - id: 6a140000-a619-4000-8000-000000000010
+    topic_id: 17ca1aa4-f565-7257-84c2-3556b4bd088b
+    difficulty: 3
+    stem: "Which single word means 'a longing for happy times in the past'?"
+    options:
+      - { id: a, text: "Insomnia" }
+      - { id: b, text: "Amnesia" }
+      - { id: c, text: "Nostalgia" }
+      - { id: d, text: "Ecstasy" }
+    correct: c
+    explanation: >-
+      Nostalgia is a feeling of sad pleasure when thinking about the past. Amnesia is loss of memory, which is almost the reverse, as nothing is
+      remembered. Insomnia is the inability to sleep. Ecstasy is a feeling of very great joy. Example: "The old school song filled him with
+      nostalgia."
+
+  - id: 6a140000-a619-4000-8000-000000000011
+    topic_id: 17ca1aa4-f565-7257-84c2-3556b4bd088b
+    difficulty: 2
+    stem: "Which single word means 'a large cage or enclosure in which birds are kept'?"
+    options:
+      - { id: a, text: "Apiary" }
+      - { id: b, text: "Aquarium" }
+      - { id: c, text: "Kennel" }
+      - { id: d, text: "Aviary" }
+    correct: d
+    explanation: >-
+      "Avi" comes from the Latin word for bird, as in "aviation", so an aviary is a place for birds. An apiary is a place where bees are kept, and
+      this is the word most often confused with it. An aquarium holds fish and other water animals. A kennel is a shelter for dogs.
+
+  - id: 6a140000-a619-4000-8000-000000000012
+    topic_id: 17ca1aa4-f565-7257-84c2-3556b4bd088b
+    difficulty: 3
+    stem: "Which single word means 'using another person's writing or ideas and presenting them as your own'?"
+    options:
+      - { id: a, text: "Quotation" }
+      - { id: b, text: "Plagiarism" }
+      - { id: c, text: "Translation" }
+      - { id: d, text: "Paraphrase" }
+    correct: b
+    explanation: >-
+      Plagiarism is taking someone else's words or ideas without giving credit. A quotation also repeats another person's words, but it marks them
+      and names the source. A translation puts a text into another language. A paraphrase says the same thing in different words, and is honest if
+      the source is named. The point of the definition is the claim that the work is your own.

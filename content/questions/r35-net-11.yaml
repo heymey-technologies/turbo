@@ -502,7 +502,7 @@ questions:
       - { id: c, text: "Latent learning" }
       - { id: d, text: "Habituation" }
     correct: b
-    explanation: "The cocktail party effect, studied by Cherry, shows that personally relevant information can break through selective attention."
+    explanation: "Colin Cherry described the cocktail party problem in 1953. Neville Moray showed in 1959 that a person's own name can break through from the message they are ignoring."
   - id: 5e350000-0011-4000-8000-000000000046
     topic_id: 4ef7e237-890a-72fb-8e50-fea13736b59e
     difficulty: 2
@@ -1430,14 +1430,14 @@ questions:
   - id: 5e350000-0011-4000-8000-000000000131
     topic_id: 4160075b-1726-7fda-8c84-cb82ba873eb9
     difficulty: 1
-    stem: "The Census of India is conducted:"
+    stem: "By long practice, the Census of India is meant to be conducted:"
     options:
       - { id: a, text: "Every year" }
       - { id: b, text: "Every ten years" }
       - { id: c, text: "Every five years" }
       - { id: d, text: "Every twenty years" }
     correct: b
-    explanation: "India has held a decennial census since 1881."
+    explanation: "India held a census every ten years from 1881 to 2011. The census due in 2021 was postponed."
   - id: 5e350000-0011-4000-8000-000000000132
     topic_id: 4160075b-1726-7fda-8c84-cb82ba873eb9
     difficulty: 1

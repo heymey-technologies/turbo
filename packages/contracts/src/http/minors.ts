@@ -261,6 +261,7 @@ export const MINOR_ALLOWED_OPERATIONS: ReadonlySet<string> = new Set([
   "getSundayReport",
   "getToday",
   "listContentPacks",
+  "listCurrentAffairs",
   "listMocks",
   "listMyDrills",
   "listMyExamAlerts",

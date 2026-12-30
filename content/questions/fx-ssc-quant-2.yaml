@@ -1,0 +1,926 @@
+# SSC CGL questions for Quantitative Aptitude, part 2: profit and loss, partnership, mixtures, time and distance, time and work.
+# Original HeyMey questions, not copied from any previous-year paper. Shown as "practice set, not official" until verified.
+# Drafted by Ezhuthu; review by Thirutham.
+set: fx-ssc-quant-2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original questions written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md) against the SSC CGL 2025 notice syllabus and the government sources cited in content/lessons/fx-ssc-quant-2.yaml. Not taken from any previous-year paper. In review."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-30
+  exam: ssc-cgl
+questions:
+  # ---------------------------------------------------------------------------
+  # Topic 06: Profit, Loss and Discount
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a506-4000-8000-000000000001
+    topic_id: fac26620-2985-7883-8792-ce157b8df936
+    difficulty: 2
+    stem: "The cost price of 18 notebooks is equal to the selling price of 15 notebooks. What is the profit percent?"
+    options:
+      - { id: a, text: "16 2/3%" }
+      - { id: b, text: "20%" }
+      - { id: c, text: "25%" }
+      - { id: d, text: "15%" }
+    correct: b
+    explanation: >-
+      Let each notebook cost Re 1. Then 15 notebooks sell for Rs 18 and cost Rs 15, a profit of 3 on 15, which is 20%. Check
+      with single prices: SP = 18/15 = 1.2 times CP. Option a divides the 3 by 18, but the profit is made on the 15
+      notebooks sold, so their cost is the base.
+
+  - id: 6a140000-a506-4000-8000-000000000002
+    topic_id: fac26620-2985-7883-8792-ce157b8df936
+    difficulty: 1
+    stem: "A shopkeeper marks a lamp 40% above its cost and then allows a discount of 25%. What is the result?"
+    options:
+      - { id: a, text: "Profit of 5%" }
+      - { id: b, text: "Profit of 15%" }
+      - { id: c, text: "Loss of 5%" }
+      - { id: d, text: "Profit of 10%" }
+    correct: a
+    explanation: >-
+      Let the cost be 100. The marked price is 140, and 25% of 140 is 35, so the lamp sells for 105. The profit is 5%.
+      Check: 1.4 × 0.75 = 1.05. Option b subtracts 25 from 40, which would be right only if the discount were taken on the
+      cost price. The discount is always taken on the marked price.
+
+  - id: 6a140000-a506-4000-8000-000000000003
+    topic_id: fac26620-2985-7883-8792-ce157b8df936
+    difficulty: 3
+    stem: "Two bicycles are sold for Rs 9,600 each, one at a profit of 20% and the other at a loss of 20%. What is the overall result?"
+    options:
+      - { id: a, text: "No profit and no loss" }
+      - { id: b, text: "Profit of Rs 800" }
+      - { id: c, text: "Loss of Rs 400" }
+      - { id: d, text: "Loss of Rs 800" }
+    correct: d
+    explanation: >-
+      The costs are 9,600 ÷ 1.2 = 8,000 and 9,600 ÷ 0.8 = 12,000, a total of 20,000. The sales total 19,200, so there is a
+      loss of Rs 800. Check with the rule: the loss is 20²/100 = 4%, and 4% of 20,000 is 800. Option a assumes equal
+      percentages cancel, but they are taken on different costs.
+
+  - id: 6a140000-a506-4000-8000-000000000004
+    topic_id: fac26620-2985-7883-8792-ce157b8df936
+    difficulty: 2
+    stem: "Three successive discounts of 20%, 15% and 10% are equal to a single discount of:"
+    options:
+      - { id: a, text: "45%" }
+      - { id: b, text: "40%" }
+      - { id: c, text: "38.8%" }
+      - { id: d, text: "61.2%" }
+    correct: c
+    explanation: >-
+      The fraction of the price left is 0.80 × 0.85 × 0.90 = 0.612, so the single discount is 100 − 61.2 = 38.8%. Check with
+      Rs 1,000: 800, then 680, then 612, a reduction of 388. Option a adds the three discounts, though each later one is
+      taken on a smaller price. Option d is the part paid, not the part taken off.
+
+  - id: 6a140000-a506-4000-8000-000000000005
+    topic_id: fac26620-2985-7883-8792-ce157b8df936
+    difficulty: 3
+    stem: "By selling a fan for Rs 1,170 a dealer loses 22%. At what price should he sell it to gain 6%?"
+    options:
+      - { id: a, text: "Rs 1,497.60" }
+      - { id: b, text: "Rs 1,590" }
+      - { id: c, text: "Rs 1,500" }
+      - { id: d, text: "Rs 1,240.20" }
+    correct: b
+    explanation: >-
+      1,170 is 78% of the cost, so the cost is 1,170 ÷ 0.78 = 1,500. For a 6% gain the price is 1,500 × 1.06 = Rs 1,590.
+      Check: 1% of cost is 15, and 78 + 28 = 106 parts give 106 × 15 = 1,590. Option a adds 28% of the selling price instead
+      of 28% of the cost. Option c is the cost, and option d adds 6% to 1,170.
+
+  - id: 6a140000-a506-4000-8000-000000000006
+    topic_id: fac26620-2985-7883-8792-ce157b8df936
+    difficulty: 4
+    stem: "A dishonest trader sells pulses at 8% above cost price and also gives only 900 g for every kilogram. What is his real gain percent?"
+    options:
+      - { id: a, text: "18%" }
+      - { id: b, text: "18.8%" }
+      - { id: c, text: "20%" }
+      - { id: d, text: "28%" }
+    correct: c
+    explanation: >-
+      Let 1 g cost Re 1. He charges 1,080 and hands over goods that cost 900. The gain is 180 on 900 = 20%. Check: 1.08 ÷ 0.9
+      = 1.2. Option a adds 8% and 10%. Option b multiplies 1.08 by 1.1, but the short weight is a gain of 100 on 900, or
+      11 1/9%, not 10%.
+
+  - id: 6a140000-a506-4000-8000-000000000007
+    topic_id: fac26620-2985-7883-8792-ce157b8df936
+    difficulty: 3
+    stem: "The profit made by selling a watch for Rs 1,240 is equal to the loss made by selling it for Rs 1,000. What selling price gives a profit of 25%?"
+    options:
+      - { id: a, text: "Rs 1,400" }
+      - { id: b, text: "Rs 1,120" }
+      - { id: c, text: "Rs 1,250" }
+      - { id: d, text: "Rs 1,550" }
+    correct: a
+    explanation: >-
+      Equal profit and loss mean the cost lies midway: (1,240 + 1,000) ÷ 2 = 1,120. For 25% profit the price is
+      1,120 × 1.25 = Rs 1,400. Check: 1,240 − 1,120 = 120 and 1,120 − 1,000 = 120. Option b is the cost price. Options c and d
+      add 25% to one of the selling prices.
+
+  - id: 6a140000-a506-4000-8000-000000000008
+    topic_id: fac26620-2985-7883-8792-ce157b8df936
+    difficulty: 2
+    stem: "A bag costs a dealer Rs 750. What price should he mark on it so that he gains 26% after allowing a 10% discount?"
+    options:
+      - { id: a, text: "Rs 945" }
+      - { id: b, text: "Rs 1,020" }
+      - { id: c, text: "Rs 1,039.50" }
+      - { id: d, text: "Rs 1,050" }
+    correct: d
+    explanation: >-
+      The selling price must be 750 × 1.26 = 945. This is 90% of the marked price, so the marked price is 945 ÷ 0.9 =
+      Rs 1,050. Check: 10% of 1,050 is 105, and 1,050 − 105 = 945. Option b adds 36% to the cost. Option c adds 10% to 945,
+      but the discount is measured on the marked price, not on the selling price.
+
+  - id: 6a140000-a506-4000-8000-000000000009
+    topic_id: fac26620-2985-7883-8792-ce157b8df936
+    difficulty: 3
+    stem: "A vendor buys oranges at 10 for Rs 36 and sells them at 8 for Rs 27. What is his profit or loss percent?"
+    options:
+      - { id: a, text: "Profit of 6.25%" }
+      - { id: b, text: "Loss of 6.25%" }
+      - { id: c, text: "Loss of 6 2/3%" }
+      - { id: d, text: "Loss of 25%" }
+    correct: b
+    explanation: >-
+      One orange costs 36/10 = Rs 3.60 and sells for 27/8 = Rs 3.375. The loss is 0.225 on 3.60, which is 6.25%. Check with
+      40 oranges: cost 4 × 36 = 144, sale 5 × 27 = 135, a loss of 9 on 144 = 1/16. Option c divides the loss by the selling
+      price. Option d compares 36 with 27 without noticing the different counts.
+
+  - id: 6a140000-a506-4000-8000-000000000010
+    topic_id: fac26620-2985-7883-8792-ce157b8df936
+    difficulty: 2
+    stem: "A trader's profit is 30% of the selling price. What is the profit as a percent of the cost price?"
+    options:
+      - { id: a, text: "30%" }
+      - { id: b, text: "23 1/13%" }
+      - { id: c, text: "42 6/7%" }
+      - { id: d, text: "70%" }
+    correct: c
+    explanation: >-
+      Let the selling price be 100. The profit is 30 and the cost is 70, so the profit on cost is 30/70 = 42 6/7%. Check:
+      3/7 of 70 is 30. Option b does the reverse change: a profit of 30% on cost is 30/130 = 23 1/13% of the selling price.
+      As the cost is less than the selling price, the percentage on cost must be larger than 30.
+
+  - id: 6a140000-a506-4000-8000-000000000011
+    topic_id: fac26620-2985-7883-8792-ce157b8df936
+    difficulty: 3
+    stem: "After allowing a discount of 12% on the marked price, a shop still makes a profit of 10%. What would the profit percent be if no discount were given?"
+    options:
+      - { id: a, text: "25%" }
+      - { id: b, text: "22%" }
+      - { id: c, text: "23.2%" }
+      - { id: d, text: "20%" }
+    correct: a
+    explanation: >-
+      0.88 × MP = 1.10 × CP, so MP = 1.10/0.88 × CP = 1.25 × CP. Selling at the marked price gives 25% profit. Check with
+      cost 100: marked price 125, discount 15, selling price 110. Option b adds 12 and 10. Option c multiplies 1.10 by 1.12,
+      treating the 12% as if it were based on the selling price.
+
+  - id: 6a140000-a506-4000-8000-000000000012
+    topic_id: fac26620-2985-7883-8792-ce157b8df936
+    difficulty: 5
+    stem: "A man sold an article at a gain of 15%. Had he bought it for 10% less and sold it for Rs 42 less, he would have gained 20%. What was the cost price?"
+    options:
+      - { id: a, text: "Rs 420" }
+      - { id: b, text: "Rs 480" }
+      - { id: c, text: "Rs 540" }
+      - { id: d, text: "Rs 600" }
+    correct: d
+    explanation: >-
+      Let the cost be 100x. He sold at 115x. The second cost is 90x, and a 20% gain on it gives 108x. The two selling prices
+      differ by 7x, which is 42, so x = 6 and the cost is Rs 600. Check: 600 sells at 690; a cost of 540 with 20% gain sells
+      at 648; 690 − 648 = 42. Option c is the reduced cost, not the actual one.
+
+  # ---------------------------------------------------------------------------
+  # Topic 07: Partnership Business
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a507-4000-8000-000000000001
+    topic_id: 5253dea6-24df-767d-80fc-1d4e977c7267
+    difficulty: 1
+    stem: "A, B and C invest Rs 18,000, Rs 24,000 and Rs 30,000 in a business for one year. The profit is Rs 33,600. What is C's share?"
+    options:
+      - { id: a, text: "Rs 8,400" }
+      - { id: b, text: "Rs 11,200" }
+      - { id: c, text: "Rs 14,000" }
+      - { id: d, text: "Rs 16,800" }
+    correct: c
+    explanation: >-
+      The times are equal, so profit follows capital: 18 : 24 : 30 = 3 : 4 : 5. There are 12 parts of 2,800 each, and C gets
+      5 × 2,800 = Rs 14,000. Check: 8,400 + 11,200 + 14,000 = 33,600. Options a and b are the shares of A and B. Option d is
+      half the profit, but C put in 30 out of 72, which is less than half.
+
+  - id: 6a140000-a507-4000-8000-000000000002
+    topic_id: 5253dea6-24df-767d-80fc-1d4e977c7267
+    difficulty: 2
+    stem: "A starts a business with Rs 36,000. Four months later B joins with Rs 54,000. At the end of the year the profit is Rs 28,000. What is B's share?"
+    options:
+      - { id: a, text: "Rs 14,000" }
+      - { id: b, text: "Rs 16,800" }
+      - { id: c, text: "Rs 11,200" }
+      - { id: d, text: "Rs 9,333" }
+    correct: a
+    explanation: >-
+      A's money works for 12 months and B's for 8. In thousands, 36 × 12 = 432 and 54 × 8 = 432, so the shares are equal and B
+      gets Rs 14,000. Check: the capital ratio 2 : 3 times the time ratio 3 : 2 is 6 : 6. Option b uses the capitals only.
+      Option d uses 4 months for B, but 4 is when B joined, not how long B stayed.
+
+  - id: 6a140000-a507-4000-8000-000000000003
+    topic_id: 5253dea6-24df-767d-80fc-1d4e977c7267
+    difficulty: 2
+    stem: "The capitals of A and B are in the ratio 5 : 6, and they are invested for periods in the ratio 8 : 5. In what ratio is the profit shared?"
+    options:
+      - { id: a, text: "5 : 6" }
+      - { id: b, text: "3 : 4" }
+      - { id: c, text: "25 : 48" }
+      - { id: d, text: "4 : 3" }
+    correct: d
+    explanation: >-
+      Profit ratio = capital × time = 5 × 8 : 6 × 5 = 40 : 30 = 4 : 3. Check with real figures: Rs 5,000 for 8 months and
+      Rs 6,000 for 5 months give 40,000 and 30,000 rupee-months. Option a ignores time. Option b is the ratio reversed, and
+      option c divides the capital ratio by the time ratio instead of multiplying.
+
+  - id: 6a140000-a507-4000-8000-000000000004
+    topic_id: 5253dea6-24df-767d-80fc-1d4e977c7267
+    difficulty: 3
+    stem: "Two partners share a profit in the ratio 5 : 9. If their capitals are in the ratio 2 : 3, what is the ratio of the periods for which they invested?"
+    options:
+      - { id: a, text: "6 : 5" }
+      - { id: b, text: "5 : 6" }
+      - { id: c, text: "10 : 27" }
+      - { id: d, text: "2 : 5" }
+    correct: b
+    explanation: >-
+      Time ratio = profit ratio ÷ capital ratio = 5/2 : 9/3 = 5/2 : 3 = 5 : 6. Check: 2 × 5 : 3 × 6 = 10 : 18 = 5 : 9, the
+      given profit ratio. Option c multiplies the two ratios instead of dividing one by the other. Option a is the answer
+      reversed.
+
+  - id: 6a140000-a507-4000-8000-000000000005
+    topic_id: 5253dea6-24df-767d-80fc-1d4e977c7267
+    difficulty: 4
+    stem: "A invests Rs 40,000 and adds Rs 20,000 after 6 months. B invests Rs 60,000 and withdraws Rs 10,000 after 6 months. If the profit for the year is Rs 42,000, what is A's share?"
+    options:
+      - { id: a, text: "Rs 16,800" }
+      - { id: b, text: "Rs 18,000" }
+      - { id: c, text: "Rs 20,000" }
+      - { id: d, text: "Rs 22,000" }
+    correct: c
+    explanation: >-
+      In thousand rupee-months, A has 40 × 6 + 60 × 6 = 600 and B has 60 × 6 + 50 × 6 = 660. The ratio is 10 : 11, so A gets
+      10/21 of 42,000 = Rs 20,000. Check by average capital: A averages 50,000 and B 55,000, again 10 : 11. Option a uses the
+      starting capitals 2 : 3. Option d is B's share.
+
+  - id: 6a140000-a507-4000-8000-000000000006
+    topic_id: 5253dea6-24df-767d-80fc-1d4e977c7267
+    difficulty: 4
+    stem: "A and B invest in the ratio 3 : 5. A manages the business and takes 10% of the profit for it; the rest is shared by capital. If A receives Rs 10,500 in all, what is the total profit?"
+    options:
+      - { id: a, text: "Rs 28,000" }
+      - { id: b, text: "Rs 25,200" }
+      - { id: c, text: "Rs 21,000" }
+      - { id: d, text: "Rs 24,000" }
+    correct: d
+    explanation: >-
+      A gets 10% plus 3/8 of the remaining 90%, that is 10 + 33.75 = 43.75% of the profit. So the profit is
+      10,500 ÷ 0.4375 = Rs 24,000. Check: 10% is 2,400; 3/8 of 21,600 is 8,100; the total is 10,500. Option a ignores the
+      management payment and divides 10,500 by 3/8.
+
+  - id: 6a140000-a507-4000-8000-000000000007
+    topic_id: 5253dea6-24df-767d-80fc-1d4e977c7267
+    difficulty: 3
+    stem: "A starts a business with Rs 45,000 and B joins some months later with Rs 60,000. At the end of the year the profit is shared between A and B in the ratio 9 : 8. After how many months did B join?"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "8" }
+      - { id: c, text: "6" }
+      - { id: d, text: "3" }
+    correct: a
+    explanation: >-
+      Let B's money be used for t months. Then 45 × 12 : 60 × t = 9 : 8, so 540/(60t) = 9/8 and t = 8. B was in for 8 months, so
+      B joined after 12 − 8 = 4 months. Check: 540 : 480 = 9 : 8. Option b is the period of investment, which is the usual
+      wrong answer because the working ends there.
+
+  - id: 6a140000-a507-4000-8000-000000000008
+    topic_id: 5253dea6-24df-767d-80fc-1d4e977c7267
+    difficulty: 4
+    stem: "A puts in 1/3 of the capital for 1/4 of the time, B puts in 1/4 of the capital for 1/2 of the time, and C puts in the rest for the whole time. Of a profit of Rs 45,000, what is C's share?"
+    options:
+      - { id: a, text: "Rs 18,750" }
+      - { id: b, text: "Rs 30,000" }
+      - { id: c, text: "Rs 9,000" }
+      - { id: d, text: "Rs 20,000" }
+    correct: b
+    explanation: >-
+      C's capital is 1 − 1/3 − 1/4 = 5/12. The products are 1/12, 1/8 and 5/12, which are 2 : 3 : 10. C gets 10/15 of 45,000 =
+      Rs 30,000. Check: A gets 6,000 and B 9,000, and the three add to 45,000. Option a gives C only 5/12 of the profit,
+      ignoring that the others' money was used for less time. Option c is B's share.
+
+  - id: 6a140000-a507-4000-8000-000000000009
+    topic_id: 5253dea6-24df-767d-80fc-1d4e977c7267
+    difficulty: 3
+    stem: "In a business run for one year, twice A's capital equals three times B's capital and four times C's capital. What is A's share of a profit of Rs 58,500?"
+    options:
+      - { id: a, text: "Rs 13,500" }
+      - { id: b, text: "Rs 18,000" }
+      - { id: c, text: "Rs 27,000" }
+      - { id: d, text: "Rs 13,000" }
+    correct: c
+    explanation: >-
+      From 2A = 3B = 4C, A : B : C = 1/2 : 1/3 : 1/4 = 6 : 4 : 3. One part is 58,500 ÷ 13 = 4,500 and A gets 6 parts, Rs 27,000.
+      Check: 27,000 + 18,000 + 13,500 = 58,500. Option d uses 2 : 3 : 4, giving A 2/9 of the profit, but A's capital is the
+      largest of the three because the smallest multiplier goes with it.
+
+  - id: 6a140000-a507-4000-8000-000000000010
+    topic_id: 5253dea6-24df-767d-80fc-1d4e977c7267
+    difficulty: 2
+    stem: "A and B invest for the same period in the ratio 7 : 4. If A's share of the profit is Rs 10,800 more than B's, what is the total profit?"
+    options:
+      - { id: a, text: "Rs 14,400" }
+      - { id: b, text: "Rs 25,200" }
+      - { id: c, text: "Rs 32,400" }
+      - { id: d, text: "Rs 39,600" }
+    correct: d
+    explanation: >-
+      The shares differ by 7 − 4 = 3 parts, so 3 parts = 10,800 and one part = 3,600. The total is 11 parts = Rs 39,600.
+      Check: A gets 25,200 and B gets 14,400, a difference of 10,800. Options a and b are the separate shares. The
+      difference fixes the value of one part just as a total would.
+
+  - id: 6a140000-a507-4000-8000-000000000011
+    topic_id: 5253dea6-24df-767d-80fc-1d4e977c7267
+    difficulty: 3
+    stem: "Three farmers rent a field for Rs 12,600. A grazes 24 oxen for 5 months, B 15 oxen for 8 months and C 20 oxen for 9 months. How much rent should C pay?"
+    options:
+      - { id: a, text: "Rs 3,600" }
+      - { id: b, text: "Rs 5,400" }
+      - { id: c, text: "Rs 4,271" }
+      - { id: d, text: "Rs 4,200" }
+    correct: b
+    explanation: >-
+      Rent follows oxen × months: 120, 120 and 180, which are 2 : 2 : 3. C pays 3/7 of 12,600 = Rs 5,400. Check: A and B pay
+      3,600 each, and 3,600 + 3,600 + 5,400 = 12,600. Option c shares by the number of oxen only (20 out of 59). Option d
+      splits the rent equally.
+
+  - id: 6a140000-a507-4000-8000-000000000012
+    topic_id: 5253dea6-24df-767d-80fc-1d4e977c7267
+    difficulty: 3
+    stem: "A and B invest Rs 40,000 and Rs 60,000. By agreement each first gets 5% interest on capital, and the rest of the profit is divided equally. If the profit is Rs 19,000, how much does B get in all?"
+    options:
+      - { id: a, text: "Rs 10,000" }
+      - { id: b, text: "Rs 11,400" }
+      - { id: c, text: "Rs 9,500" }
+      - { id: d, text: "Rs 7,000" }
+    correct: a
+    explanation: >-
+      Interest is Rs 2,000 for A and Rs 3,000 for B, leaving 19,000 − 5,000 = 14,000. Each gets half, Rs 7,000. B's total is
+      3,000 + 7,000 = Rs 10,000. Check: A gets 9,000, and 9,000 + 10,000 = 19,000. Option b shares by capital and ignores the
+      agreement. Option c divides everything equally, and option d leaves out B's interest.
+
+  # ---------------------------------------------------------------------------
+  # Topic 08: Mixture and Alligation
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a508-4000-8000-000000000001
+    topic_id: c82dc91e-2fec-77df-8d08-8f6d50dcb861
+    difficulty: 1
+    stem: "In what ratio must tea at Rs 240 per kg be mixed with tea at Rs 300 per kg so that the mixture costs Rs 264 per kg?"
+    options:
+      - { id: a, text: "3 : 2" }
+      - { id: b, text: "2 : 3" }
+      - { id: c, text: "4 : 5" }
+      - { id: d, text: "5 : 4" }
+    correct: a
+    explanation: >-
+      By alligation, cheaper : dearer = (300 − 264) : (264 − 240) = 36 : 24 = 3 : 2. Check: (3 × 240 + 2 × 300) ÷ 5 =
+      1,320 ÷ 5 = 264. Option b puts the differences on the wrong sides. Since 264 is nearer to 240, more of the cheaper tea
+      must be used. Option c is only the ratio of the two prices.
+
+  - id: 6a140000-a508-4000-8000-000000000002
+    topic_id: c82dc91e-2fec-77df-8d08-8f6d50dcb861
+    difficulty: 2
+    stem: "A 60-litre mixture has milk and water in the ratio 7 : 3. How many litres of water must be added to make the ratio 3 : 2?"
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "8" }
+      - { id: c, text: "10" }
+      - { id: d, text: "28" }
+    correct: c
+    explanation: >-
+      Milk is 42 litres and water 18 litres. The milk does not change. For a 3 : 2 ratio, 3 parts = 42, so water must be
+      28 litres and 28 − 18 = 10 litres are added. Check: 42 : 28 = 3 : 2. Option a makes 24 litres of water, which is
+      2/5 of the old volume of 60. Option d is the water in the new mixture, not the amount added.
+
+  - id: 6a140000-a508-4000-8000-000000000003
+    topic_id: c82dc91e-2fec-77df-8d08-8f6d50dcb861
+    difficulty: 3
+    stem: "A vessel holds 50 litres of pure milk. Ten litres are drawn out and replaced with water. This is done three times in all. How much milk is left?"
+    options:
+      - { id: a, text: "20 litres" }
+      - { id: b, text: "24.4 litres" }
+      - { id: c, text: "32 litres" }
+      - { id: d, text: "25.6 litres" }
+    correct: d
+    explanation: >-
+      Each time, 1/5 of the contents is removed, so 4/5 of the milk stays. Milk left = 50 × (4/5)³ = 50 × 0.512 =
+      25.6 litres. Check step by step: 40, then 32, then 25.6. Option a takes away 10 litres of milk every time, but the
+      later draws contain some water. Option b is the water present, and option c stops after two rounds.
+
+  - id: 6a140000-a508-4000-8000-000000000004
+    topic_id: c82dc91e-2fec-77df-8d08-8f6d50dcb861
+    difficulty: 4
+    stem: "Vessel P has milk and water in the ratio 5 : 3 and vessel Q in the ratio 3 : 1. In what ratio should liquid from P and Q be mixed to get milk and water in the ratio 2 : 1?"
+    options:
+      - { id: a, text: "1 : 2" }
+      - { id: b, text: "2 : 1" }
+      - { id: c, text: "3 : 2" }
+      - { id: d, text: "1 : 1" }
+    correct: b
+    explanation: >-
+      The milk fractions are 5/8 in P, 3/4 in Q and 2/3 in the mixture. P : Q = (3/4 − 2/3) : (2/3 − 5/8) = 1/12 : 1/24 =
+      2 : 1. Check with 16 litres of P and 8 of Q: milk = 10 + 6 = 16 out of 24 = 2/3. Option a reverses the ratio; since 2/3
+      is closer to 5/8 than to 3/4, more of P is needed.
+
+  - id: 6a140000-a508-4000-8000-000000000005
+    topic_id: c82dc91e-2fec-77df-8d08-8f6d50dcb861
+    difficulty: 3
+    stem: "A merchant has 75 kg of rice. He sells part of it at a 10% profit and the rest at a 5% loss, and gains 7% on the whole. How much did he sell at a loss?"
+    options:
+      - { id: a, text: "15 kg" }
+      - { id: b, text: "60 kg" }
+      - { id: c, text: "25 kg" }
+      - { id: d, text: "30 kg" }
+    correct: a
+    explanation: >-
+      Treat the loss as −5. Quantity at 10% : quantity at −5% = (7 − (−5)) : (10 − 7) = 12 : 3 = 4 : 1. So 1/5 of 75 kg =
+      15 kg went at a loss. Check with cost Re 1 a kg: 60 × 0.10 − 15 × 0.05 = 6 − 0.75 = 5.25, and 7% of 75 is 5.25. Option b
+      is the part sold at a profit.
+
+  - id: 6a140000-a508-4000-8000-000000000006
+    topic_id: c82dc91e-2fec-77df-8d08-8f6d50dcb861
+    difficulty: 2
+    stem: "How many litres of a 60% acid solution must be added to 20 litres of a 30% acid solution to make a 40% solution?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "6 2/3" }
+      - { id: c, text: "8" }
+      - { id: d, text: "10" }
+    correct: d
+    explanation: >-
+      The 30% and 60% solutions are needed in the ratio (60 − 40) : (40 − 30) = 2 : 1. With 20 litres of the first, 10 litres
+      of the second are added. Check: acid = 6 + 6 = 12 litres in 30 litres, which is 40%. With 5 litres added the strength
+      would be 9 ÷ 25 = 36%, too weak, so the smaller options cannot work.
+
+  - id: 6a140000-a508-4000-8000-000000000007
+    topic_id: c82dc91e-2fec-77df-8d08-8f6d50dcb861
+    difficulty: 3
+    stem: "A milkman adds water to pure milk and sells the mixture at the cost price of the milk, gaining 25%. How much water is there in 40 litres of the mixture?"
+    options:
+      - { id: a, text: "6 litres" }
+      - { id: b, text: "8 litres" }
+      - { id: c, text: "10 litres" }
+      - { id: d, text: "12 litres" }
+    correct: b
+    explanation: >-
+      The water costs nothing and is sold at the price of milk, so the gain equals the value of the water. Water : milk =
+      25 : 100 = 1 : 4, and water is 1/5 of the mixture: 8 litres. Check: 32 litres of milk are paid for and 40 are sold, a
+      gain of 8 on 32 = 25%. Option c takes 25% of the mixture instead of 25% of the milk.
+
+  - id: 6a140000-a508-4000-8000-000000000008
+    topic_id: c82dc91e-2fec-77df-8d08-8f6d50dcb861
+    difficulty: 2
+    stem: "In a class of 48 students the boys average 62 marks, the girls average 70 marks and the whole class averages 65 marks. How many boys are there?"
+    options:
+      - { id: a, text: "18" }
+      - { id: b, text: "24" }
+      - { id: c, text: "30" }
+      - { id: d, text: "32" }
+    correct: c
+    explanation: >-
+      Boys : girls = (70 − 65) : (65 − 62) = 5 : 3. Boys = 5/8 of 48 = 30. Check: 30 × 62 + 18 × 70 = 1,860 + 1,260 = 3,120,
+      and 3,120 ÷ 48 = 65. Option a is the number of girls. Option b assumes equal numbers, which would give an average of
+      66, not 65.
+
+  - id: 6a140000-a508-4000-8000-000000000009
+    topic_id: c82dc91e-2fec-77df-8d08-8f6d50dcb861
+    difficulty: 4
+    stem: "Alloy X has copper and tin in the ratio 5 : 3, and alloy Y in the ratio 7 : 9. Equal weights of X and Y are melted together. What is the ratio of copper to tin in the new alloy?"
+    options:
+      - { id: a, text: "17 : 15" }
+      - { id: b, text: "1 : 1" }
+      - { id: c, text: "15 : 17" }
+      - { id: d, text: "35 : 27" }
+    correct: a
+    explanation: >-
+      Take 16 kg of each. X gives 10 kg of copper and 6 kg of tin; Y gives 7 kg and 9 kg. Together there are 17 kg of copper
+      and 15 kg of tin. Check with fractions: (5/8 + 7/16) ÷ 2 = 17/32. Option b adds the ratio terms, 12 : 12, which would
+      mean 8 kg of X with 16 kg of Y. Option d multiplies the terms.
+
+  - id: 6a140000-a508-4000-8000-000000000010
+    topic_id: c82dc91e-2fec-77df-8d08-8f6d50dcb861
+    difficulty: 4
+    stem: "A 40-litre mixture has milk and water in the ratio 3 : 1. How much of the mixture must be taken out and replaced with water to make the ratio 1 : 1?"
+    options:
+      - { id: a, text: "5 litres" }
+      - { id: b, text: "10 litres" }
+      - { id: c, text: "12 litres" }
+      - { id: d, text: "13 1/3 litres" }
+    correct: d
+    explanation: >-
+      Milk is 30 litres and must fall to 20 litres. Removing x litres of mixture takes out 3x/4 of milk, so 3x/4 = 10 and
+      x = 13 1/3. Check: the milk left is 30 × (1 − 1/3) = 20, half of 40. Option b removes 10 litres, but only 7.5 litres of
+      that would be milk, leaving 22.5 litres of milk against 17.5 of water.
+
+  - id: 6a140000-a508-4000-8000-000000000011
+    topic_id: c82dc91e-2fec-77df-8d08-8f6d50dcb861
+    difficulty: 3
+    stem: "Three kinds of dal are mixed in the ratio 1 : 2 : 3. The first costs Rs 90 per kg, the second Rs 120 per kg, and the mixture Rs 125 per kg. What does the third cost per kg?"
+    options:
+      - { id: a, text: "Rs 130" }
+      - { id: b, text: "Rs 140" }
+      - { id: c, text: "Rs 150" }
+      - { id: d, text: "Rs 165" }
+    correct: b
+    explanation: >-
+      Take 1, 2 and 3 kg. The mixture of 6 kg costs 6 × 125 = 750. The first two parts cost 90 + 240 = 330, so 3 kg of the third
+      cost 420, or Rs 140 per kg. Check with differences from 125: −35 − 10 = −45, balanced by 3 × 15 = 45. Option d treats
+      the three quantities as equal (375 − 210).
+
+  - id: 6a140000-a508-4000-8000-000000000012
+    topic_id: c82dc91e-2fec-77df-8d08-8f6d50dcb861
+    difficulty: 4
+    stem: "From a vessel full of milk, 8 litres are drawn out and replaced with water, and the same step is done once more. The vessel then contains 81% milk. What is its capacity?"
+    options:
+      - { id: a, text: "42 litres" }
+      - { id: b, text: "72 litres" }
+      - { id: c, text: "80 litres" }
+      - { id: d, text: "100 litres" }
+    correct: c
+    explanation: >-
+      After two rounds the milk left is (1 − 8/V)² of the whole, which is 0.81. So 1 − 8/V = 0.9 and V = 80 litres. Check:
+      80 → 72 → 72 × 0.9 = 64.8, and 64.8 ÷ 80 = 81%. Option a comes from saying that 19% of the vessel is 8 litres, as if
+      there were only one draw. Option b is the milk left after the first draw.
+
+  # ---------------------------------------------------------------------------
+  # Topic 09: Time and Distance
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a509-4000-8000-000000000001
+    topic_id: 1cd6a851-251c-7719-807a-5eb2eeacab6b
+    difficulty: 1
+    stem: "A train 180 m long runs at 54 km/h. How long does it take to cross a platform 270 m long?"
+    options:
+      - { id: a, text: "12 seconds" }
+      - { id: b, text: "18 seconds" }
+      - { id: c, text: "24 seconds" }
+      - { id: d, text: "30 seconds" }
+    correct: d
+    explanation: >-
+      54 km/h = 54 × 5/18 = 15 m/s. The train must cover its own length and the platform, 180 + 270 = 450 m, and 450 ÷ 15 =
+      30 seconds. Check: 12 seconds for the train's length plus 18 for the platform make 30. Option a is the time to pass a
+      pole, and option b leaves out the train's length.
+
+  - id: 6a140000-a509-4000-8000-000000000002
+    topic_id: 1cd6a851-251c-7719-807a-5eb2eeacab6b
+    difficulty: 3
+    stem: "A car covers three equal stretches of a road at 20 km/h, 30 km/h and 60 km/h. What is its average speed for the whole road?"
+    options:
+      - { id: a, text: "28 km/h" }
+      - { id: b, text: "30 km/h" }
+      - { id: c, text: "35 km/h" }
+      - { id: d, text: "36 2/3 km/h" }
+    correct: b
+    explanation: >-
+      Let each stretch be 60 km. The times are 3, 2 and 1 hours, 6 hours in all for 180 km, so the average is 30 km/h. Check by
+      formula: 3 ÷ (1/20 + 1/30 + 1/60) = 3 ÷ (6/60) = 30. Option d is the plain average of the speeds, which would be right
+      only for equal times. More time is spent at the slow speeds, so the true average is lower.
+
+  - id: 6a140000-a509-4000-8000-000000000003
+    topic_id: 1cd6a851-251c-7719-807a-5eb2eeacab6b
+    difficulty: 2
+    stem: "Two trains, 140 m and 160 m long, run on parallel tracks in opposite directions at 48 km/h and 42 km/h. In how many seconds do they pass each other completely?"
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "11" }
+      - { id: c, text: "12" }
+      - { id: d, text: "180" }
+    correct: c
+    explanation: >-
+      In opposite directions the speeds add: 90 km/h = 25 m/s. The distance is the sum of the lengths, 300 m, so the time is
+      300 ÷ 25 = 12 seconds. Check: in 12 seconds the trains cover 160 m and 140 m, 300 m in all. Option d uses the difference
+      of speeds, 6 km/h, which applies when they run the same way.
+
+  - id: 6a140000-a509-4000-8000-000000000004
+    topic_id: 1cd6a851-251c-7719-807a-5eb2eeacab6b
+    difficulty: 2
+    stem: "Walking at 4/5 of her usual speed, Latha reaches office 15 minutes late. What is her usual travel time?"
+    options:
+      - { id: a, text: "60 minutes" }
+      - { id: b, text: "75 minutes" }
+      - { id: c, text: "45 minutes" }
+      - { id: d, text: "12 minutes" }
+    correct: a
+    explanation: >-
+      At 4/5 of the speed the same distance takes 5/4 of the time. The extra 1/4 of the usual time is 15 minutes, so the usual
+      time is 60 minutes. Check: at 5 km/h she covers 5 km in 60 minutes; at 4 km/h it takes 75 minutes, 15 more. Option b is
+      the time on the slow day, not the usual time.
+
+  - id: 6a140000-a509-4000-8000-000000000005
+    topic_id: 1cd6a851-251c-7719-807a-5eb2eeacab6b
+    difficulty: 3
+    stem: "A thief is 200 m ahead of a constable when both start running. The thief runs at 10 km/h and the constable at 12 km/h. How far does the thief run before being caught?"
+    options:
+      - { id: a, text: "800 m" }
+      - { id: b, text: "900 m" }
+      - { id: c, text: "1,200 m" }
+      - { id: d, text: "1,000 m" }
+    correct: d
+    explanation: >-
+      The gap closes at 2 km/h, so 0.2 km takes 0.1 hour, or 6 minutes. In that time the thief runs 10 × 0.1 = 1 km =
+      1,000 m. Check: the constable runs 12 × 0.1 = 1,200 m, which is 200 m more. Option c is the constable's distance.
+      Shortcut: thief's distance = gap × 10/(12 − 10).
+
+  - id: 6a140000-a509-4000-8000-000000000006
+    topic_id: 1cd6a851-251c-7719-807a-5eb2eeacab6b
+    difficulty: 2
+    stem: "A boat travels 36 km downstream in 3 hours and 24 km upstream in 4 hours. What is the speed of the stream?"
+    options:
+      - { id: a, text: "2 km/h" }
+      - { id: b, text: "3 km/h" }
+      - { id: c, text: "6 km/h" }
+      - { id: d, text: "9 km/h" }
+    correct: b
+    explanation: >-
+      The downstream speed is 12 km/h and the upstream speed is 6 km/h. The stream's speed is half the difference, (12 − 6) ÷ 2
+      = 3 km/h. Check: the boat's speed in still water is 9 km/h, and 9 + 3 = 12 while 9 − 3 = 6. Option c forgets to halve the
+      difference. Option d is the boat's own speed.
+
+  - id: 6a140000-a509-4000-8000-000000000007
+    topic_id: 1cd6a851-251c-7719-807a-5eb2eeacab6b
+    difficulty: 3
+    stem: "A student walking at 4 km/h reaches school 10 minutes late, and at 5 km/h reaches 8 minutes early. How far is the school?"
+    options:
+      - { id: a, text: "4.5 km" }
+      - { id: b, text: "5.4 km" }
+      - { id: c, text: "6 km" }
+      - { id: d, text: "9 km" }
+    correct: c
+    explanation: >-
+      The two times differ by 10 + 8 = 18 minutes = 0.3 hour. So d/4 − d/5 = 0.3, which gives d/20 = 0.3 and d = 6 km. Check:
+      6 km takes 90 minutes at 4 km/h and 72 minutes at 5 km/h, a difference of 18. Using 10 − 8 = 2 minutes would be wrong,
+      because one arrival is late and the other early.
+
+  - id: 6a140000-a509-4000-8000-000000000008
+    topic_id: 1cd6a851-251c-7719-807a-5eb2eeacab6b
+    difficulty: 4
+    stem: "In a 400 m race A beats B by 40 m, and in another 400 m race B beats C by 40 m. If all run at steady speeds, by how much does A beat C in a 400 m race?"
+    options:
+      - { id: a, text: "76 m" }
+      - { id: b, text: "80 m" }
+      - { id: c, text: "72 m" }
+      - { id: d, text: "84 m" }
+    correct: a
+    explanation: >-
+      When A runs 400 m, B runs 360 m. C runs 360/400 = 0.9 of whatever B runs, so C has covered 0.9 × 360 = 324 m. A wins by
+      400 − 324 = 76 m. Check with speeds: A : B : C = 100 : 90 : 81, and 400 × 0.81 = 324. Option b adds the two leads, but
+      B has run only 360 m at that moment, so C is just 36 m behind B.
+
+  - id: 6a140000-a509-4000-8000-000000000009
+    topic_id: 1cd6a851-251c-7719-807a-5eb2eeacab6b
+    difficulty: 3
+    stem: "A train passes a signal post in 9 seconds and a platform 150 m long in 15 seconds. What is the length of the train?"
+    options:
+      - { id: a, text: "150 m" }
+      - { id: b, text: "200 m" }
+      - { id: c, text: "250 m" }
+      - { id: d, text: "225 m" }
+    correct: d
+    explanation: >-
+      The extra 15 − 9 = 6 seconds are used to cover the platform's 150 m, so the speed is 25 m/s. The train passes the post
+      in 9 seconds, so its length is 9 × 25 = 225 m. Check: (225 + 150) ÷ 25 = 15 seconds. The common mistake is to divide
+      150 by 15, forgetting that the train's own length is also covered in that time.
+
+  - id: 6a140000-a509-4000-8000-000000000010
+    topic_id: 1cd6a851-251c-7719-807a-5eb2eeacab6b
+    difficulty: 2
+    stem: "Without stoppages a bus averages 72 km/h, and with stoppages it averages 60 km/h. For how many minutes does it stop in each hour?"
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "10" }
+      - { id: c, text: "12" }
+      - { id: d, text: "15" }
+    correct: b
+    explanation: >-
+      In one hour the bus loses 72 − 60 = 12 km. At its running speed, 12 km takes 12/72 hour = 10 minutes, so that is the time
+      spent standing. Check: 50 minutes of running at 72 km/h covers 60 km. Option c divides 12 by the slower speed, 60, but
+      the bus moves at 72 km/h whenever it moves.
+
+  - id: 6a140000-a509-4000-8000-000000000011
+    topic_id: 1cd6a851-251c-7719-807a-5eb2eeacab6b
+    difficulty: 3
+    stem: "Towns P and Q are 380 km apart. A car leaves P for Q at 8 a.m. at 50 km/h, and another leaves Q for P at 9 a.m. at 60 km/h. At what time do they meet?"
+    options:
+      - { id: a, text: "11:27 a.m." }
+      - { id: b, text: "11:30 a.m." }
+      - { id: c, text: "12 noon" }
+      - { id: d, text: "1 p.m." }
+    correct: c
+    explanation: >-
+      By 9 a.m. the first car has gone 50 km, leaving a gap of 330 km. From then the gap closes at 50 + 60 = 110 km/h, so they
+      meet after 3 hours, at 12 noon. Check: the first car covers 4 × 50 = 200 km and the second 3 × 60 = 180 km, 380 km in all.
+      Option a lets both cars start at 8 a.m. (380 ÷ 110 hours).
+
+  - id: 6a140000-a509-4000-8000-000000000012
+    topic_id: 1cd6a851-251c-7719-807a-5eb2eeacab6b
+    difficulty: 4
+    stem: "Two runners start together from the same point of a 600 m circular track and run in opposite directions at 4 m/s and 6 m/s. After how long will they first be together at the starting point?"
+    options:
+      - { id: a, text: "5 minutes" }
+      - { id: b, text: "1 minute" }
+      - { id: c, text: "2.5 minutes" }
+      - { id: d, text: "10 minutes" }
+    correct: a
+    explanation: >-
+      One lap takes 600 ÷ 4 = 150 s for the first and 600 ÷ 6 = 100 s for the second. Both are at the start after the LCM,
+      300 s = 5 minutes. Check: in 300 s they run 1,200 m and 1,800 m, which are 2 and 3 full laps. Option b is when they first
+      meet anywhere (600 ÷ 10 = 60 s). At that moment the first runner is 240 m from the start.
+
+  # ---------------------------------------------------------------------------
+  # Topic 10: Time and Work
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a510-4000-8000-000000000001
+    topic_id: fd21d2f3-1aa9-7edf-83ec-9fdef71408b8
+    difficulty: 1
+    stem: "A, B and C can finish a job alone in 18, 24 and 36 days. In how many days can they finish it together?"
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "7" }
+      - { id: c, text: "8" }
+      - { id: d, text: "26" }
+    correct: c
+    explanation: >-
+      Let the job be 72 units, the LCM. The daily outputs are 4, 3 and 2 units, 9 in all, and 72 ÷ 9 = 8 days. Check with
+      fractions: 1/18 + 1/24 + 1/36 = 9/72 = 1/8. Option d averages the three times, but a team must be quicker than its
+      fastest member, who needs 18 days.
+
+  - id: 6a140000-a510-4000-8000-000000000002
+    topic_id: fd21d2f3-1aa9-7edf-83ec-9fdef71408b8
+    difficulty: 1
+    stem: "A and B together complete a piece of work in 12 days. A alone takes 20 days. How many days does B alone take?"
+    options:
+      - { id: a, text: "30" }
+      - { id: b, text: "32" }
+      - { id: c, text: "24" }
+      - { id: d, text: "8" }
+    correct: a
+    explanation: >-
+      B's daily work is 1/12 − 1/20 = 5/60 − 3/60 = 2/60 = 1/30, so B takes 30 days. Check with 60 units: together 5 a day, A
+      does 3, B does 2, and 60 ÷ 2 = 30. Option d subtracts the days and option b adds them. Rates can be added and
+      subtracted, but days cannot.
+
+  - id: 6a140000-a510-4000-8000-000000000003
+    topic_id: fd21d2f3-1aa9-7edf-83ec-9fdef71408b8
+    difficulty: 2
+    stem: "A works twice as fast as B. Together they finish a job in 14 days. How long would A take alone?"
+    options:
+      - { id: a, text: "42 days" }
+      - { id: b, text: "28 days" }
+      - { id: c, text: "18 days" }
+      - { id: d, text: "21 days" }
+    correct: d
+    explanation: >-
+      Let B do 1 unit a day and A do 2. Together they do 3 a day, so the job is 14 × 3 = 42 units. A alone takes 42 ÷ 2 =
+      21 days. Check: 1/21 + 1/42 = 3/42 = 1/14. Option a is the time B would take alone. Option b doubles 14, which would be
+      right only if the two worked at the same speed.
+
+  - id: 6a140000-a510-4000-8000-000000000004
+    topic_id: fd21d2f3-1aa9-7edf-83ec-9fdef71408b8
+    difficulty: 3
+    stem: "A can do a job in 15 days and B in 25 days. They work together for 5 days and then A leaves. In how many more days will B finish the job?"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "11 2/3" }
+      - { id: c, text: "7" }
+      - { id: d, text: "16 2/3" }
+    correct: b
+    explanation: >-
+      Let the job be 75 units. A does 5 a day and B does 3. In 5 days they finish 40 units, leaving 35. B needs 35 ÷ 3 = 11 2/3
+      days. Check: B works 16 2/3 days in all, which is 50 units, and A does 25, making 75. Option d counts B's total days, but
+      the question asks for the days after A leaves. Option c uses A's rate.
+
+  - id: 6a140000-a510-4000-8000-000000000005
+    topic_id: fd21d2f3-1aa9-7edf-83ec-9fdef71408b8
+    difficulty: 3
+    stem: "Two pipes fill a tank in 6 hours and 8 hours, and a drain empties it in 12 hours. If all three are opened together, how long does the empty tank take to fill?"
+    options:
+      - { id: a, text: "3 hours 26 minutes" }
+      - { id: b, text: "4 hours 30 minutes" }
+      - { id: c, text: "4 hours 48 minutes" }
+      - { id: d, text: "5 hours" }
+    correct: c
+    explanation: >-
+      Let the tank hold 24 units. The pipes add 4 and 3 units an hour and the drain removes 2, a net gain of 5. The time is
+      24 ÷ 5 = 4.8 hours = 4 hours 48 minutes. Check: 1/6 + 1/8 − 1/12 = 5/24. Option a leaves the drain out (24 ÷ 7 hours).
+      Note that 0.8 hour is 48 minutes, not 80.
+
+  - id: 6a140000-a510-4000-8000-000000000006
+    topic_id: fd21d2f3-1aa9-7edf-83ec-9fdef71408b8
+    difficulty: 4
+    stem: "20 workers, working 8 hours a day, build a 120 m wall in 12 days. How many workers, working 6 hours a day, will build a similar 90 m wall in 10 days?"
+    options:
+      - { id: a, text: "20" }
+      - { id: b, text: "24" }
+      - { id: c, text: "27" }
+      - { id: d, text: "32" }
+    correct: b
+    explanation: >-
+      Worker-hours per metre = 20 × 8 × 12 ÷ 120 = 16. A 90 m wall needs 90 × 16 = 1,440 worker-hours. In 10 days of 6 hours
+      each worker gives 60 hours, so 1,440 ÷ 60 = 24 workers are needed. Check: 20 × 8/6 × 12/10 × 90/120 = 24. Option d
+      forgets that the second wall is shorter.
+
+  - id: 6a140000-a510-4000-8000-000000000007
+    topic_id: fd21d2f3-1aa9-7edf-83ec-9fdef71408b8
+    difficulty: 3
+    stem: "8 men or 12 women can finish a job in 25 days. In how many days can 6 men and 11 women finish it?"
+    options:
+      - { id: a, text: "15" }
+      - { id: b, text: "12" }
+      - { id: c, text: "17" }
+      - { id: d, text: "18" }
+    correct: a
+    explanation: >-
+      8 men equal 12 women, so 1 man equals 1.5 women and 6 men equal 9 women. The team equals 20 women. The job is
+      12 × 25 = 300 woman-days, so it takes 300 ÷ 20 = 15 days. Check by fractions: 6/200 + 11/300 = 18/600 + 22/600 = 1/15.
+      Convert everything to one kind of worker before dividing.
+
+  - id: 6a140000-a510-4000-8000-000000000008
+    topic_id: fd21d2f3-1aa9-7edf-83ec-9fdef71408b8
+    difficulty: 3
+    stem: "A alone can do a job in 10 days and B alone in 15 days. With C's help they finish it in 5 days and are paid Rs 9,000 in all. What is C's fair share?"
+    options:
+      - { id: a, text: "Rs 4,500" }
+      - { id: b, text: "Rs 3,000" }
+      - { id: c, text: "Rs 1,800" }
+      - { id: d, text: "Rs 1,500" }
+    correct: d
+    explanation: >-
+      In 5 days A does 5/10 = 1/2 of the job and B does 5/15 = 1/3. C does the rest, 1 − 1/2 − 1/3 = 1/6. Wages follow work
+      done, so C gets 1/6 of 9,000 = Rs 1,500. Check: A gets 4,500 and B gets 3,000, and the three add to 9,000. Options a and b
+      are the shares of A and B.
+
+  - id: 6a140000-a510-4000-8000-000000000009
+    topic_id: fd21d2f3-1aa9-7edf-83ec-9fdef71408b8
+    difficulty: 4
+    stem: "A can do a job in 9 days and B in 12 days. They work on alternate days, with A starting on the first day. In how many days is the job finished?"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "10 1/4" }
+      - { id: c, text: "10 1/3" }
+      - { id: d, text: "10 1/2" }
+    correct: b
+    explanation: >-
+      Let the job be 36 units. A does 4 a day and B does 3, so each two-day cycle gives 7. Five cycles take 10 days and give
+      35 units. One unit is left, and it is A's turn: 1 ÷ 4 = 1/4 day. The total is 10 1/4 days. Check: A works 5 1/4 days (21
+      units) and B 5 days (15 units). Option c is the answer if B starts.
+
+  - id: 6a140000-a510-4000-8000-000000000010
+    topic_id: fd21d2f3-1aa9-7edf-83ec-9fdef71408b8
+    difficulty: 2
+    stem: "A is 60% more efficient than B. If B can finish a job in 24 days, in how many days can A finish it?"
+    options:
+      - { id: a, text: "9.6" }
+      - { id: b, text: "14.4" }
+      - { id: c, text: "15" }
+      - { id: d, text: "18" }
+    correct: c
+    explanation: >-
+      The efficiency ratio A : B is 160 : 100 = 8 : 5, so the time ratio is 5 : 8. A takes 24 × 5/8 = 15 days. Check: if B does
+      5 units a day the job is 120 units, and A does 8 a day, 120 ÷ 8 = 15. Option a takes 60% off the days and option b takes
+      60% of the days; a rise in speed does not cut time by the same percent.
+
+  - id: 6a140000-a510-4000-8000-000000000011
+    topic_id: fd21d2f3-1aa9-7edf-83ec-9fdef71408b8
+    difficulty: 3
+    stem: "A garrison of 150 men has food for 45 days. After 10 days 25 men leave. For how many more days will the food last?"
+    options:
+      - { id: a, text: "35" }
+      - { id: b, text: "44" }
+      - { id: c, text: "54" }
+      - { id: d, text: "42" }
+    correct: d
+    explanation: >-
+      After 10 days the food left would feed 150 men for 35 days, which is 5,250 man-days. Now there are 125 men, so it lasts
+      5,250 ÷ 125 = 42 days. Check: 35 × 6/5 = 42, since the group is 5/6 of its old size. Option a ignores the departure.
+      Option c uses 45 days, forgetting the food already eaten.
+
+  - id: 6a140000-a510-4000-8000-000000000012
+    topic_id: fd21d2f3-1aa9-7edf-83ec-9fdef71408b8
+    difficulty: 3
+    stem: "A pipe can fill a tank in 8 hours, but because of a leak at the bottom it takes 10 hours. If the tank is full and the pipe is closed, how long will the leak take to empty it?"
+    options:
+      - { id: a, text: "40 hours" }
+      - { id: b, text: "18 hours" }
+      - { id: c, text: "20 hours" }
+      - { id: d, text: "2 hours" }
+    correct: a
+    explanation: >-
+      The leak's rate is 1/8 − 1/10 = 1/40 of the tank an hour, so it empties a full tank in 40 hours. Check with 40 units:
+      the pipe adds 5 an hour, the net gain is 4, so the leak removes 1 an hour. Option d subtracts the hours and option b adds
+      them. A slow leak that costs only 2 extra hours must take a long time to empty the tank.

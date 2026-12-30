@@ -487,3 +487,8 @@ Recorded by: Claude (feat/priority-exams-only).
   The Supabase Storage copy of papers is removed from the code.
 Decided by: founder (2026-12-29, "stop downloading pdf", "monthly only 4 or 5 times", "make the script work in my local machine").
 Recorded by: Claude (feat/priority-exams-only).
+
+- D-2026-12-30-01. Razorpay is live in production with the first paying customer, and the Vercel team is on Pro. Billing code now
+  touches real money: changes need tests, a billing review and the founder's yes. Supabase stays on Free.
+Decided by: founder (2026-12-30, "razorpay we are in live only, and we have 1 paid user, also we using vercel pro plan only").
+Recorded by: Claude (feat/robustness).

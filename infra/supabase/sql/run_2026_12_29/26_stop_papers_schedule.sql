@@ -4,7 +4,7 @@
 
 SELECT cron.unschedule(jobname) FROM cron.job WHERE jobname LIKE 'papersvc-%';
 
--- Must be 0 and 12.
+-- Must be 0 and 14.
 SELECT count(*) FILTER (WHERE jobname LIKE 'papersvc-%') AS papers_jobs_left,
        count(*) FILTER (WHERE jobname LIKE 'heymey-%') AS heymey_jobs
 FROM cron.job;

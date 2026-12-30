@@ -1,0 +1,745 @@
+# SSC CGL questions, General Intelligence and Reasoning, part 2. Original HeyMey questions, not copied from any previous-year paper.
+# Shown as "practice set, not official" until verified. Drafted by Ezhuthu; review by Thirutham.
+# Topics 08 (punched hole and paper folding) and 09 (embedded figures) have no questions here because their questions need pictures.
+set: fx-ssc-reasoning-2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original questions written to the official SSC CGL indicative syllabus and the references cited in content/lessons/fx-ssc-reasoning-2.yaml. Not taken from any previous-year paper. In review."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-30
+  exam: ssc-cgl
+questions:
+  # Topic 07: Space orientation and space visualization
+  - id: 6a140000-a607-4000-8000-000000000001
+    topic_id: d242d2db-bc80-7bcf-8501-85b5b1b6c813
+    difficulty: 1
+    stem: "Farida cycles 6 km towards the north, turns right and cycles 8 km. How far is she from her starting point in a straight line?"
+    options:
+      - { id: a, text: "14 km" }
+      - { id: b, text: "10 km" }
+      - { id: c, text: "12 km" }
+      - { id: d, text: "2 km" }
+    correct: b
+    explanation: >-
+      The two parts of the journey are at right angles, so the straight distance is √(6² + 8²) = √100 = 10 km. She is to the
+      north-east of the starting point. The option 14 km is the distance she cycled, not the straight distance. The option 2 km
+      is the difference of the two parts, which would be right only if she had turned back. Knowing the set 6-8-10 makes this
+      instant.
+
+  - id: 6a140000-a607-4000-8000-000000000002
+    topic_id: d242d2db-bc80-7bcf-8501-85b5b1b6c813
+    difficulty: 3
+    stem: "Harish faces east. He turns 90° clockwise and then 135° anticlockwise. Which direction does he face now?"
+    options:
+      - { id: a, text: "North-west" }
+      - { id: b, text: "South-east" }
+      - { id: c, text: "North" }
+      - { id: d, text: "North-east" }
+    correct: d
+    explanation: >-
+      Measure angles clockwise from north. East is 90°. After 90° clockwise he is at 180°, which is south. After 135°
+      anticlockwise he is at 180 − 135 = 45°, which is north-east. A shortcut is to combine the turns: 135 − 90 = 45°
+      anticlockwise from east, which gives north-east directly. South-east would come from turning 45° clockwise.
+
+  - id: 6a140000-a607-4000-8000-000000000003
+    topic_id: d242d2db-bc80-7bcf-8501-85b5b1b6c813
+    difficulty: 3
+    stem: "Soon after sunrise Meera stands facing a pole. The shadow of the pole falls exactly to her right. Which direction is she facing?"
+    options:
+      - { id: a, text: "South" }
+      - { id: b, text: "North" }
+      - { id: c, text: "East" }
+      - { id: d, text: "West" }
+    correct: a
+    explanation: >-
+      After sunrise the Sun is in the east, so shadows fall towards the west. The west is on Meera's right. A person whose
+      right hand points west is facing south. If she faced north, west would be on her left. If she faced east or west, the
+      shadow would fall behind her or in front of her. First fix the direction of the shadow, then turn the person to match.
+
+  - id: 6a140000-a607-4000-8000-000000000004
+    topic_id: d242d2db-bc80-7bcf-8501-85b5b1b6c813
+    difficulty: 3
+    stem: "A man walks 10 m south, turns left and walks 5 m, turns left and walks 10 m, and then turns left and walks 12 m. Where is he with respect to his starting point?"
+    options:
+      - { id: a, text: "7 m to the east" }
+      - { id: b, text: "17 m to the west" }
+      - { id: c, text: "7 m to the west" }
+      - { id: d, text: "12 m to the north" }
+    correct: c
+    explanation: >-
+      Facing south, a left turn leads east, so he goes 5 m east. The next left turn leads north for 10 m, which cancels the
+      10 m south. The last left turn leads west for 12 m. The net movement is 12 − 5 = 7 m to the west. The option 17 m adds the
+      two movements even though they are in opposite directions. Cancel opposite movements before drawing.
+
+  - id: 6a140000-a607-4000-8000-000000000005
+    topic_id: d242d2db-bc80-7bcf-8501-85b5b1b6c813
+    difficulty: 3
+    stem: "A park is to the east of a school, and the school is to the north of a bank. In which direction is the bank from the park?"
+    options:
+      - { id: a, text: "North-east" }
+      - { id: b, text: "South-west" }
+      - { id: c, text: "South-east" }
+      - { id: d, text: "North-west" }
+    correct: b
+    explanation: >-
+      Place the school in the centre. The park is to its right, in the east. The bank is below the school, because the school
+      is to the north of the bank. From the park, the bank lies to the left and below, which is south-west. North-east is the
+      direction of the park from the bank, the reverse of what is asked. Read "X from Y" as standing at Y and looking at X.
+
+  - id: 6a140000-a607-4000-8000-000000000006
+    topic_id: d242d2db-bc80-7bcf-8501-85b5b1b6c813
+    difficulty: 4
+    stem: "A clock lies flat, face up, so that at 9 o'clock its hour hand points north. In which direction does its minute hand point at that moment?"
+    options:
+      - { id: a, text: "West" }
+      - { id: b, text: "South" }
+      - { id: c, text: "North" }
+      - { id: d, text: "East" }
+    correct: d
+    explanation: >-
+      At 9 o'clock the hour hand is at 9 and the minute hand is at 12. Going clockwise from 9 to 12 is a quarter turn of 90°.
+      The hour hand points north, and 90° clockwise from north is east, so the minute hand points east. The option west comes
+      from turning anticlockwise. On a clock lying face up, clockwise on the dial is also clockwise on the compass.
+
+  - id: 6a140000-a607-4000-8000-000000000007
+    topic_id: d242d2db-bc80-7bcf-8501-85b5b1b6c813
+    difficulty: 3
+    stem: "On an ordinary die, the numbers on opposite faces add to 7. If three visible faces show 1, 2 and 3, what is the sum of the three hidden faces?"
+    options:
+      - { id: a, text: "15" }
+      - { id: b, text: "12" }
+      - { id: c, text: "14" }
+      - { id: d, text: "18" }
+    correct: a
+    explanation: >-
+      The six faces add to 1 + 2 + 3 + 4 + 5 + 6 = 21. The visible faces add to 6, so the hidden faces add to 21 − 6 = 15. You can
+      also find each hidden face: 6 is opposite 1, 5 is opposite 2 and 4 is opposite 3, and 6 + 5 + 4 = 15. The two methods
+      agree. The option 14 counts two pairs of opposite faces, which is not what is hidden here.
+
+  - id: 6a140000-a607-4000-8000-000000000008
+    topic_id: d242d2db-bc80-7bcf-8501-85b5b1b6c813
+    difficulty: 4
+    stem: "A cube has the numbers 1 to 6 on its faces. In one position the visible faces are 1, 2 and 3. In another position they are 1, 4 and 5. Which number is opposite to 1?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "4" }
+      - { id: c, text: "6" }
+      - { id: d, text: "It cannot be determined" }
+    correct: c
+    explanation: >-
+      Faces that are seen together share a corner, so none of them is opposite to another. The first position shows that 2 and
+      3 are next to 1. The second shows that 4 and 5 are next to 1. A face has exactly four neighbours, and these are 2, 3, 4
+      and 5. The only number left is 6, so it is opposite to 1. The stem does not say that opposite faces add to 7, and the
+      answer does not need it.
+
+  - id: 6a140000-a607-4000-8000-000000000009
+    topic_id: d242d2db-bc80-7bcf-8501-85b5b1b6c813
+    difficulty: 3
+    stem: "A wooden cube of side 4 cm is painted on all faces and cut into cubes of side 1 cm. How many small cubes have exactly two painted faces?"
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "24" }
+      - { id: c, text: "36" }
+      - { id: d, text: "48" }
+    correct: b
+    explanation: >-
+      Cubes with exactly two painted faces lie along the edges, but not at the corners. Each edge has 4 small cubes, of which 2
+      are corners, leaving 2. A cube has 12 edges, so the number is 12 × 2 = 24. The option 8 is the number of corner cubes,
+      which have three painted faces. The option 48 counts all 4 cubes on every edge, so it includes corners several times.
+
+  - id: 6a140000-a607-4000-8000-000000000010
+    topic_id: d242d2db-bc80-7bcf-8501-85b5b1b6c813
+    difficulty: 4
+    stem: "A cube of side 5 cm is painted red outside and then cut into 125 equal cubes. How many of them have exactly one red face?"
+    options:
+      - { id: a, text: "27" }
+      - { id: b, text: "36" }
+      - { id: c, text: "150" }
+      - { id: d, text: "54" }
+    correct: d
+    explanation: >-
+      Cubes with one painted face lie in the middle of each large face, away from the edges. Each face has a middle part of
+      3 × 3 = 9 cubes. There are 6 faces, so 6 × 9 = 54. The option 27 is the number with no paint, 3 × 3 × 3. The option 36 is the
+      number with two painted faces, 12 × 3. The option 150 counts all 25 squares on each of the 6 faces.
+
+  - id: 6a140000-a607-4000-8000-000000000011
+    topic_id: d242d2db-bc80-7bcf-8501-85b5b1b6c813
+    difficulty: 3
+    stem: "Seen in a plane mirror on the opposite wall, a clock without numbers seems to show 3:40. What is the actual time?"
+    options:
+      - { id: a, text: "8:20" }
+      - { id: b, text: "8:40" }
+      - { id: c, text: "9:20" }
+      - { id: d, text: "7:20" }
+    correct: a
+    explanation: >-
+      A mirror interchanges left and right on the dial, so the actual time and the time seen add to 12 hours. Write 12:00 as
+      11:60 and subtract: 11:60 − 3:40 = 8:20. The option 9:20 comes from subtracting only the hours correctly from 12 and then
+      forgetting that the minutes need an hour. Check: 8:20 + 3:40 = 12:00.
+
+  - id: 6a140000-a607-4000-8000-000000000012
+    topic_id: d242d2db-bc80-7bcf-8501-85b5b1b6c813
+    difficulty: 5
+    stem: "On a wrongly drawn map, south-east is marked as north and north-east is marked as west, and all other directions are turned by the same amount. How is south marked on this map?"
+    options:
+      - { id: a, text: "South-west" }
+      - { id: b, text: "North-west" }
+      - { id: c, text: "North-east" }
+      - { id: d, text: "East" }
+    correct: c
+    explanation: >-
+      Measure clockwise from north. South-east is 135° and becomes 0°, so 135° is subtracted. Check with north-east: 45 − 135 =
+      −90, which is 270° or west, as given. South is 180°, and 180 − 135 = 45°, which is north-east. The option south-west comes
+      from adding 45°. Always test the turn on the second given direction before you use it.
+
+  # Topic 10: Word building
+  - id: 6a140000-a610-4000-8000-000000000001
+    topic_id: 5f549d91-3092-77f8-89fd-07ce9e39bbcc
+    difficulty: 2
+    stem: "Which word cannot be formed from the letters of INTERNATIONAL, using each letter no more often than it occurs?"
+    options:
+      - { id: a, text: "RATIONAL" }
+      - { id: b, text: "NATIONAL" }
+      - { id: c, text: "TERMINAL" }
+      - { id: d, text: "RELATION" }
+    correct: c
+    explanation: >-
+      INTERNATIONAL has I 2, N 3, T 2, E 1, R 1, A 2, O 1 and L 1. TERMINAL needs the letter M, which is not there at all.
+      RATIONAL uses A twice, which is allowed. NATIONAL uses N twice and A twice, also allowed. RELATION uses each of its
+      letters once, and all are present. Look first for a letter that is missing and only then for one that is repeated too
+      often.
+
+  - id: 6a140000-a610-4000-8000-000000000002
+    topic_id: 5f549d91-3092-77f8-89fd-07ce9e39bbcc
+    difficulty: 3
+    stem: "Which word can be formed from the letters of MANAGEMENT, using each letter no more often than it occurs?"
+    options:
+      - { id: a, text: "GAMETE" }
+      - { id: b, text: "GARMENT" }
+      - { id: c, text: "TANGENT" }
+      - { id: d, text: "MANAGER" }
+    correct: a
+    explanation: >-
+      MANAGEMENT has M 2, A 2, N 2, G 1, E 2 and T 1. GAMETE needs G, A, M, T once and E twice, and all are available. GARMENT
+      and MANAGER both need R, which is not in the given word. TANGENT needs T twice, but T occurs only once. MANAGER is the
+      usual trap because it looks like part of MANAGEMENT.
+
+  - id: 6a140000-a610-4000-8000-000000000003
+    topic_id: 5f549d91-3092-77f8-89fd-07ce9e39bbcc
+    difficulty: 2
+    stem: "The letters R, A, E, H, T are numbered 1, 2, 3, 4, 5 in that order. Which order of numbers makes a meaningful English word?"
+    options:
+      - { id: a, text: "5, 3, 4, 2, 1" }
+      - { id: b, text: "4, 2, 3, 1, 5" }
+      - { id: c, text: "1, 3, 2, 5, 4" }
+      - { id: d, text: "4, 3, 2, 1, 5" }
+    correct: d
+    explanation: >-
+      Read the letters for each option. 4, 3, 2, 1, 5 gives H, E, A, R, T, which is HEART. The first option gives TEHAR, the
+      second gives HAERT and the third gives REATH, and none of these is a word. The same letters also make EARTH, but that
+      order (3, 2, 1, 5, 4) is not offered. Work from the options, not from the first word that comes to mind.
+
+  - id: 6a140000-a610-4000-8000-000000000004
+    topic_id: 5f549d91-3092-77f8-89fd-07ce9e39bbcc
+    difficulty: 2
+    stem: "Which single letter, placed before each of LATE, LAY and RAY, makes three meaningful words?"
+    options:
+      - { id: a, text: "S" }
+      - { id: b, text: "P" }
+      - { id: c, text: "C" }
+      - { id: d, text: "D" }
+    correct: b
+    explanation: >-
+      P gives PLATE, PLAY and PRAY. S gives SLATE and SLAY, but SRAY is not a word. C gives CLAY, but CLATE and CRAY are not
+      ordinary words. D gives DRAY, a kind of cart, but not DLATE or DLAY. S is the trap because it works for the first two.
+      Test each letter with all the words before you choose.
+
+  - id: 6a140000-a610-4000-8000-000000000005
+    topic_id: 5f549d91-3092-77f8-89fd-07ce9e39bbcc
+    difficulty: 2
+    stem: "Which letter ends the first word and also begins the second word? BEAC ( ) OUSE"
+    options:
+      - { id: a, text: "M" }
+      - { id: b, text: "K" }
+      - { id: c, text: "H" }
+      - { id: d, text: "L" }
+    correct: c
+    explanation: >-
+      H completes BEACH and HOUSE. M makes MOUSE and L makes LOUSE, but BEACM and BEACL are not words. K completes neither
+      word, since BEACK and KOUSE do not exist. The letter has to work on both sides, so test the harder side first. Here
+      BEAC_ has only one common ending, which gives the answer straight away.
+
+  - id: 6a140000-a610-4000-8000-000000000006
+    topic_id: 5f549d91-3092-77f8-89fd-07ce9e39bbcc
+    difficulty: 2
+    stem: "Which word, placed in the brackets, makes a compound word with each of its neighbours? SUN ( ) HOUSE"
+    options:
+      - { id: a, text: "LIGHT" }
+      - { id: b, text: "BURN" }
+      - { id: c, text: "FLOWER" }
+      - { id: d, text: "DAY" }
+    correct: a
+    explanation: >-
+      LIGHT gives SUNLIGHT and LIGHTHOUSE, both ordinary words. BURN gives SUNBURN, FLOWER gives SUNFLOWER and DAY gives
+      SUNDAY, but none of the three makes a compound word with HOUSE. All the options work with the first word, so the second
+      word decides the answer. When every option fits one side, go straight to the other side.
+
+  - id: 6a140000-a610-4000-8000-000000000007
+    topic_id: 5f549d91-3092-77f8-89fd-07ce9e39bbcc
+    difficulty: 2
+    stem: "If the letters of the word PRODUCE are arranged in alphabetical order, which letter is in the middle?"
+    options:
+      - { id: a, text: "E" }
+      - { id: b, text: "P" }
+      - { id: c, text: "D" }
+      - { id: d, text: "O" }
+    correct: d
+    explanation: >-
+      In alphabetical order the letters are C, D, E, O, P, R, U. There are seven letters, so the middle one is the fourth, which
+      is O. The letter D is the middle letter of PRODUCE as it is normally written, so it is the answer you would give if you
+      forgot to rearrange. E is the third letter and P is the fifth in the new order.
+
+  - id: 6a140000-a610-4000-8000-000000000008
+    topic_id: 5f549d91-3092-77f8-89fd-07ce9e39bbcc
+    difficulty: 3
+    stem: "A meaningful word beginning with C is made from the first, fourth, eighth and ninth letters of CELEBRATION, each used once. What is the third letter of that word?"
+    options:
+      - { id: a, text: "I" }
+      - { id: b, text: "T" }
+      - { id: c, text: "E" }
+      - { id: d, text: "A" }
+    correct: b
+    explanation: >-
+      Number the letters: C 1, E 2, L 3, E 4, B 5, R 6, A 7, T 8, I 9, O 10, N 11. The chosen letters are C, E, T and I. The word
+      beginning with C is CITE, which means to mention as proof, and its third letter is T. The letter A is the seventh, so it
+      is not among the four. Number the letters on paper, because miscounting by one place spoils the whole question.
+
+  - id: 6a140000-a610-4000-8000-000000000009
+    topic_id: 5f549d91-3092-77f8-89fd-07ce9e39bbcc
+    difficulty: 4
+    stem: "How many pairs of letters in the word BRIGHT have as many letters between them in the word as they have in the English alphabet, counting both forward and backward?"
+    options:
+      - { id: a, text: "One" }
+      - { id: b, text: "None" }
+      - { id: c, text: "Two" }
+      - { id: d, text: "Three" }
+    correct: a
+    explanation: >-
+      The positions are B 2, R 18, I 9, G 7, H 8, T 20. For a pair to count, the gap between places in the word must equal the gap
+      between positions in the alphabet. G and H are next to each other in both, so they count. I and H are two places apart in
+      the word but next to each other in the alphabet, and I and G are the other way round, so neither counts. No other pair
+      matches.
+
+  - id: 6a140000-a610-4000-8000-000000000010
+    topic_id: 5f549d91-3092-77f8-89fd-07ce9e39bbcc
+    difficulty: 3
+    stem: "Which word cannot be formed from the letters of CONSTRUCTION, using each letter no more often than it occurs?"
+    options:
+      - { id: a, text: "INSTRUCT" }
+      - { id: b, text: "SUCTION" }
+      - { id: c, text: "TUITION" }
+      - { id: d, text: "CONTOUR" }
+    correct: c
+    explanation: >-
+      CONSTRUCTION has C 2, O 2, N 2, T 2, S 1, R 1, U 1 and I 1. TUITION needs I twice, but it occurs only once. INSTRUCT uses T
+      twice, which is allowed. SUCTION uses each letter once. CONTOUR uses O twice, which is also allowed. Every letter of every
+      option is present in the given word, so the first test does not settle it and you must count repeated letters.
+
+  - id: 6a140000-a610-4000-8000-000000000011
+    topic_id: 5f549d91-3092-77f8-89fd-07ce9e39bbcc
+    difficulty: 3
+    stem: "From which word can you remove the first letter to get a common English word, and then remove the first letter of that to get another?"
+    options:
+      - { id: a, text: "GREEN" }
+      - { id: b, text: "PLANT" }
+      - { id: c, text: "THIRD" }
+      - { id: d, text: "STRAY" }
+    correct: d
+    explanation: >-
+      STRAY gives TRAY and then RAY, and both are common words. GREEN gives REEN, PLANT gives LANT and THIRD gives HIRD, none of
+      which is a common word, so these fail at the first step. Another word that works in the same way is CHAIR, which gives HAIR
+      and AIR. Check the first step for every option before you try the second.
+
+  - id: 6a140000-a610-4000-8000-000000000012
+    topic_id: 5f549d91-3092-77f8-89fd-07ce9e39bbcc
+    difficulty: 4
+    stem: "Three of these jumbled words are names of countries and one is the name of a capital city. Which one is the capital city?"
+    options:
+      - { id: a, text: "DAINI" }
+      - { id: b, text: "HADKA" }
+      - { id: c, text: "PALNE" }
+      - { id: d, text: "UTHBAN" }
+    correct: b
+    explanation: >-
+      HADKA rearranges to DHAKA, the capital of Bangladesh. DAINI is INDIA, PALNE is NEPAL and UTHBAN is BHUTAN, all of which are
+      countries. PALNE can also make PLANE and PANEL, but the stem tells you to look for place names. Solve the easiest one
+      first. Once INDIA is clear, neighbouring countries are a good guess for the others.
+
+  # Topic 11: Problem solving, trends and critical thinking
+  - id: 6a140000-a611-4000-8000-000000000001
+    topic_id: f7358ca9-42c2-7bfb-832f-eed278342654
+    difficulty: 4
+    stem: "Five friends P, Q, R, S and T sit in a row facing north. R is in the middle, P is immediately to the left of R, T is at the right end, and Q is not next to T. Who sits at the left end?"
+    options:
+      - { id: a, text: "P" }
+      - { id: b, text: "S" }
+      - { id: c, text: "Q" }
+      - { id: d, text: "R" }
+    correct: c
+    explanation: >-
+      Number the seats 1 to 5 from the left. R is in 3, P is in 2 and T is in 5. Seats 1 and 4 are left for Q and S. Seat 4 is next
+      to T, and Q is not next to T, so Q must be in seat 1 and S in seat 4. The order is Q, P, R, S, T. Fix the certain seats first
+      and keep the "not next to" fact for the end.
+
+  - id: 6a140000-a611-4000-8000-000000000002
+    topic_id: f7358ca9-42c2-7bfb-832f-eed278342654
+    difficulty: 2
+    stem: "Anu is taller than Bina but shorter than Chitra. Divya is taller than Chitra, and Esha is shorter than Bina. Who is in the middle when the five stand in order of height?"
+    options:
+      - { id: a, text: "Anu" }
+      - { id: b, text: "Bina" }
+      - { id: c, text: "Chitra" }
+      - { id: d, text: "Esha" }
+    correct: a
+    explanation: >-
+      The first fact gives Chitra > Anu > Bina. Divya is taller than Chitra, so she is first, and Esha is shorter than Bina, so she
+      is last. The full order is Divya, Chitra, Anu, Bina, Esha, and Anu is third of five. The middle person is the same whether
+      you start from the tallest or the shortest. Join the facts into one chain in place of comparing pairs.
+
+  - id: 6a140000-a611-4000-8000-000000000003
+    topic_id: f7358ca9-42c2-7bfb-832f-eed278342654
+    difficulty: 3
+    stem: "Pointing to a boy, Leela, a woman, says, \"He is the son of my father's only daughter.\" How is the boy related to Leela?"
+    options:
+      - { id: a, text: "Brother" }
+      - { id: b, text: "Nephew" }
+      - { id: c, text: "Father" }
+      - { id: d, text: "Son" }
+    correct: d
+    explanation: >-
+      Leela is a woman, so she is a daughter of her father. As he has only one daughter, that daughter is Leela herself. The boy is
+      the son of that daughter, so he is Leela's son. He would be her nephew if he were the child of a brother or of another
+      sister, but there is no other sister. Start from the end of the sentence and replace each phrase by a person.
+
+  - id: 6a140000-a611-4000-8000-000000000004
+    topic_id: f7358ca9-42c2-7bfb-832f-eed278342654
+    difficulty: 3
+    stem: "An office notice says, \"Carry an umbrella this week, as the staff bus stop has no shelter.\" Which of these is assumed in the notice?"
+    options:
+      - { id: a, text: "Every member of staff uses the bus" }
+      - { id: b, text: "It may rain, or the sun may be strong, while staff wait at the stop" }
+      - { id: c, text: "The bus will be late on every day of the week" }
+      - { id: d, text: "The office will build a shelter next week" }
+    correct: b
+    explanation: >-
+      The advice to carry an umbrella makes sense only if staff may need cover from rain or sun while waiting. If that is denied,
+      the notice has no point, so it is an assumption. The notice does not need every person to use the bus, only some. It says
+      nothing about the bus being late every day or about building a shelter. Test an assumption by denying it.
+
+  - id: 6a140000-a611-4000-8000-000000000005
+    topic_id: f7358ca9-42c2-7bfb-832f-eed278342654
+    difficulty: 2
+    stem: "A shop sold 120, 150, 180 and 210 lamps in four months in a row. If the trend continues, how many will it sell in the sixth month?"
+    options:
+      - { id: a, text: "270" }
+      - { id: b, text: "240" }
+      - { id: c, text: "260" }
+      - { id: d, text: "300" }
+    correct: a
+    explanation: >-
+      Sales rise by 30 each month. The fifth month would be 210 + 30 = 240 and the sixth 240 + 30 = 270. The option 240 is the figure
+      for the fifth month, so it answers a different question. The option 300 is the figure for the seventh month. Count the steps
+      from the last known month: the sixth month is two steps after the fourth, so add 2 × 30.
+
+  - id: 6a140000-a611-4000-8000-000000000006
+    topic_id: f7358ca9-42c2-7bfb-832f-eed278342654
+    difficulty: 1
+    stem: "In a merit list Salma is 12th from the top and 19th from the bottom. How many names are on the list?"
+    options:
+      - { id: a, text: "31" }
+      - { id: b, text: "32" }
+      - { id: c, text: "30" }
+      - { id: d, text: "29" }
+    correct: c
+    explanation: >-
+      There are 11 names above Salma and 18 names below her. With Salma herself, the total is 11 + 18 + 1 = 30. The short form is
+      12 + 19 − 1 = 30. The option 31 adds the two ranks without subtracting 1, so it counts Salma twice. The option 29 leaves her
+      out altogether.
+
+  - id: 6a140000-a611-4000-8000-000000000007
+    topic_id: f7358ca9-42c2-7bfb-832f-eed278342654
+    difficulty: 2
+    stem: "If the 5th day of a month is a Tuesday, what day of the week is the 27th day of that month?"
+    options:
+      - { id: a, text: "Monday" }
+      - { id: b, text: "Tuesday" }
+      - { id: c, text: "Thursday" }
+      - { id: d, text: "Wednesday" }
+    correct: d
+    explanation: >-
+      From the 5th to the 27th is 27 − 5 = 22 days. 22 = 3 × 7 + 1, so the day moves forward by 1, from Tuesday to Wednesday. You can
+      also step in weeks: the 12th, 19th and 26th are Tuesdays, so the 27th is a Wednesday. The option Thursday comes from counting
+      the 5th as day one, which gives 23 in place of 22.
+
+  - id: 6a140000-a611-4000-8000-000000000008
+    topic_id: f7358ca9-42c2-7bfb-832f-eed278342654
+    difficulty: 4
+    stem: "An office finds that staff who attend its yoga class take less sick leave than other staff, and concludes that the class improves health. Which fact, if true, weakens this conclusion most?"
+    options:
+      - { id: a, text: "The class is held three times a week" }
+      - { id: b, text: "Those who joined were already taking less sick leave before the class began" }
+      - { id: c, text: "Some members of staff would like a longer class" }
+      - { id: d, text: "The class is free for all members of staff" }
+    correct: b
+    explanation: >-
+      If those who joined already took less sick leave, the difference existed before the class. It may be that healthier people
+      chose to join, so the class need not be the cause. This gives another explanation for the result, which is what weakens a
+      claim of cause and effect. The timing, the cost and the wish for a longer class do not bear on whether the class improved
+      health.
+
+  - id: 6a140000-a611-4000-8000-000000000009
+    topic_id: f7358ca9-42c2-7bfb-832f-eed278342654
+    difficulty: 2
+    stem: "At a meeting of 8 people, each person shakes hands exactly once with every other person. How many handshakes are there?"
+    options:
+      - { id: a, text: "28" }
+      - { id: b, text: "56" }
+      - { id: c, text: "64" }
+      - { id: d, text: "16" }
+    correct: a
+    explanation: >-
+      Each of the 8 people shakes hands with 7 others, which gives 8 × 7 = 56. But a handshake between two people has been counted
+      once for each of them, so divide by 2: 56 ÷ 2 = 28. The option 56 forgets to divide. The option 64 also counts people shaking
+      their own hands. You can check by adding 7 + 6 + 5 + 4 + 3 + 2 + 1 = 28.
+
+  - id: 6a140000-a611-4000-8000-000000000010
+    topic_id: f7358ca9-42c2-7bfb-832f-eed278342654
+    difficulty: 5
+    stem: "Meetings L, M, N and O are held one a day from Monday to Thursday. M is held on the day after L, N is held on some day before L, and O is not held last. Which meeting is held on Thursday?"
+    options:
+      - { id: a, text: "L" }
+      - { id: b, text: "N" }
+      - { id: c, text: "O" }
+      - { id: d, text: "M" }
+    correct: d
+    explanation: >-
+      L and M are on neighbouring days in that order, and N comes before L. So the order N, L, M holds, with nothing between L and M.
+      O can go first, between N and L, or last, but the last place is not allowed. The two possible orders are O, N, L, M and
+      N, O, L, M. In both, M is on Thursday. The order is not fully fixed, but the question asks only for what is certain.
+
+  - id: 6a140000-a611-4000-8000-000000000011
+    topic_id: f7358ca9-42c2-7bfb-832f-eed278342654
+    difficulty: 3
+    stem: "A is the brother of B. B is the mother of C. D is the sister of C. How is D related to A?"
+    options:
+      - { id: a, text: "Sister" }
+      - { id: b, text: "Daughter" }
+      - { id: c, text: "Niece" }
+      - { id: d, text: "Aunt" }
+    correct: c
+    explanation: >-
+      C and D are children of B, and D is a girl because she is C's sister. A is B's brother, so A is the maternal uncle of both
+      children. D is therefore A's niece. She would be his daughter only if A were the parent. Draw A and B on one line and C and D
+      on the line below, and the relation is clear at once.
+
+  - id: 6a140000-a611-4000-8000-000000000012
+    topic_id: f7358ca9-42c2-7bfb-832f-eed278342654
+    difficulty: 3
+    stem: |-
+      Situation: Several children in a village fell ill after drinking water from one public tank.
+      Courses of action: I. Test the water, clean the tank and supply safe water until it is fit for use. II. Close all public tanks in the State permanently.
+      Which course of action is suitable?
+    options:
+      - { id: a, text: "Only II" }
+      - { id: b, text: "Only I" }
+      - { id: c, text: "Both I and II" }
+      - { id: d, text: "Neither I nor II" }
+    correct: b
+    explanation: >-
+      The first course finds the cause, removes it and protects people in the meantime, so it fits the problem and can be done. The
+      second is extreme. Trouble at one tank gives no reason to close every tank in the State for ever, and doing so would cut off
+      water for many people. A suitable course of action deals with the stated problem without creating a larger one.
+
+  # Topic 12: Emotional intelligence and social intelligence
+  - id: 6a140000-a612-4000-8000-000000000001
+    topic_id: eba12d86-e5c2-7dc5-8c61-79339f5831df
+    difficulty: 1
+    stem: "During an argument Nisha notices that she is becoming angry and understands why. Which part of emotional intelligence does this show?"
+    options:
+      - { id: a, text: "Empathy" }
+      - { id: b, text: "Social skill" }
+      - { id: c, text: "Motivation" }
+      - { id: d, text: "Self-awareness" }
+    correct: d
+    explanation: >-
+      Self-awareness is knowing what you feel and why you feel it. Nisha recognises her own anger, so this is the part shown.
+      Empathy would be understanding what the other person feels. Social skill would be handling the argument well, and motivation
+      is working towards a goal. If she went on to calm herself, that next step would be self-regulation.
+
+  - id: 6a140000-a612-4000-8000-000000000002
+    topic_id: eba12d86-e5c2-7dc5-8c61-79339f5831df
+    difficulty: 2
+    stem: "Which of these is the best example of empathy?"
+    options:
+      - { id: a, text: "Imagining how a colleague feels after a setback and responding to that" }
+      - { id: b, text: "Telling a colleague that others have worse problems" }
+      - { id: c, text: "Finishing your own work before the deadline" }
+      - { id: d, text: "Hiding your disappointment from everyone" }
+    correct: a
+    explanation: >-
+      Empathy is understanding a situation from the other person's side. Imagining how a colleague feels, and letting that guide
+      your response, is exactly that. Saying that others have worse problems dismisses the feeling. Finishing work early shows
+      discipline. Hiding your own disappointment concerns your feelings and not those of someone else.
+
+  - id: 6a140000-a612-4000-8000-000000000003
+    topic_id: eba12d86-e5c2-7dc5-8c61-79339f5831df
+    difficulty: 3
+    stem: "In a meeting a colleague presents your work as his own. What is the most emotionally intelligent first response?"
+    options:
+      - { id: a, text: "Shout at him in front of everyone" }
+      - { id: b, text: "Say nothing and stop helping the whole team" }
+      - { id: c, text: "Speak to him calmly in private, state the facts and ask him to correct the record" }
+      - { id: d, text: "Present his work as your own next time" }
+    correct: c
+    explanation: >-
+      A calm private talk deals with the problem, gives him a chance to explain or correct it, and keeps the working relation. If it
+      fails, you can still take the matter to your supervisor with facts. Shouting moves attention from the issue to your behaviour.
+      Withdrawing from the team punishes people who did nothing wrong. Copying his act makes you equally at fault.
+
+  - id: 6a140000-a612-4000-8000-000000000004
+    topic_id: eba12d86-e5c2-7dc5-8c61-79339f5831df
+    difficulty: 2
+    stem: "You work at a public counter. A citizen arrives angry because his application is delayed. What should you do first?"
+    options:
+      - { id: a, text: "Ask him to come back when he is calm" }
+      - { id: b, text: "Listen without interrupting, note the problem and then check the status" }
+      - { id: c, text: "Tell him that delays are normal" }
+      - { id: d, text: "Promise that the work will be finished today, without checking" }
+    correct: b
+    explanation: >-
+      Listening lowers the tension and gives you the facts you need, and checking the status starts to solve the problem. Sending him
+      away delays the matter further. Calling delays normal ignores his difficulty. A promise made without checking may turn out to
+      be false and will make him angrier later. A good first step deals with both the person's feelings and the problem.
+
+  - id: 6a140000-a612-4000-8000-000000000005
+    topic_id: eba12d86-e5c2-7dc5-8c61-79339f5831df
+    difficulty: 2
+    stem: "Arun receives a rude e-mail. He waits until he is calm and then writes a polite reply that deals with the issue. Which ability does this show most clearly?"
+    options:
+      - { id: a, text: "Self-regulation" }
+      - { id: b, text: "Sympathy" }
+      - { id: c, text: "Memory" }
+      - { id: d, text: "Competitiveness" }
+    correct: a
+    explanation: >-
+      Self-regulation is managing an impulse in place of acting on it at once. Arun feels the anger but does not let it write the
+      reply. Sympathy means feeling sorry for someone, which is not described here. Memory and competitiveness have nothing to do
+      with the event. Note the difference from self-awareness: that is noticing the feeling, while this is controlling what you do
+      about it.
+
+  - id: 6a140000-a612-4000-8000-000000000006
+    topic_id: eba12d86-e5c2-7dc5-8c61-79339f5831df
+    difficulty: 2
+    stem: "A close friend has just learnt that she did not clear an examination and is upset. Which response is most supportive at that moment?"
+    options:
+      - { id: a, text: "Tell her that you had expected this result" }
+      - { id: b, text: "Change the subject and talk about your own plans" }
+      - { id: c, text: "List every mistake she made in her preparation" }
+      - { id: d, text: "Listen to her, accept that it hurts, and offer help when she is ready to plan again" }
+    correct: d
+    explanation: >-
+      Right after bad news a person needs to be heard. Listening and accepting the feeling shows empathy, and offering help for later
+      respects her pace. Saying that you expected it is hurtful. Changing the subject avoids her feelings. A review of mistakes may be
+      useful some days later, but at that moment it adds to the pain. Good timing is a part of social intelligence.
+
+  - id: 6a140000-a612-4000-8000-000000000007
+    topic_id: eba12d86-e5c2-7dc5-8c61-79339f5831df
+    difficulty: 3
+    stem: "A new member of your team never speaks in meetings, although her written work is very good. As team leader, what is the best step?"
+    options:
+      - { id: a, text: "Criticise her silence in the next meeting" }
+      - { id: b, text: "Assume that she is not interested and stop inviting her" }
+      - { id: c, text: "Talk to her in private, find out what would help, and invite her views on topics she knows" }
+      - { id: d, text: "Ask another member to speak in her place in every meeting" }
+    correct: c
+    explanation: >-
+      Her written work shows that she has ideas, so the leader should find out what holds her back and make it easier to speak. A
+      private talk avoids embarrassment, and asking about topics she knows builds confidence. Public criticism is likely to make her
+      quieter. Dropping her or giving her voice to another person leaves the team without her ideas and rests on a guess.
+
+  - id: 6a140000-a612-4000-8000-000000000008
+    topic_id: eba12d86-e5c2-7dc5-8c61-79339f5831df
+    difficulty: 2
+    stem: "Which description fits the term 'social intelligence' best?"
+    options:
+      - { id: a, text: "The ability to remember many names and dates" }
+      - { id: b, text: "The ability to understand people and act wisely in dealing with them" }
+      - { id: c, text: "The number of friends a person has" }
+      - { id: d, text: "The ability to solve problems in arithmetic quickly" }
+    correct: b
+    explanation: >-
+      Social intelligence is the ability to understand people and to act wisely in human relations, an idea the psychologist Edward
+      Thorndike wrote about in 1920. A memory for names may help in company, but it is only memory. A person may have many friends and
+      still misread people, so the number of friends does not define it. Speed in arithmetic is a numerical ability.
+
+  - id: 6a140000-a612-4000-8000-000000000009
+    topic_id: eba12d86-e5c2-7dc5-8c61-79339f5831df
+    difficulty: 3
+    stem: "Two members of your team quarrel over who should have done a task that was missed. What should you do first?"
+    options:
+      - { id: a, text: "Hear each side, establish the facts, and then agree on clear duties with both" }
+      - { id: b, text: "Support the member who is senior" }
+      - { id: c, text: "Give the task to a third person and say nothing about the quarrel" }
+      - { id: d, text: "Ask both to apologise to you in public" }
+    correct: a
+    explanation: >-
+      Hearing both sides is fair and shows where the confusion about duties began. Clear duties then stop the same quarrel from
+      coming back. Supporting the senior member decides the matter without the facts. Moving the task to someone else gets the work
+      done but leaves the quarrel alive. A public apology shames both and does not settle who is responsible for what.
+
+  - id: 6a140000-a612-4000-8000-000000000010
+    topic_id: eba12d86-e5c2-7dc5-8c61-79339f5831df
+    difficulty: 2
+    stem: "After sending a report to your supervisor you find a mistake in one of its tables. What is the best thing to do?"
+    options:
+      - { id: a, text: "Wait and see whether anyone notices" }
+      - { id: b, text: "Blame the person who typed the table" }
+      - { id: c, text: "Ask for leave until the report has been used" }
+      - { id: d, text: "Inform your supervisor at once and send the corrected table" }
+    correct: d
+    explanation: >-
+      Telling the supervisor quickly limits the harm, because decisions may be taken on the basis of the report. Sending the
+      corrected table solves the problem along with owning up to it. Waiting lets a wrong figure be used. Blaming someone else avoids
+      your duty, since you sent the report. Going on leave avoids the matter altogether. Taking responsibility builds trust.
+
+  - id: 6a140000-a612-4000-8000-000000000011
+    topic_id: eba12d86-e5c2-7dc5-8c61-79339f5831df
+    difficulty: 3
+    stem: "Which of these is NOT a sign of emotional intelligence?"
+    options:
+      - { id: a, text: "Accepting fair criticism and learning from it" }
+      - { id: b, text: "Refusing a request politely and giving the reason" }
+      - { id: c, text: "Treating every disagreement as a personal attack" }
+      - { id: d, text: "Noticing that a remark has hurt someone" }
+    correct: c
+    explanation: >-
+      A person who treats every disagreement as an attack is misreading others and is likely to react without control, which is the
+      opposite of emotional intelligence. Accepting fair criticism shows self-awareness. A polite refusal shows that you can be firm
+      without being unkind. Noticing hurt in someone else shows empathy. The word NOT in the stem is easy to miss, so mark it before
+      you read the options.
+
+  - id: 6a140000-a612-4000-8000-000000000012
+    topic_id: eba12d86-e5c2-7dc5-8c61-79339f5831df
+    difficulty: 3
+    stem: "While listening to a complaint, an officer says, \"So the main problem is that your pension stopped in May. Have I understood you correctly?\" What is the officer doing?"
+    options:
+      - { id: a, text: "Ending the conversation" }
+      - { id: b, text: "Restating the point to check understanding, which is part of active listening" }
+      - { id: c, text: "Giving a final decision on the complaint" }
+      - { id: d, text: "Showing doubt about the person's honesty" }
+    correct: b
+    explanation: >-
+      The officer repeats the main point in his own words and asks whether it is right. This is a basic step in active listening. It
+      shows attention and catches any misunderstanding early. He has not closed the talk, because he asks a question and waits. He has
+      given no decision, and nothing in his words suggests that the person is lying.

@@ -16,6 +16,7 @@ import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.net.Uri
 import android.os.Build
+import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import android.os.Process
@@ -63,6 +64,22 @@ class MainActivity : FlutterActivity() {
                 out.fold({ result.success(it) }, { result.error("focus_error", it.message, null) })
             }
         }
+    }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        CrashReports.start(applicationContext)
+        PushReceiver.createChannelIfUsed(this)
+        super.onCreate(savedInstanceState)
+    }
+
+    override fun onStart() {
+        super.onStart()
+        visible = true
+    }
+
+    override fun onStop() {
+        visible = false
+        super.onStop()
     }
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
@@ -434,6 +451,11 @@ class MainActivity : FlutterActivity() {
     }
 
     companion object {
+        /** True while the app is on screen. A push is then shown inside the app, not as a notification. */
+        @Volatile
+        var visible = false
+            private set
+
         const val CHANNEL = "app.heymey/focus"
         const val INSTALLER_CHANNEL = "app.heymey/installer"
         private const val UPDATE_DIR = "updates"

@@ -1,0 +1,605 @@
+# SSC CGL lessons, General Intelligence and Reasoning, part 1 (analogies, classification, series, coding, symbolic operations, Venn diagrams).
+# Written to the focus-exam lesson standard (docs/content/FOCUS_EXAMS.md). Drafted by Ezhuthu; review by Thirutham. In review, not verified.
+review_status: in_review
+source_citation: "HeyMey original lesson written from the official SSC CGL indicative syllabus and the references in each lesson. In review, not yet verified."
+lessons:
+  - topic_id: 96180bf2-1b4d-7407-85c6-6cc91d0f2cdb
+    title: "Analogies: words, numbers, letters and figures"
+    reading_minutes: 7
+    references:
+      - "Staff Selection Commission, Notice of Combined Graduate Level Examination 2025, indicative syllabus, General Intelligence and Reasoning (ssc.gov.in)"
+    body: |
+      # Analogies: words, numbers, letters and figures
+
+      ## What this topic covers
+
+      An analogy gives you one pair that is linked in some way and asks you to build a second pair with the same link. The SSC CGL syllabus lists semantic (word), symbolic or number, and figural analogies under General Intelligence and Reasoning. The skill is the same in all three: name the link exactly, then apply it.
+
+      ## Core ideas
+
+      ### Say the link as a sentence
+
+      Read "A : B :: C : ?" as "A is to B as C is to what?" Before you look at the options, put the first pair into a short sentence. For *Thermometer : Temperature*, the sentence is "a thermometer measures temperature". Now put the third term into the same sentence. "A barometer measures atmospheric pressure."
+
+      A loose sentence lets in wrong options. "A thermometer is connected with weather" would also allow rain or wind.
+
+      ### Keep the order
+
+      *Carpenter : Wood* runs from worker to material. An option such as *Clay : Potter* has the right two things in the wrong order, so it fails.
+
+      ### Word links worth knowing
+
+      | Link | Example |
+      |---|---|
+      | Instrument and what it measures | Ammeter : Electric current |
+      | Worker and material | Potter : Clay |
+      | Worker and product | Baker : Bread |
+      | Unit and quantity | Newton : Force |
+      | Whole and part | Book : Page |
+      | Young one and adult | Cub : Lion |
+      | Cause and effect | Friction : Heat |
+      | Degree of the same quality | Warm : Hot |
+      | Opposites | Expand : Contract |
+      | Lack of something | Drought : Rain |
+
+      ### Number links
+
+      Test simple rules first, in this order:
+
+      1. A fixed amount added or multiplied.
+      2. Squares and cubes, and squares or cubes plus or minus 1.
+      3. A number times the next number, n(n + 1).
+      4. A digit rule, such as the sum or product of the digits.
+
+      For sets of three numbers, ask how the third comes from the first two. The rule must fit the given set completely before you use it.
+
+      SSC papers often add a note that you must work with whole numbers and must not break a number into its digits. If that note is printed, drop digit rules.
+
+      ### Letter links
+
+      Write the position of each letter (A = 1 to Z = 26). Then check for a constant shift, or for opposite letters. Opposite letters add up to 27: A and Z, B and Y, C and X.
+
+      ### Figure links
+
+      Compare the first two figures one feature at a time: rotation, reflection, number of sides, shading, size, and whether an inner shape has moved outside. Apply every change, and only those changes, to the third figure.
+
+      > **Remember:** The link must be exact, it must run in the same direction, and it must explain the first pair fully.
+
+      ## Worked examples
+
+      **1.** *Ammeter : Electric current :: Hygrometer : ?* An ammeter measures current. A hygrometer measures humidity. **Answer: Humidity.** Time: 10 seconds.
+
+      **2.** *6 : 42 :: 9 : ?* Test n(n + 1): 6 × 7 = 42. So 9 × 10 = 90. The rule "times 7" also fits the first pair and gives 63, so look at the options to see which rule the setter used. A fair question will offer only one of them.
+
+      **3.** *4 : 65 :: 6 : ?* 4³ = 64 and 64 + 1 = 65. So 6³ + 1 = 217. **Answer: 217.**
+
+      **4.** *CF : HK :: LO : ?* C to H is +5 and F to K is +5. L + 5 = Q and O + 5 = T. **Answer: QT.**
+
+      **5.** *BEH : YVS :: CGK : ?* B and Y, E and V, H and S are opposite pairs. C gives X, G gives T, K gives P. **Answer: XTP.**
+
+      **6.** Which set follows (2, 5, 29)? Here 2² + 5² = 4 + 25 = 29. The set (3, 6, 45) works because 9 + 36 = 45. The set (3, 6, 54) fails.
+
+      Shortcut: with letters, find the shift of the first letter only and strike out options. Often one option is left after two letters. Aim for 20 to 30 seconds per question.
+
+      ## Common traps
+
+      - Choosing a word that belongs to the subject but not to the link. For *Carpenter : Wood :: Sculptor : ?*, "statue" is the product, while the link asks for the material.
+      - Reversing the order of the pair.
+      - Stopping at the first number rule that fits without checking that its answer is offered.
+      - Counting letters by eye. Write the positions.
+      - Changing a figure in a way the first pair did not show.
+
+      ## How it is asked
+
+      - Find the missing fourth term.
+      - Choose the pair that has the same relation as the given pair.
+      - Choose the set of numbers related in the same way as two given sets.
+      - Choose the figure that completes a figure analogy.
+
+      ## Quick revision
+
+      - Turn the first pair into a sentence.
+      - Keep the direction of the relation.
+      - Barometer: atmospheric pressure. Hygrometer: humidity. Anemometer: wind speed.
+      - Try n², n³, n² ± 1, n³ ± 1 and n(n + 1) early.
+      - Opposite letters add to 27.
+      - EJOTY: E = 5, J = 10, O = 15, T = 20, Y = 25.
+      - In a triple, test sum, product and sum of squares.
+      - In figures, list every change before choosing.
+
+      ## Exam tip
+
+      > **Exam tip:** If two options seem right, your link sentence is too loose. Make it more exact and test both again.
+
+  - topic_id: 2437e749-1c49-74b5-8415-0a2b952e9751
+    title: "Classification: finding the odd one out"
+    reading_minutes: 6
+    references:
+      - "Staff Selection Commission, Notice of Combined Graduate Level Examination 2025, indicative syllabus, General Intelligence and Reasoning (ssc.gov.in)"
+    body: |
+      # Classification: finding the odd one out
+
+      ## What this topic covers
+
+      Classification questions show four items. Three share a property and one does not. The SSC CGL syllabus names semantic, symbolic or number, and figural classification. You have to find the property that holds for exactly three items.
+
+      ## Core ideas
+
+      ### Look for what three share
+
+      Do not hunt for what is unusual about one item. Every item is unusual in some way. Ask what three of them have in common, then confirm that the fourth lacks it.
+
+      Take *Violin, Sitar, Guitar, Flute*. The first three are string instruments. The flute is a wind instrument. "The sitar has the shortest name" is also true, but it gives the other three nothing in common.
+
+      ### Common word groups
+
+      | Three belong to | A typical misfit |
+      |---|---|
+      | Pure metals (copper, iron, zinc) | An alloy such as brass |
+      | Planets | A moon such as Titan |
+      | Organs (heart, liver, kidney) | A bone such as the femur |
+      | Mammals (whale, bat, dolphin) | A fish such as the shark |
+      | Young animals (calf, lamb, puppy) | An adult such as a mare |
+      | Units (metre, second, kilogram) | An instrument such as a balance |
+
+      ### Number checks
+
+      1. Odd or even.
+      2. Prime or composite. Test division by 2, 3, 5, 7, 11 and 13.
+      3. Perfect squares and perfect cubes.
+      4. Divisibility by a common number.
+      5. The sum or product of digits.
+      6. In a pair or triple, one rule such as second = first × (first + 1).
+
+      Numbers that look prime but are not: 51 = 3 × 17, 57 = 3 × 19, 87 = 3 × 29, 91 = 7 × 13, 119 = 7 × 17, 133 = 7 × 19.
+
+      ### Letter checks
+
+      Write the positions. Check for equal gaps (C, F, I has gaps of 3), opposite letters (D and W add to 27), vowels and consonants, and backward or forward order.
+
+      ### Figure checks
+
+      Count sides, lines, dots and closed regions. See whether three figures are rotations of one another and the fourth is a mirror image. A mirror image cannot be turned into the original by rotation.
+
+      > **Remember:** The right property splits the items three to one. If it splits them two to two, drop it.
+
+      ## Worked examples
+
+      **1.** *Whale, Bat, Shark, Dolphin.* Three are mammals. The shark is a fish. **Answer: Shark.**
+
+      **2.** *29, 43, 57, 61.* 57 = 3 × 19. The others are prime. **Answer: 57.**
+
+      **3.** *BEH, JMP, LOR, RUY.* Gaps: BEH +3 +3, JMP +3 +3, LOR +3 +3, RUY +3 +4. **Answer: RUY.**
+
+      **4.** *EV, HS, JQ, LN.* Position sums: 5 + 22 = 27, 8 + 19 = 27, 10 + 17 = 27, 12 + 14 = 26. **Answer: LN.**
+
+      **5.** *(4, 20), (7, 56), (10, 110), (12, 150).* The rule is n(n + 1): 20, 56, 110, and 12 × 13 = 156. **Answer: (12, 150).**
+
+      **6.** *(2, 3, 13), (4, 5, 41), (3, 6, 45), (5, 6, 60).* The rule is the sum of squares: 13, 41, 45, and 25 + 36 = 61. **Answer: (5, 6, 60).**
+
+      Shortcut: for letter groups, note only the gaps. Do not say the letters in your head one by one. Aim for 20 to 25 seconds.
+
+      ## Common traps
+
+      - Choosing an item for a property that has nothing to do with the group, such as the length of the word.
+      - Treating 51, 57 or 91 as prime.
+      - Forgetting that 1 is neither prime nor composite and that 2 is the only even prime.
+      - Forgetting that 64 and 729 are both squares and cubes.
+      - Accepting a rule that leaves two items out.
+
+      ## How it is asked
+
+      - Odd word, odd number, odd letter group or odd figure.
+      - Odd pair, where three pairs share a relation.
+      - Odd set of three numbers, where one rule fits the other three sets.
+
+      ## Quick revision
+
+      - Find the common property of three, then confirm the misfit.
+      - Brass is copper and zinc. Bronze is mainly copper and tin.
+      - Whales, dolphins and bats are mammals.
+      - Cubes to know: 125, 216, 343, 512, 729, 1000.
+      - Squares to know: up to 30² = 900.
+      - Opposite letters add to 27.
+      - Rotation and reflection are different changes.
+      - A two-two split means the wrong property.
+
+      ## Exam tip
+
+      > **Exam tip:** Test number items in a fixed order: even, prime, square, cube, divisibility, digits. A fixed order saves you from checking the same thing twice.
+
+  - topic_id: 5f1c8603-09fa-79d7-8969-5c7bc856907a
+    title: "Series: words, numbers, letters and figures"
+    reading_minutes: 7
+    references:
+      - "Staff Selection Commission, Notice of Combined Graduate Level Examination 2025, indicative syllabus, General Intelligence and Reasoning (ssc.gov.in)"
+      - "NCERT Mathematics, Class 10, Arithmetic Progressions, National Council of Educational Research and Training"
+    body: |
+      # Series: words, numbers, letters and figures
+
+      ## What this topic covers
+
+      A series is a list that follows a rule. You find the rule and use it to get the next term, a missing term or a wrong term. The SSC CGL syllabus lists semantic, number and figural series. Dictionary order and the logical order of events also belong here.
+
+      ## Core ideas
+
+      ### Start with the differences
+
+      Write the gap between neighbouring terms under the series. The gaps usually show the rule.
+
+      | What you see | Likely rule | Example |
+      |---|---|---|
+      | Equal gaps | Add a constant | 5, 9, 13, 17 |
+      | Gaps grow by a constant | Second difference is constant | 3, 8, 15, 24 |
+      | Gaps double | ×2 plus or minus a number | 5, 11, 23, 47 |
+      | Terms grow very fast | Multiplication, squares or cubes | 2, 12, 36, 80 |
+      | Terms shrink by changing factors | Divide by 2, 3, 4 and so on | 240, 120, 40, 10 |
+      | Terms go up and down | Two series mixed together | 4, 30, 8, 25, 12, 20 |
+
+      ### Mixed series
+
+      If the terms rise and fall by turns, read the 1st, 3rd, 5th terms as one series and the 2nd, 4th, 6th as another.
+
+      ### Letter series
+
+      Change letters to positions and treat them as numbers. For groups such as AZ, CX, EV, follow the first letters and the second letters separately.
+
+      ### Repeating letter patterns
+
+      In a series with blanks such as *a _ b c _ a _ c*, count the total letters. If there are 12, the repeated block may have 3, 4 or 6 letters. Fill the blanks from the option and check that the block repeats.
+
+      ### Wrong-term questions
+
+      Work out the rule from terms that clearly fit. The wrong term spoils two gaps, the one before it and the one after it. That helps you find it.
+
+      ### Dictionary order
+
+      Compare words letter by letter until they differ. *Prac...* comes before *prai...* because c comes before i. If one word is the start of the other, the shorter word comes first: *care* before *careful*.
+
+      ### Order of events
+
+      Arrange steps by what must happen first: seed, seedling, plant, flower, fruit.
+
+      ### Figure series
+
+      Track one element at a time. Note how far it turns or moves in each step, and whether something is added or removed.
+
+      ## Worked examples
+
+      **1.** *6, 11, 21, 36, 56, ?* Gaps 5, 10, 15, 20, so the next is 25. **Answer: 81.**
+
+      **2.** *4, 7, 13, 25, 49, ?* Each term is double the last minus 1. 98 − 1 = 97. **Answer: 97.**
+
+      **3.** *0, 7, 26, 63, 124, ?* These are n³ − 1 for n = 1, 2, 3, 4, 5. 216 − 1 = 215. **Answer: 215.**
+
+      **4.** *C, F, J, O, ?* Positions 3, 6, 10, 15. Gaps 3, 4, 5, so the next is 6, giving 21. **Answer: U.**
+
+      **5.** Find the wrong term: *3, 7, 15, 30, 63, 127.* The rule is ×2 + 1: 3, 7, 15, 31, 63, 127. **Answer: 30.**
+
+      **6.** *10, 90, 14, 81, 18, 72, ?* Odd places: 10, 14, 18, so 22. Even places fall by 9. The next place is odd. **Answer: 22.**
+
+      Shortcut: if the gaps show nothing after two rows, test squares, cubes and products of neighbours. Give a series 40 seconds, then move on.
+
+      ## Common traps
+
+      - Fixing a rule from two gaps only. Check at least three.
+      - Missing a mixed series and searching for one rule.
+      - Forgetting that after Z the count returns to A.
+      - Choosing the corrected value when the question asks for the wrong term, or the reverse.
+      - Comparing only the first two letters in dictionary order.
+
+      ## How it is asked
+
+      - Next term, missing middle term, or two missing terms.
+      - The term that does not fit.
+      - The set of letters that fills the blanks in a repeating pattern.
+      - Words in dictionary order or in a logical order.
+
+      ## Quick revision
+
+      - Write the gaps first.
+      - Rising gaps by a constant: second differences.
+      - ×2 + 1 gives 5, 11, 23, 47, 95.
+      - n² − 1: 0, 3, 8, 15, 24, 35.
+      - n³ − 1: 0, 7, 26, 63, 124, 215.
+      - n² + n: 2, 6, 12, 20, 30.
+      - Up and down means two series.
+      - A wrong term disturbs two gaps.
+
+      ## Exam tip
+
+      > **Exam tip:** In letter-blank questions, fill the first two blanks from each option. Most options break the pattern at once.
+
+  - topic_id: 4fc499e2-2f02-7871-8858-73e25c4e4038
+    title: "Coding and decoding"
+    reading_minutes: 7
+    references:
+      - "Staff Selection Commission, Notice of Combined Graduate Level Examination 2025, indicative syllabus, General Intelligence and Reasoning (ssc.gov.in)"
+      - "NCERT Mathematics, Class 8, Playing with Numbers, National Council of Educational Research and Training"
+    body: |
+      # Coding and decoding
+
+      ## What this topic covers
+
+      A code changes a word, number or sentence by a fixed rule. Coding means applying the rule. Decoding means reversing it. The topic is named in the SSC CGL reasoning syllabus, and it uses letter positions, simple arithmetic and careful comparison.
+
+      ## Core ideas
+
+      ### Letter positions
+
+      Learn A = 1 to Z = 26. The word EJOTY helps: E = 5, J = 10, O = 15, T = 20, Y = 25. Count forward or back from the nearest one. For opposite letters, subtract the position from 27, so D (4) pairs with W (23).
+
+      ### Kinds of code
+
+      | Kind | What happens | Example |
+      |---|---|---|
+      | Constant shift | Every letter moves the same distance | CAT to DBU (+1) |
+      | Changing shift | +1, +2, +3 or +1, −1 by turns | CAT to DCW (+1, +2, +3) |
+      | Opposite letters | Each letter becomes 27 minus its position | CAT to XZG |
+      | Rearrangement | Letters are reversed or swapped in pairs | GOAL to OGLA |
+      | Reverse and shift | The word is reversed, then shifted | CAT to UBD |
+      | Number value | Positions are added or multiplied | CAT = 3 + 1 + 20 = 24 |
+      | Direct match | Each letter has its own digit or symbol | Read from given words |
+      | Renaming | "Pen is called book" | Answer with the new name |
+      | Sentence code | Words matched by comparing sentences | See example 5 |
+
+      ### How to find the rule
+
+      1. Write the word and its code one below the other.
+      2. Compare the first letters and note the shift. Compare the next two.
+      3. If the shifts look random, compare the first letter of the word with the last letter of the code. This shows a reversal.
+      4. If the code has the same letters, it is a rearrangement.
+      5. If the code is a number, add the positions and see how the sum relates to it.
+
+      ### Sentence codes
+
+      Find a word common to two sentences and a code common to the same two. They match. Remove them and repeat. The order of the codes inside a sentence is not reliable.
+
+      ### Renaming codes
+
+      First answer the ordinary question. Then give that thing's new name. Do this once only.
+
+      ### Conditional codes
+
+      Some questions give a table of digits and letters with conditions, such as "if the first digit is odd and the last is even, swap their codes". Write the plain code first. Then check whether each condition applies.
+
+      ## Worked examples
+
+      **1.** *MANGO is NBOHP. Code LEMON.* Shift +1. L, E, M, O, N give M, F, N, P, O. **Answer: MFNPO.**
+
+      **2.** *Opposite letters. Code GOLD.* G and T, O and L, L and O, D and W. **Answer: TLOW.**
+
+      **3.** *If BED = 11, what is LAMP?* 2 + 5 + 4 = 11, so add the positions. 12 + 1 + 13 + 16 = 42. **Answer: 42.**
+
+      **4.** *Decode ILVK if each letter was moved 3 forward.* Go back 3: F, I, S, H. **Answer: FISH.**
+
+      **5.** *"na pi so" means "rain is heavy". "so ti la" means "heavy bags fell".* The common word is "heavy" and the common code is "so". **Answer: heavy = so.** With only these two sentences you cannot fix "rain".
+
+      **6.** *If water is called milk, milk is called tea and tea is called juice, what do cows give?* Cows give milk, and milk is called tea. **Answer: tea.**
+
+      Shortcut: code only the first and last letters of the asked word and strike out options. Aim for 30 seconds.
+
+      ## Common traps
+
+      - Coding when the question asks you to decode, which reverses the shift.
+      - Going past Z. After Z comes A, so Y + 3 = B.
+      - Following a renaming chain twice.
+      - Assuming that the codes in a sentence are in the same order as the words.
+      - Forgetting to check a condition after writing the plain code.
+
+      ## How it is asked
+
+      - Code a new word using a sample word.
+      - Decode a given code.
+      - Find the number value of a word.
+      - Find the code of one word from three coded sentences.
+
+      ## Quick revision
+
+      - EJOTY = 5, 10, 15, 20, 25.
+      - Opposite letters add to 27.
+      - Same letters in the code: rearrangement.
+      - No fixed shift: test reversal.
+      - Common word matches common code.
+      - Renaming: answer first, rename once.
+      - Decode by moving the opposite way.
+      - Check conditions last.
+
+      ## Exam tip
+
+      > **Exam tip:** Write the alphabet with its numbers once on the rough sheet at the start. You will use it in coding, series and analogy questions.
+
+  - topic_id: 3cb1afb2-94c9-7633-8336-7b1824a4d4a6
+    title: "Numerical and symbolic operations"
+    reading_minutes: 6
+    references:
+      - "Staff Selection Commission, Notice of Combined Graduate Level Examination 2025, indicative syllabus, General Intelligence and Reasoning (ssc.gov.in)"
+      - "NCERT Mathematics, Class 7, chapter on integers, National Council of Educational Research and Training"
+    body: |
+      # Numerical and symbolic operations
+
+      ## What this topic covers
+
+      These questions change the meaning of arithmetic signs, use invented symbols, or hide a rule inside a few solved examples. The SSC CGL syllabus lists symbolic operations and numerical operations in the reasoning section. The arithmetic is easy. The marks go to people who follow the order of operations.
+
+      ## Core ideas
+
+      ### Order of operations
+
+      1. Brackets, from the innermost outward: ( ), then { }, then [ ].
+      2. Powers and "of".
+      3. Division and multiplication, from left to right.
+      4. Addition and subtraction, from left to right.
+
+      In 24 ÷ 4 × 3, go left to right: 6 × 3 = 18. Doing 4 × 3 first gives 2, which is wrong.
+
+      ### Sign substitution
+
+      The question says, for example, that + means × and − means ÷. Rewrite the whole expression with the new signs before calculating anything. Then use the usual order.
+
+      ### Interchange questions
+
+      An equation is wrong until two signs, or two numbers, are swapped. Test each option by rewriting the equation in full. Remember that swapping signs also changes which step comes first.
+
+      ### Hidden rules
+
+      Examples such as 5 # 3 = 34 and 6 # 2 = 40 hide a rule. Test these on the first example and confirm on the second:
+
+      | Rule | 5 and 3 give |
+      |---|---|
+      | Sum of squares | 34 |
+      | Difference of squares | 16 |
+      | Product plus sum | 23 |
+      | Product minus sum | 7 |
+      | Difference joined to sum | 28 (2 and 8) |
+
+      ### Coded relations
+
+      Symbols may stand for "greater than", "less than" or "equal to". Change them to >, < and =, then write one chain, such as A > B = C > D. Read each option from the chain.
+
+      ### Digit operations
+
+      Some questions ask you to swap digits, or add to a digit, in a list of numbers and then find the largest. Write each new number down. Then answer for the original number if that is what is asked.
+
+      ## Worked examples
+
+      **1.** *If + means ÷, − means ×, × means + and ÷ means −, find 18 + 3 − 4 × 7 ÷ 5.* Rewrite: 18 ÷ 3 × 4 + 7 − 5 = 24 + 7 − 5. **Answer: 26.**
+
+      **2.** *50 − [8 + {15 − (10 − 6)}].* Inner bracket 4, then 15 − 4 = 11, then 8 + 11 = 19. **Answer: 31.**
+
+      **3.** *Which signs must be interchanged to make 12 × 4 + 5 ÷ 2 = 13 correct?* Swap × and ÷: 12 ÷ 4 + 5 × 2 = 3 + 10 = 13. **Answer: × and ÷.**
+
+      **4.** *If 4 @ 3 = 19 and 6 @ 5 = 41, find 7 @ 2.* 4 × 3 + 7 = 19 and 6 × 5 + 11 = 41, so the rule is product plus sum. 14 + 9 = 23. **Answer: 23.**
+
+      **5.** *If 6 + 2 = 48 and 9 + 4 = 513, find 8 + 3.* Difference then sum: 4 and 8, 5 and 13. For 8 and 3: 5 and 11. **Answer: 511.**
+
+      **6.** *In a row, 4, 6, 28 and 5, 3, 20. Find the third number for 7, 5.* 4 × 6 + 4 = 28 and 5 × 3 + 5 = 20. So 7 × 5 + 7 = 42. **Answer: 42.**
+
+      Shortcut: in interchange questions, the result must often be a whole number. An option that leaves a division such as 5 ÷ 3 can usually be dropped. Allow 40 seconds.
+
+      ## Common traps
+
+      - Replacing one sign at a time and losing track. Rewrite the full line.
+      - Working left to right without giving × and ÷ priority.
+      - Accepting a hidden rule after one example.
+      - Dropping a minus sign in front of a bracket.
+      - Giving the changed number when the question asks for the original.
+
+      ## How it is asked
+
+      - Evaluate after sign substitution.
+      - Choose the two signs or numbers to interchange.
+      - Choose the set of signs that balances an equation.
+      - Find the missing number in a row, column or invented operation.
+
+      ## Quick revision
+
+      - Brackets, powers, ÷ and ×, then + and −.
+      - ÷ and × have equal rank: left to right.
+      - Rewrite first, calculate second.
+      - Confirm a hidden rule on two examples.
+      - 5 and 3: sum of squares 34, difference of squares 16.
+      - Turn coded relations into one chain.
+      - A = B in the middle of a chain joins both sides.
+      - Read whether the original or the new number is wanted.
+
+      ## Exam tip
+
+      > **Exam tip:** Start interchange questions with the option that removes an awkward division. It is often the quickest one to confirm.
+
+  - topic_id: b3f876da-b692-71b4-8be9-5b8482772a0d
+    title: "Venn diagrams and drawing inferences"
+    reading_minutes: 7
+    references:
+      - "Staff Selection Commission, Notice of Combined Graduate Level Examination 2025, indicative syllabus, General Intelligence and Reasoning (ssc.gov.in)"
+      - "NCERT Mathematics, Class 11, Sets, National Council of Educational Research and Training"
+    body: |
+      # Venn diagrams and drawing inferences
+
+      ## What this topic covers
+
+      A Venn diagram uses circles to show how groups relate. An inference is a statement that must be true if the given statements are true. The SSC CGL syllabus lists Venn diagrams and drawing inferences together, and circles are the safest way to solve both.
+
+      ## Core ideas
+
+      ### Three ways two groups can meet
+
+      | Relation | Picture | Example |
+      |---|---|---|
+      | One inside the other | Small circle within a large one | Chairs and furniture |
+      | Partly shared | Overlapping circles | Teachers and women |
+      | Nothing shared | Separate circles | Chairs and fruits |
+
+      For three groups, settle each pair in turn and then draw all three.
+
+      ### Counting with two groups
+
+      Number in A or B = A + B − both. Those in neither = total − (A or B).
+
+      ### Counting with three groups
+
+      1. All three groups together: A + B + C − (AB + BC + CA) + all three.
+      2. Only A = A − AB − AC + all three.
+      3. Exactly two = AB + BC + CA − 3 × all three.
+
+      Here AB means everyone in both A and B, including those in all three. Filling the diagram from the centre outward gives the same answers and is easier to check.
+
+      ### Statements and circles
+
+      - **All A are B:** circle A lies inside circle B. "Some B are A" follows. "All B are A" does not.
+      - **No A is B:** separate circles. "No B is A" follows.
+      - **Some A are B:** the circles overlap. "Some B are A" follows. "Some A are not B" does not.
+      - **Some A are not B:** part of A lies outside B. Nothing certain follows about B.
+
+      Reasoning papers treat each named group as having at least one member.
+
+      ### Testing a conclusion
+
+      A conclusion follows only if it is true in every diagram that fits the statements. If you can draw one diagram that fits the statements and breaks the conclusion, it does not follow.
+
+      > **Trap:** Do not use what you know about the world. If the statement says all lakes are ponds, accept it.
+
+      ## Worked examples
+
+      **1.** *Relation of Birds, Parrots and Tables.* Parrots lie inside birds. Tables are separate. **Answer: one circle inside another, with a third outside.**
+
+      **2.** *In a group of 50, 30 like tea, 25 like coffee and 10 like both. How many like neither?* 30 + 25 − 10 = 45. **Answer: 5.**
+
+      **3.** *A = 50, B = 40, C = 30, AB = 15, BC = 12, CA = 10, all three = 5. How many are in A only?* 50 − 15 − 10 + 5. **Answer: 30.** Check from the centre: 5 in all, 10 in AB only, 5 in CA only, and 50 − 20 = 30.
+
+      **4.** *All pens are tools. Some tools are red. Does "some pens are red" follow?* The red tools may all be hammers. **Answer: no.**
+
+      **5.** *No clerk is a pilot. All pilots are swimmers. Does "some swimmers are not clerks" follow?* Pilots are swimmers and none of them is a clerk. **Answer: yes.**
+
+      **6.** *70% passed in Hindi, 60% in English and 15% failed in both. How many passed in both?* At least one: 85%. Both = 70 + 60 − 85. **Answer: 45%.**
+
+      Shortcut: two "some" statements never give a definite conclusion between the end terms. Aim for 30 to 45 seconds.
+
+      ## Common traps
+
+      - Turning "all A are B" into "all B are A".
+      - Reading "only members may enter" as "all members enter". It means that everyone who enters is a member.
+      - Forgetting to add the centre back in the three-group formula.
+      - Treating AB as "only A and B".
+      - Reading "some" as "some but not all".
+
+      ## How it is asked
+
+      - Choose the diagram that shows three given classes.
+      - Read numbers from a diagram and find a region.
+      - Decide which conclusions follow from two or three statements.
+
+      ## Quick revision
+
+      - A or B = A + B − both.
+      - Only A = A − AB − AC + all three.
+      - Exactly two = sum of pairs − 3 × all three.
+      - All A are B gives some B are A.
+      - No A is B gives no B is A.
+      - Some and some gives nothing certain.
+      - One breaking diagram is enough to reject a conclusion.
+      - Fill numbers from the centre outward.
+
+      ## Exam tip
+
+      > **Exam tip:** Try to break each conclusion with a diagram. If you fail after an honest attempt, mark it as following.

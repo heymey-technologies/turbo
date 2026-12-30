@@ -64,7 +64,9 @@ The code is `dart/hm_core/lib/src/config/distribution.dart` (the switch), `dart/
 | `PACKAGE_USAGE_STATS` (Usage Access) | Focus app blocking: which app is in front, only during a session | Special app access the user grants in Settings. Play's User Data policy requires a prominent in-app disclosure first | Disclosure screen exists: `dart/hm_features/lib/src/focus/focus_permissions.dart` ("Let HeyMey see which app is open", what it sees, what it never does, then "Open settings" or "Not now"). Nothing leaves the phone |
 | `SYSTEM_ALERT_WINDOW` | Lets the focus service bring HeyMey back to the front (background activity start) during a session | Special app access; no Play declaration form; prominent disclosure expected | Disclosure screen exists (same file, "Let HeyMey bring you back"). Note: Android Go phones cannot grant it, so blocking reports "needs a permission" there |
 | `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_SPECIAL_USE` | `FocusGuardService` (type `specialUse`, subtype text in the manifest) | Play Console foreground service declaration with a description and a short video: <https://support.google.com/googleplay/android-developer/answer/13392821> | Keep. Declaration text below |
-| `POST_NOTIFICATIONS` | Focus session notice, follower notices | Runtime permission (Android 13+) | Asked in context the first time a notice is shown, not at start |
+| `POST_NOTIFICATIONS` | Focus session notice, study reminder, pushed alerts | Runtime permission (Android 13+) | Asked after the first finished activity, or from Settings and Alert settings, never at start |
+| `WAKE_LOCK`, `com.google.android.c2dm.permission.RECEIVE` | Added by Firebase Cloud Messaging to receive pushes | None | Keep |
+| `com.google.android.gms.permission.AD_ID` | Removed with `tools:node="remove"` | Declare "no advertising ID" in Play Console | Removed |
 | `CAMERA` | Cam focus and cam study rooms, off by default | Runtime permission; disclose in Data safety only if data leaves the device to us | Asked after a reason screen when the learner taps "Camera on". Video goes peer to peer, never to HeyMey servers |
 | `RECORD_AUDIO`, `MODIFY_AUDIO_SETTINGS` | Talking in a study room, off by default | Runtime permission | Asked after a reason screen when the learner taps "Mic on" |
 | `WRITE_EXTERNAL_STORAGE` | Removed with `tools:node="remove"` | | Removed |
@@ -94,7 +96,7 @@ Record that video on a test phone before submitting (founder or QA). Do not use 
 | Predictive back (Android 14+) | `android:enableOnBackInvokedCallback="true"` on the application; Flutter's `PopScope` keeps working |
 | Edge-to-edge (Android 15+) | Enforced by targetSdk 35+. Flutter draws edge to edge; screens use `SafeArea`. Check the status and gesture bars on a real Android 15 phone before submitting (shot list in `listing.md`) |
 | 64-bit | Yes (see section 2) |
-| Crashes and ANRs | No crash SDK is in the app yet (Sentry is planned). Use Play Console's pre-launch report and Android vitals until then |
+| Crashes and ANRs | Sentry, when the build has `SENTRY_DSN` (`docs/DEPLOYMENT_SECRETS.md`). The Play bundle is obfuscated, so its Dart stack traces need the `build/symbols` files from the workflow artifact. Also check Play Console's pre-launch report and Android vitals |
 
 ## 5. Pre-launch checklist
 

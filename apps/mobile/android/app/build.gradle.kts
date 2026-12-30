@@ -1,3 +1,4 @@
+import java.util.Base64
 import java.util.Properties
 
 // Release signing: android/key.properties (local) or ANDROID_KEYSTORE_* env vars (CI). Without them, release
@@ -10,6 +11,14 @@ fun signingValue(prop: String, env: String): String? =
     (keyProps.getProperty(prop) ?: System.getenv(env))?.takeIf { it.isNotBlank() }
 val releaseStoreFile = signingValue("storeFile", "ANDROID_KEYSTORE_PATH")
 val hasReleaseKey = releaseStoreFile != null && file(releaseStoreFile).exists()
+
+// The values passed as --dart-define reach Gradle too: a comma-separated list of base64 "NAME=value". Crash reports and
+// pushes are partly Android code that runs while Flutter does not, so those few public ids become string resources.
+val dartDefines: Map<String, String> = (findProperty("dart-defines") as String?).orEmpty()
+    .split(",").filter { it.isNotBlank() }
+    .map { String(Base64.getDecoder().decode(it)).split("=", limit = 2) }
+    .filter { it.size == 2 && it[1].isNotBlank() }
+    .associate { it[0] to it[1] }
 
 plugins {
     id("com.android.application")
@@ -39,6 +48,24 @@ android {
         // -P force-version-code-ignoring-abi=true so split APKs keep the bundle's code.
         versionCode = flutter.versionCode
         versionName = flutter.versionName
+
+        // Empty = no crash reporting (CrashReports.kt).
+        resValue("string", "sentry_dsn", dartDefines["SENTRY_DSN"].orEmpty())
+        // The names Firebase looks up when Android starts the app for a push. All four or none: with none, Firebase
+        // stays off. This replaces google-services.json and its Gradle plugin.
+        val firebase = mapOf(
+            "google_app_id" to dartDefines["FIREBASE_APP_ID"],
+            "google_api_key" to dartDefines["FIREBASE_API_KEY"],
+            "gcm_defaultSenderId" to dartDefines["FIREBASE_MESSAGING_SENDER_ID"],
+            "project_id" to dartDefines["FIREBASE_PROJECT_ID"],
+        )
+        if (firebase.values.none { it == null }) {
+            firebase.forEach { (name, value) -> resValue("string", name, value!!) }
+        }
+    }
+
+    buildFeatures {
+        resValues = true
     }
 
     // In-app updates: the sideload APK declares REQUEST_INSTALL_PACKAGES so it can open Android's installer for its own

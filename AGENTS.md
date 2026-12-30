@@ -16,7 +16,7 @@ instructions and add **Vilaiyattu** (games) as the 15th. The frontmatter of each
 | **Thoon** | pillar | Backend. NestJS on Vercel Functions, the domain modules, job endpoints that replace BullMQ, Postgres-based rate limits and idempotency. | `apps/api`, `packages/domain`, `packages/contracts` | mattpocock/skills, ponytail, andrej-karpathy-skills | Vizhi, Kaaval |
 | **Kalai** | art | Flutter UI and UX. Design system, bento layouts, motion, celebrations, accessibility, goldens, the web build. | `dart/hm_design`, `dart/hm_features`, `apps/mobile`, `apps/desk` UI | ui-ux-pro-max-skill, taste-skill, impeccable, diagram-design | Vizhi |
 | **Vilaiyattu** | play | Games. Flame client in `hm_games`, server-authoritative game logic, Supabase Realtime channels, odds display. | `dart/hm_games`, `packages/domain/games`, realtime channel config | mattpocock/skills, taste-skill, ponytail | Kanakku (firewall), Kaaval, Vizhi |
-| **Kanakku** | accounts | Economy and billing. Sparks ledger, Points, XP, Trophies, Season Pass, cosmetics store, Razorpay (test mode), Play Billing, entitlements, spending limits. Guardian of the firewall. | `packages/domain/economy`, `packages/domain/billing` | security-audit-skill, mattpocock/skills, ponytail | Kaaval, Founder |
+| **Kanakku** | accounts | Economy and billing. Sparks ledger, Points, XP, Trophies, Season Pass, cosmetics store, Razorpay (live), Play Billing, entitlements, spending limits. Guardian of the firewall. | `packages/domain/economy`, `packages/domain/billing` | security-audit-skill, mattpocock/skills, ponytail | Kaaval, Founder |
 | **Koottam** | gathering | Social. Squads, chat, Help Requests, Squad Battles, Study Rooms (`focus` module), hours boards, privacy toggles. | `packages/domain/squads`, `packages/domain/focus`, `hm_features/squad` | mattpocock/skills | Kaaval (moderation, privacy), Vizhi |
 | **Arivu** | knowledge | AI. `packages/ai-gateway`, AI doubt help, budgets, fallbacks, safety filters, content-drafting prompts. | `packages/ai-gateway`, `packages/domain/ai` | andrej-karpathy-skills, Understand-Anything, mattpocock/skills | Kaaval |
 | **Medai** | stage | Desk. All staff roles, Exam Alert approval, content review queue, sticker-code check, moderation and support tools. | `dart/hm_desk`, `apps/desk`, `packages/domain/support`, `moderation`, `liveops`, `institutions`, `feed` (moderation side) | ui-ux-pro-max-skill, impeccable, mattpocock/skills | Kaaval, Vizhi |
@@ -53,7 +53,7 @@ caveman is for agent-to-agent notes only; Claude Code's built-in memory keeps cr
 | Thoon | API on Vercel, jobs migrated | All backend modules complete | Bug fixes | Bug fixes |
 | Kalai | Bento and motion patterns in `hm_design` | All screens built, goldens | Polish pass | Stall flow (sticker screen) |
 | Vilaiyattu | Game engine and Realtime spike | 4 games + Squad Battles | Balance and odds check | Fixes |
-| Kanakku | Ledger design and ADR | Economy, store, billing (test mode) | Firewall audit | Fixes |
+| Kanakku | Ledger design and ADR | Economy, store, billing (live) | Firewall audit | Fixes |
 | Koottam | Squads data model | Squads, chat, Study Rooms | Moderation pass | Fixes |
 | Arivu | Gateway with budgets | Doubt help | Safety tests | Fixes |
 | Medai | Desk shell and roles | All Desk screens | Staff walkthrough | Sticker-code page |

@@ -259,7 +259,7 @@ class FakeAlertsRepository implements AlertsRepository {
   }) async => tokens.add('$platform:$token');
 }
 
-class FakePushSource implements PushTokenSource {
+class FakePushSource extends NoopPushTokenSource {
   FakePushSource(this.value);
   final String? value;
 

@@ -116,7 +116,7 @@ for (const file of readdirSync(join(root, "content", "questions")).filter((f) =>
     if (!item.stem || String(item.stem).trim().length < 10) problems.push("stem too short");
     if (opts.length !== 4) problems.push("needs exactly 4 options");
     if (new Set(ids).size !== ids.length) problems.push("duplicate option ids");
-    if (new Set(opts.map((o) => String(o.text).trim().replace(/s+/g, " "))).size !== opts.length) problems.push("duplicate option text");
+    if (new Set(opts.map((o) => String(o.text).trim().replace(/\s+/g, " "))).size !== opts.length) problems.push("duplicate option text");
     if (opts.some((o) => !String(o.text ?? "").trim())) problems.push("empty option");
     if (!ids.includes(String(item.correct))) problems.push("answer is not one of the options");
     if (!Number.isInteger(item.difficulty) || item.difficulty < 1 || item.difficulty > 5) problems.push("difficulty must be 1..5");

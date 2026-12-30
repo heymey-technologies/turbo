@@ -1,0 +1,591 @@
+# SSC CGL lessons, General Intelligence and Reasoning, part 2 (space, paper folding, embedded figures, word building, problem solving, emotional and social intelligence).
+# Written to the focus-exam lesson standard (docs/content/FOCUS_EXAMS.md). Drafted by Ezhuthu; review by Thirutham. In review, not verified.
+# The paper folding and embedded figures topics have a lesson but no questions, because their questions need pictures.
+review_status: in_review
+source_citation: "HeyMey original lesson written from the official SSC CGL indicative syllabus and the references in each lesson. In review, not yet verified."
+lessons:
+  - topic_id: d242d2db-bc80-7bcf-8501-85b5b1b6c813
+    title: "Space orientation and space visualization"
+    reading_minutes: 7
+    references:
+      - "Staff Selection Commission, Notice of Combined Graduate Level Examination 2025, indicative syllabus, General Intelligence and Reasoning (ssc.gov.in)"
+      - "NCERT Mathematics, Class 7, Visualising Solid Shapes, National Council of Educational Research and Training"
+    body: |
+      # Space orientation and space visualization
+
+      ## What this topic covers
+
+      Space orientation is about directions, turns and positions. Space visualization is about picturing solids, such as dice and painted cubes, and seeing how things look in a mirror. Both are named in the SSC CGL reasoning syllabus. A small sketch solves most of these questions.
+
+      ## Core ideas
+
+      ### The compass
+
+      Draw north at the top, south at the bottom, east on the right and west on the left. The four in-between directions are north-east, south-east, south-west and north-west. Neighbours among the eight directions are 45° apart.
+
+      | Facing | Right hand | Left hand | Behind |
+      |---|---|---|---|
+      | North | East | West | South |
+      | East | South | North | West |
+      | South | West | East | North |
+      | West | North | South | East |
+
+      ### Turns as numbers
+
+      Give each direction an angle measured clockwise from north: N 0, NE 45, E 90, SE 135, S 180, SW 225, W 270, NW 315. Add for a clockwise turn and subtract for an anticlockwise turn. If the result is below 0, add 360. If it is 360 or more, subtract 360.
+
+      ### Distance from the start
+
+      Add the north and south movements separately from the east and west movements. If the net shifts are *a* and *b* at right angles, the straight distance is √(a² + b²). Useful sets are 3-4-5, 6-8-10, 5-12-13 and 8-15-17.
+
+      ### Shadows
+
+      In the morning the Sun is in the east, so shadows fall to the west. In the evening they fall to the east.
+
+      ### Dice
+
+      On an ordinary die, opposite faces add to 7: 1 and 6, 2 and 5, 3 and 4. All six faces add to 21. If a question does not say "ordinary", use only the views given. A face that you see next to the number 1 cannot be opposite to 1. When four different numbers are seen next to 1, the one left over is opposite to it.
+
+      ### Painted cubes
+
+      A cube of side *n* units is painted outside and cut into unit cubes.
+
+      | Painted faces | Where they are | Number |
+      |---|---|---|
+      | Three | Corners | 8 |
+      | Two | Edges, without corners | 12(n − 2) |
+      | One | Middle of faces | 6(n − 2)² |
+      | None | Inside | (n − 2)³ |
+
+      ### Mirror time
+
+      For a clock seen in a mirror, subtract the seen time from 11:60. If the seen time is 12:20, treat it as 0:20.
+
+      > **Remember:** Left and right depend on the way the person is facing, not on the way you see the page.
+
+      ## Worked examples
+
+      **1.** *A man walks 3 km south, turns left and walks 4 km.* Facing south, left is east. Distance from start = √(9 + 16) = **5 km**, and he is to the south-east.
+
+      **2.** *Facing north, Tara turns 90° anticlockwise and then 180° clockwise.* 0 − 90 + 180 = 90. **She faces east.**
+
+      **3.** *A clock in a mirror shows 2:25.* 11:60 − 2:25 = **9:35**.
+
+      **4.** *An ordinary die shows 3 on top, 1 in front and 5 on the right.* The hidden faces add to 21 − 9 = **12**. They are 4, 6 and 2.
+
+      **5.** *A painted cube of side 6 cm is cut into 1 cm cubes. How many have exactly two painted faces?* 12 × 4 = **48**.
+
+      **6.** *If north is called east, what is south called?* Every direction moves 90° clockwise. South (180) becomes 270. **Answer: west.**
+
+      Shortcut: in direction questions, cancel opposite movements before drawing. Allow 30 to 40 seconds.
+
+      ## Common traps
+
+      - Taking left and right from the page when the person faces south.
+      - Adding all distances when the question asks for the straight distance.
+      - Mixing "in which direction is A from B" with "B from A". They are opposite.
+      - Assuming that opposite faces add to 7 when the die is not called ordinary or standard.
+      - Counting corner cubes among those with two painted faces.
+
+      ## How it is asked
+
+      - Final direction or distance after a walk.
+      - Direction of one place from another.
+      - Opposite face of a die from two or more views.
+      - Number of small cubes with a given number of painted faces.
+
+      ## Quick revision
+
+      - Clockwise adds, anticlockwise subtracts.
+      - Morning shadow: west. Evening shadow: east.
+      - Ordinary die: 1-6, 2-5, 3-4.
+      - Three painted faces: always 8 for n of 2 or more.
+      - Two painted faces: 12(n − 2).
+      - One painted face: 6(n − 2)².
+      - No painted face: (n − 2)³.
+      - Mirror time: 11:60 minus the time seen.
+
+      ## Exam tip
+
+      > **Exam tip:** Mark the starting point with a dot and an arrow for "facing" at every turn. Most errors come from losing the arrow.
+
+  - topic_id: 9f1e3020-71df-777c-8173-591b780a4422
+    title: "Punched hole, paper folding and unfolding, and pattern completion"
+    reading_minutes: 6
+    references:
+      - "Staff Selection Commission, Notice of Combined Graduate Level Examination 2025, indicative syllabus, General Intelligence and Reasoning (ssc.gov.in)"
+      - "NCERT Mathematics, Class 7, Symmetry, National Council of Educational Research and Training"
+    body: |
+      # Punched hole, paper folding and unfolding, and pattern completion
+
+      ## What this topic covers
+
+      A sheet of paper is folded and punched or cut, and you choose how it looks when opened. A related kind shows a pattern with one part missing, and you choose the piece that completes it. The SSC CGL syllabus lists punched hole, pattern folding and unfolding, and figural pattern completion. All of them test symmetry.
+
+      ## Core ideas
+
+      ### A fold is a mirror line
+
+      When a sheet is folded, the fold line acts as a mirror. A hole made through the folded sheet appears on both sides of that line, at equal distances from it. Open the folds in the reverse order, last fold first, and reflect every hole at each step.
+
+      ### Counting holes
+
+      Each full fold doubles the layers at the place where the parts overlap.
+
+      | Folds that cover the punched place | Layers | Holes from one punch |
+      |---|---|---|
+      | 0 | 1 | 1 |
+      | 1 | 2 | 2 |
+      | 2 | 4 | 4 |
+      | 3 | 8 | 8 |
+
+      If the punch goes through a place where the paper is not doubled, that fold does not double the hole. Always check the layers at the exact spot.
+
+      ### Using numbers in place of a picture
+
+      Mark positions with coordinates. Suppose a square sheet runs from 0 to 8 in each direction. A vertical fold at the middle, x = 4, sends a point with x = 6 to x = 2. In general, a point at distance *d* to the left of the fold has a twin at distance *d* to the right.
+
+      ### Cuts on the fold
+
+      A half circle cut at the fold opens into a full circle. A triangle cut at the fold opens into a diamond or kite shape. A cut at the corner where two folds meet opens into a shape at the centre of the sheet.
+
+      ### Folding a pattern on a transparent sheet
+
+      Imagine a clear sheet with a design on both halves. When one half is folded over the other, its design is reflected across the fold and laid on top. Lines that fall on each other merge. Work with one line at a time.
+
+      ### Boxes from nets
+
+      A net is a flat shape that folds into a solid. In a straight strip of squares, a face is opposite to the face two steps away. So in a strip 1, 2, 3, 4, face 1 is opposite 3 and face 2 is opposite 4. Opposite faces can never be seen together in one view of the box.
+
+      ### Completing a pattern
+
+      Look at what touches the gap. Lines that reach its border must continue inside. Then use symmetry: compare the missing quarter with the one diagonally opposite and the ones beside it. Check whether the pattern reflects or rotates.
+
+      ## Worked examples
+
+      **1.** *A square sheet is folded once down the middle and one hole is punched. How many holes appear on opening?* Two layers, so **2 holes**, at equal distances from the fold.
+
+      **2.** *A sheet is folded in half twice and two holes are punched through all layers.* Four layers and two punches: 4 × 2 = **8 holes**.
+
+      **3.** *On an 8 by 8 sheet the right half is folded over the left. A hole is punched at (3, 5).* The fold is at x = 4. The hole is 1 unit to the left, so its twin is 1 unit to the right. **Holes at (3, 5) and (5, 5).**
+
+      **4.** *The same sheet is folded right over left, then top over bottom. A hole is punched at (1, 2).* Undo the last fold (y = 4): (1, 2) and (1, 6). Undo the first fold (x = 4): add (7, 2) and (7, 6). **Four holes near the four corners.**
+
+      **5.** *A strip of four squares A, B, C, D has E above B and F below B. Which face is opposite E?* A and C are opposite, B and D are opposite, so **F is opposite E**.
+
+      **6.** *A square is folded into quarters and a small square is cut off at the corner that is the centre of the sheet.* Four layers meet at the centre, so the four small cuts join into **one larger square hole in the middle**.
+
+      Shortcut: count the holes first. Options with the wrong number go at once. Then check one hole for its distance from the fold. Aim for 30 seconds.
+
+      ## Common traps
+
+      - Shifting a hole across the fold in place of reflecting it.
+      - Opening the first fold first.
+      - Ignoring the direction of a shape. The mirror twin of a triangle pointing right points left.
+      - Doubling a hole that lies outside the overlap.
+      - Judging a missing piece by its general look without checking where lines meet the border.
+
+      ## How it is asked
+
+      - Three or four small figures show the folds and the punch, and you choose the opened sheet.
+      - A clear sheet with a design is folded along a dotted line.
+      - A net is given and you choose the box, or the face opposite a given face.
+      - A square design has one quarter missing.
+
+      ## Quick revision
+
+      - Fold line = mirror line.
+      - Open in reverse order.
+      - Layers at the spot = holes per punch.
+      - Holes sit at equal distances from the fold.
+      - Half circle on the fold opens into a circle.
+      - In a strip, faces two apart are opposite.
+      - Opposite faces are never seen together.
+      - For missing parts, follow the lines at the border.
+
+      ## Exam tip
+
+      > **Exam tip:** Practise with real paper for a few days. Fold, cut and open small sheets until you can predict the result. The picture then comes quickly in the exam.
+
+  - topic_id: bb3d7133-0509-7145-8b06-7c4bbdb9b4b4
+    title: "Embedded figures"
+    reading_minutes: 5
+    references:
+      - "Staff Selection Commission, Notice of Combined Graduate Level Examination 2025, indicative syllabus, General Intelligence and Reasoning (ssc.gov.in)"
+      - "NCERT Mathematics, Class 6, Basic Geometrical Ideas, National Council of Educational Research and Training"
+    body: |
+      # Embedded figures
+
+      ## What this topic covers
+
+      An embedded figure is a small shape hidden inside a larger drawing. You either find which larger drawing contains the given shape, or which small shape lies in the given drawing. The SSC CGL syllabus lists embedded figures under reasoning. Counting triangles or squares in a drawing uses the same skill, so it is covered here too.
+
+      ## Core ideas
+
+      ### What "embedded" means
+
+      The small figure must appear with the same shape, the same proportions and, unless the question says otherwise, the same size and direction. If the question says that rotation is not allowed, a turned copy does not count. Extra lines may cross the hidden shape. They do not matter as long as every line of the shape is present.
+
+      ### A search method
+
+      1. Study the small figure and choose its most unusual feature: a sharp angle, a curve, or a place where three lines meet.
+      2. Search the larger figure for that feature only.
+      3. From there, trace the rest of the shape line by line.
+      4. If a line is missing or has the wrong length, stop and try the next place.
+
+      ### What to compare
+
+      | Feature | Question to ask |
+      |---|---|
+      | Number of sides | Is each side there in full? |
+      | Angles | Are they equal, or only similar in look? |
+      | Parallel lines | Do the lines that should be parallel stay parallel? |
+      | Curves | Does the curve bend the same way? |
+      | Direction | Has the shape been turned or reflected? |
+
+      ### Counting figures
+
+      Counting needs a system. Give a number to each small region. Then count shapes made of one region, of two regions, of three, and so on.
+
+      Three useful counts:
+
+      1. A triangle with lines drawn from one corner to the opposite side, making *n* small parts in one row, contains n(n + 1)/2 triangles.
+      2. An *n* by *n* square grid contains 1² + 2² + ... + n² squares.
+      3. A grid of *m* rows and *n* columns contains [m(m + 1)/2] × [n(n + 1)/2] rectangles, squares included.
+
+      ## Worked examples
+
+      **1.** *A triangle has 3 lines from its top corner to the base. How many triangles are there?* Three lines make 4 parts. 4 × 5/2 = **10**.
+
+      **2.** *How many squares are in a 3 by 3 grid?* 1 + 4 + 9 = **14**.
+
+      **3.** *How many rectangles, squares included, are in a grid of 2 rows and 3 columns?* 3 × 6 = **18**.
+
+      **4.** *A square has both diagonals drawn. How many triangles are there?* One-part triangles: 4. Two-part triangles (halves of the square): 4. Total **8**.
+
+      **5.** *Is the letter L hidden in the letter E?* E has a vertical line and three horizontal lines. The vertical line and the bottom line form an L. **Yes.**
+
+      **6.** *Is the letter N hidden in the letter M?* M has two vertical lines and two slanting lines that meet between them. In a usual M each slanting line runs from the top of one side only to the middle. N needs one slanting line from the top of the left side to the bottom of the right side. **No.**
+
+      Shortcut: with four options, look for one unusual feature in all four before tracing any single figure in full. Allow about 30 seconds.
+
+      ## Common traps
+
+      - Accepting a shape that is similar but larger or smaller.
+      - Accepting a mirror image when only the original direction is allowed.
+      - Missing a figure because another line crosses it.
+      - Counting only the smallest triangles.
+      - Counting the same large triangle twice because no order was followed.
+
+      ## How it is asked
+
+      - A small figure is given with four larger ones. Choose the one that contains it.
+      - A large figure is given with four small ones. Choose the one that is hidden, or the one that is not.
+      - Count the triangles, squares or rectangles in a drawing.
+
+      ## Quick revision
+
+      - Match shape, size and direction.
+      - Start from the most unusual feature.
+      - Extra lines do not matter. Missing lines do.
+      - Triangle with n parts in one row: n(n + 1)/2.
+      - Squares in an n by n grid: 1² + 2² + ... + n².
+      - 2 by 2 grid: 5 squares. 3 by 3 grid: 14. 4 by 4 grid: 30.
+      - A square with both diagonals has 8 triangles.
+      - Count by number of regions, smallest first.
+
+      ## Exam tip
+
+      > **Exam tip:** Look away from the whole drawing and follow single lines. The larger picture is built to pull your eye from the hidden shape.
+
+  - topic_id: 5f549d91-3092-77f8-89fd-07ce9e39bbcc
+    title: "Word building"
+    reading_minutes: 6
+    references:
+      - "Staff Selection Commission, Notice of Combined Graduate Level Examination 2025, indicative syllabus, General Intelligence and Reasoning (ssc.gov.in)"
+      - "NCERT, Words and Expressions 1, Workbook in English for Class 9, National Council of Educational Research and Training"
+    body: |
+      # Word building
+
+      ## What this topic covers
+
+      Word building tests how letters make words. You decide which word can or cannot be formed from the letters of a longer word, rearrange jumbled letters, or find a letter or word that joins two others. The SSC CGL syllabus names it in the reasoning section. It needs counting more than a large vocabulary.
+
+      ## Core ideas
+
+      ### Count the letters
+
+      A new word may use a letter only as many times as the given word has it. For CONSTRUCTION, the count is C 2, O 2, N 2, T 2, S 1, R 1, U 1, I 1. TUITION needs two of I, so it cannot be formed.
+
+      Check in this order:
+
+      1. Is there a letter in the option that the given word does not have?
+      2. Is any letter used more times than it occurs?
+
+      The first test settles most questions.
+
+      ### Rearranging jumbled letters
+
+      - Pull out common endings such as -ING, -ED, -ER, -TION and -MENT.
+      - Join letters that often go together: CH, SH, TH, QU, STR.
+      - When numbers are given for the letters, use the options. Read the word that each order makes.
+
+      ### Joining letters and words
+
+      | Type | Example | Answer |
+      |---|---|---|
+      | Letter that ends one word and starts the next | PLAN ( ) REE | T: PLANT, TREE |
+      | Letter placed before several words | _EAR, _OLD, _ATE | G: GEAR, GOLD, GATE |
+      | Word that follows one and precedes another | FOOT ( ) ROOM | BALL: FOOTBALL, BALLROOM |
+      | Letter removed to leave a word | PLANET | PLANE or PLANT |
+
+      ### Alphabet questions on a word
+
+      Two common ones:
+
+      - **Alphabetical arrangement.** Write the letters of the word in order from A to Z and answer from the new list.
+      - **Letter pairs.** Find pairs with as many letters between them in the word as in the alphabet. Number the places in the word and the positions in the alphabet. The two differences must be equal. Count both forward and backward order, unless told otherwise.
+
+      ### Anagrams with a theme
+
+      Sometimes four jumbled words are given, and three belong to one class. Unscramble the easiest one first. It tells you the class, which helps with the others.
+
+      ## Worked examples
+
+      **1.** *Which cannot be formed from EDUCATION: ACTION, CAUTION, DONATE, NOTICED, DETAIN?* The letters are E, D, U, C, A, T, I, O, N, one of each. ACTION, CAUTION, DONATE, NOTICED and DETAIN each use only these, once each. **All can be formed.** A word such as TATTOO could not.
+
+      **2.** *Which cannot be formed from COMPARISON: PRISON, RANSOM, COMPASS, MORON?* The given word has C 1, O 2, M 1, P 1, A 1, R 1, I 1, S 1, N 1. COMPASS needs two of S. **Answer: COMPASS.**
+
+      **3.** *Letters: 1 = N, 2 = I, 3 = A, 4 = R, 5 = T. Which order gives a word: 5-4-3-2-1 or 4-5-3-2-1?* 5-4-3-2-1 gives TRAIN. The other gives RTAIN. **Answer: 5-4-3-2-1.**
+
+      **4.** *Which letter completes both: CLOC ( ) ITE?* K gives CLOCK and KITE. **Answer: K.**
+
+      **5.** *Arrange the letters of MARKET alphabetically. Which is third?* A, E, K, M, R, T. **Answer: K.**
+
+      **6.** *How many letter pairs in the word FED have as many letters between them as in the alphabet?* F-E, E-D and F-D all qualify in backward order. **Answer: 3.**
+
+      Shortcut: look for the letters that are rare in the given word, such as S, M or R. The wrong option often repeats one of them. Aim for 20 to 30 seconds.
+
+      ## Common traps
+
+      - Missing that a letter is used twice in the option and only once in the given word.
+      - Mixing up "can be formed" and "cannot be formed".
+      - Forgetting backward pairs in letter-pair questions.
+      - Accepting a joined word that does not exist, such as "flowerhouse".
+      - Assuming that a set of letters makes only one word.
+
+      ## How it is asked
+
+      - Choose the word that can or cannot be formed.
+      - Choose the order of numbers that spells a word.
+      - Find the letter or word that fits in the brackets.
+      - Find the odd one among jumbled words.
+
+      ## Quick revision
+
+      - Missing letter first, repeated letter second.
+      - Count vowels carefully. They repeat most.
+      - Separate common endings before rearranging.
+      - Test each option in both words.
+      - Letter pairs: count forward and backward.
+      - Alphabetical arrangement: write the full list.
+      - Unscramble the easiest anagram first.
+      - Read "not" twice.
+
+      ## Exam tip
+
+      > **Exam tip:** Strike each letter off the given word as you use it. A letter that has already been struck off shows the answer.
+
+  - topic_id: f7358ca9-42c2-7bfb-832f-eed278342654
+    title: "Problem solving, trends and critical thinking"
+    reading_minutes: 7
+    references:
+      - "Staff Selection Commission, Notice of Combined Graduate Level Examination 2025, indicative syllabus, General Intelligence and Reasoning (ssc.gov.in)"
+    body: |
+      # Problem solving, trends and critical thinking
+
+      ## What this topic covers
+
+      This topic collects questions that have no single formula: seating and ranking, family relations, days and dates, trends in figures, and short arguments that you must judge. The SSC CGL syllabus lists problem solving, trends and critical thinking in the reasoning section. The common skill is to write down what is given and use nothing else.
+
+      ## Core ideas
+
+      ### Order and seating
+
+      Draw blank places. Fill in the facts that fix a place first, such as "R sits in the middle". Then use the facts that link two people. Keep a fact such as "Q is not next to P" for the end, as a check.
+
+      For ranks in a row or list: total = rank from one end + rank from the other end − 1.
+
+      ### Family relations
+
+      Draw a small tree. Put each generation on its own line and mark male and female. Work from the last words of a sentence backward. "My father's only daughter", said by a woman, is the woman herself.
+
+      | Phrase | Relation |
+      |---|---|
+      | Mother's brother | Maternal uncle |
+      | Father's brother | Paternal uncle |
+      | Brother's or sister's daughter | Niece |
+      | Son's wife | Daughter-in-law |
+      | Brother's or sister's son | Nephew |
+
+      ### Days and dates
+
+      The day repeats every 7 days. Divide the number of days by 7 and move forward by the remainder. An ordinary year moves the day by 1 and a leap year by 2.
+
+      ### Trends
+
+      Find how the figures change: a fixed amount, a fixed percentage, or a growing amount. Carry the same change forward only as far as the question asks. A trend describes what has happened. It does not prove that it will continue.
+
+      ### Critical thinking
+
+      - **Assumption:** something the speaker takes for granted. Test it by denying it. If the statement then makes no sense, it is an assumption.
+      - **Conclusion:** something that must be true if the statement is true.
+      - **Weakening fact:** a fact that offers another reason for the result.
+      - **Cause and effect:** two things that happen together need not cause each other. A third thing may cause both, or the order may be reversed.
+      - **Course of action:** a sound step deals with the problem, is practical and is not extreme.
+
+      > **Trap:** Words such as "all", "never", "permanently" and "only" often mark an option that says more than the facts allow.
+
+      ## Worked examples
+
+      **1.** *Kavin is 9th from the left and 14th from the right in a row. How many are in the row?* 9 + 14 − 1 = **22**.
+
+      **2.** *The 3rd of a month is a Friday. What day is the 20th?* 17 days later, and 17 = 14 + 3. Friday + 3 = **Monday**.
+
+      **3.** *A man says, "She is the daughter of my grandfather's only son."* The grandfather's only son is the man's father, taking the grandfather to be his father's father. So she is **his sister**.
+
+      **4.** *Six people each shake hands once with every other person.* 6 × 5/2 = **15 handshakes**.
+
+      **5.** *Sales are 200, 230, 260 and 290 in four months. What will the sixth month show if the trend holds?* The rise is 30 a month, so 320 and then **350**.
+
+      **6.** *"Take the 7 am bus to reach the office by 9." What is assumed?* That the bus normally reaches before 9. If it did not, the advice would make no sense. **That is the assumption.** Nothing is assumed about other buses being full or costly.
+
+      Shortcut: in ordering questions, read all the facts once before drawing. Start with the one that fixes the most. Allow 45 to 60 seconds, and move on if two arrangements remain after using every fact.
+
+      ## Common traps
+
+      - Forgetting to subtract 1 when adding two ranks.
+      - Taking a name as proof of male or female. Use only what the question states.
+      - Bringing in outside knowledge in argument questions.
+      - Treating "happened after" as "happened because of".
+      - Counting the first day when finding the gap between two dates.
+
+      ## How it is asked
+
+      - Who sits at the end, or who is in the middle?
+      - How is A related to B?
+      - What day falls on a given date?
+      - Which assumption, conclusion or course of action follows?
+      - Which fact would strengthen or weaken a claim?
+
+      ## Quick revision
+
+      - Total = two ranks − 1.
+      - Handshakes among n people: n(n − 1)/2.
+      - Day shift = days ÷ 7, take the remainder.
+      - Ordinary year +1 day, leap year +2 days.
+      - Assumption: deny it and see whether the statement fails.
+      - Conclusion: must be true, not only likely.
+      - Together does not mean cause.
+      - Extreme action is usually not sound.
+
+      ## Exam tip
+
+      > **Exam tip:** Put the question in your own words before solving. Many errors here come from answering a question that was not asked.
+
+  - topic_id: eba12d86-e5c2-7dc5-8c61-79339f5831df
+    title: "Emotional intelligence and social intelligence"
+    reading_minutes: 6
+    references:
+      - "Staff Selection Commission, Notice of Combined Graduate Level Examination 2025, indicative syllabus, General Intelligence and Reasoning (ssc.gov.in)"
+      - "NCERT Psychology, Class 12, Variations in Psychological Attributes, National Council of Educational Research and Training"
+    body: |
+      # Emotional intelligence and social intelligence
+
+      ## What this topic covers
+
+      Emotional intelligence is the ability to notice, understand and manage feelings, your own and those of others. Social intelligence is the ability to understand people and act wisely with them. The SSC CGL syllabus names both. Questions either ask for the meaning of a term or describe a situation and ask for the best response.
+
+      ## Core ideas
+
+      ### Emotional intelligence
+
+      The psychologists Peter Salovey and John Mayer described emotional intelligence as the ability to monitor one's own and others' feelings, to tell them apart, and to use this information to guide thinking and action. Daniel Goleman later made the idea widely known. His well-known list has five parts.
+
+      | Part | Meaning | Sign of it at work |
+      |---|---|---|
+      | Self-awareness | Knowing what you feel and why | "I am short-tempered today because I slept badly" |
+      | Self-regulation | Managing an impulse | Waiting before you answer a rude message |
+      | Motivation | Working toward a goal despite setbacks | Trying again after a failed attempt |
+      | Empathy | Understanding what another person feels | Noticing that a colleague is worried |
+      | Social skill | Handling relations well | Settling a dispute between two people |
+
+      ### What it is not
+
+      Emotional intelligence does not mean hiding every feeling or agreeing with everyone. A person can say no, or report a wrong act, in a calm and clear way.
+
+      ### Empathy and sympathy
+
+      Empathy is seeing the situation from the other person's side. Sympathy is feeling sorry for the person. Pity from a distance does not need any understanding of what the person is going through.
+
+      ### Social intelligence
+
+      Edward Thorndike wrote about social intelligence in 1920 as the ability to understand and manage people and to act wisely in human relations. It shows in reading a situation, listening, choosing the right time and words, and working with different kinds of people.
+
+      ### How to judge a situation question
+
+      A sound answer usually does these things:
+
+      1. Stays calm and collects the facts.
+      2. Listens to the people involved.
+      3. Deals with the problem and not with the person's character.
+      4. Speaks in private first when the matter is personal.
+      5. Takes responsibility where you are at fault.
+      6. Follows the rules of the office.
+
+      Weak answers do one of three things. They avoid the problem, they attack a person, or they jump to the highest authority before trying a simple step. Serious matters, such as harassment, fraud or danger, are different. They should be reported to the proper authority at once.
+
+      ## Worked examples
+
+      **1.** *Your junior makes a mistake in front of visitors. What do you do?* Correct the matter politely for the visitors, and speak to the junior later in private. It fixes the problem without shaming anyone.
+
+      **2.** *You feel angry during a meeting and notice your voice rising.* Noticing it is **self-awareness**. Lowering your voice is **self-regulation**.
+
+      **3.** *A colleague has been late for a week, which is unusual.* Ask in private whether something is wrong. This shows empathy and also deals with the problem.
+
+      **4.** *Two members of your team want the same day off.* Hear both, look at the work, and choose by a fair rule that you can explain. This is **social skill**.
+
+      **5.** *You are blamed for a delay you did not cause.* Give the facts calmly, with records. Silence leaves the error in place, and anger hides your point.
+
+      **6.** *Someone cries while telling you about a loss.* Listen, and say that you can see how hard it is. Advice can wait. This is **empathy**.
+
+      Shortcut: strike out the options that ignore, insult or overreact. Often two are left. Choose the one that deals with the cause. Allow 30 seconds.
+
+      ## Common traps
+
+      - Choosing the harshest option because it looks firm.
+      - Choosing "do nothing" because it looks peaceful.
+      - Mixing up self-awareness (knowing) and self-regulation (managing).
+      - Mixing up empathy and sympathy.
+      - Treating a serious offence as a small personal matter.
+
+      ## How it is asked
+
+      - Name the ability shown in a short description.
+      - Choose the best first response in an office or public situation.
+      - Choose the behaviour that does not show emotional intelligence.
+
+      ## Quick revision
+
+      - Salovey and Mayer described emotional intelligence. Goleman made it popular.
+      - Five parts: self-awareness, self-regulation, motivation, empathy, social skill.
+      - Self-awareness means knowing the feeling.
+      - Self-regulation means managing it.
+      - Empathy means understanding the other person's side.
+      - Social intelligence means acting wisely with people.
+      - Speak in private first about personal matters.
+      - Report serious wrongdoing to the proper authority.
+
+      ## Exam tip
+
+      > **Exam tip:** Read whether the question asks for the first step or the final step. Listening is often the right first step, but seldom the whole solution.

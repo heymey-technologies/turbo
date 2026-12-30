@@ -5,6 +5,7 @@ import 'package:hm_design/hm_design.dart';
 import '../../common/ports.dart';
 import '../application/alerts_controller.dart';
 import '../domain/alert_models.dart';
+import 'push_permission_card.dart';
 
 /// Alert settings (INT-002-S16, §19.8 Q78): at most 3 alerts a day, Exam Alerts separate, offers opt-in only,
 /// quiet hours. Changes need a connection.
@@ -32,6 +33,7 @@ class AlertSettingsScreen extends ConsumerWidget {
           settings: s.settings,
           saving: s.saving,
           onChanged: controller.save,
+          header: const PushPermissionCard(),
         ),
       ),
     );
@@ -46,11 +48,15 @@ class AlertSettingsBody extends StatelessWidget {
     required this.settings,
     required this.onChanged,
     this.saving = false,
+    this.header,
   });
 
   final AlertSettingsView settings;
   final void Function(AlertSettingsView next) onChanged;
   final bool saving;
+
+  /// Shown above the first group.
+  final Widget? header;
 
   Future<void> _pickTime(
     BuildContext context,
@@ -84,6 +90,7 @@ class AlertSettingsBody extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
+                ?header,
                 _Group(
                   title: 'Exam alerts',
                   children: [

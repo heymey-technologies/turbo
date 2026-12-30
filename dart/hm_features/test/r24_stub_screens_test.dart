@@ -26,6 +26,12 @@ class _Api implements HmApi {
   }
 
   @override
+  Future<Map<String, dynamic>> listCurrentAffairs({
+    String? category,
+    String? cursor,
+  }) async => {'items': <Object>[], 'nextCursor': null};
+
+  @override
   dynamic noSuchMethod(Invocation invocation) =>
       throw UnimplementedError('${invocation.memberName}');
 }

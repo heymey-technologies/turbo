@@ -1,0 +1,750 @@
+# SSC CGL Tier 2, Paper 2 Statistics questions, part 1: data collection and presentation, central tendency, dispersion, moments.
+# Original HeyMey questions, not copied from any previous-year paper. Shown as "practice set, not official" until verified.
+# Drafted by Ezhuthu; review by Thirutham. All data are made up for practice.
+set: fx-ssc-stats-1
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original questions written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md) against the SSC CGL 2025 notice syllabus (Tier-II Paper II Statistics) and the government sources cited in content/lessons/fx-ssc-stats-1.yaml. Not taken from any previous-year paper. In review."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-30
+  exam: ssc-cgl
+questions:
+  # ---------------------------------------------------------------------------
+  # Topic 17: Collection, Classification and Presentation of Statistical Data
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a517-4000-8000-000000000001
+    topic_id: ecafe14a-6da9-70d4-898b-ea86ba0f04e7
+    difficulty: 1
+    stem: "In which of these cases is the investigator using primary data?"
+    options:
+      - { id: a, text: "She copies district literacy rates from a census report" }
+      - { id: b, text: "She uses crop yields printed in a government yearbook" }
+      - { id: c, text: "She interviews 300 households for her own study of spending" }
+      - { id: d, text: "She takes price figures from a research journal" }
+    correct: c
+    explanation: >-
+      Primary data are collected first-hand by the investigator for the purpose in view, as in the household interviews. In the
+      other three cases the figures were gathered earlier by someone else, so for her they are secondary data. The same figures
+      can be primary for one user and secondary for another: the census figures in option a are primary for the census office
+      that collected them. The test is who collected the data, not how official the source is.
+
+  - id: 6a140000-a517-4000-8000-000000000002
+    topic_id: ecafe14a-6da9-70d4-898b-ea86ba0f04e7
+    difficulty: 2
+    stem: "Which method of data collection is least suitable when most of the informants cannot read or write?"
+    options:
+      - { id: a, text: "Mailed questionnaire" }
+      - { id: b, text: "Direct personal interview" }
+      - { id: c, text: "Schedules filled in by enumerators" }
+      - { id: d, text: "Indirect oral interview" }
+    correct: a
+    explanation: >-
+      A mailed questionnaire is read and filled in by the informants themselves, so it fails when they cannot read or write. In a
+      personal interview the investigator asks the questions aloud. In the schedule method a trained enumerator asks the
+      questions and writes the answers. In an indirect oral interview a third person who knows the facts is questioned. These
+      three do not depend on the informant's literacy.
+
+  - id: 6a140000-a517-4000-8000-000000000003
+    topic_id: ecafe14a-6da9-70d4-898b-ea86ba0f04e7
+    difficulty: 3
+    stem: "By Sturges' rule, k = 1 + 3.322 log₁₀ N, about how many classes should be used for 1,000 observations?"
+    options:
+      - { id: a, text: "8" }
+      - { id: b, text: "9" }
+      - { id: c, text: "10" }
+      - { id: d, text: "11" }
+    correct: d
+    explanation: >-
+      log₁₀ 1,000 = 3, so k = 1 + 3.322 × 3 = 1 + 9.966 = 10.966, which rounds to 11. Check with the equivalent form
+      k = 1 + log₂ N: 2¹⁰ = 1,024, so log₂ 1,000 is just under 10 and k is just under 11. Option c leaves out the 1 at the start of
+      the rule. The rule is only a guide, and a convenient class width may change the number slightly.
+
+  - id: 6a140000-a517-4000-8000-000000000004
+    topic_id: ecafe14a-6da9-70d4-898b-ea86ba0f04e7
+    difficulty: 3
+    stem: "64 observations range from 12 to 96. If seven classes of equal width are to cover this range exactly, what is the class width?"
+    options:
+      - { id: a, text: "7" }
+      - { id: b, text: "12" }
+      - { id: c, text: "13.7" }
+      - { id: d, text: "14" }
+    correct: b
+    explanation: >-
+      Class width = range ÷ number of classes = (96 − 12) ÷ 7 = 84 ÷ 7 = 12. Check: seven classes of width 12 starting at 12 end at
+      12 + 84 = 96. Option c divides the largest value, 96, by 7 and forgets to subtract the smallest. The number of observations,
+      64, is not needed for the width, though Sturges' rule applied to it also suggests about 7 classes.
+
+  - id: 6a140000-a517-4000-8000-000000000005
+    topic_id: ecafe14a-6da9-70d4-898b-ea86ba0f04e7
+    difficulty: 2
+    stem: "A distribution has the inclusive classes 20–29, 30–39, 40–49 and so on. What is the true class width?"
+    options:
+      - { id: a, text: "9" }
+      - { id: b, text: "9.5" }
+      - { id: c, text: "10" }
+      - { id: d, text: "11" }
+    correct: c
+    explanation: >-
+      There is a gap of 1 between 29 and 30. Moving each limit by half of this gap gives the boundaries 19.5–29.5, 29.5–39.5 and so
+      on, so the width is 10. Check: the difference between successive lower limits, 30 − 20, is also 10. Option a subtracts the
+      written limits, 29 − 20, but the class holds the ten whole numbers from 20 to 29. Option b moves only one of the two limits.
+
+  - id: 6a140000-a517-4000-8000-000000000006
+    topic_id: ecafe14a-6da9-70d4-898b-ea86ba0f04e7
+    difficulty: 2
+    stem: "In a statistical table, the headings of the rows are called:"
+    options:
+      - { id: a, text: "Stubs" }
+      - { id: b, text: "Captions" }
+      - { id: c, text: "Head notes" }
+      - { id: d, text: "Footnotes" }
+    correct: a
+    explanation: >-
+      The row headings, written at the left side of the table, are the stubs. Captions are the headings of the columns. A head note
+      sits below the title and usually states the unit, such as "in lakh tonnes". A footnote explains a particular entry and is
+      written below the table. The figures themselves form the body. Stubs and captions are often swapped, so link captions with
+      columns by their first letter.
+
+  - id: 6a140000-a517-4000-8000-000000000007
+    topic_id: ecafe14a-6da9-70d4-898b-ea86ba0f04e7
+    difficulty: 2
+    stem: "The 'less than' and 'more than' ogives of a distribution are drawn on the same axes. The horizontal value of the point where they cross gives the:"
+    options:
+      - { id: a, text: "Mean" }
+      - { id: b, text: "Mode" }
+      - { id: c, text: "First quartile" }
+      - { id: d, text: "Median" }
+    correct: d
+    explanation: >-
+      At the crossing point the number of values below equals the number of values above, so each is N/2. The value with half the
+      observations on each side is the median. Check: at the first quartile the "less than" curve is at N/4 and the "more than" curve
+      at 3N/4, so they are not equal there. The mode is found from a histogram, and the mean cannot be read directly from an ogive.
+
+  - id: 6a140000-a517-4000-8000-000000000008
+    topic_id: ecafe14a-6da9-70d4-898b-ea86ba0f04e7
+    difficulty: 2
+    stem: "The class 40–55 of a continuous distribution has a frequency of 36. What is its frequency density?"
+    options:
+      - { id: a, text: "0.42" }
+      - { id: b, text: "2.4" }
+      - { id: c, text: "3.6" }
+      - { id: d, text: "540" }
+    correct: b
+    explanation: >-
+      Frequency density = frequency ÷ class width = 36 ÷ (55 − 40) = 36 ÷ 15 = 2.4 per unit. Check: 2.4 × 15 = 36, the area of the
+      rectangle in a histogram. Option a divides the width by the frequency. Option c assumes a width of 10, and option d multiplies
+      in place of dividing. Densities let you compare classes of different widths.
+
+  - id: 6a140000-a517-4000-8000-000000000009
+    topic_id: ecafe14a-6da9-70d4-898b-ea86ba0f04e7
+    difficulty: 2
+    stem: "The number of workers earning less than 10, 20, 30, 40 and 50 (in hundred rupees a day) is 5, 17, 40, 52 and 60. How many workers earn 20 or more but less than 30?"
+    options:
+      - { id: a, text: "40" }
+      - { id: b, text: "12" }
+      - { id: c, text: "23" }
+      - { id: d, text: "17" }
+    correct: c
+    explanation: >-
+      The figures are cumulative. Those below 30 number 40 and those below 20 number 17, so the class 20–30 holds 40 − 17 = 23. Check:
+      the simple frequencies are 5, 12, 23, 12 and 8, which add to 60. Option a is the cumulative figure itself. Option b is the
+      frequency of 10–20 (and also of 30–40).
+
+  - id: 6a140000-a517-4000-8000-000000000010
+    topic_id: ecafe14a-6da9-70d4-898b-ea86ba0f04e7
+    difficulty: 3
+    stem: "In a survey of 500 people, 280 are men and 320 people drink tea. If 200 of the men drink tea, how many women do not drink tea?"
+    options:
+      - { id: a, text: "80" }
+      - { id: b, text: "120" }
+      - { id: c, text: "180" }
+      - { id: d, text: "100" }
+    correct: d
+    explanation: >-
+      Women number 500 − 280 = 220. Women who drink tea number 320 − 200 = 120. So 220 − 120 = 100 women do not drink tea. Check by
+      columns: non-drinkers number 500 − 320 = 180, and 280 − 200 = 80 of them are men, leaving 100 women. Option a is the men who do
+      not drink tea, option b the women who do, and option c all non-drinkers.
+
+  - id: 6a140000-a517-4000-8000-000000000011
+    topic_id: ecafe14a-6da9-70d4-898b-ea86ba0f04e7
+    difficulty: 1
+    stem: "Yearly rainfall at one station is listed for 2011 to 2020. What kind of classification is this?"
+    options:
+      - { id: a, text: "Chronological" }
+      - { id: b, text: "Geographical" }
+      - { id: c, text: "Qualitative" }
+      - { id: d, text: "By class intervals" }
+    correct: a
+    explanation: >-
+      The figures are arranged by time, one for each year, so the classification is chronological, and the result is a time series.
+      It would be geographical if the rainfall of several places were listed for one year. Qualitative classification uses an attribute
+      that cannot be measured, such as sex or literacy. Grouping the rainfall into ranges such as 800–900 mm would be classification by
+      class intervals.
+
+  - id: 6a140000-a517-4000-8000-000000000012
+    topic_id: ecafe14a-6da9-70d4-898b-ea86ba0f04e7
+    difficulty: 3
+    stem: |-
+      Consider the following statements:
+      1. Under the exclusive method, a value equal to the upper limit of a class is counted in that class.
+      2. Secondary data should be checked for their purpose, coverage and definitions before use.
+      Which of the statements given above is/are correct?
+    options:
+      - { id: a, text: "1 only" }
+      - { id: b, text: "2 only" }
+      - { id: c, text: "Both 1 and 2" }
+      - { id: d, text: "Neither 1 nor 2" }
+    correct: b
+    explanation: >-
+      Statement 1 is wrong. Under the exclusive method the upper limit is left out, so in the classes 10–20 and 20–30 the value 20 goes
+      into 20–30. Otherwise the value 20 would fit two classes. Statement 2 is correct. Secondary data were collected by someone else,
+      perhaps for another purpose or with other definitions, so their fitness must be checked first. Hence only statement 2 is correct.
+
+  # ---------------------------------------------------------------------------
+  # Topic 18: Measures of Central Tendency
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a518-4000-8000-000000000001
+    topic_id: 26c5ca43-e899-775a-8779-5e7ca7bf936b
+    difficulty: 3
+    stem: "The classes 0–10, 10–20, 20–30, 30–40 and 40–50 have frequencies 5, 8, 15, 16 and 6. What is the median?"
+    options:
+      - { id: a, text: "25" }
+      - { id: b, text: "28" }
+      - { id: c, text: "30" }
+      - { id: d, text: "31" }
+    correct: b
+    explanation: >-
+      N = 50, so N/2 = 25. The cumulative frequencies are 5, 13, 28, 44 and 50, and 25 falls in 20–30. Median = 20 + (25 − 13)/15 × 10 =
+      20 + 8 = 28. Check from above: 28 − 25 = 3 values lie between the median and 30, and 30 − 3/15 × 10 = 28. Option a is the middle
+      of the class. The modal class, 30–40, is a different class from the median class.
+
+  - id: 6a140000-a518-4000-8000-000000000002
+    topic_id: 26c5ca43-e899-775a-8779-5e7ca7bf936b
+    difficulty: 3
+    stem: "In a distribution with equal classes, the modal class 30–40 has frequency 20. The class before it has frequency 12 and the class after it 16. What is the mode?"
+    options:
+      - { id: a, text: "33.33" }
+      - { id: b, text: "35" }
+      - { id: c, text: "36.67" }
+      - { id: d, text: "38" }
+    correct: c
+    explanation: >-
+      Mode = L + (f₁ − f₀)/(2f₁ − f₀ − f₂) × h = 30 + (20 − 12)/(40 − 12 − 16) × 10 = 30 + 8/12 × 10 = 36.67. Check from the upper end:
+      40 − (20 − 16)/12 × 10 = 40 − 3.33 = 36.67. Option a uses the difference with the class after in place of the class before. The mode
+      leans towards the taller neighbour, here the class after, so it must be above 35.
+
+  - id: 6a140000-a518-4000-8000-000000000003
+    topic_id: 26c5ca43-e899-775a-8779-5e7ca7bf936b
+    difficulty: 2
+    stem: "What is the harmonic mean of 4, 8 and 16?"
+    options:
+      - { id: a, text: "48/7" }
+      - { id: b, text: "8" }
+      - { id: c, text: "28/3" }
+      - { id: d, text: "7/48" }
+    correct: a
+    explanation: >-
+      The reciprocals add to 1/4 + 1/8 + 1/16 = 7/16. HM = 3 ÷ 7/16 = 48/7, about 6.86. Check: 4, 8 and 16 have geometric mean 8 and
+      arithmetic mean 28/3, about 9.33, and the harmonic mean must be the smallest of the three. Option d is the average of the
+      reciprocals, where the final step of turning it over was missed.
+
+  - id: 6a140000-a518-4000-8000-000000000004
+    topic_id: 26c5ca43-e899-775a-8779-5e7ca7bf936b
+    difficulty: 3
+    stem: "The arithmetic mean of two positive numbers is 25 and their geometric mean is 15. What is their harmonic mean?"
+    options:
+      - { id: a, text: "20" }
+      - { id: b, text: "10" }
+      - { id: c, text: "41 2/3" }
+      - { id: d, text: "9" }
+    correct: d
+    explanation: >-
+      For two positive numbers GM² = AM × HM, so HM = 225 ÷ 25 = 9. Check with the numbers: their sum is 50 and their product 225, so
+      they are 45 and 5, and the harmonic mean is 2 × 225 ÷ 50 = 9. Option a averages 25 and 15. Option c divides 625 by 15, using the
+      relation the wrong way round. The harmonic mean can never exceed the geometric mean.
+
+  - id: 6a140000-a518-4000-8000-000000000005
+    topic_id: 26c5ca43-e899-775a-8779-5e7ca7bf936b
+    difficulty: 1
+    stem: "In a factory, 40 men have a mean daily wage of Rs 620 and 60 women have a mean daily wage of Rs 570. What is the mean daily wage of all 100 workers?"
+    options:
+      - { id: a, text: "Rs 590" }
+      - { id: b, text: "Rs 595" }
+      - { id: c, text: "Rs 600" }
+      - { id: d, text: "Rs 585" }
+    correct: a
+    explanation: >-
+      The total wage is 40 × 620 + 60 × 570 = 24,800 + 34,200 = 59,000, and dividing by 100 gives Rs 590. Check: the gap between the
+      means is 50, and the combined mean lies 40/100 of the way from 570, 570 + 20 = 590. Option b is the simple average of 620 and 570,
+      which ignores that there are more women. Option c gives the women's weight to the men.
+
+  - id: 6a140000-a518-4000-8000-000000000006
+    topic_id: 26c5ca43-e899-775a-8779-5e7ca7bf936b
+    difficulty: 1
+    stem: "A candidate scores 70, 60 and 80 in three papers with weights 2, 3 and 5. What is the weighted mean score?"
+    options:
+      - { id: a, text: "70" }
+      - { id: b, text: "71" }
+      - { id: c, text: "72" }
+      - { id: d, text: "74" }
+    correct: c
+    explanation: >-
+      Weighted mean = Σwx/Σw = (140 + 180 + 400)/(2 + 3 + 5) = 720/10 = 72. Check with deviations from 70: 2 × 0 + 3 × (−10) + 5 × 10 = 20,
+      and 70 + 20/10 = 72. Option a is the simple mean, which treats the papers as equally important. The weighted mean is higher because
+      the best score has the largest weight.
+
+  - id: 6a140000-a518-4000-8000-000000000007
+    topic_id: 26c5ca43-e899-775a-8779-5e7ca7bf936b
+    difficulty: 4
+    stem: "For a set of n observations, the sum of the deviations from 10 is 60 and the sum of the deviations from 14 is −20. What is the mean of the observations?"
+    options:
+      - { id: a, text: "12" }
+      - { id: b, text: "13" }
+      - { id: c, text: "15" }
+      - { id: d, text: "11" }
+    correct: b
+    explanation: >-
+      Σx − 10n = 60 and Σx − 14n = −20. Subtracting, 4n = 80 and n = 20. Then Σx = 60 + 200 = 260 and the mean is 260 ÷ 20 = 13. Check:
+      20 × (13 − 10) = 60 and 20 × (13 − 14) = −20. Option a is halfway between 10 and 14, but the mean lies three-quarters of the way,
+      because the first sum is three times the size of the second.
+
+  - id: 6a140000-a518-4000-8000-000000000008
+    topic_id: 26c5ca43-e899-775a-8779-5e7ca7bf936b
+    difficulty: 2
+    stem: "A frequency table has the open-ended last class '80 and above', which contains few observations. Which measure cannot be found exactly by its formula without assuming a limit for that class?"
+    options:
+      - { id: a, text: "Median" }
+      - { id: b, text: "Mode" }
+      - { id: c, text: "First quartile" }
+      - { id: d, text: "Arithmetic mean" }
+    correct: d
+    explanation: >-
+      The arithmetic mean needs the class mark of every class, and an open-ended class has no class mark. The median and the first
+      quartile depend only on the class where they fall, which is not the last class here, as it holds few observations. The mode depends
+      on the modal class and its neighbours. For this reason the median is usually preferred for open-ended tables such as income data.
+
+  - id: 6a140000-a518-4000-8000-000000000009
+    topic_id: 26c5ca43-e899-775a-8779-5e7ca7bf936b
+    difficulty: 4
+    stem: "The classes 0–20, 20–40, 40–60 and 60–80 have frequencies 10, 20, 40 and 30. What is the 40th percentile?"
+    options:
+      - { id: a, text: "45" }
+      - { id: b, text: "50" }
+      - { id: c, text: "42.5" }
+      - { id: d, text: "40" }
+    correct: a
+    explanation: >-
+      N = 100, so P₄₀ is at position 40. The cumulative frequencies are 10, 30, 70 and 100, and position 40 falls in 40–60.
+      P₄₀ = 40 + (40 − 30)/40 × 20 = 40 + 5 = 45. Check: a quarter of the 40 values in this class lie below it, and a quarter of the width
+      20 is 5. Option b is the median. Option c uses a width of 10. Option d confuses the percentile's number with its value.
+
+  - id: 6a140000-a518-4000-8000-000000000010
+    topic_id: 26c5ca43-e899-775a-8779-5e7ca7bf936b
+    difficulty: 3
+    stem: "A firm's sales grew by 25% in one year and by 80% in the next. What constant yearly rate of growth would give the same final sales?"
+    options:
+      - { id: a, text: "52.5%" }
+      - { id: b, text: "50%" }
+      - { id: c, text: "47.5%" }
+      - { id: d, text: "62.5%" }
+    correct: b
+    explanation: >-
+      Growth factors multiply, so use the geometric mean: √(1.25 × 1.80) = √2.25 = 1.5, a growth of 50% a year. Check: 100 grows to 125 and
+      then 225; at 50% a year it grows to 150 and then 225. Option a is the arithmetic mean of 25 and 80, which would give
+      100 × 1.525² = 232.6, too much. The geometric mean is the right average for rates of growth.
+
+  - id: 6a140000-a518-4000-8000-000000000011
+    topic_id: 26c5ca43-e899-775a-8779-5e7ca7bf936b
+    difficulty: 2
+    stem: "The sum of the absolute deviations of a set of observations is least when the deviations are taken from the:"
+    options:
+      - { id: a, text: "Arithmetic mean" }
+      - { id: b, text: "Mode" }
+      - { id: c, text: "Median" }
+      - { id: d, text: "Geometric mean" }
+    correct: c
+    explanation: >-
+      Absolute deviations add to the least total about the median. Check with 1, 2 and 9: about the median 2 the total is 1 + 0 + 7 = 8,
+      and about the mean 4 it is 3 + 2 + 5 = 10. The mean has a different property: the sum of squared deviations is least about it, and
+      the plain deviations from it add to zero. Read the question for the word "absolute" or "squared".
+
+  - id: 6a140000-a518-4000-8000-000000000012
+    topic_id: 26c5ca43-e899-775a-8779-5e7ca7bf936b
+    difficulty: 2
+    stem: "For a set of positive observations that are not all equal, which order of the arithmetic mean (AM), geometric mean (GM) and harmonic mean (HM) is correct?"
+    options:
+      - { id: a, text: "AM < GM < HM" }
+      - { id: b, text: "GM < HM < AM" }
+      - { id: c, text: "HM < AM < GM" }
+      - { id: d, text: "HM < GM < AM" }
+    correct: d
+    explanation: >-
+      For positive values that are not all equal, HM < GM < AM. Check with 2 and 8: AM = 5, GM = √16 = 4 and HM = 2 × 16 ÷ 10 = 3.2. The
+      three are equal only when all the values are equal. The geometric mean is always between the other two, so any option that puts it
+      at an end is wrong, which leaves only options a and d to compare.
+
+  # ---------------------------------------------------------------------------
+  # Topic 19: Measures of Dispersion
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a519-4000-8000-000000000001
+    topic_id: a45b9053-f893-7967-8304-4213aadf8375
+    difficulty: 2
+    stem: "For a distribution, Q₁ = 32 and Q₃ = 56. What is the coefficient of quartile deviation?"
+    options:
+      - { id: a, text: "3/11" }
+      - { id: b, text: "11/3" }
+      - { id: c, text: "3/22" }
+      - { id: d, text: "12" }
+    correct: a
+    explanation: >-
+      Coefficient of QD = (Q₃ − Q₁)/(Q₃ + Q₁) = 24/88 = 3/11, about 0.27. Check: the quartile deviation is 12 and the average of the
+      quartiles is 44, and 12/44 = 3/11. Option d is the quartile deviation itself, an absolute measure. Option c halves the numerator but
+      not the denominator, and option b is upside down.
+
+  - id: 6a140000-a519-4000-8000-000000000002
+    topic_id: a45b9053-f893-7967-8304-4213aadf8375
+    difficulty: 3
+    stem: "Four batters have these means and standard deviations of runs: P (50, 5), Q (80, 6), R (120, 15) and S (40, 4.8). Who is the most consistent?"
+    options:
+      - { id: a, text: "P" }
+      - { id: b, text: "Q" }
+      - { id: c, text: "R" }
+      - { id: d, text: "S" }
+    correct: b
+    explanation: >-
+      Compare coefficients of variation, SD ÷ mean × 100. P: 10%, Q: 7.5%, R: 12.5%, S: 12%. The least is Q, so Q is the most consistent.
+      Check: Q's SD is 6 on a mean of 80, less than one-tenth, while every other SD is one-tenth of the mean or more. Option d has the
+      smallest SD, but the means differ, so SDs alone cannot be compared. R has the highest mean, which is not consistency.
+
+  - id: 6a140000-a519-4000-8000-000000000003
+    topic_id: a45b9053-f893-7967-8304-4213aadf8375
+    difficulty: 5
+    stem: "One group of 20 observations has mean 10 and variance 9. Another group of 30 has mean 15 and variance 4. What is the variance of all 50 observations together?"
+    options:
+      - { id: a, text: "6" }
+      - { id: b, text: "6.5" }
+      - { id: c, text: "13" }
+      - { id: d, text: "12" }
+    correct: d
+    explanation: >-
+      Combined mean = (200 + 450)/50 = 13. The group means differ from it by −3 and 2. Variance = [20(9 + 9) + 30(4 + 4)]/50 =
+      (360 + 240)/50 = 12. Check by sums of squares: 20(9 + 100) + 30(4 + 225) = 2,180 + 6,870 = 9,050, and 9,050/50 − 169 = 181 − 169 =
+      12. Option a averages the variances and leaves out the gap between the means. Option c is the mean.
+
+  - id: 6a140000-a519-4000-8000-000000000004
+    topic_id: a45b9053-f893-7967-8304-4213aadf8375
+    difficulty: 2
+    stem: "What is the mean deviation about the mean of 3, 7, 8, 12 and 20?"
+    options:
+      - { id: a, text: "4.4" }
+      - { id: b, text: "0" }
+      - { id: c, text: "4.8" }
+      - { id: d, text: "6" }
+    correct: c
+    explanation: >-
+      The mean is 50 ÷ 5 = 10. The absolute deviations are 7, 3, 2, 2 and 10, which add to 24, and 24 ÷ 5 = 4.8. Check: the deviations below
+      the mean add to 12 and those above add to 12, as they must. Option a is the mean deviation about the median, 8 (22 ÷ 5). Option b
+      keeps the signs, and signed deviations from the mean always add to zero.
+
+  - id: 6a140000-a519-4000-8000-000000000005
+    topic_id: a45b9053-f893-7967-8304-4213aadf8375
+    difficulty: 3
+    stem: "A normal distribution has a standard deviation of 15. Its quartile deviation is approximately:"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "12" }
+      - { id: c, text: "15" }
+      - { id: d, text: "22.5" }
+    correct: a
+    explanation: >-
+      In a normal distribution the quartiles lie 0.6745 SD from the mean, so the quartile deviation is about 2/3 of the SD:
+      2/3 × 15 = 10. Check: 0.6745 × 15 = 10.1. Option b is the mean deviation, about 4/5 of the SD. Option d multiplies by 3/2 instead of
+      2/3. The middle half of the values is close to the centre, so the QD must be smaller than the SD.
+
+  - id: 6a140000-a519-4000-8000-000000000006
+    topic_id: a45b9053-f893-7967-8304-4213aadf8375
+    difficulty: 2
+    stem: "Ten observations have a mean of 6, and the sum of their squares is 450. What is their standard deviation?"
+    options:
+      - { id: a, text: "9" }
+      - { id: b, text: "3" }
+      - { id: c, text: "6.7" }
+      - { id: d, text: "39" }
+    correct: b
+    explanation: >-
+      Variance = Σx²/n − mean² = 450/10 − 36 = 45 − 36 = 9, so the SD is 3. Check: Σ(x − 6)² = 450 − 10 × 36 = 90, and 90/10 = 9. Option a
+      stops at the variance. Option c takes the root of 45 without subtracting the square of the mean. Option d subtracts the mean itself
+      in place of its square.
+
+  - id: 6a140000-a519-4000-8000-000000000007
+    topic_id: a45b9053-f893-7967-8304-4213aadf8375
+    difficulty: 5
+    stem: "Twenty observations have mean 10 and standard deviation 2. Later it is found that one value, 8, should have been 12. What is the correct variance?"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "4.2" }
+      - { id: c, text: "8" }
+      - { id: d, text: "3.96" }
+    correct: d
+    explanation: >-
+      Σx = 200 becomes 204, so the mean is 10.2. Σx² = 20(4 + 100) = 2,080 becomes 2,080 − 64 + 144 = 2,160. The variance is 2,160/20 − 10.2²
+      = 108 − 104.04 = 3.96. Check: about 10, both 8 and 12 have squared deviation 4, so the mean square about 10 stays 4, and
+      4 − 0.2² = 3.96. Option a stops there and forgets that the mean has moved. Option c subtracts the old mean's square from 108.
+
+  - id: 6a140000-a519-4000-8000-000000000008
+    topic_id: a45b9053-f893-7967-8304-4213aadf8375
+    difficulty: 3
+    stem: "If u = (x − 50)/5 and the standard deviation of u is 2.4, what is the standard deviation of x?"
+    options:
+      - { id: a, text: "2.4" }
+      - { id: b, text: "62" }
+      - { id: c, text: "12" }
+      - { id: d, text: "0.48" }
+    correct: c
+    explanation: >-
+      Turning the relation round, x = 50 + 5u. The SD is not affected by adding 50 and is multiplied by 5, so it is 5 × 2.4 = 12. Check:
+      if u changes by 1, x changes by 5, so the spread of x is five times that of u. Option b adds the 50, which shifts all values
+      without changing the spread. Option d divides by 5, which would take us from x to u.
+
+  - id: 6a140000-a519-4000-8000-000000000009
+    topic_id: a45b9053-f893-7967-8304-4213aadf8375
+    difficulty: 2
+    stem: "The root mean square deviation of a set of values is least when the deviations are measured from the:"
+    options:
+      - { id: a, text: "Mean" }
+      - { id: b, text: "Median" }
+      - { id: c, text: "Mode" }
+      - { id: d, text: "Smallest value" }
+    correct: a
+    explanation: >-
+      The mean square deviation from any value A is variance + (mean − A)². The second part is zero only when A is the mean, so the least
+      value is the variance, and its root is the standard deviation. Check with 1, 2 and 9: squares about the mean 4 add to
+      9 + 4 + 25 = 38, and about the median 2 they add to 1 + 0 + 49 = 50. The median gives the least sum of absolute deviations.
+
+  - id: 6a140000-a519-4000-8000-000000000010
+    topic_id: a45b9053-f893-7967-8304-4213aadf8375
+    difficulty: 2
+    stem: "What is the standard deviation of the two values 37 and 61?"
+    options:
+      - { id: a, text: "24" }
+      - { id: b, text: "12" }
+      - { id: c, text: "49" }
+      - { id: d, text: "144" }
+    correct: b
+    explanation: >-
+      The mean is 49 and each value is 12 away from it. The variance is (144 + 144)/2 = 144 and the SD is 12. Check with the short rule: for
+      two values the SD is half their difference, 24 ÷ 2 = 12. Option a is the range, option c is the mean and option d is the variance.
+
+  - id: 6a140000-a519-4000-8000-000000000011
+    topic_id: a45b9053-f893-7967-8304-4213aadf8375
+    difficulty: 2
+    stem: "Which measure is suitable for comparing the variability of the heights of students (in cm) with that of their weights (in kg)?"
+    options:
+      - { id: a, text: "Variance" }
+      - { id: b, text: "Standard deviation" }
+      - { id: c, text: "Mean deviation" }
+      - { id: d, text: "Coefficient of variation" }
+    correct: d
+    explanation: >-
+      Heights and weights have different units, so a measure without a unit is needed. The coefficient of variation is SD ÷ mean × 100, a
+      pure number. The standard deviation and mean deviation would be in centimetres for one set and kilograms for the other, and the
+      variance in squared units, so they cannot be compared. The same measure is used when units agree but the means are very different.
+
+  - id: 6a140000-a519-4000-8000-000000000012
+    topic_id: a45b9053-f893-7967-8304-4213aadf8375
+    difficulty: 4
+    stem: "The mean of the squared deviations of some values from 25 is 52, and their variance is 16. If their mean is more than 25, what is it?"
+    options:
+      - { id: a, text: "29" }
+      - { id: b, text: "61" }
+      - { id: c, text: "31" }
+      - { id: d, text: "36" }
+    correct: c
+    explanation: >-
+      Mean square deviation from A = variance + (mean − A)². So 52 = 16 + (mean − 25)², which gives (mean − 25)² = 36 and mean = 25 + 6 = 31.
+      Check: 16 + (31 − 25)² = 16 + 36 = 52. Option b adds 36 to 25 without taking the square root. Option a adds the SD, 4, to 25, which has
+      no connection with the mean.
+
+  # ---------------------------------------------------------------------------
+  # Topic 20: Moments, Skewness and Kurtosis
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a520-4000-8000-000000000001
+    topic_id: e8b011a3-1cd4-7b34-8d1c-b8ce2632548f
+    difficulty: 2
+    stem: "The first two moments of a distribution about the value 5 are 2 and 20. What is its variance?"
+    options:
+      - { id: a, text: "20" }
+      - { id: b, text: "16" }
+      - { id: c, text: "18" }
+      - { id: d, text: "24" }
+    correct: b
+    explanation: >-
+      Variance is the second central moment: μ₂ = μ′₂ − (μ′₁)² = 20 − 4 = 16. Check through the origin: the mean is 5 + 2 = 7, and
+      E(x²) = 20 + 2 × 5 × 7 − 25 = 65, so the variance is 65 − 49 = 16. Option a treats the raw moment as the variance, which is right only
+      when the moment is taken about the mean. Option c subtracts 2 in place of 2².
+
+  - id: 6a140000-a520-4000-8000-000000000002
+    topic_id: e8b011a3-1cd4-7b34-8d1c-b8ce2632548f
+    difficulty: 4
+    stem: "The first three moments of a distribution about a value A are 2, 20 and 40. What is the third central moment?"
+    options:
+      - { id: a, text: "−80" }
+      - { id: b, text: "64" }
+      - { id: c, text: "−96" }
+      - { id: d, text: "−64" }
+    correct: d
+    explanation: >-
+      μ₃ = μ′₃ − 3μ′₂μ′₁ + 2(μ′₁)³ = 40 − 3 × 20 × 2 + 2 × 8 = 40 − 120 + 16 = −64. Check by expanding the cube of (d − 2), where d is the
+      deviation from A: E(d³) − 6E(d²) + 12E(d) − 8 = 40 − 120 + 24 − 8 = −64. Option a leaves out the last term, and option c subtracts it.
+      The negative value shows a longer tail on the left.
+
+  - id: 6a140000-a520-4000-8000-000000000003
+    topic_id: e8b011a3-1cd4-7b34-8d1c-b8ce2632548f
+    difficulty: 2
+    stem: "For a distribution the second and fourth central moments are 4 and 48. In terms of kurtosis the distribution is:"
+    options:
+      - { id: a, text: "Mesokurtic" }
+      - { id: b, text: "Leptokurtic" }
+      - { id: c, text: "Platykurtic" }
+      - { id: d, text: "Positively skewed" }
+    correct: a
+    explanation: >-
+      β₂ = μ₄/μ₂² = 48/16 = 3, the value for a normal curve, so the distribution is mesokurtic. Check: γ₂ = β₂ − 3 = 0. A value above 3 is
+      leptokurtic and below 3 is platykurtic. A common slip is 48/4 = 12, which forgets to square the second moment and wrongly suggests
+      option b. Option d describes skewness, which needs the third moment.
+
+  - id: 6a140000-a520-4000-8000-000000000004
+    topic_id: e8b011a3-1cd4-7b34-8d1c-b8ce2632548f
+    difficulty: 4
+    stem: "A distribution has μ₂ = 9 and μ₃ = −13.5. What is the moment coefficient of skewness γ₁?"
+    options:
+      - { id: a, text: "0.25" }
+      - { id: b, text: "0.5" }
+      - { id: c, text: "−0.5" }
+      - { id: d, text: "−1.5" }
+    correct: c
+    explanation: >-
+      γ₁ = μ₃/μ₂^(3/2) = −13.5/27 = −0.5, since 9^(3/2) = 3³ = 27. Check: β₁ = μ₃²/μ₂³ = 182.25/729 = 0.25, and its square root is 0.5, with
+      the sign of μ₃ attached. Option a is β₁, which cannot show direction. Option b loses the sign, and option d divides by 9 in place
+      of 27.
+
+  - id: 6a140000-a520-4000-8000-000000000005
+    topic_id: e8b011a3-1cd4-7b34-8d1c-b8ce2632548f
+    difficulty: 1
+    stem: "A distribution has mean 45, mode 39 and standard deviation 12. What is Karl Pearson's coefficient of skewness?"
+    options:
+      - { id: a, text: "−0.5" }
+      - { id: b, text: "0.5" }
+      - { id: c, text: "1.5" }
+      - { id: d, text: "2" }
+    correct: b
+    explanation: >-
+      Coefficient = (mean − mode)/SD = (45 − 39)/12 = 0.5. The mean is larger than the mode, so the skewness is positive, with the longer tail
+      on the right. Check: 39 + 0.5 × 12 = 45. Option a subtracts in the wrong order. Option c multiplies by 3, which belongs to the form that
+      uses the median. Option d divides 12 by 6.
+
+  - id: 6a140000-a520-4000-8000-000000000006
+    topic_id: e8b011a3-1cd4-7b34-8d1c-b8ce2632548f
+    difficulty: 2
+    stem: "The mean of a distribution is 50, the median is 52 and the standard deviation is 10. Using the median form, what is Karl Pearson's coefficient of skewness?"
+    options:
+      - { id: a, text: "0.6" }
+      - { id: b, text: "−0.2" }
+      - { id: c, text: "0.2" }
+      - { id: d, text: "−0.6" }
+    correct: d
+    explanation: >-
+      When the mode is not known, coefficient = 3(mean − median)/SD = 3 × (50 − 52)/10 = −0.6. Check with the empirical mode:
+      3 × 52 − 2 × 50 = 56, and (50 − 56)/10 = −0.6. Option b forgets the 3. Options a and c have the wrong sign: the mean is below the median,
+      so the longer tail is on the left and the skewness is negative.
+
+  - id: 6a140000-a520-4000-8000-000000000007
+    topic_id: e8b011a3-1cd4-7b34-8d1c-b8ce2632548f
+    difficulty: 2
+    stem: "For a distribution Q₁ = 20, median = 26 and Q₃ = 40. What is Bowley's coefficient of skewness?"
+    options:
+      - { id: a, text: "0.4" }
+      - { id: b, text: "0.2" }
+      - { id: c, text: "−0.4" }
+      - { id: d, text: "0.13" }
+    correct: a
+    explanation: >-
+      Bowley's coefficient = (Q₃ + Q₁ − 2 × median)/(Q₃ − Q₁) = (60 − 52)/20 = 0.4. Check with the two halves: Q₃ − median = 14 and median − Q₁
+      = 6, and (14 − 6)/(14 + 6) = 0.4. The upper part is longer, so the skewness is positive, which rules out option c. Option d divides by
+      Q₃ + Q₁ in place of the difference.
+
+  - id: 6a140000-a520-4000-8000-000000000008
+    topic_id: e8b011a3-1cd4-7b34-8d1c-b8ce2632548f
+    difficulty: 2
+    stem: "In a positively skewed distribution with a single peak, the usual order of the averages is:"
+    options:
+      - { id: a, text: "Mean < median < mode" }
+      - { id: b, text: "Median < mean < mode" }
+      - { id: c, text: "Mode < median < mean" }
+      - { id: d, text: "Mean = median = mode" }
+    correct: c
+    explanation: >-
+      Positive skewness means a longer tail on the right. The large values in the tail pull the mean most, the median less and the mode not
+      at all, so mode < median < mean. Incomes are a familiar example: a few very high incomes raise the mean above the median. Option a is
+      the order for negative skewness, and option d is for a symmetrical curve.
+
+  - id: 6a140000-a520-4000-8000-000000000009
+    topic_id: e8b011a3-1cd4-7b34-8d1c-b8ce2632548f
+    difficulty: 3
+    stem: "Which central moment is zero for every symmetrical distribution, but is not always zero for other distributions?"
+    options:
+      - { id: a, text: "The second" }
+      - { id: b, text: "The third" }
+      - { id: c, text: "The fourth" }
+      - { id: d, text: "The first" }
+    correct: b
+    explanation: >-
+      In a symmetrical distribution every deviation d is matched by −d, and their odd powers cancel, so all odd central moments are zero. The
+      third is the one that qualifies here. The first central moment is zero for every distribution, symmetrical or not. The second and fourth
+      use even powers, which are never negative, so they are positive unless all values are equal. Check with 1, 2, 3: (−1)³ + 0 + 1³ = 0.
+
+  - id: 6a140000-a520-4000-8000-000000000010
+    topic_id: e8b011a3-1cd4-7b34-8d1c-b8ce2632548f
+    difficulty: 3
+    stem: "The third central moment of x is 5. What is the third central moment of y = 2x + 3?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "10" }
+      - { id: c, text: "43" }
+      - { id: d, text: "40" }
+    correct: d
+    explanation: >-
+      y − ȳ = 2(x − x̄), because the 3 cancels. Cubing, the third central moment is multiplied by 2³ = 8, giving 8 × 5 = 40. Check with x = 0,
+      0, 3: the mean is 1 and μ₃ = (−1 − 1 + 8)/3 = 2; y = 3, 3, 9 has mean 5 and μ₃ = (−8 − 8 + 64)/3 = 16, which is 8 times 2. Option b
+      multiplies by 2 only, and option c adds the 3.
+
+  - id: 6a140000-a520-4000-8000-000000000011
+    topic_id: e8b011a3-1cd4-7b34-8d1c-b8ce2632548f
+    difficulty: 2
+    stem: "A distribution has β₂ = 2.4. Which description is correct?"
+    options:
+      - { id: a, text: "Platykurtic, with γ₂ = −0.6" }
+      - { id: b, text: "Leptokurtic, with γ₂ = −0.6" }
+      - { id: c, text: "Platykurtic, with γ₂ = 5.4" }
+      - { id: d, text: "Mesokurtic, with γ₂ = 0.6" }
+    correct: a
+    explanation: >-
+      γ₂ = β₂ − 3 = 2.4 − 3 = −0.6. A β₂ below 3 means the curve is flatter than the normal curve, which is called platykurtic. Leptokurtic
+      needs β₂ above 3, and mesokurtic needs exactly 3. Option c adds 3 in place of subtracting. A memory aid: platy- means flat, as in
+      plateau, and lepto- means slender, for a narrow peak.
+
+  - id: 6a140000-a520-4000-8000-000000000012
+    topic_id: e8b011a3-1cd4-7b34-8d1c-b8ce2632548f
+    difficulty: 4
+    stem: "The variance computed from a grouped table with class width 3 is 20.75. What is the variance after Sheppard's correction?"
+    options:
+      - { id: a, text: "21.5" }
+      - { id: b, text: "18.5" }
+      - { id: c, text: "20" }
+      - { id: d, text: "20.5" }
+    correct: c
+    explanation: >-
+      Sheppard's correction subtracts h²/12 from the second central moment: 20.75 − 9/12 = 20.75 − 0.75 = 20. Check: 20 + 0.75 = 20.75. Option a
+      adds the correction. Option b subtracts h²/4, and option d subtracts h/12, forgetting to square the width. Placing all values of a class at
+      its mark tends to make the variance slightly too large for bell-shaped data, so the correction lowers it.

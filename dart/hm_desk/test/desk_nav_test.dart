@@ -7,12 +7,17 @@ import 'package:material_ui/material_ui.dart';
 /// What each role must open. Written from the work each role does, not from the code, so a drift fails here.
 /// Every role also opens Home and Notifications.
 const _expected = <String, Set<DeskSection>>{
-  'CREATOR': {DeskSection.studio, DeskSection.questionBank},
+  'CREATOR': {
+    DeskSection.studio,
+    DeskSection.questionBank,
+    DeskSection.currentAffairs,
+  },
   'REVIEWER': {
     DeskSection.review,
     DeskSection.corrections,
     DeskSection.paperQuestions,
     DeskSection.questionBank,
+    DeskSection.currentAffairs,
   },
   'PUBLISHER': <DeskSection>{},
   'SUPPORT_AGENT': {

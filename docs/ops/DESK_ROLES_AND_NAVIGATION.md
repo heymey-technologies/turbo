@@ -39,6 +39,7 @@ Every role also opens **Home** and **Notifications**.
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Content and papers | Studio | . | | | | | | | |
 | Content and papers | Questions | . | . | | | | . | | |
+| Content and papers | Current affairs | . | . | | | | | | |
 | Content and papers | Tracks | | | | | | . | | |
 | Content and papers | Question papers | | | | | | . | | |
 | Content and papers | Paper sources | | | | | | . | | |
@@ -80,6 +81,8 @@ rule must change first (see "Mismatches"), then one line in `DeskSection.flags`.
 | Write a lesson or question | Content editor | Studio, then Submit for review |
 | Question paper checking (compare an extracted past-paper question with the official PDF and key) | Reviewer, Ops | Review and quality, Paper questions |
 | Check a lesson or question before learners see it | Reviewer | Review and quality, Review |
+| Write a current affairs card from an official page | Content editor, Reviewer | Content and papers, Current affairs |
+| Publish or withdraw a current affairs card | Reviewer | Content and papers, Current affairs |
 | Handle "Report a mistake" from learners | Reviewer | Review and quality, Correction log |
 | Load papers, fix paper placement, run the paper sources | Ops | Content and papers |
 | Check a syllabus and publish held topics | Ops | Tracks, Content coverage |

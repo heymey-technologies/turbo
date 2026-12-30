@@ -1,8 +1,11 @@
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hm_core/hm_core.dart';
 import 'package:hm_design/hm_design.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../alerts/application/push_registration.dart';
 import '../../common/feedback.dart';
 import '../../common/ports.dart';
 import '../application/data_export_files.dart';
@@ -56,6 +59,7 @@ class _StudyReminderTileState extends ConsumerState<StudyReminderTile> {
         );
         return;
       }
+      unawaited(ref.read(pushRegistrarProvider).registerIfAvailable());
       final m =
           minute ??
           ref.read(engageMemoryProvider).value?.reminderMinute ??

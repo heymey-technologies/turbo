@@ -1,0 +1,473 @@
+review_status: in_review
+source_citation: "HeyMey original lesson (in review). Written from the official NTA UGC NET syllabus for Linguistics, subject code 31 (ugcnet.nta.ac.in)."
+lessons:
+  - topic_id: 0a4685a4-d3b3-7777-818b-1a51224d0c53
+    title: "Language and linguistics"
+    reading_minutes: 4
+    body: |
+      # Language and linguistics
+
+      Linguistics is the scientific study of language. It describes how language is built, how it is used and how it changes. This opening unit supplies the pairs of terms that all later units assume.
+
+      ## Paired concepts
+
+      | Pair | Difference | Linked with |
+      |---|---|---|
+      | Langue and parole | Shared system and individual use | Saussure |
+      | Signifier and signified | Sound image and concept, two sides of the sign | Saussure |
+      | Synchronic and diachronic | One state of a language and its change over time | Saussure |
+      | Syntagmatic and paradigmatic | Relations in sequence and relations of choice | Saussure |
+      | Competence and performance | Tacit knowledge and actual use | Chomsky |
+      | Descriptive and prescriptive | What speakers do and what they are told to do | General |
+
+      Saussure died in 1913. His students compiled *Course in General Linguistics* from lecture notes, and it was published in 1916.
+
+      ## Design features of human language
+      Charles Hockett listed features that help to compare human language with animal communication.
+
+      - Arbitrariness: there is usually no natural link between form and meaning. Sound-imitating words are a partial exception.
+      - Displacement: we can speak of what is absent in time or place.
+      - Productivity: we can make and understand new sentences.
+      - Duality of patterning: meaningless sounds combine into meaningful units, which combine into larger ones.
+      - Cultural transmission: a particular language is learnt from others.
+      - Discreteness: sounds are perceived as separate units.
+
+      ## Schools and views
+      - American structuralism, led by Leonard Bloomfield (*Language*, 1933), described languages from observed data.
+      - The Prague School (Trubetzkoy, Jakobson) studied function and opposition in sound systems.
+      - The generative approach (Chomsky) aims at the rules behind a speaker's competence.
+      - M. A. K. Halliday's functional view sees language as a resource for making meaning.
+      - The Sapir-Whorf hypothesis says language influences thought. The strong form claims that it determines thought, the weak form that it only influences it. The weak form has more support.
+
+      ## Worked example
+      In "She drinks tea", the words stand in a syntagmatic relation: subject, verb, object in order. In the last slot you could put *milk*, *coffee* or *water*. Those form a paradigmatic set. If a speaker says "She drink, sorry, drinks tea", the slip belongs to performance. Her correction shows that her competence is intact.
+
+      ## Common traps
+      - Performance includes slips. It is not evidence that competence is missing.
+      - Syntagmatic is the horizontal axis, paradigmatic the vertical axis.
+      - Descriptive does not mean "anything goes". It records the patterns that speakers follow.
+      - Speech comes before writing, both in history and in childhood.
+
+      ## Exam tip
+      Learn the pairs as opposites. Options often give the right definition for the wrong member.
+
+  - topic_id: 2a8dd30e-c2d1-76d4-8fc5-cc956e036ba9
+    title: "Phonetics and phonology"
+    reading_minutes: 4
+    body: |
+      # Phonetics and phonology
+
+      Phonetics studies speech sounds as physical events. Phonology studies how a language organises them into a system.
+
+      ## Phonetics
+      - Its branches are articulatory (production), acoustic (sound waves) and auditory (hearing).
+      - A consonant is described by voicing, place and manner. The sound /p/ is a voiceless bilabial stop and /b/ is its voiced partner.
+      - A vowel is described by tongue height, tongue backness and lip rounding.
+      - For nasal sounds the velum is lowered, so air passes through the nose.
+      - The International Phonetic Alphabet gives standard symbols for transcription.
+
+      | Place | Articulators | Example |
+      |---|---|---|
+      | Bilabial | Both lips | p, b, m |
+      | Labiodental | Lower lip and upper teeth | f, v |
+      | Alveolar | Tongue tip and ridge | t, d, n, s in English |
+      | Retroflex | Curled tongue tip and the roof behind the ridge | Tamil and Hindi retroflex stops |
+      | Velar | Back of tongue and velum | k, g |
+
+      ## Phonology
+      - A phoneme is the smallest unit of sound that distinguishes meaning. It is written in slashes. Allophones are its variants and are written in square brackets.
+      - Minimal pairs, such as *pin* and *bin*, prove contrast. They must differ in one sound in the same position.
+      - Allophones are usually in complementary distribution. In English, the aspirated p occurs in *pin* and the unaspirated p in *spin*, and no word is distinguished by the difference. In Hindi, aspiration distinguishes words (*pal* "moment", *phal* "fruit"), so the two are phonemes.
+      - Processes include assimilation (a sound becomes more like its neighbour, as in *input* said with m), dissimilation, deletion, insertion and metathesis (sounds change places).
+      - A syllable has an onset, a nucleus and a coda. The nucleus is obligatory.
+      - Distinctive features, used by Chomsky and Halle in *The Sound Pattern of English* (1968), break phonemes into properties such as voice and nasal.
+      - Suprasegmentals are stress, tone, intonation and length.
+
+      ## Worked example
+      In an invented language you find [ada], [aga], [ta], [ka], [atta]. The voiced d and g occur only singly between vowels, and t and k occur elsewhere. The two sets never appear in the same environment, and the sounds are similar, so they are allophones. Write the rule: a single voiceless stop becomes voiced between vowels. The phonemes are /t/ and /k/.
+
+      ## Common traps
+      - Phonemes are about contrast in one language. The same two sounds can be phonemes in Hindi and allophones in English.
+      - *Ship* and *sheep* are a minimal pair in sound, whatever the spelling suggests.
+      - Complementary distribution alone is not enough. The sounds must also be phonetically similar.
+      - Free variation means either sound may occur with no change in meaning.
+
+      ## Exam tip
+      For data problems, list what comes before and after each sound. The rule usually shows itself.
+
+  - topic_id: 22c46b8d-a960-7b8a-82f9-6bbe7eb95fc1
+    title: "Morphology"
+    reading_minutes: 4
+    body: |
+      # Morphology
+
+      Morphology studies the internal structure of words. Its basic unit is the morpheme, the smallest unit that carries meaning or grammatical function.
+
+      ## Morphemes
+      - Free morphemes stand alone (*book*). Bound morphemes do not (*-ness*, *re-*, *-ed*).
+      - A root is the core. A stem is what an affix attaches to. Affixes include prefixes, suffixes, infixes (inside the root) and circumfixes (around it).
+      - Allomorphs are variants of one morpheme. The English plural is /s/ in *cats*, /z/ in *dogs* and /iz/ in *buses*, chosen by the last sound of the noun.
+      - A zero morph is a morpheme with no audible form, as in plural *sheep*.
+      - Suppletion uses an unrelated form, as in *go* and *went*, or *good* and *better*.
+      - A cranberry morpheme occurs in only one word and has no clear meaning of its own.
+
+      ## Inflection and derivation
+
+      | Point | Inflection | Derivation |
+      |---|---|---|
+      | Result | Another form of the same word | A new word |
+      | Word class | Does not change | May change |
+      | Order | Outside derivational suffixes in English | Closer to the root |
+      | Example | dog, dogs | happy, happiness |
+
+      ## Word formation
+      Compounding (*blackboard*), blending (*brunch*), clipping (*lab*), acronym (*NASA*), back-formation (*edit* from *editor*), conversion (*to bottle*), reduplication and borrowing.
+
+      ## Language types
+
+      | Type | How words are built | Examples |
+      |---|---|---|
+      | Isolating | Little or no affixation | Vietnamese, Mandarin (largely) |
+      | Agglutinative | String of affixes, each with one clear meaning | Tamil, Turkish |
+      | Fusional | One affix carries several meanings | Latin, Sanskrit |
+      | Polysynthetic | A whole clause may form one word | Several native languages of North America |
+
+      ## Worked example
+      Break up *unhappinesses*: un + happy + ness + es. That is four morphemes. *Happy* is free. *Un-* is a derivational prefix and *-ness* a derivational suffix that turns an adjective into a noun. *-es* is inflectional and comes last. The structure is ((un + happy) + ness) + es, because *un-* here attaches to adjectives, so it joins *happy* before *-ness* does.
+
+      ## Common traps
+      - Morpheme and syllable are different units. *Cats* has one syllable and two morphemes. *Water* has two syllables and one morpheme.
+      - Derivation need not change word class. *Unhappy* is still an adjective.
+      - The *-er* in *teacher* is derivational, the *-er* in *taller* inflectional.
+      - Choose the plural allomorph by sound, not by spelling.
+
+      ## Exam tip
+      To count morphemes, remove one affix at a time and check that what remains is a real base.
+
+  - topic_id: 3d1d2ceb-48e0-7f5a-87b6-d0a1bccf49fd
+    title: "Syntax"
+    reading_minutes: 4
+    body: |
+      # Syntax
+
+      Syntax studies how words combine into phrases and sentences. Its main insight is that sentences have hierarchical structure, not only linear order.
+
+      ## Constituents
+      A constituent is a word or group of words that behaves as a unit. Four tests help:
+
+      1. Substitution: replace it with a pro-form (*the old man* becomes *he*).
+      2. Movement: it can move as a block.
+      3. Question: it can answer a question alone.
+      4. Coordination: it can join with a like phrase.
+
+      Every phrase has a head that gives it its category. The noun heads a noun phrase, the verb a verb phrase.
+
+      ## Core ideas of generative grammar
+      - Chomsky's *Syntactic Structures* (1957) launched the approach. *Aspects of the Theory of Syntax* (1965) developed deep and surface structure.
+      - A phrase structure rule such as S → NP VP means "S is rewritten as NP followed by VP".
+      - Transformations map deep structure to surface structure, as in forming passives and questions.
+      - Recursion places a structure inside another of the same kind, so there is no longest sentence.
+      - X-bar theory gives every phrase the same plan: a head (X), its complement (sister of the head), and a specifier (daughter of the full phrase).
+      - *Lectures on Government and Binding* (1981) works with principles and parameters. One parameter is headedness: English puts the verb before its object, while Hindi and Tamil put it after.
+      - *The Minimalist Program* (1995) seeks the simplest set of operations, chiefly Merge.
+
+      ## Binding principles in brief
+
+      | Type | Rule | Example |
+      |---|---|---|
+      | Anaphor (*herself*) | Must have its antecedent within its local domain | Mary saw herself |
+      | Pronoun (*her*) | Must not have its antecedent within that domain | Mary saw her (someone else) |
+      | Name | Must be free everywhere | She saw Mary (not the same person) |
+
+      ## Worked example
+      "I saw the man with a telescope" has two structures. In one, *with a telescope* is inside the verb phrase and tells how I saw. In the other, it is inside the noun phrase and tells which man. Test: replace *the man with a telescope* by *him*. "I saw him" keeps only the second reading, because the phrase was one constituent. "I saw him with a telescope" goes with the first. The words are the same, so the ambiguity is structural, not lexical.
+
+      ## Common traps
+      - Deep structure is a level of syntax. It is not simply the meaning.
+      - A complement is selected by the head, an adjunct is optional extra information.
+      - "Colorless green ideas sleep furiously" is grammatical though meaningless. It shows that grammaticality is separate from meaningfulness.
+      - Lexical ambiguity comes from a word (*bank*), structural ambiguity from the tree.
+
+      ## Exam tip
+      Draw the tree, even roughly. Most constituency options fail as soon as you see that the words do not share one node.
+
+  - topic_id: 8e81ca99-65e3-7b97-8a14-dbc4d088a853
+    title: "Semantics and pragmatics"
+    reading_minutes: 4
+    body: |
+      # Semantics and pragmatics
+
+      Semantics studies meaning that belongs to words and sentences. Pragmatics studies meaning in context: what a speaker means by using them.
+
+      ## Sense relations
+
+      | Relation | Meaning | Example |
+      |---|---|---|
+      | Synonymy | Same or nearly the same meaning | big, large |
+      | Gradable antonymy | Opposites on a scale | hot, cold |
+      | Complementary antonymy | One excludes the other | alive, dead |
+      | Converseness | Same relation from two sides | buy, sell |
+      | Hyponymy | A kind of | rose, flower |
+      | Meronymy | A part of | wheel, car |
+      | Polysemy | One word, related meanings | head of a person, of a department |
+      | Homonymy | Same form, unrelated meanings | bank (river), bank (money) |
+
+      ## Sentence meaning
+      - Entailment: if A is true, B must be true. "Ravi killed the snake" entails "the snake died".
+      - Presupposition: what is taken for granted. "Ravi stopped smoking" presupposes that he used to smoke. It survives negation.
+      - Compositionality, linked with Frege: the meaning of the whole depends on the parts and how they are combined.
+      - Sense is meaning within the language. Reference is the link to the world.
+
+      ## Pragmatics
+      - Grice's Cooperative Principle has four maxims: quantity, quality, relation, manner. A conversational implicature is worked out when a speaker openly flouts or carefully observes them. It can be cancelled.
+      - Austin distinguishes locutionary (saying), illocutionary (doing in saying, such as promising) and perlocutionary (the effect on the hearer) acts.
+      - Searle's classes are assertives, directives, commissives, expressives and declarations.
+      - Deixis covers words whose reference depends on the context: person (*I*), place (*here*), time (*now*).
+      - Brown and Levinson explain politeness through positive and negative face.
+
+      ## Worked example
+      A: "Did all the students pass?" B: "Some of them did." B's sentence is true even if all passed, so "not all passed" is not entailed. Yet A infers it, because B would have said "all" if that were true. This is an implicature from the maxim of quantity. Test: B can add "in fact, all of them did" without contradiction. An implicature can be cancelled and an entailment cannot.
+
+      ## Common traps
+      - The same words can carry different illocutionary force. "It is cold in here" may be a statement or a request.
+      - Negation test: presupposition survives, entailment does not.
+      - Polysemous senses are related, homonyms are not.
+      - *Buy* and *sell* are converses, not gradable opposites.
+
+      ## Exam tip
+      Try to cancel the inference. If it goes away quietly, it is an implicature.
+
+  - topic_id: ce72a283-bf13-78e2-89fc-a292d79e3d7a
+    title: "Historical linguistics"
+    reading_minutes: 4
+    body: |
+      # Historical linguistics
+
+      Historical linguistics studies how languages change and how they are related. Its great tool is the comparative method.
+
+      ## Key figures
+
+      | Name | Contribution |
+      |---|---|
+      | William Jones | In Calcutta in 1786, noted that Sanskrit, Greek and Latin seem to share a common source |
+      | Jacob Grimm | Regular consonant shift from Proto-Indo-European to Germanic |
+      | Karl Verner | Explained a set of exceptions to Grimm's Law through the position of the older accent |
+      | August Schleicher | Family-tree (Stammbaum) model |
+      | Johannes Schmidt | Wave model, in which changes spread across neighbouring areas |
+      | Neogrammarians | Sound laws work without exception. Apparent exceptions come from analogy or borrowing |
+
+      ## Grimm's Law in short
+      - Voiceless stops p, t, k became f, th, h: Latin *pater*, *tres*, *cornu* beside English *father*, *three*, *horn*.
+      - Voiced stops b, d, g became p, t, k: Latin *duo*, *genu* beside English *two*, *knee*.
+      - Voiced aspirates bh, dh, gh became b, d, g: Sanskrit *bhratar* beside English *brother*.
+
+      ## The comparative method
+      1. Collect likely cognates from basic vocabulary.
+      2. Set up regular sound correspondences.
+      3. Remove borrowings and chance resemblances.
+      4. Reconstruct the proto-form, marked with an asterisk.
+      5. State the changes in each daughter language.
+
+      Internal reconstruction uses alternations inside one language instead of comparing several.
+
+      ## Types of change
+      - Sound: assimilation, loss, metathesis (*bird* from Old English *bridd*), merger and split.
+      - Meaning: narrowing (*meat*, once food in general), broadening, amelioration (*nice*, once foolish), pejoration.
+      - Grammar: analogy, and grammaticalisation, where a full word becomes a grammatical marker.
+      - Borrowing brings in words and sometimes sounds and structures.
+
+      ## Worked example
+      Compare Latin *pes, pedis* with English *foot*. Initial p matches f, and d matches t. Both follow Grimm's Law, so the pair is a true cognate set. Now take Latin *pedal-* and English *pedal*. Here p has stayed p and d has stayed d, so the shift has not applied. The word must have entered English after the shift, by borrowing. Regular correspondence, not similarity, is the test of relationship.
+
+      ## Common traps
+      - Cognates need not look alike. Look-alikes may be loans or accidents.
+      - A proto-language is a reconstruction and has no direct records.
+      - Schleicher gives the tree, Schmidt the wave.
+      - Grimm's Law concerns Germanic. It is not a rule for all of Indo-European.
+
+      ## Exam tip
+      In a data question, check at least two words for the same correspondence before you call it regular.
+
+  - topic_id: 1072b591-63a9-722d-88bc-eb925fabec66
+    title: "Sociolinguistics"
+    reading_minutes: 4
+    body: |
+      # Sociolinguistics
+
+      Sociolinguistics studies how language varies with region, class, age, gender and situation, and how societies manage more than one language.
+
+      ## Varieties
+      - A dialect is a variety linked to a region or social group. It differs in vocabulary, grammar and pronunciation. An accent differs in pronunciation only.
+      - Register is variation by use. Halliday describes it through field (topic), tenor (relationship) and mode (channel).
+      - An idiolect is the speech of one person. An isogloss is a line on a map that marks the limit of a feature.
+      - A speech community shares norms about how language is used and judged.
+
+      ## Contact
+      - A pidgin is a simplified contact language with no native speakers. When children acquire it as a first language and it expands, it becomes a creole.
+      - A lingua franca is a common language among people with different mother tongues.
+      - Code-switching alternates languages within a conversation. Many writers use code-mixing for mixing inside a clause.
+      - Diglossia (Charles Ferguson, 1959) is a stable situation with a High variety for formal use and a Low variety for daily life. Tamil is a well-known case. Joshua Fishman extended the term to unrelated languages.
+
+      ## Studies and planning
+
+      | Name | Contribution |
+      |---|---|
+      | William Labov | Post-vocalic /r/ in New York department stores, linked with social class |
+      | Peter Trudgill | Class and gender variation in Norwich |
+      | Dell Hymes | Ethnography of communication, SPEAKING model |
+      | John Gumperz | Interactional sociolinguistics, code-switching |
+      | Basil Bernstein | Restricted and elaborated codes |
+      | Einar Haugen | Language planning: selection, codification, implementation, elaboration |
+
+      Status planning decides the role of a language, for example as an official language. Corpus planning changes its form: script, spelling, terms, standard grammar. Acquisition planning concerns teaching.
+
+      ## Worked example
+      Labov asked staff in three stores for an item he knew was on the fourth floor, then pretended not to hear, so that each person said "fourth floor" twice. The store with the highest prestige had the most r, and the lowest had the least. On the second, careful answer, r increased, most of all in the middle store. Two conclusions follow: r was a prestige marker, and speakers shift toward it when they pay attention to speech.
+
+      ## Common traps
+      - No dialect is a broken form of a language. The standard is itself a dialect with social power.
+      - Pidgins have no native speakers, creoles do.
+      - Diglossia is a feature of a society, bilingualism of a person.
+      - Making a script is corpus planning. Declaring an official language is status planning.
+
+      ## Exam tip
+      Ask whether variation depends on who speaks (dialect) or on the occasion (register).
+
+  - topic_id: 286ddbca-e73b-7df9-870f-b9d6375f3b08
+    title: "Areal typology and South Asian language families"
+    reading_minutes: 4
+    body: |
+      # Areal typology and South Asian language families
+
+      Languages can be alike for three reasons: common descent, contact, or general tendencies found everywhere. South Asia is a classic case of the second.
+
+      ## Families
+
+      | Family | Examples | Notes |
+      |---|---|---|
+      | Indo-Aryan (a branch of Indo-European) | Hindi, Bengali, Marathi, Odia, Punjabi, Assamese | Largest group by speakers. Passed through Old, Middle and New Indo-Aryan |
+      | Dravidian | Tamil, Telugu, Kannada, Malayalam, Tulu, Gondi, Kurukh, Brahui | Brahui is spoken mainly in Balochistan |
+      | Austroasiatic | Santali, Mundari, Ho (Munda branch), Khasi, Nicobarese | Khasi and Nicobarese are not Munda |
+      | Tibeto-Burman | Manipuri (Meitei), Bodo, Ao, Mizo | Spoken along the Himalaya and in the North-East |
+
+      Smaller groups include the Andamanese languages and Tai languages such as Khamti. George Grierson directed the *Linguistic Survey of India*.
+
+      ## India as a linguistic area
+      M. B. Emeneau's paper "India as a Linguistic Area" (1956) argued that languages of different families here share traits through long contact. Colin Masica mapped such features in *Defining a Linguistic Area: South Asia* (1976). Features often listed are:
+
+      - retroflex consonants
+      - subject-object-verb order, with postpositions
+      - echo words, such as Hindi *chai-wai*, "tea and the like"
+      - conjunctive participles, "having eaten, he left"
+      - dative subjects, as in Hindi *mujhe bhukh hai*, literally "to me hunger is"
+      - compound verbs and morphological causatives
+      - expressives and reduplication
+
+      ## Typology
+      Joseph Greenberg (1963) linked word order with other features. SOV languages tend to have postpositions, and VO languages prepositions. These are tendencies of the "if P, then Q" type, called implicational universals.
+
+      ## Worked example
+      Tamil and Hindi both place the verb last, use postpositions and have retroflex sounds. Is this proof of a common ancestor? Compare basic words: Tamil *kan* and Hindi *ankh* (eye), Tamil *irandu* and Hindi *do* (two). There are no regular correspondences, so descent is ruled out as far as evidence goes. The shared features are structural and spread across neighbours. The explanation is convergence in a linguistic area.
+
+      ## Common traps
+      - Santali is Munda, within Austroasiatic. It is not Dravidian.
+      - Manipuri is Tibeto-Burman although it has long used the Bengali script as well as Meetei Mayek.
+      - Brahui is Dravidian despite its location.
+      - Khasi has verb-medial order, so "all South Asian languages are SOV" is false.
+
+      ## Exam tip
+      Learn one unexpected member for each family: Brahui, Khasi, Meitei. Questions favour the unexpected.
+
+  - topic_id: fe05b947-c2ca-79a0-8f50-1dcf8dfd61c6
+    title: "Interdisciplinary and applied linguistics I"
+    reading_minutes: 4
+    body: |
+      # Interdisciplinary and applied linguistics I
+
+      This unit covers language in the mind and brain, how children and adults learn language, and how that knowledge helps teaching.
+
+      ## Language and the brain
+      - Language is mainly controlled by the left hemisphere in most people.
+
+      | Condition | Site | Signs |
+      |---|---|---|
+      | Broca's aphasia | Left frontal lobe | Slow, effortful speech with few function words. Comprehension relatively good |
+      | Wernicke's aphasia | Left temporal lobe | Fluent speech with little sense. Poor comprehension |
+      | Conduction aphasia | Link between the two | Repetition is badly affected |
+
+      Aphasia is a language disorder caused by brain damage, often after a stroke. It is not a loss of intelligence.
+
+      ## First language acquisition
+      - Stages are cooing, babbling, one-word, two-word, and telegraphic speech, in which function words are missing.
+      - Overgeneralisation applies a regular rule too widely, as in *goed*. It shows that the child is learning rules and not only copying.
+      - B. F. Skinner's *Verbal Behavior* (1957) explained language through reinforcement. Chomsky's review of 1959 argued that the input is too poor to explain what children know.
+      - Eric Lenneberg (1967) proposed the critical period: language is acquired most easily before puberty.
+
+      ## Second language learning
+
+      | Idea | Name | Point |
+      |---|---|---|
+      | Contrastive analysis | Robert Lado | Compare L1 and L2 to predict difficulty |
+      | Error analysis | S. Pit Corder | Errors reveal the learner's system. Mistakes are slips |
+      | Interlanguage | Larry Selinker (1972) | The learner's own developing system. Fossilisation is a feature that stops developing |
+      | Input hypothesis | Stephen Krashen | Comprehensible input at i+1 |
+
+      Transfer is positive when the first language helps and negative (interference) when it leads to error.
+
+      ## Worked example
+      A Hindi speaker writes: "He go to school daily" and "She told that she is busy". The first drops the -s, which learners from many first languages do, and children too. It is developmental. The second follows the Hindi pattern with *ki*, where the listener need not be named, so it is transfer. Contrastive analysis predicts only the second kind. This is why error analysis became necessary.
+
+      ## Common traps
+      - Broca is production, Wernicke comprehension.
+      - An error is systematic, a mistake is a slip that the learner can correct.
+      - *Goed* may appear after the child has already used *went*. This is progress, not decline.
+      - Lenneberg's claim is about ease and completeness. Adults can still learn languages.
+
+      ## Exam tip
+      From a patient's speech sample, check two things: is it fluent, and does it make sense?
+
+  - topic_id: 8efa175c-0ee8-71ed-874c-e4b80943bc44
+    title: "Interdisciplinary and applied linguistics II"
+    reading_minutes: 4
+    body: |
+      # Interdisciplinary and applied linguistics II
+
+      Five fields share this unit: translation, lexicography, computational linguistics, stylistics, and language in the media. Each applies linguistic knowledge to texts.
+
+      ## Translation
+      - The source language is translated from, the target language is translated into.
+      - Roman Jakobson named three kinds: intralingual (rewording), interlingual (translation proper) and intersemiotic (from words to another sign system, such as a novel to a film).
+      - Eugene Nida contrasted formal equivalence, close to the source form, with dynamic equivalence, which seeks the same effect on the reader.
+      - J. C. Catford distinguished level shifts and category shifts. Lawrence Venuti contrasted domestication with foreignisation.
+
+      ## Lexicography
+      - It is the art and science of making dictionaries. An entry has a headword (lemma), pronunciation, word class, senses, examples and sometimes etymology.
+      - Dictionaries may be monolingual, bilingual, learner's, historical or specialised. A thesaurus groups words by meaning.
+
+      ## Computational linguistics
+
+      | Term | Meaning |
+      |---|---|
+      | Corpus | A large, organised collection of real language data |
+      | Concordance | Every occurrence of a word with its context |
+      | Tokenisation | Splitting text into words or sub-words |
+      | Tagging | Marking each token with its word class |
+      | Lemmatisation | Reducing forms to the dictionary form (*went* to *go*) |
+      | Parsing | Working out the syntactic structure |
+      | Machine translation | Rule-based, statistical and neural systems |
+
+      ## Stylistics and media
+      - Stylistics studies the linguistic choices that give a text its style. Foregrounding makes language stand out, by deviation (breaking a norm) or parallelism (extra regularity).
+      - Media language is studied for headlines, choice of verbs, active or passive voice, and who is named as the actor.
+
+      ## Worked example
+      Count the tokens and types in "the cat saw the dog and the dog ran". There are nine tokens. The types are the, cat, saw, dog, and, ran, which makes six. The type-token ratio is 6 / 9 = 0.67. A concordance for *dog* gives two lines: "saw the **dog** and the" and "and the **dog** ran". A lemmatiser would list *saw* under *see* and *ran* under *run*. Now compare two headlines: "Police shoot protester" and "Protester shot". The second removes the actor, and this is a choice worth noting in media analysis.
+
+      ## Common traps
+      - A corpus is the data, a concordance is a display drawn from it.
+      - Stemming cuts endings by rule, lemmatisation returns a real dictionary form.
+      - Dynamic equivalence is not free rewriting. The message must stay the same.
+      - Foregrounding can come from repetition as well as from rule-breaking.
+
+      ## Exam tip
+      Attach each term to its field first. *Headword* belongs to lexicography, *token* to computing, *foregrounding* to stylistics.
