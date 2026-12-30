@@ -98,7 +98,7 @@ void main() {
               signedIn
                   ? StoredTokens(
                       accessToken: 'a',
-                      refreshToken: 'r-0123456789012345678',
+                      refreshToken: 'r-aaaaaaaaaaaaaaaaaaa',
                       accessTokenExpiresAt: DateTime.utc(2099),
                     )
                   : null,

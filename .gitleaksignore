@@ -5,3 +5,6 @@
 
 # Fake refresh token in a unit test fixture, not a secret.
 9669b5f42f3cd494700f5be414b647f917c14a7e:dart/hm_features/test/user_scope_test.dart:generic-api-key:45
+
+# Fake refresh token in a unit test fixture, not a secret (made plainer afterwards).
+a41bb8ced01fb2d5f5a1a54f1460a35721ae1aef:apps/mobile/test/push_host_test.dart:generic-api-key:101
