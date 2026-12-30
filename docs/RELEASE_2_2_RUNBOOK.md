@@ -2,7 +2,7 @@
 
 What the founder runs, in order, to put release 2.2 (the `r22: integrate social, pricing, avatars, desk, guidance` PR) on staging and then production. Run everything on **staging first**, smoke test, then repeat on production.
 
-Rules that apply to every step: take a fresh backup before a production run (`docs/runbooks/restore.md`), and run the SQL files in the Supabase SQL editor from the staging project before production. Every file is idempotent, so a second run changes nothing, except the two risky steps noted below.
+Rules that apply to every step: run the SQL files in the Supabase SQL editor from the staging project before production. Every file is idempotent, so a second run changes nothing, except the two risky steps noted below.
 
 ## 0. Before you start
 

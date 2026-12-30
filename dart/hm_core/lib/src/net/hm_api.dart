@@ -130,10 +130,18 @@ class MeInfo {
 /// The user's exams (contract `UserExams`); `main` is null until onboarding saved it.
 @immutable
 class MyExams {
-  const MyExams({this.mainCode, this.mainName, this.otherCodes = const []});
+  const MyExams({
+    this.mainCode,
+    this.mainName,
+    this.otherCodes = const [],
+    this.pausedNames = const [],
+  });
   final String? mainCode;
   final String? mainName;
   final List<String> otherCodes;
+
+  /// Names of chosen exams that are not offered right now, the main one first.
+  final List<String> pausedNames;
 }
 
 /// Contract `DeskTotpEnrollResponse`.
@@ -1473,6 +1481,10 @@ class HmApi {
       otherCodes: [
         for (final o in asJsonList(json['others']))
           if (o['code'] is String) o['code'] as String,
+      ],
+      pausedNames: [
+        for (final e in asJsonList(json['paused']))
+          if (e['name'] is String) e['name'] as String,
       ],
     );
   }

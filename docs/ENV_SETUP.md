@@ -110,7 +110,6 @@ fingerprint or face.
 - **Debug builds**: `keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android`.
   Add it only for staging.
 
-<!-- Merged from r24/backup -->
 # Environment setup
 
 Secrets live only in Vercel, Supabase and GitHub settings. Never commit them and never paste them into chat or docs.
@@ -130,11 +129,6 @@ Local development runs `pnpm dev` against the staging Supabase project. Free tie
 - Passkeys (WebAuthn, via `credential_manager` in the app) and Continue with Google.
 - Email: Brevo from `notifications@heymey.app` (300/day), then Gmail SMTP `heymeyapp@gmail.com` (500/day), then
   other providers when those quotas run out. SPF, DKIM and DMARC on heymey.app. Never SMS.
-
-## Backups (GitHub Actions secrets)
-
-`PRIMARY_DIRECT_URL`, `BACKUP_DIRECT_URL` (both session pooler URLs), and optionally `R2_ACCOUNT_ID`,
-`R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BACKUP_BUCKET`. Details: `docs/BACKUP.md`.
 
 ## Papers pipeline
 

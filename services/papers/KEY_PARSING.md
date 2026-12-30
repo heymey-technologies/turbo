@@ -94,11 +94,8 @@ Idempotent: job keys carry `PARSER_VERSION` (`app/keyparse.py`), so a second cal
 Bump `PARSER_VERSION` after changing the reading or pairing rules and call it once. `force=true` adds today's date to
 the keys to re-run anyway. Only drafts still `pending` get answers; reviewed drafts are not touched.
 
-Trigger: run it once after deploying this change, with `curl -X POST -H "x-heymey-papers-secret: $SECRET"
-"$URL/internal/jobs/rekey"`, then let the usual tick (pg_cron every 10 minutes, or the daily Action) work the queue.
-To make it automatic, add one line before the tick loop in `.github/workflows/papers-daily.yml` (owned outside this
-service, not changed here): `curl -fsS --max-time 60 -X POST -H "x-heymey-papers-secret: $SECRET" "$URL/internal/jobs/rekey"`.
-It is cheap and does nothing when nothing is stuck. A Desk button only needs to call the same route with the service secret.
+Trigger: the route `POST /internal/jobs/rekey` of the web service, which is not deployed now (D-2026-12-29-04). The Desk button needs that
+service too.
 
 Check with `GET /internal/pipeline/status` (job and file counts) or the `PaperFile` flags above.
 

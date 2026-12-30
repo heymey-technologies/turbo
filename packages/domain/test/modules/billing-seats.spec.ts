@@ -26,6 +26,8 @@ function setup() {
     markFailed: async () => {},
     pendingBefore: async () => [],
     markRefunded: async () => true,
+    markRefundedUnpaid: async () => false,
+    extendEntitlement: async () => {},
     purchasesOf: async (u) => purchases.filter((p) => p.userId === u),
     entitlementsOf: async (u) => ents.filter((e) => e.userId === u),
     addEntitlement: async (e) => void ents.push({ ...e, revokedAt: null }),

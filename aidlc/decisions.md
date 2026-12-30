@@ -466,3 +466,24 @@ Recorded by: Claude (feat/remove-expo-onboarding).
   Supabase Storage.
 Decided by: founder (2026-12-29, move, focus and free plan). The method is Claude's proposal; running the SQL is the founder's step.
 Recorded by: Claude (fix/repo-cutover-and-egress).
+
+- D-2026-12-29-02. Only six exams are offered: TNPSC Group 4, Group 2, Group 2A, CA Foundation, CS Executive and TN TET. All others are
+  hidden, also for learners who chose them; those learners see which exams are ready and that more will come. This replaces "exams that
+  learners already use stay visible" in D-2026-12-29-01. "Delete" is done as hide (`Exam.status = draft`), so nothing is lost. The backup
+  project, its GitHub jobs and the restore guides are removed; HeyMey runs on the production project alone. Risk accepted: Supabase Free
+  has no backups, so data that is deleted or damaged cannot be restored.
+Decided by: founder (2026-12-29, "we dont need backup we can go with prod alone" and "delete other exams, only focus on priority exams").
+Recorded by: Claude (feat/priority-exams-only).
+
+- D-2026-12-29-03. The offered exams change to: TNPSC Group 4, Group 2, Group 2A, Group 1, TN TET, SSC CGL, RRB NTPC, TN TRB BT Assistant,
+  TN TRB PG Assistant, UPSC CSE and UGC NET (ten entries on the founder's list, 11 exam codes). This replaces the exam list in
+  D-2026-12-29-02. CA Foundation and CS Executive are now hidden with the rest. Hidden still means `Exam.status = draft`, nothing deleted.
+Decided by: founder (2026-12-29, "only this 10 will be in our app, in future we can add other exam").
+Recorded by: Claude (feat/priority-exams-only).
+
+- D-2026-12-29-04. No daily papers job and no papers service on Render (its free limit ran out). Past papers are fetched by hand on the
+  founder's computer, once per file, kept there, shrunk and uploaded to Cloudinary. GitHub runs only `exam-news`, 4 or 5 times a month:
+  official notice pages of the offered exams, no PDFs. UPSC and railway sites cannot be read automatically, so their news is added in Desk.
+  The Supabase Storage copy of papers is removed from the code.
+Decided by: founder (2026-12-29, "stop downloading pdf", "monthly only 4 or 5 times", "make the script work in my local machine").
+Recorded by: Claude (feat/priority-exams-only).

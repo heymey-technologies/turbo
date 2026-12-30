@@ -9,7 +9,6 @@ Consumers: `GET /v1/content/packs` (`ContentPack.url`, `sha256`, `tier`) and the
 |---|---|---|
 | `heymey-content` (production) | **custom domain `cdn.heymey.app`, `packs/free/` only** (see below) | content packs |
 | `heymey-content-staging` | no public access (r2.dev off) | synthetic packs only |
-| `heymey-backups` | never | age-encrypted nightly `pg_dump` (infra/backup/pg-dump-r2.sh), lifecycle 35 days |
 
 Local dev keeps SeaweedFS on `:4583` (compose.dev.yml) with the same layout; only `S3_ENDPOINT` changes.
 

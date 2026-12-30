@@ -12,7 +12,7 @@ export interface TopicRow {
   level?: "basics" | "core" | "advanced" | "practice";
   subject: { code: string; name: string; order: number };
   examCodes: string[];
-  /** BOLT-0012: TopicExamTag.priority per exam code (2 = critical, Final Stretch §17.3). Absent = 0. */
+  /** BOLT-0012: TopicExamTag.priority per exam code (2 = critical, Final Stretch §17.3). Absent = 0. A list for one exam carries that exam's only. */
   priorities?: Record<string, number>;
 }
 

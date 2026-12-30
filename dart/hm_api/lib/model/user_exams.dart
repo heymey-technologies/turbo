@@ -15,30 +15,36 @@ class UserExams {
   UserExams({
     required this.main,
     this.others = const [],
+    this.paused = const [],
   });
 
   UserExamsMain? main;
 
   List<ExamSummary> others;
 
+  List<ExamSummary> paused;
+
   @override
   bool operator ==(Object other) => identical(this, other) || other is UserExams &&
     other.main == main &&
-    _deepEquality.equals(other.others, others);
+    _deepEquality.equals(other.others, others) &&
+    _deepEquality.equals(other.paused, paused);
 
   @override
   int get hashCode =>
     // ignore: unnecessary_parenthesis
     (main.hashCode) +
-    (others.hashCode);
+    (others.hashCode) +
+    (paused.hashCode);
 
   @override
-  String toString() => 'UserExams[main=$main, others=$others]';
+  String toString() => 'UserExams[main=$main, others=$others, paused=$paused]';
 
   Map<String, dynamic> toJson() {
     final json = <String, dynamic>{};
       json[r'main'] = this.main;
       json[r'others'] = this.others;
+      json[r'paused'] = this.paused;
     return json;
   }
 
@@ -58,12 +64,14 @@ class UserExams {
           assert(json.containsKey(key), 'Required key "UserExams[$key]" is missing from JSON.');
         });
         assert(json[r'others'] != null, 'Required key "UserExams[others]" has a null value in JSON.');
+        assert(json[r'paused'] != null, 'Required key "UserExams[paused]" has a null value in JSON.');
         return true;
       }());
 
       return UserExams(
         main: UserExamsMain.fromJson(json[r'main']),
         others: ExamSummary.listFromJson(json[r'others']),
+        paused: ExamSummary.listFromJson(json[r'paused']),
       );
     }
     return null;
@@ -113,6 +121,7 @@ class UserExams {
   static const requiredKeys = <String>{
     'main',
     'others',
+    'paused',
   };
 }
 

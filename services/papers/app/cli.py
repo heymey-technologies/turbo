@@ -11,6 +11,11 @@
   status                       queue, file and draft counts (needs DATABASE_URL)
   daily [--exams a,b] [--budget-minutes N] [--trigger T]
                                one bounded daily run: revive, queue crawls, work the queue, log the run, notify Desk
+  news [--dry-run]             read the official notice pages of the offered exams and send new notices to HeyMey. No PDF, database or
+                               Cloudinary (needs HEYMEY_API_URL, PAPERS_SERVICE_SECRET). Runs about once a week in GitHub Actions
+  local [--exams a,b] [--library DIR] [--budget-minutes N]
+                               past papers, run by hand on your own computer: every file is downloaded once, kept in the library
+                               folder, shrunk and uploaded (settings from services/papers/.env; see README)
   coverage [--markdown]        which official source feeds each catalogue exam, or why none can
   cleanup-drafts [--exam E] [--limit N] [--seconds S] [--dry-run]
                                model repair of OCR garble in pending drafts (needs DATABASE_URL, OPENROUTER_API_KEY, AI_MODEL_PRIMARY)
@@ -23,6 +28,7 @@
 from __future__ import annotations
 
 import argparse
+import io
 import json
 import sys
 from pathlib import Path
@@ -154,6 +160,71 @@ def cmd_daily(a: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_news(a: argparse.Namespace) -> int:
+    from datetime import date
+
+    from . import news, storage
+
+    problems: list[str] = []
+    found, read = news.collect(PoliteSession(set(news.HOSTS)), problems.append, date.today())
+    items = [n.as_item() for n in found]
+    out: dict = {"pagesRead": read, "pages": len(news.PAGES), "notices": len(items), "problems": problems}
+    if a.dry_run:
+        print(json.dumps({**out, "items": items}, indent=2, ensure_ascii=False))
+        return 0
+    created = published = 0
+    for i in range(0, len(items), 100):
+        res = storage.report_notices(items[i : i + 100])
+        created += int(res.get("created", 0))
+        published += int(res.get("published", 0))
+        problems += [f"the API refused {link}" for link in res.get("refused") or []]
+    print(json.dumps({**out, "new": created, "publishedAsAlerts": published}))
+    return 0 if read else 1  # no page answered: the job is broken, not "no news"
+
+
+def _load_env(path: Path) -> None:
+    """KEY=value lines of a git-ignored file. A value already set in the shell wins."""
+    import os
+
+    if not path.exists():
+        return
+    for line in path.read_text(encoding="utf-8-sig").splitlines():
+        name, eq, value = line.strip().partition("=")
+        if eq and name and not name.startswith("#"):
+            os.environ.setdefault(name.strip(), value.strip().strip("\"'"))
+
+
+def cmd_local(a: argparse.Namespace) -> int:
+    import os
+
+    from . import coverage, daily
+    from .library import Library
+
+    here = Path(__file__).resolve().parents[1]
+    _load_env(here / ".env")
+    missing = [n for n in ("DATABASE_URL", "CLOUDINARY_URL", "HEYMEY_API_URL", "PAPERS_SERVICE_SECRET") if not os.environ.get(n)]
+    if missing:
+        print(f"Not set: {', '.join(missing)}. Add them to {here / '.env'} (see README, 'Past papers on your own computer').", file=sys.stderr)
+        return 2
+    os.environ.setdefault("PAPERS_MAX_PDF_MB", "80")
+    if os.name == "nt":  # the Windows installer does not put Tesseract on PATH
+        os.environ["PATH"] += os.pathsep + str(Path(os.environ.get("ProgramFiles", "C:/Program Files")) / "Tesseract-OCR")
+    if not ocr.available():
+        print("Tesseract is not installed: scanned papers are saved and uploaded, but their questions are not read.", file=sys.stderr)
+    exams = [e.strip() for e in (a.exams or "").split(",") if e.strip()] or list(coverage.OFFERED)
+    env = _with_env()
+    try:
+        lib = Library(Path(a.library), env.upload_pdf, env.fetch_stored)
+        env.upload_pdf, env.fetch_stored, env.saved, env.watch = lib.upload_pdf, lib.fetch_stored, lib.saved, None
+        chosen = daily.select_sources([s.name for s in env.store.sources(True)], exams)
+        reopened = env.store.reopen_downloads(chosen)
+        out = daily.run_daily(env, trigger="cli", exams=exams, budget_seconds=a.budget_minutes * 60)
+    finally:
+        env.store.close()
+    print(json.dumps({**out, "reopenedDownloads": reopened, "library": str(Path(a.library).resolve())}))
+    return 0
+
+
 def cmd_watch(a: argparse.Namespace) -> int:
     from datetime import datetime, timezone
 
@@ -226,6 +297,9 @@ def cmd_coverage(a: argparse.Namespace) -> int:
 
 
 def main(argv: list[str] | None = None) -> int:
+    for stream in (sys.stdout, sys.stderr):  # a Windows console is not UTF-8 by default and stops at the first Tamil letter
+        if isinstance(stream, io.TextIOWrapper):
+            stream.reconfigure(encoding="utf-8")
     p = argparse.ArgumentParser(prog="python -m app.cli", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("sources").set_defaults(fn=cmd_sources)
@@ -256,6 +330,14 @@ def main(argv: list[str] | None = None) -> int:
     dl.add_argument("--budget-minutes", type=float, default=300)
     dl.add_argument("--trigger", default="cli", choices=["schedule", "workflow_dispatch", "desk", "cli"])
     dl.set_defaults(fn=cmd_daily)
+    n = sub.add_parser("news")
+    n.add_argument("--dry-run", action="store_true")
+    n.set_defaults(fn=cmd_news)
+    lo = sub.add_parser("local")
+    lo.add_argument("--exams", default="")
+    lo.add_argument("--library", default=str(Path(__file__).resolve().parents[1] / "library"))
+    lo.add_argument("--budget-minutes", type=float, default=120)
+    lo.set_defaults(fn=cmd_local)
     w = sub.add_parser("watch")
     w.add_argument("--dry-run", action="store_true")
     w.add_argument("--only", default="")

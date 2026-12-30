@@ -7,8 +7,8 @@ are shown.
 
 ```
 registry (PaperSource table)
-   |  pg_cron: papersvc-enqueue-crawls (every 6 h)        papersvc-tick (every 10 min, evenings IST)
-   v                                                            |
+   |  started by hand on the founder's computer: python -m app.cli local
+   v
 crawl --> download --> ocr (scans only, 4 pages per job) --> parse --> map
  pages      SHA-256       Tesseract eng+tam+hin               questions    key answers, duplicates,
  -> PDF     dedupe,       one page at a time                  as drafts    topic (high confidence only)
@@ -71,34 +71,44 @@ CI does the same with a Postgres service container and real Tesseract. The test 
 papers, a two-column paper, scanned image-only papers). The HTML in `tests/fixtures/` is hand-written in the shape of the
 official listing pages; it is not a download of a live page.
 
-## Deploy on Render
+## Past papers on your own computer (D-2026-12-29-04)
 
-The service is a Docker web service (`render.yaml`, `Dockerfile`) because OCR needs system packages:
-`tesseract-ocr`, `tesseract-ocr-eng`, `tesseract-ocr-tam`, `tesseract-ocr-hin` and `poppler-utils`.
+There is no hosted service and no timetable. Run this when new papers are wanted:
 
-1. Render, New, Blueprint, pick this repository. Render reads `services/papers/render.yaml`.
-2. In the service's Environment tab set these (names only, values never go in git):
+```
+cd services/papers
+pip install -r requirements.txt
+python -m app.cli local                                # the 11 offered exams
+python -m app.cli local --exams ssc-cgl,ugc-net        # only these
+```
 
-   | Name | Purpose |
+Once, before the first run:
+
+1. Install Tesseract, which reads scanned papers: `winget install UB-Mannheim.TesseractOCR`, and tick Tamil and Hindi under
+   "Additional language data" in the installer. Without it scans are stored, but their questions are not read.
+2. Create `services/papers/.env` (git-ignored, never commit it) with four lines:
+
+   | Name | Value |
    | --- | --- |
-   | `DATABASE_URL` | Supabase **transaction pooler** (port 6543) of the staging or production project. |
-   | `JOBS_SECRET` | The same value as the `jobs_secret` Vault secret and the API's `JOBS_SECRET` (32 characters or more). pg_cron signs its calls with it. |
-   | `PAPERS_SERVICE_SECRET` | Shared with the API (Desk's "Fetch new papers" and the API's file and question intake). |
-   | `CLOUDINARY_URL` | Stores PDFs (raw) and figure crops (WebP). |
-   | `HEYMEY_API_URL` | Preset to `https://api.heymey.app`; use the staging URL on staging. |
+   | `DATABASE_URL` | Supabase transaction pooler address (port 6543) |
+   | `CLOUDINARY_URL` | From the Cloudinary dashboard |
+   | `HEYMEY_API_URL` | `https://api.heymey.app` |
+   | `PAPERS_SERVICE_SECRET` | The same value as on the API in Vercel |
 
-   Optional tuning, all preset sensibly: `PAPERS_OCR_LANGS` (default `eng+tam+hin`), `PAPERS_OCR_DPI` (200),
-   `PAPERS_TICK_SECONDS` (420), `PAPERS_PAGES_PER_CRAWL_JOB` (40), `PAPERS_OCR_PAGES_PER_JOB` (4),
-   `PAPERS_MAX_PAGES_PER_FILE` (150), `PAPERS_MAX_PDF_MB` (40), `PAPERS_MAX_NEW_PER_RUN` (150 downloads queued per crawl),
-   `PAPERS_MAX_DOWNLOADS_PER_SOURCE_TICK` (8), `PAPERS_INCLUDE_OTHER` (false: papers of exams not in the catalogue are skipped).
-3. The tables, registry seed and schedules are part of the ordered SQL in `infra/supabase/sql` (see its README). Before
-   the cron part works: `select vault.create_secret('https://<the Render host>', 'papers_service_url');` (it reuses `jobs_secret`).
-4. In the API's Vercel settings, `PAPERS_SERVICE_SECRET` and `PAPERS_SERVICE_URL` stay as before.
-5. Check: `select kind, state, count(*) from "PaperJob" group by 1, 2;` or `GET /internal/pipeline/status` with either secret.
+How it stays small (`app/library.py`):
 
-The free instance sleeps. pg_cron wakes it (the first call takes up to a minute), `tick` answers at once and works for
-`PAPERS_TICK_SECONDS` in the background. The schedule keeps to roughly 19:30 to 03:20 IST so OCR never competes with
-learners. If OCR runs are killed for memory, move `plan` to `starter` (512 MB is tight for 200 dpi pages).
+- **Downloaded once.** Originals are kept in `services/papers/library/` as `<sha256>.pdf`, and `urls.txt` remembers which address gave
+  which file. A file that is already there, or already in the database, is never downloaded again. Back this folder up yourself.
+- **Read from disk.** OCR and parsing use the original on this computer, so Cloudinary sends nothing back.
+- **Shrunk before upload.** Scans become compressed page images (150 dpi, lower only if the file is still over Cloudinary's free limit of
+  10 MB). A PDF with real text is uploaded unchanged unless it is over the limit.
+- **Safe to stop.** The queue is in Postgres, so the next run carries on. Downloads that gave up earlier are tried again.
+
+A PDF first uploaded by an older version is not in the library yet; it is read once from Cloudinary if a later step needs it.
+
+The web service (`app/main.py`, `Dockerfile`) still works and is tested, but is not deployed: the free Render plan ran out.
+Optional tuning for both: `PAPERS_OCR_LANGS` (default `eng+tam+hin`), `PAPERS_OCR_DPI` (200), `PAPERS_MAX_PDF_MB` (80 in local runs, else
+40), `PAPERS_MAX_NEW_PER_RUN` (150 downloads queued per crawl), `PAPERS_INCLUDE_OTHER` (false: papers of exams not in the catalogue are skipped).
 
 ### Endpoints
 
@@ -199,19 +209,18 @@ reproduced before they are shown to learners. Until then the service only stores
 drafts; `papers.publish_figures` stays off. Each body's terms of use are not machine-checked here: the crawler checks
 robots.txt, which is not the same thing as permission to republish.
 
-## Notices, exam dates and syllabus links (r21)
+## Exam news
 
-Each legacy run also reads the seed pages of every official source and reports notifications, exam-date or calendar pages
-and syllabus PDFs to `POST /v1/internal/papers/notices`. They arrive in Desk, Exam changes, as pending items; a person
-approves or rejects each one. Nothing reaches learners before that.
+`.github/workflows/exam-news.yml` runs `python -m app.cli news` on the 1st, 8th, 15th, 22nd and 29th at 07:00 IST. It reads four official
+pages (TNPSC, TRB, UGC NET, SSC), keeps recent notices of the offered exams and sends them to `POST /v1/internal/papers/notices`, which drops the ones it
+already has. No PDF, database or Cloudinary. A notice with dates may be published as an Exam Alert (`exam_alerts.auto_publish`); the others wait in
+Desk, Exam changes. UPSC and the railway boards cannot be read automatically, so staff add those in Desk. Try it with `news --dry-run`, which sends nothing.
 
-## Daily automation (r24)
+## The daily command and auto-check (r24)
 
-`.github/workflows/papers-daily.yml` runs `python -m app.cli daily` on the Actions runner at 03:00 IST (21:30 UTC): dead jobs from earlier days are revived (once a day, for two weeks), one crawl per enabled source is queued (date-keyed, so a second run the same day queues nothing), the queue is worked for up to 300 minutes, a `PaperRun` row is written and one Desk notification goes to reviewers. Manual runs take an exam filter. A `render` mode wakes the Render service instead.
+`python -m app.cli daily` is the engine under `local`: it queues one crawl per enabled source (date-keyed, so a second run the same day queues nothing), works the queue within its budget, writes a `PaperRun` row and sends one Desk notification to reviewers.
 
 **Auto-check** (`app/autocheck.py`, sql 022): after mapping, each pending draft is `auto_checked` only if the answer came from an official key and is an option, it has 4 or 5 non-empty options, no OCR damage, a picture when the stem mentions a figure, no duplicate, confidence at least 0.85, no warning flags and an unambiguous key. Otherwise it stays `manual` with the failed checks in `autoCheckReasons`. Auto-check never approves: Desk shows an "Approve all N" card that a reviewer confirms; each approval is audited.
-
-**Archive (off by default):** with `PAPERS_ARCHIVE_TO_SUPABASE=1`, `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` set, each PDF is also stored in the private Storage bucket `papers` (create it first).
 
 ### Exam coverage (`python -m app.cli coverage --markdown`, checked against the track seed by `tests/test_coverage.py`)
 

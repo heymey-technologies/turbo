@@ -18,6 +18,11 @@ export interface SeatPlanHooks {
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
+/** Access kept after a subscription cycle ends, while the next charge clears. AWAITING THE FOUNDER'S DECISION: 2 days is the proposal. */
+export const RENEWAL_GRACE_MS = 2 * DAY_MS;
+/** A calendar month, quarter or year is at most this much longer than the product's days (31 vs 30, 92 vs 90, 366 vs 365). */
+const CYCLE_SLACK_MS = 3 * DAY_MS;
+
 export type PurchaseStatus = "pending" | "paid" | "refunded" | "failed";
 
 export interface PurchaseRow {
@@ -53,8 +58,12 @@ export interface BillingStore {
   pendingBefore(cutoff: Date, afterId: string | null, limit: number): Promise<PurchaseRow[]>;
   /** paid -> refunded. False if not paid or already refunded. */
   markRefunded(orderId: string, at: Date, raw: unknown): Promise<boolean>;
+  /** pending|failed -> refunded: the money went back before it was ever granted. `paidAt` stays null. */
+  markRefundedUnpaid(orderId: string, paymentId: string | null, raw: unknown): Promise<boolean>;
   purchasesOf(userId: string, limit: number): Promise<PurchaseRow[]>;
   entitlementsOf(userId: string): Promise<EntitlementRow[]>;
+  /** Moves the end of a live entitlement later, never earlier. */
+  extendEntitlement(source: string, endsAt: Date): Promise<void>;
   addEntitlement(e: { userId: string; kind: EntitlementKind; startsAt: Date; endsAt: Date; source: string }): Promise<void>;
   revokeBySource(source: string, at: Date): Promise<void>;
   recent(f: { status: PurchaseStatus | null; limit: number }): Promise<(PurchaseRow & { email: string | null })[]>;
@@ -512,11 +521,22 @@ async function invoiceFor(d: BillingDeps, row: PurchaseRow, title: string, payme
 /** Which entitlement a time-based product gives. */
 const entitlementKindOf = (kind: ProductDef["kind"]): EntitlementKind => (kind === "exam_pass" ? "exam_pass" : kind === "track_addon" ? "track_addon" : "pro");
 
+/** When the time an entitlement paid for ends. On a subscription charge the renewal grace is left out, so it never adds up. */
+async function paidEndOf(d: BillingDeps, e: EntitlementRow): Promise<Date | null> {
+  if (!e.endsAt || !e.source.startsWith(SUB_SOURCE)) return e.endsAt;
+  const row = await d.store.byOrderId(e.source);
+  const days = row ? (await productOf(d, row.productId))?.days : null;
+  if (!days) return e.endsAt;
+  return new Date(Math.max(e.startsAt.getTime() + days * DAY_MS, e.endsAt.getTime() - RENEWAL_GRACE_MS));
+}
+
 /**
  * Grants what the order (or subscription charge) bought, exactly once (markPaid is the gate). Sparks come only from a
  * Sparks pack: Pro, the add-on, subscriptions and seat plans never credit Sparks (money/game firewall).
+ * `cycleEnd` is Razorpay's end of the cycle a subscription charge paid for: calendar months can be longer than the
+ * product's days, so access runs to the later of the two (plus the renewal grace).
  */
-export async function grant(d: BillingDeps, row: PurchaseRow, paymentId: string, raw: unknown, method?: string | null): Promise<boolean> {
+export async function grant(d: BillingDeps, row: PurchaseRow, paymentId: string, raw: unknown, method?: string | null, cycleEnd?: Date | null): Promise<boolean> {
   const now = d.clock.now();
   const fresh = await d.store.markPaid(row.orderId, paymentId, now, raw);
   // A repeat (retry or webhook after checkout) repairs a crash between "paid" and "granted": every step below is
@@ -537,9 +557,12 @@ export async function grant(d: BillingDeps, row: PurchaseRow, paymentId: string,
       const kind = entitlementKindOf(product.kind);
       // Paid time stacks: a new purchase or charge starts when the current paid time of the same kind ends. A seat from an
       // institute is not paid time (it can be removed at any moment), so it never pushes a start date back.
-      const mine = (await d.store.entitlementsOf(row.userId)).filter((e) => !e.source.startsWith(SEAT_SOURCE));
-      const current = kind === "track_addon" ? addonUntil(mine, now) : proUntil(mine, now);
-      const startsAt = current && current > now ? current : now;
+      // Time bought earlier and not started yet counts too, so a third purchase queues behind the second.
+      const mine = (await d.store.entitlementsOf(row.userId)).filter(
+        (e) => !e.source.startsWith(SEAT_SOURCE) && e.source !== row.orderId && !e.revokedAt && (e.kind === "track_addon") === (kind === "track_addon") && e.endsAt && e.endsAt > now,
+      );
+      const ends = await Promise.all(mine.map((e) => paidEndOf(d, e)));
+      const startsAt = new Date(Math.max(now.getTime(), ...ends.map((x) => x?.getTime() ?? 0)));
       let endsAt = new Date(startsAt.getTime() + (product.days ?? 30) * DAY_MS);
       if (product.kind === "exam_pass") {
         const exam = await d.examDateOf(row.userId);
@@ -550,9 +573,18 @@ export async function grant(d: BillingDeps, row: PurchaseRow, paymentId: string,
           endsAt = new Date(Math.max(floor.getTime(), Math.min(endsAt.getTime(), examEnd.getTime())));
         }
       }
+      // A cycle end far past this payment belongs to a later charge (an old payment checked again): ignored.
+      const cycle = cycleEnd && cycleEnd.getTime() <= (row.paidAt ?? now).getTime() + (product.days ?? 30) * DAY_MS + CYCLE_SLACK_MS ? cycleEnd : null;
       const already = (await d.store.entitlementsOf(row.userId)).find((e) => e.source === row.orderId);
-      if (!already) await d.store.addEntitlement({ userId: row.userId, kind, startsAt, endsAt, source: row.orderId });
-      period = already ? { periodStart: already.startsAt, periodEnd: already.endsAt ?? endsAt } : { periodStart: startsAt, periodEnd: endsAt };
+      if (already) {
+        // The same charge seen again with its cycle end, which the first event did not carry.
+        if (cycle) await d.store.extendEntitlement(row.orderId, new Date(cycle.getTime() + RENEWAL_GRACE_MS));
+        period = { periodStart: already.startsAt, periodEnd: (await paidEndOf(d, already)) ?? endsAt };
+      } else {
+        period = { periodStart: startsAt, periodEnd: cycle && cycle > endsAt ? cycle : endsAt };
+        if (cycle) endsAt = new Date(Math.max(endsAt.getTime(), cycle.getTime() + RENEWAL_GRACE_MS));
+        await d.store.addEntitlement({ userId: row.userId, kind, startsAt, endsAt, source: row.orderId });
+      }
     }
     await invoiceFor(d, row, product.title, paymentId, false, { method, ...(period ?? {}) });
   }
@@ -572,14 +604,23 @@ export async function verifyPayment(d: BillingDeps, userId: string, orderId: str
   const row = await d.store.byOrderId(orderId);
   if (!row || row.userId !== userId) throw new DomainError("ORDER_NOT_FOUND");
   if (!d.gateway.verifyPayment(orderId, paymentId, signature)) throw new DomainError("PAYMENT_SIGNATURE_INVALID");
-  const fresh = await grant(d, row, paymentId, { via: "checkout", paymentId });
+  let method: string | null = null;
+  // A signature is also given for a payment that is only authorized, which Razorpay can still send back. Only a captured
+  // one is money in hand; otherwise the row stays pending and the webhook or the reconcile job grants it. The app shows
+  // any answer but a bad signature as "confirming your payment".
+  if (row.status !== "paid" && d.subGateway) {
+    const payment = await d.subGateway.fetchPayment(paymentId).catch((e: unknown) => (logGatewayFailure("fetchPayment", e), null));
+    if (payment?.status !== "captured") throw new DomainError("PAYMENT_GATEWAY_ERROR", { reason: "payment not confirmed yet" });
+    method = payment.method ?? null;
+  }
+  const fresh = await grant(d, row, paymentId, { via: "checkout", paymentId }, method);
   return { status: fresh ? ("paid" as const) : ("already_paid" as const), subscription: await mySubscription(d, userId) };
 }
 
 interface RazorpayEvent {
   event?: string;
   payload?: {
-    payment?: { entity?: { id?: string; order_id?: string; subscription_id?: string; status?: string; amount?: number; currency?: string; method?: string; amount_refunded?: number } };
+    payment?: { entity?: { id?: string; order_id?: string; subscription_id?: string; invoice_id?: string | null; status?: string; amount?: number; currency?: string; method?: string; amount_refunded?: number } };
     dispute?: { entity?: { id?: string; payment_id?: string; amount?: number; reason_code?: string; status?: string } };
     refund?: { entity?: { id?: string; payment_id?: string; amount?: number; notes?: Record<string, string> | unknown[] } };
     subscription?: { entity?: { id?: string; status?: string; current_end?: number; charge_at?: number } };
@@ -589,6 +630,8 @@ interface RazorpayEvent {
 export interface SubscriptionWebhookHandlers {
   event(e: RazorpayEvent): Promise<void>;
   payment(p: { id: string; subscription_id?: string; amount?: number; currency?: string }): Promise<void>;
+  /** A refund for a subscription charge we have no row for yet: records the charge (not granted). Null when it is not ours. */
+  refundedCharge?(p: { id: string; subscription_id?: string; invoice_id?: string | null; amount?: number; currency?: string }): Promise<PurchaseRow | null>;
   /** Stops the user's Razorpay mandates, so a refunded or lost charge cannot be followed by another one that re-grants Pro. */
   cancelAll?(userId: string): Promise<unknown>;
 }
@@ -609,7 +652,8 @@ export async function handleWebhook(d: BillingDeps, rawBody: string, signature: 
   const payment = e.payload?.payment?.entity;
   const orderId = payment?.order_id;
   // A subscription charge has no order of ours: it is found by its payment key.
-  const row = (orderId ? await d.store.byOrderId(orderId) : null) ?? (payment?.id ? await d.store.byOrderId(`${SUB_SOURCE}${payment.id}`) : null);
+  let row = (orderId ? await d.store.byOrderId(orderId) : null) ?? (payment?.id ? await d.store.byOrderId(`${SUB_SOURCE}${payment.id}`) : null);
+  if (!row && payment?.id && (e.event === "refund.processed" || e.event === "refund.created")) row = (await subs.refundedCharge?.({ ...payment, id: payment.id })) ?? null;
   if (!row) {
     if (e.event === "payment.captured" && payment?.id) await subs.payment({ ...payment, id: payment.id });
     return { ok: true };
@@ -647,7 +691,7 @@ export async function handleWebhook(d: BillingDeps, rawBody: string, signature: 
     if (outcome === "created") console.warn(`razorpay dispute opened order=${key} dispute=${base.disputeId ?? "?"} reason=${base.reason ?? "?"}`);
     // A lost chargeback takes the money for good: same as a full refund, Pro and Sparks from it go. A dispute on a duplicate charge is audit only.
     else if (outcome === "lost" && (!row.paymentId || !disputedPayment || row.paymentId === disputedPayment)) {
-      await applyRefund(d, row, { keepAccess: false });
+      await applyRefund(d, row, { keepAccess: false, paymentId: disputedPayment });
       await stopMandate(d, row, subs);
     }
   } else if ((e.event === "refund.processed" || e.event === "refund.created") && !duplicate) {
@@ -659,7 +703,7 @@ export async function handleWebhook(d: BillingDeps, rawBody: string, signature: 
       await d.audit.record({ actor: { userId: null, role: "SYSTEM" }, action: "billing.partial_refund", target: `order:${key}`, after: { refundedPaise: refundedSoFar } });
     } else {
       const keepAccess = notes.keep_access === "1";
-      await applyRefund(d, row, { keepAccess });
+      await applyRefund(d, row, { keepAccess, paymentId: payment?.id ?? null });
       if (!keepAccess) await stopMandate(d, row, subs);
     }
   }
@@ -675,14 +719,25 @@ async function stopMandate(d: BillingDeps, row: PurchaseRow, subs: SubscriptionW
  * A full refund is final: the purchase becomes refunded, Pro from it ends now (or Sparks from it are taken back), and a
  * refund receipt is issued. Runs once (markRefunded is the gate), so the self-serve path and the webhook that follows it
  * never apply it twice. `keepAccess` is a staff goodwill refund: the money goes back and the time paid for stays.
+ * Razorpay does not promise event order: a refund can arrive before the capture. The row then goes straight to refunded,
+ * so the late capture grants nothing, and there is nothing to take back.
  */
-export async function applyRefund(d: BillingDeps, row: PurchaseRow, o: { keepAccess: boolean }): Promise<boolean> {
+export async function applyRefund(d: BillingDeps, row: PurchaseRow, o: { keepAccess: boolean; paymentId?: string | null }): Promise<boolean> {
   const key = row.orderId;
-  const fresh = await d.store.markRefunded(key, d.clock.now(), { keepAccess: o.keepAccess });
+  const refund = () => d.store.markRefunded(key, d.clock.now(), { keepAccess: o.keepAccess });
+  let fresh = await refund();
+  if (!fresh && (await d.store.markRefundedUnpaid(key, o.paymentId ?? row.paymentId, { via: "refund_before_grant" }))) {
+    await d.audit.record({ actor: { userId: null, role: "SYSTEM" }, action: "billing.refunded_before_grant", target: `order:${key}` });
+    return true;
+  }
+  const seen = fresh ? null : await d.store.byOrderId(key);
+  // Granted between the two updates above: refund it now.
+  if (seen?.status === "paid") fresh = await refund();
   // Already refunded: a run that stopped after the status change may have skipped the reversal. Redo it (both steps are
   // idempotent: the Sparks ledger key is the order, revoking twice changes nothing); no second receipt or audit row.
   if (!fresh) {
-    if ((await d.store.byOrderId(key))?.status !== "refunded" || row.productId === SEAT_PLAN_PRODUCT) return false;
+    // No paid time: it was refunded before anything was granted, so there is nothing to reverse.
+    if (seen?.status !== "refunded" || !seen.paidAt || row.productId === SEAT_PLAN_PRODUCT) return false;
     const product = await productOf(d, row.productId);
     if (product?.kind === "sparks") await d.sparks.reversePurchase(row.userId, product.sparks ?? 0, key);
     else if (!o.keepAccess) await d.store.revokeBySource(key, d.clock.now());

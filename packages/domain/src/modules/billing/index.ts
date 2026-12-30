@@ -85,7 +85,7 @@ export interface BillingApi extends EntitlementReader {
   createSubscription(user: { userId: string; email: string | null; isGuest: boolean }, productId: string): ReturnType<typeof subscriptions.createSubscription>;
   verifySubscription(userId: string, id: string, paymentId: string, signature: string): ReturnType<typeof subscriptions.verifySubscription>;
   cancelSubscription(userId: string, id: string): ReturnType<typeof subscriptions.cancelSubscription>;
-  /** Account deletion: stop every mandate at once. */
+  /** Account deletion: stop every mandate at once. Throws while one may still charge, so the account stays due. */
   cancelAllSubscriptions(userId: string): Promise<number>;
   // ---- Institute seat plans (institutions calls these through the composition root)
   createSeatOrder(a: { userId: string; email: string | null; institutionId: string; amountPaise: number; description: string }): ReturnType<typeof payments.createSeatOrder>;
@@ -177,6 +177,7 @@ export function createBilling(
       payments.handleWebhook(d, raw, sig, {
         event: (e) => subscriptions.handleSubscriptionEvent(d, e),
         payment: (p) => subscriptions.handleSubscriptionPayment(d, p),
+        refundedCharge: (p) => subscriptions.recordRefundedCharge(d, p),
         cancelAll: (userId) => subscriptions.cancelAllFor(d, userId),
       }),
     subscription: (userId) => payments.mySubscription(d, userId),
@@ -195,13 +196,13 @@ export function createBilling(
     reconcile: async (o) => {
       const r = await payments.reconcilePending(d, o);
       const s = await subscriptions.reconcileSubscriptions(d, { limit: o.limit, deadline: o.deadline });
-      return { ...r, subsSynced: s.synced, subErrors: s.errors };
+      return { ...r, paid: r.paid + s.paid, done: r.done && s.done, subsSynced: s.synced, subErrors: s.errors };
     },
     proForTrack: (u, isMain) => payments.proForTrack(d, u, isMain),
     createSubscription: (user, productId) => subscriptions.createSubscription(d, user, productId),
     verifySubscription: (u, id, p, s) => subscriptions.verifySubscription(d, u, id, p, s),
     cancelSubscription: (u, id) => subscriptions.cancelSubscription(d, u, id),
-    cancelAllSubscriptions: (u) => subscriptions.cancelAllFor(d, u),
+    cancelAllSubscriptions: (u) => subscriptions.cancelAllForDeletion(d, u),
     createSeatOrder: (a) => payments.createSeatOrder(d, a),
     setSeatPlanHooks: (h) => void (d.seatPlans = h),
     verifyPlay: (u, productId, token) => play.verifyPlayPurchase(d, { gateway: deps.play, enabled: deps.playEnabled ?? false }, u, productId, token),
@@ -219,9 +220,9 @@ export function razorpayFromEnv(env: Record<string, string | undefined>): Razorp
   const keySecret = clean(env.RAZORPAY_KEY_SECRET) ?? clean(env.RAZORPAY_SECRET);
   // Safe to log: the public key id prefix and the lengths. Never the secret itself.
   console.info(
-    `razorpay config keyId=${keyId ? `${keyId.slice(0, 12)}... (${keyId.length})` : "missing"} secretLength=${keySecret?.length ?? 0} webhook=${clean(env.RAZORPAY_WEBHOOK_SECRET) ? "set" : "missing"}`,
+    `razorpay config keyId=${keyId ? `${keyId.slice(0, 12)}... (${keyId.length})` : "missing"} secretLength=${keySecret?.length ?? 0} webhook=${clean(env.RAZORPAY_WEBHOOK_SECRET) ? "set" : "missing"} previousWebhook=${clean(env.RAZORPAY_WEBHOOK_SECRET_PREVIOUS) ? "set" : "none"}`,
   );
-  return new RazorpayGateway({ keyId, keySecret, webhookSecret: clean(env.RAZORPAY_WEBHOOK_SECRET) });
+  return new RazorpayGateway({ keyId, keySecret, webhookSecret: clean(env.RAZORPAY_WEBHOOK_SECRET), previousWebhookSecret: clean(env.RAZORPAY_WEBHOOK_SECRET_PREVIOUS) });
 }
 /** RAZORPAY_PLAN_IDS="pro_sub_1m=plan_A,pro_sub_3m=plan_B": Razorpay plan per recurring product for this environment. */
 export function planIdsFromEnv(raw: string | undefined): Record<string, string> {

@@ -11,6 +11,7 @@ import '../../study_map/application/study_providers.dart';
 import '../../study_map/domain/study_map_view.dart';
 import '../../limits/limits.dart';
 import '../application/tracks_provider.dart';
+import 'choose_exam_prompt.dart';
 import 'track_picker.dart';
 
 /// The full syllabus of my main exam, unit by unit (tester feedback: "is there a complete syllabus?").
@@ -244,6 +245,23 @@ class _ChangeExamsScreenState extends ConsumerState<ChangeExamsScreen> {
         : ListView(
             padding: const EdgeInsets.all(HmSpace.lg),
             children: [
+              if (ref.watch(pausedExamNoticeProvider) case final notice?) ...[
+                HmCard(
+                  key: const Key('exams-paused-notice'),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        notice.title,
+                        style: Theme.of(context).textTheme.titleMedium,
+                      ),
+                      const SizedBox(height: HmSpace.xs),
+                      Text(notice.message),
+                    ],
+                  ),
+                ),
+                const SizedBox(height: HmSpace.lg),
+              ],
               TrackPicker(
                 main: _main,
                 others: _others,

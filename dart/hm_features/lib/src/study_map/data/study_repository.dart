@@ -8,6 +8,9 @@ import '../domain/study_map_view.dart';
 abstract interface class StudyRepository {
   /// The main exam code, or null before onboarding saved one.
   Future<String?> mainExamCode();
+
+  /// Names of my exams that are not offered right now, from the same answer as the last [mainExamCode] call.
+  List<String> get pausedExamNames;
   Future<StudyMapView> studyMap(String examCode);
   Future<LessonView> lesson(String topicId);
 }
@@ -18,7 +21,14 @@ class ApiStudyRepository implements StudyRepository {
   final HmApi _api;
 
   @override
-  Future<String?> mainExamCode() async => (await _api.getMyExams()).mainCode;
+  List<String> pausedExamNames = const [];
+
+  @override
+  Future<String?> mainExamCode() async {
+    final mine = await _api.getMyExams();
+    pausedExamNames = mine.pausedNames;
+    return mine.mainCode;
+  }
 
   @override
   Future<StudyMapView> studyMap(String examCode) async =>

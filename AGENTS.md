@@ -12,7 +12,7 @@ instructions and add **Vilaiyattu** (games) as the 15th. The frontmatter of each
 | Agent | Meaning | Role | Owns | Main skills | Reviewed by |
 | --- | --- | --- | --- | --- | --- |
 | **Kural** | voice | Orchestrator and tech lead. Splits work into bolts, assigns them, merges, keeps `aidlc/status` true, sends the founder one daily approval list. | `aidlc/`, `docs/adr/`, release checklist | andrej-karpathy-skills, adhd, caveman, built-in memory | Founder |
-| **Paalam** | bridge | Platform and DevOps. Vercel projects, Supabase staging and production, migrations, pg_cron and queues, CI/CD, APK signing, `dl.heymey.app`, backups, restore drill, Docker removal. | `infra/`, `.github/`, `packages/config`, `packages/db` (migrations) | security-audit-skill, archify, ponytail | Kaaval, Vizhi |
+| **Paalam** | bridge | Platform and DevOps. Vercel projects, Supabase staging and production, migrations, pg_cron and queues, CI/CD, APK signing, `dl.heymey.app`, Docker removal. | `infra/`, `.github/`, `packages/config`, `packages/db` (migrations) | security-audit-skill, archify, ponytail | Kaaval, Vizhi |
 | **Thoon** | pillar | Backend. NestJS on Vercel Functions, the domain modules, job endpoints that replace BullMQ, Postgres-based rate limits and idempotency. | `apps/api`, `packages/domain`, `packages/contracts` | mattpocock/skills, ponytail, andrej-karpathy-skills | Vizhi, Kaaval |
 | **Kalai** | art | Flutter UI and UX. Design system, bento layouts, motion, celebrations, accessibility, goldens, the web build. | `dart/hm_design`, `dart/hm_features`, `apps/mobile`, `apps/desk` UI | ui-ux-pro-max-skill, taste-skill, impeccable, diagram-design | Vizhi |
 | **Vilaiyattu** | play | Games. Flame client in `hm_games`, server-authoritative game logic, Supabase Realtime channels, odds display. | `dart/hm_games`, `packages/domain/games`, realtime channel config | mattpocock/skills, taste-skill, ponytail | Kanakku (firewall), Kaaval, Vizhi |
@@ -49,7 +49,7 @@ caveman is for agent-to-agent notes only; Claude Code's built-in memory keeps cr
 | Agent | By Nov 20 | By Nov 27 | By Dec 1 | Dec 2–8 |
 | --- | --- | --- | --- | --- |
 | Kural | Board, ADRs (Vercel serverless, Supabase Queues and Realtime, `focus` module, web app) | All bolts merged | Release candidate sign-off | Daily triage, stall build Dec 6 |
-| Paalam | Vercel + Supabase staging and production live, CI, backups, Docker retired | APK pipeline, `dl.heymey.app`, restore drill passed | Production deploy | Hotfix pipeline, monitoring |
+| Paalam | Vercel + Supabase staging and production live, CI, Docker retired | APK pipeline, `dl.heymey.app` | Production deploy | Hotfix pipeline, monitoring |
 | Thoon | API on Vercel, jobs migrated | All backend modules complete | Bug fixes | Bug fixes |
 | Kalai | Bento and motion patterns in `hm_design` | All screens built, goldens | Polish pass | Stall flow (sticker screen) |
 | Vilaiyattu | Game engine and Realtime spike | 4 games + Squad Battles | Balance and odds check | Fixes |

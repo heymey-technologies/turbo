@@ -22,7 +22,7 @@
 --    1. Take a fresh backup and check it opens. Supabase Free keeps none. With the session pooler URL (port 5432):
 --         pg_dump --format=custom --no-owner --file=heymey-before-reset.dump "<session pooler URL>"
 --         pg_restore --list heymey-before-reset.dump | head
---       Keep the file off your laptop too (Cloudflare R2, docs/runbooks/restore.md).
+--       Keep the file off your laptop too.
 --    2. Make sure you are in the right project (staging first; production only after staging rebuilt cleanly).
 --    3. Pause anything that writes: the API on Vercel and the papers service on Render.
 --

@@ -40,7 +40,7 @@ Generate with `openssl rand -base64 48 | tr -d '/+=\n' | cut -c1-48`. Rotate any
 ## Supabase (SQL editor / Vault), per project
 
 - Vault: `select vault.create_secret('<JOBS_SECRET value>', 'jobs_secret');` and for staging `select vault.create_secret('https://<staging-api>', 'jobs_base_url');`
-- Run the SQL files in order (see docs/PRODUCTION_REQUIREMENTS.md section 3), after a backup.
+- Run the SQL files in order (see docs/PRODUCTION_REQUIREMENTS.md section 3).
 
 ## Render: `heymey-papers`
 
@@ -48,7 +48,7 @@ Generate with `openssl rand -base64 48 | tr -d '/+=\n' | cut -c1-48`. Rotate any
 
 ## GitHub (Settings > Secrets and variables > Actions)
 
-Secrets: `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_PASSWORD`, `ANDROID_KEY_ALIAS` (set), Vercel tokens/ids used by `web-deploy.yml`, R2 keys for backups.
+Secrets: `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_PASSWORD`, `ANDROID_KEY_ALIAS` (set), Vercel tokens/ids used by `web-deploy.yml`.
 Variables: `API_BASE_URL` (`https://api.heymey.app`).
 
 ## Marketing, App, Desk Vercel projects

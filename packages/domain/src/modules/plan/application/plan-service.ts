@@ -172,7 +172,7 @@ export async function putPlan(d: PlanDeps, userId: string, input: PutPlanInput):
 /**
  * The user's plan, made on demand (R22). A new account never ran plan setup, so there is no row yet: it gets the
  * default plan from its exam choice. A user who changed exams gets the plan re-pointed to the new exams. null only
- * when the user has no exam at all.
+ * when the user has no exam at all, or when every exam they chose is not offered right now (the app then asks for one).
  */
 async function currentPlan(d: PlanDeps, userId: string): Promise<PlanRecord | null> {
   const plan = await d.repo.findByUser(userId);
@@ -183,7 +183,8 @@ async function currentPlan(d: PlanDeps, userId: string): Promise<PlanRecord | nu
   }
   const targets = await loadTargets(d, userId);
   const same = targets.length === plan.exams.length && targets.every((t) => plan.exams.some((e) => e.examCode === t.examCode && e.priority === t.priority));
-  if (!targets.length || same) return plan;
+  if (!targets.length) return null;
+  if (same) return plan;
   const day = today(d);
   await d.repo.setExams(plan.id, targets, stretchPhase(nearestDaysLeft(targets, day)));
   await rebuild(d, { ...plan, exams: targets }, day);
