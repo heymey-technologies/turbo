@@ -200,15 +200,19 @@ export function createStudio(
   deps: ({ prisma: PrismaClient } | { store: studio.StudioStore; reviewStore: review.ReviewStore }) & {
     audit: AuditApi;
     syllabus: Pick<SyllabusApi, "topic" | "topicsForExam">;
+    /** With settings, a submitted item goes live at once unless content.auto_publish is 0 (D-2026-12-30-02). */
+    settings?: Pick<SettingsPort, "int">;
     now?: () => Date;
   },
 ): StudioApi {
+  const { settings } = deps;
   const now = deps.now ?? (() => new Date());
   const d: studio.StudioDeps = {
     store: "store" in deps ? deps.store : new PrismaStudioStore(deps.prisma),
     audit: deps.audit,
     topics: deps.syllabus,
     now,
+    autoPublish: settings ? async () => (await settings.int(studio.CONTENT_AUTO_PUBLISH_SETTING, 1)) === 1 : undefined,
   };
   const r: review.ReviewDeps = {
     store: "store" in deps ? deps.reviewStore : new PrismaReviewStore(deps.prisma),

@@ -20,6 +20,8 @@ export class PrismaAutomationStore implements AutomationStore {
       SELECT d."id"::text AS id FROM "PaperQuestionDraft" d JOIN "PaperDraftMeta" m ON m."draftId" = d."id"
       WHERE d."status" = 'pending' AND m."reviewState" = 'auto_checked' AND m."takenDownAt" IS NULL
         AND d."kind" = 'single_choice' AND d."correctOptionId" IS NOT NULL AND d."answerKeySource" IS NOT NULL
+        AND (cardinality(d."imageUrls") = 0 OR (cardinality(d."imageUrls") = 1
+          AND EXISTS (SELECT 1 FROM "Setting" s WHERE s."key" = 'papers.publish_figures' AND btrim(s."value"::text, '"') = '1')))
       ORDER BY m."confidence" DESC, d."id" LIMIT ${limit}`;
     return rows.map((r) => r.id);
   }

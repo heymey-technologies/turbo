@@ -396,7 +396,9 @@ class CheckBody extends StatelessWidget {
                         color: context.hm.textMuted,
                       ),
                     ),
-                  if (check.questions.any((x) => x.source.unverified))
+                  if (check.questions.any(
+                    (x) => x.source.unverified && !x.source.isPyq,
+                  ))
                     Padding(
                       padding: const EdgeInsets.only(top: HmSpace.xs),
                       child: Text(

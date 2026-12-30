@@ -492,3 +492,13 @@ Recorded by: Claude (feat/priority-exams-only).
   touches real money: changes need tests, a billing review and the founder's yes. Supabase stays on Free.
 Decided by: founder (2026-12-30, "razorpay we are in live only, and we have 1 paid user, also we using vercel pro plan only").
 Recorded by: Claude (feat/robustness).
+
+- D-2026-12-30-02. Content goes live without a person's check first. The agent drafts, the validator and a second AI pass that does not see
+  the answer key check it, and the founder's SQL run (or a Studio submit, or the past-papers tool) puts it live. The founder reads it
+  afterwards. Settings `content.auto_publish`, `papers.auto_publish` and `exam_alerts.auto_publish` default to 1; 0 brings the queue back.
+  Replaces "human review before publishing" in CLAUDE.md section 6 and D-2026-12-02-03. Unchanged: nothing is marked verified or given a
+  reviewer until a person has read it, learners see that in the label, a past question without an official answer is not published, and
+  two learner reports take an auto-published past question down. The founder now works mainly on content (`docs/content/INTAKE.md`).
+Decided by: founder (2026-12-30, "no need of manual verification, all done by ai itself. ill verify manually after publishing" and "ill give
+all my content curated to my agent it will categorize and feed to supabase as sql files").
+Recorded by: Claude (feat/ai-publishing).

@@ -1,6 +1,7 @@
 # Mocks and previous-year questions: what learners see and where it comes from
 
-Founder decision, 2026-12-02 (recorded in `aidlc/decisions.md` as D-2026-12-02-03). This page is the working rule
+Founder decision, 2026-12-02 (recorded in `aidlc/decisions.md` as D-2026-12-02-03), changed on 2026-12-30 by D-2026-12-30-02: content goes
+live after automatic checks and the founder reads it afterwards. This page is the working rule
 for everyone who writes, generates, reviews or publishes questions. CLAUDE.md section 6 still governs where this page
 is silent.
 
@@ -17,8 +18,9 @@ is silent.
 
 ## 2. Original questions for mocks and practice
 
-- Questions that are not official PYQs are ORIGINAL: written by staff or drafted through `packages/ai-gateway`, then
-  reviewed by a person before learners see them.
+- Questions that are not official PYQs are ORIGINAL: written by staff or drafted by AI, then
+  checked by a second AI pass that solves them without the answer key. Learners see them as "Practice set, not official" until a person
+  has read them.
 - Third-party and academic material (textbooks, coaching books, websites, papers) may be used only as a reference
   for which topics are asked, how hard they are and what style they take. It is never copied, paraphrased line by
   line, translated as a copy, or fed to the AI gateway as text to rewrite. Watermarks and credits are never removed
@@ -38,6 +40,6 @@ is silent.
 
 ## 4. Who checks what
 
-- Ops verifies auto-published official questions in bulk in Desk (Automation log, Mark checked, Unpublish).
-- Reviewers approve every original question before it is published; a "Report a mistake" on any question feeds the
-  Correction Log, and two reports take an unverified auto-published question down.
+- Before publishing: the validator, the automatic checks and the second AI pass (`docs/content/INTAKE.md`). No click is needed.
+- After publishing: the founder reads questions in Desk (Questions, Mark as checked; Automation log for official papers).
+- A "Report a mistake" on any question feeds the Correction Log, and two reports take an unverified auto-published question down.

@@ -1,13 +1,16 @@
 # Handoff: focus-exam content work
 
+**New material from the founder? Follow `docs/content/INTAKE.md`.** It is the current way of working since D-2026-12-30-02 (AI checks, the
+founder's SQL puts it live, the founder reads it afterwards) and wins over older steps below, including the Desk review step.
+
 Read this first in every new chat, on any account. It is the standing instructions for the focus-exam content
 programme (`docs/content/FOCUS_EXAMS.md`). `CLAUDE.md` still wins if the two disagree. Nothing in the chat history
 is needed: the repo holds the state.
 
 ## 1. Hard rules (the founder's, do not relax)
 
-1. **Never push.** No `git push`, no PR, no force push, until the founder says "push" in that chat. Commit locally
-   on `feat/focus-exam-g4` only. Never commit to `main`. (Settings also deny `git push origin main` and force pushes.)
+1. **Never push.** No `git push`, no PR, no force push, until the founder says "push" in that chat. Commit on
+   a feature branch. Never commit to `main`. (Settings also deny `git push origin main` and force pushes.)
 2. **Never touch a database.** SQL is generated into `infra/supabase/sql/` for the founder to run by hand in Supabase.
    Do not run it, and do not read `.env` files or anything under `infra/secrets/`.
 3. **Nothing is verified.** Everything written is `review_status: in_review`. Only a named human reviewer in Desk marks
@@ -18,7 +21,7 @@ is needed: the repo holds the state.
 6. **Allowed sources only** (CLAUDE.md section 6). Original wording. Leave out any fact you are unsure of.
    No `pnpm` in the Bash shell on this machine: run node directly (see section 3).
 7. Do not turn the Razorpay IP whitelist on, do not weaken `pnpm firewall:check`, do not commit secrets.
-8. **One repo, one folder.** Agents work in `d:\hellomey\turbo` on the current branch. Never create git worktrees, clones or copies of the repo (no `isolation: worktree`, no `git worktree add`, no `wt-*` folders, nothing under `.claude/worktrees/`), and never put scratch repos inside it. Scratch files go in the session scratchpad. Parallel agents are kept apart by writing to different files, not different checkouts.
+8. **One repo, one folder.** Agents work in `d:\hellomey\heymey-technologies\turbo` on the current branch. Never create git worktrees, clones or copies of the repo (no `isolation: worktree`, no `git worktree add`, no `wt-*` folders, nothing under `.claude/worktrees/`), and never put scratch repos inside it. Scratch files go in the session scratchpad. Parallel agents are kept apart by writing to different files, not different checkouts.
 9. Commit messages end with the attribution line the harness gives; never add `--no-verify`.
 
 ## 2. Where things stand: run the script, do not trust this file
@@ -83,6 +86,8 @@ and `git clean -fdq infra/supabase/sql/024_content` straight away.
 step. Update the table in section 2 of this file in the same commit when an exam changes state.
 
 ## 4. Order the founder runs SQL in Supabase
+
+Done through `run_2026_12_30/06`. New batches come as their own `run_<date>_<name>` folder with a README. The text below is history.
 
 `084` Group 4 map, then `086_g4_content/` files in order, then `99_verify.sql`; reviewers publish in Desk (or the
 optional `085`, which needs a topic id list). `087` after `084`. `088` any time after `040`. Later content folders

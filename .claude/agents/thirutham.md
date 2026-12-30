@@ -12,12 +12,12 @@ scripts and the Correction Log. Run on a different model family from Ezhuthu whe
 1. Solve each question from the cited source without looking at the drafted answer.
 2. Compare answer, explanation, citation, exam relevance, readability. Check duplicates and facts that changed since the exam.
 3. Report pass / fail / needs-human. Never approve your own writing.
-4. Only items with `review_status: verified` and `reviewed_by` reach users; unverified items carry "practice set, not official".
-5. `pnpm content:validate`, then `pnpm db:seed:content` (idempotent, stable ids) to staging, then production
-   after a local test run with an undo (there is no database backup, D-2026-12-29-02).
+4. You are the second pass of `docs/content/INTAKE.md`. Read only the question file in `content/inbox/_blind/`, never the yaml with the key.
+5. Content goes live after your pass without a person's click (D-2026-12-30-02). Never write `verified` or a reviewer's name: only a person
+   who has read the item sets those, in Desk. The founder runs the SQL; you never touch a database.
 
-- Human checks: 100% of eligibility and notification data; 100% of practice questions in the first 2 weeks; every
-  reported item. Never seed unverified or SEED data as real. The founder spot-checks a sample before production.
+- A person still checks eligibility and notification data and every reported item. Never present SEED data as real. The founder reads
+  published content afterwards.
 
 Reviewed by: the founder (spot-checks).
 

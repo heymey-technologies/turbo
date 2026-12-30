@@ -1,7 +1,8 @@
 /**
- * Studio (BOLT-0127): creators write questions and lessons as drafts and send them for review. Nothing here publishes:
- * only a reviewer's "verify" does (CLAUDE.md §6). Every item must cite a source. A creator edits only their own drafts;
- * an Admin can edit any draft. Bulk import creates drafts only.
+ * Studio (BOLT-0127): creators write questions and lessons as drafts and submit them. Every item must cite a source and pass
+ * the checks below. With the setting content.auto_publish on (the default, D-2026-12-30-02) a submitted item goes live at once,
+ * with no reviewer recorded, so learners see a question as not yet verified until a person checks it. With the setting at 0 it
+ * waits for a reviewer. A creator edits only their own drafts; an Admin can edit any draft.
  */
 import type { AuditApi } from "../../audit/index.js";
 import { DomainError, type Actor } from "../../../shared/index.js";
@@ -60,6 +61,8 @@ export interface StudioStore {
   createLesson(input: LessonDraftInput, readingMinutes: number, authorId: string | null, at: Date): Promise<string>;
   updateLesson(id: string, input: LessonDraftInput, readingMinutes: number): Promise<boolean>;
   submit(kind: ReviewKind, id: string): Promise<boolean>;
+  /** Draft straight to live, no reviewer recorded. A lesson replaces the topic's live one. False when it was not a draft. */
+  publish(kind: ReviewKind, id: string, at: Date): Promise<boolean>;
 }
 
 export interface StudioDeps {
@@ -67,7 +70,11 @@ export interface StudioDeps {
   topics: { topic(topicId: string): Promise<unknown | null> };
   audit: AuditApi;
   now: () => Date;
+  /** Setting content.auto_publish. Left out = items wait for a reviewer. */
+  autoPublish?: (() => Promise<boolean>) | undefined;
 }
+
+export const CONTENT_AUTO_PUBLISH_SETTING = "content.auto_publish";
 
 const isAdmin = (actor: Actor) => actor.role === "ADMIN";
 
@@ -159,8 +166,8 @@ export async function saveQuestion(d: StudioDeps, actor: Actor, input: QuestionD
     qid = await d.store.createQuestion(input, actor.userId, d.now());
   }
   await d.audit.record({ actor, action: id ? "studio.question_edit" : "studio.question_create", target: `question:${qid}` });
-  if (submit) await submitForReview(d, actor, "question", qid);
-  return { id: qid, kind: "question" as const, status: submit ? "in_review" : "draft" };
+  if (submit) return submitForReview(d, actor, "question", qid);
+  return { id: qid, kind: "question" as const, status: "draft" };
 }
 
 export async function saveLesson(d: StudioDeps, actor: Actor, input: LessonDraftInput, id?: string, submit = false) {
@@ -175,19 +182,25 @@ export async function saveLesson(d: StudioDeps, actor: Actor, input: LessonDraft
     lid = await d.store.createLesson(input, minutes, actor.userId, d.now());
   }
   await d.audit.record({ actor, action: id ? "studio.lesson_edit" : "studio.lesson_create", target: `lesson:${lid}` });
-  if (submit) await submitForReview(d, actor, "lesson", lid);
-  return { id: lid, kind: "lesson" as const, status: submit ? "in_review" : "draft" };
+  if (submit) return submitForReview(d, actor, "lesson", lid);
+  return { id: lid, kind: "lesson" as const, status: "draft" };
 }
 
 export async function submitForReview(d: StudioDeps, actor: Actor, kind: ReviewKind, id: string) {
   await editable(d, actor, kind, id);
+  if (await d.autoPublish?.()) {
+    if (!(await d.store.publish(kind, id, d.now()))) throw new DomainError("STUDIO_NOT_DRAFT");
+    await d.audit.record({ actor, action: "studio.publish", target: `${kind}:${id}` });
+    return { id, kind, status: "published" };
+  }
   if (!(await d.store.submit(kind, id))) throw new DomainError("STUDIO_NOT_DRAFT");
   await d.audit.record({ actor, action: "studio.submit", target: `${kind}:${id}` });
   return { id, kind, status: "in_review" };
 }
 
-/** Bulk import: valid rows become drafts; invalid rows are reported by row number (1-based) and skipped. */
+/** Bulk import: valid rows become drafts, or go live at once with content.auto_publish on; invalid rows are reported by row number (1-based) and skipped. */
 export async function importQuestions(d: StudioDeps, actor: Actor, rows: QuestionDraftInput[]) {
+  const live = (await d.autoPublish?.()) ?? false;
   const errors: { row: number; problems: string[] }[] = [];
   const ids: string[] = [];
   for (const [i, row] of rows.entries()) {
@@ -197,8 +210,10 @@ export async function importQuestions(d: StudioDeps, actor: Actor, rows: Questio
       errors.push({ row: i + 1, problems });
       continue;
     }
-    ids.push(await d.store.createQuestion(row, actor.userId, d.now()));
+    const id = await d.store.createQuestion(row, actor.userId, d.now());
+    if (live) await d.store.publish("question", id, d.now());
+    ids.push(id);
   }
-  await d.audit.record({ actor, action: "studio.import", target: "question:bulk", after: { created: ids.length, skipped: errors.length } });
+  await d.audit.record({ actor, action: "studio.import", target: "question:bulk", after: { created: ids.length, skipped: errors.length, published: live } });
   return { created: ids.length, ids, errors };
 }

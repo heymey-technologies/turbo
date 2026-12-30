@@ -134,3 +134,7 @@ Desktop.ini
 
 # graphify output is regenerated locally (68 MB); do not track it
 graphify-out/graph.json
+
+# What the founder hands over for the next batch (may be other people's material; this repository is public).
+content/inbox/*
+!content/inbox/README.md

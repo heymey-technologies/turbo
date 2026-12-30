@@ -6,6 +6,13 @@ This file is the operating manual for every Claude session and sub-agent in this
 learning core), then `aidlc/decisions.md`. `HEYMEY_COMPLETE_PLAN.md` is an earlier concept and is
 superseded. Never build from it.
 
+## 0. Current focus: content (founder, 2026-12-30)
+
+From now on the founder works mainly on **resource content**. The founder hands over curated material; the agent sorts it by exam and
+topic, writes the lessons and questions, has a second AI pass check them, and delivers numbered SQL files. The founder pastes those into
+Supabase and that puts them live. No person checks content before it goes live; the founder reads it afterwards (D-2026-12-30-02).
+Follow `docs/content/INTAKE.md` (skill `content-intake`) for every batch. Do not start other feature work unless the founder asks.
+
 ## 1. What HeyMey is
 
 HeyMey is a subscription study app (SaaS) by **HeyMey Technologies** for every major Indian exam: school boards,
@@ -132,10 +139,11 @@ founder's computer (`python -m app.cli local` in `services/papers`): each PDF is
 uploaded to Cloudinary, then read by OCR and auto-checked for Desk. The GitHub Action `exam-news` runs 4 or 5 times a month and
 reads only the official notice pages of the offered exams, never a PDF.
 **Pipeline:** `scripts/content/scrape-*` → raw files in `content/raw/` (git-ignored) → extract → normalise to the
-`content/` YAML schema → `pnpm content:validate` → human review → `pnpm db:seed:content` (idempotent upserts with stable IDs)
-to staging, then production. Every question stores `source_url`, `source_title`, `retrieved_at`, `exam`, `year`,
-`question_no`, `answer_key_source`, `review_status` and `reviewed_by`. Only `verified` items reach users. Items still
-unverified show the label "practice set, not official". Every item has a "Report a mistake" action feeding the Correction Log.
+`content/` YAML schema → `pnpm content:validate` → second AI pass that solves every question without the key →
+`node tools/content-batch.mjs build` → SQL files the founder runs in Supabase (`docs/content/INTAKE.md`). Every question stores `source_url`, `source_title`, `retrieved_at`, `exam`, `year`,
+`question_no`, `answer_key_source`, `review_status` and `reviewed_by`. Items go live after the automatic checks, without a person's click
+(D-2026-12-30-02). `verified` and `reviewed_by` are set only when a person has really read the item; until then the app shows "Practice set,
+not official", or "Auto-checked from the official paper" for a past question. Every item has a "Report a mistake" action feeding the Correction Log.
 Official previous-year papers may be extracted in full into our database and shown to learners as PYQs and real-paper
 mocks (founder decision D-2026-12-02-01; no lawyer gate). **Auto-publish (D-2026-12-02-02):** a question from an official
 paper that passes every automatic check and has an answer from the official key may publish without a human click,
@@ -218,11 +226,11 @@ retry and 200% text. Every action has a clear purpose and one consistent interac
    papers, alerts, feed "For you", rankings. No screen shows TNPSC content to a learner of another exam.
 2. **Complete syllabus, basic to advanced.** Every track has its full official syllabus as levels (basic → advanced),
    not a sample; topics are data in the database, managed in Desk (Tracks, Studio, Review). Lessons and questions are
-   drafted (AI gateway allowed), human-verified, then published.
+   drafted (AI gateway allowed), checked by a second AI pass, then published (D-2026-12-30-02).
 3. **Official data pipeline (services/papers, Python).** From official sites only: latest exam dates and notifications,
    syllabus PDFs, previous papers and answer keys. Papers are parsed into draft questions with options, answers and
-   images (images compressed and stored on Cloudinary); everything lands in Desk as draft and reaches learners only
-   after Ops/Review approval.
+   images (images compressed and stored on Cloudinary). A question that passes every automatic check and has an official
+   answer goes live by itself; the rest waits in Desk (D-2026-12-30-02).
 4. **Mock tests.** Free and Pro mocks are clearly different (count, reports). Timing, sections, marks and negative
    marking follow the real exam pattern of the track. Questions and options may carry images. No "Something went
    wrong" without a reason and a recovery path.
@@ -271,8 +279,8 @@ not-allowed list. Use an invented person, review or number anywhere.
 ## 12. Focus-exam content work: read `docs/content/HANDOFF.md` first
 
 Only these exams are offered: TNPSC Group 4, 2, 2A and 1, TN TET, TN TRB BT and PG Assistant, SSC CGL, RRB NTPC, UPSC CSE
-and UGC NET; the rest (CA Foundation and CS Executive too) are hidden, not deleted (D-2026-12-29-03). Pending production SQL, in run order: `infra/supabase/sql/run_2026_12_29/README.md`.
+and UGC NET; the rest (CA Foundation and CS Executive too) are hidden, not deleted (D-2026-12-29-03). Pending production SQL, in run order: `infra/supabase/sql/run_2026_12_30/README.md`.
 Any session touching content, syllabus maps or exam SQL starts with `docs/content/HANDOFF.md` and
 `node scripts/content/focus-status.mjs`. Founder standing rules: **never push** (no `git push`, no PR) until the
-founder says so in that chat; commit locally on `feat/focus-exam-g4` only; never run SQL or touch a database; all
-content stays `in_review`.
+founder says so in that chat; commit on a feature branch; never run SQL or touch a database. Content files keep
+`review_status: in_review`, because no person has read them; the batch's `90_publish.sql` is what puts them live.
