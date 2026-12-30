@@ -65,7 +65,6 @@ class _AppShellState extends ConsumerState<AppShell> {
   int? _lastBranch;
   Timer? _trophyTimer;
   AppLifecycleListener? _life;
-  StreamSubscription<String>? _taps;
   String? _lastScreen;
   GoRouter? _router;
 
@@ -74,7 +73,6 @@ class _AppShellState extends ConsumerState<AppShell> {
     _api?.profileRequired.removeListener(_onProfileRequired);
     _trophyTimer?.cancel();
     _life?.dispose();
-    _taps?.cancel();
     _router?.routerDelegate.removeListener(_onRoute);
     super.dispose();
   }
@@ -132,28 +130,17 @@ class _AppShellState extends ConsumerState<AppShell> {
       ref.read(tracksProvider.future).ignore();
       // A friend's invite code from onboarding is claimed once the learner is signed in with email (plan v2 Phase 4).
       unawaited(_claimInviteCode());
-      // Push token (BOLT-0018): a no-op until Firebase is set up (U-notifications, D-…-33).
-      unawaited(ref.read(pushRegistrarProvider).registerIfAvailable());
     });
   }
 
-  /// Release 2.3: a tapped notification opens its exact screen; the daily reminder is kept scheduled; screen
-  /// views and notification opens go to the consented analytics queue.
+  /// Release 2.3: the daily reminder is kept scheduled; screen views go to the consented analytics queue. Tapped
+  /// notifications are handled above the router, in PushHost.
   Future<void> _startEngage() async {
     final router = ref.read(routerProvider);
     _router = router;
     router.routerDelegate.addListener(_onRoute);
     _onRoute();
     final device = ref.read(deviceNotificationsProvider);
-    void open(String route, String source) {
-      if (!isSafeRoute(route) || !mounted) return;
-      track(ref, Ev.notificationOpen, {'source': source});
-      unawaited(router.push(route));
-    }
-
-    _taps = device.taps.listen((r) => open(r, 'reminder'));
-    final launch = await device.takeLaunchRoute();
-    if (launch != null) open(launch, 'reminder');
     try {
       final memory = await ref.read(engageMemoryProvider.future);
       // Alarms do not survive a phone restart or an app update, so set the reminder again on every start.

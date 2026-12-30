@@ -1,0 +1,731 @@
+# SSC CGL Tier 2, Paper 2 Statistics questions, part 2: correlation and regression, probability, random variables, sampling.
+# Original HeyMey questions, not copied from any previous-year paper. Shown as "practice set, not official" until verified.
+# Drafted by Ezhuthu; review by Thirutham. All data are made up for practice.
+set: fx-ssc-stats-2
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original questions written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md) against the SSC CGL 2025 notice syllabus (Tier-II Paper II Statistics) and the government sources cited in content/lessons/fx-ssc-stats-2.yaml. Not taken from any previous-year paper. In review."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-30
+  exam: ssc-cgl
+questions:
+  # ---------------------------------------------------------------------------
+  # Topic 21: Correlation and Regression
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a521-4000-8000-000000000001
+    topic_id: 0231dc7a-b7ad-769e-8a7f-6dfe09790714
+    difficulty: 1
+    stem: "The covariance of x and y is 18, and their standard deviations are 4 and 6. What is the correlation coefficient?"
+    options:
+      - { id: a, text: "0.5" }
+      - { id: b, text: "1.33" }
+      - { id: c, text: "0.75" }
+      - { id: d, text: "0.03" }
+    correct: c
+    explanation: >-
+      r = Cov(x, y)/(sₓ s_y) = 18/(4 × 6) = 18/24 = 0.75. Check: 0.75 × 24 = 18. Option b is upside down, and it cannot be right because
+      r never exceeds 1. Option a divides by 36, the variance of y. Option d divides by the product of the two variances, 16 × 36 = 576.
+
+  - id: 6a140000-a521-4000-8000-000000000002
+    topic_id: 0231dc7a-b7ad-769e-8a7f-6dfe09790714
+    difficulty: 2
+    stem: "The two regression coefficients are b_yx = 0.8 and b_xy = 0.45. What is the correlation coefficient?"
+    options:
+      - { id: a, text: "0.36" }
+      - { id: b, text: "0.6" }
+      - { id: c, text: "0.625" }
+      - { id: d, text: "−0.6" }
+    correct: b
+    explanation: >-
+      r² = b_yx × b_xy = 0.8 × 0.45 = 0.36, so r = 0.6 in size. Both coefficients are positive, so r is positive. Check: |r| is the
+      geometric mean of the two, so it must lie between 0.45 and 0.8. Option a forgets the square root. Option c is the arithmetic mean of
+      the coefficients, which is never less than r. Option d has the wrong sign.
+
+  - id: 6a140000-a521-4000-8000-000000000003
+    topic_id: 0231dc7a-b7ad-769e-8a7f-6dfe09790714
+    difficulty: 2
+    stem: "Two judges rank 9 competitors without ties, and the sum of the squares of the rank differences is 30. What is Spearman's rank correlation coefficient?"
+    options:
+      - { id: a, text: "0.25" }
+      - { id: b, text: "−0.75" }
+      - { id: c, text: "0.96" }
+      - { id: d, text: "0.75" }
+    correct: d
+    explanation: >-
+      ρ = 1 − 6Σd²/[n(n² − 1)] = 1 − 180/(9 × 80) = 1 − 180/720 = 1 − 0.25 = 0.75. Check: 720 ÷ 180 = 4, so the fraction is 1/4. Option a
+      stops before subtracting from 1. Option c leaves out the 6 (1 − 30/720). A small total of squared differences means the judges mostly
+      agree, so a negative value cannot be right.
+
+  - id: 6a140000-a521-4000-8000-000000000004
+    topic_id: 0231dc7a-b7ad-769e-8a7f-6dfe09790714
+    difficulty: 3
+    stem: "The two regression lines are x − 2y + 18 = 0 and 25x − 18y = 158. What are the means of x and y?"
+    options:
+      - { id: a, text: "x̄ = 20, ȳ = 19" }
+      - { id: b, text: "x̄ = 19, ȳ = 20" }
+      - { id: c, text: "x̄ = 18, ȳ = 18" }
+      - { id: d, text: "x̄ = 2, ȳ = 10" }
+    correct: a
+    explanation: >-
+      Both regression lines pass through (x̄, ȳ), so solve them together. From the first, x = 2y − 18. Then 25(2y − 18) − 18y = 158, so
+      32y = 608 and y = 19, giving x = 20. Check: 20 − 38 + 18 = 0 and 500 − 342 = 158. Options c and d satisfy the first equation only, so
+      testing just one line is not enough. Option b swaps the two means.
+
+  - id: 6a140000-a521-4000-8000-000000000005
+    topic_id: 0231dc7a-b7ad-769e-8a7f-6dfe09790714
+    difficulty: 4
+    stem: "If the regression lines are x − 2y + 18 = 0 and 25x − 18y = 158, what is the correlation coefficient between x and y?"
+    options:
+      - { id: a, text: "0.36" }
+      - { id: b, text: "0.6" }
+      - { id: c, text: "−0.6" }
+      - { id: d, text: "1.67" }
+    correct: b
+    explanation: >-
+      Take the first as y on x: y = x/2 + 9, so b_yx = 1/2. Take the second as x on y: x = 18y/25 + 158/25, so b_xy = 0.72. Then
+      r² = 0.36 and r = 0.6, positive because both slopes are positive. Check the other choice: b_xy = 2 and b_yx = 25/18 give a product
+      above 1, which is impossible. That wrong choice leads to option d. Option a is r².
+
+  - id: 6a140000-a521-4000-8000-000000000006
+    topic_id: 0231dc7a-b7ad-769e-8a7f-6dfe09790714
+    difficulty: 3
+    stem: "The correlation coefficient of x and y is 0.7. If u = 2x + 3 and v = 1 − 5y, what is the correlation coefficient of u and v?"
+    options:
+      - { id: a, text: "0.7" }
+      - { id: b, text: "−0.28" }
+      - { id: c, text: "−0.7" }
+      - { id: d, text: "0.28" }
+    correct: c
+    explanation: >-
+      Changing the origin (adding 3 or 1) has no effect. Changing the scale does not affect the size of r, but multiplying just one of the
+      variables by a negative number reverses the sign. Here only y has a negative multiplier, so r becomes −0.7. Check:
+      Cov(u, v) = −10 Cov(x, y), and s_u s_v = 2 × 5 × sₓs_y, so the ratio is −0.7. Option b wrongly multiplies r by 2/5 as well.
+
+  - id: 6a140000-a521-4000-8000-000000000007
+    topic_id: 0231dc7a-b7ad-769e-8a7f-6dfe09790714
+    difficulty: 2
+    stem: "If the correlation coefficient of two variables is zero, their two lines of regression are:"
+    options:
+      - { id: a, text: "Coincident" }
+      - { id: b, text: "Parallel to each other" }
+      - { id: c, text: "Inclined at 45° to each other" }
+      - { id: d, text: "Perpendicular to each other" }
+    correct: d
+    explanation: >-
+      With r = 0 both regression coefficients are 0. The line of y on x becomes y = ȳ, parallel to the x-axis, and the line of x on y becomes
+      x = x̄, parallel to the y-axis. These two are perpendicular and meet at (x̄, ȳ). The lines coincide when r = ±1. They can never be
+      parallel and separate, because both must pass through the point of means.
+
+  - id: 6a140000-a521-4000-8000-000000000008
+    topic_id: 0231dc7a-b7ad-769e-8a7f-6dfe09790714
+    difficulty: 4
+    stem: "For three variables, r₁₂ = 0.48, r₁₃ = 0.64 and r₂₃ = 0. What is the multiple correlation coefficient of x₁ with x₂ and x₃ together?"
+    options:
+      - { id: a, text: "0.80" }
+      - { id: b, text: "0.64" }
+      - { id: c, text: "0.56" }
+      - { id: d, text: "1.12" }
+    correct: a
+    explanation: >-
+      R² = (r₁₂² + r₁₃² − 2r₁₂r₁₃r₂₃)/(1 − r₂₃²). With r₂₃ = 0 this is 0.2304 + 0.4096 = 0.64, so R = 0.80. Check: 0.48 : 0.64 : 0.80 = 3 : 4 : 5,
+      so the squares add exactly. Option b is R² without the root. Option d adds the two correlations and exceeds 1, which is impossible. R can
+      never be less than either simple correlation, which rules out option c.
+
+  - id: 6a140000-a521-4000-8000-000000000009
+    topic_id: 0231dc7a-b7ad-769e-8a7f-6dfe09790714
+    difficulty: 4
+    stem: "If r₁₂ = 0.68 and r₁₃ = r₂₃ = 0.6, what is the partial correlation coefficient r₁₂.₃?"
+    options:
+      - { id: a, text: "0.32" }
+      - { id: b, text: "0.40" }
+      - { id: c, text: "0.50" }
+      - { id: d, text: "0.68" }
+    correct: c
+    explanation: >-
+      r₁₂.₃ = (r₁₂ − r₁₃r₂₃)/√[(1 − r₁₃²)(1 − r₂₃²)] = (0.68 − 0.36)/√(0.64 × 0.64) = 0.32/0.64 = 0.50. Check: 0.5 × 0.64 + 0.36 = 0.68.
+      Option a is only the numerator. Option b divides by 0.8, using one of the two factors under the root. The partial value is lower than
+      0.68 because part of the link between x₁ and x₂ came through x₃.
+
+  - id: 6a140000-a521-4000-8000-000000000010
+    topic_id: 0231dc7a-b7ad-769e-8a7f-6dfe09790714
+    difficulty: 3
+    stem: "In a 2 × 2 table, 30 people have both attributes A and B, 20 have A only, 10 have B only and 40 have neither. What is Yule's coefficient of association?"
+    options:
+      - { id: a, text: "1/7" }
+      - { id: b, text: "1/6" }
+      - { id: c, text: "6/7" }
+      - { id: d, text: "5/7" }
+    correct: d
+    explanation: >-
+      Q = (ad − bc)/(ad + bc), with a = 30, b = 20, c = 10 and d = 40. So ad = 1,200 and bc = 200, and Q = 1,000/1,400 = 5/7, about 0.71. Check:
+      under independence ad would equal bc and Q would be 0; here ad is six times bc, and (6 − 1)/(6 + 1) = 5/7. Option b is bc ÷ ad.
+      The positive value shows that A and B tend to occur together.
+
+  - id: 6a140000-a521-4000-8000-000000000011
+    topic_id: 0231dc7a-b7ad-769e-8a7f-6dfe09790714
+    difficulty: 2
+    stem: "The correlation coefficient between advertising and sales is 0.8. What percent of the variation in sales is not explained by the linear regression on advertising?"
+    options:
+      - { id: a, text: "36%" }
+      - { id: b, text: "64%" }
+      - { id: c, text: "20%" }
+      - { id: d, text: "80%" }
+    correct: a
+    explanation: >-
+      The coefficient of determination is r² = 0.64, so 64% of the variation in sales is explained by the line. The rest, 1 − 0.64 = 0.36 or 36%,
+      is not explained. Check: 64 + 36 = 100. Option b is the explained part. Options c and d use r itself in place of r². An explained share
+      shows how well the line fits; it does not prove that advertising causes the sales.
+
+  - id: 6a140000-a521-4000-8000-000000000012
+    topic_id: 0231dc7a-b7ad-769e-8a7f-6dfe09790714
+    difficulty: 3
+    stem: "For two variables, x̄ = 10, ȳ = 25, sₓ = 2, s_y = 5 and r = 0.6. What is the best linear estimate of y when x = 14?"
+    options:
+      - { id: a, text: "25.96" }
+      - { id: b, text: "31" }
+      - { id: c, text: "35" }
+      - { id: d, text: "29" }
+    correct: b
+    explanation: >-
+      Use the line of y on x. b_yx = r s_y/sₓ = 0.6 × 5/2 = 1.5. Then y = 25 + 1.5 × (14 − 10) = 31. Check in SD units: x is 2 SDs above its mean,
+      so y is estimated 0.6 × 2 = 1.2 SDs above its mean, 25 + 1.2 × 5 = 31. Option a uses b_xy = 0.24 by mistake. Option c leaves r out, and
+      option d adds the 4 without a slope.
+
+  # ---------------------------------------------------------------------------
+  # Topic 22: Probability Theory
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a522-4000-8000-000000000001
+    topic_id: 565dba28-b036-7d92-8538-e6fa0e7dc790
+    difficulty: 2
+    stem: "If P(A) = 0.5, P(B) = 0.4 and P(A ∪ B) = 0.7, what is P(A | B)?"
+    options:
+      - { id: a, text: "0.2" }
+      - { id: b, text: "0.4" }
+      - { id: c, text: "0.5" }
+      - { id: d, text: "0.8" }
+    correct: c
+    explanation: >-
+      P(A ∩ B) = 0.5 + 0.4 − 0.7 = 0.2. Then P(A | B) = 0.2/0.4 = 0.5. Check: this equals P(A), so A and B are independent, and indeed
+      0.5 × 0.4 = 0.2. Option a is P(A ∩ B). Option b is P(B | A) = 0.2/0.5, the condition the other way round.
+
+  - id: 6a140000-a522-4000-8000-000000000002
+    topic_id: 565dba28-b036-7d92-8538-e6fa0e7dc790
+    difficulty: 3
+    stem: "Machine X makes 60% of a factory's bolts and machine Y makes 40%. Of their output, 2% and 6% are defective. A bolt chosen at random is defective. What is the probability that X made it?"
+    options:
+      - { id: a, text: "1/3" }
+      - { id: b, text: "1/4" }
+      - { id: c, text: "3/5" }
+      - { id: d, text: "2/3" }
+    correct: a
+    explanation: >-
+      Think of 1,000 bolts. X makes 600, of which 12 are defective. Y makes 400, of which 24 are defective. Of the 36 defective bolts 12 came
+      from X, so the probability is 12/36 = 1/3. Check by Bayes' theorem: 0.6 × 0.02/(0.6 × 0.02 + 0.4 × 0.06) = 0.012/0.036. Option b compares
+      the rates 2 and 6 only. Option c ignores the evidence, and option d is the chance for Y.
+
+  - id: 6a140000-a522-4000-8000-000000000003
+    topic_id: 565dba28-b036-7d92-8538-e6fa0e7dc790
+    difficulty: 3
+    stem: "A and B are mutually exclusive events, each with a probability greater than zero. Which statement is true?"
+    options:
+      - { id: a, text: "A and B must be independent" }
+      - { id: b, text: "P(A | B) = P(A)" }
+      - { id: c, text: "A and B must together be certain to occur" }
+      - { id: d, text: "A and B cannot be independent" }
+    correct: d
+    explanation: >-
+      Mutually exclusive means P(A ∩ B) = 0. Independence needs P(A ∩ B) = P(A)P(B), which is more than zero here. The two cannot both hold, so A
+      and B are dependent. Put simply, if B happens then A cannot, so P(A | B) = 0 and option b is false. Option c describes exhaustive events.
+      Check with one roll of a die: getting 1 and getting 2 exclude each other but are not exhaustive.
+
+  - id: 6a140000-a522-4000-8000-000000000004
+    topic_id: 565dba28-b036-7d92-8538-e6fa0e7dc790
+    difficulty: 3
+    stem: "Three balls are drawn together from a bag of 5 white and 4 black balls. What is the probability that exactly two are white?"
+    options:
+      - { id: a, text: "5/42" }
+      - { id: b, text: "10/21" }
+      - { id: c, text: "100/243" }
+      - { id: d, text: "2/3" }
+    correct: b
+    explanation: >-
+      There are 9C3 = 84 ways to draw three balls. Two white and one black can be drawn in 5C2 × 4C1 = 10 × 4 = 40 ways, so the probability is
+      40/84 = 10/21. Check by order: 3 × (5/9 × 4/8 × 4/7) = 3 × 80/504 = 240/504 = 10/21. Option a leaves out the choice of the black ball
+      (10/84). Option c treats the draws as made with replacement.
+
+  - id: 6a140000-a522-4000-8000-000000000005
+    topic_id: 565dba28-b036-7d92-8538-e6fa0e7dc790
+    difficulty: 3
+    stem: "The letters of the word SAMPLE are arranged at random. What is the probability that the two vowels are next to each other?"
+    options:
+      - { id: a, text: "1/6" }
+      - { id: b, text: "1/2" }
+      - { id: c, text: "2/3" }
+      - { id: d, text: "1/3" }
+    correct: d
+    explanation: >-
+      The six letters can be arranged in 720 ways. Treat A and E as one block: 5 items in 120 ways, and the block can be AE or EA, giving 240 ways.
+      The probability is 240/720 = 1/3. Check by places: the vowels occupy one of 15 pairs of places, and 5 of these pairs are next to each other,
+      5/15 = 1/3. Option a forgets the two orders inside the block, and option c is the chance that they are apart.
+
+  - id: 6a140000-a522-4000-8000-000000000006
+    topic_id: 565dba28-b036-7d92-8538-e6fa0e7dc790
+    difficulty: 4
+    stem: "Three independent events have probabilities 1/2, 1/3 and 1/4. What is the probability that exactly one of them occurs?"
+    options:
+      - { id: a, text: "11/24" }
+      - { id: b, text: "3/4" }
+      - { id: c, text: "1/4" }
+      - { id: d, text: "1/24" }
+    correct: a
+    explanation: >-
+      Take each in turn with the other two failing: 1/2 × 2/3 × 3/4 = 6/24; 1/2 × 1/3 × 3/4 = 3/24; 1/2 × 2/3 × 1/4 = 2/24. The total is 11/24.
+      Check: none occurs with probability 6/24, all three with 1/24, exactly two with 6/24, and 6 + 11 + 6 + 1 = 24. Option b is the chance of at
+      least one, option c is the chance of none, and option d is the chance of all three.
+
+  - id: 6a140000-a522-4000-8000-000000000007
+    topic_id: 565dba28-b036-7d92-8538-e6fa0e7dc790
+    difficulty: 3
+    stem: "A, B and C are mutually exclusive and exhaustive events with P(A) = 2P(B) = 3P(C). What is P(C)?"
+    options:
+      - { id: a, text: "6/11" }
+      - { id: b, text: "3/11" }
+      - { id: c, text: "2/11" }
+      - { id: d, text: "1/3" }
+    correct: c
+    explanation: >-
+      Let P(A) = 6k. Then P(B) = 3k and P(C) = 2k. The events are exclusive and exhaustive, so 11k = 1 and P(C) = 2/11. Check: 6/11 + 3/11 + 2/11 =
+      1, and 2 × 3/11 = 3 × 2/11 = 6/11. Options a and b are P(A) and P(B). Option d treats the three as equally likely, which the given relation
+      rules out.
+
+  - id: 6a140000-a522-4000-8000-000000000008
+    topic_id: 565dba28-b036-7d92-8538-e6fa0e7dc790
+    difficulty: 4
+    stem: "The odds against event A are 4 : 3 and the odds in favour of an independent event B are 5 : 3. What is the probability that both occur?"
+    options:
+      - { id: a, text: "5/14" }
+      - { id: b, text: "15/56" }
+      - { id: c, text: "9/56" }
+      - { id: d, text: "11/14" }
+    correct: b
+    explanation: >-
+      Odds against A of 4 : 3 mean P(A) = 3/7. Odds in favour of B of 5 : 3 mean P(B) = 5/8. As they are independent, P(both) = 3/7 × 5/8 = 15/56.
+      Check: P(not A) = 4/7, and 4/7 + 3/7 = 1. Option a uses 4/7 for A, reading "against" as "in favour". Option c uses 3/8 for B. Option d is the
+      chance that at least one occurs.
+
+  - id: 6a140000-a522-4000-8000-000000000009
+    topic_id: 565dba28-b036-7d92-8538-e6fa0e7dc790
+    difficulty: 2
+    stem: "In which situation does the classical definition of probability fail?"
+    options:
+      - { id: a, text: "A fair die is rolled once" }
+      - { id: b, text: "A card is drawn from a well-shuffled pack" }
+      - { id: c, text: "A coin known to be biased is tossed" }
+      - { id: d, text: "Two fair coins are tossed together" }
+    correct: c
+    explanation: >-
+      The classical definition divides favourable outcomes by all outcomes, and it needs a finite number of equally likely outcomes. With a biased coin
+      head and tail are not equally likely, so 1/2 would be wrong. The chance of a head must then be estimated from relative frequency in many tosses,
+      the statistical definition. In options a, b and d the outcomes are equally likely: 6 faces, 52 cards, and 4 ordered pairs of coin results.
+
+  - id: 6a140000-a522-4000-8000-000000000010
+    topic_id: 565dba28-b036-7d92-8538-e6fa0e7dc790
+    difficulty: 4
+    stem: "If P(A) = 0.6 and P(B) = 0.7, what is the least possible value of P(A ∩ B)?"
+    options:
+      - { id: a, text: "0" }
+      - { id: b, text: "0.42" }
+      - { id: c, text: "0.6" }
+      - { id: d, text: "0.3" }
+    correct: d
+    explanation: >-
+      P(A ∪ B) = P(A) + P(B) − P(A ∩ B) cannot be more than 1. So P(A ∩ B) ≥ 0.6 + 0.7 − 1 = 0.3. Check with 10 equally likely outcomes: A has 6 and
+      B has 7, so at least 3 must be shared. Option a would make the union 1.3. Option b is the value when the events are independent. Option c is the
+      greatest possible value, reached when A lies inside B.
+
+  - id: 6a140000-a522-4000-8000-000000000011
+    topic_id: 565dba28-b036-7d92-8538-e6fa0e7dc790
+    difficulty: 2
+    stem: "Two fair dice, one red and one blue, are thrown and the sum is 9. What is the probability that the red die shows 4?"
+    options:
+      - { id: a, text: "1/6" }
+      - { id: b, text: "1/4" }
+      - { id: c, text: "1/9" }
+      - { id: d, text: "1/36" }
+    correct: b
+    explanation: >-
+      Given a sum of 9, the outcomes (red, blue) are (3, 6), (4, 5), (5, 4) and (6, 3). These four are equally likely and one has red 4, so the
+      probability is 1/4. Check by formula: P(red 4 and sum 9)/P(sum 9) = (1/36)/(4/36) = 1/4. Option a ignores the information about the sum. Option
+      c is the chance of a sum of 9, and option d is the chance of both without the condition.
+
+  - id: 6a140000-a522-4000-8000-000000000012
+    topic_id: 565dba28-b036-7d92-8538-e6fa0e7dc790
+    difficulty: 3
+    stem: "Urn I holds 3 red and 2 blue balls, and urn II holds 1 red and 3 blue balls. An urn is chosen at random and one ball is drawn. What is the probability that it is red?"
+    options:
+      - { id: a, text: "17/40" }
+      - { id: b, text: "4/9" }
+      - { id: c, text: "17/20" }
+      - { id: d, text: "3/20" }
+    correct: a
+    explanation: >-
+      By total probability, P(red) = ½ × 3/5 + ½ × 1/4 = 3/10 + 1/8 = 17/40. Check with blue: ½ × 2/5 + ½ × 3/4 = 1/5 + 3/8 = 23/40, and
+      17/40 + 23/40 = 1. Option b pools the balls (4 red out of 9), but the urns, not the balls, are equally likely. Option c forgets the factor ½, and
+      option d multiplies 3/5 by 1/4.
+
+  # ---------------------------------------------------------------------------
+  # Topic 23: Random Variable and Probability Distributions
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a523-4000-8000-000000000001
+    topic_id: d6321a2b-cd5a-7205-84b8-9e1d0c7ede5a
+    difficulty: 2
+    stem: "A random variable X takes the values 0, 1, 2 and 3 with probabilities k, 2k, 3k and 4k. What is E(X)?"
+    options:
+      - { id: a, text: "1.5" }
+      - { id: b, text: "2" }
+      - { id: c, text: "3" }
+      - { id: d, text: "20" }
+    correct: b
+    explanation: >-
+      The probabilities add to 10k = 1, so k = 0.1. E(X) = 0 × 0.1 + 1 × 0.2 + 2 × 0.3 + 3 × 0.4 = 0.2 + 0.6 + 1.2 = 2. Check: 20k = 20 × 0.1 = 2.
+      Option a is the plain average of 0, 1, 2 and 3, which ignores the probabilities. Option c is the most likely value. Option d leaves k out.
+
+  - id: 6a140000-a523-4000-8000-000000000002
+    topic_id: d6321a2b-cd5a-7205-84b8-9e1d0c7ede5a
+    difficulty: 1
+    stem: "If Var(X) = 4, what is Var(3X − 2)?"
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "12" }
+      - { id: c, text: "34" }
+      - { id: d, text: "36" }
+    correct: d
+    explanation: >-
+      Var(aX + b) = a² Var(X), so Var(3X − 2) = 9 × 4 = 36. Check through the SD: the SD of X is 2, the SD of 3X − 2 is 3 × 2 = 6, and 6² = 36. Option b
+      multiplies by 3 in place of 3². Options a and c also subtract the 2, but a constant shifts all values equally and does not change the spread.
+
+  - id: 6a140000-a523-4000-8000-000000000003
+    topic_id: d6321a2b-cd5a-7205-84b8-9e1d0c7ede5a
+    difficulty: 2
+    stem: "A binomial distribution has mean 6 and variance 4. What is the number of trials n?"
+    options:
+      - { id: a, text: "18" }
+      - { id: b, text: "9" }
+      - { id: c, text: "12" }
+      - { id: d, text: "24" }
+    correct: a
+    explanation: >-
+      np = 6 and npq = 4, so q = 4/6 = 2/3 and p = 1/3. Then n = 6 ÷ 1/3 = 18. Check: 18 × 1/3 = 6 and 18 × 1/3 × 2/3 = 4. Option b divides 6 by q,
+      which is the usual slip after finding q first. Dividing the variance by the mean always gives q, the chance of failure, in a binomial distribution.
+
+  - id: 6a140000-a523-4000-8000-000000000004
+    topic_id: d6321a2b-cd5a-7205-84b8-9e1d0c7ede5a
+    difficulty: 3
+    stem: "For a Poisson variable X, P(X = 1) = P(X = 2). What is P(X = 0)?"
+    options:
+      - { id: a, text: "e⁻¹" }
+      - { id: b, text: "2e⁻²" }
+      - { id: c, text: "e⁻²" }
+      - { id: d, text: "1/2" }
+    correct: c
+    explanation: >-
+      P(1) = λe^(−λ) and P(2) = λ²e^(−λ)/2. Setting them equal gives 1 = λ/2, so λ = 2. Then P(0) = e^(−λ) = e⁻², about 0.135. Check: with λ = 2,
+      P(1) = 2e⁻² and P(2) = 4e⁻²/2 = 2e⁻², which agree. Option b is this common value of P(1) and P(2). Option a uses λ = 1.
+
+  - id: 6a140000-a523-4000-8000-000000000005
+    topic_id: d6321a2b-cd5a-7205-84b8-9e1d0c7ede5a
+    difficulty: 3
+    stem: "Marks are normally distributed with mean 50 and standard deviation 10. The area under the standard normal curve from z = 0 to z = 1 is 0.3413. What percent of candidates score more than 60?"
+    options:
+      - { id: a, text: "34.13%" }
+      - { id: b, text: "15.87%" }
+      - { id: c, text: "31.74%" }
+      - { id: d, text: "68.26%" }
+    correct: b
+    explanation: >-
+      z = (60 − 50)/10 = 1. The right half of the curve has area 0.5, so the area beyond z = 1 is 0.5 − 0.3413 = 0.1587, or 15.87%. Check: 68.26% lie
+      within one SD of the mean, leaving 31.74% for both tails, and half of that is 15.87%. Option a is the share between 50 and 60. Option c counts both
+      tails.
+
+  - id: 6a140000-a523-4000-8000-000000000006
+    topic_id: d6321a2b-cd5a-7205-84b8-9e1d0c7ede5a
+    difficulty: 3
+    stem: "The life of a bulb follows an exponential distribution with mean 5 years. What is the probability that a bulb lasts more than 5 years?"
+    options:
+      - { id: a, text: "e⁻⁵" }
+      - { id: b, text: "1 − e⁻¹" }
+      - { id: c, text: "1/2" }
+      - { id: d, text: "e⁻¹" }
+    correct: d
+    explanation: >-
+      For an exponential variable with mean 5 the rate is θ = 1/5, and P(X > t) = e^(−θt). With t = 5 this is e⁻¹, about 0.368. Check: P(X ≤ 5) =
+      1 − e⁻¹ = 0.632, and the two add to 1. Option b is that opposite event. Option c would be right only if the mean were also the median, but the
+      exponential curve is skewed to the right, so fewer than half of the bulbs outlast the mean.
+
+  - id: 6a140000-a523-4000-8000-000000000007
+    topic_id: d6321a2b-cd5a-7205-84b8-9e1d0c7ede5a
+    difficulty: 4
+    stem: "X and Y take the values 0 and 1 with joint probabilities p(0,0) = 0.1, p(0,1) = 0.2, p(1,0) = 0.3 and p(1,1) = 0.4, where p(x,y) = P(X = x, Y = y). What is Cov(X, Y)?"
+    options:
+      - { id: a, text: "0.4" }
+      - { id: b, text: "0.02" }
+      - { id: c, text: "−0.02" }
+      - { id: d, text: "0.42" }
+    correct: c
+    explanation: >-
+      E(X) = P(X = 1) = 0.3 + 0.4 = 0.7 and E(Y) = 0.2 + 0.4 = 0.6. XY is 1 only when both are 1, so E(XY) = 0.4. Cov = 0.4 − 0.7 × 0.6 = −0.02. Check with
+      the 2 × 2 rule, p₁₁p₀₀ − p₁₀p₀₁ = 0.04 − 0.06 = −0.02. Option a is E(XY) and option d is E(X)E(Y). As the covariance is not zero, X and Y are not
+      independent.
+
+  - id: 6a140000-a523-4000-8000-000000000008
+    topic_id: d6321a2b-cd5a-7205-84b8-9e1d0c7ede5a
+    difficulty: 1
+    stem: "For a random variable X, E(X) = 3 and E(X²) = 13. What is the standard deviation of X?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "4" }
+      - { id: c, text: "10" }
+      - { id: d, text: "√10" }
+    correct: a
+    explanation: >-
+      Var(X) = E(X²) − [E(X)]² = 13 − 9 = 4, so the SD is 2. Check with a variable that is 1 or 5 with equal chance: its mean is 3, E(X²) = (1 + 25)/2 = 13,
+      and each value is 2 from the mean. Option b is the variance. Options c and d subtract 3 in place of 3².
+
+  - id: 6a140000-a523-4000-8000-000000000009
+    topic_id: d6321a2b-cd5a-7205-84b8-9e1d0c7ede5a
+    difficulty: 3
+    stem: "The function f(x) = kx² for 0 ≤ x ≤ 3, and 0 elsewhere, is a probability density function. What is k?"
+    options:
+      - { id: a, text: "1/3" }
+      - { id: b, text: "1/9" }
+      - { id: c, text: "1/27" }
+      - { id: d, text: "9" }
+    correct: b
+    explanation: >-
+      The total area must be 1. The integral of kx² from 0 to 3 is k × 27/3 = 9k, so k = 1/9. Check: F(x) = x³/27, which is 1 at x = 3 as a distribution
+      function must be, and its derivative is 3x²/27 = x²/9. Option c forgets to divide by 3 when integrating. Option d is the area without k, left
+      without inverting.
+
+  - id: 6a140000-a523-4000-8000-000000000010
+    topic_id: d6321a2b-cd5a-7205-84b8-9e1d0c7ede5a
+    difficulty: 3
+    stem: "A binomial variable has n = 4 and p = 1/3. What is P(X = 2)?"
+    options:
+      - { id: a, text: "4/81" }
+      - { id: b, text: "4/27" }
+      - { id: c, text: "16/81" }
+      - { id: d, text: "8/27" }
+    correct: d
+    explanation: >-
+      P(X = 2) = 4C2 × (1/3)² × (2/3)² = 6 × 1/9 × 4/9 = 24/81 = 8/27. Check that all the probabilities add to 1: for x = 0 to 4 they are 16, 32, 24, 8 and 1
+      over 81, a total of 81/81. Option a leaves out 4C2, the number of ways to place the two successes. Option c is P(X = 0).
+
+  - id: 6a140000-a523-4000-8000-000000000011
+    topic_id: d6321a2b-cd5a-7205-84b8-9e1d0c7ede5a
+    difficulty: 2
+    stem: "X and Y are independent Poisson variables with means 2 and 3. What is the distribution of X + Y?"
+    options:
+      - { id: a, text: "Poisson with mean 6" }
+      - { id: b, text: "Binomial with mean 5" }
+      - { id: c, text: "Poisson with mean 5" }
+      - { id: d, text: "Normal with mean 5" }
+    correct: c
+    explanation: >-
+      The sum of independent Poisson variables is again Poisson, and its mean is the sum of the means: 2 + 3 = 5. Check with zero: P(X + Y = 0) =
+      e⁻² × e⁻³ = e⁻⁵, which is P(0) for a Poisson variable with mean 5. The variance also adds, 2 + 3 = 5, equal to the mean, as a Poisson variable needs;
+      a binomial would have a smaller variance. Option a multiplies the means.
+
+  - id: 6a140000-a523-4000-8000-000000000012
+    topic_id: d6321a2b-cd5a-7205-84b8-9e1d0c7ede5a
+    difficulty: 2
+    stem: "X and Y are independent random variables with variances 9 and 16. What is the variance of X − Y?"
+    options:
+      - { id: a, text: "25" }
+      - { id: b, text: "−7" }
+      - { id: c, text: "7" }
+      - { id: d, text: "5" }
+    correct: a
+    explanation: >-
+      For independent variables Var(X − Y) = Var(X) + Var(Y) = 9 + 16 = 25. The minus sign is squared: Var(X) + (−1)² Var(Y). Check: subtracting an uncertain
+      quantity adds uncertainty, so the variance of the difference must be at least as large as each part. Options b and c subtract, and a variance can never be
+      negative. Option d is the standard deviation of X − Y.
+
+  # ---------------------------------------------------------------------------
+  # Topic 24: Sampling Theory
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a524-4000-8000-000000000001
+    topic_id: f3f46a76-0c0b-73d8-8912-067e663f57ec
+    difficulty: 1
+    stem: "The average income of all households in a district, a fixed but unknown number, is an example of a:"
+    options:
+      - { id: a, text: "Statistic" }
+      - { id: b, text: "Sampling error" }
+      - { id: c, text: "Parameter" }
+      - { id: d, text: "Sampling frame" }
+    correct: c
+    explanation: >-
+      A number that describes the whole population is a parameter. It is fixed, though often unknown. If a sample of households were drawn, their average income
+      would be a statistic, and it would change from one sample to another. The difference between the two that arises from studying only a part is the sampling
+      error. The sampling frame is the list of all households from which the sample is drawn.
+
+  - id: 6a140000-a524-4000-8000-000000000002
+    topic_id: f3f46a76-0c0b-73d8-8912-067e663f57ec
+    difficulty: 1
+    stem: "How many different samples of size 2 can be drawn from a population of 6 units by simple random sampling without replacement, ignoring order?"
+    options:
+      - { id: a, text: "15" }
+      - { id: b, text: "12" }
+      - { id: c, text: "30" }
+      - { id: d, text: "36" }
+    correct: a
+    explanation: >-
+      The number is 6C2 = (6 × 5)/2 = 15. Check by listing with units 1 to 6: the first unit pairs with 5 others, the second with 4 new ones, then 3, 2 and 1,
+      a total of 15. Option c counts each pair in both orders. Option d is 6², the number of ordered samples with replacement. Under simple random sampling each
+      of the 15 samples has probability 1/15.
+
+  - id: 6a140000-a524-4000-8000-000000000003
+    topic_id: f3f46a76-0c0b-73d8-8912-067e663f57ec
+    difficulty: 1
+    stem: "A sample of 100 is drawn from a very large population whose standard deviation is 20. What is the standard error of the sample mean?"
+    options:
+      - { id: a, text: "0.2" }
+      - { id: b, text: "2" }
+      - { id: c, text: "4" }
+      - { id: d, text: "20" }
+    correct: b
+    explanation: >-
+      SE of the mean = σ/√n = 20/√100 = 20/10 = 2. Check through the variance: σ²/n = 400/100 = 4, and √4 = 2. Option a divides by n in place of √n. Option c is
+      the variance of the sample mean. Option d is the SD of single observations; averages vary much less than single values.
+
+  - id: 6a140000-a524-4000-8000-000000000004
+    topic_id: f3f46a76-0c0b-73d8-8912-067e663f57ec
+    difficulty: 4
+    stem: "A simple random sample of 25 is drawn without replacement from a population of 50 with standard deviation 7, where the variance is computed with divisor N. What is the standard error of the sample mean?"
+    options:
+      - { id: a, text: "1.4" }
+      - { id: b, text: "0.7" }
+      - { id: c, text: "0.28" }
+      - { id: d, text: "1" }
+    correct: d
+    explanation: >-
+      Without replacement, SE = (σ/√n) × √[(N − n)/(N − 1)] = (7/5) × √(25/49) = 1.4 × 5/7 = 1. Check with variances: (49/25) × (25/49) = 1. Option a leaves out the
+      finite population correction, which matters because half of the population is sampled. Option b multiplies 1.4 by the sampling fraction 1/2, and option c
+      divides 7 by 25.
+
+  - id: 6a140000-a524-4000-8000-000000000005
+    topic_id: f3f46a76-0c0b-73d8-8912-067e663f57ec
+    difficulty: 2
+    stem: "A systematic sample of 20 is to be drawn from 200 numbered units. If the random start is 7, what is the number of the fifth unit selected?"
+    options:
+      - { id: a, text: "47" }
+      - { id: b, text: "37" }
+      - { id: c, text: "57" }
+      - { id: d, text: "35" }
+    correct: a
+    explanation: >-
+      The sampling interval is k = 200 ÷ 20 = 10. The selected units are 7, 17, 27, 37, 47 and so on, so the fifth is 47. Check: 7 + (5 − 1) × 10 = 47. Option c adds
+      five intervals instead of four, and option b adds three. Option d multiplies 7 by 5. The last unit is 7 + 19 × 10 = 197, inside the population.
+
+  - id: 6a140000-a524-4000-8000-000000000006
+    topic_id: f3f46a76-0c0b-73d8-8912-067e663f57ec
+    difficulty: 2
+    stem: "Three strata contain 400, 600 and 1,000 units. A stratified sample of 100 is drawn with proportional allocation. How many units come from the third stratum?"
+    options:
+      - { id: a, text: "20" }
+      - { id: b, text: "33" }
+      - { id: c, text: "50" }
+      - { id: d, text: "30" }
+    correct: c
+    explanation: >-
+      The population is 2,000, and the sampling fraction is 100/2,000 = 1/20. The third stratum gives 1,000/20 = 50 units. Check: the first gives 20 and the second 30,
+      and 20 + 30 + 50 = 100. Option b shares the sample equally among the strata, which is equal allocation. Options a and d are the numbers for the first and second
+      strata.
+
+  - id: 6a140000-a524-4000-8000-000000000007
+    topic_id: f3f46a76-0c0b-73d8-8912-067e663f57ec
+    difficulty: 4
+    stem: "Two strata have sizes 200 and 300 and standard deviations 10 and 5. Under Neyman allocation, how many of a total sample of 70 should come from the first stratum?"
+    options:
+      - { id: a, text: "28" }
+      - { id: b, text: "40" }
+      - { id: c, text: "30" }
+      - { id: d, text: "47" }
+    correct: b
+    explanation: >-
+      Neyman allocation makes nᵢ proportional to Nᵢσᵢ. The products are 200 × 10 = 2,000 and 300 × 5 = 1,500, in the ratio 4 : 3. So the first stratum gets 4/7 of 70 = 40.
+      Check: the second gets 30, and 40 + 30 = 70. Option a uses sizes only (proportional allocation), and option d uses the SDs only. The first stratum is smaller but
+      more variable, so it needs the larger sample.
+
+  - id: 6a140000-a524-4000-8000-000000000008
+    topic_id: f3f46a76-0c0b-73d8-8912-067e663f57ec
+    difficulty: 2
+    stem: "Which of the following is a non-probability method of sampling?"
+    options:
+      - { id: a, text: "Stratified random sampling" }
+      - { id: b, text: "Cluster sampling" }
+      - { id: c, text: "Multistage random sampling" }
+      - { id: d, text: "Quota sampling" }
+    correct: d
+    explanation: >-
+      In quota sampling the interviewer is told how many people of each type to meet but chooses them freely, so the chance of selecting any person is unknown. That makes
+      it a non-probability method, like purposive and convenience sampling. In stratified, cluster and multistage random sampling, units or groups are drawn by a chance
+      process with known probabilities. Quota sampling looks like stratified sampling because both use groups, but only the latter selects at random within them.
+
+  - id: 6a140000-a524-4000-8000-000000000009
+    topic_id: f3f46a76-0c0b-73d8-8912-067e663f57ec
+    difficulty: 2
+    stem: "Which of these is a non-sampling error?"
+    options:
+      - { id: a, text: "An enumerator writes a person's age as 36 when it is 63" }
+      - { id: b, text: "A sample mean differs from the population mean because only some units were studied" }
+      - { id: c, text: "Two random samples from one population give different means" }
+      - { id: d, text: "The estimate becomes less precise because the sample is small" }
+    correct: a
+    explanation: >-
+      Writing 36 for 63 is a mistake of recording. It could happen in a census too, so it is a non-sampling error. Options b, c and d all describe variation that exists
+      because a sample was studied instead of the whole population. That is sampling error, which becomes smaller as the sample grows. Non-sampling errors need other
+      cures: training, clear questions, checks and follow-up of people who did not respond.
+
+  - id: 6a140000-a524-4000-8000-000000000010
+    topic_id: f3f46a76-0c0b-73d8-8912-067e663f57ec
+    difficulty: 3
+    stem: "A population has standard deviation 20. What sample size is needed so that, with 95% confidence (z = 1.96), the sample mean is within 3.92 of the population mean? Assume a very large population."
+    options:
+      - { id: a, text: "10" }
+      - { id: b, text: "27" }
+      - { id: c, text: "100" }
+      - { id: d, text: "196" }
+    correct: c
+    explanation: >-
+      n = (zσ/E)² = (1.96 × 20/3.92)² = (39.2/3.92)² = 10² = 100. Check: with n = 100 the standard error is 20/10 = 2, and 1.96 × 2 = 3.92, the allowed error. Option a
+      forgets to square. Option b leaves z out: (20/3.92)² is about 26.03, rounded up to 27. Sample sizes are always rounded up so that the error stays within the limit.
+
+  - id: 6a140000-a524-4000-8000-000000000011
+    topic_id: f3f46a76-0c0b-73d8-8912-067e663f57ec
+    difficulty: 3
+    stem: "Cluster sampling with complete study of the chosen clusters gives the most precise results when the units:"
+    options:
+      - { id: a, text: "Inside each cluster are alike, and the clusters differ from each other" }
+      - { id: b, text: "Inside each cluster are varied, and the clusters resemble each other" }
+      - { id: c, text: "Are all taken from one cluster" }
+      - { id: d, text: "Are chosen by the interviewer's judgement" }
+    correct: b
+    explanation: >-
+      Only some clusters are studied, so each chosen one should be a small picture of the whole population: varied inside and similar to the others. Option a describes good
+      strata. In stratified sampling every stratum is sampled, so differences between strata cause no loss, and uniformity inside them helps. Option c gives no information
+      on how clusters differ. Option d is purposive sampling, which is not a chance method.
+
+  - id: 6a140000-a524-4000-8000-000000000012
+    topic_id: f3f46a76-0c0b-73d8-8912-067e663f57ec
+    difficulty: 2
+    stem: "To reduce the standard error of a sample mean to half its present value, the sample size must be made (for a very large population):"
+    options:
+      - { id: a, text: "Half as large" }
+      - { id: b, text: "Twice as large" }
+      - { id: c, text: "Three times as large" }
+      - { id: d, text: "Four times as large" }
+    correct: d
+    explanation: >-
+      SE = σ/√n. To halve it, √n must double, so n must become 4 times as large. Check with σ = 12: n = 9 gives SE 4, and n = 36 gives SE 2. Option b would reduce the
+      standard error only to 1/√2, about 71% of its value. This is why very high precision is costly: each halving of the error needs four times the sample.

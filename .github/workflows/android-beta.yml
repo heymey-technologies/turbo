@@ -145,6 +145,13 @@ jobs:
         if: steps.changed.outputs.app == 'true'
         id: build
         working-directory: apps/mobile
+        env:
+          # Public client ids, not secrets (docs/DEPLOYMENT_SECRETS.md). Empty = crash reports and pushes stay off.
+          SENTRY_DSN: ${{ vars.SENTRY_DSN }}
+          FIREBASE_API_KEY: ${{ vars.FIREBASE_API_KEY }}
+          FIREBASE_APP_ID: ${{ vars.FIREBASE_APP_ID }}
+          FIREBASE_MESSAGING_SENDER_ID: ${{ vars.FIREBASE_MESSAGING_SENDER_ID }}
+          FIREBASE_PROJECT_ID: ${{ vars.FIREBASE_PROJECT_ID }}
         run: |
           # Shared, ever-growing versionCode (tools/release/version-code.mjs); the name comes from pubspec.yaml.
           eval "$(node ../../tools/release/version-code.mjs)"
@@ -155,6 +162,7 @@ jobs:
           # distribution=sideload keeps the in-app "download the update" prompt (the Play build uses Play updates).
           # APP_BUILD/APP_VERSION let the app compare itself with heymey-latest.json (the update check).
           common="--build-name $name --build-number $code --dart-define=APP_BUILD=$code --dart-define=APP_VERSION=$name --dart-define=API_BASE_URL=${{ steps.be.outputs.url }} --dart-define=DISTRIBUTION=sideload --dart-define=GOOGLE_WEB_CLIENT_ID=${{ vars.GOOGLE_WEB_CLIENT_ID }}"
+          common="$common --dart-define=SENTRY_DSN=$SENTRY_DSN --dart-define=FIREBASE_API_KEY=$FIREBASE_API_KEY --dart-define=FIREBASE_APP_ID=$FIREBASE_APP_ID --dart-define=FIREBASE_MESSAGING_SENDER_ID=$FIREBASE_MESSAGING_SENDER_ID --dart-define=FIREBASE_PROJECT_ID=$FIREBASE_PROJECT_ID"
           flutter build apk --release $common
           cp build/app/outputs/flutter-apk/app-release.apk "$RUNNER_TEMP/heymey.apk"
           flutter build apk --release --split-per-abi -P force-version-code-ignoring-abi=true $common

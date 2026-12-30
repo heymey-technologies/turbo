@@ -15,13 +15,15 @@
     "ExamAlert",
     "Vacancy",
     "Cutoff",
-    "ExamAlertDraft"
+    "ExamAlertDraft",
+    "CurrentAffairsCard"
   ],
   "responsibilities": [
     "Eligibility engine (age relaxations, qualification, community, PSTM)",
     "exam pages",
     "Exam Alerts source data (human-checked)",
     "changedetection webhook intake",
+    "Current affairs cards (staff-written, published by a reviewer)",
     "Exam-agnostic catalogue: family -> exam -> stage -> paper -> section, versioned marking schemes, attempt cycles (ADR-0013)"
   ],
   "dependsOn": [

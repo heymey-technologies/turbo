@@ -37,6 +37,7 @@ export * from "./http/ai.js";
 export * from "./http/app.js";
 export * from "./http/rooms.js";
 export * from "./http/focus-apps.js";
+export * from "./http/current-affairs.js";
 export * from "./http/cosmetics.js";
 export * from "./http/syllabus-desk.js";
 export * from "./http/institutions.js";

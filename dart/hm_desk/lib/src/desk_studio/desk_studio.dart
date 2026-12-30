@@ -7,5 +7,6 @@
 ///   data/          repositories over hm_api (online) + hm_data (offline)
 library;
 
+export 'presentation/current_affairs_screen.dart';
 export 'presentation/studio_screens.dart';
 export 'presentation/question_form.dart';

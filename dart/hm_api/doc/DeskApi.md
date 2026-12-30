@@ -25,6 +25,7 @@ Method | HTTP request | Description
 [**confirmDeskPaperQuestionTopic**](DeskApi.md#confirmdeskpaperquestiontopic) | **POST** /v1/desk/paper-questions/{id}/topic | Confirm, change or clear the topic of a draft question. Role REVIEWER, OPS or ADMIN. Audited.
 [**cosmeticArtworkTicket**](DeskApi.md#cosmeticartworkticket) | **POST** /v1/desk/cosmetics/artwork-ticket | A short-lived signed upload for one artwork image on Cloudinary. 503 ARTWORK_UPLOADS_DISABLED when uploads are not set up. Role OPS or ADMIN.
 [**createAlertDraft**](DeskApi.md#createalertdraft) | **POST** /v1/desk/ops/alert-drafts | Write an Exam Alert. It must link an official page. A second person publishes it. Role OPS or ADMIN. Audited.
+[**createCurrentAffairs**](DeskApi.md#createcurrentaffairs) | **POST** /v1/desk/current-affairs | Write a card. It is saved as a draft. The source must be an https page on an official site. Roles CREATOR, REVIEWER, ADMIN. Audited.
 [**createDeskBatch**](DeskApi.md#createdeskbatch) | **POST** /v1/desk/institutions/{institutionId}/batches | Create a batch with its first invite code. ADMIN, or an INSTITUTION_ADMIN of this institution. Audited.
 [**createDeskInstitution**](DeskApi.md#createdeskinstitution) | **POST** /v1/desk/institutions | Role ADMIN. Create an institution. Audited.
 [**createDeskSeatPlan**](DeskApi.md#createdeskseatplan) | **POST** /v1/desk/institutions/{institutionId}/seat-plans | Role ADMIN. Record a seat plan after an invoice or offline payment. Audited. Price falls back to seats x the Desk default seat price.
@@ -49,6 +50,7 @@ Method | HTTP request | Description
 [**deskUsers**](DeskApi.md#deskusers) | **GET** /v1/desk/users | Search and list learners: by display name or email prefix, with track, plan and activity filters. Email is never returned. Role SUPPORT_AGENT, OPS or ADMIN.
 [**discardAlertDraft**](DeskApi.md#discardalertdraft) | **POST** /v1/desk/ops/alert-drafts/{draftId}/discard | Discard a draft. Role OPS or ADMIN. Audited.
 [**draftDeskLesson**](DeskApi.md#draftdesklesson) | **POST** /v1/desk/syllabus/topics/{topicId}/lesson-draft | Ask the AI gateway (free models first) for a lesson DRAFT for this topic. Saved as a Studio draft; never shown to learners until a reviewer approves it. Off unless the setting ai.lesson_drafts_enabled is 1. Role CREATOR or ADMIN.
+[**editCurrentAffairs**](DeskApi.md#editcurrentaffairs) | **PATCH** /v1/desk/current-affairs/{cardId} | Replace the text of a draft or withdrawn card, which makes it a draft again. A published card must be withdrawn first. Content editors edit their own. Audited.
 [**endDeskProductPromo**](DeskApi.md#enddeskproductpromo) | **POST** /v1/desk/billing/products/{productId}/promo/end | End a promo now: the product returns to its list price. Role ADMIN. Audited.
 [**enrollDeskTotp**](DeskApi.md#enrolldesktotp) | **POST** /v1/auth/desk/totp/enroll | First Desk sign-in: create the authenticator secret for this staff/partner account.
 [**exportAudit**](DeskApi.md#exportaudit) | **GET** /v1/desk/admin/audit/export | CSV of audit entries matching the filters (up to 5,000, newest first). Role ADMIN. The export itself is audited.
@@ -76,6 +78,7 @@ Method | HTTP request | Description
 [**lessonForReview**](DeskApi.md#lessonforreview) | **GET** /v1/desk/review/lessons/{lessonId} | One lesson with its source. Role REVIEWER or ADMIN.
 [**listAutomationLog**](DeskApi.md#listautomationlog) | **GET** /v1/desk/automation-log | Everything the automation did (questions and alerts published, take-downs, topic tags), newest first. Role OPS or ADMIN.
 [**listDeskChanges**](DeskApi.md#listdeskchanges) | **GET** /v1/desk/ops/changes | Who changed a flag, switch or setting, when, and from what to what (from the audit log). Role OPS or ADMIN.
+[**listDeskCurrentAffairs**](DeskApi.md#listdeskcurrentaffairs) | **GET** /v1/desk/current-affairs | Cards of every status. Content editors see their own. Roles CREATOR, REVIEWER, ADMIN.
 [**listDeskFeed**](DeskApi.md#listdeskfeed) | **GET** /v1/desk/feed | Desk Feed (plan v2 Phase 4): newest learner posts, read-only, display names only, with whether a moderator hid each. Role MODERATOR or ADMIN.
 [**listDeskInstitutions**](DeskApi.md#listdeskinstitutions) | **GET** /v1/desk/institutions | ADMIN: every institution. INSTITUTION_ADMIN: only the institutions they administer.
 [**listDeskNotifications**](DeskApi.md#listdesknotifications) | **GET** /v1/desk/notifications | The signed-in staff member's notices (queues their roles can work) with read state, filters and paging.
@@ -107,6 +110,7 @@ Method | HTTP request | Description
 [**onboardDeskInstitution**](DeskApi.md#onboarddeskinstitution) | **POST** /v1/desk/institutions/onboard | Role ADMIN. Create an institution with its administrator contact, optional first seat plan and mentors, and email each invitation with a single-use, expiring set-up link. Audited.
 [**opsSummary**](DeskApi.md#opssummary) | **GET** /v1/desk/ops/summary | Ops home: exam changes waiting, alert drafts waiting, alerts sent this week, flags on, watched official pages. Role OPS or ADMIN.
 [**papersServiceStatus**](DeskApi.md#papersservicestatus) | **GET** /v1/desk/papers/service | Whether the papers service is set up and awake, and its last run. Role OPS or ADMIN.
+[**publishCurrentAffairs**](DeskApi.md#publishcurrentaffairs) | **POST** /v1/desk/current-affairs/{cardId}/publish | Show the card to learners. Refused if the card changed after the reviewer read it. Role REVIEWER or ADMIN. Audited.
 [**questionForReview**](DeskApi.md#questionforreview) | **GET** /v1/desk/review/questions/{questionId} | One question with its marked answer and source. Role REVIEWER or ADMIN.
 [**refundFinancePayment**](DeskApi.md#refundfinancepayment) | **POST** /v1/desk/finance/payments/{purchaseId}/refund | Refund a payment through Razorpay (server side). Follows the documented rule: double charge or not delivered in full; Sparks only when the law requires; other reasons are Admin only. Audited.
 [**rejectExamChange**](DeskApi.md#rejectexamchange) | **POST** /v1/desk/exam-changes/{changeId}/reject | 
@@ -165,6 +169,7 @@ Method | HTTP request | Description
 [**updateDeskTopic**](DeskApi.md#updatedesktopic) | **PATCH** /v1/desk/syllabus/topics/{topicId} | Rename, move to another level, reorder, retire or restore a topic, or change its exams. The id never changes. Audited.
 [**updateDeskTrack**](DeskApi.md#updatedesktrack) | **PATCH** /v1/desk/tracks/{code} | Publish or hide an exam, mark it verified, set its pattern and notification link. Audited.
 [**verifyDeskTotp**](DeskApi.md#verifydesktotp) | **POST** /v1/auth/desk/totp/verify | Complete Desk sign-in with the authenticator code.
+[**withdrawCurrentAffairs**](DeskApi.md#withdrawcurrentaffairs) | **POST** /v1/desk/current-affairs/{cardId}/withdraw | Stop showing a published card. Role REVIEWER or ADMIN. Audited.
 
 
 # **addDeskInstitutionAdmin**
@@ -945,6 +950,55 @@ Name | Type | Description  | Notes
 ### Return type
 
 [**AlertDraft**](AlertDraft.md)
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **createCurrentAffairs**
+> DeskCurrentAffairsCard createCurrentAffairs(idempotencyKey, saveCurrentAffairsBody)
+
+Write a card. It is saved as a draft. The source must be an https page on an official site. Roles CREATOR, REVIEWER, ADMIN. Audited.
+
+### Example
+```dart
+import 'package:hm_api/api.dart';
+// TODO Configure HTTP Bearer authorization: bearerAuth
+// Case 1. Use String Token
+//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken('YOUR_ACCESS_TOKEN');
+// Case 2. Use Function which generate token.
+// String yourTokenGeneratorFunction() { ... }
+//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken(yourTokenGeneratorFunction);
+
+final api_instance = DeskApi();
+final idempotencyKey = 38400000-8cf0-11bd-b23e-10b96e4ef00d; // String | 
+final saveCurrentAffairsBody = SaveCurrentAffairsBody(); // SaveCurrentAffairsBody | 
+
+try {
+    final result = api_instance.createCurrentAffairs(idempotencyKey, saveCurrentAffairsBody);
+    print(result);
+} catch (e) {
+    print('Exception when calling DeskApi->createCurrentAffairs: $e\n');
+}
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **idempotencyKey** | **String**|  | 
+ **saveCurrentAffairsBody** | [**SaveCurrentAffairsBody**](SaveCurrentAffairsBody.md)|  | [optional] 
+
+### Return type
+
+[**DeskCurrentAffairsCard**](DeskCurrentAffairsCard.md)
 
 ### Authorization
 
@@ -2141,6 +2195,57 @@ Name | Type | Description  | Notes
 ### HTTP request headers
 
  - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **editCurrentAffairs**
+> DeskCurrentAffairsCard editCurrentAffairs(cardId, idempotencyKey, saveCurrentAffairsBody)
+
+Replace the text of a draft or withdrawn card, which makes it a draft again. A published card must be withdrawn first. Content editors edit their own. Audited.
+
+### Example
+```dart
+import 'package:hm_api/api.dart';
+// TODO Configure HTTP Bearer authorization: bearerAuth
+// Case 1. Use String Token
+//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken('YOUR_ACCESS_TOKEN');
+// Case 2. Use Function which generate token.
+// String yourTokenGeneratorFunction() { ... }
+//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken(yourTokenGeneratorFunction);
+
+final api_instance = DeskApi();
+final cardId = 38400000-8cf0-11bd-b23e-10b96e4ef00d; // String | 
+final idempotencyKey = 38400000-8cf0-11bd-b23e-10b96e4ef00d; // String | 
+final saveCurrentAffairsBody = SaveCurrentAffairsBody(); // SaveCurrentAffairsBody | 
+
+try {
+    final result = api_instance.editCurrentAffairs(cardId, idempotencyKey, saveCurrentAffairsBody);
+    print(result);
+} catch (e) {
+    print('Exception when calling DeskApi->editCurrentAffairs: $e\n');
+}
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **cardId** | **String**|  | 
+ **idempotencyKey** | **String**|  | 
+ **saveCurrentAffairsBody** | [**SaveCurrentAffairsBody**](SaveCurrentAffairsBody.md)|  | [optional] 
+
+### Return type
+
+[**DeskCurrentAffairsCard**](DeskCurrentAffairsCard.md)
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
  - **Accept**: application/json
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
@@ -3416,6 +3521,57 @@ Name | Type | Description  | Notes
 ### Return type
 
 [**DeskChanges**](DeskChanges.md)
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **listDeskCurrentAffairs**
+> DeskCurrentAffairsPage listDeskCurrentAffairs(status, cursor, limit)
+
+Cards of every status. Content editors see their own. Roles CREATOR, REVIEWER, ADMIN.
+
+### Example
+```dart
+import 'package:hm_api/api.dart';
+// TODO Configure HTTP Bearer authorization: bearerAuth
+// Case 1. Use String Token
+//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken('YOUR_ACCESS_TOKEN');
+// Case 2. Use Function which generate token.
+// String yourTokenGeneratorFunction() { ... }
+//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken(yourTokenGeneratorFunction);
+
+final api_instance = DeskApi();
+final status = ; // CurrentAffairsStatus | 
+final cursor = cursor_example; // String | 
+final limit = 56; // int | 
+
+try {
+    final result = api_instance.listDeskCurrentAffairs(status, cursor, limit);
+    print(result);
+} catch (e) {
+    print('Exception when calling DeskApi->listDeskCurrentAffairs: $e\n');
+}
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **status** | [**CurrentAffairsStatus**](.md)|  | [optional] 
+ **cursor** | **String**|  | [optional] 
+ **limit** | **int**|  | [optional] [default to 20]
+
+### Return type
+
+[**DeskCurrentAffairsPage**](DeskCurrentAffairsPage.md)
 
 ### Authorization
 
@@ -4945,6 +5101,57 @@ This endpoint does not need any parameter.
 ### HTTP request headers
 
  - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **publishCurrentAffairs**
+> DeskCurrentAffairsCard publishCurrentAffairs(cardId, idempotencyKey, publishCurrentAffairsBody)
+
+Show the card to learners. Refused if the card changed after the reviewer read it. Role REVIEWER or ADMIN. Audited.
+
+### Example
+```dart
+import 'package:hm_api/api.dart';
+// TODO Configure HTTP Bearer authorization: bearerAuth
+// Case 1. Use String Token
+//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken('YOUR_ACCESS_TOKEN');
+// Case 2. Use Function which generate token.
+// String yourTokenGeneratorFunction() { ... }
+//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken(yourTokenGeneratorFunction);
+
+final api_instance = DeskApi();
+final cardId = 38400000-8cf0-11bd-b23e-10b96e4ef00d; // String | 
+final idempotencyKey = 38400000-8cf0-11bd-b23e-10b96e4ef00d; // String | 
+final publishCurrentAffairsBody = PublishCurrentAffairsBody(); // PublishCurrentAffairsBody | 
+
+try {
+    final result = api_instance.publishCurrentAffairs(cardId, idempotencyKey, publishCurrentAffairsBody);
+    print(result);
+} catch (e) {
+    print('Exception when calling DeskApi->publishCurrentAffairs: $e\n');
+}
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **cardId** | **String**|  | 
+ **idempotencyKey** | **String**|  | 
+ **publishCurrentAffairsBody** | [**PublishCurrentAffairsBody**](PublishCurrentAffairsBody.md)|  | [optional] 
+
+### Return type
+
+[**DeskCurrentAffairsCard**](DeskCurrentAffairsCard.md)
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
  - **Accept**: application/json
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
@@ -7813,6 +8020,55 @@ No authorization required
 ### HTTP request headers
 
  - **Content-Type**: application/json
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **withdrawCurrentAffairs**
+> DeskCurrentAffairsCard withdrawCurrentAffairs(cardId, idempotencyKey)
+
+Stop showing a published card. Role REVIEWER or ADMIN. Audited.
+
+### Example
+```dart
+import 'package:hm_api/api.dart';
+// TODO Configure HTTP Bearer authorization: bearerAuth
+// Case 1. Use String Token
+//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken('YOUR_ACCESS_TOKEN');
+// Case 2. Use Function which generate token.
+// String yourTokenGeneratorFunction() { ... }
+//defaultApiClient.getAuthentication<HttpBearerAuth>('bearerAuth').setAccessToken(yourTokenGeneratorFunction);
+
+final api_instance = DeskApi();
+final cardId = 38400000-8cf0-11bd-b23e-10b96e4ef00d; // String | 
+final idempotencyKey = 38400000-8cf0-11bd-b23e-10b96e4ef00d; // String | 
+
+try {
+    final result = api_instance.withdrawCurrentAffairs(cardId, idempotencyKey);
+    print(result);
+} catch (e) {
+    print('Exception when calling DeskApi->withdrawCurrentAffairs: $e\n');
+}
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **cardId** | **String**|  | 
+ **idempotencyKey** | **String**|  | 
+
+### Return type
+
+[**DeskCurrentAffairsCard**](DeskCurrentAffairsCard.md)
+
+### Authorization
+
+[bearerAuth](../README.md#bearerAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
  - **Accept**: application/json
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)

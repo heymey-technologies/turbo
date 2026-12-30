@@ -1206,6 +1206,26 @@ CREATE TABLE "ExamAlertDraft" (
 );
 
 -- CreateTable
+CREATE TABLE "CurrentAffairsCard" (
+    "id" UUID NOT NULL,
+    "title" TEXT NOT NULL,
+    "summary" TEXT NOT NULL,
+    "sourceName" TEXT NOT NULL,
+    "sourceUrl" TEXT NOT NULL,
+    "eventDate" DATE NOT NULL,
+    "category" TEXT NOT NULL,
+    "examCodes" TEXT[] DEFAULT ARRAY[]::TEXT[],
+    "status" TEXT NOT NULL DEFAULT 'draft',
+    "createdBy" UUID NOT NULL,
+    "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    "updatedAt" TIMESTAMP(3) NOT NULL,
+    "publishedBy" UUID,
+    "publishedAt" TIMESTAMP(3),
+
+    CONSTRAINT "CurrentAffairsCard_pkey" PRIMARY KEY ("id")
+);
+
+-- CreateTable
 CREATE TABLE "Post" (
     "id" UUID NOT NULL,
     "authorId" UUID NOT NULL,
@@ -2872,6 +2892,9 @@ CREATE INDEX "ExamAlert_examId_publishedAt_idx" ON "ExamAlert"("examId", "publis
 
 -- CreateIndex
 CREATE INDEX "ExamAlertDraft_status_createdAt_idx" ON "ExamAlertDraft"("status", "createdAt");
+
+-- CreateIndex
+CREATE INDEX "CurrentAffairsCard_status_eventDate_id_idx" ON "CurrentAffairsCard"("status", "eventDate", "id");
 
 -- CreateIndex
 CREATE INDEX "Post_createdAt_idx" ON "Post"("createdAt");

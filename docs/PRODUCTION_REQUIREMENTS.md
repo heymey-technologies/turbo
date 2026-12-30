@@ -7,12 +7,12 @@ Owner: founder. Status: living checklist, kept with the code. Items marked **[yo
 
 | Service | Needed for | Plan note |
 | --- | --- | --- |
-| **[you]** Vercel (3-4 projects: api, marketing, app, desk) | Hosting | **Move the team to Pro before the first real payment**: Hobby is non-commercial. Region `bom1` for the API. |
+| **[you]** Vercel (3-4 projects: api, marketing, app, desk) | Hosting | Done: the team is on Pro (D-2026-12-30-01). Region `bom1` for the API. |
 | **[you]** Supabase, two projects (staging, production) | Database, Vault, cron, queues | Free tier has **no backups** and pauses when idle. Use Pro for production, or keep the nightly dump to R2 mandatory. |
-| **[you]** Razorpay (HeyMey Technologies) | Payments | Test mode now. For live: KYC complete, bank account, webhook configured. No GST registration while under the threshold (2026-12-02). |
+| **[you]** Razorpay (HeyMey Technologies) | Payments | Live since December 2026 (D-2026-12-30-01). No GST registration while under the threshold (2026-12-02). |
 | **[you]** Cloudflare R2 | APK downloads | |
 | **[you]** Brevo (primary) and Resend (fallback) | Email OTP, receipts | Verify the sending domain: SPF, DKIM, DMARC on heymey.app. |
-| **[you]** Firebase (FCM) | Push notifications | `google-services.json` for the Android app; server key in Vercel only. |
+| **[you]** Firebase (FCM) | Push notifications | Four public ids as GitHub variables, the service account key in Vercel only: `docs/DEPLOYMENT_SECRETS.md`. |
 | **[you]** Sentry, PostHog, UptimeRobot | Errors, analytics (after consent), uptime | Strip personal data from events. |
 | **[you]** Cloudinary, Render | Papers service (already running) | Turn on PDF delivery in Cloudinary; keep the Cloudinary secret on Render only. |
 | **[you]** Google Play Console (later) | Play listing | Decide billing approach first (see section 7). |
@@ -65,7 +65,7 @@ Row-level security stays on for every table; the API connects with the service r
 ## 7. Money
 
 - Decide and confirm prices (proposal: Pro 1/3/12 months ₹149/₹399/₹999, Exam Pass ₹499, Sparks packs). Edit in Desk → Finance.
-- Razorpay go-live: complete KYC, switch to live keys in Vercel production only, set `BILLING_LIVE=true`, create the webhook with its secret (events `payment.captured`, `payment.failed`, `order.paid`, `refund.created`, `refund.processed`, and for auto-renew `subscription.authenticated`, `subscription.activated`, `subscription.charged`, `subscription.pending`, `subscription.halted`, `subscription.cancelled`, `subscription.completed`, `subscription.paused`, `subscription.resumed`), place one real small payment and refund end to end, and one auto-renew subscription, its first charge, and a stop.
+- Razorpay go-live: complete KYC, switch to live keys in Vercel production only, set `BILLING_LIVE=true`, create the webhook with its secret (events `payment.captured`, `payment.failed`, `order.paid`, `refund.created`, `refund.processed`, and for auto-renew `subscription.authenticated`, `subscription.activated`, `subscription.charged`, `subscription.pending`, `subscription.halted`, `subscription.cancelled`, `subscription.completed`, `subscription.paused`, `subscription.resumed`, and for chargebacks `payment.dispute.created`, `payment.dispute.won`, `payment.dispute.lost`), place one real small payment and refund end to end, and one auto-renew subscription, its first charge, and a stop.
 - UPI Autopay (Razorpay Subscriptions): ask Razorpay to enable Subscriptions and UPI Autopay / e-mandate on the account (test and live). Plans are created by the API on first sale (no dashboard plans needed) and their ids show in Desk Finance; a price change makes a new plan, running subscriptions keep their price. `billing.autopay_enabled` (Desk setting, default 1) stops new subscriptions. Confirm the auto-renew prices (seeded equal to prepaid Pro: ₹149 a month, ₹399 every 3 months, ₹999 a year) and the refund rule for an auto-renew charge. RBI e-mandate rules: the app shows the mandate terms before Checkout and the pre-debit notice under each plan; Razorpay and the bank send the actual pre-debit notification (check it arrives in test mode).
 - Extra-tracks add-on (₹49 a month, seeded switched off): decide whether Pro on tracks 2 and 3 needs it. If yes, switch the `track_addon_1m` product on and set `billing.track_addon_required = 1` together; never one without the other. Today it gates the Pro readiness bars and trend on a non-main track.
 - Institute seat plans online: set `institutions.seat_price_paise` (per seat per month, GST included; 0 keeps online purchase off) and, if needed, `institutions.max_checkout_paise` (default ₹5,00,000 per checkout). The invoice is issued to the institution by name; add buyer GSTIN handling with the CA before the first B2B sale.

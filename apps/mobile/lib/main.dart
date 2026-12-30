@@ -4,6 +4,9 @@ import 'package:hm_core/hm_core.dart';
 import 'package:hm_design/hm_design.dart';
 import 'package:hm_features/hm_features.dart';
 
+import 'src/diagnostics/sentry_reporter.dart';
+import 'src/push/firebase_push.dart';
+import 'src/push/push_host.dart';
 import 'src/reader/pdfrx_surface.dart';
 import 'src/router.dart';
 
@@ -15,8 +18,11 @@ const appVersion = '0.1.0';
 void main() {
   ErrorReporting.runGuarded(() {
     WidgetsFlutterBinding.ensureInitialized();
-    // Errors nobody caught go to ErrorReporting.reporter (a log by default; plug a crash service in there).
+    // Errors nobody caught go to ErrorReporting.reporter: a log, or Sentry when the build carries SENTRY_DSN.
     ErrorReporting.install();
+    startCrashReporting();
+    // One object for the life of the app: UserScope rebuilds every provider when the learner signs out.
+    final push = pushTokenSourceFromEnvironment();
     runApp(
       UserScope(
         overrides: [
@@ -33,6 +39,7 @@ void main() {
             (ref) =>
                 (_) => ref.read(routerProvider).go('/today'),
           ),
+          pushTokenSourceProvider.overrideWithValue(push),
           // The in-app PDF reader draws pages with pdfrx (MIT, pdfium).
           readerSurfaceProvider.overrideWithValue(pdfrxSurface),
           liteModeProvider.overrideWith(
@@ -75,7 +82,9 @@ class HeyMeyApp extends ConsumerWidget {
         lite: ref.watch(liteModeProvider),
         child: HmToaster(
           // Soft and hard updates, and the server's APP_UPDATE_REQUIRED answer (app_update.dart).
-          child: UpdateGate(navigatorKey: rootNavigatorKey, child: child!),
+          child: PushHost(
+            child: UpdateGate(navigatorKey: rootNavigatorKey, child: child!),
+          ),
         ),
       ),
     );

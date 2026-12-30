@@ -5,6 +5,7 @@ import 'package:hm_design/hm_design.dart';
 import 'package:hm_core/hm_core.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../alerts/application/push_registration.dart';
 import '../application/analytics.dart';
 import '../application/device_notifications.dart';
 import '../application/engage_providers.dart';
@@ -40,6 +41,7 @@ abstract final class NotifyExplainer {
     final after = await device.request();
     track(ref, Ev.notifyPrompt, {'result': after.name});
     if (after != NotifyPermission.granted) return false;
+    unawaited(ref.read(pushRegistrarProvider).registerIfAvailable());
     final minute = memory.reminderMinute;
     final ok = await device.scheduleDaily(
       minuteOfDay: minute,

@@ -80,7 +80,7 @@ jobs:
             const permissions = isDesk ? "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
               : "camera=(self), microphone=(self), geolocation=(), payment=(self), usb=()";
             const cfg = {
-              // Only this deploy branch builds in its Vercel project (Hobby allows 100 deployments a day).
+              // Only this deploy branch builds in its Vercel project (keeps deployments few).
               git: { deploymentEnabled: { "**": false, [process.env.DEPLOY_BRANCH]: true } },
               cleanUrls: true,
               rewrites: [{ source: "/(.*)", destination: "/index.html" }],

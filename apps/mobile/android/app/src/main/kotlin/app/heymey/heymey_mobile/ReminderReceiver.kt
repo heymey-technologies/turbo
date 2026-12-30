@@ -93,7 +93,19 @@ class ReminderReceiver : BroadcastReceiver() {
 
         fun cancel(context: Context) {
             val alarms = context.getSystemService(Context.ALARM_SERVICE) as AlarmManager
-            alarms.cancel(pending(context, "", "", ""))
+            val alarm = pending(context, "", "", "")
+            alarms.cancel(alarm)
+            // Also dropped here, so isScheduled is true only while the reminder is on.
+            alarm.cancel()
         }
+
+        /** Whether the learner's own daily reminder is set on this phone. */
+        fun isScheduled(context: Context): Boolean =
+            PendingIntent.getBroadcast(
+                context,
+                REQUEST_ALARM,
+                Intent(context, ReminderReceiver::class.java),
+                PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_NO_CREATE,
+            ) != null
     }
 }

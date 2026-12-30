@@ -1,0 +1,787 @@
+# SSC CGL lessons for Quantitative Aptitude and Mathematical Abilities (shared with CHSL), part 3: algebra, geometry, mensuration, trigonometry, statistical charts, statistics and probability.
+# Written to the focus-exam lesson standard (docs/content/FOCUS_EXAMS.md) for aptitude topics. Drafted by Ezhuthu; review by Thirutham.
+review_status: in_review
+source_citation: "HeyMey original lesson written to the focus-exam lesson standard against the SSC CGL 2025 notice syllabus and the government sources in each lesson's references. In review, not yet verified."
+lessons:
+
+  - topic_id: a7cb2f97-8085-7c02-8025-a357f3889279
+    title: "Algebra: basic identities, elementary surds, graphs of linear equations"
+    reading_minutes: 7
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 9 Mathematics, chapters on number systems, polynomials and linear equations in two variables; Class 10 Mathematics, chapter on pair of linear equations in two variables"
+    body: |
+      # Algebra: identities, surds and linear graphs
+
+      ## What this topic covers
+
+      This lesson covers the standard algebraic identities, simple work with surds (roots that do not come out exactly), and straight-line graphs. It maps to the lines "Basic algebraic identities of School Algebra and Elementary surds" and "Graphs of Linear Equations" in the SSC CGL quantitative syllabus.
+
+      ## Core ideas
+
+      ### Identities as shortcuts
+
+      An identity is true for every value of its letters. The questions give one expression and ask for another, and the identity joins them. For example, if a + b and ab are known, then a² + b² = (a + b)² − 2ab. You never need a and b themselves.
+
+      ### The x + 1/x family
+
+      If x + 1/x = k, then
+
+      - x² + 1/x² = k² − 2,
+      - x³ + 1/x³ = k³ − 3k,
+      - x⁴ + 1/x⁴ = (k² − 2)² − 2.
+
+      If x − 1/x = m, then x² + 1/x² = m² + 2 and x³ − 1/x³ = m³ + 3m. Watch the signs: the difference form adds.
+
+      ### Three cubes
+
+      a³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca). The second bracket equals half of (a − b)² + (b − c)² + (c − a)². So
+
+      - if a + b + c = 0, then a³ + b³ + c³ = 3abc;
+      - for numbers close together, use the half-sum of squares.
+
+      ### Sum of squares equal to zero
+
+      A square of a real number is never negative. If a sum of squares is 0, every square is 0. When a question gives a² + b² + c² with linear terms, complete the squares.
+
+      ### Factor and remainder
+
+      The remainder when p(x) is divided by (x − a) is p(a). If (x − a) is a factor, p(a) = 0.
+
+      ### Surds
+
+      √a × √b = √(ab). To clear a root from a denominator, multiply by the **conjugate**: 1/(√a − √b) = (√a + √b)/(a − b). To compare roots of different orders, raise them all to the LCM of the orders.
+
+      ### Straight lines
+
+      The graph of ax + by = c is a straight line. Put y = 0 to find where it cuts the x-axis and x = 0 for the y-axis. With the axes it forms a right triangle of area half the product of the intercepts.
+
+      ## Table: two lines a₁x + b₁y = c₁ and a₂x + b₂y = c₂
+
+      | Condition | Lines | Solutions |
+      |---|---|---|
+      | a₁/a₂ ≠ b₁/b₂ | Cross at one point | Exactly one |
+      | a₁/a₂ = b₁/b₂ ≠ c₁/c₂ | Parallel | None |
+      | a₁/a₂ = b₁/b₂ = c₁/c₂ | Same line | Infinitely many |
+
+      ## A method you can follow
+
+      1. Compare what is given with what is asked and pick the identity that contains both.
+      2. If the expression is messy, try simple values that satisfy the condition.
+      3. Clear roots from denominators early.
+      4. For lines, find the intercepts or compare ratios.
+
+      ## Worked examples
+
+      ### Example 1: x + 1/x
+
+      If x + 1/x = 3, find x³ + 1/x³.
+
+      **Working:** 27 − 9 = 18. **Time:** 10 seconds.
+
+      ### Example 2: using a + b and ab
+
+      If a − b = 4 and ab = 21, find a² + b².
+
+      **Working:** 16 + 42 = 58. Check: a = 7, b = 3 gives 49 + 9. **Time:** 15 seconds.
+
+      ### Example 3: three cubes
+
+      Find 7³ + (−4)³ + (−3)³.
+
+      **Working:** the sum is 0, so the value is 3 × 7 × (−4) × (−3) = 252. Check: 343 − 64 − 27 = 252. **Time:** 15 seconds.
+
+      ### Example 4: conjugate
+
+      Simplify 4/(√7 − √3).
+
+      **Working:** multiply by √7 + √3: 4(√7 + √3)/4 = √7 + √3. **Time:** 20 seconds.
+
+      ### Example 5: intercepts
+
+      Find the area enclosed by 2x + 5y = 20 and the axes.
+
+      **Working:** intercepts are 10 and 4. Area = 20 square units. **Time:** 20 seconds.
+
+      ### Example 6: completing squares
+
+      If x² + y² − 4x + 6y + 13 = 0, find x + y.
+
+      **Working:** (x − 2)² + (y + 3)² = 0, so x = 2, y = −3 and x + y = −1. **Time:** 25 seconds.
+
+      ## Common traps
+
+      - Using k³ + 3k for x³ + 1/x³ when x + 1/x = k. The plus sign belongs to the difference form.
+      - Writing √(a + b) as √a + √b.
+      - Reading the coefficient of x as the x-intercept.
+      - Calling lines parallel without checking that the constants differ in ratio.
+
+      ## How it is asked
+
+      Most items give a relation and ask for the value of an expression. Line questions ask for an intercept, a meeting point, an area, or a value of k for no solution or many solutions.
+
+      ## Quick revision
+
+      - (a + b)² − (a − b)² = 4ab.
+      - a³ + b³ = (a + b)³ − 3ab(a + b).
+      - a + b + c = 0 gives a³ + b³ + c³ = 3abc.
+      - x = a + √b with a² − b = 1 gives 1/x = a − √b.
+      - Remainder for (x − a) is p(a).
+      - Slope of ax + by = c is −a/b.
+      - x-axis: y = 0. y-axis: x = 0.
+      - Parallel lines have no common solution.
+
+      ## Exam tip
+
+      > **Exam tip:** If x + 1/x = 2, then x = 1, and if x + 1/x = −2, then x = −1. Any power question on them ends at once.
+
+  - topic_id: b44b4a67-dc9b-7b04-8d01-46a5b37a446e
+    title: "Geometry: triangles and their centres, congruence and similarity, circles, chords and tangents"
+    reading_minutes: 8
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 9 Mathematics, chapters on triangles and circles; Class 10 Mathematics, chapters on triangles and circles"
+    body: |
+      # Geometry: triangles and circles
+
+      ## What this topic covers
+
+      The SSC CGL syllabus lists triangles and their centres, congruence and similarity, and circles with their chords, tangents and angles. This lesson collects the results you need and shows how to use them without long proofs.
+
+      ## Core ideas
+
+      ### Triangle basics
+
+      The angles add to 180°. An exterior angle equals the sum of the two opposite interior angles. The third side is longer than the difference of the other two and shorter than their sum.
+
+      ### Congruence
+
+      Congruent triangles match in shape and size. The tests are SSS, SAS, ASA, AAS and RHS (right angle, hypotenuse, side). SSA and AAA do not prove congruence.
+
+      ### Similarity
+
+      Similar triangles match in shape. The tests are AA, SAS (sides in ratio) and SSS (sides in ratio). If the sides are in the ratio k, then the perimeters, heights, medians and inradii are in the ratio k, and the areas are in the ratio k².
+
+      A line parallel to one side cuts the other two sides in equal ratio. The angle bisector from A meets BC at D so that BD : DC = AB : AC.
+
+      ### The four centres
+
+      - **Centroid (G):** meeting point of the medians. It divides each median 2 : 1 from the vertex.
+      - **Incentre (I):** meeting point of the angle bisectors, equally far from the sides.
+      - **Circumcentre (O):** meeting point of the perpendicular bisectors, equally far from the vertices.
+      - **Orthocentre (H):** meeting point of the heights.
+
+      In a right triangle the circumcentre is the midpoint of the hypotenuse, so the median to the hypotenuse is half of it.
+
+      ### Chords
+
+      The perpendicular from the centre bisects a chord. So (half chord)² + (distance)² = radius². Equal chords are equally far from the centre.
+
+      If two chords meet at P, inside or outside, PA × PB = PC × PD.
+
+      ### Angles in a circle
+
+      The angle at the centre is twice the angle at the circumference on the same arc. Angles in the same segment are equal. The angle in a semicircle is 90°. Opposite angles of a cyclic quadrilateral add to 180°.
+
+      ### Tangents
+
+      A tangent is at right angles to the radius at the point of contact. The two tangents from an outside point are equal. If PT is a tangent and a line from P cuts the circle at A and B, then PT² = PA × PB. The angle between a tangent and a chord equals the angle in the opposite segment.
+
+      ## Table: angle at each centre, in a triangle with angle A
+
+      | Centre | Angle BXC |
+      |---|---|
+      | Incentre | 90° + A/2 |
+      | Circumcentre (A acute) | 2A |
+      | Orthocentre (A, B and C acute) | 180° − A |
+
+      ## A method you can follow
+
+      1. Draw a rough figure and mark every given number.
+      2. Look for a right angle: radius and tangent, chord and perpendicular, semicircle.
+      3. Look for equal angles that make triangles similar.
+      4. Write one relation and solve it.
+
+      ## Worked examples
+
+      ### Example 1: incentre
+
+      In triangle ABC, angle A = 80°. I is the incentre. Find angle BIC.
+
+      **Working:** 90 + 40 = 130°. **Time:** 5 seconds.
+
+      ### Example 2: chord
+
+      A chord of a circle of radius 13 cm is 5 cm from the centre. Find its length.
+
+      **Working:** half chord = √(169 − 25) = 12, so 24 cm. **Time:** 15 seconds.
+
+      ### Example 3: similar areas
+
+      The areas of two similar triangles are 49 and 81. A side of the smaller is 14. Find the matching side of the larger.
+
+      **Working:** the side ratio is 7 : 9, so 18. **Time:** 15 seconds.
+
+      ### Example 4: angle bisector
+
+      In triangle ABC, AB = 10, AC = 15 and BC = 12.5. AD bisects angle A. Find BD.
+
+      **Working:** BD : DC = 2 : 3, so BD = 2/5 × 12.5 = 5. **Time:** 15 seconds.
+
+      ### Example 5: tangent and secant
+
+      From P a tangent PT = 6 touches a circle, and a line cuts it at A and B with PA = 4. Find PB.
+
+      **Working:** 36 = 4 × PB, so PB = 9. **Time:** 15 seconds.
+
+      ### Example 6: cyclic quadrilateral
+
+      In a cyclic quadrilateral, opposite angles are in the ratio 4 : 5. Find them.
+
+      **Working:** 9 parts = 180°, so 80° and 100°. **Time:** 10 seconds.
+
+      ## Common traps
+
+      - Using the area ratio as the side ratio. Take the square root first.
+      - Using the full chord in the right triangle in place of half.
+      - Writing PT² = PA × AB. Both lengths must start at P.
+      - Mixing up the incentre and circumcentre angle rules.
+
+      ## How it is asked
+
+      Questions describe a figure in words and ask for an angle or a length. Usually one result, used once or twice, is enough.
+
+      ## Quick revision
+
+      - AG : GD = 2 : 1.
+      - Median to the hypotenuse = half the hypotenuse.
+      - Similar triangles: area ratio = (side ratio)².
+      - Length of a tangent = √(d² − r²).
+      - Direct common tangent = √(d² − (R − r)²); transverse = √(d² − (R + r)²).
+      - Circles touching outside: d = R + r. Touching inside: d = R − r.
+      - Angle on the minor arc = 180° − half the central angle.
+      - In an equilateral triangle all four centres are the same point.
+
+      ## Exam tip
+
+      > **Exam tip:** Learn the right triangles 3-4-5, 5-12-13, 8-15-17 and 7-24-25. A chord or tangent question with neat numbers usually hides one of them.
+
+  - topic_id: e18966a9-40fe-7a2b-8441-e62b62df8748
+    title: "Mensuration: plane figures and solids"
+    reading_minutes: 8
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 8 Mathematics, chapter on mensuration; Class 9 Mathematics, chapters on Heron's formula and surface areas and volumes; Class 10 Mathematics, chapters on areas related to circles and surface areas and volumes"
+    body: |
+      # Mensuration
+
+      ## What this topic covers
+
+      Mensuration is the measurement of length, area and volume. The SSC CGL syllabus names the triangle, quadrilaterals, regular polygons, circle, right prism, right circular cone, right circular cylinder, sphere, hemisphere, rectangular parallelepiped (cuboid) and regular right pyramid with a triangular or square base.
+
+      ## Core ideas
+
+      ### Plane figures
+
+      A triangle has area half × base × height. When only the sides are known, use **Heron's formula**: √(s(s − a)(s − b)(s − c)), with s half the perimeter. An equilateral triangle of side a has area (√3/4)a² and height (√3/2)a.
+
+      A rhombus has diagonals that cross at right angles and bisect each other, so side² = (d₁/2)² + (d₂/2)².
+
+      A regular hexagon is six equilateral triangles. The interior angle of a regular polygon of n sides is 180° − 360°/n.
+
+      ### Circles
+
+      Circumference = 2πr and area = πr². A sector of angle θ is θ/360 of the circle. For a circular path, the difference of the two circumferences is 2π × width, whatever the size of the circle.
+
+      ### Prisms and cylinders
+
+      A solid with the same cross-section all the way up has volume = base area × height, and lateral (side) surface = base perimeter × height. Total surface adds the two ends.
+
+      ### Pyramids and cones
+
+      A solid that comes to a point has volume = 1/3 × base area × height. Its lateral surface is half × base perimeter × slant height. For a cone, slant height l = √(r² + h²). For a square pyramid of base side a, the slant height is √(h² + (a/2)²).
+
+      ### Spheres
+
+      A sphere has volume 4/3 πr³ and surface 4πr². A solid hemisphere has volume 2/3 πr³, curved surface 2πr² and total surface 3πr².
+
+      ### Melting and recasting
+
+      Volume does not change when a solid is recast. Number of pieces = big volume ÷ small volume. Cancel π before multiplying.
+
+      ### Percentage change
+
+      If lengths scale by a factor, areas scale by its square and volumes by its cube. For a cylinder, multiply the factor for r twice and the factor for h once.
+
+      ## Table: solids
+
+      | Solid | Volume | Curved or side surface | Total surface |
+      |---|---|---|---|
+      | Cuboid | lbh | 2h(l + b) | 2(lb + bh + hl) |
+      | Cube | a³ | 4a² | 6a² |
+      | Cylinder | πr²h | 2πrh | 2πr(r + h) |
+      | Cone | 1/3 πr²h | πrl | πr(r + l) |
+      | Sphere | 4/3 πr³ | 4πr² | 4πr² |
+      | Hemisphere | 2/3 πr³ | 2πr² | 3πr² |
+
+      ## A method you can follow
+
+      1. Name the figure and write the formula for exactly what is asked: curved, total or volume.
+      2. Find any missing length (slant height, radius from a diameter) first.
+      3. Cancel before multiplying. With π = 22/7, look for a 7.
+      4. Check the units: cm, cm² or cm³.
+
+      ## Worked examples
+
+      ### Example 1: Heron's formula
+
+      Find the area of a triangle with sides 9, 10 and 17 cm.
+
+      **Working:** s = 18. √(18 × 9 × 8 × 1) = √1,296 = 36 cm². **Time:** 30 seconds.
+
+      ### Example 2: rhombus
+
+      A rhombus has side 13 cm and one diagonal 24 cm. Find its area.
+
+      **Working:** half of the other diagonal is √(169 − 144) = 5, so it is 10. Area = 24 × 10 ÷ 2 = 120 cm². **Time:** 25 seconds.
+
+      ### Example 3: cone
+
+      A cone has radius 5 cm and height 12 cm. Find its volume in terms of π.
+
+      **Working:** 1/3 × π × 25 × 12 = 100π cm³. **Time:** 15 seconds.
+
+      ### Example 4: recasting
+
+      How many balls of radius 1 cm can be made from a ball of radius 4 cm?
+
+      **Working:** 4³ ÷ 1³ = 64. **Time:** 10 seconds.
+
+      ### Example 5: path
+
+      A circular garden of radius 14 m has a path 7 m wide around it. Find the area of the path.
+
+      **Working:** 22/7 × (21² − 14²) = 22/7 × 7 × 35 = 770 m². **Time:** 25 seconds.
+
+      ### Example 6: percentage change
+
+      The radius of a sphere grows by 10%. By how much does its volume grow?
+
+      **Working:** 1.1³ = 1.331, so 33.1%. **Time:** 10 seconds.
+
+      ## Common traps
+
+      - Using the height of a cone where the slant height is needed.
+      - Using the diameter as the radius.
+      - Taking 2πr² for the total surface of a solid hemisphere. That leaves out the flat face.
+      - Forgetting the 1/3 in pyramids and cones.
+
+      ## How it is asked
+
+      Direct questions name a solid and give two lengths. Others melt one solid into another, bend a wire from one shape into another, or change the dimensions by a percentage.
+
+      ## Quick revision
+
+      - Equilateral triangle: (√3/4)a².
+      - Regular hexagon: (3√3/2)a².
+      - Trapezium: half × (sum of parallel sides) × height.
+      - Parallelogram: base × height.
+      - Cuboid diagonal: √(l² + b² + h²); cube diagonal: a√3.
+      - Cone : cylinder with the same base and height = 1 : 3 in volume.
+      - Interior angle of a regular polygon: 180° − 360°/n.
+      - Recasting keeps volume, not surface area.
+
+      ## Exam tip
+
+      > **Exam tip:** When options have no π, expect a radius that is a multiple of 7 or 3.5. If your radius is not, check for a halved diameter.
+
+  - topic_id: 9750119d-6b17-719c-888a-5c0f89db66f4
+    title: "Trigonometry: ratios, complementary angles, heights and distances, standard identities"
+    reading_minutes: 7
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 10 Mathematics, chapters on introduction to trigonometry and some applications of trigonometry"
+    body: |
+      # Trigonometry
+
+      ## What this topic covers
+
+      Trigonometry links the angles of a right triangle to the ratios of its sides. The SSC CGL syllabus names trigonometry, trigonometric ratios, complementary angles, heights and distances, and standard identities.
+
+      ## Core ideas
+
+      ### The six ratios
+
+      In a right triangle with acute angle θ:
+
+      - sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent.
+      - cosec θ, sec θ and cot θ are the reciprocals of sin θ, cos θ and tan θ.
+
+      If one ratio is known, draw the triangle, find the third side by Pythagoras, and read off the others.
+
+      ### Complementary angles
+
+      Two angles are complementary when they add to 90°. Then sin θ = cos(90° − θ), tan θ = cot(90° − θ) and sec θ = cosec(90° − θ). So if sin A = cos B with both acute, A + B = 90°.
+
+      This pairs up long products and sums. tan 20° × tan 70° = 1, and sin² 20° + sin² 70° = 1.
+
+      ### The three identities
+
+      - sin² θ + cos² θ = 1
+      - sec² θ − tan² θ = 1
+      - cosec² θ − cot² θ = 1
+
+      The second gives (sec θ + tan θ)(sec θ − tan θ) = 1. If the sum is known, the difference is its reciprocal.
+
+      ### Useful results from them
+
+      - sin⁴ θ + cos⁴ θ = 1 − 2 sin² θ cos² θ
+      - sin⁶ θ + cos⁶ θ = 1 − 3 sin² θ cos² θ
+      - tan θ + cot θ = 1/(sin θ cos θ)
+      - The greatest value of a sin θ + b cos θ is √(a² + b²), and the least is −√(a² + b²).
+
+      ### Heights and distances
+
+      The **angle of elevation** is measured upwards from the horizontal, and the **angle of depression** downwards from it. The angle of depression from A to B equals the angle of elevation from B to A. In most problems tan is the right ratio, since it joins a height and a ground distance.
+
+      ## Table: standard values
+
+      | Angle | 0° | 30° | 45° | 60° | 90° |
+      |---|---|---|---|---|---|
+      | sin | 0 | 1/2 | 1/√2 | √3/2 | 1 |
+      | cos | 1 | √3/2 | 1/√2 | 1/2 | 0 |
+      | tan | 0 | 1/√3 | 1 | √3 | not defined |
+
+      ## A method you can follow
+
+      1. For an expression, change everything to sin and cos, or put in a simple angle such as 45°.
+      2. For a sum over many angles, pair the ones that add to 90°.
+      3. For heights, draw the figure, mark the right angle, and write tan for each triangle.
+      4. Rationalise at the end so that your answer matches the options.
+
+      ## Worked examples
+
+      ### Example 1: one ratio to another
+
+      If sin θ = 5/13 with θ acute, find tan θ.
+
+      **Working:** the adjacent side is 12, so tan θ = 5/12. **Time:** 10 seconds.
+
+      ### Example 2: dividing by cos
+
+      If tan θ = 2, find (3 sin θ + cos θ)/(sin θ + cos θ).
+
+      **Working:** divide top and bottom by cos θ: (6 + 1)/(2 + 1) = 7/3. **Time:** 15 seconds.
+
+      ### Example 3: complementary angles
+
+      Find tan 25° × tan 45° × tan 65°.
+
+      **Working:** tan 25° × tan 65° = 1, so the value is 1. **Time:** 10 seconds.
+
+      ### Example 4: sec and tan
+
+      If sec θ + tan θ = 3, find sec θ.
+
+      **Working:** sec θ − tan θ = 1/3. Adding, 2 sec θ = 10/3 and sec θ = 5/3. **Time:** 20 seconds.
+
+      ### Example 5: one observer
+
+      From a point 30 m from a tower, the angle of elevation of its top is 60°. Find the height.
+
+      **Working:** 30 × √3 = 30√3 m, about 52 m. **Time:** 10 seconds.
+
+      ### Example 6: two positions
+
+      The angle of elevation of a tower changes from 45° to 60° as an observer walks 20 m towards it. Find the height h.
+
+      **Working:** distances are h and h/√3. So h − h/√3 = 20, and h = 20√3/(√3 − 1) = 10√3(√3 + 1) = 10(3 + √3) m. **Time:** 45 seconds.
+
+      ## Common traps
+
+      - Confusing an angle with the wall and an angle with the ground.
+      - Writing sin² θ + cos² θ = 1 for two different angles that do not add to 90°.
+      - Taking the greatest value of a sin θ + b cos θ as a + b. The two never reach 1 together.
+      - Forgetting that sec θ is 1/cos θ, not 1/sin θ.
+
+      ## How it is asked
+
+      Short items ask for the value of an expression or the simplest form of an identity. Heights and distances items describe a tower, a ladder, a kite or two positions of an observer.
+
+      ## Quick revision
+
+      - tan θ = sin θ/cos θ.
+      - tan θ × tan(90° − θ) = 1.
+      - sin² 1° to sin² 89°, all 89 terms, add to 44.5.
+      - For 30° and 60° seen from the same line: height = (distance between points) × √3/2.
+      - 45° means height = distance.
+      - cos θ falls and sin θ rises as θ goes from 0° to 90°.
+      - Depression from the top = elevation from the ground.
+      - (sin θ + cos θ)² = 1 + 2 sin θ cos θ.
+
+      ## Exam tip
+
+      > **Exam tip:** If an expression is said to be the same for all θ, put θ = 45° or 30° and calculate. Avoid 0° and 90°, where some ratios are not defined.
+
+  - topic_id: 9e94ec3c-1256-7ffd-8f61-1d2a4fbda511
+    title: "Statistical Charts: histogram, frequency polygon, bar diagram, pie chart"
+    reading_minutes: 7
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-I 13.10, Tier-II 13.11), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 8 Mathematics, chapter on data handling; Class 9 Mathematics, chapter on statistics; Class 11 Statistics for Economics, chapter on presentation of data"
+    body: |
+      # Statistical Charts
+
+      ## What this topic covers
+
+      This topic tests whether you can read a chart and calculate from it. The SSC CGL syllabus names the histogram, frequency polygon, bar diagram and pie chart. The figures used in this lesson are made up for practice.
+
+      ## Core ideas
+
+      ### Bar diagram
+
+      Bars of equal width stand for separate items, such as years or products. The **length** shows the value, and there are gaps between bars.
+
+      - A **multiple** bar diagram sets two or more bars side by side for each item.
+      - A **sub-divided** bar diagram splits one bar into parts of a total.
+
+      Read the scale first. Units such as "in thousands" change the answer.
+
+      ### Pie chart
+
+      A full circle, 360°, stands for the total. Each part gets an angle in proportion:
+
+      angle = value ÷ total × 360°, and percent × 3.6 = angle in degrees.
+
+      A pie chart shows shares, not amounts. Two pie charts can be compared in amounts only when both totals are known.
+
+      ### Histogram
+
+      A histogram shows a continuous frequency distribution. The rectangles touch, because one class starts where the last one ends. The **area** of each rectangle is proportional to the frequency. With equal class widths, the height alone can be used.
+
+      With unequal widths, adjust the height:
+
+      adjusted frequency = frequency ÷ class width × smallest class width.
+
+      Classes written as 10–19, 20–29 are first made continuous: 9.5–19.5, 19.5–29.5.
+
+      ### Frequency polygon
+
+      Join the points (class mark, frequency) with straight lines. The **class mark** is the midpoint of the class. The polygon is closed on the axis at the class marks of one empty class before the first and one after the last. It can also be drawn by joining the midpoints of the tops of the rectangles in a histogram.
+
+      ## Table: choosing and reading a chart
+
+      | Chart | Data it suits | What shows the size |
+      |---|---|---|
+      | Bar diagram | Separate items, years | Length of bar |
+      | Pie chart | Parts of one total | Angle of sector |
+      | Histogram | Continuous classes | Area of rectangle |
+      | Frequency polygon | Continuous classes, easy to overlay | Height at the class mark |
+
+      ## A method you can follow
+
+      1. Read the title, units and scale.
+      2. Write down only the values the question needs.
+      3. Decide the base of any percentage: "than" and "of" point to it.
+      4. Work in ratios of angles or bars when the total cancels out.
+
+      ## Worked examples
+
+      For Examples 1 and 2, a college's 720 students choose Arts 150°, Science 120° and Commerce 90° in a pie chart.
+
+      ### Example 1: angle to number
+
+      How many chose Science?
+
+      **Working:** 120/360 × 720 = 240. **Shortcut:** 1° stands for 2 students. **Time:** 10 seconds.
+
+      ### Example 2: comparing sectors
+
+      Arts students are what percent more than Commerce students?
+
+      **Working:** (150 − 90)/90 = 66 2/3%. The total is not needed. **Time:** 15 seconds.
+
+      For Examples 3 and 4, a shop sells 50, 80, 60 and 110 fans in April, May, June and July.
+
+      ### Example 3: percentage rise
+
+      Find the percentage rise from June to July.
+
+      **Working:** 50/60 = 83 1/3%. **Time:** 15 seconds.
+
+      ### Example 4: average
+
+      In which months were sales above the monthly average?
+
+      **Working:** the average is 300/4 = 75, so May and July. **Time:** 15 seconds.
+
+      ### Example 5: unequal classes
+
+      The class 20–50 has frequency 18 and the smallest class width is 10. What height should its rectangle have?
+
+      **Working:** 18 ÷ 30 × 10 = 6. **Time:** 15 seconds.
+
+      ### Example 6: class mark
+
+      A frequency polygon has points at 12, 17, 22 and 27. What are the classes?
+
+      **Working:** the marks are 5 apart, so each class is 5 wide and extends 2.5 on both sides: 9.5–14.5, 14.5–19.5 and so on. **Time:** 20 seconds.
+
+      ## Common traps
+
+      - Comparing sectors of two pie charts as if the totals were equal.
+      - Mixing up percent and degrees: 25% is 90°.
+      - Plotting a frequency polygon at class limits.
+      - Drawing unequal classes with raw frequencies as heights.
+      - Using the later value as the base for a percentage rise.
+
+      ## How it is asked
+
+      A chart usually comes with one or more questions on ratio, average, percentage change, or difference. Some questions test the rules of drawing: gaps, class marks and heights.
+
+      ## Quick revision
+
+      - 1% = 3.6°.
+      - Bars: gaps. Histogram: no gaps.
+      - Histogram: area shows frequency.
+      - Class mark = (lower + upper)/2.
+      - Percentage change = change ÷ earlier value × 100.
+      - Ratio of angles = ratio of values in one pie chart.
+      - Close the polygon at empty classes on both ends.
+      - Always read the unit on the axis.
+
+      ## Exam tip
+
+      > **Exam tip:** Estimate first. If a sector is a bit more than a quarter of the circle, the answer must be a bit more than 25% of the total.
+
+  - topic_id: 117665e9-773a-7ec6-80be-82b5c608fd32
+    title: "Statistics and Probability (Tier 2): central tendency, standard deviation, simple probability"
+    reading_minutes: 7
+    references:
+      - "SSC, Notice of Combined Graduate Level Examination 2025, indicative syllabus (Tier-II 13.11), https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
+      - "NCERT, Class 10 Mathematics, chapters on statistics and probability; Class 11 Mathematics, chapters on statistics and probability"
+    body: |
+      # Statistics and Probability for Tier 2
+
+      ## What this topic covers
+
+      This topic belongs to the Mathematical Abilities part of Tier 2. The syllabus line is "Statistics and probability": measures of central tendency (mean, median, mode), standard deviation, and calculation of simple probabilities.
+
+      ## Core ideas
+
+      ### Mean, median and mode
+
+      - **Mean** = sum ÷ number. With frequencies, mean = Σfx ÷ Σf.
+      - **Median** is the middle value after arranging in order. For an even count, average the two middle values.
+      - **Mode** is the value that occurs most often.
+
+      For a moderately skewed distribution there is an approximate link: **mode = 3 median − 2 mean**.
+
+      ### Changing every value
+
+      If every value is multiplied by a and then b is added, the mean, median and mode change in the same way: new = a × old + b. The standard deviation changes to |a| × old. Adding b does not affect it, because the spread stays the same.
+
+      ### Standard deviation
+
+      Standard deviation (SD) measures how far values lie from the mean.
+
+      Variance = Σ(x − mean)² ÷ n = Σx²/n − mean². SD = √variance.
+
+      SD is never negative, and it is 0 only when all values are equal. For the first n natural numbers, variance = (n² − 1)/12.
+
+      ### Probability
+
+      When all outcomes are equally likely,
+
+      P(event) = favourable outcomes ÷ total outcomes, a number from 0 to 1.
+
+      - P(not A) = 1 − P(A).
+      - P(A or B) = P(A) + P(B) − P(A and B).
+      - For independent events, P(A and B) = P(A) × P(B).
+
+      "At least one" is easiest through the opposite: 1 − P(none).
+
+      ### Standard counts
+
+      A coin tossed n times has 2^n outcomes. Two dice have 36. A pack has 52 cards: 4 suits of 13, 26 red, 26 black, and 12 face cards (kings, queens, jacks).
+
+      ### With or without replacement
+
+      If an object is put back, the total stays the same for the next draw. If it is not, both the total and the favourable count go down.
+
+      ## Table: number of ways to get each sum with two dice
+
+      | Sum | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+      |---|---|---|---|---|---|---|---|---|---|---|---|
+      | Ways | 1 | 2 | 3 | 4 | 5 | 6 | 5 | 4 | 3 | 2 | 1 |
+
+      ## A method you can follow
+
+      1. For data, arrange it in order and count it.
+      2. For SD, find the mean, then deviations, squares, average, root.
+      3. For probability, write the total number of outcomes first.
+      4. Check that the probability is between 0 and 1.
+
+      ## Worked examples
+
+      ### Example 1: median
+
+      Find the median of 14, 3, 9, 21, 6.
+
+      **Working:** in order: 3, 6, 9, 14, 21. The median is 9. **Time:** 10 seconds.
+
+      ### Example 2: SD
+
+      Find the SD of 2, 4, 6, 8.
+
+      **Working:** mean 5; squares 9, 1, 1, 9; variance 20/4 = 5; SD = √5. **Time:** 25 seconds.
+
+      ### Example 3: empirical relation
+
+      Mean = 40 and mode = 46. Estimate the median.
+
+      **Working:** 3 × median = 46 + 80 = 126, so 42. **Time:** 15 seconds.
+
+      ### Example 4: dice
+
+      Two dice are thrown. Find the probability that the sum is 5.
+
+      **Working:** 4 ways out of 36 = 1/9. **Time:** 10 seconds.
+
+      ### Example 5: cards
+
+      One card is drawn. Find the probability that it is a face card or an ace.
+
+      **Working:** 12 + 4 = 16, and 16/52 = 4/13. The groups do not overlap. **Time:** 15 seconds.
+
+      ### Example 6: at least one
+
+      A coin is tossed three times. Find the probability of at least one tail.
+
+      **Working:** 1 − 1/8 = 7/8. **Time:** 10 seconds.
+
+      ## Common traps
+
+      - Finding the median without arranging the data.
+      - Adding the constant to the SD.
+      - Dividing by n − 1. For these questions divide by n unless a sample estimate is asked for.
+      - Counting the overlap twice in "or" questions.
+
+      ## How it is asked
+
+      Expect one-step questions on mean, median, mode or SD of a short list, the effect of changing all values, and probabilities with coins, dice, cards or coloured balls.
+
+      ## Quick revision
+
+      - Mode = 3 median − 2 mean (approximate).
+      - Variance = mean of squares − square of mean.
+      - SD ignores shifts and scales with |a|.
+      - First n natural numbers: mean (n + 1)/2, variance (n² − 1)/12.
+      - Two dice: 36 outcomes, 7 is the likeliest sum.
+      - P(at least one) = 1 − P(none).
+      - Independent: multiply. Mutually exclusive: add.
+      - A probability above 1 means a mistake.
+
+      ## Exam tip
+
+      > **Exam tip:** For the SD of evenly spaced numbers, divide by the common gap first. The SD of 10, 20, 30 is 10 times the SD of 1, 2, 3.

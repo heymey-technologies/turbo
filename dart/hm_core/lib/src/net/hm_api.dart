@@ -1840,6 +1840,16 @@ class HmApi {
     ),
   );
 
+  /// `GET /v1/me/current-affairs` (contract `CurrentAffairsPage` JSON): published cards of the last 60 days for my exams.
+  Future<Map<String, dynamic>> listCurrentAffairs({
+    String? category,
+    String? cursor,
+  }) async => _map(
+    await _get(
+      '/v1/me/current-affairs?${Uri(queryParameters: {'limit': '20', 'category': ?category, 'cursor': ?cursor}).query}',
+    ),
+  );
+
   /// `GET /v1/me/notices?all=true` (contract `NoticePage` JSON): the in-app inbox, newest first, every kind
   /// (new_follower, nudge, milestone).
   Future<Map<String, dynamic>> listMyNotices({String? cursor}) async => _map(
@@ -2033,6 +2043,37 @@ class HmApi {
       _map(await _write('PUT', '/v1/games/flame-dash/board', {'optIn': optIn}));
 
   // ------------------------------------------------------------------ Desk: exam changes (§20.2, OPS / ADMIN)
+
+  /// `GET /v1/desk/current-affairs` (contract `DeskCurrentAffairsPage`). `ready` is false until the table exists.
+  Future<Map<String, dynamic>> deskCurrentAffairs({
+    String? status,
+    String? cursor,
+  }) async => _map(
+    await _get(
+      '/v1/desk/current-affairs?${Uri(queryParameters: {'limit': '20', 'status': ?status, 'cursor': ?cursor}).query}',
+    ),
+  );
+
+  /// Saves a card as a draft: a new one, or the card [id] (contract `SaveCurrentAffairsBody`). Audited.
+  Future<Map<String, dynamic>> saveCurrentAffairs(
+    Map<String, Object?> body, {
+    String? id,
+  }) async => _map(
+    id == null
+        ? await _write('POST', '/v1/desk/current-affairs', body)
+        : await _write('PATCH', '/v1/desk/current-affairs/$id', body),
+  );
+
+  /// `POST /v1/desk/current-affairs/{id}/publish`. [updatedAt] is the version the reviewer read. Audited.
+  Future<void> publishCurrentAffairs(String id, String updatedAt) => _write(
+    'POST',
+    '/v1/desk/current-affairs/$id/publish',
+    {'updatedAt': updatedAt},
+  );
+
+  /// `POST /v1/desk/current-affairs/{id}/withdraw`. Audited.
+  Future<void> withdrawCurrentAffairs(String id) =>
+      _write('POST', '/v1/desk/current-affairs/$id/withdraw', null);
 
   /// `GET /v1/desk/exam-changes?status=` (contract `ExamChangePage`).
   Future<Map<String, dynamic>> deskExamChanges({

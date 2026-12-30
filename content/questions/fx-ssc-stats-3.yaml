@@ -1,0 +1,719 @@
+# SSC CGL Tier 2, Paper 2 Statistics questions, part 3: inference, analysis of variance, time series, index numbers.
+# Original HeyMey questions, not copied from any previous-year paper. Shown as "practice set, not official" until verified.
+# Drafted by Ezhuthu; review by Thirutham. All data are made up for practice.
+set: fx-ssc-stats-3
+review_status: in_review
+source:
+  kind: original
+  citation: "HeyMey original questions written to the focus-exam question standard (docs/content/FOCUS_EXAMS.md) against the SSC CGL 2025 notice syllabus (Tier-II Paper II Statistics) and the government sources cited in content/lessons/fx-ssc-stats-3.yaml. Not taken from any previous-year paper. In review."
+  url: https://www.heymey.app/
+  retrieved_at: 2026-12-30
+  exam: ssc-cgl
+questions:
+  # ---------------------------------------------------------------------------
+  # Topic 25: Statistical Inference
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a525-4000-8000-000000000001
+    topic_id: f2a5bec3-316a-7a54-8843-e390c971512d
+    difficulty: 1
+    stem: "An estimator is called unbiased for a parameter when:"
+    options:
+      - { id: a, text: "It has the smallest variance of all estimators" }
+      - { id: b, text: "It equals the parameter in every sample" }
+      - { id: c, text: "It uses all the information in the sample" }
+      - { id: d, text: "Its expected value is equal to the parameter" }
+    correct: d
+    explanation: >-
+      Unbiased means that the average of the estimator over all possible samples equals the parameter: E(t) = θ. Single samples may still give values above
+      or below it, so option b asks for too much. Option a describes efficiency, and option c describes sufficiency. An estimator can be unbiased but have a
+      large variance, so unbiasedness alone does not make an estimator good.
+
+  - id: 6a140000-a525-4000-8000-000000000002
+    topic_id: f2a5bec3-316a-7a54-8843-e390c971512d
+    difficulty: 3
+    stem: "A random sample of 144 items from a population with standard deviation 12 has mean 82. What is the 95% confidence interval for the population mean? (Take z = 1.96.)"
+    options:
+      - { id: a, text: "81.00 to 83.00" }
+      - { id: b, text: "80.04 to 83.96" }
+      - { id: c, text: "79.42 to 84.58" }
+      - { id: d, text: "58.48 to 105.52" }
+    correct: b
+    explanation: >-
+      The standard error is 12/√144 = 1. The interval is 82 ± 1.96 × 1, from 80.04 to 83.96. Check: the middle of the interval is 82 and its width is 3.92 =
+      2 × 1.96. Option a uses z = 1, which gives about 68% confidence. Option c uses 2.58, the value for 99%. Option d uses the SD of single items, 12, in place
+      of the standard error.
+
+  - id: 6a140000-a525-4000-8000-000000000003
+    topic_id: f2a5bec3-316a-7a54-8843-e390c971512d
+    difficulty: 1
+    stem: "In testing a hypothesis, a Type I error is made by:"
+    options:
+      - { id: a, text: "Rejecting a null hypothesis that is true" }
+      - { id: b, text: "Not rejecting a null hypothesis that is false" }
+      - { id: c, text: "Rejecting a null hypothesis that is false" }
+      - { id: d, text: "Not rejecting a null hypothesis that is true" }
+    correct: a
+    explanation: >-
+      A Type I error is a false alarm: the null hypothesis is true but the test rejects it. Its probability is the level of significance, α. Option b is a Type II
+      error, with probability β. Options c and d are correct decisions, and the probability of option c is the power of the test, 1 − β. A smaller α makes Type I
+      errors rarer, but for a fixed sample size it makes Type II errors more likely.
+
+  - id: 6a140000-a525-4000-8000-000000000004
+    topic_id: f2a5bec3-316a-7a54-8843-e390c971512d
+    difficulty: 3
+    stem: "A sample of 16 values from a normal population has mean 53 and standard deviation 6 (computed with divisor n − 1). To test whether the population mean is 50, the t statistic and its degrees of freedom are:"
+    options:
+      - { id: a, text: "t = 0.5 with 15" }
+      - { id: b, text: "t = 2 with 16" }
+      - { id: c, text: "t = 2 with 15" }
+      - { id: d, text: "t = 8 with 15" }
+    correct: c
+    explanation: >-
+      t = (x̄ − μ₀)/(s/√n) = (53 − 50)/(6/4) = 3/1.5 = 2, with n − 1 = 15 degrees of freedom. Check: 2 standard errors of 1.5 make 3, the gap between the means.
+      Option a divides by s without using n. Option d divides s by 16 in place of √16. Option b has the right statistic, but one degree of freedom is lost because
+      the mean is estimated from the sample.
+
+  - id: 6a140000-a525-4000-8000-000000000005
+    topic_id: f2a5bec3-316a-7a54-8843-e390c971512d
+    difficulty: 2
+    stem: "A chi-square test of independence is applied to a contingency table with 4 rows and 3 columns. How many degrees of freedom does it have?"
+    options:
+      - { id: a, text: "12" }
+      - { id: b, text: "7" }
+      - { id: c, text: "11" }
+      - { id: d, text: "6" }
+    correct: d
+    explanation: >-
+      Degrees of freedom = (r − 1)(c − 1) = 3 × 2 = 6. Check by counting: with fixed row and column totals, once 6 cells are filled the remaining 6 are decided by the
+      totals. Option a is the number of cells. Option c is one less than the number of cells, which would ignore that the row and column totals are also fixed. Option b
+      adds the rows and columns.
+
+  - id: 6a140000-a525-4000-8000-000000000006
+    topic_id: f2a5bec3-316a-7a54-8843-e390c971512d
+    difficulty: 3
+    stem: "A coin is tossed 100 times and shows 60 heads. What is the value of chi-square for testing that the coin is fair, without a continuity correction?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "4" }
+      - { id: c, text: "0.4" }
+      - { id: d, text: "20" }
+    correct: b
+    explanation: >-
+      The expected frequencies are 50 heads and 50 tails. χ² = (60 − 50)²/50 + (40 − 50)²/50 = 2 + 2 = 4, with 1 degree of freedom. Check: Z = (0.6 − 0.5)/0.05 = 2, and
+      Z² = 4, as it should be for 1 degree of freedom. Option a counts the heads only and forgets the tails. Option c forgets to square the differences.
+
+  - id: 6a140000-a525-4000-8000-000000000007
+    topic_id: f2a5bec3-316a-7a54-8843-e390c971512d
+    difficulty: 3
+    stem: "The numbers of calls in five separate hours are 2, 3, 1, 4 and 5, taken as a random sample from a Poisson distribution. What is the maximum likelihood estimate of its mean?"
+    options:
+      - { id: a, text: "3" }
+      - { id: b, text: "2" }
+      - { id: c, text: "2.5" }
+      - { id: d, text: "15" }
+    correct: a
+    explanation: >-
+      For a Poisson distribution the likelihood is greatest when λ equals the sample mean: (2 + 3 + 1 + 4 + 5)/5 = 3. Check: the log likelihood is −5λ + 15 log λ + a constant,
+      and its derivative −5 + 15/λ is zero at λ = 3. Option b is the sample variance with divisor 5. A Poisson variance equals its mean in the population, but the maximum
+      likelihood estimate comes from the sample mean. Option d is the total.
+
+  - id: 6a140000-a525-4000-8000-000000000008
+    topic_id: f2a5bec3-316a-7a54-8843-e390c971512d
+    difficulty: 5
+    stem: "X₁ and X₂ are independent observations with mean μ and variance σ². Two unbiased estimators of μ are T = (X₁ + X₂)/2 and U = (X₁ + 2X₂)/3. What is the efficiency of U relative to T?"
+    options:
+      - { id: a, text: "0.5" }
+      - { id: b, text: "5/9" }
+      - { id: c, text: "0.9" }
+      - { id: d, text: "10/9" }
+    correct: c
+    explanation: >-
+      Var(T) = (σ² + σ²)/4 = σ²/2. Var(U) = (σ² + 4σ²)/9 = 5σ²/9. The efficiency of U relative to T is Var(T)/Var(U) = (1/2)/(5/9) = 9/10 = 0.9. Check in decimals: 0.5/0.5556 =
+      0.9. U has the larger variance, so it must be less efficient, and the ratio must be below 1. That rules out option d, which is upside down. Options a and b are the
+      variances themselves, in units of σ².
+
+  - id: 6a140000-a525-4000-8000-000000000009
+    topic_id: f2a5bec3-316a-7a54-8843-e390c971512d
+    difficulty: 2
+    stem: "Which test is used to check whether two independent samples come from normal populations with equal variances?"
+    options:
+      - { id: a, text: "Paired t test" }
+      - { id: b, text: "F test" }
+      - { id: c, text: "Z test for proportions" }
+      - { id: d, text: "Chi-square test of independence" }
+    correct: b
+    explanation: >-
+      The F statistic is the ratio of two independent sample variances, so it tests whether the population variances are equal. If they are equal, the ratio should be near 1.
+      The paired t test compares means of paired readings. The Z test for proportions compares shares in large samples. The chi-square test of independence works with counts in
+      a contingency table. The F test is often done before a two-sample t test, which assumes equal variances.
+
+  - id: 6a140000-a525-4000-8000-000000000010
+    topic_id: f2a5bec3-316a-7a54-8843-e390c971512d
+    difficulty: 3
+    stem: "In a random sample of 400 voters, 240 support a proposal. To test the claim that 50% of all voters support it, what is the value of Z, with the standard error computed under the null hypothesis?"
+    options:
+      - { id: a, text: "0.2" }
+      - { id: b, text: "2" }
+      - { id: c, text: "4.08" }
+      - { id: d, text: "4" }
+    correct: d
+    explanation: >-
+      The sample proportion is 0.6. Under the null hypothesis the standard error is √(0.5 × 0.5/400) = 0.5/20 = 0.025. Z = (0.6 − 0.5)/0.025 = 4. Check with counts: the expected
+      number is 200 with SD √(400 × 0.25) = 10, and (240 − 200)/10 = 4. Option c uses the sample proportion in the standard error, which the question rules out. Z = 4 is far
+      beyond 1.96, so the claim is rejected at the 5% level.
+
+  - id: 6a140000-a525-4000-8000-000000000011
+    topic_id: f2a5bec3-316a-7a54-8843-e390c971512d
+    difficulty: 2
+    stem: "The p-value of a test is 0.03. What is the correct decision about the null hypothesis?"
+    options:
+      - { id: a, text: "Reject it at the 5% level but not at the 1% level" }
+      - { id: b, text: "Reject it at both the 5% and the 1% levels" }
+      - { id: c, text: "Reject it at the 1% level but not at the 5% level" }
+      - { id: d, text: "Do not reject it at either level" }
+    correct: a
+    explanation: >-
+      Reject the null hypothesis when the p-value is not more than the level of significance. As 0.03 is less than 0.05, it is rejected at 5%. As 0.03 is more than 0.01, it is not
+      rejected at 1%. Option c cannot happen for any p-value, because anything rejected at 1% is also rejected at 5%. The p-value is the probability of a result this extreme when
+      the null hypothesis is true; it is not the probability that the hypothesis is true.
+
+  - id: 6a140000-a525-4000-8000-000000000012
+    topic_id: f2a5bec3-316a-7a54-8843-e390c971512d
+    difficulty: 3
+    stem: "A sample from a uniform distribution on (0, θ) has mean 4. What is the estimate of θ by the method of moments?"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "2" }
+      - { id: c, text: "8" }
+      - { id: d, text: "16" }
+    correct: c
+    explanation: >-
+      The mean of a uniform distribution on (0, θ) is θ/2. The method of moments sets this equal to the sample mean: θ/2 = 4, so θ = 8. Check: a uniform distribution on (0, 8) is
+      centred at 4. Option a sets θ itself equal to the sample mean, and option b halves instead of doubling. The maximum likelihood estimate is different: it is the largest value in
+      the sample.
+
+  # ---------------------------------------------------------------------------
+  # Topic 26: Analysis of Variance
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a526-4000-8000-000000000001
+    topic_id: ba0d0128-a4eb-71cb-8fda-01a3742ea61b
+    difficulty: 1
+    stem: "The main purpose of one-way analysis of variance is to test the equality of:"
+    options:
+      - { id: a, text: "Several population variances" }
+      - { id: b, text: "Several population means" }
+      - { id: c, text: "Two population proportions" }
+      - { id: d, text: "Several correlation coefficients" }
+    correct: b
+    explanation: >-
+      Analysis of variance splits the total variation into parts and compares them, but the hypothesis it tests is that several population means are equal. Option a is the usual
+      mistake, caused by the name. In fact equal variances are assumed in ANOVA. Two proportions are compared by a Z test or chi-square. ANOVA is preferred to many separate t tests
+      because it keeps the overall chance of a false alarm at the chosen level.
+
+  - id: 6a140000-a526-4000-8000-000000000002
+    topic_id: ba0d0128-a4eb-71cb-8fda-01a3742ea61b
+    difficulty: 2
+    stem: "In a one-way ANOVA there are 4 groups and 24 observations in all. What are the degrees of freedom of the F ratio?"
+    options:
+      - { id: a, text: "4 and 20" }
+      - { id: b, text: "3 and 23" }
+      - { id: c, text: "3 and 20" }
+      - { id: d, text: "4 and 24" }
+    correct: c
+    explanation: >-
+      Between groups there are k − 1 = 3 degrees of freedom, and within groups N − k = 24 − 4 = 20. Check: 3 + 20 = 23 = N − 1, the total. Option b uses the total degrees of freedom
+      for the denominator. Option a uses the number of groups without subtracting 1. The first figure belongs to the numerator (between) and the second to the denominator (within).
+
+  - id: 6a140000-a526-4000-8000-000000000003
+    topic_id: ba0d0128-a4eb-71cb-8fda-01a3742ea61b
+    difficulty: 3
+    stem: "In a one-way ANOVA with 4 groups and 19 observations, the total sum of squares is 150 and the within-groups sum of squares is 90. What is the F ratio?"
+    options:
+      - { id: a, text: "3 1/3" }
+      - { id: b, text: "2/3" }
+      - { id: c, text: "0.3" }
+      - { id: d, text: "8 1/3" }
+    correct: a
+    explanation: >-
+      Between groups the sum of squares is 150 − 90 = 60, with 3 degrees of freedom, so its mean square is 20. Within groups the mean square is 90/15 = 6. F = 20/6 = 3 1/3. Check:
+      F = (60/90) × (15/3) = 10/3. Option b divides the sums of squares without the degrees of freedom. Option c is F upside down. Option d uses the total sum of squares, 150, in the
+      numerator (50/6).
+
+  - id: 6a140000-a526-4000-8000-000000000004
+    topic_id: ba0d0128-a4eb-71cb-8fda-01a3742ea61b
+    difficulty: 2
+    stem: "A two-way classified table has 4 rows and 5 columns with one observation in each cell. How many degrees of freedom does the error have?"
+    options:
+      - { id: a, text: "20" }
+      - { id: b, text: "19" }
+      - { id: c, text: "16" }
+      - { id: d, text: "12" }
+    correct: d
+    explanation: >-
+      Error degrees of freedom = (r − 1)(c − 1) = 3 × 4 = 12. Check by subtraction: the total is 20 − 1 = 19, rows take 3 and columns take 4, leaving 19 − 7 = 12. Option b is the total.
+      Option c is N − r, the within-groups figure if only the rows were used as groups, as in a one-way analysis. Classifying by columns as well removes 4 more.
+
+  - id: 6a140000-a526-4000-8000-000000000005
+    topic_id: ba0d0128-a4eb-71cb-8fda-01a3742ea61b
+    difficulty: 2
+    stem: "Which of these is NOT an assumption of the F test in one-way ANOVA?"
+    options:
+      - { id: a, text: "The observations are independent" }
+      - { id: b, text: "The population means are equal" }
+      - { id: c, text: "The populations have a common variance" }
+      - { id: d, text: "The populations are normal" }
+    correct: b
+    explanation: >-
+      Equality of the population means is the null hypothesis, the thing being tested, so it is not an assumption of the method. The assumptions are independent observations, normal
+      populations and a common variance. The within-groups mean square pools the variation of all groups, and this makes sense only if they share one variance, as in option c. Keep apart
+      what is assumed and what is tested.
+
+  - id: 6a140000-a526-4000-8000-000000000006
+    topic_id: ba0d0128-a4eb-71cb-8fda-01a3742ea61b
+    difficulty: 2
+    stem: "Three groups of 4 observations each have totals 12, 18 and 30. What is the correction factor used in the analysis of variance?"
+    options:
+      - { id: a, text: "5" }
+      - { id: b, text: "60" }
+      - { id: c, text: "300" }
+      - { id: d, text: "3,600" }
+    correct: c
+    explanation: >-
+      The grand total is G = 12 + 18 + 30 = 60 and N = 3 × 4 = 12. The correction factor is G²/N = 3,600/12 = 300. Check: it equals N times the square of the grand mean, 12 × 5² = 300.
+      Option a is the grand mean, option b the grand total, and option d the square of the total before dividing. The correction factor is subtracted from raw sums of squares to measure
+      variation about the mean.
+
+  - id: 6a140000-a526-4000-8000-000000000007
+    topic_id: ba0d0128-a4eb-71cb-8fda-01a3742ea61b
+    difficulty: 3
+    stem: "Three groups of 4 observations each have totals 12, 18 and 30. What is the sum of squares between groups?"
+    options:
+      - { id: a, text: "342" }
+      - { id: b, text: "21" }
+      - { id: c, text: "14" }
+      - { id: d, text: "42" }
+    correct: d
+    explanation: >-
+      SSB = (12² + 18² + 30²)/4 − G²/N = (144 + 324 + 900)/4 − 300 = 342 − 300 = 42. Check with means: they are 3, 4.5 and 7.5, the grand mean is 5, and
+      4 × [(−2)² + (−0.5)² + 2.5²] = 4 × 10.5 = 42. Option a forgets the correction factor. Option b is the mean square, 42 divided by 2 degrees of freedom, and option c divides by 3
+      groups.
+
+  - id: 6a140000-a526-4000-8000-000000000008
+    topic_id: ba0d0128-a4eb-71cb-8fda-01a3742ea61b
+    difficulty: 2
+    stem: "In an ANOVA the calculated F is 2.10 and the table value at the 5% level is 3.24. What should be concluded?"
+    options:
+      - { id: a, text: "The data do not show a significant difference between the means" }
+      - { id: b, text: "All the population means are proved to be equal" }
+      - { id: c, text: "All the means are significantly different from each other" }
+      - { id: d, text: "At least one mean is significantly different at the 5% level" }
+    correct: a
+    explanation: >-
+      The calculated F is below the table value, so the null hypothesis of equal means is not rejected at 5%. The data do not show a significant difference. This does not prove that the
+      means are equal, so option b goes too far; a larger sample might reveal a difference. Option d would follow if F were above 3.24. Option c would not follow even then, because a
+      significant F says only that not all means are equal.
+
+  - id: 6a140000-a526-4000-8000-000000000009
+    topic_id: ba0d0128-a4eb-71cb-8fda-01a3742ea61b
+    difficulty: 4
+    stem: "A two-way table has 4 rows and 6 columns with one observation per cell. The sums of squares are: total 200, rows 60 and columns 80. What is the F ratio for rows?"
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "1" }
+      - { id: c, text: "5" }
+      - { id: d, text: "0.2" }
+    correct: c
+    explanation: >-
+      The error sum of squares is 200 − 60 − 80 = 60, with (4 − 1)(6 − 1) = 15 degrees of freedom, so the error mean square is 4. The mean square for rows is 60/3 = 20. F = 20/4 = 5. Check:
+      the degrees of freedom are 3 + 5 + 15 = 23 = 24 − 1. Option a is the F ratio for columns (16/4). Option b divides the sums of squares, 60/60. Option d is F upside down.
+
+  - id: 6a140000-a526-4000-8000-000000000010
+    topic_id: ba0d0128-a4eb-71cb-8fda-01a3742ea61b
+    difficulty: 3
+    stem: "Two independent groups are compared by the pooled two-sample t test, giving t = 2.5. If the same data are analysed by one-way ANOVA, what is the value of F?"
+    options:
+      - { id: a, text: "2.5" }
+      - { id: b, text: "6.25" }
+      - { id: c, text: "5" }
+      - { id: d, text: "1.58" }
+    correct: b
+    explanation: >-
+      With two groups, one-way ANOVA and the two-tailed pooled t test are the same test, and F = t² = 2.5² = 6.25, with 1 and n₁ + n₂ − 2 degrees of freedom. Check with the data 1, 3 and 5, 7:
+      the means are 2 and 6, the pooled variance is 2, t = 4/√2 so t² = 8; and SSB = 16, MSW = 2, so F = 8. Option d is the square root of 2.5, and option c doubles t.
+
+  - id: 6a140000-a526-4000-8000-000000000011
+    topic_id: ba0d0128-a4eb-71cb-8fda-01a3742ea61b
+    difficulty: 3
+    stem: "All observations in a one-way ANOVA are converted from kilograms to grams, that is, multiplied by 1,000. What happens to the F ratio?"
+    options:
+      - { id: a, text: "It is multiplied by 1,000" }
+      - { id: b, text: "It is multiplied by 1,000,000" }
+      - { id: c, text: "It is divided by 1,000" }
+      - { id: d, text: "It does not change" }
+    correct: d
+    explanation: >-
+      Multiplying every value by 1,000 multiplies every sum of squares, and so every mean square, by 1,000². F is the ratio of two mean squares, so the factor cancels and F stays the same. This is
+      sensible, because the choice of unit should not affect the conclusion. Option b describes what happens to each mean square. Adding a constant to all the values also leaves F unchanged, since
+      deviations from the means stay the same.
+
+  - id: 6a140000-a526-4000-8000-000000000012
+    topic_id: ba0d0128-a4eb-71cb-8fda-01a3742ea61b
+    difficulty: 3
+    stem: "In a one-way ANOVA whose assumptions hold, the within-groups mean square is an unbiased estimate of:"
+    options:
+      - { id: a, text: "The common population variance, whether or not the means are equal" }
+      - { id: b, text: "The common population variance, only if all the means are equal" }
+      - { id: c, text: "The variance of the group means" }
+      - { id: d, text: "The total sum of squares" }
+    correct: a
+    explanation: >-
+      The within-groups mean square measures spread about each group's own mean. Differences between group means do not enter it, so it estimates the common variance σ² in every case. The
+      between-groups mean square estimates σ² only when the means are equal; otherwise it tends to be larger. That is option b's condition, which belongs to the other mean square. F compares the
+      two, which is why a large F points to unequal means.
+
+  # ---------------------------------------------------------------------------
+  # Topic 27: Time Series Analysis
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a527-4000-8000-000000000001
+    topic_id: c28ec9a0-6556-7844-8262-b05ee1c186c7
+    difficulty: 1
+    stem: "Sales of woollen clothes rise every winter and fall every summer. Which component of a time series does this show?"
+    options:
+      - { id: a, text: "Seasonal variation" }
+      - { id: b, text: "Secular trend" }
+      - { id: c, text: "Cyclical variation" }
+      - { id: d, text: "Irregular variation" }
+    correct: a
+    explanation: >-
+      The pattern repeats within each year and is caused by the weather, so it is seasonal variation. The trend is the smooth movement over many years. Cyclical variation also goes up and down, but over
+      periods longer than a year and without a fixed length, as in a business cycle. Irregular variation comes from chance events such as floods and does not repeat. The quickest test is the period:
+      one year or less means seasonal.
+
+  - id: 6a140000-a527-4000-8000-000000000002
+    topic_id: c28ec9a0-6556-7844-8262-b05ee1c186c7
+    difficulty: 2
+    stem: "The production of a unit in six successive years is 12, 15, 21, 18, 24 and 30. What is the 3-yearly moving average centred on the third year?"
+    options:
+      - { id: a, text: "16" }
+      - { id: b, text: "21" }
+      - { id: c, text: "18" }
+      - { id: d, text: "19.5" }
+    correct: c
+    explanation: >-
+      The average centred on the third year uses years 2, 3 and 4: (15 + 21 + 18)/3 = 54/3 = 18. Check by updating the one before it, 16: drop 12 and add 18, so it rises by 6/3 = 2 to 18. Option a is the average
+      of the first three years, which is centred on the second year. Option b is the original value (and also the next moving average). Option d averages four years.
+
+  - id: 6a140000-a527-4000-8000-000000000003
+    topic_id: c28ec9a0-6556-7844-8262-b05ee1c186c7
+    difficulty: 4
+    stem: "Output for five successive years is 10, 14, 15, 19 and 22 (thousand tonnes). Using a straight-line trend fitted by least squares, what is the estimate for the sixth year?"
+    options:
+      - { id: a, text: "21.8" }
+      - { id: b, text: "24.7" }
+      - { id: c, text: "27.6" }
+      - { id: d, text: "25" }
+    correct: b
+    explanation: >-
+      Take x = −2, −1, 0, 1, 2. Then a = 80/5 = 16 and b = Σxy/Σx² = (−20 − 14 + 0 + 19 + 44)/10 = 2.9. For the sixth year x = 3, so y = 16 + 8.7 = 24.7. Check: the fitted values 10.2, 13.1, 16, 18.9 and 21.8 add
+      to 80, the same as the data. Option a is the trend for the fifth year and option c for the seventh. Option d adds the last year's rise of 3 to 22.
+
+  - id: 6a140000-a527-4000-8000-000000000004
+    topic_id: c28ec9a0-6556-7844-8262-b05ee1c186c7
+    difficulty: 2
+    stem: "Under the multiplicative model, the trend value for a month is 200, the seasonal index is 110%, the cyclical index is 95% and the irregular index is 100%. What is the expected value for the month?"
+    options:
+      - { id: a, text: "205" }
+      - { id: b, text: "190" }
+      - { id: c, text: "220" }
+      - { id: d, text: "209" }
+    correct: d
+    explanation: >-
+      In the multiplicative model Y = T × S × C × I = 200 × 1.10 × 0.95 × 1.00 = 209. Check in steps: 200 × 1.1 = 220, and 95% of 220 = 220 − 11 = 209. Option a adds +10 and −5 to 200 as if the indices were amounts in
+      an additive model. Option c leaves out the cyclical effect, and option b leaves out the seasonal effect.
+
+  - id: 6a140000-a527-4000-8000-000000000005
+    topic_id: c28ec9a0-6556-7844-8262-b05ee1c186c7
+    difficulty: 3
+    stem: "The sales of a shop for six successive years are 20, 24, 28, 34, 38 and 42 (lakh rupees). By the method of semi-averages, what is the yearly increase in the trend?"
+    options:
+      - { id: a, text: "14" }
+      - { id: b, text: "7" }
+      - { id: c, text: "4 2/3" }
+      - { id: d, text: "2 1/3" }
+    correct: c
+    explanation: >-
+      The average of the first half is (20 + 24 + 28)/3 = 24, placed at year 2. The average of the second half is (34 + 38 + 42)/3 = 38, placed at year 5. The trend rises by 14 in 3 years, which is 4 2/3 a year. Check: from
+      24 at year 2, three steps of 4 2/3 reach 38 at year 5. Option a is the rise over the three years. Option d divides 14 by all six years.
+
+  - id: 6a140000-a527-4000-8000-000000000006
+    topic_id: c28ec9a0-6556-7844-8262-b05ee1c186c7
+    difficulty: 2
+    stem: "Actual sales in a quarter are 540 units and the seasonal index of that quarter is 120. What is the deseasonalised value?"
+    options:
+      - { id: a, text: "450" }
+      - { id: b, text: "648" }
+      - { id: c, text: "420" }
+      - { id: d, text: "432" }
+    correct: a
+    explanation: >-
+      Under the multiplicative model, deseasonalised value = actual ÷ seasonal index × 100 = 540/120 × 100 = 450. Check: 120% of 450 is 540. The index says that this quarter is usually 20% above average, so the adjusted
+      figure must be lower than the actual one. Option b multiplies by the index. Option c subtracts 120 from 540. Option d takes 20% off 540, which uses the wrong base.
+
+  - id: 6a140000-a527-4000-8000-000000000007
+    topic_id: c28ec9a0-6556-7844-8262-b05ee1c186c7
+    difficulty: 3
+    stem: "Unadjusted seasonal indices for the four quarters are 90, 110, 100 and 120. What is the adjusted index for the fourth quarter, to two decimal places?"
+    options:
+      - { id: a, text: "120.00" }
+      - { id: b, text: "115.00" }
+      - { id: c, text: "126.00" }
+      - { id: d, text: "114.29" }
+    correct: d
+    explanation: >-
+      Quarterly indices should total 400, an average of 100. The total here is 420, so multiply each by 400/420. The fourth becomes 120 × 400/420 = 114.29. Check: 120 ÷ 1.05 = 114.29, where 105 is the average of the four
+      indices. Option b spreads the excess of 20 equally by subtracting 5 from each, but the adjustment is made in proportion. Option c multiplies by 420/400, the wrong way.
+
+  - id: 6a140000-a527-4000-8000-000000000008
+    topic_id: c28ec9a0-6556-7844-8262-b05ee1c186c7
+    difficulty: 2
+    stem: "A yearly series has a regular cycle of 5 years. To remove the cyclical movement best, the period of the moving average should be:"
+    options:
+      - { id: a, text: "2 years" }
+      - { id: b, text: "5 years" }
+      - { id: c, text: "4 years" }
+      - { id: d, text: "7 years" }
+    correct: b
+    explanation: >-
+      A moving average over exactly one full cycle always contains every phase of the cycle, the highs and the lows, so they cancel and the trend remains. For a cycle of 5 years the period should be 5 years, or a multiple of it.
+      A period of 2, 4 or 7 years would include unequal parts of the cycle, and some of the wave would remain. An odd period also has the advantage that each average falls on an actual year.
+
+  - id: 6a140000-a527-4000-8000-000000000009
+    topic_id: c28ec9a0-6556-7844-8262-b05ee1c186c7
+    difficulty: 3
+    stem: "Why are 4-quarterly moving averages usually centred by averaging them in pairs?"
+    options:
+      - { id: a, text: "To remove the trend from the series" }
+      - { id: b, text: "To make the seasonal indices total 100" }
+      - { id: c, text: "Because each one falls midway between two quarters" }
+      - { id: d, text: "To recover the values lost at the two ends" }
+    correct: c
+    explanation: >-
+      The middle of four quarters lies between the second and the third, so the average does not match any actual quarter. Averaging two neighbouring moving averages gives a value that falls exactly on a quarter, and it can then be
+      compared with the original figure. With an odd period, such as 3 or 5, no centring is needed. Centring does not recover the values lost at the ends; it loses one more. The moving average estimates the trend and does not remove it.
+
+  - id: 6a140000-a527-4000-8000-000000000010
+    topic_id: c28ec9a0-6556-7844-8262-b05ee1c186c7
+    difficulty: 1
+    stem: "A sudden fall in a factory's output because of a flood is an example of:"
+    options:
+      - { id: a, text: "Secular trend" }
+      - { id: b, text: "Seasonal variation" }
+      - { id: c, text: "Cyclical variation" }
+      - { id: d, text: "Irregular variation" }
+    correct: d
+    explanation: >-
+      A flood is a chance event that does not follow a fixed pattern, so its effect is irregular (or random) variation. Strikes, fires and earthquakes have the same kind of effect. Secular trend is the slow long-term movement. Seasonal
+      variation repeats each year, and cyclical variation is a wave lasting more than a year, linked with booms and slumps. Irregular variation cannot be predicted from the past values of the series.
+
+  - id: 6a140000-a527-4000-8000-000000000011
+    topic_id: c28ec9a0-6556-7844-8262-b05ee1c186c7
+    difficulty: 2
+    stem: "If 5-yearly moving averages are calculated for a series of 20 years, for how many years is no trend value obtained?"
+    options:
+      - { id: a, text: "2" }
+      - { id: b, text: "4" }
+      - { id: c, text: "5" }
+      - { id: d, text: "15" }
+    correct: b
+    explanation: >-
+      The first average covers years 1 to 5 and is placed at year 3, so years 1 and 2 have none. The last covers years 16 to 20 and is placed at year 18, so years 19 and 20 have none. That is 4 years. Check: the number of averages is
+      20 − 5 + 1 = 16, and 20 − 16 = 4. Option a counts the loss at one end only. In general an odd period k loses k − 1 values.
+
+  - id: 6a140000-a527-4000-8000-000000000012
+    topic_id: c28ec9a0-6556-7844-8262-b05ee1c186c7
+    difficulty: 5
+    stem: "The trend of yearly total sales is y = 240 + 36x, with x in years. If x is changed to months, keeping the same origin, what is the trend equation for monthly sales?"
+    options:
+      - { id: a, text: "y = 20 + 0.25x" }
+      - { id: b, text: "y = 20 + 3x" }
+      - { id: c, text: "y = 240 + 3x" }
+      - { id: d, text: "y = 20 + 36x" }
+    correct: a
+    explanation: >-
+      A yearly total of 240 is an average of 240/12 = 20 a month. The yearly total rises by 36 a year, so the monthly figure rises by 36/12 = 3 a year, which is 3/12 = 0.25 a month. The equation is y = 20 + 0.25x. Check at x = 12 months:
+      20 + 3 = 23, and the yearly equation at x = 1 gives 276, which is 23 × 12. Option b divides the slope by 12 only once.
+
+  # ---------------------------------------------------------------------------
+  # Topic 28: Index Numbers
+  # ---------------------------------------------------------------------------
+  - id: 6a140000-a528-4000-8000-000000000001
+    topic_id: d63f5676-c20e-7ce4-8c56-a6db50ed6e18
+    difficulty: 1
+    stem: "The prices of three goods were Rs 20, Rs 30 and Rs 50 in the base year and are Rs 25, Rs 36 and Rs 64 now. What is the simple aggregative price index?"
+    options:
+      - { id: a, text: "124.33" }
+      - { id: b, text: "125" }
+      - { id: c, text: "80" }
+      - { id: d, text: "25" }
+    correct: b
+    explanation: >-
+      Simple aggregative index = Σp₁/Σp₀ × 100 = (25 + 36 + 64)/(20 + 30 + 50) × 100 = 125/100 × 100 = 125. Check: the total price rose by 25 on 100, a rise of 25%. Option a is the simple average of the price relatives 125, 120 and 128, a
+      different method. Option c turns the ratio upside down. Option d gives only the rise, but an index includes the base of 100.
+
+  - id: 6a140000-a528-4000-8000-000000000002
+    topic_id: d63f5676-c20e-7ce4-8c56-a6db50ed6e18
+    difficulty: 3
+    stem: |-
+      The data for two goods are:
+      Good A: base price 4, base quantity 10, current price 5, current quantity 12
+      Good B: base price 10, base quantity 6, current price 12, current quantity 5
+      What is Laspeyres' price index?
+    options:
+      - { id: a, text: "121.43" }
+      - { id: b, text: "122.45" }
+      - { id: c, text: "120" }
+      - { id: d, text: "122" }
+    correct: d
+    explanation: >-
+      Laspeyres' index uses base-year quantities: Σp₁q₀/Σp₀q₀ = (5 × 10 + 12 × 6)/(4 × 10 + 10 × 6) = (50 + 72)/(40 + 60) = 122/100, which gives 122. Check with relatives: A is 125 with weight 40 and B is 120 with weight 60, and
+      (5,000 + 7,200)/100 = 122. Option b is Paasche's index, 120/98. Option a adds prices without any quantities (17/14).
+
+  - id: 6a140000-a528-4000-8000-000000000003
+    topic_id: d63f5676-c20e-7ce4-8c56-a6db50ed6e18
+    difficulty: 2
+    stem: "If Laspeyres' index is 144 and Paasche's index is 100, what is Fisher's ideal index?"
+    options:
+      - { id: a, text: "120" }
+      - { id: b, text: "122" }
+      - { id: c, text: "118" }
+      - { id: d, text: "144" }
+    correct: a
+    explanation: >-
+      Fisher's index is the geometric mean of the two: √(144 × 100) = √14,400 = 120. Check: 120/100 = 144/120 = 1.2, so 120 is the mean proportional between them. Option b is the arithmetic mean, which is the Dorbish–Bowley index. Fisher's index can
+      never be more than that average, and it always lies between the Laspeyres and Paasche values.
+
+  - id: 6a140000-a528-4000-8000-000000000004
+    topic_id: d63f5676-c20e-7ce4-8c56-a6db50ed6e18
+    difficulty: 1
+    stem: "In Paasche's price index the weights are the:"
+    options:
+      - { id: a, text: "Base-year quantities" }
+      - { id: b, text: "Base-year prices" }
+      - { id: c, text: "Current-year quantities" }
+      - { id: d, text: "Averages of base-year and current-year quantities" }
+    correct: c
+    explanation: >-
+      Paasche's price index is Σp₁q₁/Σp₀q₁ × 100, so the weights are the quantities of the current year. Laspeyres' index uses base-year quantities, option a. The Marshall–Edgeworth index uses the sum, or the average, of the two years' quantities, option
+      d. A practical drawback of Paasche's index is that new quantities must be collected every year. A memory aid: L comes before P, and the base year comes before the current year.
+
+  - id: 6a140000-a528-4000-8000-000000000005
+    topic_id: d63f5676-c20e-7ce4-8c56-a6db50ed6e18
+    difficulty: 3
+    stem: "Which index number satisfies both the time reversal test and the factor reversal test?"
+    options:
+      - { id: a, text: "Laspeyres' index" }
+      - { id: b, text: "Fisher's index" }
+      - { id: c, text: "Paasche's index" }
+      - { id: d, text: "Marshall–Edgeworth index" }
+    correct: b
+    explanation: >-
+      Fisher's index satisfies both tests, which is why it is called ideal. Time reversal means that the index forwards times the index backwards is 1. Factor reversal means that the price index times the quantity index equals the value ratio. Laspeyres' and
+      Paasche's indices fail both in general. The Marshall–Edgeworth index passes time reversal but not factor reversal. Fisher's index does not in general pass the circular test.
+
+  - id: 6a140000-a528-4000-8000-000000000006
+    topic_id: d63f5676-c20e-7ce4-8c56-a6db50ed6e18
+    difficulty: 2
+    stem: "With 2015 as base, an index is 150 for 2020 and 180 for 2023. If the base is shifted to 2020, what is the index for 2023?"
+    options:
+      - { id: a, text: "130" }
+      - { id: b, text: "83.33" }
+      - { id: c, text: "120" }
+      - { id: d, text: "270" }
+    correct: c
+    explanation: >-
+      New index = old index ÷ old index of the new base year × 100 = 180/150 × 100 = 120. Check: from 150 to 180 is a rise of 30 on 150, or 20%. Option a adds the 30 index points to 100, but points on the old base are not percentages of the new base. Option b
+      is the ratio reversed, the index of 2020 with 2023 as base.
+
+  - id: 6a140000-a528-4000-8000-000000000007
+    topic_id: d63f5676-c20e-7ce4-8c56-a6db50ed6e18
+    difficulty: 3
+    stem: "An old index series stands at 200 in 2018. A new series starts with 2018 = 100 and stands at 130 in 2022. If the new series is spliced to the old one, what is the 2022 index on the old base?"
+    options:
+      - { id: a, text: "330" }
+      - { id: b, text: "65" }
+      - { id: c, text: "230" }
+      - { id: d, text: "260" }
+    correct: d
+    explanation: >-
+      The year 2018 is common to both. A value of 100 in the new series equals 200 in the old one, so multiply by 200/100: 130 × 2 = 260. Check: the new series shows a rise of 30% from 2018 to 2022, and 200 × 1.3 = 260. Option c adds 30 points to 200, though 30% of
+      200 is 60. Option b divides by 2, which is the step for carrying the new series backwards.
+
+  - id: 6a140000-a528-4000-8000-000000000008
+    topic_id: d63f5676-c20e-7ce4-8c56-a6db50ed6e18
+    difficulty: 2
+    stem: "In a family budget, food, rent, clothing and other items have weights 50, 20, 10 and 20 and price relatives 140, 120, 130 and 150. What is the cost of living index?"
+    options:
+      - { id: a, text: "137" }
+      - { id: b, text: "135" }
+      - { id: c, text: "140" }
+      - { id: d, text: "145" }
+    correct: a
+    explanation: >-
+      Index = ΣWI/ΣW = (7,000 + 2,400 + 1,300 + 3,000)/100 = 13,700/100 = 137. Check with deviations from 140: 50 × 0 + 20 × (−20) + 10 × (−10) + 20 × 10 = −300, and 140 − 3 = 137. Option b is the simple average of the four relatives, which treats food and
+      clothing as equally important. Option c takes the relative for food alone.
+
+  - id: 6a140000-a528-4000-8000-000000000009
+    topic_id: d63f5676-c20e-7ce4-8c56-a6db50ed6e18
+    difficulty: 2
+    stem: "A worker's money wage is Rs 24,000 when the consumer price index is 160. What is the real wage at base-year prices?"
+    options:
+      - { id: a, text: "Rs 38,400" }
+      - { id: b, text: "Rs 15,000" }
+      - { id: c, text: "Rs 14,400" }
+      - { id: d, text: "Rs 9,600" }
+    correct: b
+    explanation: >-
+      Real wage = money wage ÷ price index × 100 = 24,000/160 × 100 = Rs 15,000. Check: goods that cost 15,000 in the base year now cost 1.6 × 15,000 = 24,000. Option a multiplies by 1.6. Option d takes 40% of the wage (60% off), as if a 60% rise in prices removed
+      60% of the buying power. When prices are above the base, the real wage must be below the money wage.
+
+  - id: 6a140000-a528-4000-8000-000000000010
+    topic_id: d63f5676-c20e-7ce4-8c56-a6db50ed6e18
+    difficulty: 3
+    stem: "The consumer price index rises from 125 to 150. If a worker earned Rs 20,000 before the rise, what wage keeps the same buying power?"
+    options:
+      - { id: a, text: "Rs 25,000" }
+      - { id: b, text: "Rs 30,000" }
+      - { id: c, text: "Rs 22,500" }
+      - { id: d, text: "Rs 24,000" }
+    correct: d
+    explanation: >-
+      The wage must rise in the same ratio as prices: 20,000 × 150/125 = Rs 24,000. Check by real wages: 20,000/1.25 = 16,000 before and 24,000/1.5 = 16,000 after. Option a adds 25%, reading the rise of 25 points as a percentage, but 25 on 125 is only 20%. Option b
+      uses 150 as if the old index were 100.
+
+  - id: 6a140000-a528-4000-8000-000000000011
+    topic_id: d63f5676-c20e-7ce4-8c56-a6db50ed6e18
+    difficulty: 4
+    stem: "Why does Laspeyres' index tend to overstate a rise in the cost of living?"
+    options:
+      - { id: a, text: "It uses current-year quantities, which are always larger" }
+      - { id: b, text: "It leaves out the prices of the base year" }
+      - { id: c, text: "It keeps base-year quantities and ignores the shift to goods that became relatively cheaper" }
+      - { id: d, text: "It is an average of price relatives without weights" }
+    correct: c
+    explanation: >-
+      Laspeyres' index asks what the old basket costs at new prices. In practice buyers usually purchase less of the goods whose prices rose most and more of the relatively cheaper ones. The index ignores this, so it gives too much weight to the goods that became
+      dearer. Option a describes Paasche's weights, and that index tends to understate the rise. Option b is wrong because base prices are in the denominator. Option d is wrong because base-year quantities act as weights.
+
+  - id: 6a140000-a528-4000-8000-000000000012
+    topic_id: d63f5676-c20e-7ce4-8c56-a6db50ed6e18
+    difficulty: 2
+    stem: "If the consumer price index is 125 with the base year as 100, the purchasing power of one rupee compared with the base year is:"
+    options:
+      - { id: a, text: "80 paise" }
+      - { id: b, text: "75 paise" }
+      - { id: c, text: "Rs 1.25" }
+      - { id: d, text: "25 paise" }
+    correct: a
+    explanation: >-
+      Purchasing power = 100/CPI = 100/125 = 0.80, so a rupee now buys what 80 paise bought in the base year. Check: something that cost 80 paise then costs 80 × 1.25 = 100 paise now. Option b subtracts the 25% rise from 100, but the fall in buying power is 25 on
+      125, which is 20%. Option c is the present cost of what one rupee bought in the base year.

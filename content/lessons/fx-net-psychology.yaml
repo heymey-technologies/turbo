@@ -1,0 +1,320 @@
+review_status: in_review
+source_citation: "HeyMey original lesson (in review). Topic list from the official NTA UGC NET syllabus, Psychology, subject code 04 (ugcnetonline.in)."
+lessons:
+  - topic_id: c6a411f3-7c4b-7864-83ee-ec5eb48cbb2f
+    title: "Emergence of psychology"
+    reading_minutes: 4
+    body: |
+      # Emergence of psychology
+
+      Psychology grew out of philosophy and physiology and became a separate science in the late nineteenth century. The unit tests schools, founders, methods and landmark dates, along with Indian contributions to the study of mind.
+
+      ## Core ideas
+      - Wilhelm Wundt opened the first experimental laboratory at Leipzig in 1879.
+      - Structuralism (E. B. Titchener) broke conscious experience into elements through trained introspection.
+      - Functionalism (William James, Principles of Psychology, 1890) asked what mental life is for.
+      - Gestalt psychology (Max Wertheimer, Wolfgang Kohler, Kurt Koffka) studied organised wholes. Wertheimer's 1912 paper described the phi phenomenon, movement seen between successive lights.
+      - Psychoanalysis (Sigmund Freud) stressed unconscious motives and childhood.
+      - Behaviourism (John B. Watson, 1913) limited psychology to observable behaviour. B. F. Skinner later developed radical behaviourism.
+      - Humanistic psychology (Abraham Maslow, Carl Rogers) is the "third force", concerned with growth and choice.
+      - Cognitive psychology took its name from Ulric Neisser's 1967 book.
+      - Positive psychology was promoted by Martin Seligman as APA president in 1998.
+      - Indian traditions add accounts of self, consciousness and suffering, for example the five sheaths (koshas) of the Taittiriya Upanishad and the eight limbs of Yoga.
+
+      ## Worked example
+      Four psychologists watch a child solve a puzzle. Titchener asks the child to report each sensation. James asks how the solving helps the child adapt. Watson counts correct moves under different rewards. Kohler looks for the moment when the parts are suddenly seen as one pattern (insight). The same behaviour gives four subject matters, and this is what "school of psychology" means.
+
+      ## Common traps
+      - Wundt set up the laboratory, but the name structuralism belongs mainly to Titchener.
+      - The phi phenomenon is apparent motion. It is not a visual after-image.
+      - Watson was the founder of behaviourism. Pavlov was a physiologist whose work it used.
+
+      ## Exam tip
+      Put the dates in order: 1879 Leipzig, 1890 James, 1912 phi phenomenon, 1913 Watson, 1967 Neisser, 1998 Seligman.
+
+  - topic_id: 226f6a0a-8f58-7122-836d-75ba6c6ca6f1
+    title: "Research methodology and statistics"
+    reading_minutes: 5
+    body: |
+      # Research methodology and statistics
+
+      This is the most scoring unit if you can match a design to a test and avoid mixing up the errors.
+
+      ## Core ideas
+      - The independent variable is manipulated, the dependent variable is measured, and extraneous variables are controlled.
+      - Random assignment to groups makes a true experiment. Without it the design is quasi-experimental.
+      - Probability sampling: simple random, systematic, stratified, cluster. Non-probability: quota, purposive, snowball, convenience.
+      - Mean, median and mode describe the centre. The standard deviation is the square root of the variance.
+      - Type I error: rejecting a true null hypothesis (rate alpha). Type II error: keeping a false one (rate beta). Power is 1 - beta.
+      - Correlation runs from -1 to +1 and does not prove cause.
+
+      | Purpose | Test |
+      |---|---|
+      | Two independent means | Independent t test |
+      | Same people measured twice | Paired t test |
+      | Three or more means | One-way ANOVA |
+      | Two factors and their interaction | Two-way ANOVA |
+      | Frequencies in categories | Chi-square |
+      | Two independent groups, ranks | Mann-Whitney U |
+
+      ## Worked example
+      Scores are 2, 4, 6, 8, 10. The mean is 30 / 5 = 6. Deviations are -4, -2, 0, 2, 4, with squares 16, 4, 0, 4, 16, which add to 40. The population variance is 40 / 5 = 8 and the standard deviation is about 2.83. For a sample estimate divide by n - 1: 40 / 4 = 10, giving about 3.16. Read the question to see which one it wants.
+
+      ## Common traps
+      - Random sampling supports generalising. Random assignment supports causal claims.
+      - A p value is not the probability that the null hypothesis is true.
+      - Several t tests in place of one ANOVA raise the overall Type I error rate.
+      - Lowering alpha, with all else fixed, reduces power.
+
+      ## Exam tip
+      For "which test" items, settle three points in order: type of data, number of groups, same or different people.
+
+  - topic_id: 88c98ce2-9137-7047-8261-a47a51bd8e24
+    title: "Psychological testing"
+    reading_minutes: 4
+    body: |
+      # Psychological testing
+
+      A test is a standardised sample of behaviour. The unit covers how tests are built, what makes them trustworthy, and the best-known instruments.
+
+      ## Core ideas
+      - Reliability is consistency. Its forms are test-retest, parallel forms, split-half and internal consistency (Cronbach's alpha, or KR-20 for right-wrong items).
+      - The Spearman-Brown formula corrects a split-half value to full length.
+      - Validity asks whether the test measures what it claims. Content validity is judged by coverage of the domain, criterion validity (concurrent, predictive) by an outside measure, and construct validity by the theory behind it.
+      - Item difficulty p is the proportion who answer correctly. Item discrimination compares high and low scorers.
+      - Norms include percentiles, z scores (mean 0, SD 1), T scores (mean 50, SD 10) and deviation IQ (mean 100, SD 15 on Wechsler scales).
+      - Binet and Simon produced the first practical intelligence scale in 1905.
+      - Projective tests: the Rorschach inkblots, and the Thematic Apperception Test by Henry Murray and Christiana Morgan.
+      - The MMPI is a self-report inventory with true-false items and validity scales.
+
+      ## Worked example
+      The two halves of a test correlate at 0.60. Full-length reliability by Spearman-Brown is 2r / (1 + r) = 1.20 / 1.60 = 0.75. The corrected value is higher because a longer test samples more behaviour. If the same test had p = 0.90 for an item, you would call that item easy, since 90 per cent answered it correctly.
+
+      ## Common traps
+      - A higher difficulty index means an easier item.
+      - A test can be reliable without being valid. Low reliability, though, limits validity.
+      - Face validity is only how the test looks to the people taking it.
+
+      ## Exam tip
+      Learn the conversions: IQ = 100 + 15z and T = 50 + 10z. An IQ of 130 is z = 2 and T = 70.
+
+  - topic_id: 2021dd70-8944-7006-806c-fdaca435556b
+    title: "Biological basis of behaviour"
+    reading_minutes: 4
+    body: |
+      # Biological basis of behaviour
+
+      This unit links behaviour to neurons, brain regions, hormones and genes. Most items name a structure and ask for its function, or describe damage and ask for the structure.
+
+      ## Core ideas
+      - The neuron is the basic unit of the nervous system. Its resting potential is about -70 mV. Sodium rushing in produces the action potential, which is all-or-none.
+      - Myelin speeds conduction. It is made by oligodendrocytes in the central nervous system and by Schwann cells in the peripheral nervous system.
+      - Neurotransmitters: dopamine (movement, reward), serotonin (mood, sleep), acetylcholine (muscle action, memory), GABA (main inhibitor), glutamate (main exciter).
+      - Loss of dopamine neurons in the substantia nigra leads to Parkinson's disease.
+      - Cerebellum: balance and coordination. Hippocampus: forming new explicit memories. Amygdala: fear and emotional learning. Hypothalamus: drives and the endocrine link.
+      - Broca's area (usually left frontal lobe): speech production. Wernicke's area (left temporal lobe): comprehension.
+      - The sympathetic division prepares for fight or flight; the parasympathetic division supports rest and digestion.
+      - The adrenal medulla releases adrenaline and noradrenaline. The adrenal cortex releases cortisol.
+      - Methods: EEG has fine time resolution. fMRI measures blood oxygen and has finer spatial resolution.
+
+      ## Worked example
+      After a stroke a patient speaks smoothly, but the words make no sense and he does not follow simple instructions. Fluent speech rules out Broca's aphasia, which is slow and effortful with fairly good understanding. Poor comprehension points to Wernicke's area in the left temporal lobe. In items on aphasia, check fluency first and comprehension second.
+
+      ## Common traps
+      - A stronger stimulus raises the firing rate. It does not make each action potential bigger.
+      - Hippocampal damage spares most skills, because procedural memory depends on other systems.
+      - Adrenaline comes from the medulla of the adrenal gland, cortisol from the cortex.
+
+      ## Exam tip
+      Make a table with three columns: structure, function, effect of damage.
+
+  - topic_id: 4ef7e237-890a-72fb-8e50-fea13736b59e
+    title: "Attention, perception, learning, memory and forgetting"
+    reading_minutes: 5
+    body: |
+      # Attention, perception, learning, memory and forgetting
+
+      This is a wide unit. Learn one key experiment for every concept and the rest is easier to recall.
+
+      ## Core ideas
+      - Attention: Colin Cherry studied the cocktail party problem. Donald Broadbent proposed an early filter, and Anne Treisman a filter that weakens unattended input without blocking it. Noticing your own name supports the second.
+      - Perception: Gestalt laws (proximity, similarity, closure, good continuation). In the Muller-Lyer illusion equal lines look unequal because of the fins.
+      - Classical conditioning (Ivan Pavlov): a neutral signal paired with food comes to produce salivation.
+      - Operant conditioning (B. F. Skinner): consequences shape behaviour. Reinforcement raises its rate and punishment lowers it.
+      - Schedules: variable ratio gives high, steady responding that resists extinction. Fixed interval gives a scalloped pattern.
+      - Other learning: insight (Kohler), latent learning and cognitive maps (Tolman), observation (Bandura).
+      - Memory: Miller (1956) put short-term span at about 7 plus or minus 2 chunks. Atkinson and Shiffrin proposed the multi-store model, Baddeley and Hitch working memory, Craik and Lockhart (1972) levels of processing.
+      - Forgetting: Hermann Ebbinghaus's curve falls fast at first and then levels off.
+      - Interference: proactive (old disturbs new) and retroactive (new disturbs old).
+
+      ## Worked example
+      A child whines in a shop, the parent buys a sweet, and the whining stops. For the child, whining is positively reinforced, because a sweet was added. For the parent, buying is negatively reinforced, because an unpleasant noise was removed. Both behaviours become more likely. Decide whose behaviour is in question, then ask whether something was added or removed, and whether the behaviour rises or falls.
+
+      ## Common traps
+      - Negative reinforcement strengthens behaviour. It is not punishment.
+      - Ratio schedules count responses. Interval schedules depend on time.
+      - In retroactive interference the later learning does the damage.
+
+      ## Exam tip
+      For interference, name what is forgotten. If the old material is lost, it is retroactive; if the new is lost, it is proactive.
+
+  - topic_id: 618c72f9-aaa9-7868-853d-c254f6f5c83f
+    title: "Thinking, intelligence and creativity"
+    reading_minutes: 4
+    body: |
+      # Thinking, intelligence and creativity
+
+      The unit covers how people solve problems and decide, and how theorists have divided up intelligence and creativity.
+
+      ## Core ideas
+      - Spearman: a general factor g and specific factors s.
+      - Thurstone: primary mental abilities, such as verbal comprehension, number facility, spatial ability and reasoning.
+      - Cattell: fluid intelligence handles new problems, crystallised intelligence draws on learning and experience.
+      - Guilford: the structure of intellect model, and divergent thinking as central to creativity.
+      - Gardner: multiple intelligences, fairly independent of each other.
+      - Sternberg: triarchic theory with analytical, creative and practical sides.
+      - PASS theory (Das, Naglieri and Kirby): planning, attention, simultaneous and successive processing.
+      - Ratio IQ = mental age / chronological age x 100. Modern tests use deviation IQ.
+      - Problem solving: algorithms guarantee an answer, heuristics are quick rules. Obstacles include mental set and functional fixedness (Duncker's candle problem).
+      - Tversky and Kahneman described the representativeness, availability, and anchoring and adjustment heuristics.
+      - Wallas's stages: preparation, incubation, illumination, verification.
+
+      ## Worked example
+      Meera is quiet, reads poetry and loves detail. Is she more likely to be a librarian or a farmer? Most people say librarian, because she resembles their picture of one. In a country with many more farmers than librarians, farmer may be the better bet. Judging by resemblance while ignoring base rates is the representativeness heuristic. If people had answered by recalling librarians they had just met, it would be availability.
+
+      ## Common traps
+      - A child of 10 with a mental age of 12 has a ratio IQ of 120. Do not invert the fraction.
+      - Fluid ability tends to decline earlier in adult life than crystallised ability.
+      - High IQ does not guarantee high creativity.
+
+      ## Exam tip
+      Match theorists by number of factors: Spearman one general factor, Sternberg three parts, Thurstone about seven abilities.
+
+  - topic_id: b2f46c5d-285b-70e7-870b-713acb162a6a
+    title: "Personality, motivation, emotion, stress and coping"
+    reading_minutes: 5
+    body: |
+      # Personality, motivation, emotion, stress and coping
+
+      Four linked areas are tested through theories. The commonest mistake is mixing the sequence of events in theories of emotion.
+
+      ## Core ideas
+      - Freud: id (pleasure principle), ego (reality principle), superego (moral standards).
+      - Traits: Eysenck's dimensions are extraversion, neuroticism and psychoticism. The Big Five are openness, conscientiousness, extraversion, agreeableness and neuroticism.
+      - Rogers: self-concept and congruence. Bandura: self-efficacy and reciprocal determinism.
+      - Maslow's needs from the base: physiological, safety, belonging, esteem, self-actualisation.
+      - McClelland: needs for achievement, affiliation and power.
+      - Herzberg: motivators (achievement, recognition) create satisfaction. Hygiene factors (salary, conditions, policy) only prevent dissatisfaction.
+      - Selye's General Adaptation Syndrome: alarm, resistance, exhaustion.
+      - Lazarus and Folkman: primary appraisal ("is this a threat?"), secondary appraisal ("can I cope?"), then problem-focused or emotion-focused coping.
+
+      | Theory of emotion | Order of events |
+      |---|---|
+      | James-Lange | Event, bodily change, feeling |
+      | Cannon-Bard | Event, then bodily change and feeling together |
+      | Schachter-Singer | Event, arousal, cognitive label, feeling |
+      | Lazarus | Event, appraisal, feeling |
+
+      ## Worked example
+      Ravi has an exam in ten days and feels tense. Making a timetable is problem-focused coping, because it acts on the source. Talking to a friend to feel calmer is emotion-focused. If the result has already been declared, nothing can be changed, so emotion-focused coping is often the more useful choice. The best strategy depends on how much control the person has.
+
+      ## Common traps
+      - Psychoticism is Eysenck's trait and not one of the Big Five.
+      - Better pay, in Herzberg's scheme, removes dissatisfaction but does not motivate.
+      - Schachter and Singer have two factors: arousal and its interpretation.
+
+      ## Exam tip
+      Redraw the emotion table from memory before the exam. It answers most items in this area.
+
+  - topic_id: a81dc3da-6e61-73c2-8e18-7f110cae8743
+    title: "Social psychology"
+    reading_minutes: 4
+    body: |
+      # Social psychology
+
+      Social psychology studies how others shape what we think, feel and do. The unit leans on famous experiments, so learn the researcher, the set-up and the finding together.
+
+      ## Core ideas
+      - Conformity: Solomon Asch's line judgements. Many people agreed at least once with a group that was plainly wrong.
+      - Obedience: Stanley Milgram's shock studies. A majority in the best-known version went to the highest level.
+      - Dissonance: Leon Festinger. Conflict between belief and action is uncomfortable, so people change one of them.
+      - Balance: Fritz Heider's P-O-X triads.
+      - Attribution: the fundamental attribution error overrates traits and underrates the situation when judging others.
+      - Bystander effect: Darley and Latane explain it mainly by diffusion of responsibility.
+      - Social facilitation: Zajonc says an audience raises arousal, which strengthens the dominant response. Easy tasks improve and hard ones suffer.
+      - Groupthink: Irving Janis. A cohesive group's wish for agreement crowds out realistic appraisal.
+      - Stereotype is a belief, prejudice an attitude, discrimination a behaviour.
+      - Reducing prejudice: Allport's contact hypothesis needs equal status, common goals, cooperation and support from authorities. Sherif's Robbers Cave study shows the value of shared goals.
+
+      ## Worked example
+      Students do a dull task and are paid either a small or a large sum to tell the next person it was fun. Those paid little later rate the task as more enjoyable. The large payment is reason enough for the lie, so there is little dissonance. The small payment is not, so they reduce the discomfort by changing their attitude. This is the result of Festinger and Carlsmith's 1959 study, and it runs against a simple reward theory.
+
+      ## Common traps
+      - In balance theory multiply the three signs. A positive product means balance.
+      - Asch studied conformity to peers. Milgram studied obedience to authority.
+      - Social loafing is reduced effort in a pooled group task. It is not the reverse of the bystander effect.
+
+      ## Exam tip
+      If a stem gives an experiment without a name, look for the measure used: lines, shocks or smoke-filled rooms.
+
+  - topic_id: 13ff8dbb-24a9-7442-8785-10e7f2d5d442
+    title: "Human development and interventions"
+    reading_minutes: 5
+    body: |
+      # Human development and interventions
+
+      Half the unit is developmental theory and half is therapy. Both are tested by matching names with stages or techniques.
+
+      ## Core ideas
+      - Piaget: sensorimotor, preoperational, concrete operational, formal operational (from about 11 or 12 years).
+      - Vygotsky: the zone of proximal development, where a child succeeds with help.
+      - Erikson: trust against mistrust in infancy, and identity against role confusion in adolescence, within eight stages.
+      - Kohlberg: preconventional, conventional and postconventional moral reasoning.
+      - Attachment: John Bowlby's theory; Mary Ainsworth's Strange Situation, which gives secure, avoidant and resistant patterns.
+      - Bandura's Bobo doll study: children imitate aggression they have watched.
+      - Psychoanalysis: free association, dream analysis, transference.
+      - Client-centred therapy (Rogers): empathy, genuineness, unconditional positive regard.
+      - Systematic desensitisation (Joseph Wolpe): relaxation plus a graded list of feared situations.
+      - REBT (Albert Ellis): A is the activating event, B the belief, C the consequence.
+      - Cognitive therapy (Aaron Beck): identify and test negative automatic thoughts. The cognitive triad concerns self, world and future.
+
+      ## Worked example
+      A student fails a test (A) and feels worthless for a week (C). Ellis would look for the belief between them, such as "I must always succeed or I am nothing" (B), and dispute it. Beck would ask for the evidence: one test, two others passed. Wolpe's method would be chosen if the problem were fear of the exam hall itself, starting from imagining the building and moving up step by step while relaxed.
+
+      ## Common traps
+      - In REBT the event does not directly cause the emotion. The belief does.
+      - In flooding the person faces the strongest fear at once. In desensitisation the steps are gradual.
+      - Object permanence develops in the sensorimotor stage, conservation in the concrete operational stage.
+
+      ## Exam tip
+      Link Erikson's stages to ages. A question that gives an age is usually asking for the crisis of that stage.
+
+  - topic_id: 3132f9a5-df26-726f-8727-aec222789b67
+    title: "Emerging areas"
+    reading_minutes: 4
+    body: |
+      # Emerging areas
+
+      The unit covers newer applied fields: health, positive, forensic, organisational, environmental and community psychology, and neuroscience.
+
+      ## Core ideas
+      - Health psychology studies stress, health habits and coping with illness within a biopsychosocial model.
+      - Positive psychology studies strengths and well-being. Seligman's PERMA stands for positive emotion, engagement, relationships, meaning and accomplishment.
+      - Flow (Mihaly Csikszentmihalyi) is complete absorption when challenge matches skill.
+      - Carol Ryff's psychological well-being has six dimensions: autonomy, environmental mastery, personal growth, positive relations, purpose in life and self-acceptance.
+      - Mindfulness-Based Stress Reduction was created by Jon Kabat-Zinn as an eight-week programme.
+      - Forensic psychology applies psychology to law, for example in testimony, offender assessment and court evaluations.
+      - Organisational psychology looks back to the Hawthorne studies, linked with Elton Mayo, on attention and social factors at work.
+      - fMRI tracks the BOLD signal, a change in blood oxygen that follows neural activity.
+      - Community mental health has three levels: primary prevention stops a disorder before it starts, secondary finds and treats it early, tertiary limits disability and relapse.
+
+      ## Worked example
+      A college runs three programmes. Classes on sleep and stress for all first-year students are primary prevention. Screening that sends students with early signs of depression to a counsellor is secondary. A support group for students returning after hospital treatment is tertiary. To classify a programme, ask who is being served: everyone, those with early signs, or those already treated.
+
+      ## Common traps
+      - Hedonic well-being is about pleasure and life satisfaction. Ryff's model is eudaimonic, about functioning well.
+      - fMRI does not record the electrical activity of neurons. EEG does.
+      - Positive psychology does not deny distress. It adds the study of what goes well.
+
+      ## Exam tip
+      Learn PERMA and Ryff's six dimensions side by side, because wrong options often borrow a term from the other list.

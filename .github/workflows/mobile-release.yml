@@ -73,12 +73,22 @@ jobs:
           API_URL: ${{ inputs.api_base_url || vars.API_BASE_URL || 'https://backend-not-configured.invalid' }}
           CODE: ${{ steps.v.outputs.code }}
           NAME: ${{ steps.v.outputs.name }}
+          # Public client ids, not secrets (docs/DEPLOYMENT_SECRETS.md). Empty = crash reports and pushes stay off.
+          SENTRY_DSN: ${{ vars.SENTRY_DSN }}
+          FIREBASE_API_KEY: ${{ vars.FIREBASE_API_KEY }}
+          FIREBASE_APP_ID: ${{ vars.FIREBASE_APP_ID }}
+          FIREBASE_MESSAGING_SENDER_ID: ${{ vars.FIREBASE_MESSAGING_SENDER_ID }}
+          FIREBASE_PROJECT_ID: ${{ vars.FIREBASE_PROJECT_ID }}
         run: |
           flutter pub get
           flutter build appbundle --release \
             --build-name "$NAME" --build-number "$CODE" \
             --dart-define=APP_BUILD="$CODE" --dart-define=APP_VERSION="$NAME" \
             --dart-define=API_BASE_URL="$API_URL" --dart-define=DISTRIBUTION=play \
+            --dart-define=SENTRY_DSN="$SENTRY_DSN" \
+            --dart-define=FIREBASE_API_KEY="$FIREBASE_API_KEY" --dart-define=FIREBASE_APP_ID="$FIREBASE_APP_ID" \
+            --dart-define=FIREBASE_MESSAGING_SENDER_ID="$FIREBASE_MESSAGING_SENDER_ID" \
+            --dart-define=FIREBASE_PROJECT_ID="$FIREBASE_PROJECT_ID" \
             --obfuscate --split-debug-info=build/symbols
           cp build/app/outputs/bundle/release/app-release.aab "$RUNNER_TEMP/heymey-$NAME-$CODE.aab"
 

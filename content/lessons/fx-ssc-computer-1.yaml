@@ -1,0 +1,474 @@
+# SSC CGL lessons, Computer Knowledge, part 1 (computer basics, software, internet and e-mail, networking and cyber security).
+# Written to the focus-exam lesson standard (docs/content/FOCUS_EXAMS.md). Drafted by Ezhuthu; review by Thirutham. In review, not verified.
+review_status: in_review
+source_citation: "HeyMey original lesson written from the official SSC CGL indicative syllabus and the references in each lesson. In review, not yet verified."
+lessons:
+  - topic_id: b051837c-9d47-7eb5-8004-0268416cbbe8
+    title: "Computer basics: CPU, devices, memory, backup, ports, Windows Explorer and shortcuts"
+    reading_minutes: 8
+    references:
+      - "Staff Selection Commission, Notice of Combined Graduate Level Examination 2025, indicative syllabus, Computer Knowledge (ssc.gov.in)"
+      - "NCERT Computer Science, Class 11, chapter on computer systems, National Council of Educational Research and Training"
+    body: |
+      # Computer basics: CPU, devices, memory, backup, ports, Windows Explorer and shortcuts
+
+      ## What this topic covers
+
+      This is the first part of the computer knowledge section in the SSC CGL syllabus. It covers how a computer is organised, the CPU, input and output devices, memory, backup devices, ports, Windows Explorer and keyboard shortcuts.
+
+      ## Core ideas
+
+      ### How a computer works
+
+      A computer takes input, processes it, stores it and gives output. **Hardware** is what you can touch. **Software** is the set of programs that tells the hardware what to do.
+
+      ### The CPU
+
+      The Central Processing Unit carries out the instructions of a program. Its main parts are:
+
+      - **Arithmetic Logic Unit (ALU):** does calculations and comparisons.
+      - **Control Unit (CU):** directs the flow of instructions and data.
+      - **Registers:** a very small number of storage places inside the CPU, and the fastest of all.
+
+      Clock speed is measured in hertz, today usually in gigahertz (GHz).
+
+      ### Input and output devices
+
+      | Input | Output | Both |
+      |---|---|---|
+      | Keyboard, mouse | Monitor, printer | Touchscreen |
+      | Scanner, microphone | Speaker, plotter | Headset with microphone |
+      | Webcam, barcode reader | Projector | |
+
+      ### Memory
+
+      | Kind | Keeps data without power? | Use |
+      |---|---|---|
+      | RAM | No (volatile) | Holds programs and data in use |
+      | ROM | Yes (non-volatile) | Holds instructions needed at the start |
+      | Cache | No | Very fast store between the CPU and RAM |
+      | Hard disk, SSD | Yes | Long-term storage |
+
+      From fastest to slowest: registers, cache, RAM, solid-state drive, hard disk.
+
+      ### Units
+
+      - 1 byte = 8 bits. A group of 4 bits is a *nibble*.
+      - 1 KB = 1024 bytes, 1 MB = 1024 KB, 1 GB = 1024 MB, 1 TB = 1024 GB.
+
+      Makers of disks often count in thousands (1 KB = 1000 bytes). Exam questions normally use 1024.
+
+      ### Backup devices
+
+      A backup is a second copy of data, kept in case the first is lost. External hard disks, pen drives, optical discs, magnetic tape and cloud storage are used. Keep the copy away from the computer. A copy in another folder of the same disk is lost if the disk fails.
+
+      ### Ports
+
+      | Port | Use |
+      |---|---|
+      | USB | Keyboard, mouse, pen drive, printer, charging |
+      | HDMI | Picture and sound to a monitor or television |
+      | VGA | Picture only, older displays |
+      | Ethernet (RJ-45) | Wired network |
+      | Audio jack | Headphones, speakers, microphone |
+
+      ### Windows Explorer
+
+      This program, called *File Explorer* in newer versions of Windows, shows drives, folders and files. You can copy, move, rename and delete with it. A deleted file from the hard disk usually goes to the Recycle Bin and can be restored. Copying leaves the original in place. Cutting and pasting moves it.
+
+      ### Keyboard shortcuts
+
+      | Keys | Action |
+      |---|---|
+      | Ctrl + C, X, V | Copy, cut, paste |
+      | Ctrl + Z, Ctrl + Y | Undo, redo |
+      | Ctrl + A | Select all |
+      | Ctrl + S, Ctrl + P | Save, print |
+      | Ctrl + F | Find |
+      | Alt + Tab | Switch between open windows |
+      | Alt + F4 | Close the active window |
+      | Windows + E | Open Explorer |
+      | Windows + D | Show the desktop |
+      | Windows + L | Lock the computer |
+      | F2 | Rename the selected file |
+      | Shift + Delete | Delete without sending to the Recycle Bin |
+
+      ## Worked examples
+
+      **1.** *How many bits are in 4 bytes?* 4 × 8 = **32 bits**.
+
+      **2.** *You are typing and the power fails before you save. Why is the text lost?* It was in RAM, which is **volatile**.
+
+      **3.** *Which is the odd one: scanner, plotter, microphone?* The plotter gives output. The others take input. **Plotter.**
+
+      ## Common traps
+
+      - Calling a scanner an output device because it is often joined with a printer.
+      - Mixing up *cut* (moves) and *copy* (duplicates).
+      - Thinking that ROM means a kind of disk. It is a memory chip.
+      - Mixing up Alt + F4 (close) and Alt + Tab (switch).
+      - Mixing up kilobits (Kb) and kilobytes (KB).
+
+      ## How it is asked
+
+      - Name the part, device or port for a given job.
+      - Change one unit into another.
+      - Choose the shortcut for an action.
+      - Statements about RAM and ROM.
+
+      ## Quick revision
+
+      - ALU calculates, CU controls.
+      - RAM volatile, ROM non-volatile.
+      - Fastest memory: registers.
+      - 1 byte = 8 bits.
+      - 1 GB = 1024 MB.
+      - HDMI: picture and sound. VGA: picture only.
+      - Windows + E: Explorer.
+      - F2: rename.
+      - Ctrl + Z: undo.
+      - Backup: keep it on a separate device.
+
+      ## Exam tip
+
+      > **Exam tip:** Use shortcuts in your daily work for one week. Your fingers will remember them better than a list does.
+
+  - topic_id: faebeed7-664d-70c1-8e12-ba3e3ff498fb
+    title: "Software: Windows, MS Word, MS Excel and PowerPoint"
+    reading_minutes: 8
+    references:
+      - "Staff Selection Commission, Notice of Combined Graduate Level Examination 2025, indicative syllabus, Computer Knowledge (ssc.gov.in)"
+      - "NCERT Computer Science, Class 11, chapter on computer systems, National Council of Educational Research and Training"
+      - "NCERT Information and Communication Technology, Class 9, National Council of Educational Research and Training"
+    body: |
+      # Software: Windows, MS Word, MS Excel and PowerPoint
+
+      ## What this topic covers
+
+      The SSC CGL syllabus names the Windows operating system and the basics of MS Word, MS Excel and PowerPoint. Questions ask what a program is for, what a command does, and what a simple Excel formula gives.
+
+      ## Core ideas
+
+      ### Kinds of software
+
+      - **System software** runs the computer itself. Operating systems such as Windows, Linux and macOS belong here.
+      - **Application software** does a job for the user: Word, Excel, PowerPoint, a browser.
+      - **Utility software** looks after the computer: antivirus, backup and disk tools. It is usually grouped with system software.
+
+      ### Windows
+
+      The operating system manages memory, files, devices and programs, and gives you a screen with icons and windows. The *taskbar* shows open programs, the *Start menu* opens programs, and *Task Manager* (Ctrl + Shift + Esc) shows what is running and can end a program that has stopped responding.
+
+      ### File types
+
+      | Program | Usual extension | A file is called |
+      |---|---|---|
+      | Word | .docx | Document |
+      | Excel | .xlsx | Workbook |
+      | PowerPoint | .pptx | Presentation |
+      | Text editor | .txt | Text file |
+
+      ### MS Word
+
+      | Keys or tool | Action |
+      |---|---|
+      | Ctrl + B, I, U | Bold, italic, underline |
+      | Ctrl + E, L, R, J | Centre, left, right, justify |
+      | Ctrl + H | Find and replace |
+      | Ctrl + Enter | New page |
+      | Header and footer | Text repeated at the top or bottom of pages |
+      | Mail merge | One letter to many people, with names from a list |
+      | Track Changes | Shows edits so that they can be accepted or rejected |
+
+      ### MS Excel
+
+      A **workbook** holds one or more **worksheets**. Columns have letters and rows have numbers. A cell's address is its column letter followed by its row number, such as B5.
+
+      Every formula begins with an equals sign.
+
+      | Formula | Result |
+      |---|---|
+      | =SUM(A1:A5) | Total of five cells |
+      | =AVERAGE(A1:A5) | Mean |
+      | =MAX(A1:A5), =MIN(A1:A5) | Largest, smallest |
+      | =COUNT(A1:A5) | How many cells contain numbers |
+      | =IF(B2>=35,"Pass","Fail") | One of two results |
+
+      **Cell references.** A *relative* reference (A1) changes when the formula is copied. An *absolute* reference ($A$1) does not. A *mixed* reference ($A1 or A$1) fixes only the column or only the row.
+
+      ### PowerPoint
+
+      - A presentation is made of slides.
+      - **Transition:** the effect when one slide changes to the next.
+      - **Animation:** the effect on an object within a slide.
+      - **F5** starts the show from the first slide. **Shift + F5** starts from the current slide. **Esc** ends it.
+      - **Slide Master** sets the design for all slides.
+      - **Ctrl + M** adds a new slide.
+
+      ## Worked examples
+
+      **1.** *A1 = 4, A2 = 6, A3 = 11. What does =SUM(A1:A3)+2 give?* The sum is 21, and 21 + 2 = **23**.
+
+      **2.** *C1 has =A1+B1. It is copied to C2. What does C2 contain?* The references are relative, so the row number rises by 1: **=A2+B2**.
+
+      **3.** *C1 has =A1+$B$1. It is copied to C3. What does C3 contain?* Only the relative part changes: **=A3+$B$1**.
+
+      ## Common traps
+
+      - Typing SUM(A1:A5) without the equals sign. Excel then treats it as text.
+      - Mixing up a comma and a colon. A1:A5 means five cells. A1,A5 means two cells.
+      - Mixing up transition and animation.
+      - Mixing up Ctrl + E (centre) and Ctrl + C (copy).
+      - Taking MS Office for an operating system. It is application software.
+
+      ## How it is asked
+
+      - Result of a formula.
+      - What a cell contains after a formula is copied.
+      - Shortcut for a command.
+      - Which program or tool suits a job?
+
+      ## Quick revision
+
+      - Windows: system software. Word: application software.
+      - .docx, .xlsx, .pptx.
+      - Formula starts with =.
+      - Cell address: column, then row.
+      - $ fixes a reference.
+      - Mail merge: many letters from one.
+      - Ctrl + H: replace.
+      - F5: show from the beginning.
+      - Transition: between slides. Animation: on objects.
+
+      ## Exam tip
+
+      > **Exam tip:** Open a blank Excel sheet and try each formula once. Copy it down a column and watch how the references change.
+
+  - topic_id: a3311e94-cb4a-71da-812f-a987567eaec9
+    title: "Working with the internet and e-mail"
+    reading_minutes: 7
+    references:
+      - "Staff Selection Commission, Notice of Combined Graduate Level Examination 2025, indicative syllabus, Computer Knowledge (ssc.gov.in)"
+      - "NCERT Information and Communication Technology, Class 9, National Council of Educational Research and Training"
+      - "Reserve Bank of India, frequently asked questions on NEFT and RTGS, and public awareness material on safe digital banking (rbi.org.in)"
+      - "National Payments Corporation of India, UPI and IMPS product pages (npci.org.in)"
+    body: |
+      # Working with the internet and e-mail
+
+      ## What this topic covers
+
+      The SSC CGL syllabus lists web browsing and searching, downloading and uploading, managing an e-mail account, and e-banking. Most of it is daily practice, but the exam asks for the correct names and for safe habits.
+
+      ## Core ideas
+
+      ### Internet and web
+
+      The **internet** is the worldwide network of connected computers. The **World Wide Web** is the collection of pages that you reach through it. E-mail and the web are two services that run on the internet.
+
+      A **browser** is a program that opens web pages: Chrome, Firefox, Edge, Safari. A **search engine** is a website that finds pages: Google, Bing. You use a browser to open a search engine.
+
+      ### Parts of a web address (URL)
+
+      In *https://www.example.com/help*:
+
+      - *https* is the protocol. The *s* means that the connection is encrypted.
+      - *www.example.com* is the domain name.
+      - */help* is the path to a page.
+
+      Endings such as *.gov.in* (Government of India and States), *.edu*, *.org* and *.com* give a hint about the owner.
+
+      ### Searching well
+
+      - Put an exact phrase within double quotation marks: "right to information".
+      - Put a minus sign before a word to leave it out: jaguar -car.
+      - Use *site:* to search one website: site:gov.in pension.
+
+      ### Downloading and uploading
+
+      **Downloading** copies a file from another computer to yours. **Uploading** copies a file from yours to another, as when you attach a photo to an online form.
+
+      ### E-mail
+
+      An address has a user name, the @ sign and a domain: *name@example.com*. It has no spaces.
+
+      | Field or button | Use |
+      |---|---|
+      | To | Main receivers |
+      | Cc (carbon copy) | Others who should know. All can see them. |
+      | Bcc (blind carbon copy) | Hidden from the other receivers |
+      | Subject | What the message is about |
+      | Reply | Answers the sender |
+      | Reply all | Answers the sender and all visible receivers |
+      | Forward | Sends the message to someone new |
+      | Attachment | A file sent with the message |
+
+      **Spam** is unwanted bulk mail. Unfinished messages stay in **Drafts**.
+
+      ### E-banking
+
+      | Service | Main fact |
+      |---|---|
+      | NEFT | National Electronic Funds Transfer; settled in half-hourly batches, at all hours |
+      | RTGS | Real Time Gross Settlement; for large amounts, each payment settled one by one |
+      | IMPS | Immediate Payment Service; instant, at all hours |
+      | UPI | Unified Payments Interface; instant, by mobile phone; run by NPCI |
+
+      An **IFSC** has 11 characters and identifies a bank branch. An **OTP** is a one-time password. A UPI PIN is needed to *send* money, never to receive it.
+
+      > **Remember:** No bank asks for your PIN, password, CVV or OTP by phone, message or e-mail.
+
+      ## Worked examples
+
+      **1.** *You want to write to 200 candidates without showing their addresses to one another. Which field?* **Bcc.**
+
+      **2.** *You send a scanned certificate through an online form. Is this a download or an upload?* The file goes from your computer to another. **Upload.**
+
+      **3.** *Which is a browser: Bing, Edge, Gmail?* Bing is a search engine and Gmail is an e-mail service. **Edge.**
+
+      ## Common traps
+
+      - Calling Google a browser. Google's browser is Chrome.
+      - Mixing up Cc and Bcc.
+      - Entering a UPI PIN to "receive" money, a common trick used by cheats.
+      - Thinking that https proves that a site is honest. It shows only that the connection is encrypted.
+      - Mixing up the internet and the web.
+
+      ## How it is asked
+
+      - Name the part of an address or an e-mail field.
+      - Full form of a banking service.
+      - The safe step in a given situation.
+      - Browser or search engine?
+
+      ## Quick revision
+
+      - Browser opens pages. Search engine finds them.
+      - Download: to you. Upload: from you.
+      - Bcc hides receivers.
+      - Quotation marks: exact phrase.
+      - https: encrypted.
+      - IFSC: 11 characters.
+      - UPI and IMPS: NPCI.
+      - RTGS: Real Time Gross Settlement.
+      - Never share an OTP or PIN.
+
+      ## Exam tip
+
+      > **Exam tip:** For full forms, say each word aloud with its first letter. NEFT, RTGS, IMPS, UPI and IFSC are worth learning as one group.
+
+  - topic_id: c915e9aa-63b2-73b3-8d0e-1f20b143f30f
+    title: "Basics of networking and cyber security"
+    reading_minutes: 8
+    references:
+      - "Staff Selection Commission, Notice of Combined Graduate Level Examination 2025, indicative syllabus, Computer Knowledge (ssc.gov.in)"
+      - "NCERT Computer Science, Class 12, chapters on computer networks and on security aspects, National Council of Educational Research and Training"
+      - "Indian Computer Emergency Response Team (CERT-In), Ministry of Electronics and Information Technology, Government of India (cert-in.org.in)"
+      - "National Cyber Crime Reporting Portal, Ministry of Home Affairs, Government of India (cybercrime.gov.in)"
+    body: |
+      # Basics of networking and cyber security
+
+      ## What this topic covers
+
+      The SSC CGL syllabus names networking devices and protocols, network and information security threats (hacking, virus, worms, Trojan and so on) and ways to prevent them. You need the names, what each one does, and the safe action.
+
+      ## Core ideas
+
+      ### Networks by size
+
+      | Network | Area |
+      |---|---|
+      | PAN | Around one person, such as Bluetooth |
+      | LAN | A room, building or campus |
+      | MAN | A city |
+      | WAN | A country or the world; the internet is the largest |
+
+      ### Devices
+
+      | Device | Work |
+      |---|---|
+      | Modem | Changes signals so that data can travel on a telephone or cable line |
+      | Hub | Sends data to every connected computer |
+      | Switch | Sends data only to the computer it is meant for |
+      | Router | Joins networks and chooses the path for data |
+      | Repeater | Strengthens a weak signal |
+      | Access point | Joins wireless devices to a wired network |
+
+      ### Addresses and names
+
+      An **IP address** identifies a device on a network. IPv4 has 32 bits, written as four numbers from 0 to 255, such as 192.168.1.10. IPv6 has 128 bits. A **MAC address** is given to the network card by its maker and has 48 bits. The **Domain Name System (DNS)** changes a name such as example.com into an IP address.
+
+      ### Protocols
+
+      | Protocol | Use |
+      |---|---|
+      | HTTP, HTTPS | Web pages; HTTPS is encrypted |
+      | FTP | Transfer of files |
+      | SMTP | Sending e-mail |
+      | POP3, IMAP | Receiving e-mail |
+      | TCP/IP | Basic rules for data on the internet |
+
+      ### Threats
+
+      - **Virus:** attaches itself to a file or program and spreads when that file is run.
+      - **Worm:** spreads by itself over a network, without a host file.
+      - **Trojan:** looks useful but does harm once installed. It does not copy itself.
+      - **Ransomware:** locks files and demands money.
+      - **Spyware:** secretly collects information. A **keylogger** records what is typed.
+      - **Phishing:** a false message or website that tricks you into giving a password or card details.
+      - **Denial-of-service attack:** floods a site with requests so that it cannot serve real users.
+
+      *Malware* is the general name for harmful software.
+
+      ### Protection
+
+      1. Use a long password that is different for each account.
+      2. Turn on two-factor authentication: something you know (password) and something you have (a phone or key).
+      3. Keep the system and programs updated.
+      4. Use an antivirus program and a firewall. A **firewall** controls the traffic entering and leaving a network by set rules.
+      5. Keep a backup that is not always connected.
+      6. Check the address before you open a link.
+      7. Do not do banking on public Wi-Fi.
+
+      ### Where to report in India
+
+      CERT-In is the national agency for cyber security incidents. Citizens can report cyber crime at cybercrime.gov.in, and can call the helpline **1930** quickly after a financial fraud.
+
+      ## Worked examples
+
+      **1.** *Is 192.168.300.5 a valid IPv4 address?* Each part must be from 0 to 255, and 300 is too large. **No.**
+
+      **2.** *A program sold as a free game sends your photos to a stranger. What is it?* It looks useful but does harm. **Trojan** (its spying part is spyware).
+
+      **3.** *Which gives two-factor protection: a password and a PIN, or a password and a code from your phone?* A password and a PIN are both things you know. **A password and a code from your phone.**
+
+      ## Common traps
+
+      - Virus (needs a host file) and worm (does not).
+      - Hub (sends to all) and switch (sends to one).
+      - SMTP sends mail. POP3 and IMAP receive it.
+      - Thinking that a firewall removes viruses. It controls traffic. An antivirus program finds and removes malware.
+      - Thinking that a private browsing window hides you from your internet provider. It only stops the browser from keeping your history.
+
+      ## How it is asked
+
+      - Name the device, protocol or threat from a description.
+      - Arrange networks by size.
+      - Number of bits in an address.
+      - The safest step in a situation.
+
+      ## Quick revision
+
+      - PAN, LAN, MAN, WAN: small to large.
+      - Router joins networks. Switch joins computers in one.
+      - IPv4: 32 bits. IPv6: 128 bits. MAC: 48 bits.
+      - DNS: name to IP address.
+      - HTTPS: encrypted web.
+      - Worm: spreads by itself.
+      - Ransomware: demands money.
+      - Phishing: tricks you.
+      - Firewall: filters traffic.
+      - Helpline: 1930.
+
+      ## Exam tip
+
+      > **Exam tip:** For threats, learn one key word for each: virus, host; worm, network; Trojan, disguise; ransomware, money; phishing, bait.

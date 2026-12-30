@@ -91,6 +91,12 @@ String parameterToString(dynamic value) {
   if (value is CosmeticUnlockRule) {
     return CosmeticUnlockRuleTypeTransformer().encode(value).toString();
   }
+  if (value is CurrentAffairsCategory) {
+    return CurrentAffairsCategoryTypeTransformer().encode(value).toString();
+  }
+  if (value is CurrentAffairsStatus) {
+    return CurrentAffairsStatusTypeTransformer().encode(value).toString();
+  }
   if (value is DeskQuestionStatus) {
     return DeskQuestionStatusTypeTransformer().encode(value).toString();
   }
