@@ -41,6 +41,8 @@ function memStore() {
     markFailed: async () => {},
     pendingBefore: async () => [],
     markRefunded: async () => false,
+    markRefundedUnpaid: async () => false,
+    extendEntitlement: async () => {},
     purchasesOf: async (u) => rows.filter((r) => r.userId === u),
     entitlementsOf: async (u) => ents.filter((e) => e.userId === u),
     addEntitlement: async (e) => void ents.push({ ...e, revokedAt: null }),

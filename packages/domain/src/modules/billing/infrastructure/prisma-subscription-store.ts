@@ -34,20 +34,22 @@ export class PrismaSubscriptionStore implements SubscriptionStore {
   }
 
   async subscriptionsOf(userId: string) {
-    return (await this.prisma.subscription.findMany({ where: { userId }, orderBy: { createdAt: "desc" }, take: 20 })).map(toRow);
+    return (await this.prisma.subscription.findMany({ where: { userId }, orderBy: { createdAt: "desc" }, take: 100 })).map(toRow);
   }
 
   async updateSubscription(id: string, patch: SubPatch, at: Date) {
     await this.prisma.subscription.update({ where: { id }, data: { ...patch, updatedAt: at } });
   }
 
-  async stale(before: Date, limit: number) {
-    const rows = await this.prisma.subscription.findMany({
-      // "created" is a checkout never finished: nothing can be charged, so it is not polled.
-      where: { status: { notIn: [...ENDED, "created"] }, updatedAt: { lt: before } },
-      orderBy: { updatedAt: "asc" },
-      take: limit,
+  async stale(before: Date, limit: number, createdSince: Date) {
+    const oldest = { orderBy: { updatedAt: "asc" as const } };
+    const running = await this.prisma.subscription.findMany({ where: { status: { notIn: [...ENDED, "created"] }, updatedAt: { lt: before } }, ...oldest, take: limit });
+    if (running.length >= limit) return running.map(toRow);
+    const unfinished = await this.prisma.subscription.findMany({
+      where: { status: "created", createdAt: { gte: createdSince }, updatedAt: { lt: before } },
+      ...oldest,
+      take: limit - running.length,
     });
-    return rows.map(toRow);
+    return [...running, ...unfinished].map(toRow);
   }
 }

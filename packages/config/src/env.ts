@@ -235,6 +235,8 @@ export const razorpayEnv = z.object({
   RAZORPAY_KEY_ID: z.string().min(8).optional(),
   RAZORPAY_KEY_SECRET: z.string().min(8).optional(),
   RAZORPAY_WEBHOOK_SECRET: z.string().min(8).optional(),
+  /** Only while the webhook secret is rotated: the old one, since Razorpay signs retries of older events with it. Remove after 2 days. */
+  RAZORPAY_WEBHOOK_SECRET_PREVIOUS: z.string().min(8).optional(),
   /** Founder switch: true only with live keys. Test mode works either way. */
   BILLING_LIVE: z.enum(["true", "false"]).default("false"),
   /** Optional per-environment Razorpay plans: "pro_sub_1m=plan_A,pro_sub_3m=plan_B,pro_sub_12m=plan_C". Unset = created on first use. */

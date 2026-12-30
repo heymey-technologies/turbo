@@ -1,7 +1,10 @@
 # Razorpay: from test mode to live
 
+**Status, 30 December 2026: LIVE in production, with real paying customers (D-2026-12-30-01), on Vercel Pro.** Sections 0 to 5 are kept as the
+record of the switch and for staging. Section 7 (rollback) applies now.
+
 Owner: Kanakku (billing). Every step marked **Founder** is a founder decision or needs the founder's own accounts.
-Nothing here is done by an agent. Until the last step, production keeps `BILLING_LIVE=false`.
+Nothing here is done by an agent.
 
 ## 0. Before anything (Founder)
 
@@ -49,7 +52,8 @@ Plan ids are per Razorpay mode: a test plan does not exist in live mode. Two way
   | `track_addon_1m` | monthly | 1        |
 
   Format: `RAZORPAY_PLAN_IDS=pro_sub_1m=plan_XXXX,pro_sub_3m=plan_YYYY,pro_sub_12m=plan_ZZZZ`. A pinned plan wins over
-  the stored one. If a price changes in Desk, create a new plan and update this variable (Desk clears only stored plans).
+  the stored one, but only if Razorpay shows it at the price and period on sale; otherwise it is skipped, the sale uses an
+  automatic plan, and the audit log gets `billing.pinned_plan_mismatch`. If a price changes in Desk, create a new plan and update this variable (Desk clears only stored plans).
 
 Check product ids against Desk > Finance > Products before pinning.
 
@@ -63,11 +67,17 @@ Account & Settings > Webhooks > Add new webhook, **in live mode**:
   `payment.captured`, `payment.failed`, `order.paid`, `refund.created`, `refund.processed`,
   `subscription.authenticated`, `subscription.activated`, `subscription.charged`, `subscription.pending`,
   `subscription.halted`, `subscription.cancelled`, `subscription.completed`, `subscription.paused`,
-  `subscription.resumed`, `subscription.updated`.
+  `subscription.resumed`, `subscription.updated`,
+  `payment.dispute.created`, `payment.dispute.won`, `payment.dispute.lost`.
 - Alert email: the founder's ops address.
 
 The webhook is the source of truth. Every delivery is verified (HMAC-SHA256 of the raw body) and is idempotent:
-a repeated delivery never creates a second ledger row, entitlement or receipt.
+a repeated delivery never creates a second ledger row, entitlement or receipt. The nightly `payments-reconcile` job also
+asks Razorpay for paid subscription charges whose webhook never arrived and grants them once.
+
+**Changing the secret:** Razorpay signs retries of older events with the old secret. In Vercel production set
+`RAZORPAY_WEBHOOK_SECRET_PREVIOUS` to the old value and `RAZORPAY_WEBHOOK_SECRET` to the new one, redeploy, then change the
+secret in the Razorpay dashboard. Remove `RAZORPAY_WEBHOOK_SECRET_PREVIOUS` after 2 days and redeploy.
 
 ## 4. Receipts and refunds (settings table, editable by Admin; defaults already set)
 
@@ -82,8 +92,9 @@ a repeated delivery never creates a second ledger row, entitlement or receipt.
 
 Every payment gets a receipt (no tax lines), in the app and by email; a full refund gets a refund receipt. A receipt
 copies the seller name when issued, so a later change never rewrites an old one. Refunds need no staff: the learner
-refunds a first Pro (7 days, fewer than 3 full mocks) or an unspent Sparks pack (7 days) in the app; a second payment
-on a paid order is refunded automatically; Razorpay returns payments that were never captured on its own. Desk Finance
+refunds a first Pro (7 days, fewer than 3 full mocks) in the app. A Sparks pack is delivered at once, so it cannot be
+refunded; if the money was taken and the Sparks did not arrive, or it was charged twice, support fixes it or refunds it. A
+second payment on a paid order is refunded automatically; Razorpay returns payments that were never captured on its own. Desk Finance
 refunds are only for the rest (goodwill keeps Pro until the period ends). A database built before 2 Dec 2026 needs
 `infra/supabase/sql/021_receipts_and_prices.sql` once.
 
@@ -109,10 +120,10 @@ Redeploy production after changing variables (Vercel applies env changes on the 
 
 ## 6. First live payment
 
-1. Founder buys the cheapest Sparks pack with a real UPI id. Check: Desk Finance shows it paid, one receipt with the
+1. Founder buys Pro for 1 month (pay once) with a real UPI id. Check: Desk Finance shows it paid, one receipt with the
    Udyam line arrives by email, the webhook log shows `200`.
-2. Refund it from the app (Receipts, Get a refund). Check: purchase refunded, Sparks reversed, refund receipt emailed,
-   refund visible on the dashboard.
+2. Refund it from the app (Receipts, Get a refund). Check: purchase refunded, Pro ended, refund receipt emailed, refund
+   visible on the dashboard. (A Sparks pack has no refund button in the app.)
 3. Subscribe to Pro monthly, then cancel auto-renew in the app. Check: Pro stays until the period end; the dashboard
    shows the subscription cancelled at cycle end.
 

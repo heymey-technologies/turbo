@@ -62,6 +62,13 @@ export function harness(o: { settings?: Record<string, string>; ints?: Record<st
       r.status = "refunded";
       return true;
     },
+    markRefundedUnpaid: async (id, paymentId) => {
+      const r = purchases.find((p) => p.orderId === id);
+      if (!r || (r.status !== "pending" && r.status !== "failed")) return false;
+      Object.assign(r, { status: "refunded", paymentId });
+      return true;
+    },
+    extendEntitlement: async () => {},
     purchasesOf: async (u) => purchases.filter((p) => p.userId === u).map((p) => ({ ...p })),
     entitlementsOf: async (u) => ents.filter((e) => e.userId === u),
     addEntitlement: async (e) => void ents.push({ ...e, revokedAt: null }),
@@ -153,6 +160,9 @@ export function harness(o: { settings?: Record<string, string>; ints?: Record<st
       cancelled.push(id);
       return { status: "cancelled", currentEnd: null, chargeAt: null };
     },
+    fetchPlan: async () => ({ period: "monthly", interval: 1, amountPaise: 0, currency: "INR" }),
+    paidInvoices: async () => [],
+    subscriptionOfInvoice: async () => null,
     verifySubscriptionPayment: () => true,
     fetchPayment: async () => ({ status: "captured", amountPaise: 0, currency: "INR", method: "card" }),
   };
