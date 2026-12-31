@@ -198,4 +198,23 @@ export class PrismaStudioStore implements StudioStore {
         : await this.prisma.question.updateMany({ where: { id, status: "draft" }, data: { status: "in_review" } });
     return r.count > 0;
   }
+
+  async publish(kind: ReviewKind, id: string, at: Date) {
+    return this.prisma.$transaction(async (tx) => {
+      const live = { status: "published", publishedAt: at, reviewedBy: null };
+      if (kind === "lesson") {
+        const r = await tx.lesson.updateMany({ where: { id, status: "draft" }, data: { ...live, reviewNote: null } });
+        if (r.count === 0) return false;
+        const { topicId } = await tx.lesson.findUniqueOrThrow({ where: { id }, select: { topicId: true } });
+        // A topic has one live lesson: the one it replaces is kept, not shown.
+        await tx.lesson.updateMany({ where: { topicId, status: "published", id: { not: id } }, data: { status: "superseded" } });
+        return true;
+      }
+      const r = await tx.question.updateMany({ where: { id, status: "draft" }, data: { status: "published", reviewNote: null } });
+      if (r.count === 0) return false;
+      const q = await tx.question.findUniqueOrThrow({ where: { id }, select: { currentVersion: true } });
+      await tx.questionVersion.updateMany({ where: { questionId: id, version: q.currentVersion }, data: live });
+      return true;
+    });
+  }
 }

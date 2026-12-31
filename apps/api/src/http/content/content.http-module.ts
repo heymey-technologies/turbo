@@ -32,8 +32,8 @@ import { ContentController } from "./content.controller.js";
     },
     {
       provide: STUDIO_API,
-      inject: [PRISMA, AUDIT_API, SYLLABUS_API],
-      useFactory: (prisma: PrismaClient, audit: AuditApi, syllabus: SyllabusApi) => createStudio({ prisma, audit, syllabus }),
+      inject: [PRISMA, AUDIT_API, SYLLABUS_API, SETTINGS],
+      useFactory: (prisma: PrismaClient, audit: AuditApi, syllabus: SyllabusApi, settings: SettingsPort) => createStudio({ prisma, audit, syllabus, settings }),
     },
     {
       provide: QUESTION_ADMIN_API,

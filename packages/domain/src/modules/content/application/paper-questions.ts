@@ -1,7 +1,8 @@
 /**
  * Questions read from official papers (r21 bolt D). The papers service reports DRAFTS; Desk edits and approves them;
  * learners see only approved ones. Pictures of figures are shown to learners only when the setting
- * papers.publish_figures is 1 (kept 0 until the lawyer has confirmed what may be reproduced, CLAUDE.md section 6).
+ * papers.publish_figures is 1. While it is 0, or when a question has more than one picture, a question with a picture is not
+ * published for practice: nobody can answer it without the picture.
  */
 import type { Prisma, PrismaClient } from "@heymey/db";
 import { DomainError } from "../../../shared/errors.js";
@@ -267,6 +268,8 @@ export async function publishAsQuestion(d: PaperQuestionsDeps, r: Row, reviewerI
   const topicId = d.pipeline ? await d.pipeline.topicOf(r.id) : null;
   if (!topicId) return null;
   const descriptive = r.kind === "descriptive";
+  const picture = descriptive ? undefined : r.imageUrls[0];
+  if (picture && (r.imageUrls.length > 1 || (await d.settings.int("papers.publish_figures", 0)) !== 1)) return null;
   const source = await d.prisma.source.create({
     data: { citation: r.sourceTitle, url: r.sourceUrl, kind: "pyq", answerKeySource: descriptive ? (r.suggestedAnswerSource ?? null) : r.answerKeySource, retrievedAt: r.retrievedAt },
   });
@@ -276,7 +279,9 @@ export async function publishAsQuestion(d: PaperQuestionsDeps, r: Row, reviewerI
       pyqExamCode: r.examCode, pyqYear: r.year, pyqNumber: r.questionNo,
       versions: {
         create: {
-          version: 1, stem: r.stem, options: (r.options ?? []) as Prisma.InputJsonValue,
+          version: 1, stem: r.stem,
+          ...(picture ? { imageUrl: picture, imageAlt: `Picture printed with question ${r.questionNo} in the official paper` } : {}),
+          options: (r.options ?? []) as Prisma.InputJsonValue,
           correctOptionIds: r.correctOptionId ? [r.correctOptionId] : [],
           explanationMarkdown: descriptive ? (r.suggestedAnswer ?? "") : "",
           sourceId: source.id, status: "published", reviewedBy: reviewerId, publishedAt: new Date(),

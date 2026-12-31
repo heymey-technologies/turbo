@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Turns content/questions/*.yaml and content/lessons/*.yaml into SQL for the Supabase SQL editor
-// (infra/supabase/sql/024_content/). Everything lands IN REVIEW: learners see nothing until a reviewer verifies it
-// in Desk (Question bank > filter by exam > Verify, or the Review queue). Run: node tools/gen-content-sql.mjs
+// (infra/supabase/sql/024_content/). Everything lands IN REVIEW, so it stays hidden until a publish file runs.
+// For a new batch use tools/content-batch.mjs, which calls this file and adds that publish file (docs/content/INTAKE.md).
 //
 // - Topic ids are checked against infra/supabase/sql/016_seed_syllabus.sql. Old ids from the first TNPSC Group 4
 //   syllabus (0199f5a0-...) are mapped onto the production syllabus (REMAP below).
@@ -92,7 +92,7 @@ const resolveTopic = (id) => {
   return topics.has(t) ? t : null;
 };
 
-const report = { skipped: [], superseded: [], questions: 0, lessons: 0, perExam: {}, perFile: {} };
+const report = { skipped: [], superseded: [], questions: 0, lessons: 0, lessonIds: [], sets: [], perExam: {}, perFile: {} };
 const seenStems = new Map();
 const seenQuestionIds = new Set();
 
@@ -123,6 +123,13 @@ for (const file of readdirSync(join(root, "content", "questions")).filter((f) =>
     if (!item.explanation || String(item.explanation).trim().length < 8) problems.push("explanation missing");
     if (opts.some((o) => /\b(all|none) of the above\b/i.test(String(o.text)))) problems.push("'all/none of the above' option");
     const key = norm(item.stem ?? "");
+    // A previous-year question comes only from an official paper with its official key (docs/content/MOCKS_AND_PYQ_POLICY.md).
+    if (source.kind === "pyq") {
+      if (!source.exam || !Number.isInteger(source.year)) problems.push("a pyq set needs source.exam and source.year");
+      if (!/^https:\/\//.test(source.url ?? "") || !/^https:\/\//.test(source.answer_key_source ?? "")) problems.push("a pyq set needs the official paper url and answer_key_source");
+      if (!source.retrieved_at) problems.push("a pyq set needs retrieved_at");
+      if (!Number.isInteger(item.pyq_number)) problems.push("a pyq needs pyq_number");
+    }
     if (!problems.length && seenStems.has(key)) problems.push(`duplicate of ${seenStems.get(key)}`);
     if (problems.length) {
       report.skipped.push(`${where}: ${problems.join("; ")}`);
@@ -136,20 +143,23 @@ for (const file of readdirSync(join(root, "content", "questions")).filter((f) =>
     }
     seenQuestionIds.add(id);
     const options = opts.map((o) => ({ id: String(o.id), text: String(o.text).trim() }));
-    rows.push({ id, topicId, difficulty: item.difficulty, stem: String(item.stem).trim(), options, correct: String(item.correct), explanation: String(item.explanation).trim() });
+    rows.push({ id, topicId, difficulty: item.difficulty, stem: String(item.stem).trim(), options, correct: String(item.correct), explanation: String(item.explanation).trim(), number: item.pyq_number });
     for (const e of topics.get(topicId).exams) report.perExam[e] = (report.perExam[e] ?? 0) + 1;
   }
   report.perFile[file] = rows.length;
+  if (rows.length) report.sets.push(set);
   report.questions += rows.length;
   if (!rows.length) continue;
   // One Source row per set, then questions and their first version, all in review.
   let sql = `-- ${file}: ${rows.length} questions (set ${set})\n`;
-  sql += `INSERT INTO "Source" ("id","citation","url","kind","setName","createdAt") VALUES (${q(sourceId)}, ${q(citation)}, ${q(source.url ?? null)}, ${q(source.kind ?? "original")}, ${q(set)}, now()) ON CONFLICT DO NOTHING;\n`;
+  const pyq = source.kind === "pyq";
+  const day = source.retrieved_at instanceof Date ? source.retrieved_at.toISOString().slice(0, 10) : source.retrieved_at;
+  sql += `INSERT INTO "Source" ("id","citation","url","kind","setName",${pyq ? '"answerKeySource","retrievedAt",' : ""}"createdAt") VALUES (${q(sourceId)}, ${q(citation)}, ${q(source.url ?? null)}, ${q(source.kind ?? "original")}, ${q(set)}, ${pyq ? `${q(source.answer_key_source)}, ${q(day)}, ` : ""}now()) ON CONFLICT DO NOTHING;\n`;
   for (let s = 0; s < rows.length; s += 100) {
     const chunk = rows.slice(s, s + 100);
-    sql += `INSERT INTO "Question" ("id","topicId","kind","language","difficulty","currentVersion","status","createdAt")\nSELECT v.id::uuid, v.topic::uuid, 'single_choice'::"QuestionKind", 'en', v.diff, 1, 'in_review', now() FROM (VALUES\n`;
-    sql += chunk.map((r) => `(${q(r.id)}, ${q(r.topicId)}, ${r.difficulty})`).join(",\n");
-    sql += `\n) AS v(id, topic, diff) WHERE EXISTS (SELECT 1 FROM "Topic" t WHERE t."id" = v.topic::uuid)\nON CONFLICT DO NOTHING;\n`;
+    sql += `INSERT INTO "Question" ("id","topicId","kind","language","difficulty","currentVersion","status",${pyq ? '"pyqExamCode","pyqYear","pyqNumber",' : ""}"createdAt")\nSELECT v.id::uuid, v.topic::uuid, 'single_choice'::"QuestionKind", ${q(doc.language ?? "en")}, v.diff, 1, 'in_review', ${pyq ? `${q(source.exam)}, ${source.year}, v.num, ` : ""}now() FROM (VALUES\n`;
+    sql += chunk.map((r) => `(${q(r.id)}, ${q(r.topicId)}, ${r.difficulty}${pyq ? `, ${r.number}` : ""})`).join(",\n");
+    sql += `\n) AS v(id, topic, diff${pyq ? ", num" : ""}) WHERE EXISTS (SELECT 1 FROM "Topic" t WHERE t."id" = v.topic::uuid)\nON CONFLICT DO NOTHING;\n`;
     sql += `INSERT INTO "QuestionVersion" ("id","questionId","version","stem","options","correctOptionIds","explanationMarkdown","sourceId","status","createdAt")\nSELECT v.vid::uuid, v.qid::uuid, 1, v.stem, v.opts::jsonb, ARRAY[v.ans], v.expl, ${q(sourceId)}::uuid, 'in_review', now() FROM (VALUES\n`;
     sql += chunk.map((r) => `(${q(uuidFrom(`heymey-qv:${r.id}:1`))}, ${q(r.id)}, ${q(r.stem)}, ${q(JSON.stringify(r.options))}, ${q(r.correct)}, ${q(r.explanation)})`).join(",\n");
     sql += `\n) AS v(vid, qid, stem, opts, ans, expl) WHERE EXISTS (SELECT 1 FROM "Question" x WHERE x."id" = v.qid::uuid)\nON CONFLICT DO NOTHING;\n`;
@@ -191,9 +201,12 @@ for (const file of lessonFiles) {
     }
     lessonTopics.add(topicId);
     const minutes = Number.isInteger(l.reading_minutes) && l.reading_minutes > 0 ? l.reading_minutes : 3;
-    rows.push({ id: uuidFrom(isG4(file) ? `heymey-lesson:${topicId}:g4` : `heymey-lesson:${topicId}:1`), topicId, title: String(l.title).trim(), body: String(l.body).trim(), minutes });
+    // Raise `revision` (2, 3, ...) after rewriting a lesson that is already in the database: it then arrives as a new version.
+    const rev = Number.isInteger(l.revision) && l.revision > 1 ? `:${l.revision}` : "";
+    rows.push({ id: uuidFrom(isG4(file) ? `heymey-lesson:${topicId}:g4${rev}` : `heymey-lesson:${topicId}:1`), topicId, title: String(l.title).trim(), body: String(l.body).trim(), minutes });
   }
   report.lessons += rows.length;
+  report.lessonIds.push(...rows.map((r) => r.id));
   if (!rows.length) continue;
   let sql = `-- ${file}: ${rows.length} lessons\n`;
   if (isG4(file)) {
@@ -221,7 +234,7 @@ const flush = () => {
   if (!current.length) return;
   const n = String(files.length + 1).padStart(2, "0");
   const name = `${n}_${current[0].name}${current.length > 1 ? `_and_${current.length - 1}_more` : ""}.sql`;
-  const body = `-- ${OUT_NAME}/${name}: HeyMey original content, IN REVIEW (learners see it only after a reviewer verifies it in Desk).\n-- Generated by tools/gen-content-sql.mjs from content/. Idempotent: safe to run again; never overwrites reviewed rows.\n-- Depends on 003 (tables) and the syllabus topics (016, 040, 049, 071, 084).\n\nBEGIN;\n\n${current.map((b) => b.sql).join("\n")}\nCOMMIT;\n`;
+  const body = `-- ${OUT_NAME}/${name}: HeyMey content, WAITING: learners see it only once it is published (90_publish.sql of the same folder, or Desk).\n-- Generated by tools/gen-content-sql.mjs from content/. Idempotent: safe to run again; never overwrites reviewed rows.\n-- Depends on 003 (tables) and the syllabus topics (016, 040, 049, 071, 084).\n\nBEGIN;\n\n${current.map((b) => b.sql).join("\n")}\nCOMMIT;\n`;
   writeFileSync(join(OUT, name), body);
   files.push(name);
   current = [];

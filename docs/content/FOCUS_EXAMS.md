@@ -22,16 +22,16 @@ UPSC is not in the five. upsc.gov.in blocks automated requests, so there is no o
 | Item | Done when |
 | --- | --- |
 | Syllabus | One clean topic map for the exam, built from the current official syllabus PDF line by line. Every topic cites the PDF. Old duplicate topics are mapped or retired, so no lamp appears twice. |
-| Lessons | One lesson per topic, meeting the lesson standard below, with a named reviewer. |
-| Questions | 25–40 per topic, meeting the question standard below, with a named reviewer. |
-| Official PYQs | Every available official paper for the exam (from the papers service), approved in Desk, each question with a HeyMey explanation. |
-| Mocks | At least 10 full mocks in the exact official pattern, built only from reviewed and official questions, plus sectional tests. |
+| Lessons | One lesson per topic, meeting the lesson standard below. |
+| Questions | 25–40 per topic, meeting the question standard below. |
+| Official PYQs | Every available official paper for the exam (from the past-papers tool), each question with a HeyMey explanation. |
+| Mocks | At least 10 full mocks in the exact official pattern, built only from official questions and questions that passed the second AI pass, plus sectional tests. |
 | Current affairs | A daily set from official sources (PIB, TN government press releases) for exams that test it. |
 | App | Lessons render tables, images, numbered steps and callouts; questions show statement and match-list layouts. |
 | Check | A subject expert outside the team takes one full mock and reads 10 random lessons, and signs off. |
 
-Content written with AI help is allowed as a first draft (CLAUDE.md §6). It reaches learners as verified only after a
-named reviewer checks it in Desk. Until then it keeps the label "practice set, not official".
+Content written with AI help goes live after the automatic checks and a second AI pass (D-2026-12-30-02, `INTAKE.md`). It keeps the label
+"practice set, not official" until a person has read it and marked it checked in Desk.
 
 ## Lesson standard
 

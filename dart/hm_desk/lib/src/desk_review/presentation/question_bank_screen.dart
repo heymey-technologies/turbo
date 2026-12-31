@@ -16,8 +16,8 @@ import '../../sign_in/application/desk_sign_in_controller.dart';
 
 const _statusLabels = {
   'draft': 'Draft',
-  'in_review': 'Waiting for review',
-  'published': 'Verified',
+  'in_review': 'Waiting',
+  'published': 'Live',
   'retired': 'Rejected',
 };
 
@@ -209,7 +209,7 @@ class _QuestionBankScreenState extends ConsumerState<QuestionBankScreen> {
     final note = TextEditingController();
     final target = ValueNotifier<String?>(null);
     final verb = switch (action) {
-      'verify' => 'Verify and activate',
+      'verify' => 'Mark as checked',
       'reject' => 'Reject',
       _ => 'Move',
     };
@@ -226,8 +226,9 @@ class _QuestionBankScreenState extends ConsumerState<QuestionBankScreen> {
       },
       extra: switch (action) {
         'verify' => const Text(
-          'Verified questions go live for learners. A question with no cited '
-          'source or no marked answer is skipped, never verified.',
+          'Use this after you have read the questions. Learners stop seeing '
+          '"not yet verified" on them, and any that were waiting go live. A '
+          'question with no source or no marked answer is skipped.',
           style: TextStyle(color: DeskColors.muted),
         ),
         'reject' => TextField(
@@ -283,8 +284,8 @@ class _QuestionBankScreenState extends ConsumerState<QuestionBankScreen> {
       title: 'Questions',
       subtitle:
           'Every question in the bank. Filter by track, subject, topic, status '
-          'and source, then verify, reject or move many at once. Nothing goes '
-          'live without a cited source and a marked answer.',
+          'and source, then mark as checked, reject or move many at once. '
+          'Nothing goes live without a cited source and a marked answer.',
       pic: HmPic.meyReading,
       onRefresh: () async => ref.invalidate(questionBankProvider),
       actions: [
@@ -304,12 +305,12 @@ class _QuestionBankScreenState extends ConsumerState<QuestionBankScreen> {
           icon: Icons.edit_note_rounded,
         ),
         DeskStat(
-          label: 'Waiting for review',
+          label: 'Waiting',
           value: page.hasValue ? '${c('in_review')}' : '–',
           icon: Icons.hourglass_top_rounded,
         ),
         DeskStat(
-          label: 'Verified',
+          label: 'Live',
           value: page.hasValue ? '${c('published')}' : '–',
           icon: Icons.verified_outlined,
           valueColor: DeskColors.success,
@@ -444,7 +445,7 @@ class _QuestionBankScreenState extends ConsumerState<QuestionBankScreen> {
                     if (canVerify)
                       DeskButton(
                         key: const Key('bulk-verify'),
-                        label: 'Verify and activate',
+                        label: 'Mark as checked',
                         icon: Icons.verified_outlined,
                         onPressed: () => _bulk('verify'),
                       ),

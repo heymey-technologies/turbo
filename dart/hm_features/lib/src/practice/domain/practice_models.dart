@@ -41,10 +41,14 @@ class SourceView {
         ? citation
         : '${(pyqExamCode ?? '').toUpperCase()} $year${pyqNumber == null ? '' : ', Q $pyqNumber'}'
               .trim();
-    return unverified ? '$base · $unverifiedLabel' : base;
+    if (!unverified) return base;
+    return '$base · ${isPyq ? autoCheckedLabel : unverifiedLabel}';
   }
 
   static const unverifiedLabel = 'Practice set, not official';
+
+  /// A previous-year question that passed the automatic checks and that no person has read yet.
+  static const autoCheckedLabel = 'Auto-checked from the official paper';
 }
 
 @immutable

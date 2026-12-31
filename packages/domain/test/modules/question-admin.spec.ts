@@ -25,6 +25,7 @@ function setup(rows: Mem[]) {
     (!f.status || f.status === r.status) &&
     (!statuses || statuses.includes(r.status)) &&
     (!f.createdBy || f.createdBy === r.createdBy) &&
+    (!f.notVerified || r.status !== "published" || !r.verified) &&
     (!f.q || r.stem.includes(f.q));
   const store: QuestionAdminStore = {
     page: async (f, offset, limit) => {
@@ -51,7 +52,8 @@ function setup(rows: Mem[]) {
       for (const r of rows) {
         if (!a.ids.includes(r.id) || !a.statuses.includes(r.status)) continue;
         if (a.action === "retrack") r.topicId = a.targetTopicId as string;
-        else r.status = a.action === "verify" ? "published" : "retired";
+        else if (a.action === "verify") Object.assign(r, { status: "published", verified: true });
+        else r.status = "retired";
         n++;
       }
       return n;
@@ -75,6 +77,7 @@ const q = (n: number, over: Partial<Mem> = {}): Mem => ({
   topicId: T1,
   hasSource: true,
   hasKey: true,
+  verified: false,
   stem: `Question ${n}`,
   createdBy: null,
   ...over,
@@ -100,7 +103,7 @@ describe("question catalogue and bulk actions (r22)", () => {
   });
 
   it("verify skips items without a source or answer, says why, and audits what changed", async () => {
-    const { api, rows, audit } = setup([q(1), q(2, { hasSource: false }), q(3, { hasKey: false }), q(4, { status: "published" })]);
+    const { api, rows, audit } = setup([q(1), q(2, { hasSource: false }), q(3, { hasKey: false }), q(4, { status: "published", verified: true })]);
     const r = await api.bulk(reviewer, { action: "verify", ids: rows.map((x) => x.id), limit: 100, dryRun: false }, null);
     expect(r.changed).toBe(1);
     expect(r.skipped).toEqual(
@@ -114,11 +117,19 @@ describe("question catalogue and bulk actions (r22)", () => {
   });
 
   it("a dry run on a filter counts what would change and changes nothing", async () => {
-    const { api, rows } = setup([q(1), q(2), q(3, { status: "draft" }), q(4, { status: "published" })]);
+    const { api, rows } = setup([q(1), q(2), q(3, { status: "draft" }), q(4, { status: "published", verified: true })]);
     const r = await api.bulk(reviewer, { action: "verify", filter: {}, limit: 100, dryRun: true }, null);
     expect(r).toMatchObject({ dryRun: true, matched: 3, changed: 0 });
-    expect(r.skipped).toEqual([{ reason: "Not waiting for review", count: 1 }]);
+    expect(r.skipped).toEqual([{ reason: "Already verified or rejected", count: 1 }]);
     expect(rows.filter((x) => x.status === "published")).toHaveLength(1);
+  });
+
+  it("marks a live question nobody has checked as verified, once (D-2026-12-30-02)", async () => {
+    const { api, rows } = setup([q(1, { status: "published" })]);
+    const run = () => api.bulk(reviewer, { action: "verify", filter: {}, limit: 100, dryRun: false }, null);
+    expect((await run()).changed).toBe(1);
+    expect(rows[0]).toMatchObject({ status: "published", verified: true });
+    expect((await run()).changed).toBe(0);
   });
 
   it("walks a filter in chunks and is safe to repeat", async () => {

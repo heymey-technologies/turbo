@@ -1,6 +1,6 @@
 /**
  * Automatic publishing of official-paper questions (D-2026-12-02-02), behind the setting papers.auto_publish
- * (0 = off, the default until the founder switches it on).
+ * (1 = on, the default since D-2026-12-30-02; 0 = off).
  *
  * - An auto-checked draft (official key answer, clean text, see services/papers/app/autocheck.py) is published without
  *   a click. A draft with no official answer is never published: answers are never invented.
@@ -76,7 +76,7 @@ export const TAKEDOWN_REPORTS = 2;
 const MAX_BULK = 2000;
 
 export async function autoPublish(d: AutomationDeps, q: { limit: number }) {
-  if ((await d.settings.int(AUTO_PUBLISH_SETTING, 0)) !== 1) return { enabled: false, published: 0 };
+  if ((await d.settings.int(AUTO_PUBLISH_SETTING, 1)) !== 1) return { enabled: false, published: 0 };
   let published = 0;
   for (const id of await d.store.publishableAutoChecked(q.limit)) {
     const at = d.now();

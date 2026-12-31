@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { decide, forLearners, ingest, refusal, type IngestQuestion, type PaperQuestionsDeps } from "../../src/modules/content/application/paper-questions.js";
+import { decide, forLearners, ingest, publishAsQuestion, refusal, type IngestQuestion, type PaperQuestionsDeps } from "../../src/modules/content/application/paper-questions.js";
 
 const q: IngestQuestion = {
   examCode: "tnpsc-group-4", year: 2025, questionNo: 3, stem: "Which river is the longest in Tamil Nadu?",
@@ -69,6 +69,25 @@ describe("paper questions", () => {
       expect(out.items).toHaveLength(1);
       expect(out.items[0]!.imageUrls).toHaveLength(expected);
     }
+  });
+
+  it("puts a question with a picture into practice only with its picture", async () => {
+    const run = async (setting: number, imageUrls: string[]) => {
+      const { d } = fake(setting);
+      const made: { versions: { create: { imageUrl?: string; imageAlt?: string } } }[] = [];
+      Object.assign(d.prisma, {
+        source: { create: async () => ({ id: "s1" }) },
+        question: { create: async ({ data }: { data: (typeof made)[number] }) => { made.push(data); return { id: "q1" }; } },
+      });
+      d.pipeline = { topicOf: async () => "t1" } as never;
+      const id = await publishAsQuestion(d, { ...q, id: "d1", kind: "single_choice", questionId: null, retrievedAt: new Date(), imageUrls } as never, null);
+      return { id, version: made[0]?.versions.create };
+    };
+    const url = q.imageUrls[0]!;
+    expect(await run(0, [url])).toEqual({ id: null, version: undefined });
+    expect(await run(1, [url, url])).toEqual({ id: null, version: undefined });
+    expect(await run(1, [url])).toMatchObject({ id: "q1", version: { imageUrl: url, imageAlt: "Picture printed with question 3 in the official paper" } });
+    expect((await run(0, [])).version).not.toHaveProperty("imageUrl");
   });
 
   it("shows learners nothing that is still pending", async () => {

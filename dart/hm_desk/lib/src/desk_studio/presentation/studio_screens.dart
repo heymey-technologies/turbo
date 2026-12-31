@@ -23,10 +23,17 @@ String _err(Object e) {
 
 Map<String, String> get studioExams => deskExams;
 
+/// What a save did, from the status the server answers with.
+String studioSavedText(Object? status) => switch (status) {
+  'published' => 'Published. Learners can see it now.',
+  'in_review' => 'Saved. It waits for a reviewer.',
+  _ => 'Draft saved.',
+};
+
 const _statusLabel = {
   'draft': 'Draft',
-  'in_review': 'Sent for review',
-  'published': 'Verified',
+  'in_review': 'Waiting',
+  'published': 'Live',
   'retired': 'Rejected',
   'superseded': 'Rejected',
 };
@@ -113,7 +120,7 @@ class _StudioScreenState extends ConsumerState<StudioScreen> {
     return DeskPage(
       title: 'Studio',
       subtitle:
-          'Write original questions and lessons from allowed sources. Every item is checked by a reviewer before it goes live.',
+          'Write original questions and lessons from allowed sources. An item goes live when it passes the automatic checks, marked as not yet verified until someone checks it.',
       pic: HmPic.meyPencil,
       onRefresh: () async {
         ref.invalidate(studioItemsProvider);
@@ -147,7 +154,7 @@ class _StudioScreenState extends ConsumerState<StudioScreen> {
           icon: Icons.edit_note_rounded,
         ),
         DeskStat(
-          label: 'Sent for review',
+          label: 'Waiting',
           value: s('inReview'),
           icon: Icons.hourglass_top_rounded,
         ),
@@ -158,7 +165,7 @@ class _StudioScreenState extends ConsumerState<StudioScreen> {
           valueColor: DeskColors.danger,
         ),
         DeskStat(
-          label: 'Verified',
+          label: 'Live',
           value: s('verified'),
           icon: Icons.verified_outlined,
           valueColor: DeskColors.success,
@@ -174,11 +181,8 @@ class _StudioScreenState extends ConsumerState<StudioScreen> {
             items: const [
               DropdownMenuItem(value: null, child: Text('All')),
               DropdownMenuItem(value: 'draft', child: Text('Drafts')),
-              DropdownMenuItem(
-                value: 'in_review',
-                child: Text('Sent for review'),
-              ),
-              DropdownMenuItem(value: 'published', child: Text('Verified')),
+              DropdownMenuItem(value: 'in_review', child: Text('Waiting')),
+              DropdownMenuItem(value: 'published', child: Text('Live')),
               DropdownMenuItem(value: 'retired', child: Text('Rejected')),
             ],
             onChanged: (v) => ref.read(studioStatusProvider.notifier).set(v),
@@ -421,7 +425,7 @@ class _EditorButtons extends StatelessWidget {
       ),
       DeskButton(
         key: const Key('studio-submit'),
-        label: 'Send for review',
+        label: 'Publish',
         busy: busy,
         onPressed: enabled ? onSubmit : null,
       ),
@@ -557,7 +561,7 @@ class _LessonEditorState extends ConsumerState<LessonEditor> {
     setState(() => _busy = true);
     final messenger = HmToast.of(context);
     try {
-      await ref
+      final saved = await ref
           .read(hmApiProvider)
           .studioSaveLesson(
             {
@@ -570,7 +574,7 @@ class _LessonEditorState extends ConsumerState<LessonEditor> {
             id: widget.id,
             submit: submit,
           );
-      messenger.success(submit ? 'Sent for review.' : 'Draft saved.');
+      messenger.success(studioSavedText(saved['status']));
       widget.onDone();
     } on Object catch (e) {
       if (e is HmApiException && e.problems.isNotEmpty) {
@@ -982,10 +986,10 @@ class _ImportScreenState extends ConsumerState<ImportScreen> {
         if (result != null)
           DeskCard(
             key: const Key('import-result'),
-            title: 'Imported ${result['created']} drafts',
+            title: 'Imported ${result['created']} questions',
             child: Text(
               (result['errors'] as List? ?? const []).isEmpty
-                  ? 'All rows were saved as drafts. Open each in Studio and send it for review.'
+                  ? 'Every row passed the checks. See their status under My items.'
                   : 'Some rows were skipped by the server: ${(result['errors'] as List).map((e) => 'row ${(e as Map)['row']}').join(', ')}.',
               style: const TextStyle(color: DeskColors.text),
             ),

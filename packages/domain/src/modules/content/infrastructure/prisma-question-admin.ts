@@ -27,6 +27,7 @@ async function whereOf(prisma: PrismaClient, f: StoreFilter, statuses?: readonly
     ...(f.language ? { language: f.language } : {}),
     ...(f.year ? { pyqYear: f.year } : {}),
     ...(f.createdBy ? { createdBy: f.createdBy } : {}),
+    ...(f.notVerified ? { NOT: { status: "published", versions: { some: { status: "published", reviewedBy: { not: null } } } } } : {}),
     ...(versionSome.length ? { AND: versionSome.map((v) => ({ versions: { some: v } })) } : {}),
     ...(f.hasImage === "no" ? { versions: { none: { imageUrl: { not: null } } } } : {}),
   };
@@ -100,7 +101,7 @@ export class PrismaQuestionAdminStore implements QuestionAdminStore {
     const rows = await this.prisma.question.findMany({ where: { id: { in: ids } }, include: { versions: true } });
     return rows.map((q) => {
       const v = q.versions.find((x) => x.version === q.currentVersion) ?? q.versions.at(-1);
-      return { id: q.id, status: q.status, topicId: q.topicId, hasSource: !!v?.sourceId, hasKey: (v?.correctOptionIds.length ?? 0) > 0 };
+      return { id: q.id, status: q.status, topicId: q.topicId, hasSource: !!v?.sourceId, hasKey: (v?.correctOptionIds.length ?? 0) > 0, verified: !!v?.reviewedBy };
     });
   }
 
@@ -116,7 +117,7 @@ export class PrismaQuestionAdminStore implements QuestionAdminStore {
       // Versions first, while the questions still have the status that makes them eligible.
       await tx.$executeRaw`
         UPDATE "QuestionVersion" v
-        SET "status" = ${versionStatus}, "reviewedBy" = ${a.by}::uuid, "publishedAt" = ${verify ? a.at : null}
+        SET "status" = ${versionStatus}, "reviewedBy" = ${a.by}::uuid, "publishedAt" = CASE WHEN ${verify} THEN coalesce(v."publishedAt", ${a.at}) END
         FROM "Question" q
         WHERE v."questionId" = q."id" AND v."version" = q."currentVersion"
           AND q."id" = ANY(${a.ids}::uuid[]) AND q."status" = ANY(${statuses})`;

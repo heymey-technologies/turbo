@@ -116,6 +116,13 @@ INSERT INTO "Setting" ("key", "value") VALUES
   ('exam_hall.mock_mix_hard', '30')
 ON CONFLICT ("key") DO NOTHING;
 
+-- Content goes live after the automatic checks, without a click (D-2026-12-30-02). 0 = wait in Desk.
+INSERT INTO "Setting" ("key", "value") VALUES
+  ('content.auto_publish', '1'),
+  ('papers.auto_publish', '1'),
+  ('exam_alerts.auto_publish', '1')
+ON CONFLICT ("key") DO NOTHING;
+
 -- From legacy/32_pricing_features.sql.
 -- Pro screen (round 22): what Pro gives, one line each, edited in Desk Settings without a release.
 -- Prices stay in "Product" (Desk Finance).
