@@ -120,4 +120,7 @@ assert.deepEqual(await rows(`SELECT v."imageUrl" AS u, v."imageAlt" AS a FROM "Q
   { u: "https://res.cloudinary.com/x/f.webp", a: "Picture printed with question 7 in the official paper" },
 ]);
 
+await db.close();
+// PGlite leaves its own exit code (99) behind. A failed assertion throws before this line, so failures still fail.
+process.exitCode = 0;
 console.log("content-batch: ok");
