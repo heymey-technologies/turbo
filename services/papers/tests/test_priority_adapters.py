@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 from app.adapters import IcsiAdapter, adapter_for, discover_source, extract_links
+from app.crawler import PaperLink
 from app.registry import SEED, Source
 
 FIX = Path(__file__).parent / "fixtures"
@@ -109,6 +110,21 @@ def test_trb_rows_carry_the_exam_by_notification_and_skip_results():
     assert (got["a.pdf"].exam, got["a.pdf"].kind) == ("tn-tet", "final_key")
     assert (got["b.pdf"].exam, got["b.pdf"].kind) == ("tn-tet", "final_key")
     assert (got["d.pdf"].exam, got["d.pdf"].kind) == ("trb-tn-other", "answer_key")
+
+
+def test_trb_unnamed_file_is_not_a_question_paper():
+    """These rows link to answer keys and to lists of candidates' roll numbers and marks. Question papers publish by themselves."""
+    s = src("trb-tn")
+    a = adapter_for(s)
+    page = "https://www.trb.tn.gov.in/tntet.php"
+
+    def kind(text, at=page):
+        return a.classify(s, PaperLink(url="https://www.trb.tn.gov.in/admin/pdf/1.pdf", page=at, text=text, source="trb-tn")).kind
+
+    assert kind("[tn-tet] 01/2022 . F.N") == "answer_key"
+    assert kind("[tn-tet] 01/2022 Social Science") == "answer_key"
+    assert kind("[tn-tet] 01/2022 Question Paper I") == "question_paper"
+    assert kind("[tn-trb-pg] 01/2024 Physics", "https://www.trb.tn.gov.in/model-paper.php") == "question_paper"
 
 
 def test_trb_recorded_table_yields_keys_on_the_trb_host():

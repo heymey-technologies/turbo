@@ -87,7 +87,10 @@ step. Update the table in section 2 of this file in the same commit when an exam
 
 ## 4. Order the founder runs SQL in Supabase
 
-Done through `run_2026_12_30/06`. New batches come as their own `run_<date>_<name>` folder with a README. The text below is history.
+Done through `run_2026_12_30/07` (30 and 31 December). Waiting: `run_2026_12_31_upsc_past_questions` (395 official UPSC Prelims GS Paper I
+questions: 2017, 2018, 2020, 2024). Past questions of the other ten exams wait for official booklets with their official keys: the exam
+bodies' sites have the keys but not the matching papers. UPSC 2019, 2022 and 2023 have a key but no paper, 2025 a paper but no final key,
+and the only copy found of the 2021 paper is cut off. New batches come as their own `run_<date>_<name>` folder with a README. The text below is history.
 
 `084` Group 4 map, then `086_g4_content/` files in order, then `99_verify.sql`; reviewers publish in Desk (or the
 optional `085`, which needs a topic id list). `087` after `084`. `088` any time after `040`. Later content folders

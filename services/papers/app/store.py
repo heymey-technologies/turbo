@@ -429,6 +429,14 @@ class Store:
             (exam, file_id, file_id),
         )
 
+    def live_past_questions(self, exam: str) -> list[dict]:
+        """Past questions of one exam that learners already see and that did not come from a draft (typed content batches)."""
+        return self.q(
+            'SELECT q."id", v."stem", v."options" FROM "Question" q JOIN "QuestionVersion" v ON v."questionId" = q."id" AND v."version" = q."currentVersion" '
+            'WHERE q."pyqExamCode" = %s AND q."status" = \'published\' AND NOT EXISTS (SELECT 1 FROM "PaperQuestionDraft" d WHERE d."questionId" = q."id")',
+            (exam,),
+        )
+
     def topics_for_exam(self, exam: str) -> list[Topic]:
         rows = self.q(
             'SELECT t."id", t."code", t."name" FROM "Topic" t JOIN "TopicExamTag" x ON x."topicId" = t."id" WHERE x."examCode" = %s AND t."retiredAt" IS NULL',

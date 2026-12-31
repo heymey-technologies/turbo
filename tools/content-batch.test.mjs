@@ -120,6 +120,21 @@ assert.deepEqual(await rows(`SELECT v."imageUrl" AS u, v."imageAlt" AS a FROM "Q
   { u: "https://res.cloudinary.com/x/f.webp", a: "Picture printed with question 7 in the official paper" },
 ]);
 
+// ---- a typed official paper: waiting machine-read copies of the same PDF step aside, other papers stay
+await db.exec(`INSERT INTO "Source"("id","citation","kind","setName","url","answerKeySource") VALUES ('${S(9)}','Paper','pyq','fx-typed','https://upsc.gov.in/files/typed.pdf','https://upsc.gov.in/typed-key.pdf')`);
+await addQ(20, T(1), "Typed from the official paper", S(9));
+await db.exec(`UPDATE "Question" SET "pyqExamCode"='upsc-cse', "pyqYear"=2018, "pyqNumber"=1 WHERE "id"='${Q(20)}'`);
+await addD(21, { key: false });
+await db.exec(`UPDATE "PaperQuestionDraft" SET "sourceUrl"='http://www.upsc.gov.in/other/typed.pdf' WHERE "id"='${D(21)}'`);
+const drafts = async () => (await rows(`SELECT "id","status","reviewNote" FROM "PaperQuestionDraft" ORDER BY 1`));
+const draftsBefore = await drafts();
+const typed = publishSql("run_2027_01_02_p", [], ["fx-typed"]);
+assert.equal((await last(typed))[0].questions_live, 1);
+await last(typed);
+assert.deepEqual((await drafts()).filter((d, i) => d.status !== draftsBefore[i].status).map((d) => d.id), [D(21)], "only the copy of the same paper steps aside");
+await last(undoSql("run_2027_01_02_p"));
+assert.deepEqual(await drafts(), draftsBefore, "undo brings the copy back");
+
 await db.close();
 // PGlite leaves its own exit code (99) behind. A failed assertion throws before this line, so failures still fail.
 process.exitCode = 0;

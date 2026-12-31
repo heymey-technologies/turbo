@@ -22,10 +22,12 @@ CREATE TABLE "TopicExamTag" ("topicId" uuid NOT NULL, "examCode" text NOT NULL);
 CREATE TABLE "DeskNotification" ("id" uuid PRIMARY KEY, "dedupeKey" text UNIQUE NOT NULL, "type" text NOT NULL, "title" text NOT NULL,
   "body" text NOT NULL, "section" text NOT NULL, "count" int NOT NULL DEFAULT 0, "roles" text[], "createdAt" timestamp(3) NOT NULL,
   "updatedAt" timestamp(3) NOT NULL);
+CREATE TABLE "Question" ("id" uuid PRIMARY KEY, "pyqExamCode" text, "status" text NOT NULL, "currentVersion" int NOT NULL DEFAULT 1);
+CREATE TABLE "QuestionVersion" ("questionId" uuid NOT NULL, "version" int NOT NULL, "stem" text NOT NULL, "options" jsonb NOT NULL);
 """
 TABLES = [
     "PaperDraftMeta", "PaperKeyEntry", "PaperPageText", "PaperJob", "PaperCandidate", "PaperFile", "PaperCrawlEvent",
-    "PaperQuestionDraft", "Topic", "TopicExamTag", "PaperUpload", "PaperRun", "DeskNotification",
+    "PaperQuestionDraft", "Topic", "TopicExamTag", "PaperUpload", "PaperRun", "DeskNotification", "Question", "QuestionVersion",
 ]
 
 

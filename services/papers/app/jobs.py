@@ -636,6 +636,9 @@ def run_map(env: Env, job: Job) -> None:
     for k in env.store.known_drafts(f["examCode"], job.ref):
         opts = {o["id"]: o["text"] for o in (k["options"] or [])}
         index.add(str(k["id"]), k["stem"], opts)
+    live = DupIndex()
+    for k in env.store.live_past_questions(f["examCode"]):
+        live.add(str(k["id"]), k["stem"], {o["id"]: o["text"] for o in (k["options"] or [])})
     mapper = TopicMapper(env.store.topics_for_exam(f["examCode"]))
     dup_count = topic_count = auto_count = 0
     for m in metas:
@@ -655,7 +658,8 @@ def run_map(env: Env, job: Job) -> None:
             stem=m["stem"], options=list(m["options"] or []),
             correct=answers.get(did) or m["correctOptionId"],
             answer_key_source=key_file["sourceUrl"] if did in answers and key_file is not None else row.get("answerKeySource"),
-            image_urls=row.get("imageUrls") or [], confidence=conf, flags=list(m["flags"] or []), duplicate=hit is not None,
+            image_urls=row.get("imageUrls") or [], confidence=conf, flags=list(m["flags"] or []),
+            duplicate=hit is not None or live.find(m["stem"], opts) is not None,
             file_flags=sorted(flags), kind=m.get("kind") or "single_choice",
         )
         if m["status"] == "pending":
