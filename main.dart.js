@@ -157511,13 +157511,15 @@ $2(a,b){return B.c.bS(b.a,a.a)},
 $S:1158}
 A.a7y.prototype={}
 A.bDk.prototype={
-gfU(){var s,r,q,p=this,o=p.d
-if(o==null)s=p.a
+gfU(){var s,r,q,p=this,o=p.d,n=o==null
+if(n)s=p.a
 else{r=p.c
 if(r==null)r=""
 q=p.e
 q=q==null?"":", Q "+A.m(q)
-s=B.d.az(r.toUpperCase()+" "+A.m(o)+q)}return p.f?s+" \xb7 Practice set, not official":s}}
+s=B.d.az(r.toUpperCase()+" "+A.m(o)+q)}if(!p.f)return s
+n=!n?"Auto-checked from the official paper":"Practice set, not official"
+return s+" \xb7 "+n}}
 A.VN.prototype={}
 A.Sy.prototype={}
 A.YI.prototype={}
@@ -157780,7 +157782,8 @@ b=b==null?g:b.d
 if(b==null)b=B.qn
 return new A.aoI(b,a,h.r,h.ax,h.c,h.d,h.e,g)}}}
 A.aZf.prototype={
-$1(a){return a.f.f},
+$1(a){var s=a.f
+return s.f&&s.d==null},
 $S:387}
 A.aoI.prototype={
 u(a){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f=A.A(a).ok,e=new A.bT("Done",h.f,g,!1,!0,g,B.R,B.bki),d=h.d
