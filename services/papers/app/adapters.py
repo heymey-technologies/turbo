@@ -285,7 +285,10 @@ class TrbAdapter(GenericAdapter):
         c = super().classify(src, link)
         m = re.match(r"\[([a-z0-9-]+)\]", link.text)
         t = link.text.lower()
-        kind = "final_key" if "final" in t else "answer_key" if re.search(r"key|விடை", t) else "question_paper"
+        # These tables hold keys, and also lists of candidates' roll numbers and marks. Only a row that says so, or the model
+        # paper page, is a question paper: papers publish by themselves, and a marks list must never reach learners.
+        is_paper = "model-paper" in link.page.lower() or ("question" in t and "key" not in t)
+        kind = "question_paper" if is_paper else "final_key" if "final" in t else "answer_key"
         return _with(c, m.group(1) if m else "trb-tn-other", kind)
 
 

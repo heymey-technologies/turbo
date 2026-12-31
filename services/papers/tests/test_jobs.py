@@ -161,6 +161,23 @@ def test_full_chain_crawl_download_parse_map(store, world):
     assert len(world.files_reported) == 3 and all(f["sha256"] for f in world.files_reported)
 
 
+def test_a_question_learners_already_see_is_not_published_again(store, world):
+    """A paper typed by hand is live without a draft; the machine-read copy of the same question must wait."""
+    env = make_env(store, world)
+    run_all(env)
+    states = 'SELECT d."id", d."stem", d."options", m."reviewState", m."autoCheckReasons" FROM "PaperQuestionDraft" d JOIN "PaperDraftMeta" m ON m."draftId" = d."id" WHERE d."sourceUrl" LIKE %s ORDER BY d."questionNo"'
+    before = store.q(states, ("%Jan2024%",))
+    assert [r["reviewState"] for r in before] == ["auto_checked"] * 6
+    qid = str(uuid.uuid4())
+    store.q('INSERT INTO "Question" ("id", "pyqExamCode", "status") VALUES (%s, %s, %s)', (qid, "ctet", "published"))
+    store.q('INSERT INTO "QuestionVersion" ("questionId", "version", "stem", "options") VALUES (%s, 1, %s, %s::jsonb)', (qid, before[0]["stem"], json.dumps(before[0]["options"])))
+    store.q('UPDATE "PaperJob" SET "state" = \'queued\', "attempts" = 0 WHERE "kind" = \'map\'')
+    jobs.tick(env, 60)
+    after = store.q(states, ("%Jan2024%",))
+    assert after[0]["reviewState"] == "manual" and "not_duplicate" in after[0]["autoCheckReasons"]
+    assert [r["reviewState"] for r in after[1:]] == ["auto_checked"] * 5
+
+
 def test_running_it_again_changes_nothing(store, world):
     env = make_env(store, world)
     run_all(env)
