@@ -121,8 +121,8 @@ class _DeskCurrentAffairsScreenState
     if (saved != true || !mounted) return;
     HmToast.of(context).success(
       widget.canPublish
-          ? 'Draft saved. Publish it when you have checked it.'
-          : 'Draft saved. A reviewer checks it and publishes it.',
+          ? 'Draft saved. Press Publish to put it live.'
+          : 'Draft saved. Someone who can publish puts it live.',
     );
     ref.invalidate(deskCurrentAffairsProvider);
   }

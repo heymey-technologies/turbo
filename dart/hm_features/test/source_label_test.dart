@@ -36,7 +36,10 @@ void main() {
         },
         'unverified': true,
       });
-      expect(s.line, 'SSC-CGL 2024, Q 5 · Practice set, not official');
+      expect(
+        s.line,
+        'SSC-CGL 2024, Q 5 · Auto-checked from the official paper',
+      );
     },
   );
 }

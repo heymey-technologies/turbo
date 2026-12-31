@@ -27,6 +27,8 @@ export interface QuestionFilter {
 export interface StoreFilter extends Omit<QuestionFilter, "examCode" | "subjectCode"> {
   topicIds?: string[];
   createdBy?: string;
+  /** Leaves out live questions a person has already verified. */
+  notVerified?: boolean;
 }
 
 export interface AdminRow {
@@ -50,6 +52,8 @@ export interface BulkCandidate {
   topicId: string;
   hasSource: boolean;
   hasKey: boolean;
+  /** A person has already verified the current version. */
+  verified: boolean;
 }
 
 export interface QuestionAdminStore {
@@ -84,7 +88,8 @@ export interface QuestionAdminDeps {
 
 /** Statuses each action can start from. Anything else is skipped with a reason. */
 export const BULK_FROM: Record<BulkQuestionAction, readonly string[]> = {
-  verify: ["draft", "in_review"],
+  // "published" too: content goes live first and a person marks it checked afterwards (D-2026-12-30-02).
+  verify: ["draft", "in_review", "published"],
   reject: ["draft", "in_review", "published"],
   retrack: ["draft", "in_review", "published"],
 };
@@ -149,7 +154,7 @@ export async function listQuestions(d: QuestionAdminDeps, f: QuestionFilter, off
 
 
 const NOT_FROM: Record<BulkQuestionAction, string> = {
-  verify: "Not waiting for review",
+  verify: "Already verified or rejected",
   reject: "Already rejected",
   retrack: "Already rejected",
 };
@@ -178,8 +183,9 @@ export async function bulkQuestions(d: QuestionAdminDeps, actor: Actor, input: B
   } else {
     const sf = await toStoreFilter(d, input.filter ?? {}, ownerOnly);
     if (!sf) return { action: input.action, dryRun: input.dryRun, matched: 0, changed: 0, skipped: [], nextAfterId: null, done: true };
+    if (input.action === "verify") sf.notVerified = true;
     if (input.dryRun) {
-      const [eligible, all] = await Promise.all([d.store.count(sf, from), d.store.count(sf, ALL_STATUSES)]);
+      const [eligible, all] = await Promise.all([d.store.count(sf, from), d.store.count({ ...sf, notVerified: false }, ALL_STATUSES)]);
       if (all > eligible) skip(NOT_FROM[input.action], all - eligible);
       return { action: input.action, dryRun: true, matched: eligible, changed: 0, skipped: [...skipped].map(([reason, count]) => ({ reason, count })), nextAfterId: null, done: true };
     }
@@ -196,8 +202,12 @@ export async function bulkQuestions(d: QuestionAdminDeps, actor: Actor, input: B
       skip("Not found");
       continue;
     }
+    if (input.action === "verify" && c.status === "published" && c.verified) {
+      skip("Already verified");
+      continue;
+    }
     if (!from.includes(c.status)) {
-      skip(c.status === "retired" ? "Already rejected" : input.action === "verify" && c.status === "published" ? "Already verified" : NOT_FROM[input.action]);
+      skip(c.status === "retired" ? "Already rejected" : NOT_FROM[input.action]);
       continue;
     }
     if (input.action === "verify" && !c.hasSource) {

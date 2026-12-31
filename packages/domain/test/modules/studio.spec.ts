@@ -23,7 +23,7 @@ const good: QuestionDraftInput = {
   source: { citation: "TN Class 11 History, Term 2", url: "https://www.tnschools.gov.in", kind: "textbook" },
 };
 
-function setup() {
+function setup(autoPublish?: number) {
   const items = new Map<string, { kind: string; createdBy: string | null; status: string }>();
   const audit: string[] = [];
   let n = 0;
@@ -52,6 +52,12 @@ function setup() {
       i.status = "in_review";
       return true;
     },
+    publish: async (_k, id) => {
+      const i = items.get(id);
+      if (!i || i.status !== "draft") return false;
+      i.status = "published";
+      return true;
+    },
   };
   const studio = createStudio({
     store,
@@ -61,6 +67,7 @@ function setup() {
       topic: async (id) => (id === TOPIC ? ({ id } as never) : null),
       topicsForExam: async () => [],
     },
+    ...(autoPublish === undefined ? {} : { settings: { int: async (_k: string, fallback: number) => (autoPublish < 0 ? fallback : autoPublish) } }),
   });
   return { studio, items, audit };
 }
@@ -97,6 +104,29 @@ describe("Studio (BOLT-0127)", () => {
     expect(items.get(r.id)?.status).toBe("in_review");
     expect(audit).toEqual(["studio.question_create", "studio.submit"]);
     await expect(studio.submit(ME, "question", r.id)).rejects.toMatchObject({ code: "STUDIO_NOT_DRAFT" });
+  });
+
+  it("submitting publishes at once by default, and waits for a reviewer when content.auto_publish is 0 (D-2026-12-30-02)", async () => {
+    const on = setup(-1);
+    const r = await on.studio.saveQuestion(ME, good, undefined, true);
+    expect(r.status).toBe("published");
+    expect(on.items.get(r.id)?.status).toBe("published");
+    expect(on.audit).toEqual(["studio.question_create", "studio.publish"]);
+    await expect(on.studio.submit(ME, "question", r.id)).rejects.toMatchObject({ code: "STUDIO_NOT_DRAFT" });
+    const imported = await on.studio.importQuestions(ME, [good, { ...good, correctOptionIds: [] }]);
+    expect(imported.created).toBe(1);
+    expect(on.items.get(imported.ids[0]!)?.status).toBe("published");
+
+    const off = setup(0);
+    expect((await off.studio.saveQuestion(ME, good, undefined, true)).status).toBe("in_review");
+    const waiting = await off.studio.importQuestions(ME, [good]);
+    expect(off.items.get(waiting.ids[0]!)?.status).toBe("draft");
+  });
+
+  it("nothing invalid is published, whatever the setting", async () => {
+    const { studio, items } = setup(1);
+    await expect(studio.saveQuestion(ME, { ...good, correctOptionIds: [] }, undefined, true)).rejects.toMatchObject({ code: "STUDIO_INVALID" });
+    expect(items.size).toBe(0);
   });
 
   it("refuses invalid drafts and unknown topics", async () => {

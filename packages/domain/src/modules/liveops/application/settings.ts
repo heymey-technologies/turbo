@@ -76,7 +76,10 @@ export const KNOWN_SETTINGS: Record<string, SettingDef> = {
   "app.play.latest_build": { kind: "int", description: "Build number live on Google Play. Play apps older than it are offered the update. 0 = no Play release yet.", default: 0, min: 0, max: 2_100_000_000 },
   "app.play.min_build": { kind: "int", description: "Oldest Google Play build that may still run. Never set it above the build live on Play. 0 = no requirement.", default: 0, min: 0, max: 2_100_000_000 },
   "institutions.max_checkout_paise": { kind: "int", description: "Most one online seat-plan checkout may charge, in paise.", default: 50000000, min: 100, max: 1000000000 },
-  "ai.lesson_drafts_enabled": { kind: "int", description: "1 lets Studio ask the AI gateway for lesson drafts (free models first). Drafts are never shown to learners until a reviewer approves them. 0 turns it off.", default: 0, min: 0, max: 1 },
+  "ai.lesson_drafts_enabled": { kind: "int", description: "1 lets Studio ask the AI gateway for lesson drafts (free models first). A draft reaches learners only when someone submits it. 0 turns it off.", default: 0, min: 0, max: 1 },
+  "content.auto_publish": { kind: "int", description: "1 puts a question or lesson live as soon as it is submitted in Studio and passes the automatic checks; it stays marked as not yet verified until a person checks it. 0 makes it wait for a reviewer.", default: 1, min: 0, max: 1 },
+  "papers.auto_publish": { kind: "int", description: "1 publishes past-paper questions that pass every automatic check and have an official answer, and official papers. 0 makes them wait in Desk.", default: 1, min: 0, max: 1 },
+  "exam_alerts.auto_publish": { kind: "int", description: "1 publishes an official notice as an Exam Alert when the exam and dates were read from the official page. 0 makes it wait in Desk.", default: 1, min: 0, max: 1 },
   "papers.publish_figures": { kind: "int", description: "1 shows cropped figure pictures from approved paper questions to learners. Keep 0 until the lawyer has confirmed how much of each exam body's papers may be shown.", default: 0, min: 0, max: 1 },
 };
 
@@ -94,6 +97,8 @@ const GROUPS: Record<string, string> = {
   app: "App updates",
   ai: "AI",
   papers: "Papers",
+  content: "Content",
+  exam_alerts: "Exam Alerts",
 };
 
 /** The group a setting belongs to, from the part of its key before the first dot. */

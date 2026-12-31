@@ -52,7 +52,7 @@ class PaperSourcesScreen extends ConsumerWidget {
       subtitle:
           'Official exam-body sites the papers service reads. Switch a source '
           'off to stop it; run one now to look for new papers straight away. '
-          'Papers still arrive hidden and drafts still wait for review.',
+          'What passes the automatic checks goes live; the rest waits here.',
       pic: HmPic.meyReading,
       onRefresh: () async => ref.invalidate(paperSourcesProvider),
       stats: [

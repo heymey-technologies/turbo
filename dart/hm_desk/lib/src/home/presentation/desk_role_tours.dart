@@ -65,15 +65,15 @@ final Map<String, DeskTourDef> deskRoleTours = {
   'REVIEWER': _t('reviewer', 'Welcome, Reviewer', const [
     DeskTourStep(
       icon: Icons.fact_check_outlined,
-      title: 'Nothing goes live without you',
+      title: 'You check what is already live',
       body:
-          'Every question and lesson is checked against its source before a learner sees it. Honesty is the product, and you are how it stays true.',
+          'Content goes live after automatic checks, marked as not yet verified. You read it against its source and mark it as checked.',
     ),
     DeskTourStep(
       icon: Icons.table_rows_outlined,
-      title: 'Start with Review, then Questions',
+      title: 'Start with Questions, then Review',
       body:
-          'Review walks one item at a time. Questions lets you filter the whole bank and verify, reject or move many at once. Items with no source or no marked answer are never verified.',
+          'Questions lets you filter the whole bank and mark as checked, reject or move many at once. Review holds the few items the automatic checks kept back.',
     ),
     DeskTourStep(
       icon: Icons.report_gmailerrorred_outlined,
@@ -121,7 +121,7 @@ final Map<String, DeskTourDef> deskRoleTours = {
       icon: Icons.add_rounded,
       title: 'Start with one question',
       body:
-          'Pick the track and topic, add the source, mark the answer, and send it for review. A reviewer checks it before it goes live.',
+          'Pick the track and topic, add the source, mark the answer, and publish. It goes live once the automatic checks pass.',
     ),
   ]),
 };

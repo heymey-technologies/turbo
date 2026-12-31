@@ -89,6 +89,7 @@ jobs:
       - run: pnpm docs:check
       - run: pnpm firewall:check
       - run: pnpm boundaries
+      - run: node tools/content-batch.test.mjs
 
   server:
     name: server (lint · typecheck · unit · contract drift)

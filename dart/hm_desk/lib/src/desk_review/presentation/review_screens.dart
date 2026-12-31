@@ -150,7 +150,7 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
     return DeskPage(
       title: 'Review queue',
       subtitle:
-          'Check each question and lesson against its source. Only verified items reach aspirants.',
+          'Items the automatic checks held back or a person sent back. Everything else is already live; check it any time under Questions.',
       pic: HmPic.meyThink,
       onRefresh: () async => _refresh(),
       actions: [

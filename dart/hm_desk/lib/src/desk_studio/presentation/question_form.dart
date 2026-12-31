@@ -14,7 +14,7 @@ import 'package:hm_design/hm_design.dart';
 import '../../common/desk_exams.dart';
 import '../../common/desk_kit.dart';
 import '../../home/presentation/desk_ui.dart';
-import 'studio_screens.dart' show studioTopicsProvider;
+import 'studio_screens.dart' show studioSavedText, studioTopicsProvider;
 
 /// A picture stored on Cloudinary.
 @immutable
@@ -322,10 +322,10 @@ class _QuestionEditorState extends ConsumerState<QuestionEditor> {
     setState(() => _busy = true);
     final messenger = HmToast.of(context);
     try {
-      await ref
+      final saved = await ref
           .read(hmApiProvider)
           .studioSaveQuestion(_draft(), id: widget.id, submit: submit);
-      messenger.success(submit ? 'Sent for review.' : 'Draft saved.');
+      messenger.success(studioSavedText(saved['status']));
       widget.onDone();
     } on Object catch (e) {
       if (e is HmApiException && e.problems.isNotEmpty) {
@@ -755,7 +755,7 @@ class _QuestionEditorState extends ConsumerState<QuestionEditor> {
 
     final preview = DeskCard(
       title: 'Learner view',
-      subtitle: 'How it looks on a phone once verified',
+      subtitle: 'How it looks on a phone once it is live',
       child: Center(
         child: Container(
           key: const Key('studio-preview'),
@@ -916,7 +916,7 @@ class _QuestionEditorState extends ConsumerState<QuestionEditor> {
                 ),
                 DeskButton(
                   key: const Key('studio-submit'),
-                  label: 'Send for review',
+                  label: 'Publish',
                   busy: _busy,
                   onPressed: _editable ? () => _save(submit: true) : null,
                 ),

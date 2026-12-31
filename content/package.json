@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "type": "module",
-  "description": "Content pipeline: syllabus mapping YAML, PYQ import, AI drafting + independent verification, pack building. Nothing goes live without source + verifier + human check.",
+  "description": "Content pipeline: syllabus mapping YAML, PYQ import, AI drafting + independent verification, pack building. Nothing goes live without a source and a second AI pass (docs/content/INTAKE.md).",
   "scripts": {
     "validate": "node pipeline/validate.mjs",
     "test": "node --test pipeline/validate.test.mjs"

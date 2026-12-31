@@ -149,12 +149,12 @@ class _ContentCoverageState extends ConsumerState<ContentCoverageScreen> {
           icon: Icons.pause_circle_outline,
         ),
         DeskStat(
-          label: 'Lessons in review',
+          label: 'Lessons waiting',
           value: '${sum('lessonsInReview')}',
           icon: Icons.menu_book_outlined,
         ),
         DeskStat(
-          label: 'Questions in review',
+          label: 'Questions waiting',
           value: '${sum('questionsInReview')}',
           icon: Icons.quiz_outlined,
         ),
@@ -294,8 +294,8 @@ class _ExamCard extends StatelessWidget {
           children: [
             Text(
               'Questions ${_n(row['questionsPublished'])} published, '
-              '$questionsWaiting in review · '
-              'Lessons $lessonsWaiting in review · '
+              '$questionsWaiting waiting · '
+              'Lessons $lessonsWaiting waiting · '
               'Previous-year questions ${_n(row['pyqPublished'])} live · '
               'Paper drafts ${_n(row['papersPending'])} pending '
               '(${_n(row['papersAutoChecked'])} auto-checked), '

@@ -12,9 +12,9 @@ not `content/raw/`).
 - Every item cites an allowed source (textbook book/class/chapter/page, official answer key, gazette, government site).
   No source, no item. If an item cannot be traced to an allowed source, write an original one.
 - Explanations and lessons are original simple English. Never copy third-party material.
-- Tamil Language paper content is written in Tamil for review by Tamil experts, never machine-translated.
+- Tamil Language paper content is written in Tamil by Tamil experts or taken from official sources, never machine-translated.
 - Topic ids are stable UUIDs; never renumber or reuse. Fill every source field in the schema.
-- You never mark anything verified. Hand every item to Thirutham. Run humanizer on lesson text, keeping facts exact.
+- Follow `docs/content/INTAKE.md`. You never mark anything verified. Hand every item to Thirutham for the second pass. Run humanizer on lesson text, keeping facts exact.
 
 Reviewed by: Thirutham.
 
