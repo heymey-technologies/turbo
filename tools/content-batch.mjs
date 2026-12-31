@@ -21,6 +21,9 @@ const YAML = createRequire(join(root, "content", "package.json"))("yaml");
 const BLIND = join(root, "content", "inbox", "_blind");
 const CHECKS = join(root, "content", "checks");
 
+// The exams learners can choose (D-2026-12-29-03). Shared topics also carry tags of hidden exams.
+const OFFERED = new Set(["tnpsc-group-4", "tnpsc-group-2", "tnpsc-group-2a", "tnpsc-group-1", "tn-tet", "tn-trb-bt", "tn-trb-pg", "ssc-cgl", "rrb-ntpc", "upsc-cse", "ugc-net"]);
+
 const sha = (s) => createHash("sha256").update(s).digest("hex");
 const uuidFrom = (text) => {
   const h = sha(text);
@@ -124,6 +127,17 @@ SELECT ${lit(marker)}, 'Question', q."id", jsonb_build_object('status', q."statu
 UPDATE "QuestionVersion" v SET "status" = 'published', "publishedAt" = now() FROM _questions n WHERE n.version_id = v."id";
 UPDATE "Question" q SET "status" = 'published', "reviewNote" = ${lit(marker)} FROM _questions n WHERE n."id" = q."id";
 
+-- 4. Waiting machine-read copies of the same official paper step aside, so that a question never goes live twice.
+CREATE TEMP TABLE _repeats ON COMMIT DROP AS
+SELECT d."id", d."status", d."reviewNote" FROM "PaperQuestionDraft" d
+WHERE d."status" = 'pending' AND d."questionId" IS NULL AND EXISTS (
+  SELECT 1 FROM "Source" s JOIN "QuestionVersion" v ON v."sourceId" = s."id" JOIN "Question" q ON q."id" = v."questionId"
+  WHERE s."setName" = ANY(${setList}) AND s."kind" = 'pyq' AND q."status" = 'published' AND q."pyqExamCode" = d."examCode"
+    AND regexp_replace(s."url", '^.*/', '') = regexp_replace(d."sourceUrl", '^.*/', ''));
+INSERT INTO "FocusSnapshot" ("step", "tableName", "rowId", "oldValues")
+SELECT ${lit(marker)}, 'PaperQuestionDraft', "id", jsonb_build_object('status', "status", 'reviewNote', "reviewNote") FROM _repeats;
+UPDATE "PaperQuestionDraft" d SET "status" = 'rejected', "reviewNote" = ${lit(marker)}, "updatedAt" = now() FROM _repeats r WHERE r."id" = d."id";
+
 COMMIT;
 
 -- Result. topics_with_two_live_lessons must be 0.
@@ -155,6 +169,8 @@ FROM _undo u WHERE u."tableName" = 'Lesson' AND u."rowId" = l."id" AND l."status
 UPDATE "Lesson" l SET "status" = u.o ->> 'status', "publishedAt" = (u.o ->> 'publishedAt')::timestamp, "reviewNote" = u.o ->> 'reviewNote', "updatedAt" = now()
 FROM _undo u WHERE u."tableName" = 'Lesson' AND u."rowId" = l."id" AND l."status" = 'superseded'
   AND NOT EXISTS (SELECT 1 FROM "Lesson" p WHERE p."topicId" = l."topicId" AND p."status" = 'published');
+UPDATE "PaperQuestionDraft" d SET "status" = u.o ->> 'status', "reviewNote" = u.o ->> 'reviewNote', "updatedAt" = now() FROM _undo u
+WHERE u."tableName" = 'PaperQuestionDraft' AND u."rowId" = d."id" AND d."status" = 'rejected' AND d."reviewNote" = ${marker};
 UPDATE "Topic" t SET "retiredAt" = (u.o ->> 'retiredAt')::timestamp FROM _undo u WHERE u."tableName" = 'Topic' AND u."rowId" = t."id" AND t."retiredAt" IS NULL;
 UPDATE "FocusSnapshot" SET "undoneAt" = now() WHERE "step" = ${marker} AND "undoneAt" IS NULL;
 COMMIT;
@@ -228,7 +244,7 @@ function build(prefix, files, name, rebuild) {
   mkdirSync(join(out, "undo"));
   writeFileSync(join(out, "90_publish.sql"), publishSql(name, report.lessonIds, report.sets));
   writeFileSync(join(out, "undo", "UNDO_90.sql"), undoSql(name));
-  const exams = Object.entries(report.perExam).sort().map(([e, n]) => `| ${e} | ${n} |`).join("\n");
+  const exams = Object.entries(report.perExam).filter(([e]) => OFFERED.has(e)).sort().map(([e, n]) => `| ${e} | ${n} |`).join("\n");
   writeFileSync(join(out, "README.md"), `# ${name}
 
 Open **heymey-prod** in Supabase, then **SQL Editor**. For each file in this order: copy everything, paste, press **Run**. Each file either
@@ -243,7 +259,7 @@ Learners see nothing until \`90_publish.sql\`. A number below the maximum means 
 To take everything back, run \`undo/UNDO_90.sql\`.
 
 Contents: ${report.lessons} lessons, ${report.questions} questions. The answers were solved again by a second AI pass that did not see the key.
-No person has read them, so the app marks the questions as not yet verified.
+${files.length && files.every((f) => load(f).source?.kind === "pyq") ? `The answers are the exam body's own final key. The app labels them "Auto-checked from the official paper", because no person has read them.` : "No person has read them, so the app marks the questions as not yet verified."}
 ${exams ? `\n| Exam | Questions (a shared topic counts for each exam) |\n| --- | --- |\n${exams}\n` : ""}`);
   console.log(`infra/supabase/sql/${name}: ${report.files.join(", ")}, 90_publish.sql, undo/UNDO_90.sql, README.md`);
 }

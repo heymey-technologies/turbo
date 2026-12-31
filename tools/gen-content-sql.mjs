@@ -121,7 +121,8 @@ for (const file of readdirSync(join(root, "content", "questions")).filter((f) =>
     if (!ids.includes(String(item.correct))) problems.push("answer is not one of the options");
     if (!Number.isInteger(item.difficulty) || item.difficulty < 1 || item.difficulty > 5) problems.push("difficulty must be 1..5");
     if (!item.explanation || String(item.explanation).trim().length < 8) problems.push("explanation missing");
-    if (opts.some((o) => /\b(all|none) of the above\b/i.test(String(o.text)))) problems.push("'all/none of the above' option");
+    // An official paper keeps its own wording.
+    if (source.kind !== "pyq" && opts.some((o) => /\b(all|none) of the above\b/i.test(String(o.text)))) problems.push("'all/none of the above' option");
     const key = norm(item.stem ?? "");
     // A previous-year question comes only from an official paper with its official key (docs/content/MOCKS_AND_PYQ_POLICY.md).
     if (source.kind === "pyq") {
